@@ -1,0 +1,207 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dicplus.local/schema/entry.schema.json",
+  "title": "DicPlus Entry",
+  "description": "记忆导向的英汉双语词典词条。字段顺序即呈现顺序。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["headword", "phonetics", "senses", "memory", "meta"],
+  "properties": {
+    "headword": {
+      "type": "string",
+      "minLength": 1,
+      "description": "词头，小写原形；短语用空格分隔。"
+    },
+    "pos_forms": {
+      "type": "array",
+      "description": "屈折/派生形式，如 past: ran, plural: children。",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["form", "tag"],
+        "properties": {
+          "form": { "type": "string" },
+          "tag": { "type": "string", "examples": ["past", "pp", "pl", "3sg", "ing", "comp", "sup"] }
+        }
+      }
+    },
+    "phonetics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["brE", "amE"],
+      "properties": {
+        "brE": { "type": "string", "description": "英式 IPA，含重音标记。" },
+        "amE": { "type": "string", "description": "美式 IPA，含重音标记。" },
+        "audio": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "brE": { "type": "string" },
+            "amE": { "type": "string" }
+          }
+        }
+      }
+    },
+    "frequency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["band", "cefr"],
+      "properties": {
+        "band": {
+          "type": "string",
+          "enum": ["top1000", "top3000", "top6000", "top10000", "beyond"],
+          "description": "COCA/BNC 合并频段。"
+        },
+        "cefr": { "type": "string", "enum": ["A1", "A2", "B1", "B2", "C1", "C2"] }
+      }
+    },
+    "senses": {
+      "type": "array",
+      "minItems": 1,
+      "description": "义项按真实使用频次降序；原型义（最核心、最具体）排第一。",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "pos", "definition_en", "definition_zh", "register", "examples", "chunks"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^(?!.*\\.\\.)[a-zA-Z0-9_.-]+$", "description": "稳定 ID，如 s1、s2a。" },
+          "pos": {
+            "type": "string",
+            "enum": ["n.", "v.", "adj.", "adv.", "prep.", "conj.", "pron.", "det.", "num.", "int.", "phrase", "prefix", "suffix"]
+          },
+          "is_prototype": { "type": "boolean", "default": false, "description": "仅第一个义项可为 true。" },
+          "definition_en": {
+            "type": "string",
+            "minLength": 8,
+            "description": "受控释义词汇（2000 词内）；禁止循环释义。"
+          },
+          "definition_zh": { "type": "string", "minLength": 2 },
+          "register": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "enum": ["正式", "口语", "俚", "古", "贬", "褒", "术语", "禁忌", "中性"] }
+          },
+          "grammar": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "transitivity": { "type": "string", "enum": ["及物", "不及物", "及物/不及物", "系动词", "n/a"] },
+              "countability": { "type": "string", "enum": ["可数", "不可数", "可数/不可数", "n/a"] },
+              "colligation": { "type": "array", "items": { "type": "string" }, "description": "句法型式，如 \"~ + that-clause\"" }
+            }
+          },
+          "examples": {
+            "type": "array",
+            "minItems": 1,
+            "description": "可独立成立、带情境；禁止空句与逐词直译。",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["en", "zh"],
+              "properties": {
+                "en": { "type": "string", "minLength": 6 },
+                "zh": { "type": "string" },
+                "context": { "type": "string", "description": "情境说明，如「讨价还价」。" }
+              }
+            }
+          },
+          "chunks": {
+            "type": "array",
+            "minItems": 2,
+            "description": "高频词块/固定搭配，≥2 条。",
+            "items": { "type": "string" }
+          },
+          "translation_type": {
+            "type": "string",
+            "enum": ["等义词", "近义词", "无对应词"],
+            "description": "与中文对应词的对译关系。"
+          },
+          "note": { "type": "string", "description": "必要补充，如无对应词时的使用场景。" }
+        }
+      }
+    },
+    "memory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["core_image", "mnemonic", "difficulty", "srs_seed"],
+      "properties": {
+        "core_image": {
+          "type": "string",
+          "maxLength": 60,
+          "description": "≤25 字，一句可成像的画面。"
+        },
+        "mnemonic": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["text", "strategy", "reliability"],
+          "properties": {
+            "text": { "type": "string", "minLength": 4 },
+            "strategy": { "type": "string", "enum": ["词源理据", "构词分析", "语义联想", "谐音"] },
+            "reliability": { "type": "string", "enum": ["高", "中", "低"], "description": "谐音必须为「低」。" }
+          }
+        },
+        "network": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "synonyms": { "type": "array", "items": { "type": "string" } },
+            "antonyms": { "type": "array", "items": { "type": "string" } },
+            "hyponyms": { "type": "array", "items": { "type": "string" } },
+            "derivatives": { "type": "array", "items": { "type": "string" } },
+            "root_affix": { "type": "string" }
+          }
+        },
+        "contrast": {
+          "type": "array",
+          "description": "易混词辨析；优先列中文母语负迁移导致的误用。",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["with", "distinction"],
+            "properties": {
+              "with": { "type": "string" },
+              "distinction": { "type": "string" },
+              "l1_interference": { "type": "string", "description": "中国学习者典型误用，如 *learn knowledge*。" }
+            }
+          }
+        },
+        "difficulty": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["frequency", "concreteness", "spelling", "semantic_transparency", "interference", "polysemy"],
+          "description": "各维度 0–5，越大越难。",
+          "properties": {
+            "frequency": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "concreteness": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "spelling": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "semantic_transparency": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "interference": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "polysemy": { "type": "integer", "minimum": 0, "maximum": 5 }
+          }
+        },
+        "srs_seed": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["initial_stability", "initial_difficulty", "derivation"],
+          "properties": {
+            "initial_stability": { "type": "number", "exclusiveMinimum": 0, "description": "天。" },
+            "initial_difficulty": { "type": "number", "minimum": 1, "maximum": 10 },
+            "derivation": { "type": "string", "description": "推导逻辑，一行说明。" }
+          }
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "language_pair", "generated_by"],
+      "properties": {
+        "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+        "language_pair": { "type": "string", "const": "en-zh" },
+        "generated_by": { "type": "string", "description": "生成器标识，如 prompt:entry-generator@1。" },
+        "sources": { "type": "array", "items": { "type": "string" }, "description": "仅填真实可核对的来源。" },
+        "uncertain_fields": { "type": "array", "items": { "type": "string" }, "description": "标注 [?] 的字段路径。" }
+      }
+    }
+  }
+}

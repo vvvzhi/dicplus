@@ -1,0 +1,122 @@
+{
+  "headword": "bargain",
+  "pos_forms": [
+    { "form": "bargained", "tag": "past" },
+    { "form": "bargained", "tag": "pp" },
+    { "form": "bargains", "tag": "3sg" },
+    { "form": "bargaining", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/ˈbɑː.ɡɪn/",
+    "amE": "/ˈbɑːr.ɡɪn/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "something bought for less than its usual price",
+      "definition_zh": "买得比原价便宜的东西；划算的买卖",
+      "register": ["中性"],
+      "grammar": { "countability": "可数" },
+      "examples": [
+        {
+          "en": "At the market she picked up a leather bag for half the price — a real bargain.",
+          "zh": "她在集市上花半价买了个皮包，真是捡了个大便宜。",
+          "context": "集市购物"
+        }
+      ],
+      "chunks": ["a real bargain", "a bargain hunter", "grab a bargain"],
+      "translation_type": "近义词",
+      "note": "指「相对价值划算」，不等于绝对低价；「便宜货」只是部分对应。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "definition_en": "to discuss a price until both sides agree",
+      "definition_zh": "讨价还价；就价格进行商议",
+      "register": ["中性", "口语"],
+      "grammar": { "transitivity": "不及物", "colligation": ["~ with sb", "~ over/about sth", "~ sb down to sth"] },
+      "examples": [
+        {
+          "en": "He bargained with the seller and got the price down to 120 yuan.",
+          "zh": "他跟卖家讨价还价，把价格压到了 120 元。",
+          "context": "集市砍价"
+        }
+      ],
+      "chunks": ["bargain with sb", "bargain over the price", "bargain sb down"],
+      "translation_type": "等义词",
+      "note": "与「砍价」基本对应，但 bargain 强调双方协商，不含强制性。"
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "definition_en": "an agreement in which each side gives up something",
+      "definition_zh": "（双方各自让步达成的）协议、交易",
+      "register": ["正式"],
+      "examples": [
+        {
+          "en": "After weeks of talks, the two sides struck a bargain on working hours.",
+          "zh": "经过数周谈判，双方在工作时长上达成了协议。",
+          "context": "劳资谈判"
+        }
+      ],
+      "chunks": ["strike a bargain", "make a bargain", "a bargain between A and B"],
+      "translation_type": "近义词",
+      "note": "偏「互相让步」义，汉语「交易」更宽，需视语境选择。"
+    }
+  ],
+  "memory": {
+    "core_image": "集市上摊主和顾客拉锯比价，最后各退一步成交。",
+    "mnemonic": {
+      "text": "bar（酒吧）+ gain（获得）：在酒吧跟老板磨半天，用低价换来一杯酒——「磨来的好处」就是 bargain。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["deal", "good buy", "steal"],
+      "antonyms": ["rip-off"],
+      "hyponyms": [],
+      "derivatives": ["bargaining", "bargainer"],
+      "root_affix": "bargain（源自古法语 bargaignier「讨价还价」）[?]"
+    },
+    "contrast": [
+      {
+        "with": "discount",
+        "distinction": "discount 是「折扣比例/减价额」这个数，bargain 是「买到的那件划算的东西」。",
+        "l1_interference": "*I got a 20% bargain.* → I got a 20% discount. / It was a real bargain."
+      },
+      {
+        "with": "cheap",
+        "distinction": "cheap 是形容词，说「价格低」；bargain 是名词/动词，说「划算」或「砍价」。",
+        "l1_interference": "*This bag is very bargain.* → This bag is a real bargain. / This bag is cheap."
+      },
+      {
+        "with": "deal",
+        "distinction": "deal 更泛，可指任何交易；bargain 一定含「占了便宜」的评价色彩。",
+        "l1_interference": "*That's a bargain for you to decide.* → That's a deal for you to decide."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=2.67 → D0=1+0.9×2.67=3.4；S0=2.5×e^(-0.35×(2.67-2))=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": ["memory.network.root_affix"]
+  }
+}
