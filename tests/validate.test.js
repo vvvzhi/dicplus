@@ -98,6 +98,73 @@ test('缺少中文负迁移 → 警告而非阻断', async () => {
   assert.ok(r.warnings.some((w) => /l1_interference/.test(w.msg)));
 });
 
+// ---------------------------------------------------------------- 多义词的易错提示必须分义项
+
+test('多义词的负迁移提示一条都没标 sense_id → 警告', async () => {
+  // bargain 有 3 个义项、5 条 contrast 全都指向某个具体义项时才算合格。
+  // 一条都不标时，答案页会把第一条挂到 s1/s2/s3 三个义项上。
+  const e = await base();
+  for (const c of e.memory.contrast) delete c.sense_id;
+  const r = validateEntry(e);
+  assert.equal(r.ok, true, '不该阻断，只是提示');
+  assert.ok(
+    r.warnings.some((w) => /一条都没标 sense_id/.test(w.msg)),
+    JSON.stringify(r.warnings),
+  );
+});
+
+test('只有形态/拼写类通用条目、义项无专属提示 → 警告', async () => {
+  const e = await base();
+  // 模拟 break 的现状：s1 有专属提示，s2/s3 只剩「broken / broke」这种对全词都成立的通用条目
+  e.memory.contrast = [
+    { with: 'discount', sense_id: 's1', distinction: 'd', l1_interference: '*错* → 对' },
+    { with: 'bargains', distinction: '复数形式', l1_interference: '*two bargain* → two bargains' },
+  ];
+  const r = validateEntry(e);
+  assert.ok(
+    r.warnings.some((w) => /没有专属的负迁移提示/.test(w.msg) && /s2/.test(w.msg)),
+    JSON.stringify(r.warnings),
+  );
+});
+
+test('每个义项都有专属提示 → 不提示', async () => {
+  const e = await base();
+  e.memory.contrast = [
+    { with: 'discount', sense_id: 's1', distinction: 'd', l1_interference: '*错1* → 对1' },
+    { with: 'haggle', sense_id: 's2', distinction: 'd', l1_interference: '*错2* → 对2' },
+    { with: 'deal', sense_id: 's3', distinction: 'd', l1_interference: '*错3* → 对3' },
+  ];
+  const r = validateEntry(e);
+  assert.ok(!r.warnings.some((w) => /sense_id|专属的负迁移/.test(w.msg)), JSON.stringify(r.warnings));
+});
+
+test('单义词不要求标 sense_id', async () => {
+  const e = await base();
+  e.senses = [e.senses[0]];
+  e.memory.contrast = [{ with: 'discount', distinction: 'd', l1_interference: '*错* → 对' }];
+  const r = validateEntry(e);
+  assert.ok(!r.warnings.some((w) => /sense_id/.test(w.msg)), JSON.stringify(r.warnings));
+});
+
+test('真实数据：每个多义词的每个义项都有专属负迁移提示', async () => {
+  // 这条防的是「机制写了但数据没落实」：src/ui.js 的义项过滤早就实现了，
+  // 但 50 词里曾有 19 个多义词一条 sense_id 都没标，63 张 recall 卡显示同一条错误。
+  const fs = await import('node:fs');
+  const dir = new URL('../data/entries/', import.meta.url);
+  const bad = [];
+  for (const f of fs.readdirSync(dir)) {
+    const e = JSON.parse(fs.readFileSync(new URL(f, dir), 'utf8'));
+    if ((e.senses ?? []).length < 2) continue;
+    const tagged = new Set(
+      (e.memory?.contrast ?? []).filter((c) => c.sense_id && c.l1_interference).map((c) => c.sense_id),
+    );
+    for (const s of e.senses) {
+      if (!tagged.has(s.id)) bad.push(`${e.headword}/${s.id}`);
+    }
+  }
+  assert.deepEqual(bad, [], `这些义项在答案页拿不到专属易错提示：${bad.join('、')}`);
+});
+
 test('srs_seed 与 difficulty 严重偏离 → 警告', async () => {
   const e = await base();
   e.memory.srs_seed.initial_stability = 30;

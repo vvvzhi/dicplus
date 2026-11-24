@@ -154,23 +154,33 @@
     "contrast": [
       {
         "with": "sell",
+        "sense_id": "s2",
         "distinction": "sell 是动词，sale 是名词。中文「这家店卖衣服」是动词句，英文不能拿名词顶上。",
         "l1_interference": "*This shop sales cheap clothes.* → This shop sells cheap clothes. / This shop has a sale on clothes."
       },
       {
         "with": "discount",
+        "sense_id": "s1",
         "distinction": "discount 是「减掉的那个数」，可量化；sale 是「降价这件事/这段时间」，是个活动。",
         "l1_interference": "*The shop is at a discount this week.* → The shop is having a sale this week. / Everything is at a discount."
       },
       {
         "with": "bargain",
+        "sense_id": "s1",
         "distinction": "sale 只是活动本身，参加了也不一定划算；bargain 是「买到的那件划算东西」，是评价。",
         "l1_interference": "*I bought a sale yesterday.* → I bought it in a sale. / I got a bargain yesterday."
       },
       {
         "with": "deal",
+        "sense_id": "s2",
         "distinction": "sale 是商家单方面降价甩货；deal 是双方谈成的约定，可以是并购、长约，跟降不降价无关。",
         "l1_interference": "*They signed a sale to merge.* → They signed a deal to merge."
+      },
+      {
+        "with": "revenue",
+        "sense_id": "s3",
+        "distinction": "sales 是「卖出去的金额」（销售额，财报里恒用复数），revenue 是「营业收入」（会计口径，含其他来源）。中文「营收」「销售」常混，但说「本季度销售增长 12%」是 sales，单数 sale 只指一笔交易。",
+        "l1_interference": "*Our sale rose 12% last quarter.* → Our sales rose 12% last quarter."
       }
     ],
     "difficulty": {

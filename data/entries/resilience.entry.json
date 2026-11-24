@@ -100,16 +100,19 @@
     "contrast": [
       {
         "with": "toughness",
+        "sense_id": "s1",
         "distinction": "toughness 是「扛得住、不垮」，习惯把痛苦忍下去；resilience 是「垮了之后能弹回来」。两者可以分离：有人极能忍却始终走不出来，有人当场崩溃但恢复得很快。",
         "l1_interference": "*She is very resilient—she never shows any pain.* （强调不表露）→ She is very tough—she never shows any pain."
       },
       {
         "with": "robustness",
+        "sense_id": "s3",
         "distinction": "robustness 是「不容易被击坏」（防住冲击），resilience 是「被击坏之后能恢复」。系统设计里前者防故障发生，后者是故障发生后还能跑。",
         "l1_interference": "*We need more resilience so that the attack never succeeds.* （想防住攻击）→ We need more robustness so that the attack never succeeds."
       },
       {
         "with": "endurance",
+        "sense_id": "s1",
         "distinction": "endurance 是「长时间坚持的能力」（耐力），时间跨度是重点；resilience 是「受创后的恢复速度」。跑马拉松靠 endurance，灾后重建靠 resilience。",
         "l1_interference": "*His resilience in the marathon was impressive.* → His endurance in the marathon was impressive."
       },
@@ -117,6 +120,12 @@
         "with": "resiliency",
         "distinction": "resiliency 是美式的变体，意思相同但少见，正式文本统一用 resilience；同一篇里混用两种拼法会被视为不严谨。",
         "l1_interference": "*The resiliency of the community* → The resilience of the community"
+      },
+      {
+        "with": "strength",
+        "sense_id": "s2",
+        "distinction": "strength 是「强度」——扛得住多大的力而不断；resilience 是「受压变形之后能不能弹回原状」。测试方法也不同：压到裂是测 strength，压完看回弹是测 resilience。中文「结实」「有弹性」常混成一句。",
+        "l1_interference": "*The bridge's resilience was tested by loading it until it cracked.* → The bridge's strength was tested by loading it until it cracked."
       }
     ],
     "difficulty": {

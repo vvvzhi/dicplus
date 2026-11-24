@@ -383,6 +383,36 @@ export function validateEntry(entry) {
       }
     });
 
+    // 多义词的易错提示必须按义项分开。
+    //
+    // 答案页只展示「当前训练义项」的那条 l1_interference（src/ui.js 的 renderAnswer）。
+    // 若一条都没标 sense_id，所有义项就只能共用第一条——学「（活动）暂停」时
+    // 屏幕上挂着「车抛锚」的错误，学生记下的是别人的错。数据上不报错，
+    // 但这是静默失效，所以在这里拦一道。
+    const withL1 = contrast.filter((c) => isNonEmptyStr(c?.l1_interference));
+    const ids = senses.map((s) => s?.id).filter(isNonEmptyStr);
+    if (senses.length > 1 && withL1.length > 0 && ids.length > 0) {
+      if (!withL1.some((c) => isNonEmptyStr(c.sense_id))) {
+        warn(
+          'memory.contrast',
+          `多义词（${senses.length} 个义项）的负迁移提示一条都没标 sense_id，答案页会把同一条提示挂到每个义项上`,
+        );
+      } else {
+        const tagged = new Set(withL1.map((c) => c.sense_id).filter(isNonEmptyStr));
+        const bare = withL1.filter((c) => !isNonEmptyStr(c.sense_id));
+        const lonely = ids.filter((id) => !tagged.has(id));
+        if (lonely.length > 0) {
+          // 不标 sense_id 的条目只当兜底（多为拼写、屈折这类对全词都成立的提示），
+          // 顶不上「这个义项自己的中文负迁移」。缺了就提示，让作者补一条专属的。
+          const fallback = bare.length > 0 ? `，目前只能退回通用条目（${bare.map((c) => c.with).join('/')}）` : '';
+          warn(
+            'memory.contrast',
+            `义项 ${lonely.join('、')} 没有专属的负迁移提示${fallback}`,
+          );
+        }
+      }
+    }
+
     // 难度与播种：两值的自洽关系 schema 表达不了
     const difficulty = isObj(memory.difficulty) ? memory.difficulty : null;
     if (difficulty && isObj(memory.srs_seed)) {

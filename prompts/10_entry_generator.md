@@ -37,6 +37,12 @@
    - 若想不出真正省力的锚点 → 输出 `text: "无可靠锚点"`，`strategy: "语义联想"`，`reliability: "低"`。
 3. `network`：synonyms / antonyms / hyponyms / derivatives / root_affix，只填确定的。
 4. `contrast`：≥1 组，**优先写中国学习者的典型误用**（`l1_interference`），用 `*错误*` 标注。
+   - **多义词必须逐义项打 `sense_id`**：答案页只显示「当前训练义项」的那条 `l1_interference`。
+     一条都不标，所有义项就只能共用第一条——学「（活动）暂停」时屏幕上挂着「车抛锚」的错误。
+     所以每个义项都要有一条自己的负迁移条目。
+   - 拼写、屈折这类对**整个词**都成立的提示（`broke`/`broken`、`shelves`）不标 `sense_id`，
+     它们只作兜底；不能拿它们顶替某个义项的专属提示。
+   - 辨析对方若是本库词条，必须双向互指（`docs/acceptance.md` 第五节）。
 5. `difficulty`：6 维 0–5，逐维给一句理由（写进 `derivation` 之外的字段不行，就压缩进 derivation）。
 6. `srs_seed`：
    - `d = 1 + 0.9 × mean(difficulty)`（范围 1–10）
@@ -56,6 +62,7 @@
 - [ ] 无循环释义；例句不空泛
 - [ ] `chunks` 每义项 ≥2
 - [ ] `contrast` 含至少 1 条中文负迁移
+- [ ] 多义词的**每个义项**都有一条带 `sense_id` 的负迁移提示
 - [ ] `mnemonic.strategy` 与 `reliability` 匹配规则
 - [ ] `srs_seed` 与 `difficulty` 数值自洽
 - [ ] JSON 可被 schema 校验通过

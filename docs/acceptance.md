@@ -100,6 +100,29 @@ node tools/sample.js --entries data/entries --min-coverage 100
 - [ ] L1 信息块超标词条 = 0
 - [ ] `srs_seed` 与 `difficulty` 推导偏离 warning = 0
 - [ ] 近义组辨析双向对称：`validate` 无「辨析不对称」告警
+- [ ] 多义词每个义项都有专属负迁移提示：无「没有专属的负迁移提示」告警
+
+### 多义词的易错提示必须按义项分开
+
+答案页只显示「当前训练义项」的那条 `l1_interference`（`src/ui.js: renderAnswer`）。
+`contrast` 条目不标 `sense_id` 时只当兜底，会被该词所有义项共用。
+
+这条规则一度只在代码里成立、数据上没落实：50 个词里有 19 个多义词的辨析
+**一条 `sense_id` 都没标**，于是 63 张 recall 卡的答案页显示同一条不属于该义项的错误
+——`break` 的 5 个义项（弄碎 / 抛锚 / 暂停 / 违反 / 休息）统一显示
+「*My car broke on the motorway.*」。学生记下的是别人的错，提示从「有帮助」变成「误导」。
+
+现在的判定（`validateEntry`）：
+
+| 情形 | 处置 |
+|---|---|
+| 多义词、有负迁移条目、但一条都没标 `sense_id` | warning |
+| 某义项没有专属条目，只能退回通用条目 | warning（并列出兜底用的是哪几条） |
+| 单义词不标 | 不提示，没必要 |
+
+拼写、屈折这类对**整个词**都成立的条目（`broke`/`broken`、`shelves`、`receipt` 拼写）
+保持不标，它们做兜底是合理的——但顶不上某个义项自己的中文负迁移。
+`tests/validate.test.js` 里有一条直接跑全库的测试，防止机制再次「写了但没数据」。
 
 ### 辨析矩阵必须成对完备
 
