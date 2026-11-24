@@ -1,0 +1,162 @@
+{
+  "headword": "deal",
+  "pos_forms": [
+    { "form": "dealt", "tag": "past" },
+    { "form": "dealt", "tag": "pp" },
+    { "form": "deals", "tag": "3sg" },
+    { "form": "dealing", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/diːl/",
+    "amE": "/diːl/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "money and trade",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "an agreement, especially one about money or business",
+      "definition_zh": "协议；（尤指生意上的）交易、买卖",
+      "register": ["中性"],
+      "grammar": { "countability": "可数" },
+      "examples": [
+        {
+          "en": "The two companies signed a deal to share the research costs.",
+          "zh": "两家公司签了协议，共同分担研究费用。",
+          "context": "商业谈判"
+        },
+        {
+          "en": "We shook hands and the deal was done.",
+          "zh": "我们握了握手，这笔交易就算成交了。",
+          "context": "当面成交"
+        }
+      ],
+      "chunks": ["make a deal", "sign a deal", "close a deal", "a done deal"],
+      "translation_type": "近义词",
+      "note": "deal 本身中性，只说明「谈成了」，不评价划不划算；要表达「划算」得说 a good deal 或直接用 bargain。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "a large amount of something, used with uncountable nouns",
+      "definition_zh": "大量；许多（a great deal of + 不可数名词）",
+      "register": ["中性"],
+      "grammar": { "countability": "不可数", "colligation": ["a great deal of + 不可数名词", "a great deal + 比较级"] },
+      "examples": [
+        {
+          "en": "She spent a great deal of time on the report.",
+          "zh": "她在那份报告上花了大量时间。",
+          "context": "工作汇报"
+        },
+        {
+          "en": "This car is a great deal cheaper than the old one.",
+          "zh": "这辆车比原来那辆便宜得多。",
+          "context": "比较价格"
+        }
+      ],
+      "chunks": ["a great deal of", "a good deal of", "a great deal better"],
+      "translation_type": "近义词",
+      "note": "只接不可数名词；可数名词要用 a great many 或 a lot of，这是中国学习者最常见的错点之一。"
+    },
+    {
+      "id": "s3",
+      "pos": "phrase",
+      "definition_en": "to take action to solve a problem or handle a situation",
+      "definition_zh": "处理、应对（问题、投诉或难缠的人）",
+      "register": ["中性"],
+      "grammar": { "transitivity": "及物", "colligation": ["~ with sth", "~ with sb"] },
+      "examples": [
+        {
+          "en": "The manager dealt with the complaint before lunch.",
+          "zh": "经理在午饭前把那起投诉处理完了。",
+          "context": "客户投诉"
+        }
+      ],
+      "chunks": ["deal with a problem", "deal with complaints", "deal with the situation"],
+      "translation_type": "近义词",
+      "note": "强调「着手去处理」，不保证已解决；要强调结果用 solve。注意 deal in 是「经营某类商品」，别再接 with。"
+    },
+    {
+      "id": "s4",
+      "pos": "v.",
+      "definition_en": "to give out cards to each player in a game",
+      "definition_zh": "发（牌）；分发",
+      "register": ["中性"],
+      "grammar": { "transitivity": "及物/不及物" },
+      "examples": [
+        {
+          "en": "He dealt each player five cards and put the rest on the table.",
+          "zh": "他给每位玩家发了五张牌，剩下的放在桌上。",
+          "context": "打牌"
+        }
+      ],
+      "chunks": ["deal the cards", "deal out", "whose deal is it"],
+      "translation_type": "等义词",
+      "note": "只有「发牌/分发」这一义与中文「发」等义，其余义项不可按字面直译。"
+    }
+  ],
+  "memory": {
+    "core_image": "两个人隔着桌子握手，桌上摊着一份刚签好的合同。",
+    "mnemonic": {
+      "text": "源自古英语 dǣlan「分开、分配」：把东西一份份分出去——发牌是分，交易是各得一份，a great deal 是分出来的一大份，deal with 是把它拆开处理。一个「分」字串起四个义项。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["agreement", "arrangement", "transaction"],
+      "antonyms": [],
+      "hyponyms": ["contract", "pact"],
+      "derivatives": ["dealer", "dealing", "dealings"],
+      "root_affix": "deal（古英语 dǣlan「分开、分配」）"
+    },
+    "contrast": [
+      {
+        "with": "bargain",
+        "distinction": "deal 中性，指任何谈成的交易或协议；bargain 一定含「占了便宜」的评价。只有 a good deal 才接近 bargain。",
+        "l1_interference": "*This coat is a deal.* → This coat is a bargain. / I got a good deal on this coat."
+      },
+      {
+        "with": "a lot of",
+        "distinction": "a great deal of 只接不可数名词；可数复数要 a great many 或 a lot of。",
+        "l1_interference": "*a great deal of books* → a great many books / a lot of books"
+      },
+      {
+        "with": "solve",
+        "distinction": "deal with 是「着手处理」，问题未必消失；solve 是「已解决」，问题没了。",
+        "l1_interference": "*I dealt with the problem, so it's gone.* → I solved the problem. / I dealt with it, but it may come back."
+      },
+      {
+        "with": "discount",
+        "distinction": "deal 是整个交易；discount 只是这交易里的价格减让。谈成了 deal 也可能一分钱没减。",
+        "l1_interference": "*We got a 10% deal.* → We got a 10% discount. / We closed the deal."
+      },
+      {
+        "with": "sale",
+        "distinction": "deal 是双方谈成的约定（含并购、合同）；sale 是单方面的售出或商家的降价活动。",
+        "l1_interference": "*The company announced a sale with its rival.* → The company announced a deal with its rival."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 0,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 5
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+3+0+4+5+5)/6=3.0 → D0=1+0.9×3.0=3.7；S0=2.5×e^(-0.35×(3.0-2))=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": ["Online Etymology Dictionary, s.v. \"deal\" — https://www.etymonline.com/word/deal"],
+    "uncertain_fields": []
+  }
+}

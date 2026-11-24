@@ -1,0 +1,68 @@
+{
+  "headword": "look into",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "顾客投诉送餐太慢，客服回信说公司会查清这件事。这里「调查」用哪个短语？",
+      "answer": "look into",
+      "distractors": [
+        { "word": "look at", "why_wrong": "look at 只是「看一下」，不带查清真相的意思；对投诉太轻" },
+        { "word": "look for", "why_wrong": "look for 是找东西；这里是查原因，不是找丢失物" },
+        { "word": "look up", "why_wrong": "look up 是查资料（查单词、查电话），对象有现成记录" }
+      ],
+      "grading": ["是否给出 look into", "是否与 look at（看一下）/ look for（找东西）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The police are ____ how the files went missing.",
+      "answer": "looking into",
+      "distractors": [
+        { "word": "looking for", "why_wrong": "look for 是找东西；文件已经丢了，这里查的是「怎么丢的」" },
+        { "word": "looking after", "why_wrong": "look after 是照顾（人、宠物），与调查无关" },
+        { "word": "looking through", "why_wrong": "look through 是翻看一遍，不表示查清真相" }
+      ],
+      "grading": ["进行时 looking into", "look into + how 从句 这一结构"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：同事反映系统里少了三条记录，你要回复说这件事会尽快查清楚。用 look into 写一句英文。",
+      "answer": "Thanks for flagging this—we'll look into it and get back to you by Friday.",
+      "distractors": [],
+      "grading": [
+        "look into it（代词夹在中间，不是 *look it into*）",
+        "宾语是待查的问题（this / it / the matter）",
+        "不是 look at（看一下）或 look for（找东西）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她往箱子里看，除了几封旧信什么也没找到。She ____ the box and found nothing but old letters.",
+      "answer": "looked into",
+      "distractors": [
+        { "word": "looked through", "why_wrong": "look through 是翻看一遍；这里是往里瞧一眼" },
+        { "word": "looked after", "why_wrong": "look after 是照顾，与视线方向无关" },
+        { "word": "looked up", "why_wrong": "look up 是抬头看或查资料，不是往容器里看" }
+      ],
+      "grading": ["looked into（过去式）", "是否认出这是「往里看」的字面义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：你听到门外有声音，走过去往房间里看了一眼确认有没有人。用 look into 写一句英文。",
+      "answer": "He looked into the room to check if anyone was there.",
+      "distractors": [],
+      "grading": [
+        "look into + 具体的空间（the room）",
+        "宾语是能看进去的实体，不是抽象问题",
+        "与「调查」义区分开"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "headword": "deal",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "两家公司谈了几轮，最后签了字，各自分担一半费用。这个「谈成的交易/协议」用哪个词？",
+      "answer": "deal",
+      "distractors": [
+        { "word": "bargain", "why_wrong": "bargain 一定带「占了便宜」的评价；这里只说谈成了，双方未必谁赚" },
+        { "word": "discount", "why_wrong": "discount 是价格的减让额，是一个数字，不是协议本身" },
+        { "word": "sale", "why_wrong": "sale 指促销活动或一次售出行为，不含「双方达成约定」这层" }
+      ],
+      "grading": ["是否给出名词 deal", "是否误选带评价色彩的 bargain"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "We shook hands and the ____ was done.",
+      "answer": "deal",
+      "distractors": [
+        { "word": "bargain", "why_wrong": "the bargain was done 不是固定说法；a done deal 才是「木已成舟」的固定搭配" },
+        { "word": "sale", "why_wrong": "the sale was done 语法可通但指「促销结束了」，与握手的成交场景不符" },
+        { "word": "contract", "why_wrong": "the contract was done 语义是「合同做完了」，而 a done deal 是「已成定局」" }
+      ],
+      "grading": ["是否为固定搭配 a done deal"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你和供应商谈了三个月，终于签了合同。用 deal 写一句英文说明这件事。",
+      "answer": "After three months of talks, we finally signed the deal.",
+      "distractors": [],
+      "grading": ["deal 作可数名词并搭配 sign / make / close", "未把它写成形容词或「划算」义", "时态与语域自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She spent a great ____ of time on the report.",
+      "answer": "deal",
+      "distractors": [
+        { "word": "number", "why_wrong": "a great number of 只接可数复数（a great number of books），time 不可数" },
+        { "word": "many", "why_wrong": "a great many 后直接跟可数复数，不加 of + 不可数名词" }
+      ],
+      "grading": ["是否为固定搭配 a great deal of", "是否注意到 time 不可数"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "客户投诉一件接一件，经理得一件件去应对。这个「着手处理」用哪个动词短语？",
+      "answer": "deal with",
+      "distractors": [
+        { "word": "deal in", "why_wrong": "deal in 是「经营某类商品」，宾语是货品不是问题" },
+        { "word": "deal out", "why_wrong": "deal out 是「分发」，对象是牌或份额，不接 problem / complaint" }
+      ],
+      "grading": ["是否给出 deal with", "是否混淆 deal in 的经营义"],
+      "conceal_until_answer": true
+    }
+  ]
+}

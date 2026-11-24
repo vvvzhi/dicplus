@@ -1,0 +1,68 @@
+{
+  "headword": "come up with",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "产品会开了两小时，谁也没能想到一个更好的名字。这里「想出、提出」用哪个三词短语？",
+      "answer": "come up with",
+      "distractors": [
+        { "word": "come up", "why_wrong": "come up 是不及物，指话题或问题自己冒出来；要说出「谁想出的」必须再接 with 和内容" },
+        { "word": "put up with", "why_wrong": "put up with 是「忍受」（put up with the noise），与想点子无关，只是词形相近" },
+        { "word": "come up to", "why_wrong": "come up to 是「走近」或「达到（标准）」，介词是 to 不是 with" }
+      ],
+      "grading": ["是否给出 come up with（三词齐全）", "是否与 put up with（忍受）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Nobody could ____ a better name for the product.",
+      "answer": "come up with",
+      "distractors": [
+        { "word": "come up", "why_wrong": "少了 with：*come up a name* 不成立，come up 不及物" },
+        { "word": "think up with", "why_wrong": "think up 直接接宾语（think up a name），不加 with；混搭是两个短语各取一半" },
+        { "word": "come out with", "why_wrong": "come out with 是「突然说出、出版」，偏脱口而出，不含反复琢磨的意思" }
+      ],
+      "grading": ["come up with + 宾语 这一结构", "情态动词 could 后用原形"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：团队想不出办法把成本降下来，你提出了一个可行方案。用这个短语写一句英文，说明是你提出的。",
+      "answer": "We couldn't agree on a fix, so I came up with a way to cut the cost in half.",
+      "distractors": [],
+      "grading": [
+        "come up with 的过去式 came up with（不是 *comed*）",
+        "宾语是想出来的东西（a way / a plan / an idea）",
+        "三词完整，不写成 come up a way"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "周五前还差两千美元，他们必须把这笔钱凑出来。这里「凑出、拿出」用哪个短语？",
+      "answer": "come up with",
+      "distractors": [
+        { "word": "come across", "why_wrong": "come across 是偶然碰到、偶然发现；凑钱是主动去找，不是碰运气" },
+        { "word": "come by", "why_wrong": "come by 是「得到、弄到」，可以，但强调获得的结果；come up with 强调在期限前把它拿出来" },
+        { "word": "come into", "why_wrong": "come into 是继承（come into money），指被动得到一笔遗产，不是主动凑" }
+      ],
+      "grading": ["是否给出 come up with", "是否认出这是「凑出钱」义，而不是「想出点子」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：球队上半场踢得很差，教练赛后说下半场必须拿出真本事。用这个短语写一句英文。",
+      "answer": "The team simply failed to come up with the goods in the second half.",
+      "distractors": [],
+      "grading": [
+        "come up with the goods 这一固定说法",
+        "宾语是钱、货或表现，不是抽象点子",
+        "三词完整"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

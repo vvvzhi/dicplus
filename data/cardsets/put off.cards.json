@@ -1,0 +1,68 @@
+{
+  "headword": "put off",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "两个人不在，原定周三的会改到了周四——时间往后挪。这个短语是？",
+      "answer": "put off",
+      "distractors": [
+        { "word": "give up", "why_wrong": "give up 是彻底放弃，会不开了；这里是改期，会仍然要开" },
+        { "word": "put out", "why_wrong": "put out 是熄灭、扑灭，与改期无关" },
+        { "word": "put up", "why_wrong": "put up 是搭建、张贴，也可能是「提高价格」，不改期" }
+      ],
+      "grading": ["是否给出 put off", "是否与 give up（放弃）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The meeting was ____ until Thursday because two people were away.",
+      "answer": "put off",
+      "distractors": [
+        { "word": "put out", "why_wrong": "put out 是熄灭；会议改期是 put off" },
+        { "word": "given up", "why_wrong": "give up 是放弃，会就不开了" },
+        { "word": "taken off", "why_wrong": "take off 是起飞或脱下，与改期无关" }
+      ],
+      "grading": ["put off 的被动形式", "是否与 put out / take off 等形近短语区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：朋友问你怎么还没订机票。你要说「我一直拖着没订」，注意别写成 to book。用 put off 写一句英文。",
+      "answer": "I've been putting off booking the tickets—they keep getting more expensive.",
+      "distractors": [],
+      "grading": [
+        "put off + 动名词（booking，不是 *to book*）",
+        "短语本身完整出现在句中",
+        "时态与「一直拖着」相符（完成进行）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "厨房里那股味让你一点胃口都没有了。用 The smell quite ____ me ____ my lunch，填这个短语。",
+      "answer": "put off",
+      "distractors": [
+        { "word": "put down", "why_wrong": "put down 是放下、记下，没有「倒了胃口」这层" },
+        { "word": "put out", "why_wrong": "put out 是熄灭；胃口没了不是「熄灭」，固定说法是 put sb off their food" },
+        { "word": "turned off", "why_wrong": "turn off 也有「使失去兴趣」的意思，但固定说法是 put sb off their food" }
+      ],
+      "grading": ["put sb off sth 这一结构（此处倒胃口）", "是否与 put down / put out 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：你想劝朋友别因为一条差评就不去试那家店。用 put off 写一句英文。",
+      "answer": "Don't let one bad review put you off trying the place.",
+      "distractors": [],
+      "grading": [
+        "put sb off doing sth 这一结构",
+        "用 put you off（代词夹在中间）",
+        "语义是「使不想做」，不是「推迟」"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

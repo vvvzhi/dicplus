@@ -1,0 +1,94 @@
+{
+  "headword": "set",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "她把托盘小心摆到台面上，四角对齐，让它稳稳待在该在的位置。这个动词是？",
+      "answer": "set",
+      "distractors": [
+        { "word": "put", "why_wrong": "put 是随手一放、不带「摆妥当」的意味；题干强调小心摆好" },
+        { "word": "place", "why_wrong": "place 意思接近但更书面，日常口语描述这个动作最常用 set" },
+        { "word": "lay", "why_wrong": "lay 强调「平放、横着放」（lay the book on the table），托盘是立着摆稳的" }
+      ],
+      "grading": ["是否给出 set", "是否与 put（随手放）/ place（书面）/ lay（平放）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Could you ____ the table while I finish cooking?",
+      "answer": "set",
+      "distractors": [
+        { "word": "put", "why_wrong": "*put the table* 不成立：把整套餐具摆好是 set the table" },
+        { "word": "make", "why_wrong": "*make the table* 是中式英语，没有这个搭配" },
+        { "word": "lay", "why_wrong": "lay the table 在英式里也成立，但最通用的说法是 set the table" }
+      ],
+      "grading": ["set the table 这一固定搭配", "是否避免 *put / make the table*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：说清昨晚你把闹钟定在六点，为的是能早点出门。用 set 写一句英文。",
+      "answer": "I set my alarm for six so I could leave early.",
+      "distractors": [],
+      "grading": [
+        "set the alarm for + 时间（介词用 for）",
+        "过去式仍是 set，不加 -ed",
+        "句子确实用到 set"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "食谱上说：开始前把烤箱调到 180 度。这个「调好、设定」的动词是？",
+      "answer": "set",
+      "distractors": [
+        { "word": "adjust", "why_wrong": "adjust 是「微调」，不表示把档位设定到某个值" },
+        { "word": "turn", "why_wrong": "turn 只说「转动旋钮」这个动作，不管调到了几度" },
+        { "word": "fix", "why_wrong": "fix 是「修理、固定住」，不是设定数值" }
+      ],
+      "grading": ["是否给出 set", "是否注意 set sth to + 数值 这一介词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "入职时他给你「一套钥匙」和一张楼里的地图。这个量词名词是？",
+      "answer": "set",
+      "distractors": [
+        { "word": "pair", "why_wrong": "pair 用于成对的（a pair of shoes），一串钥匙不是两个" },
+        { "word": "bunch", "why_wrong": "bunch 用于成串的花或香蕉；钥匙最常说 a set of keys" },
+        { "word": "series", "why_wrong": "series 是一系列（有先后顺序），不是配套的一组" }
+      ],
+      "grading": ["a set of keys 这一搭配", "是否与 pair（成对）/ bunch（成串）/ series（系列）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "山区生活：一入冬这条路就走不通了。用 Once winter ____ in 填空，填这个动词。",
+      "answer": "sets",
+      "distractors": [
+        { "word": "comes", "why_wrong": "comes in 语法可通但意思偏「进来」；「开始并持续下去」这一层固定用 set in" },
+        { "word": "falls", "why_wrong": "falls 用于 night falls，不与 winter 搭配" },
+        { "word": "gets", "why_wrong": "gets in 是「进入」，不含「季节性开始并持续」这层" }
+      ],
+      "grading": ["set in 这一短语（三单 sets）", "是否知道不能单用 *winter sets*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s5",
+      "prompt": "餐厅说午餐是「固定套餐、固定价格」，没有可选。修饰 menu 和 price 的这个形容词是？",
+      "answer": "set",
+      "distractors": [
+        { "word": "fixed", "why_wrong": "fixed 强调物理上锁死；餐饮的「固定套餐价」固定用 set menu / set price" },
+        { "word": "regular", "why_wrong": "regular 是「常规的」，仍可能有多种选择，不表示不可变" },
+        { "word": "standard", "why_wrong": "standard 是「标准的」，与「不可选」无关" }
+      ],
+      "grading": ["set menu / set price 这一搭配", "是否与 fixed（物理锁死）区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

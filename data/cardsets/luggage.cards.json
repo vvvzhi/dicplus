@@ -1,0 +1,42 @@
+{
+  "headword": "luggage",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "在机场，你把箱子、背包、手提袋全交给柜台托运。这些合在一起，用哪个不可数名词？",
+      "answer": "luggage",
+      "distractors": [
+        { "word": "luggages", "why_wrong": "不存在这个形式：luggage 不可数，不能加 -s；要多件用 pieces of luggage" },
+        { "word": "suitcase", "why_wrong": "suitcase 是可数的单个硬箱，只指其中一件，不能统称全部行李" },
+        { "word": "bag", "why_wrong": "bag 是可数的单个包；把箱子和背包合起来说，用集合名词 luggage" }
+      ],
+      "grading": ["是否给出不可数的集合名词 luggage", "是否误用可数形式 luggages 或单件名词 suitcase / bag"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "You can take one ____ of hand luggage on board.",
+      "answer": "piece",
+      "distractors": [
+        { "word": "item", "why_wrong": "an item of hand luggage 也成立，但更正式；最常用的量词是 piece" },
+        { "word": "pair", "why_wrong": "pair 用于成对的东西（a pair of shoes），行李不是成对的" }
+      ],
+      "grading": ["不可数名词能否用量词 piece 计量", "是否误用 pair 这类不合语义的量词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：到了酒店，你想问前台能不能先寄存行李几小时。另请注意你带了两个箱子和一个背包。用 luggage 写一句英文。",
+      "answer": "Could I leave my luggage here for a couple of hours? I have two suitcases and a backpack.",
+      "distractors": [],
+      "grading": [
+        "luggage 保持不可数：不加 -s，也不加 a",
+        "多件行李用 two suitcases / a backpack 具体说，或用 pieces of luggage 计量",
+        "不得出现 *two luggages* 这类复数形式",
+        "语域礼貌"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

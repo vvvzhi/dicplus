@@ -1,0 +1,67 @@
+{
+  "headword": "furniture",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "搬进新公寓后，你要买桌子、椅子、床和柜子。这些可移动的陈设合起来，用哪个不可数名词？",
+      "answer": "furniture",
+      "distractors": [
+        { "word": "furnitures", "why_wrong": "不存在这个形式：furniture 不可数，不能加 -s；数件数用 pieces of furniture" },
+        { "word": "equipment", "why_wrong": "equipment 是为某项活动配备的用具（电脑、工具），桌子椅子属于陈设，不是 equipment" },
+        { "word": "fixture", "why_wrong": "fixture 是钉死在房子上搬不走的（吊灯、嵌入式衣柜），桌椅床柜都能移动" }
+      ],
+      "grading": ["是否给出不可数的 furniture", "是否与 equipment（活动用具）/ fixture（固定件）区分", "是否误用复数 furnitures"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "We need to buy a few ____ of furniture for the living room.",
+      "answer": "pieces",
+      "distractors": [
+        { "word": "items", "why_wrong": "a few items of furniture 也成立，但更正式；日常最常用 pieces" },
+        { "word": "sets", "why_wrong": "a set of furniture 指一整套（同款同系列），买「几件」不是几套" }
+      ],
+      "grading": ["不可数名词用量词 pieces 计量", "是否把「件」误做成 sets（整套）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你在描述刚租到的房子，说屋里家具不多，只有一张床、一张桌子和两把椅子。注意 furniture 作主语时谓语要单数。用 furniture 写一句英文。",
+      "answer": "The flat does not have much furniture—just a bed, a desk, and two chairs. The furniture in the bedroom is all old.",
+      "distractors": [],
+      "grading": [
+        "furniture 保持不可数：不加 -s，不用 a furniture，用 much / a little 而非 many",
+        "furniture 作主语时谓语用单数（is / was，而不是 are / were）",
+        "具体件数用可数名词 a bed / a desk / two chairs 表达"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "市政规划文件里，说广场上的长椅、路灯、路牌和垃圾桶这一类设施，用 street + 哪个不可数名词？",
+      "answer": "furniture",
+      "distractors": [
+        { "word": "equipment", "why_wrong": "street equipment 不是固定说法；这一类公共陈设的术语是 street furniture" },
+        { "word": "facilities", "why_wrong": "facilities 指可供使用的场所与设备（洗手间、停车场），长椅路灯属于陈设而不是 facilities" },
+        { "word": "infrastructure", "why_wrong": "infrastructure 指道路、管网这类基础结构，长椅路灯在它上面，不在其中" }
+      ],
+      "grading": ["是否给出 street furniture 这一固定搭配", "是否与 facilities / infrastructure 的层级混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "同事在同一家报社干了二十年，大家都习惯了他在那儿，谁也不觉得稀奇。英文用 part of the ____ 这个说法。填哪个名词？",
+      "answer": "furniture",
+      "distractors": [
+        { "word": "fixtures", "why_wrong": "part of the fixtures 偶见，但固定说法是 part of the furniture" },
+        { "word": "equipment", "why_wrong": "part of the equipment 是字面意思（设备的一部分），没有「被视作理所当然」这层调侃" },
+        { "word": "background", "why_wrong": "part of the background 意思接近但语域中性，没有 furniture 那种「老陈设」的调侃味" }
+      ],
+      "grading": ["是否给出 part of the furniture", "是否注意只用于人且带调侃色彩"],
+      "conceal_until_answer": true
+    }
+  ]
+}

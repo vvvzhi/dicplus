@@ -1,0 +1,67 @@
+{
+  "headword": "sale",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "商场把冬装集中降价两周，门口挂牌，清完为止。这个「为期一段的降价活动」用哪个名词？",
+      "answer": "sale",
+      "distractors": [
+        { "word": "discount", "why_wrong": "discount 是「减掉多少钱」这个数，说的是幅度，不是一段时间内的活动" },
+        { "word": "bargain", "why_wrong": "bargain 是买到手的划算东西，是评价；活动本身不叫 bargain" },
+        { "word": "deal", "why_wrong": "deal 是谈成的交易或协议，一般指单笔，不指全店范围的促销期" }
+      ],
+      "grading": ["是否给出名词 sale", "是否误用 discount 表达「促销活动」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The store is having a ____ on winter coats this week.",
+      "answer": "sale",
+      "distractors": [
+        { "word": "discount", "why_wrong": "have a discount on sth 不是惯用搭配；discount 常搭配 give / offer / get" },
+        { "word": "bargain", "why_wrong": "have a bargain on sth 不成立，bargain 不与 have a ~ on 连用" }
+      ],
+      "grading": ["是否为固定搭配 have a sale on sth"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "牌子上写着这架钢琴不出售、给多少钱都不卖。用 for 加哪个名词构成「待售」这个短语？请给出完整短语。",
+      "answer": "for sale",
+      "distractors": [
+        { "word": "for sell", "why_wrong": "for sell 不成立，介词 for 后面要名词；sell 是动词" },
+        { "word": "on sale", "why_wrong": "on sale 是「打折」，不是「待售」；介词错意思就反了" },
+        { "word": "at sale", "why_wrong": "at sale 不是英语中的固定说法" }
+      ],
+      "grading": ["是否给出完整短语 for sale", "是否把 sale 写成动词 sell", "是否与 on sale 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The piano is not ____ sale — it's been in the family for years.",
+      "answer": "for",
+      "distractors": [
+        { "word": "on", "why_wrong": "not on sale 意思是「不在打折」，这里要表达的是「不出售」，介词错" },
+        { "word": "at", "why_wrong": "at sale 不是英语中的固定说法" }
+      ],
+      "grading": ["是否区分 for sale（待售）与 on sale（打折）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "财报里说第三季度「卖出去的总额」涨了 12%，这个表业绩的名词（通常用复数）是？",
+      "answer": "sales",
+      "distractors": [
+        { "word": "sale", "why_wrong": "单数 sale 指一次售出行为，不表示总额；业绩语境固定用复数 sales" },
+        { "word": "selling", "why_wrong": "selling 是动名词，指售卖行为，不是财报里的销售额指标" },
+        { "word": "revenue", "why_wrong": "revenue 是「营收」，含其它来源；这里说的是商品销售额" }
+      ],
+      "grading": ["是否给出复数 sales", "是否误用 revenue 顶替"],
+      "conceal_until_answer": true
+    }
+  ]
+}

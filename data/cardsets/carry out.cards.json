@@ -1,0 +1,68 @@
+{
+  "headword": "carry out",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "董事会已经批准了方案，接下来要按它一件件做完。会上说「我们会把它落实到位」，用哪个短语？",
+      "answer": "carry out",
+      "distractors": [
+        { "word": "carry on", "why_wrong": "carry on 是「继续做下去」，中途不停即可，不保证做完；这里强调的是按批准的内容做完" },
+        { "word": "carry off", "why_wrong": "carry off 是「出人意料地成功应付」，带侥幸色彩；按计划执行没有这层意思" },
+        { "word": "carry through", "why_wrong": "carry through 是「帮某人撑过难关」，宾语多是人；这里是执行方案" }
+      ],
+      "grading": ["是否给出 carry out", "是否与 carry on（继续）/ carry off（侥幸得手）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The council promised to ____ repairs on the bridge before winter.",
+      "answer": "carry out",
+      "distractors": [
+        { "word": "carry on", "why_wrong": "carry on repairs 是「接着修」，隐含本来就一直在修；这里还没开工" },
+        { "word": "carry off", "why_wrong": "carry off 接奖品、奖项才自然，接 repairs 不通" },
+        { "word": "carry over", "why_wrong": "carry over 是「结转、顺延到下次」，如假期结转；不是施工" }
+      ],
+      "grading": ["carry out repairs 这一固定搭配", "判断该用不带 to 的动词原形（promised to 之后）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：公司去年批了一项调查，预算给了，但至今没人去做。你要在报告里说这件事已经安排了执行。用 carry out 写一句英文。",
+      "answer": "The survey was approved last year but has not yet been carried out.",
+      "distractors": [],
+      "grading": [
+        "carry out 的被动形式（been carried out）",
+        "宾语是已批准的事项（survey / plan / research）",
+        "不是 carry on（继续）或 carry off（得手）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "两名护士用担架把他抬出去送上救护车。Two nurses ____ him ____ to the ambulance，填这个短语。",
+      "answer": "carry out",
+      "distractors": [
+        { "word": "carry on", "why_wrong": "carry on 是继续，与「抬出去」这个方向义无关" },
+        { "word": "carry away", "why_wrong": "carry away 是「拿走、冲走」，away 表示离开现场，与 out to the ambulance 的方向不搭" },
+        { "word": "take out", "why_wrong": "take out 是「取出、带出去」，可以，但搬抬重物、抬伤员用 carry 更准" }
+      ],
+      "grading": ["是否给出 carry out", "是否认出这是「搬出去」的字面义，不是「执行」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：搬家时你想请对方把箱子搬到楼下的货车上。用 carry out 写一句英文请求。",
+      "answer": "Could you carry these boxes out to the van, please?",
+      "distractors": [],
+      "grading": [
+        "carry sth out to + 地点 这一结构",
+        "宾语是具体可搬的物体（boxes），不是计划或命令",
+        "用 out to 表方向，而不是 carry out the boxes"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

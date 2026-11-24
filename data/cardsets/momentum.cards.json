@@ -1,0 +1,67 @@
+{
+  "headword": "momentum",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "物理课上解释：卡车和小车同速，卡车更难刹住，因为它带的「运动量」更大。这个不可数的物理量是？",
+      "answer": "momentum",
+      "distractors": [
+        { "word": "inertia", "why_wrong": "inertia 是抵抗速度改变的性质（惯性），不是物体带着的运动量；两者在中学物理常混" },
+        { "word": "force", "why_wrong": "force 是施加的力，停下来需要它；momentum 是物体已经在携带的量" },
+        { "word": "speed", "why_wrong": "speed 只是快慢的数值，不含量与方向；同速下卡车动量更大，正说明它不是 speed" }
+      ],
+      "grading": ["是否给出 momentum", "是否与 inertia（惯性）/ force（力）/ speed（速率）区分", "是否意识到它不可数"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The ball kept rolling because of its ____.",
+      "answer": "momentum",
+      "distractors": [
+        { "word": "inertia", "why_wrong": "because of its inertia 在物理上也能解释「继续滚」，但「带着的运动量」这一说法是 momentum" },
+        { "word": "energy", "why_wrong": "energy 是能量，球滚动时确实有动能，但「难以停下」这层用的是 momentum" }
+      ],
+      "grading": ["物理语境下 momentum 与 inertia / energy 的分工", "不可数用法：不加 a，也不加 -s"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你在物理作业里要写一句解释——为什么满载的卡车比空车更难在同样距离内停下。用 momentum 写一句英文。",
+      "answer": "A fully loaded truck has more momentum than an empty one, so it needs a longer distance to stop.",
+      "distractors": [],
+      "grading": [
+        "momentum 保持不可数：more momentum，不加 a，不加 -s",
+        "比较用 more momentum，而不是 *more momentums*",
+        "与「力/能量」区分开"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "公益项目头两个城市加入后越推越顺，团队说要趁热继续推下去。用 gain ____ 表达「势头起来了」，填哪个名词？",
+      "answer": "momentum",
+      "distractors": [
+        { "word": "speed", "why_wrong": "gain speed 只说不慢，不表达「推开了、越来越难停」这层" },
+        { "word": "power", "why_wrong": "gain power 指获得权力，与「势头」无关" },
+        { "word": "progress", "why_wrong": "gain progress 不是搭配；progress 本身不可数，且说 make progress" }
+      ],
+      "grading": ["是否给出 gain momentum", "是否知道该义项同样不可数"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：销售例会上你要说「这个季度得把现在的势头接住，别断掉」。用 momentum 写一句英文。",
+      "answer": "We need to keep the momentum going into next quarter.",
+      "distractors": [],
+      "grading": [
+        "用 keep the momentum going 或 build / gather momentum 这类动宾框架",
+        "momentum 前不加 a、不加 -s",
+        "不写成 *The project is very momentum* 这类把名词当形容词的结构"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

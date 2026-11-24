@@ -1,0 +1,210 @@
+{
+  "headword": "hold",
+  "pos_forms": [
+    { "form": "held", "tag": "past" },
+    { "form": "held", "tag": "pp" },
+    { "form": "holding", "tag": "ing" },
+    { "form": "holds", "tag": "3sg" }
+  ],
+  "phonetics": {
+    "brE": "/həʊld/",
+    "amE": "/hoʊld/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "holding and possession",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to have something in your hand or arms and keep it there",
+      "definition_zh": "握着、拿着（手里或怀里托住不放）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["hold sth in your hand", "hold a baby", "hold still", "hold the door open"]
+      },
+      "examples": [
+        {
+          "en": "She was holding a cup in one hand and her phone in the other.",
+          "zh": "她一手端着杯子，一手拿着手机。",
+          "context": "日常描述"
+        },
+        {
+          "en": "Hold still for a second—I want to take a photo.",
+          "zh": "别动，我给你拍张照。",
+          "context": "拍照"
+        }
+      ],
+      "chunks": ["hold sth in your hand", "hold still", "hold the door open", "hold on to sth"],
+      "translation_type": "等义词",
+      "note": "这是原型义，对应中文「握、拿」。与 keep 的分界是时间：hold 是此刻握着（下一秒可能放下），keep 是持续保有（留着不退不还）——「把收据留着」是 keep the receipt，不可能是 hold。屈折变化不规则：held / held，*holded* 是高频拼错。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "definition_en": "to have an organised event such as a meeting, election, or party, and make it happen at a planned time",
+      "definition_zh": "举行、举办（会议、选举、比赛等活动）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["hold a meeting", "hold an election", "hold a party", "hold talks"]
+      },
+      "examples": [
+        {
+          "en": "The school holds a sports day every October.",
+          "zh": "学校每年十月举行运动会。",
+          "context": "学校公告"
+        },
+        {
+          "en": "They decided to hold the election in May.",
+          "zh": "他们决定五月份举行选举。",
+          "context": "新闻报道"
+        }
+      ],
+      "chunks": ["hold a meeting", "hold an election", "hold a party", "hold talks"],
+      "translation_type": "近义词",
+      "note": "中文「开会」常被直译成 *open a meeting*，这是最典型的中式英语：open 是「开幕、开启」，一场会议从头办到尾是 hold。同族的误用还有 *carry a meeting*、*make a party*，都应为 hold。"
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "definition_en": "to have enough space for a particular number of people or things",
+      "definition_zh": "容纳得下（多少人或物，指容量上限）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["the hall holds 500 people", "hold its value", "hold a lot of water"]
+      },
+      "examples": [
+        {
+          "en": "The new hall holds about five hundred people.",
+          "zh": "新礼堂能容纳约五百人。",
+          "context": "场地介绍"
+        },
+        {
+          "en": "This tank holds enough water for a week.",
+          "zh": "这个水箱装的水够用一星期。",
+          "context": "户外装备"
+        }
+      ],
+      "chunks": ["hold 500 people", "hold its value", "hold enough water for"],
+      "translation_type": "近义词",
+      "note": "中文「容纳」常被译成 contain，但 contain 说的是「里面装着的成分」（The box contains 20 bottles），hold 说的是「装得下的上限」（The hall holds 500 people）。说容量时不能用 contain，反过来也不宜用 hold 描述成分。"
+    },
+    {
+      "id": "s4",
+      "pos": "v.",
+      "definition_en": "to officially have a position, a licence, or a document that gives you a right",
+      "definition_zh": "持有、担任（持证、任职等正式状态）",
+      "register": ["正式"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["hold a licence", "hold a passport", "hold a position", "hold a degree"]
+      },
+      "examples": [
+        {
+          "en": "You must hold a valid licence to drive this vehicle.",
+          "zh": "驾驶这种车辆必须持有有效驾照。",
+          "context": "租车条款"
+        },
+        {
+          "en": "She held the post of finance director for six years.",
+          "zh": "她担任财务总监一职六年。",
+          "context": "个人履历"
+        }
+      ],
+      "chunks": ["hold a licence", "hold a passport", "hold a position", "hold a degree"],
+      "translation_type": "近义词",
+      "note": "这是「合法拥有某种资格或职位」的书面用法，与 own（拥有所有权）不同：持有驾照不等于「拥有」它，担任某职不等于占有它。中文「持有股票」也用 hold（hold shares），那层意义是「持有而不卖出」。"
+    },
+    {
+      "id": "s5",
+      "pos": "n.",
+      "definition_en": "a firm grip on something, almost always in fixed phrases with get, catch, or take",
+      "definition_zh": "抓握（只用于 get hold of 这类固定说法）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["get hold of sth", "catch hold of sth", "take hold of sth", "get hold of sb"]
+      },
+      "examples": [
+        {
+          "en": "I've been trying to get hold of you all morning.",
+          "zh": "我找了你一上午。",
+          "context": "同事之间"
+        },
+        {
+          "en": "Get hold of a copy before they sell out.",
+          "zh": "趁没卖完赶紧弄一本。",
+          "context": "买书"
+        }
+      ],
+      "chunks": ["get hold of sth", "catch hold of sth", "take hold of sth", "get hold of sb"],
+      "translation_type": "近义词",
+      "note": "名词义不能单用：不说 *a hold of the rope*，必须是 get / catch / take hold of。引申义很常用：get hold of sb 是「联系上某人」，get hold of sth 是「弄到某物」，都与「握」无关，这是阅读时容易卡住的地方。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只手指扣住杯柄，杯子稳稳悬在半空。",
+    "mnemonic": {
+      "text": "hold 的线索是「托住不放」：手托住杯子是握，场地托住五百人是容纳，组织托住一场会是举行，身份托住一个职位是担任——中文四个动词，英文都是「托住」。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["grip", "clutch", "contain", "stage"],
+      "antonyms": ["drop", "release"],
+      "hyponyms": ["hold tight", "hold steady"],
+      "derivatives": ["holder", "holding", "holdings"],
+      "root_affix": "hold（古英语 healdan「持、守」）"
+    },
+    "contrast": [
+      {
+        "with": "keep",
+        "distinction": "hold 是此刻握着，松手就结束；keep 是持续保有、留着不退不还。因此「把收据留着以备退货」只能是 keep the receipt，握在手里并不能退货。",
+        "l1_interference": "*Please hold the receipt in case you want a refund.* → Please keep the receipt in case you want a refund."
+      },
+      {
+        "with": "contain",
+        "distinction": "contain 说内部装着什么成分（人为切开能数出来）；hold 说装得下的上限。礼堂容纳五百人说 holds 500 people，不说 *contains 500 people*。",
+        "l1_interference": "*The hall can contain 500 people.* → The hall holds / seats 500 people."
+      },
+      {
+        "with": "catch",
+        "distinction": "catch 是接住的那一下（有明确的动作起点与瞬间），hold 是接住之后持续握着。所以要「抓住绳子」这个瞬间动作用 catch/grab hold of，之后的状态才是 hold。",
+        "l1_interference": "*He holded the ball and ran.* → He caught the ball and ran."
+      },
+      {
+        "with": "open",
+        "distinction": "中文「开会」直译成 open a meeting 是高频中式英语：open 指开幕、开始那一刻，把整场会议办完是 hold。「开幕式」才是 opening ceremony。",
+        "l1_interference": "*We will open a meeting tomorrow.* → We will hold a meeting tomorrow."
+      },
+      {
+        "with": "holded",
+        "distinction": "屈折变化不规则：过去式与过去分词都是 held，*holded* 不存在。同类还有 *keeped*、*catched*。",
+        "l1_interference": "*She holded the door for me.* → She held the door for me."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 5
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+1+2+3+4+5)/6=2.67 → D0=1+0.9×2.67=3.4；S0=2.5×e^(-0.35×(2.67-2))=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

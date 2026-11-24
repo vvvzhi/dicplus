@@ -1,0 +1,67 @@
+{
+  "headword": "tendency",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "同事一觉得自己知道答案就爱打断别人，反复这样，自己也没打算改。描述这种「不自觉地老是这样」，用哪个可数名词？",
+      "answer": "tendency",
+      "distractors": [
+        { "word": "trend", "why_wrong": "trend 用于群体数据已成形的走向；个人反复出现的行为不用 trend" },
+        { "word": "inclination", "why_wrong": "inclination 是当下的意愿偏向，可以被一次决定改变；这里说的是反复出现的模式" },
+        { "word": "habit", "why_wrong": "habit 也接近，但它是已定型的中性习惯；此处强调「没意识到就这样」，用 tendency 更准" }
+      ],
+      "grading": ["是否给出 tendency", "是否区分「反复出现的模式」与「当下意愿」（inclination）", "是否抓住「不自觉」这层"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "He has a ____ to interrupt when he thinks he knows the answer.",
+      "answer": "tendency",
+      "distractors": [
+        { "word": "trend", "why_wrong": "a trend to interrupt 不是搭配；个人行为模式用 tendency" },
+        { "word": "inclination", "why_wrong": "a inclination 冠词就错了（应为 an），且此处指反复模式而非当下意愿" }
+      ],
+      "grading": ["have a tendency to do sth 这一固定框架", "不定式 to 而不是 of doing"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你在做自我复盘，发现自己总把事拖到最后一刻，今年因此吃了两次亏。你要说清这是反复出现、自己并没打算这样的毛病。用 tendency 写一句英文。",
+      "answer": "I have a tendency to put things off until the last minute, and it has cost me twice this year.",
+      "distractors": [],
+      "grading": [
+        "用 a tendency to do 表达反复模式，而不是描述单次选择",
+        "可数用法：a tendency / tendencies",
+        "不写成 *tendency of doing*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "财报里说销售额连续两个季度走低，还只是苗头、未成定局。用 a downward ____ 这个说法，填哪个名词？",
+      "answer": "tendency",
+      "distractors": [
+        { "word": "trend", "why_wrong": "a downward trend 也成立且更常用，但语义强调「已成形的走向」；此处说的是尚未成定局的苗头" },
+        { "word": "direction", "why_wrong": "a downward direction 是字面「向下的方向」，不表示数据随时间发展的态势" },
+        { "word": "movement", "why_wrong": "movement 指具体的移动或运动，不用于描述数据的总体走向" }
+      ],
+      "grading": ["是否给出 tendency", "是否体会出「尚是苗头」与 trend「已成走向」的差别", "是否知道日常更常用 trend"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "政治评论说某场运动内部出现了几股相互竞争的主张派别。用 several rival ____ within the movement，填哪个名词？",
+      "answer": "tendencies",
+      "distractors": [
+        { "word": "factions", "why_wrong": "faction 更直白，指有组织的派系；tendency 强调的是共享一套主张的思潮，偏书面历史文献用语" },
+        { "word": "parties", "why_wrong": "party 指正式政党，运动内部的思潮不是政党" },
+        { "word": "trends", "why_wrong": "trend 指走向，不能指一群人；「派别」是人的集合" }
+      ],
+      "grading": ["是否给出 tendencies", "是否与 faction（有组织的派系）区分", "是否注意这是复数（几股）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "headword": "hold",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "她一手端着杯子，一手拿着手机——两只手都托着东西不放。这个动词的原形是？",
+      "answer": "hold",
+      "distractors": [
+        { "word": "keep", "why_wrong": "keep 是持续保有、留着不退不还；此刻手里托着的是 hold" },
+        { "word": "catch", "why_wrong": "catch 是接住的那一下，不表示之后持续握着" },
+        { "word": "take", "why_wrong": "take 是拿起的那一下（从无到有），不表示托住的状态" }
+      ],
+      "grading": ["是否给出 hold", "是否与 keep（持续保有）/ catch（接住）/ take（拿起）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ still for a second—I want to take a photo.",
+      "answer": "Hold",
+      "distractors": [
+        { "word": "Keep", "why_wrong": "keep still 也成立，但此处是祈使句叫人别动，最常用 hold still" },
+        { "word": "Stay", "why_wrong": "stay still 意思对，但「别动」这一固定说法是 hold still" }
+      ],
+      "grading": ["hold still 这一固定搭配", "祈使句首字母大写"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：说清昨天你帮她扶着门，一直等她走进来。注意用过去式。用 hold 写一句英文。",
+      "answer": "I held the door for her while she walked in.",
+      "distractors": [],
+      "grading": [
+        "过去式用 held（不是 *holded*）",
+        "hold the door for sb 这一搭配",
+        "句子确实用到 hold 的屈折形式"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "学校每年十月办一场运动会，从开场到结束都由学校来办。用哪个动词？",
+      "answer": "hold",
+      "distractors": [
+        { "word": "open", "why_wrong": "open 只指开幕那一刻；把整场活动办完是 hold" },
+        { "word": "make", "why_wrong": "*make a sports day* 是中式英语，报名、办赛这类活动用 hold" },
+        { "word": "take", "why_wrong": "take 是拿起，与举办活动无关" }
+      ],
+      "grading": ["是否给出 hold", "是否避免 *open a meeting* 这类中式误用"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "新礼堂能装下约五百人。说容量上限用哪个动词？The hall ____ about five hundred people.",
+      "answer": "holds",
+      "distractors": [
+        { "word": "contains", "why_wrong": "contain 说内部装着什么成分；说装得下多少人这个上限用 hold" },
+        { "word": "includes", "why_wrong": "include 是「其中包含」，主体是整体，与容量无关" },
+        { "word": "fits", "why_wrong": "fit 是「合适、装得进」但不这样带宾语说容量；*The hall fits 500 people* 不自然" }
+      ],
+      "grading": ["是否给出 hold（三单 holds）", "是否与 contain（成分）/ include（包含于其中）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "租车条款写「必须持有有效驾照」。这个正式说法里「持有」用哪个动词？",
+      "answer": "hold",
+      "distractors": [
+        { "word": "own", "why_wrong": "own 是拥有所有权；持有驾照不是「拥有」它，驾照归车管所发" },
+        { "word": "keep", "why_wrong": "keep a licence 意思是「保存着不弄丢」，不是「具有这项资格」" },
+        { "word": "carry", "why_wrong": "carry a licence 是「随身带着」，与是否具有资格无关" }
+      ],
+      "grading": ["是否给出 hold（hold a licence）", "是否与 own（所有权）/ keep（保存）/ carry（随身带）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s5",
+      "prompt": "你说「我找了你一上午」——一直想联系上你。英文用 get ____ of you，填这个名词。",
+      "answer": "hold",
+      "distractors": [
+        { "word": "contact", "why_wrong": "get contact of you 不成立；get hold of sb 才是「联系上某人」的固定说法" },
+        { "word": "touch", "why_wrong": "get in touch with sb 也成立，但题干给的是 get ____ of，中间只能填 hold" },
+        { "word": "grip", "why_wrong": "grip 是握紧的动作或握力，不构成 get grip of sb 这一说法" }
+      ],
+      "grading": ["是否给出 get hold of sb 这一固定短语", "是否知道此处与「握」无关，指「联系上」"],
+      "conceal_until_answer": true
+    }
+  ]
+}

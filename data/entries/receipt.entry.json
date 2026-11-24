@@ -1,0 +1,136 @@
+{
+  "headword": "receipt",
+  "pos_forms": [
+    { "form": "receipts", "tag": "pl" }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈsiːt/",
+    "amE": "/rɪˈsiːt/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "money and trade",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a piece of paper that proves you have paid for something",
+      "definition_zh": "收据；（证明已付款的）小票",
+      "register": ["中性"],
+      "grammar": { "countability": "可数", "colligation": ["keep the receipt", "ask for a receipt", "a receipt for sth"] },
+      "examples": [
+        {
+          "en": "Keep the receipt in case you want to return the shoes.",
+          "zh": "把收据留着，万一要退鞋。",
+          "context": "商店退货"
+        },
+        {
+          "en": "Could I have a receipt, please?",
+          "zh": "可以给我一张收据吗？",
+          "context": "结账"
+        }
+      ],
+      "chunks": ["keep the receipt", "ask for a receipt", "a receipt for sth"],
+      "translation_type": "近义词",
+      "note": "拼写有陷阱：中间的 p 不发音，读 /rɪˈsiːt/，和 deception 的 p 一样是拉丁词留下来的。写成 *reciept* 是最常见的拼错。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "the act of getting something that has been sent or paid",
+      "definition_zh": "收到、接收（正式用语，常见于 on receipt of）",
+      "register": ["正式", "术语"],
+      "grammar": { "countability": "不可数", "colligation": ["on receipt of sth", "acknowledge receipt of sth"] },
+      "examples": [
+        {
+          "en": "The goods will be dispatched on receipt of payment.",
+          "zh": "收到付款后即发货。",
+          "context": "商务邮件"
+        },
+        {
+          "en": "Please acknowledge receipt of this letter.",
+          "zh": "请确认已收到此函。",
+          "context": "正式函件"
+        }
+      ],
+      "chunks": ["on receipt of", "acknowledge receipt of", "upon receipt"],
+      "translation_type": "近义词",
+      "note": "这条义项不可数，不加 a。中文「收到」是动词，英文这里用名词搭配介词：on receipt of = 一收到……就。"
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "definition_en": "the money that a business has taken in over a period",
+      "definition_zh": "（一段时间的）进账、收入款项（常用复数）",
+      "register": ["术语"],
+      "grammar": { "countability": "可数", "colligation": ["常用复数 receipts", "cash receipts", "total receipts"] },
+      "examples": [
+        {
+          "en": "Cash receipts were up 8% on last year.",
+          "zh": "现金收入比去年增长了 8%。",
+          "context": "财报"
+        }
+      ],
+      "chunks": ["cash receipts", "total receipts", "receipts and payments"],
+      "translation_type": "近义词",
+      "note": "指「实际收到的钱」，与 sales（销售额）不同：卖了但没收到钱，不算 receipts。这条义项几乎只用复数。"
+    }
+  ],
+  "memory": {
+    "core_image": "付款后店员递来一张窄纸条，上面印着金额和日期。",
+    "mnemonic": {
+      "text": "re-（回）+ ceipt（同 receive 的 cep-「拿取」）：钱交出去，拿回来一张纸。和 receive 一样，p 不发音——记住 receive 的拼法，就不会写 *reciept*。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["slip", "proof of purchase"],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": ["receipts"],
+      "root_affix": "re-（回）+ -ceipt（拉丁 receptus，同 receive 的 cep-「拿取」）"
+    },
+    "contrast": [
+      {
+        "with": "bill",
+        "distinction": "bill 是「要你付钱」的单子，付款之前给你；receipt 是「证明你付过了」，付款之后给你。方向正好相反。",
+        "l1_interference": "*Can I have the bill to prove I paid?* → Can I have a receipt? / Could we have the bill, please?"
+      },
+      {
+        "with": "recipe",
+        "distinction": "拼写只差两个字母，意义毫无关系：recipe 是菜谱，读 /ˈres.ə.pi/，p 要发音。",
+        "l1_interference": "*She gave me the receipt for the cake.* → She gave me the recipe for the cake."
+      },
+      {
+        "with": "invoice",
+        "distinction": "invoice 是商家开给客户、通常还等着付款的发票；receipt 是钱已到手的凭证。中文「发票」「收据」也常混，英文同样要分。",
+        "l1_interference": "*We will pay after we get the receipt.* （指还没付款）→ We will pay after we get the invoice."
+      },
+      {
+        "with": "reciept",
+        "distinction": "拼写错误：i 在 e 前（同 receive 的规则），且 p 不发音但必须写出来。",
+        "l1_interference": "*reciept* → receipt"
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+1+5+2+4+2)/6=2.67 → D0=1+0.9×2.67=3.4；S0=2.5×e^(-0.35×(2.67-2))=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

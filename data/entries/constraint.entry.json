@@ -1,0 +1,150 @@
+{
+  "headword": "constraint",
+  "pos_forms": [
+    { "form": "constraints", "tag": "pl" }
+  ],
+  "phonetics": {
+    "brE": "/kənˈstreɪnt/",
+    "amE": "/kənˈstreɪnt/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "limits and control",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "something that limits what you can do, especially money, time, or rules that you cannot change",
+      "definition_zh": "限制条件、约束（尤其指预算、时间、规则这类无法自行取消的外部条件）",
+      "register": ["中性", "术语"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["a constraint on sth", "budget constraints", "under constraints", "face constraints", "time constraints"]
+      },
+      "examples": [
+        {
+          "en": "The design had to work within tight budget constraints.",
+          "zh": "这个设计必须在紧张的预算限制内完成。",
+          "context": "项目评审"
+        },
+        {
+          "en": "Because of time constraints, we could only test two of the four options.",
+          "zh": "由于时间限制，四个方案里我们只测了两个。",
+          "context": "周会汇报"
+        }
+      ],
+      "chunks": ["budget constraints", "time constraints", "a constraint on sth", "within the constraints of", "face constraints"],
+      "translation_type": "近义词",
+      "note": "关键区别在「谁定的」：constraint 通常指外部给定的、你无法单方面取消的条件（预算、法规、物理规律、技术上限）。中文「限制」也指自己主动克制（「我要限制自己每天刷手机一小时」），那层意思英文用 limit 或 restrict 作动词，不用 constraint。所以 *I set a constraint on myself to drink less* 很别扭——那是自我克制，不是外部约束。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "the state of being forced to behave in a particular way, or a feeling of being held back",
+      "definition_zh": "受约束、放不开（言行被压住而不自然）",
+      "register": ["正式"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["without constraint", "feel constraint", "speak with constraint", "a sense of constraint"]
+      },
+      "examples": [
+        {
+          "en": "In the interview she spoke without constraint about the failure of the project.",
+          "zh": "采访中她毫无拘束地谈了项目的失败。",
+          "context": "人物专访"
+        },
+        {
+          "en": "There was a noticeable constraint in his voice when the topic came up.",
+          "zh": "一提到这个话题，他的声音里就明显带着拘束。",
+          "context": "观察描述"
+        }
+      ],
+      "chunks": ["without constraint", "speak with constraint", "a sense of constraint", "feel constraint"],
+      "translation_type": "近义词",
+      "note": "这条义项不可数，且几乎只出现在 without constraint / with constraint 这类介词短语里。中文「拘束」是形容词性的感觉（「他显得很拘束」），英文这里用名词短语 there was a constraint in his voice 或副词 freely。日常口语更常说 feel awkward / not relaxed，constraint 偏书面。"
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "definition_en": "a rule in a system that must be satisfied for a solution to be valid, as in programming or mathematics",
+      "definition_zh": "（编程、数学中的）约束条件——解必须满足的规则",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["satisfy a constraint", "a constraint on the variables", "constraint solver", "under the constraint that"]
+      },
+      "examples": [
+        {
+          "en": "The scheduler must satisfy the constraint that no two jobs run at the same time.",
+          "zh": "调度器必须满足「两个任务不能同时运行」这一约束。",
+          "context": "系统设计文档"
+        },
+        {
+          "en": "We added a constraint on the maximum length of the input field.",
+          "zh": "我们给输入框的最大长度加了一条约束。",
+          "context": "代码评审"
+        }
+      ],
+      "chunks": ["satisfy a constraint", "under the constraint that", "constraint solver", "hard constraint"],
+      "translation_type": "等义词",
+      "note": "技术语境里中文「约束」与 constraint 一一对应，可直接用。但注意动词：满足约束是 satisfy / meet a constraint，不是 *fulfil a constraint*；「加约束」是 add / impose a constraint，不是 *put a constraint*。"
+    }
+  ],
+  "memory": {
+    "core_image": "一根绳把气球拴在桩上，气球只能绕桩打转。",
+    "mnemonic": {
+      "text": "con-（一起、向内）+ strain（拉紧）= 被拉到绷紧的状态。同族的 restrain「抑制」、strain「拉伤」都带这根「紧绷」的线；被拉紧的东西活动范围就变小了，这正是「约束」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["restriction", "limitation", "restraint"],
+      "antonyms": ["freedom", "latitude"],
+      "hyponyms": ["budget constraint", "time constraint", "hard constraint", "technical constraint"],
+      "derivatives": ["constrain", "constrained", "constraining"],
+      "root_affix": "con-（一起）+ stringere（拉紧，拉丁语）"
+    },
+    "contrast": [
+      {
+        "with": "restriction",
+        "distinction": "restriction 是人为加上的禁令（规定「不许做某事」），constraint 是客观存在、限制可选范围的条件。政府禁止在室内吸烟是 restriction；房间只有二十平米、放不下大桌子，是 constraint。",
+        "l1_interference": "*The government put a constraint on smoking indoors.* → The government put a restriction on smoking indoors."
+      },
+      {
+        "with": "limitation",
+        "distinction": "limitation 中性指「能力或范围的边界」，常带「不足之处」的意味（limitations of the study）；constraint 强调「限制你行动的外部条件」。论文里写 limitations 是承认不足，写 constraints 是说研究受哪些条件制约。",
+        "l1_interference": "*One constraint of this study is the small sample.* （想承认不足）→ One limitation of this study is the small sample."
+      },
+      {
+        "with": "restraint",
+        "distinction": "restraint 是「克制自己」（the quality of holding back），constraint 是「被外部条件限制」。show restraint 是主动忍住，face constraints 是被动受限。",
+        "l1_interference": "*He showed great constraint and did not reply.* → He showed great restraint and did not reply."
+      },
+      {
+        "with": "control",
+        "distinction": "control 是「掌控、支配」（你主动施加的力），constraint 是「限制你的力」。说 *under control* 是被管住了，说 *under constraints* 是受条件制约。中文「受控」与「受限」也常混。",
+        "l1_interference": "*The project is under control of the budget.* → The project is constrained by the budget. / within budget constraints"
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(3+4+4+3+4+3)/6=3.5 → D0=1+0.9×3.5=4.15；S0=2.5×e^(-0.35×(3.5-2))=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

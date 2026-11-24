@@ -1,0 +1,200 @@
+{
+  "headword": "run",
+  "pos_forms": [
+    { "form": "ran", "tag": "past" },
+    { "form": "run", "tag": "pp" },
+    { "form": "running", "tag": "ing" },
+    { "form": "runs", "tag": "3sg" }
+  ],
+  "phonetics": {
+    "brE": "/rʌn/",
+    "amE": "/rʌn/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "movement and force",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to move quickly on foot, so that both feet leave the ground between steps",
+      "definition_zh": "跑（双脚交替、腾空前行，比走快）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["run fast", "run to sth", "run along the river", "go running"]
+      },
+      "examples": [
+        {
+          "en": "He runs to the station every morning to catch the 7:40.",
+          "zh": "他每天早跑着去车站赶 7 点 40 那班车。",
+          "context": "通勤日常"
+        },
+        {
+          "en": "I went running along the river before breakfast.",
+          "zh": "早饭前我沿河跑了一圈。",
+          "context": "晨练"
+        }
+      ],
+      "chunks": ["run fast", "go running", "run to the station", "run along", "break into a run"],
+      "translation_type": "等义词",
+      "note": "这是原型义，也是唯一能直接对中文「跑」的义项。注意「跑步」这项运动要说 go running 或 go for a run，不说 *do running*。过去式 ran、过去分词 run 与原形同形，*I have ran* 是拼错——完成时是 have run。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "definition_en": "to be in charge of a business, organization, or activity and make it work",
+      "definition_zh": "经营、管理（企业、机构或活动）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["run a business", "run a company", "run a hotel", "run the show"]
+      },
+      "examples": [
+        {
+          "en": "She has run the family hotel since her father retired.",
+          "zh": "父亲退休后，这家旅店一直由她经营。",
+          "context": "家族生意"
+        },
+        {
+          "en": "Who actually runs this department?",
+          "zh": "这个部门实际上是谁在管？",
+          "context": "职场"
+        }
+      ],
+      "chunks": ["run a business", "run a company", "run the show", "run sth smoothly"],
+      "translation_type": "近义词",
+      "note": "中文「经营」对应 run 是最好的口语选择（manage 更书面，operate 更技术）。但 run 强调「实际在操持、让它转起来」，不强调所有权：房东可以 run 一家店却不是老板。"
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "definition_en": "to work or operate, especially of a machine, program, or system",
+      "definition_zh": "（机器、程序、系统）运转、运行",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": ["run smoothly", "run a program", "the engine is running", "run out of sth"]
+      },
+      "examples": [
+        {
+          "en": "The engine runs on diesel, not petrol.",
+          "zh": "这台发动机烧柴油，不用汽油。",
+          "context": "车辆维修"
+        },
+        {
+          "en": "I need to run this script before the meeting.",
+          "zh": "开会前我得把这个脚本跑一遍。",
+          "context": "开发日常"
+        }
+      ],
+      "chunks": ["run smoothly", "run a program", "run on sth", "run out of sth", "keep sth running"],
+      "translation_type": "近义词",
+      "note": "机器「在运转」用 run 或 be running，不用 *is running on* 表状态；「用完某物」是 run out of sth（主语是人），不是 *sth is run out*。中文「运行程序」和「经营公司」在英文里同形，靠宾语区分。"
+    },
+    {
+      "id": "s4",
+      "pos": "v.",
+      "definition_en": "to continue for a particular period of time, or to happen as planned",
+      "definition_zh": "（活动、合同、剧目等）持续、进行（一段时间）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["run for + 时间", "run until + 时间", "the show is running", "run late"]
+      },
+      "examples": [
+        {
+          "en": "The exhibition runs until the end of March.",
+          "zh": "这个展览一直开到三月底。",
+          "context": "博物馆海报"
+        },
+        {
+          "en": "The course runs for six weeks, two evenings a week.",
+          "zh": "这门课持续六周，每周两个晚上。",
+          "context": "课程说明"
+        }
+      ],
+      "chunks": ["run until", "run for six weeks", "run late", "still running"],
+      "translation_type": "近义词",
+      "note": "中文「持续」是形容词性副词（「持续六周」），英文这里必须用动词 run for + 时长。*The course is lasting six weeks* 语法可通但不自然，课表、演出、合同这类排期一律用 run。"
+    },
+    {
+      "id": "s5",
+      "pos": "n.",
+      "definition_en": "an act of running, or a period of time spent running",
+      "definition_zh": "一次跑步（可数）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["go for a run", "a five-mile run", "on the run"]
+      },
+      "examples": [
+        {
+          "en": "I go for a run before work most days.",
+          "zh": "多数时候我上班前会去跑一圈。",
+          "context": "日常作息"
+        }
+      ],
+      "chunks": ["go for a run", "a five-mile run", "on the run"],
+      "translation_type": "近义词",
+      "note": "名词义可数：a run / two runs。go for a run 是最常用的说法，比 *do a run* 自然得多。on the run 另有「在逃」义，与跑步无关。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人沿着河岸跑，双脚同时离地的那一瞬。",
+    "mnemonic": {
+      "text": "run 的核心意象是「持续地动」：人跑、机器转、公司转、剧目连演——中文分成四个词，英文是同一个「让它一直动下去」。记住这条线，五个义项就串起来了。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["jog", "sprint", "operate", "manage"],
+      "antonyms": ["walk", "stop"],
+      "hyponyms": ["jog", "sprint", "marathon"],
+      "derivatives": ["runner", "running", "runny"],
+      "root_affix": "run（古英语 rinnan「流动、奔跑」）"
+    },
+    "contrast": [
+      {
+        "with": "walk",
+        "distinction": "walk 始终有一只脚着地；run 在每一步之间双脚同时离地。这是定义上的分界，不是快慢问题——走得再快也不算 run。",
+        "l1_interference": "*I walked fast to catch the train, almost running.* （想强调赶时间）→ I ran to catch the train."
+      },
+      {
+        "with": "jog",
+        "distinction": "jog 是慢跑（为锻炼、速度慢），run 是中性的「跑」，可快可慢。说「我每天慢跑」用 jog 或 go jogging 更准。",
+        "l1_interference": "*I run slowly every morning for exercise.* → I jog every morning for exercise."
+      },
+      {
+        "with": "manage",
+        "distinction": "manage 是管理（偏书面，强调职责与决策）；run 是实际操持、让它运转起来（偏口语，强调操作）。可以说 run 一家小店，但大型机构的管理层更常说 manage。",
+        "l1_interference": "*He manages a small noodle shop.* （口语里更自然）→ He runs a small noodle shop."
+      },
+      {
+        "with": "operate",
+        "distinction": "operate 用于机器和系统时更技术、更正式（operate the machine）；日常说「程序跑起来」「发动机在转」用 run。而且 operate 强调「按规程操作」，run 强调「在运转」。",
+        "l1_interference": "*The program is operating now.* → The program is running now."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 5
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+1+2+3+4+5)/6=2.67 → D0=1+0.9×2.67=3.4；S0=2.5×e^(-0.35×(2.67-2))=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

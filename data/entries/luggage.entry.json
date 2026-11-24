@@ -1,0 +1,96 @@
+{
+  "headword": "luggage",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈlʌɡ.ɪdʒ/",
+    "amE": "/ˈlʌɡ.ɪdʒ/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "travel and transport",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the bags and cases that you take with you when you travel",
+      "definition_zh": "行李（旅行时随身或托运的箱包总称）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["a piece of luggage", "two pieces of luggage", "collect your luggage", "hand luggage"]
+      },
+      "examples": [
+        {
+          "en": "The airline lost our luggage on the way to Lisbon.",
+          "zh": "飞里斯本途中，航空公司把我们的行李弄丢了。",
+          "context": "机场行李查询处"
+        },
+        {
+          "en": "You can take one piece of hand luggage on board.",
+          "zh": "你可以带一件手提行李登机。",
+          "context": "登机口"
+        }
+      ],
+      "chunks": ["a piece of luggage", "hand luggage", "luggage rack", "left luggage", "collect your luggage"],
+      "translation_type": "近义词",
+      "note": "英文不可数，所以没有复数 *luggages*，也不能直接加 a。计量要用 a piece of / an item of：「两件行李」= two pieces of luggage。中文的「行李」可以用「件」直接数，这是最典型的负迁移来源。"
+    }
+  ],
+  "memory": {
+    "core_image": "机场传送带上一只只箱子挤着转圈，堆成一大堆。",
+    "mnemonic": {
+      "text": "lug（用力拖）+ -age（表集合的名词后缀，如 baggage、postage）：所有被拖着走的东西合起来，就是 luggage——它天生是一个整体，所以不可数。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["baggage"],
+      "antonyms": [],
+      "hyponyms": ["hand luggage", "checked luggage"],
+      "derivatives": [],
+      "root_affix": "lug（拖、拽）+ -age（集合名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "bag",
+        "distinction": "bag 是可数的单个包，luggage 是这些包的总和（不可数）。因此「两件行李」能说 two bags，但不能说 *two luggages*。",
+        "l1_interference": "*I have two luggages.* → I have two bags. / I have two pieces of luggage."
+      },
+      {
+        "with": "baggage",
+        "distinction": "意义相同、同样不可数。baggage 在美式更常用，luggage 在英式更常用；此外 baggage 有引申义「心理包袱」（emotional baggage），luggage 没有这个用法。",
+        "l1_interference": "*He carries a lot of luggages from his childhood.* （想表达心理包袱）→ He carries a lot of baggage from his childhood."
+      },
+      {
+        "with": "suitcase",
+        "distinction": "suitcase 是可数的单个硬箱，luggage 是包括箱子、背包、手提袋在内的全部行李。",
+        "l1_interference": "*Where can I leave my suitcase and my backpack? Do you have a place for suitcase?* → Do you have a place to leave my luggage?"
+      },
+      {
+        "with": "luggages",
+        "distinction": "不存在这个形式。不可数名词不加 -s；要表示多件用 pieces of luggage。",
+        "l1_interference": "*All my luggages were delayed.* → All my luggage was delayed."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+1+3+2+5+1)/6=2.33 → D0=1+0.9×2.33=3.1；S0=2.5×e^(-0.35×(2.33-2))=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": ["memory.mnemonic.text", "memory.network.root_affix"]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "headword": "insight",
+  "pos_forms": [
+    { "form": "insights", "tag": "pl" }
+  ],
+  "phonetics": {
+    "brE": "/ˈɪn.saɪt/",
+    "amE": "/ˈɪn.saɪt/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "thinking and understanding",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the ability to see what is really going on in a complicated situation, beyond what is said on the surface",
+      "definition_zh": "洞察力（看穿复杂局面的实质、看到表面之下的能力）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["a person of insight", "show insight into sth", "with great insight"]
+      },
+      "examples": [
+        {
+          "en": "Her book shows real insight into why people keep buying things they don't need.",
+          "zh": "她那本书对「人们为什么反复买用不着的东西」有真正的洞察。",
+          "context": "书评"
+        },
+        {
+          "en": "He is a man of considerable insight into how organisations actually work.",
+          "zh": "他对组织实际怎么运转有相当深的洞察力。",
+          "context": "人物评述"
+        }
+      ],
+      "chunks": ["show insight into", "a person of insight", "with great insight", "deep insight"],
+      "translation_type": "近义词",
+      "note": "中文「见解」偏指「说出来的看法」，insight 认定的是「看到了别人看不到的那一层」，所以可以和「看法」无关——一个人可以很有 insight 而几乎不发言。这是最容易空转的地方：说 *He has many insights about the market* 想表达「他有见解」，实际在说「他给出了多项具体发现」，语气比中文重得多。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "a single clear understanding that you gain about how something works, usually from data or experience",
+      "definition_zh": "（一项）洞见、具体认识（通常来自数据或经历，常用复数）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["an insight into sth", "gain insights into sth", "several key insights", "insights from data"]
+      },
+      "examples": [
+        {
+          "en": "The interviews gave us several insights into why customers stop using the app.",
+          "zh": "这些访谈让我们对「用户为什么不再用这个应用」有了几点具体认识。",
+          "context": "用户研究"
+        },
+        {
+          "en": "One key insight from the data was that most people quit in the first week.",
+          "zh": "数据带来的一个关键洞见是：多数人第一周就不用了。",
+          "context": "数据分析"
+        }
+      ],
+      "chunks": ["an insight into sth", "gain insights into", "key insights", "share insights"],
+      "translation_type": "近义词",
+      "note": "可数，且几乎总是复数或带 a/an——因为一项 insight 必须是「能说清楚、能被别人用」的一条认识。搭配介词固定为 into（不是 of、不是 about）：*insights of the market* → insights into the market。获取用 gain / get / provide，不用 *learn an insight*。"
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "definition_en": "the state of being aware that you are ill or that your own thinking is wrong",
+      "definition_zh": "（医学、心理）自知力——意识到自己有病或想法有问题",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["lack insight", "have no insight into one's condition", "poor insight"]
+      },
+      "examples": [
+        {
+          "en": "The patient shows little insight into the severity of his condition.",
+          "zh": "这位病人对自己的病情有多严重几乎没有自知力。",
+          "context": "病例记录"
+        }
+      ],
+      "chunks": ["lack insight", "have no insight into one's illness", "poor insight"],
+      "translation_type": "无对应词",
+      "note": "中文没有单字对译，医学文献译作「自知力」。日常中文说「他不觉得自己有问题」，英文在临床语境里正是 lack insight。这个词只用于「对自身状态的认识」，不用于对市场的认识——那是 s2。"
+    }
+  ],
+  "memory": {
+    "core_image": "摊开的报表上几条线忽然连成一条，整件事被看穿。",
+    "mnemonic": {
+      "text": "in（向内）+ sight（看）= 看到里面去。sight 是普通的「看见」，加了 in 就变成「看进表层以下」——这正是 insight 和 opinion / view 的分界：后两者不要求看透。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["understanding", "perception", "awareness"],
+      "antonyms": ["blindness", "obliviousness"],
+      "hyponyms": ["consumer insight", "clinical insight"],
+      "derivatives": ["insightful", "insightfully"],
+      "root_affix": "in-（向内）+ sight（看）"
+    },
+    "contrast": [
+      {
+        "with": "opinion",
+        "distinction": "opinion 只要求你有一个看法，可以毫无依据；insight 要求你看到了别人没看到的那一层，通常要有依据或深度。说 *In my insight, ...* 是把两者混成了同一个词。",
+        "l1_interference": "*In my insight, the plan will fail.* → In my opinion, the plan will fail. / My insight is that the plan will fail because..."
+      },
+      {
+        "with": "intuition",
+        "distinction": "intuition 是不经推理的直接感觉（对错未知）；insight 是看穿结构之后的深刻理解（通常能被论证）。中文「直觉」对 intuition，「洞察」对 insight，不能互换。",
+        "l1_interference": "*I had a sudden insight that it would rain.* （只是感觉）→ I had a feeling it would rain. / I had a sudden intuition that it would rain."
+      },
+      {
+        "with": "idea",
+        "distinction": "idea 是任何念头，可大可小；insight 是「对事物运作方式的认识」，指向解释而非点子。做产品时说 *a good idea* 是方案，*a good insight* 是对用户的发现。",
+        "l1_interference": "*He gave me a good insight: use a blue button.* （这是点子）→ He gave me a good idea: use a blue button."
+      },
+      {
+        "with": "view",
+        "distinction": "view 是中性的「看法、视角」，谁都可以有；insight 有褒义预设，说某人 has insight 是在夸他有洞察力。用于自评时要小心：*I have great insight into this* 听起来自夸。",
+        "l1_interference": "*From my insight, this is wrong.* → From my point of view, this is wrong."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(3+4+2+3+4+3)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×(3.17-2))=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

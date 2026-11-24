@@ -1,0 +1,94 @@
+{
+  "headword": "break",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "杯子从桌边滑落，落地碎成了三瓣。这个动词的原形是？",
+      "answer": "break",
+      "distractors": [
+        { "word": "damage", "why_wrong": "damage 是受损但未必碎裂；题干说的是碎成三瓣" },
+        { "word": "crack", "why_wrong": "crack 是裂开一道缝，不散成几块" },
+        { "word": "smash", "why_wrong": "smash 是与 break 接近的近义词，指撞成碎片，但题干问的是最基础的通用动词" }
+      ],
+      "grading": ["是否给出 break", "是否与 crack（裂纹）/ damage（受损）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "He dropped the glass and it ____ into three pieces.",
+      "answer": "broke",
+      "distractors": [
+        { "word": "broked", "why_wrong": "不存在这个形式：break 的过去式是 broke" },
+        { "word": "breaked", "why_wrong": "不存在这个形式：break 的过去式是 broke" },
+        { "word": "broken", "why_wrong": "broken 是过去分词，不能单独作谓语；过去式用 broke" }
+      ],
+      "grading": ["过去式 broke（不是 *broked* / *breaked*）", "区分过去式 broke 与过去分词 broken"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：说清去海边的路上你的车抛了锚，只好等拖车。用 break 写一句英文。",
+      "answer": "My car broke down on the way to the coast, so I had to wait for a tow truck.",
+      "distractors": [],
+      "grading": [
+        "必须用 break down，不能单用 break",
+        "过去式 broke，不是 *broked*",
+        "break down 的主语是车/机器"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "电梯又坏了，只能走楼梯。描述机器出故障、不能运转，用哪个短语？",
+      "answer": "break down",
+      "distractors": [
+        { "word": "break", "why_wrong": "单用 break 是「碎裂」；机器不能运转必须带 down" },
+        { "word": "break up", "why_wrong": "break up 是「分手、解散、散会」，不表示机器故障" },
+        { "word": "break off", "why_wrong": "break off 是「中断、折断」，不用于设备故障" }
+      ],
+      "grading": ["是否给出 break down", "是否知道单用 break 在此义不成立"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "培训安排上写：一点我们歇一下吃午饭，两点继续。用 We'll ____ for lunch at one，填这个动词。",
+      "answer": "break",
+      "distractors": [
+        { "word": "rest", "why_wrong": "rest for lunch 不成立；集体活动暂停用 break for" },
+        { "word": "pause", "why_wrong": "pause 多指短暂的停顿（按下暂停键），不适配「歇下来吃午饭」" },
+        { "word": "stop", "why_wrong": "stop for lunch 也通，但培训、会议的「中间歇一下」固定用 break" }
+      ],
+      "grading": ["break for lunch 这一搭配", "是否与 rest（休息状态）/ pause（暂停）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "他明明答应每周打电话，却一直没打。这个「违背承诺」的动词是？He ____ his promise.",
+      "answer": "broke",
+      "distractors": [
+        { "word": "violated", "why_wrong": "violate 用于法律与权利；「违背承诺」固定说 break a promise" },
+        { "word": "failed", "why_wrong": "fail 是「没做到」，搭配是 fail to do sth，不带 promise 作宾语" },
+        { "word": "break down", "why_wrong": "break down 在此是机器故障（另一义项），不能带 promise 作宾语；违背承诺是及物的 break a promise" }
+      ],
+      "grading": ["break a promise 这一搭配", "是否与 violate（法律）/ fail（未做到）区分，且不误加 down"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s5",
+      "prompt": "会议中场歇十分钟，你说 Let's take a ten-minute ____。填这个可数名词。",
+      "answer": "break",
+      "distractors": [
+        { "word": "rest", "why_wrong": "a ten-minute rest 也成立，但会议中间的中断固定用 break" },
+        { "word": "pause", "why_wrong": "pause 更偏「停顿一下」的短瞬，且不说 *take a pause* 这么自然" },
+        { "word": "stop", "why_wrong": "stop 是「停下来、终止」，会议的中场休息用 break" }
+      ],
+      "grading": ["take a break 这一搭配", "break 可数：a ten-minute break"],
+      "conceal_until_answer": true
+    }
+  ]
+}

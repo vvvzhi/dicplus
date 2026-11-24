@@ -1,0 +1,123 @@
+{
+  "headword": "momentum",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/məˈmen.təm/",
+    "amE": "/moʊˈmen.təm/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "movement and force",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the force that keeps an object moving once it has started, and the difficulty of stopping it",
+      "definition_zh": "（物理）动量——物体一旦动起来就带着的、难以停下的冲力",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["gain momentum", "lose momentum", "the momentum of a moving object", "conservation of momentum"]
+      },
+      "examples": [
+        {
+          "en": "The heavier the truck, the more momentum it carries at the same speed.",
+          "zh": "同样速度下，卡车越重，带的动量越大。",
+          "context": "物理课"
+        },
+        {
+          "en": "The ball kept rolling because of its momentum.",
+          "zh": "球因为自身的动量一直在滚。",
+          "context": "物理实验"
+        }
+      ],
+      "chunks": ["gain momentum", "lose momentum", "conservation of momentum", "carry momentum"],
+      "translation_type": "近义词",
+      "note": "物理义不可数，不能说 *a momentum*。中文「惯性」在物理上另有一个词 inertia（物体抵抗速度改变的性质），与 momentum（物体带着的运动量）不是一回事，中学物理常混。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the increasing strength of a process or movement that makes it hard to stop and easier to keep going",
+      "definition_zh": "（事情的）势头——越推越顺、越来越难停下来",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["gain momentum", "build momentum", "gather momentum", "lose momentum", "keep the momentum going"]
+      },
+      "examples": [
+        {
+          "en": "The campaign gained momentum after the first two cities signed up.",
+          "zh": "头两个城市加入之后，这场运动就起来了。",
+          "context": "公益项目周报"
+        },
+        {
+          "en": "We need to keep the momentum going into next quarter.",
+          "zh": "下个季度得把这个势头接住。",
+          "context": "销售例会"
+        }
+      ],
+      "chunks": ["gain momentum", "build momentum", "gather momentum", "keep the momentum going", "lose momentum"],
+      "translation_type": "近义词",
+      "note": "引申义同样不可数。中文说「有势头」「势头很猛」都是谓语形容，英文这里必须是动宾结构：gain / build / gather momentum，或 keep the momentum going。*The project is very momentum* 是把不可数名词当形容词用了。另有一个常用框架 add / give momentum to sth，不能说 *add momentum on sth*。"
+    }
+  ],
+  "memory": {
+    "core_image": "一辆重卡在下坡路上越来越快，踩刹车也要滑很远。",
+    "mnemonic": {
+      "text": "mov（移动，同 move / motion）+ -mentum（名词后缀）= 带着走的那股量。物理的动量和「事情推起来了」的势头是同一个意象：一旦动起来，就越难停下。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["impetus", "drive", "thrust"],
+      "antonyms": ["inertia", "stagnation"],
+      "hyponyms": ["angular momentum", "political momentum"],
+      "derivatives": ["momentous"],
+      "root_affix": "mov（拉丁 movere「移动」）+ -mentum（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "inertia",
+        "distinction": "momentum 是「已经在动、带着冲力」，inertia 是「不肯改变现有状态」——静止的继续静止，动的继续动。中文「惯性」对 inertia，「动量/势头」对 momentum。",
+        "l1_interference": "*The reform lost its inertia.* （想说服势头减弱）→ The reform lost its momentum."
+      },
+      {
+        "with": "impetus",
+        "distinction": "impetus 是「启动的那一下推力」（give an impetus to），momentum 是「启动之后持续积累的速度」。impetus 常指一次外部推动，momentum 是自己滚起来的。",
+        "l1_interference": "*The new policy gave momentum to the reform.* （若指启动它）→ The new policy gave impetus to the reform."
+      },
+      {
+        "with": "speed",
+        "distinction": "speed 只是快慢的数值，momentum 还包含「质量和方向」，所以重的东西慢也照样有动量。引申义里 speed 不能替代：*The campaign gained speed* 只说不慢，不说「推开了」。",
+        "l1_interference": "*The project is gaining speed.* → The project is gaining momentum."
+      },
+      {
+        "with": "move",
+        "distinction": "move 是可数的一次具体动作或一步棋（a smart move）；momentum 是不可数的持续态势。混用会产生 *a good momentum*。",
+        "l1_interference": "*We have a good momentum now.* → We have good momentum now."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.55,
+      "initial_difficulty": 4.0,
+      "derivation": "mean=(3+4+3+3+4+3)/6=3.33 → D0=1+0.9×3.33=4.0；S0=2.5×e^(-0.35×(3.33-2))=1.55d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

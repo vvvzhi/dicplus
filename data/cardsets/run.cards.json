@@ -1,0 +1,93 @@
+{
+  "headword": "run",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "双脚交替、每一步之间双脚同时离地，比走快。这个动作的动词原形是？",
+      "answer": "run",
+      "distractors": [
+        { "word": "walk", "why_wrong": "walk 始终有一只脚着地，走得再快也不算本题描述的动作" },
+        { "word": "jog", "why_wrong": "jog 是慢跑，专指为锻炼的低速跑；题干描述的是这个动作本身，不限定速度" },
+        { "word": "sprint", "why_wrong": "sprint 是全力冲刺，只覆盖极速段，不是一般意义上的这个动作" }
+      ],
+      "grading": ["是否给出 run", "是否与 walk（有脚着地）/ jog（慢跑）/ sprint（冲刺）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "I go for a ____ before work most days.",
+      "answer": "run",
+      "distractors": [
+        { "word": "running", "why_wrong": "go for a running 不成立；go for a run 才是「去跑一圈」" },
+        { "word": "jog", "why_wrong": "go for a jog 也成立，但题干问的是这个动词的名词形式，且 run 是与 go for a 搭配最常用的" }
+      ],
+      "grading": ["go for a run 这一固定搭配", "名词义可数：a run"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：说清你昨天为了赶 7:40 那班车，一路跑到了车站。注意用过去式。用 run 写一句英文。",
+      "answer": "I ran all the way to the station to catch the 7:40.",
+      "distractors": [],
+      "grading": [
+        "过去式用 ran（不是 *runned*）",
+        "句子确实用到 run 的屈折形式",
+        "run to + 地点 表示「跑到某处」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "父亲退休后，那家家族旅店一直由她实际操持、让它转起来。说她「经营」这家店，用哪个动词？",
+      "answer": "run",
+      "distractors": [
+        { "word": "manage", "why_wrong": "manage 更书面、强调管理职责；口语说「实际操持一家店」更常用 run" },
+        { "word": "operate", "why_wrong": "operate 偏技术、强调按规程操作设备，不用于经营旅店这种日常说法" },
+        { "word": "own", "why_wrong": "own 是拥有所有权；她可能只是操持，不是房东" }
+      ],
+      "grading": ["是否给出 run", "是否与 manage（书面管理）/ operate（技术操作）/ own（所有权）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "开发说「开会前我得把这个脚本执行一遍」，用哪个动词？",
+      "answer": "run",
+      "distractors": [
+        { "word": "operate", "why_wrong": "operate a script 不是这个领域的说法；跑脚本用 run" },
+        { "word": "execute", "why_wrong": "execute 也成立且更技术，但日常口语与文档里最常用的是 run" },
+        { "word": "play", "why_wrong": "play 用于播放音视频，不用于执行程序" }
+      ],
+      "grading": ["是否给出 run（run a script / run a program）", "是否与 execute（技术正式）/ play（播放）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "博物馆海报上写展览一直开到三月底。用 The exhibition ____ until the end of March，填哪个动词？",
+      "answer": "runs",
+      "distractors": [
+        { "word": "lasts", "why_wrong": "last 也能表示持续，但排期（展览、演出、课程）的固定说法是 run" },
+        { "word": "continues", "why_wrong": "continue 是一般意义的「继续」，不用于说明展期到哪天" },
+        { "word": "opens", "why_wrong": "open 是「开幕」，与「一直开到三月底」的持续含义相反" }
+      ],
+      "grading": ["是否给出 run（三单 runs）", "是否理解说明排期用 run until / run for"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s5",
+      "prompt": "英语里说「去跑一圈」是 go for a ____；跑五英里那一趟叫 a five-mile ____。填这个名词。",
+      "answer": "run",
+      "distractors": [
+        { "word": "running", "why_wrong": "go for a running 不成立；running 是动名词，不能这样计量" },
+        { "word": "race", "why_wrong": "race 是比赛，要分名次；这里只是自己去跑一趟" },
+        { "word": "jog", "why_wrong": "jog 是慢跑这个动作，a five-mile jog 也成立，但题干问的是通用名词 run" }
+      ],
+      "grading": ["名词义可数：a run / a five-mile run", "go for a run 这一固定搭配"],
+      "conceal_until_answer": true
+    }
+  ]
+}

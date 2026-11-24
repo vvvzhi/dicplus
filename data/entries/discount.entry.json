@@ -1,0 +1,134 @@
+{
+  "headword": "discount",
+  "pos_forms": [
+    { "form": "discounted", "tag": "past" },
+    { "form": "discounted", "tag": "pp" },
+    { "form": "discounts", "tag": "3sg" },
+    { "form": "discounting", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/ˈdɪs.kaʊnt/",
+    "amE": "/ˈdɪs.kaʊnt/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "money and trade",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "an amount taken off the usual price of something",
+      "definition_zh": "折扣；从原价里减掉的金额（比例或数额）",
+      "register": ["中性"],
+      "grammar": { "countability": "可数", "colligation": ["a 10% discount", "at a discount", "give sb a discount"] },
+      "examples": [
+        {
+          "en": "Students get a 20% discount on all books in the store.",
+          "zh": "学生在店里买书一律打八折。",
+          "context": "学生优惠"
+        },
+        {
+          "en": "The jacket was sold at a discount because it had a small mark.",
+          "zh": "那件夹克因为有个小瑕疵，是打折卖出去的。",
+          "context": "清仓处理"
+        }
+      ],
+      "chunks": ["a 20% discount", "at a discount", "give sb a discount", "student discount"],
+      "translation_type": "近义词",
+      "note": "这里的数字是「减掉的部分」，不是「实付比例」：a 20% discount 是中文的「八折」，不是「两折」。中文说「打几折」，英文说减掉百分之几，方向正好相反。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "definition_en": "to reduce the price of something for sale",
+      "definition_zh": "打折出售；把（商品）降价",
+      "register": ["中性", "术语"],
+      "grammar": { "transitivity": "及物", "colligation": ["~ sth (by 10%)", "heavily discounted"] },
+      "examples": [
+        {
+          "en": "The shop discounts all winter coats in January.",
+          "zh": "这家店一月份把冬装大衣全部打折。",
+          "context": "季末促销"
+        }
+      ],
+      "chunks": ["heavily discounted", "discounted price", "discount sth by 10%"],
+      "translation_type": "近义词",
+      "note": "名词重音在前 /ˈdɪs.kaʊnt/，动词重音在后 /dɪsˈkaʊnt/——这是这个词唯一需要靠重音区分词性的地方。"
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "definition_en": "to think that something is probably not true or not worth considering",
+      "definition_zh": "认为（说法、传闻）不可信、不必当真",
+      "register": ["正式"],
+      "grammar": { "transitivity": "及物", "colligation": ["~ a claim/theory/rumour"] },
+      "examples": [
+        {
+          "en": "Analysts discounted the rumour as market noise.",
+          "zh": "分析师认为那则传闻不过是市场噪音，不予采信。",
+          "context": "财经评论"
+        }
+      ],
+      "chunks": ["discount a claim", "discount the possibility", "be discounted as"],
+      "translation_type": "无对应词",
+      "note": "中文没有单词对应。「打折扣地看待」只是意译，且带贬义；discount 在此是中性的判断动作，不必含「瞧不起」。"
+    }
+  ],
+  "memory": {
+    "core_image": "价签上原价被划掉，旁边写上少收的那笔钱。",
+    "mnemonic": {
+      "text": "dis（去掉）+ count（数）：从数里去掉一截——去掉的那笔钱就是 discount。义项 s3 同理：把一条说法从「可信的数」里划掉。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["reduction", "deduction"],
+      "antonyms": ["markup", "surcharge"],
+      "hyponyms": [],
+      "derivatives": ["discounted", "discounter"],
+      "root_affix": "dis-（去除）+ count（计算）"
+    },
+    "contrast": [
+      {
+        "with": "bargain",
+        "distinction": "discount 是「减掉的那个数」，bargain 是「买到的那件划算的东西」。前者可量化，后者是评价。",
+        "l1_interference": "*I got a 20% bargain.* → I got a 20% discount. / It was a real bargain."
+      },
+      {
+        "with": "sale",
+        "distinction": "discount 是减让额本身；sale 是促销这件事或一次售出。on sale 是「在促销」，at a discount 是「按折后价」。",
+        "l1_interference": "*The shop is at a discount this week.* → The shop is having a sale this week. / Everything is at a discount."
+      },
+      {
+        "with": "off",
+        "distinction": "20% off 与 a 20% discount 同义，但 off 是副词/介词，不能当名词用，也不能与 discount 叠用。",
+        "l1_interference": "*a 20% discount off* → a 20% discount / 20% off"
+      },
+      {
+        "with": "deal",
+        "distinction": "deal 是整笔交易或协议；discount 只是这笔交易里的价格减让。签下 deal 时不一定有 discount。",
+        "l1_interference": "*We signed a 10% discount with them.* → We signed a deal with them. / We got a 10% discount."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+1+3+5+3)/6=2.67 → D0=1+0.9×2.67=3.4；S0=2.5×e^(-0.35×(2.67-2))=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

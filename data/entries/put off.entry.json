@@ -1,0 +1,149 @@
+{
+  "headword": "put off",
+  "pos_forms": [
+    { "form": "put off", "tag": "past" },
+    { "form": "put off", "tag": "pp" },
+    { "form": "putting off", "tag": "ing" },
+    { "form": "puts off", "tag": "3sg" }
+  ],
+  "phonetics": {
+    "brE": "/ˌpʊt ˈɒf/",
+    "amE": "/ˌpʊt ˈɔːf/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "time and delay",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to delay something to a later time or date, or decide not to do it now",
+      "definition_zh": "推迟、延后（改到更晚的时间）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["put off a meeting", "put sth off until tomorrow", "put off doing sth"]
+      },
+      "examples": [
+        {
+          "en": "They put the meeting off until Thursday because two people were away.",
+          "zh": "两个人不在，他们把会推迟到了周四。",
+          "context": "办公室"
+        },
+        {
+          "en": "Don't put off booking the tickets—they get more expensive.",
+          "zh": "别拖着不订票，越拖越贵。",
+          "context": "旅行计划"
+        }
+      ],
+      "chunks": ["put off a meeting", "put sth off until", "put off doing sth", "put off a decision"],
+      "translation_type": "近义词",
+      "note": "原型义，对应中文「推迟」。宾语是代词时必须夹在中间：put it off，不能说 *put off it*。后接动作要用动名词：put off making a decision，不用 *put off to make*。"
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "definition_en": "to make someone lose interest, or to make them feel that they do not want something",
+      "definition_zh": "使反感、使失去兴趣（让人不想再碰）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["put sb off sth", "put sb off doing sth", "be put off by sth", "put you off your food"]
+      },
+      "examples": [
+        {
+          "en": "The smell in the kitchen quite put me off my lunch.",
+          "zh": "厨房里那股味让我一点胃口都没了。",
+          "context": "餐厅"
+        },
+        {
+          "en": "Don't let one bad review put you off trying the place.",
+          "zh": "别因为一条差评就不想去试那家店。",
+          "context": "选餐厅"
+        }
+      ],
+      "chunks": ["put sb off sth", "be put off by sth", "put you off your food", "put sb off doing sth"],
+      "translation_type": "近义词",
+      "note": "这一义项与「推迟」完全不同，靠宾语结构区分：put off ＋ 事/时间 = 推迟；put sb off sth = 让某人不想再做某事。put me off my lunch 是固定说法（倒了胃口），不能说 *put me off to eat lunch*。"
+    }
+  ],
+  "memory": {
+    "core_image": "桌上那张待办纸条被推到桌子另一头，越推越远。",
+    "mnemonic": {
+      "text": "put（放）+ off（离开）= 把它放远了。时间上放远就是推迟，心里放远就是不想碰了——两个义项共用「推远」这一个动作。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["postpone", "delay", "defer", "deter"],
+      "antonyms": ["bring forward", "go ahead with"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "put（放置）+ off（离开、远离）"
+    },
+    "contrast": [
+      {
+        "with": "postpone",
+        "sense_id": "s1",
+        "distinction": "postpone 是正式的「推迟」，多用于会议、活动、决定，且宾语不能拆开（postpone it 而不是 *postpone it off*）；put off 更口语，代词宾语必须夹在中间（put it off）。",
+        "l1_interference": "*We postponed off the meeting.* → We postponed the meeting. / We put the meeting off."
+      },
+      {
+        "with": "give up",
+        "sense_id": "s1",
+        "distinction": "give up 是彻底放弃、不再做（give up smoking）；put off 只是往后推，事情仍然要做。一个是取消，一个是延后。",
+        "l1_interference": "*I put off smoking last year.* （想表达戒烟）→ I gave up smoking last year."
+      },
+      {
+        "with": "put out",
+        "sense_id": "s1",
+        "distinction": "put out 是熄灭（put out the fire）或「给人添麻烦」；与 put off 只差一个介词，意义毫不相干。",
+        "l1_interference": "*They put out the meeting until Friday.* → They put off the meeting until Friday."
+      },
+      {
+        "with": "carry out",
+        "sense_id": "s1",
+        "distinction": "carry out 是「动手做完」（执行计划、命令、研究）；put off 是「往后推」，事情还没做。同一个人对同一件事，先 put off，最后才 carry out。",
+        "l1_interference": "*They put out the plan until next month.* （想表达推迟计划）→ They put off the plan until next month."
+      },
+      {
+        "with": "put off（代词位置）",
+        "sense_id": "s1",
+        "distinction": "宾语是代词时必须夹在动词与副词之间：put it off / put them off。*put off it* 是高频错误，因为中文「推迟它」是把宾语放在后面。",
+        "l1_interference": "*We decided to put off it.* → We decided to put it off."
+      },
+      {
+        "with": "deter",
+        "sense_id": "s2",
+        "distinction": "deter 是「（用威慑）阻止某人做某事」，宾语后接 from doing，语气正式、带威慑意味；put off 只是让人不想做，语气轻得多。",
+        "l1_interference": "*The high price put off him from buying.* → The high price put him off buying. / The high price deterred him from buying."
+      },
+      {
+        "with": "put down",
+        "sense_id": "s2",
+        "distinction": "put down 是「放下、写下」或「贬低某人」；put off 在 put sb off sth 里是「使不想吃/不想做」。胃口那层意思不能换成 put down。",
+        "l1_interference": "*That smell put me down my lunch.* → That smell put me off my lunch."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(2+3+2+3+4+4)/6=3.0 → D0=1+0.9×3.0=3.7；S0=2.5×e^(-0.35×(3.0-2))=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

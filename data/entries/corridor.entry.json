@@ -1,0 +1,126 @@
+{
+  "headword": "corridor",
+  "pos_forms": [
+    { "form": "corridors", "tag": "pl" }
+  ],
+  "phonetics": {
+    "brE": "/ˈkɒr.ɪ.dɔːr/",
+    "amE": "/ˈkɔːr.ə.dɚ/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "buildings and spaces",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a long narrow passage inside a building, with rooms opening off it",
+      "definition_zh": "走廊、楼道（楼内两侧开着门的通道）",
+      "register": ["中性"],
+      "grammar": { "countability": "可数", "colligation": ["down the corridor", "at the end of the corridor", "a corridor of rooms"] },
+      "examples": [
+        {
+          "en": "Her office is at the end of the corridor on the left.",
+          "zh": "她的办公室在走廊尽头左手边。",
+          "context": "办公楼指路"
+        },
+        {
+          "en": "I could hear footsteps in the corridor outside my room.",
+          "zh": "我能听见门外楼道里有脚步声。",
+          "context": "住酒店"
+        }
+      ],
+      "chunks": ["down the corridor", "at the end of the corridor", "a long corridor"],
+      "translation_type": "近义词",
+      "note": "指两侧有房间的楼内通道。座位与座位之间的过道、超市货架之间的通道是 aisle，不是 corridor——中文「过道」把两者混在一个词里。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "a narrow strip of land or air that people or goods must pass through",
+      "definition_zh": "（连接两片区域的）狭长通道、地带",
+      "register": ["术语"],
+      "grammar": { "countability": "可数", "colligation": ["a humanitarian corridor", "an air corridor", "the Khyber corridor"] },
+      "examples": [
+        {
+          "en": "Aid agencies asked both sides to keep a humanitarian corridor open.",
+          "zh": "援助机构要求双方保持人道主义通道畅通。",
+          "context": "国际新闻"
+        }
+      ],
+      "chunks": ["a humanitarian corridor", "an air corridor", "a land corridor"],
+      "translation_type": "近义词",
+      "note": "这条义项是「地理/政治通道」，不是楼内的。新闻里的 corridor 多指这条，别按「楼道」理解。"
+    },
+    {
+      "id": "s3",
+      "pos": "phrase",
+      "definition_en": "the places where people with real power work and meet",
+      "definition_zh": "权力中心、权力圈（政商决策者活动的场所）",
+      "register": ["正式", "贬"],
+      "grammar": { "transitivity": "n/a", "colligation": ["the corridors of power", "walk the corridors of power"] },
+      "examples": [
+        {
+          "en": "The decision was made in the corridors of power, not in parliament.",
+          "zh": "这个决定是在权力圈里做出的，不是在议会。",
+          "context": "政治评论"
+        }
+      ],
+      "chunks": ["the corridors of power", "walk the corridors of power"],
+      "translation_type": "无对应词",
+      "note": "固定说法 corridors of power，几乎只用复数。中文「权力走廊」是直译，能懂但不地道；要表达「权力圈」更常用 the corridors of power 或 those in power。"
+    }
+  ],
+  "memory": {
+    "core_image": "一条长长的楼道，两侧一扇扇门排过去。",
+    "mnemonic": {
+      "text": "corridor 和 run 同源：一条「跑道」式的长通道。记住「长 + 窄 + 两侧有门」三个特征，就能和 aisle（座位间过道）、hallway（门厅）分开。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["hallway", "passage", "passageway"],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "cor-（共同）+ ridor（跑，同 run）——「跑动的地方」[?]"
+    },
+    "contrast": [
+      {
+        "with": "aisle",
+        "distinction": "aisle 是座位之间、货架之间的通道，两侧是座位或商品；corridor 是楼内通道，两侧是房间。飞机上永远说 aisle，不说 corridor。",
+        "l1_interference": "*Please keep the corridor clear.* （在飞机上）→ Please keep the aisle clear. / *an aisle seat* 不能换成 *a corridor seat*"
+      },
+      {
+        "with": "hallway",
+        "distinction": "hallway 更口语，多指进门那段门厅或家里的过道；corridor 更正式，用于学校、医院、办公楼这类长楼道。",
+        "l1_interference": "*the hospital hallway* （指长楼道）→ the hospital corridor"
+      },
+      {
+        "with": "passage",
+        "distinction": "passage 更泛，可指任何穿行的通路（含地下通道、书中段落）；corridor 一定是建筑物内或地理上的狭长带状空间。",
+        "l1_interference": "*a narrow corridor between the mountains* → a narrow passage between the mountains"
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 1,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(3+1+1+2+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×(2.17-2))=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": ["memory.network.root_affix"]
+  }
+}

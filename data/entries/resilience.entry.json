@@ -1,0 +1,143 @@
+{
+  "headword": "resilience",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/rɪˈzɪl.i.əns/",
+    "amE": "/rɪˈzɪl.jəns/"
+  },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "character and attitude",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the ability to recover quickly after something bad happens, such as an illness, a loss, or a shock",
+      "definition_zh": "（人）复原力——遭受打击后能较快恢复过来的能力",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["build resilience", "show resilience", "resilience in the face of sth", "emotional resilience"]
+      },
+      "examples": [
+        {
+          "en": "What struck me was the resilience of the families after the flood.",
+          "zh": "洪水过后那些家庭的复原力让我印象很深。",
+          "context": "灾后报道"
+        },
+        {
+          "en": "Children who have one steady adult in their lives tend to show more resilience.",
+          "zh": "生活里有一个稳定大人的孩子，往往更能扛。",
+          "context": "儿童心理"
+        }
+      ],
+      "chunks": ["show resilience", "build resilience", "resilience in the face of sth", "emotional resilience"],
+      "translation_type": "近义词",
+      "note": "核心是「恢复」，不是「承受」。中文「韧性」既指扛得住（toughness）也指缓得过来（resilience），英文只指后者：一个人可以很能忍（tough）却恢复不了。所以 *He has strong resilience, he never breaks down* 里若强调「从不倒下」，那是 toughness；resilience 是「倒下之后弹回来」。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "the ability of a material or structure to spring back into shape after being bent or pressed",
+      "definition_zh": "（材料、结构上的）回弹性——受压变形后能弹回原状",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["the resilience of the material", "high resilience", "lose resilience"]
+      },
+      "examples": [
+        {
+          "en": "The resilience of the foam depends on how quickly it returns to its original thickness.",
+          "zh": "这种泡沫的回弹性取决于它多快恢复到原厚度。",
+          "context": "材料测试"
+        }
+      ],
+      "chunks": ["high resilience", "the resilience of the material", "lose resilience"],
+      "translation_type": "近义词",
+      "note": "物理义与 s1 共用同一意象（压下去再弹回来），但只用于材料。中文「弹性」在物理上更常说 elasticity；resilience 强调「恢复原状」，elasticity 强调「能被拉伸」。"
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "definition_en": "the ability of a system, company, or city to keep working or recover quickly when it is hit by a shock",
+      "definition_zh": "（系统、企业、城市的）抗冲击能力——受冲击后仍能运转或快速恢复",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["supply chain resilience", "build resilience into sth", "the resilience of the system", "climate resilience"]
+      },
+      "examples": [
+        {
+          "en": "The pandemic exposed how little resilience the supply chain had.",
+          "zh": "疫情暴露出这条供应链的抗冲击能力有多弱。",
+          "context": "供应链报告"
+        },
+        {
+          "en": "Cities are being redesigned for climate resilience.",
+          "zh": "城市正按气候适应能力重新设计。",
+          "context": "城市规划"
+        }
+      ],
+      "chunks": ["supply chain resilience", "build resilience into sth", "climate resilience", "the resilience of the system"],
+      "translation_type": "无对应词",
+      "note": "中文没有稳定的单字对译，政务文本常译作「韧性」或「抗风险能力」，但「韧性」在中文里更偏「能扛」而非「能恢复」。用于系统时重点是「受冲击后还能运转」，不是「不会受冲击」（那是 robustness）。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个橡胶球被按扁在桌上，一松手立刻弹回原样。",
+    "mnemonic": {
+      "text": "re-（回）+ sil（跳，同 salient 的 sal-）+ -ence = 跳回来。词根 sil/sal 就是「跳」：assail 扑上去、salient 跳出来的。压下去能跳回来，就是 resilience。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["toughness", "adaptability", "grit"],
+      "antonyms": ["fragility", "vulnerability"],
+      "hyponyms": ["emotional resilience", "supply chain resilience", "climate resilience"],
+      "derivatives": ["resilient", "resiliently"],
+      "root_affix": "re-（回）+ salire（跳，拉丁语）+ -ence（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "toughness",
+        "distinction": "toughness 是「扛得住、不垮」，习惯把痛苦忍下去；resilience 是「垮了之后能弹回来」。两者可以分离：有人极能忍却始终走不出来，有人当场崩溃但恢复得很快。",
+        "l1_interference": "*She is very resilient—she never shows any pain.* （强调不表露）→ She is very tough—she never shows any pain."
+      },
+      {
+        "with": "robustness",
+        "distinction": "robustness 是「不容易被击坏」（防住冲击），resilience 是「被击坏之后能恢复」。系统设计里前者防故障发生，后者是故障发生后还能跑。",
+        "l1_interference": "*We need more resilience so that the attack never succeeds.* （想防住攻击）→ We need more robustness so that the attack never succeeds."
+      },
+      {
+        "with": "endurance",
+        "distinction": "endurance 是「长时间坚持的能力」（耐力），时间跨度是重点；resilience 是「受创后的恢复速度」。跑马拉松靠 endurance，灾后重建靠 resilience。",
+        "l1_interference": "*His resilience in the marathon was impressive.* → His endurance in the marathon was impressive."
+      },
+      {
+        "with": "resiliency",
+        "distinction": "resiliency 是美式的变体，意思相同但少见，正式文本统一用 resilience；同一篇里混用两种拼法会被视为不严谨。",
+        "l1_interference": "*The resiliency of the community* → The resilience of the community"
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 4,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.41,
+      "initial_difficulty": 4.3,
+      "derivation": "mean=(4+4+4+3+4+3)/6=3.67 → D0=1+0.9×3.67=4.3；S0=2.5×e^(-0.35×(3.67-2))=1.41d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "headword": "draw",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "他在信封背面用笔勾出线条，指给我看怎么走。这个动词的原形是？",
+      "answer": "draw",
+      "distractors": [
+        { "word": "paint", "why_wrong": "paint 是用颜料涂面；用笔勾线条是 draw" },
+        { "word": "write", "why_wrong": "write 是写字，不是画出图形" },
+        { "word": "sketch", "why_wrong": "sketch 是速写、草稿，与 draw 接近但更限定「快速粗略」" }
+      ],
+      "grading": ["是否给出 draw", "是否与 paint（用颜料涂）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "He ____ a map on the back of an envelope to show me the way.",
+      "answer": "drew",
+      "distractors": [
+        { "word": "drawed", "why_wrong": "不存在这个形式：draw 的过去式是 drew" },
+        { "word": "drawn", "why_wrong": "drawn 是过去分词，不能单独作谓语；过去式用 drew" },
+        { "word": "painted", "why_wrong": "painted 是用颜料涂；信封背面的线条是画出来的" }
+      ],
+      "grading": ["过去式 drew（不是 *drawed*）", "区分 drew 与 drawn"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清这个展览吸引了全国各地的人前来，用了动词 draw 的过去式。写一句英文。",
+      "answer": "The exhibition drew crowds from all over the country.",
+      "distractors": [],
+      "grading": [
+        "draw a crowd 这一搭配",
+        "过去式 drew，不加 -ed",
+        "句子确实用到 draw 的屈折形式"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "睡前她把窗帘平稳地拉上，让屋里变暗。这个动词是？",
+      "answer": "draw",
+      "distractors": [
+        { "word": "pull", "why_wrong": "pull 是通用词，也能懂，但「拉窗帘」的固定说法是 draw the curtains" },
+        { "word": "drag", "why_wrong": "drag 是拖着磨蹭地拉，带阻力感，窗帘是轻快拉上的" },
+        { "word": "close", "why_wrong": "close 只表示「关上」，不含「拉」这个动作方向" }
+      ],
+      "grading": ["draw the curtains 这一搭配", "是否与 pull（通用）/ drag（拖拽）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "他的言论招来广泛批评。用 His comments ____ widespread criticism，填这个动词（过去式）。",
+      "answer": "drew",
+      "distractors": [
+        { "word": "attracted", "why_wrong": "attract criticism 语法可通但不地道；新闻里固定用 draw criticism" },
+        { "word": "caused", "why_wrong": "cause 强调因果关系（导致），不带「被拉过来」的意象，且不常用于 criticism 这一搭配" },
+        { "word": "received", "why_wrong": "receive criticism 是「接到批评」，方向被动；draw 是「招来」，主动性强" }
+      ],
+      "grading": ["draw criticism 这一搭配", "是否与 cause（导致）/ receive（接到）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "体育报道：两队一比一战平。英式英语用哪个动词？",
+      "answer": "draw",
+      "distractors": [
+        { "word": "tie", "why_wrong": "tie 是美式说法，意思相同；英式体育报道用 draw" },
+        { "word": "equal", "why_wrong": "equal 是形容词「相等的」，不能这样作动词表示打平" },
+        { "word": "balance", "why_wrong": "balance 是「平衡」，不表示比分相同" }
+      ],
+      "grading": ["是否给出 draw（英式）", "是否知道美式对应 tie"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s5",
+      "prompt": "今天早上他从账户里取了二百镑。英式英语里「取钱」用哪个动词？",
+      "answer": "draw",
+      "distractors": [
+        { "word": "withdraw", "why_wrong": "withdraw 也对，是美式更常用的说法；英式日常多说 draw out" },
+        { "word": "take", "why_wrong": "take money 是「拿走钱」，不特指从账户里取出" },
+        { "word": "borrow", "why_wrong": "borrow 是借，取自己的钱不是借" }
+      ],
+      "grading": ["是否给出 draw（draw out / draw money from）", "是否与 withdraw（美式）/ borrow（借）区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

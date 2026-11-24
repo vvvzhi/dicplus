@@ -1,0 +1,66 @@
+{
+  "headword": "shelf",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "墙上钉着一块横板，书一本本立在上面。这块「放东西的平板」用哪个名词？",
+      "answer": "shelf",
+      "distractors": [
+        { "word": "bookcase", "why_wrong": "bookcase 是整件带层板的家具；这里说的是其中一块板" },
+        { "word": "rack", "why_wrong": "rack 是有钩子或格子的支架，东西挂或插在里面；书是立在平面上的" },
+        { "word": "board", "why_wrong": "board 泛指板子，不暗示「固定在墙上用来放东西」这个用途" }
+      ],
+      "grading": ["是否给出名词 shelf", "是否误用 bookcase 指单层板"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Three ____ of books fell over when the cat jumped up.",
+      "answer": "shelves",
+      "distractors": [
+        { "word": "shelfs", "why_wrong": "以 -f 结尾的这类词要变 f 为 v 再加 es，同 leaf→leaves、knife→knives" },
+        { "word": "shelfes", "why_wrong": "只加 es 而没做 f→v 的变化，拼写仍错" },
+        { "word": "shelf", "why_wrong": "Three 后面要复数，单数 shelf 语法不成立" }
+      ],
+      "grading": ["是否变 f 为 v 再加 es", "是否与 leaf / knife / half 同族"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你把罐子放回厨房柜子最上面那一层。用 shelf 写一句英文。",
+      "answer": "I put the jars back on the top shelf.",
+      "distractors": [],
+      "grading": [
+        "用 on the shelf 而非 in the shelf",
+        "shelf 用单数（只指那一层）",
+        "未写成 *on the top bookcase*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "海洋石油钻井多在近岸海底那片平缓台地上进行，那片台地从大陆边缘一直延伸到深海。这个地质术语是？",
+      "answer": "continental shelf",
+      "distractors": [
+        { "word": "coastal shelf", "why_wrong": "coastal shelf 不是地质术语的标准说法；正式名称是 continental shelf" },
+        { "word": "oceanic shelf", "why_wrong": "oceanic 指「海洋的」，与「大陆边缘」这个界定不符" }
+      ],
+      "grading": ["是否给出完整术语 continental shelf", "是否知道单说 shelf 不作地质术语"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "公司那个扩建方案两年前就放着不动了，一直没再推进。用 on the ____ 表示「搁置」。",
+      "answer": "shelf",
+      "distractors": [
+        { "word": "shelve", "why_wrong": "shelve 是动词，不能放在 the 后面；此处需要名词" },
+        { "word": "table", "why_wrong": "on the table 在美式里反而表示「提上日程、正在讨论」，与搁置相反" }
+      ],
+      "grading": ["是否给出 on the shelf", "是否混淆 shelve（动词）", "是否知道 on the table 意思相反"],
+      "conceal_until_answer": true
+    }
+  ]
+}

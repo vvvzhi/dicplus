@@ -1,0 +1,68 @@
+{
+  "headword": "give in",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "孩子吵了两个小时要再住一晚，你本来不同意，最后还是让步了。这个短语是？",
+      "answer": "give in",
+      "distractors": [
+        { "word": "give up", "why_wrong": "give up 是自己不再做某事（戒烟、放弃尝试），没有对手；这里是向对方让步" },
+        { "word": "give out", "why_wrong": "give out 是分发（give out leaflets）或耗尽、垮掉" },
+        { "word": "give away", "why_wrong": "give away 是白送或泄露（give away a secret），不含「让步」" }
+      ],
+      "grading": ["是否给出 give in", "是否与 give up（自己放弃）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The government refused to ____ the strikers' demands.",
+      "answer": "give in to",
+      "distractors": [
+        { "word": "give up", "why_wrong": "give up 不能带 to：*give up to the demands* 不成立；且它不表示向对方妥协" },
+        { "word": "give in", "why_wrong": "少了 to：give in 是不及物，接对象必须用 to 引出" },
+        { "word": "give back", "why_wrong": "give back 是归还（give back the book），与让步无关" }
+      ],
+      "grading": ["give in to + 对象 这一结构", "是否记得 to 不能省"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：同事一直劝你换方案，你坚持了半天，最后接受了他们的版本。用 give in 写一句英文。",
+      "answer": "I held out for a while, but in the end I gave in and used their version.",
+      "distractors": [],
+      "grading": [
+        "give in 的过去式 gave in（不是 *gived in*）",
+        "体现出「有对手、被说服」这层，而不是自己单方面放弃",
+        "不写成 give up their version"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "老师催作业：论文最迟周五交上来。这里「交上去」用哪个短语？Please ____ your essays ____ by Friday.",
+      "answer": "give in",
+      "distractors": [
+        { "word": "give away", "why_wrong": "give away 是白送、送人，交作业不是送礼" },
+        { "word": "give off", "why_wrong": "give off 是散发出（气味、热量），与交作业无关" },
+        { "word": "give out", "why_wrong": "give out 是分发（往下发），方向相反：交上去是往上交" }
+      ],
+      "grading": ["是否给出 give in", "是否认出这是「上交」义，不是「让步」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：你上周递了辞呈，周五正式离职。用 give in 写一句英文说明这件事。",
+      "answer": "I gave in my notice last week and left on Friday.",
+      "distractors": [],
+      "grading": [
+        "give in your notice 这一固定说法",
+        "宾语是交给别人的东西（notice / form / homework）",
+        "过去式 gave，不是 *gived*"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

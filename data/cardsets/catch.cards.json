@@ -1,0 +1,94 @@
+{
+  "headword": "catch",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "他把钥匙扔过来，你伸手在空中把它拦住。这个动词的原形是？",
+      "answer": "catch",
+      "distractors": [
+        { "word": "hold", "why_wrong": "hold 是接住之后持续握着；题干说的是拦住的那一下" },
+        { "word": "take", "why_wrong": "take 是拿起、取走，不含「飞过来的东西」这层" },
+        { "word": "grab", "why_wrong": "grab 是猛地抓住（带突然性），接飞来的东西用 catch 更准" }
+      ],
+      "grading": ["是否给出 catch", "是否与 hold（持续握）/ grab（猛抓）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "He threw the keys and I ____ them with one hand.",
+      "answer": "caught",
+      "distractors": [
+        { "word": "catched", "why_wrong": "不存在这个形式：catch 的过去式是 caught" },
+        { "word": "catch", "why_wrong": "题干是过去发生的事，要用过去式 caught" },
+        { "word": "held", "why_wrong": "held 是「握着」，接住的那一下是 caught" }
+      ],
+      "grading": ["过去式 caught（不是 *catched*）", "与 held（持续握）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：说清你被旁边坐着的孩子传染了感冒。用 catch 写一句英文。",
+      "answer": "I caught a cold from the child I sit next to.",
+      "distractors": [],
+      "grading": [
+        "catch a cold 这一搭配",
+        "catch sth from sb 表示从谁那儿传染上",
+        "过去式 caught，不加 -ed"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "你一路跑，刚好在 7:40 那班开走前登上车。这个动词是？",
+      "answer": "catch",
+      "distractors": [
+        { "word": "board", "why_wrong": "board 是登机、上船的动作，不含「赶在开走前」这层" },
+        { "word": "take", "why_wrong": "take a train 是「坐某班车」，可以指任意一班，不强调赶时间" },
+        { "word": "wait", "why_wrong": "wait 是等车，方向相反" }
+      ],
+      "grading": ["是否给出 catch", "是否与 board（登乘动作）/ take（乘坐）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "医生说这病只在同一房间待着不会传染上。描述「染上会传染的病」，用哪个动词？",
+      "answer": "catch",
+      "distractors": [
+        { "word": "get", "why_wrong": "get 用于不传染的毛病（get a headache）；传染性的病用 catch" },
+        { "word": "infect", "why_wrong": "infect 是「使别人感染」，主语是病源；自己被感染用 catch" },
+        { "word": "suffer", "why_wrong": "suffer 是「受……之苦」，不表示被传染上" }
+      ],
+      "grading": ["是否给出 catch", "是否与 get（非传染）/ infect（传染给别人）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "老师当场发现他正在抄旁边同学的卷子。这个动词是？The teacher ____ him copying.",
+      "answer": "caught",
+      "distractors": [
+        { "word": "found", "why_wrong": "find 是「发现」的通用词，但不带「当场抓住」的意味" },
+        { "word": "saw", "why_wrong": "saw 只表示看见，不含「抓个正着、要追究」这层" },
+        { "word": "discovered", "why_wrong": "discover 用于发现未知事物，不用于抓现行" }
+      ],
+      "grading": ["catch sb doing sth 这一句式（用现在分词）", "是否与 find（通用发现）/ see（看见）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s5",
+      "prompt": "初次见面，对方说了名字但你没听清，客气地请再说一遍。用 Sorry, I didn't ____ your name，填这个动词。",
+      "answer": "catch",
+      "distractors": [
+        { "word": "understand", "why_wrong": "*didn't understand your name* 听起来像在说对方表达不清；没听清用 catch 更礼貌" },
+        { "word": "hear", "why_wrong": "hear 是生理上的「听见」，不需要用力；听见并分辨出内容用 catch" },
+        { "word": "listen", "why_wrong": "listen 是主动倾听这个动作，此处说的是没分辨出内容" }
+      ],
+      "grading": ["didn't catch 这一礼貌说法", "是否与 understand（没理解）/ hear（生理听见）区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

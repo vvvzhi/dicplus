@@ -1,0 +1,37 @@
+{
+  "headword": "bargain",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "在集市上花半价买到一个皮包，这个「买得划算的东西」用哪个词？",
+      "answer": "bargain",
+      "distractors": [
+        { "word": "discount", "why_wrong": "discount 是折扣的「比例/减价额」这个数，不是买到的那件东西" },
+        { "word": "cheap", "why_wrong": "cheap 是形容词，形容价格低；这里要名词" },
+        { "word": "sale", "why_wrong": "sale 指「促销活动」，不评价这笔交易是否划算" }
+      ],
+      "grading": ["是否给出名词形式 bargain", "是否混淆 discount / sale"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "At that price the coat was a real ____.",
+      "answer": "bargain",
+      "distractors": [
+        { "word": "discount", "why_wrong": "a real discount 语法可通但语义是「真正的折扣」，与「划算」的评价义不符" },
+        { "word": "cheap", "why_wrong": "a real cheap 语法错误，cheap 不作名词" }
+      ],
+      "grading": ["是否为固定搭配 a real bargain"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你在集市把 200 元的包砍到 120 元。用 bargain 写一句英文。",
+      "answer": "I bargained the price down to 120 yuan.",
+      "distractors": [],
+      "grading": ["bargain 作动词并搭配 down / to", "时态与语域自然", "未误用 discount 作动词"],
+      "conceal_until_answer": true
+    }
+  ]
+}

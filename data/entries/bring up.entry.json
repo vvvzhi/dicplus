@@ -1,0 +1,137 @@
+{
+  "headword": "bring up",
+  "pos_forms": [
+    { "form": "brought up", "tag": "past" },
+    { "form": "brought up", "tag": "pp" },
+    { "form": "bringing up", "tag": "ing" },
+    { "form": "brings up", "tag": "3sg" }
+  ],
+  "phonetics": {
+    "brE": "/ˌbrɪŋ ˈʌp/",
+    "amE": "/ˌbrɪŋ ˈʌp/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "upbringing and topics",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to take care of a child until they are an adult, teaching them how to behave",
+      "definition_zh": "抚养、养育（把孩子带大并教他做人）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["bring up children", "be brought up by sb", "bring sb up to do sth", "born and brought up in"]
+      },
+      "examples": [
+        {
+          "en": "She was brought up by her grandparents in a small town.",
+          "zh": "她是由祖父母在一个小镇上带大的。",
+          "context": "人物介绍"
+        },
+        {
+          "en": "They brought their children up to be polite to strangers.",
+          "zh": "他们把孩子教得对陌生人也有礼貌。",
+          "context": "家庭"
+        }
+      ],
+      "chunks": ["be brought up by", "bring up children", "born and brought up in", "bring sb up to do sth"],
+      "translation_type": "近义词",
+      "note": "常用被动：was brought up in ...。宾语是人（孩子），且代词必须夹中间：bring them up。与 raise 的区别：raise 在美式最常用，bring up 英式更常见且更强调「教养成什么样的人」。"
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "definition_en": "to start talking about a subject that needs to be discussed",
+      "definition_zh": "提出（把话题拿出来谈）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["bring up a topic", "bring up the subject", "bring sth up at a meeting", "don't bring that up"]
+      },
+      "examples": [
+        {
+          "en": "I didn't want to bring up the money question in front of his parents.",
+          "zh": "我不想在他父母面前提钱的事。",
+          "context": "家庭聚餐"
+        },
+        {
+          "en": "She brought the subject up again at the end of the meeting.",
+          "zh": "会议快结束时她又把这事提了出来。",
+          "context": "工作会议"
+        }
+      ],
+      "chunks": ["bring up a topic", "bring up the subject", "bring sth up at a meeting", "bring up the question of"],
+      "translation_type": "近义词",
+      "note": "宾语是话题（topic、subject、question、issue），代词夹中间：bring it up。与 mention 的区别：mention 只是顺口说到，bring up 是特意把它摆到桌面上要讨论。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只手从桌上把两样东西托起来：一个孩子，一个话题。",
+    "mnemonic": {
+      "text": "bring（带）+ up（向上）：把孩子从婴儿一路带到成年，是「养大」；把话题从心里带到桌面上，是「提出」。共同点是「托上来」——托的是人还是话，看宾语。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["raise", "rear", "mention", "broach"],
+      "antonyms": ["drop", "leave alone"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "bring（带来）+ up（向上）"
+    },
+    "contrast": [
+      {
+        "with": "raise",
+        "sense_id": "s1",
+        "distinction": "raise 在美式最常用，且不能拆开宾语（raise them）；bring up 在英式更常见，代词必须夹中间（bring them up）。两者在「养育」义上基本等义。",
+        "l1_interference": "*She brought up them alone.* → She brought them up alone. / She raised them alone."
+      },
+      {
+        "with": "grow up",
+        "sense_id": "s1",
+        "distinction": "grow up 是孩子自己长大（不及物，主语是孩子）；bring up 是父母把孩子养大（及物，主语是父母）。中文「我是在北京长大的」用 grow up，不能说 *I was brought up by myself*。",
+        "l1_interference": "*I brought up in Beijing.* → I grew up in Beijing. / I was brought up in Beijing."
+      },
+      {
+        "with": "educate",
+        "sense_id": "s1",
+        "distinction": "educate 偏指学校教育与知识传授；bring up 指家庭里的抚养与教养，包含举止、习惯。说「养大」用 bring up，说「受教育」用 educate。",
+        "l1_interference": "*He was educated by his grandmother in the countryside.* （指带大）→ He was brought up by his grandmother in the countryside."
+      },
+      {
+        "with": "bring out",
+        "sense_id": "s2",
+        "distinction": "bring out 是「拿出来给人看」或「推出新品」；bring up 是把话题提出来谈。只差一个介词，一个动实物，一个动话题。",
+        "l1_interference": "*He brought out the money question at dinner.* → He brought up the money question at dinner."
+      },
+      {
+        "with": "mention",
+        "sense_id": "s2",
+        "distinction": "mention 只是顺口提到，说完就过；bring up 是特意摆到桌面上，通常期待对方回应或讨论。想真正谈这件事，用 bring up。",
+        "l1_interference": "*I mentioned up the topic but nobody answered.* → I brought the topic up but nobody answered."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(2+3+2+3+5+3)/6=3.0 → D0=1+0.9×3.0=3.7；S0=2.5×e^(-0.35×(3.0-2))=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

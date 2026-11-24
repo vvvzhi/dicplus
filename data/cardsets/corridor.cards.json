@@ -1,0 +1,66 @@
+{
+  "headword": "corridor",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "医院里一条长通道，两侧一间间病房，护士推着车经过。这条楼内通道用哪个名词？",
+      "answer": "corridor",
+      "distractors": [
+        { "word": "aisle", "why_wrong": "aisle 是座位或货架之间的通道，两侧不是房间；医院长通道不用它" },
+        { "word": "hallway", "why_wrong": "hallway 语域更口语，多指进门门厅或家里的过道；医院这种正式长通道惯用 corridor" },
+        { "word": "passage", "why_wrong": "passage 泛指任何通路，不含「两侧开门」这个特征，也不暗示是楼内" }
+      ],
+      "grading": ["是否给出 corridor", "是否与 aisle 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Her office is at the end of the ____ on the left.",
+      "answer": "corridor",
+      "distractors": [
+        { "word": "aisle", "why_wrong": "at the end of the aisle 用于超市货架或教堂座位，不用于办公室所在的楼道" },
+        { "word": "passage", "why_wrong": "语法可通，但办公楼层内的通道不这么搭配，且缺少「两侧开门」的语义" }
+      ],
+      "grading": ["是否为 at the end of the corridor 这种楼内通道表达"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你住酒店，房间在走廊尽头。用 corridor 写一句英文说明位置，并顺带说清走廊两侧是房间。",
+      "answer": "My room is at the end of the corridor, with doors to other rooms on both sides.",
+      "distractors": [],
+      "grading": [
+        "用 corridor 指楼内通道（不是 aisle）",
+        "搭配 at the end of the corridor",
+        "体现「两侧开门」这个特征"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "国际新闻里说交战双方同意留出一条「让救援物资通过的狭长地带」。这个词在英文里既可以是楼内通道，也可以指地理通道，是哪个词？",
+      "answer": "corridor",
+      "distractors": [
+        { "word": "channel", "why_wrong": "channel 指水道、海峡或渠道（媒体/沟通），是自然或抽象的「道」，不指陆上狭长带状地带" },
+        { "word": "passage", "why_wrong": "passage 可指通路，但不用于 humanitarian passage 这个固定说法" },
+        { "word": "route", "why_wrong": "route 是「路线」，是从 A 到 B 的行进路径，不强调两侧受限的带状地带" }
+      ],
+      "grading": ["是否给出 corridor", "是否知道 humanitarian corridor 是固定说法"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The decision was made in the ____ of power, not in parliament.",
+      "answer": "corridors",
+      "distractors": [
+        { "word": "corridor", "why_wrong": "the corridors of power 是固定说法，几乎只用复数；单数不成搭配" },
+        { "word": "halls", "why_wrong": "the halls of power 也有人用，但惯用说法是 corridors of power，且此处考的是本词" }
+      ],
+      "grading": ["是否为 the corridors of power 且用复数"],
+      "conceal_until_answer": true
+    }
+  ]
+}

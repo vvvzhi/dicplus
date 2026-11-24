@@ -1,0 +1,67 @@
+{
+  "headword": "insight",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "一位分析师几乎不发言，但只要开口，就能指出局里真正卡住的地方，别人此前都没看到。夸他这种能力，用哪个名词？",
+      "answer": "insight",
+      "distractors": [
+        { "word": "opinion", "why_wrong": "opinion 只要求有看法，可以毫无依据；这里强调的是看到了别人没看到的一层" },
+        { "word": "view", "why_wrong": "view 是中性的「视角」，谁都有；说某人 has insight 才带「看得透」的褒义预设" },
+        { "word": "intuition", "why_wrong": "intuition 是不经推理的直接感觉，对错未知；insight 是看穿结构后能被论证的理解" }
+      ],
+      "grading": ["是否给出 insight 而非泛指的 opinion / view", "是否抓住「看到表面之下的实质」这层语义", "是否误用 intuition 一词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Her book shows real ____ into why people keep buying things they don't need.",
+      "answer": "insight",
+      "distractors": [
+        { "word": "opinion", "why_wrong": "show opinion into 不是搭配；而且 opinion 不要求看透，与句意不符" },
+        { "word": "understanding", "why_wrong": "understanding into 不成立；understanding of sth 才是它的搭配" }
+      ],
+      "grading": ["insight 与介词 into 的固定搭配", "是否把 into 换成 of / about"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：同事做了一个用户访谈，发现大家放弃产品不是因为功能少，而是第一次用就卡住了。你要在周会上说明这次访谈带来了什么。用 insight 写一句英文。",
+      "answer": "The interviews gave us a key insight: people don't quit because of missing features—they quit because they get stuck in the first session.",
+      "distractors": [],
+      "grading": [
+        "用 insight 指「看到了真正原因」的发现，而不是泛指一个点子",
+        "可数用法：a key insight / several insights，配介词 into 或冒号引出内容",
+        "不与 *learn an insight* 之类的错误搭配连用"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "用户研究报告里要列举「从数据里得到了三条具体认识」。这个可数名词（常用复数）是？",
+      "answer": "insights",
+      "distractors": [
+        { "word": "insight", "why_wrong": "单数 insight 在此指洞察力（不可数）或一项认识；列举「三条」必须用复数 insights" },
+        { "word": "informations", "why_wrong": "不存在这个形式：information 不可数，也没有 *informations*；而且它指资料本身，不是得出的认识" },
+        { "word": "feedbacks", "why_wrong": "feedback 通常不可数，用 feedback 或 pieces of feedback；且它指反馈意见，不是自己得出的认识" }
+      ],
+      "grading": ["是否给出复数 insights", "是否区分可数的「一项认识」与不可数的「洞察力」", "是否避免 *informations / *feedbacks 这类不可数误加 -s"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "病例记录里写「病人对自己的病情有多严重几乎没有自知力」，用 lack ____ into his condition 这个搭配。填哪个名词？",
+      "answer": "insight",
+      "distractors": [
+        { "word": "awareness", "why_wrong": "awareness 是普通的「意识、知道」，不构成临床术语；医学上「自知力」固定用 insight" },
+        { "word": "understanding", "why_wrong": "lack understanding into 搭配不成立，且它指理解程度，不是对自己有病这一事实的认知" },
+        { "word": "knowledge", "why_wrong": "knowledge 指掌握的知识，病人对自己病情的「不承认」不是知识问题" }
+      ],
+      "grading": ["是否给出 clinical insight 这一术语用法", "是否与 awareness / understanding 的日常义区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

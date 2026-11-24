@@ -1,0 +1,137 @@
+{
+  "headword": "give in",
+  "pos_forms": [
+    { "form": "gave in", "tag": "past" },
+    { "form": "given in", "tag": "pp" },
+    { "form": "giving in", "tag": "ing" },
+    { "form": "gives in", "tag": "3sg" }
+  ],
+  "phonetics": {
+    "brE": "/ˌɡɪv ˈɪn/",
+    "amE": "/ˌɡɪv ˈɪn/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "conflict and yielding",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to stop arguing or fighting and accept what the other side wants",
+      "definition_zh": "让步、屈服（争到最后不再坚持，接受对方的条件）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["give in to sb", "give in to pressure", "refuse to give in", "finally gave in"]
+      },
+      "examples": [
+        {
+          "en": "After two hours of arguing, she gave in and let them stay another night.",
+          "zh": "吵了两个小时后她让步了，让他们再住一晚。",
+          "context": "家庭争执"
+        },
+        {
+          "en": "The government refused to give in to the strikers' demands.",
+          "zh": "政府拒绝向罢工者的要求妥协。",
+          "context": "新闻报道"
+        }
+      ],
+      "chunks": ["give in to pressure", "refuse to give in", "finally gave in", "give in to sb"],
+      "translation_type": "近义词",
+      "note": "一定要有「对抗的另一方」：give in to sb / to pressure。不及物，宾语必须带 to，不能说 *give in the pressure*。与 give up 的分工：give in 是向对方让步（两人之间），give up 是自己放弃（不再做某事）。"
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "definition_en": "to hand something to someone in authority, such as a piece of work or a form",
+      "definition_zh": "上交、交上去（把作业、表格交给负责人）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["give in your homework", "give in a form", "hand in"]
+      },
+      "examples": [
+        {
+          "en": "Please give your essays in by Friday at the latest.",
+          "zh": "论文最迟周五交上来。",
+          "context": "课堂"
+        },
+        {
+          "en": "He gave in his notice last week and left on Friday.",
+          "zh": "他上周递了辞呈，周五就走了。",
+          "context": "离职"
+        }
+      ],
+      "chunks": ["give in your homework", "give in a form", "give in your notice", "hand in"],
+      "translation_type": "近义词",
+      "note": "英式常说 give in，美式更常说 hand in / turn in。代词宾语夹中间：give it in。这一义项与「让步」毫无关系，靠宾语区分：交的是作业、表格、辞呈，就是「上交」。"
+    }
+  ],
+  "memory": {
+    "core_image": "两个人隔桌争执，一方把椅子往后一推，双手一摊。",
+    "mnemonic": {
+      "text": "give（给）+ in（进去、交进去）：把立场「交进去」不再守着，就是让步；把作业「交进去」交给老师，就是上交。都是把手里握着的东西交出去。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["yield", "surrender", "concede", "submit"],
+      "antonyms": ["hold out", "stand firm", "resist"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "give（给）+ in（向内、交入）"
+    },
+    "contrast": [
+      {
+        "with": "give up",
+        "sense_id": "s1",
+        "distinction": "give up 是自己不再做某件事（give up smoking / give up trying），没有对手；give in 是被人说服或压服，一定有另一方。一个对内放弃，一个对外让步。",
+        "l1_interference": "*He gave in smoking last year.* → He gave up smoking last year."
+      },
+      {
+        "with": "give in to",
+        "sense_id": "s1",
+        "distinction": "让步的对象必须用 to 引出：give in to pressure。直接接宾语（*give in pressure*）是高频错误，因为中文「向压力让步」的「向」容易被省掉。",
+        "l1_interference": "*The manager gave in the workers' demands.* → The manager gave in to the workers' demands."
+      },
+      {
+        "with": "surrender",
+        "sense_id": "s1",
+        "distinction": "surrender 是战争、武力层面的投降，也可接反身代词（surrender yourself），语气重且正式；give in 可以是日常小事，吵一架就让步了。",
+        "l1_interference": "*I surrendered to my daughter and bought her the toy.* （过重）→ I gave in and bought her the toy."
+      },
+      {
+        "with": "hand in",
+        "sense_id": "s2",
+        "distinction": "同义，hand in 在美式更常用，give in 偏英式。两者都可拆开：hand it in / give it in。",
+        "l1_interference": "*I will give in my homework to the teacher's desk.* → I will hand in my homework. / I will give my homework in."
+      },
+      {
+        "with": "give away",
+        "sense_id": "s2",
+        "distinction": "give away 是白送、送人，或泄露秘密；give in 是把东西交给该收的人。作业交上去不是送人，不能换成 give away。",
+        "l1_interference": "*He gave away his report to the manager.* → He gave in his report to the manager."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+3+2+3+5+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×(2.83-2))=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

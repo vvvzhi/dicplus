@@ -1,0 +1,67 @@
+{
+  "headword": "resilience",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "洪水过后，那些家庭很快重建了生活、恢复了日常。记者想夸的正是这种「受打击后能弹回来」的能力，用哪个不可数名词？",
+      "answer": "resilience",
+      "distractors": [
+        { "word": "toughness", "why_wrong": "toughness 是扛得住、不垮；这里强调的是灾后恢复过来的能力" },
+        { "word": "endurance", "why_wrong": "endurance 是长时间坚持的耐力，重点在时间的长度，不在受创后的恢复" },
+        { "word": "robustness", "why_wrong": "robustness 是「不容易被击坏」；灾已经发生了，这里说的是恢复" }
+      ],
+      "grading": ["是否给出 resilience", "是否抓住「恢复」而非「承受」这一核心", "是否与 toughness / endurance 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "What struck me was the ____ of the families after the flood.",
+      "answer": "resilience",
+      "distractors": [
+        { "word": "toughness", "why_wrong": "the toughness of the families 语法可通，但语义是「扛得住」，与 after the flood 强调的恢复不符" },
+        { "word": "strength", "why_wrong": "strength 是力量，不含「弹回原状」这层；且此处是固定意象 resilience" }
+      ],
+      "grading": ["the resilience of sth 这一搭配", "不可数：不加 a，不加 -s"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：一位同事被项目失败打击得很重，两个月后就重新带队投入新项目。你要在评价里说明他这种「倒下能弹回来」的特质。用 resilience 写一句英文。",
+      "answer": "What impressed me was his resilience: he was hit hard by the failed project but was back leading a new team two months later.",
+      "distractors": [],
+      "grading": [
+        "用 resilience 指受挫后的恢复力，而不是单纯的忍耐",
+        "不可数用法（his resilience / the resilience to do sth），不加 a、不加 -s",
+        "与 toughness（不垮）区分开"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "材料测试报告说，这种泡沫被压扁后能很快恢复原厚度。材料科学里描述这个性质，用哪个不可数名词？",
+      "answer": "resilience",
+      "distractors": [
+        { "word": "elasticity", "why_wrong": "elasticity 强调能被拉伸（拉长后回缩），resilience 强调受压变形后恢复原状" },
+        { "word": "flexibility", "why_wrong": "flexibility 是能弯曲不易断，不涉及「恢复原厚度」" },
+        { "word": "strength", "why_wrong": "strength 指能承受多大力而不坏，不表示回弹" }
+      ],
+      "grading": ["是否给出 resilience", "是否与 elasticity（可拉伸）/ flexibility（可弯曲）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "报告说疫情暴露出这条供应链受冲击后几乎无法运转。描述系统这种「受冲击后还能运转或快速恢复」的能力，用哪个不可数名词？",
+      "answer": "resilience",
+      "distractors": [
+        { "word": "robustness", "why_wrong": "robustness 是防住冲击不坏；此处说的是冲击已经打进来之后的运转与恢复" },
+        { "word": "efficiency", "why_wrong": "efficiency 是投入产出比，与抗冲击无关，甚至是它的反面（过度精简会削弱恢复力）" },
+        { "word": "stability", "why_wrong": "stability 是「保持稳定不变」，不含受冲击后恢复这一层" }
+      ],
+      "grading": ["是否给出 resilience（supply chain resilience）", "是否与 robustness（防住）/ efficiency 区分", "是否理解该义项不可数"],
+      "conceal_until_answer": true
+    }
+  ]
+}

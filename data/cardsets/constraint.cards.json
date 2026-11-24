@@ -1,0 +1,67 @@
+{
+  "headword": "constraint",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "项目只有三周时间、预算也削了一半，这两条你没法自己取消。周会上要说「受这些条件限制」，用哪个可数名词？",
+      "answer": "constraints",
+      "distractors": [
+        { "word": "restrictions", "why_wrong": "restriction 是人为规定的禁令（不许做什么），预算和时间是客观条件，不是禁令" },
+        { "word": "restraints", "why_wrong": "restraint 指自己克制（show restraint）或物理束缚，不是项目的外部条件" },
+        { "word": "limitations", "why_wrong": "limitation 偏指能力边界或「不足之处」，带承认缺陷的意味；此处说的是限制行动的条件" }
+      ],
+      "grading": ["是否给出 constraint（复数 constraints）", "是否与 restriction（人为禁令）/ restraint（自我克制）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The design had to work within tight budget ____.",
+      "answer": "constraints",
+      "distractors": [
+        { "word": "restrictions", "why_wrong": "budget restrictions 少见且语义偏「花钱的规定」；预算上限这一固定说法是 budget constraints" },
+        { "word": "limits", "why_wrong": "budget limits 指预算的数额上限本身，而 within tight budget constraints 说的是「在这个额度内」" }
+      ],
+      "grading": ["budget constraints 这一固定搭配", "within ... constraints 的介词框架"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你要向老板解释，方案 B 做不了不是因为不想做，而是因为只有两个人、两周时间。用 constraint 写一句英文说明原因。",
+      "answer": "We can't deliver option B because of two constraints: we only have two people, and just two weeks.",
+      "distractors": [],
+      "grading": [
+        "用 constraint 指外部给定的条件，而不是自我克制",
+        "可数用法：two constraints / the constraints of ...，配 on 或 of",
+        "不把「自我限制」说成 constraint"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "采访中对方本可以谈得很放松，却明显有所保留、放不开。原文说她 spoke ____，表示「毫无拘束地」。（填完整短语）",
+      "answer": "without constraint",
+      "distractors": [
+        { "word": "with no constraint", "why_wrong": "意思对但固定说法是 without constraint；with no 在此不合搭配习惯" },
+        { "word": "free of constraint", "why_wrong": "free of/from 多用于 free from pain 这类搭配，说「毫无拘束地谈」用 without constraint" },
+        { "word": "out of constraint", "why_wrong": "out of 表原因（出于……），不表示「不受……限制」" }
+      ],
+      "grading": ["是否给出 without constraint", "是否理解此处 constraint 是不可数的「拘束感」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "调度器必须满足「两个任务不能同时运行」这条规则。技术文档里说「满足一条约束」，动词用哪个？satisfy a ____。",
+      "answer": "constraint",
+      "distractors": [
+        { "word": "restriction", "why_wrong": "satisfy a restriction 不是技术术语；编程与数学里「解必须满足的规则」这条叫 constraint" },
+        { "word": "condition", "why_wrong": "satisfy a condition 语法可通，但该领域的标准术语是 constraint" },
+        { "word": "requirement", "why_wrong": "requirement 是「需求、要求」，可以主观协商；算法里必须被满足的硬性规则是 constraint" }
+      ],
+      "grading": ["是否给出 constraint", "是否注意动词搭配是 satisfy / meet，而不是 fulfil / put"],
+      "conceal_until_answer": true
+    }
+  ]
+}

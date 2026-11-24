@@ -1,0 +1,68 @@
+{
+  "headword": "bring up",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "她由祖父母在一个小镇上带大。这里「抚养、养大」用哪个短语？",
+      "answer": "bring up",
+      "distractors": [
+        { "word": "grow up", "why_wrong": "grow up 是孩子自己长大，不及物，主语是孩子；这里主语是祖父母，是他们把孩子养大" },
+        { "word": "take up", "why_wrong": "take up 是开始从事（take up a hobby）或占地方，与养育无关" },
+        { "word": "look after", "why_wrong": "look after 是照看，可以是临时的；bring up 是一路带到成年" }
+      ],
+      "grading": ["是否给出 bring up", "是否与 grow up（自己长大）区分主语"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "She was ____ by her grandparents in a small town.",
+      "answer": "brought up",
+      "distractors": [
+        { "word": "grown up", "why_wrong": "grown up 是「已长大」，不接 by sb 表示抚养者；成长的主语是人自己" },
+        { "word": "brought out", "why_wrong": "bring out 是拿出来给人看或推出新品，与养育无关" },
+        { "word": "brought in", "why_wrong": "bring in 是引进、带入（bring in new rules），不表示抚养" }
+      ],
+      "grading": ["bring up 的过去分词 brought up", "was brought up by sb 这一被动结构"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：有人问你和这个城市的关系，你说你在这里出生、在这里长大。用 bring up 写一句英文。",
+      "answer": "I was born and brought up in this city.",
+      "distractors": [],
+      "grading": [
+        "born and brought up 这一固定说法",
+        "被动形式 was brought up",
+        "不写成 *brought up in this city by myself*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "你不想在他父母面前提钱的事。这里「提出（话题）」用哪个短语？I didn't want to ____ the money question.",
+      "answer": "bring up",
+      "distractors": [
+        { "word": "bring out", "why_wrong": "bring out 是拿出来给人看、推出新品；话题不是实物" },
+        { "word": "bring in", "why_wrong": "bring in 是引进、带入（bring in a rule），不含「提出来谈」" },
+        { "word": "put up", "why_wrong": "put up 是搭建、张贴或提高（put up a price），不接话题" }
+      ],
+      "grading": ["是否给出 bring up", "是否认出这是「提出话题」义，不是「养育」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：会上没人愿意谈预算超支，你决定由自己把这件事摆到桌面上。用 bring up 写一句英文。",
+      "answer": "Nobody wanted to talk about the overspend, so I brought it up myself.",
+      "distractors": [],
+      "grading": [
+        "bring it up（代词夹在中间，不是 *bring up it*）",
+        "宾语是话题（it / the subject / the question）",
+        "过去式 brought，不是 *bringed*"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

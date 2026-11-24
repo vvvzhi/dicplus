@@ -1,0 +1,66 @@
+{
+  "headword": "receipt",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "在商店付完钱，店员递来一张窄纸条，写着金额和日期，退货时要凭它。这张纸用哪个名词？",
+      "answer": "receipt",
+      "distractors": [
+        { "word": "bill", "why_wrong": "bill 是付款前给你、要你付钱的单子；付完钱给的凭证不是它" },
+        { "word": "invoice", "why_wrong": "invoice 是商家开给客户、通常还等着付款的发票，不是已付款的凭证" },
+        { "word": "recipe", "why_wrong": "recipe 是菜谱，与付款无关；拼写虽近但意义完全不同" }
+      ],
+      "grading": ["是否给出 receipt", "是否与 bill（付钱前）混淆方向"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Keep the ____ in case you want to return the shoes.",
+      "answer": "receipt",
+      "distractors": [
+        { "word": "reciept", "why_wrong": "i 在 e 前（同 receive 的规则），且 p 必须写出来，虽然不发音" },
+        { "word": "bill", "why_wrong": "keep the bill 语法可通，但退货要凭的是已付款的凭证，不是待付的账单" }
+      ],
+      "grading": ["拼写是否为 receipt（ie 顺序 + 保留 p）", "是否用对「已付款凭证」这一义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你在店里买了双鞋，怕尺码不合适要退货，于是请店员给你一张付款凭证。用 receipt 写一句英文。",
+      "answer": "Could I have a receipt, please? I may need to return the shoes.",
+      "distractors": [],
+      "grading": [
+        "用 receipt 指已付款的凭证（不是 bill）",
+        "搭配 a receipt / ask for a receipt",
+        "语域礼貌"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "商务邮件里写「一收到付款就发货」，用的是 on ____ of payment 这个正式搭配。填哪个名词？",
+      "answer": "receipt",
+      "distractors": [
+        { "word": "receive", "why_wrong": "receive 是动词，介词 of 前面要名词；此处用名词 receipt" },
+        { "word": "receiving", "why_wrong": "on receiving payment 语法可通且意思相近，但固定说法是 on receipt of payment" }
+      ],
+      "grading": ["是否给出 on receipt of", "是否把名词写成动词 receive"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "财报里说「实际收到的现金」比去年增长 8%，这个表进账的名词（常用复数）是？",
+      "answer": "receipts",
+      "distractors": [
+        { "word": "sales", "why_wrong": "sales 是销售额，卖了但没收到钱也算；receipts 只算实际收到的款" },
+        { "word": "revenue", "why_wrong": "revenue 是营收，含应收未收；receipts 是现金口径" },
+        { "word": "receipt", "why_wrong": "单数 receipt 指一张收据，不表示一段时间内的进账总额" }
+      ],
+      "grading": ["是否给出复数 receipts", "是否区分 sales / revenue 与现金口径"],
+      "conceal_until_answer": true
+    }
+  ]
+}

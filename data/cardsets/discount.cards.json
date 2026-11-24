@@ -1,0 +1,67 @@
+{
+  "headword": "discount",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "书店原价 100 元，学生付 80 元。收银员说学生享受「减掉的那 20 元」，这个名词是什么？",
+      "answer": "discount",
+      "distractors": [
+        { "word": "bargain", "why_wrong": "bargain 是「买到的那件划算东西」这个评价，不能带百分比，也不指减掉的金额" },
+        { "word": "sale", "why_wrong": "sale 指促销活动或一次售出行为，不是「减掉多少」这个数" },
+        { "word": "rebate", "why_wrong": "rebate 是事后返还的款项，钱先付后退；这里是当场少收" }
+      ],
+      "grading": ["是否给出名词 discount", "是否误用 bargain 表达折扣比例"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Students get a 20% ____ on all books in the store.",
+      "answer": "discount",
+      "distractors": [
+        { "word": "off", "why_wrong": "20% off 单独可用，但不能说 a 20% off——off 不是名词，此处需要名词" },
+        { "word": "bargain", "why_wrong": "a 20% bargain 不成立，bargain 不能被百分比修饰" },
+        { "word": "sale", "why_wrong": "a 20% sale 语义是「一场两成的促销」，不是减让额" }
+      ],
+      "grading": ["是否为固定搭配 a 20% discount", "是否注意到 off 不能与 a/an 连用"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：一件外套原价 500 元，店员给你减了 100 元。用 discount 写一句英文说明这个减让。",
+      "answer": "The shop gave me a 100-yuan discount on the coat.",
+      "distractors": [],
+      "grading": [
+        "discount 作可数名词并搭配 give sb a ~ on sth",
+        "百分数或金额表示的是「减掉的部分」，不是实付比例",
+        "未写成 *a 20% bargain* 之类"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "分析师看了那则传闻，认为它不可信、不值得当真。这个「不予采信」的动词是？",
+      "answer": "discount",
+      "distractors": [
+        { "word": "dismiss", "why_wrong": "dismiss 是「驳回、不予考虑」，语气更决断，常带「不值得一谈」；此处是评估后判定不可信" },
+        { "word": "ignore", "why_wrong": "ignore 是根本没理会，不含「先评估再判定不可信」这层判断" },
+        { "word": "underestimate", "why_wrong": "underestimate 是低估了实际强度，语义指向「估少了」，不是「判定为假」" }
+      ],
+      "grading": ["是否给出 discount 的「不予采信」义", "是否混淆 dismiss / ignore"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Analysts ____ the rumour as market noise.",
+      "answer": "discounted",
+      "distractors": [
+        { "word": "ignored", "why_wrong": "ignore 不接 as + 名词补语，语法上不成立；此处需要能带宾语补足语的动词" },
+        { "word": "dismissed", "why_wrong": "dismissed ... as 语法可通且近义，但语域更口语、更决断；财经报道惯用 discounted" }
+      ],
+      "grading": ["是否为 discount sth as sth 的句法型式", "时态与语域是否合适"],
+      "conceal_until_answer": true
+    }
+  ]
+}
