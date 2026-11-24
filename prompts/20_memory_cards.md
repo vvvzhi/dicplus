@@ -25,7 +25,12 @@
 
 - 一次出题 ≥3 道时，必须混合题型与语义场：**同一语义场连续出现 ≤2 道**。
 - 单屏不展示超过 `1 + 3` 个选项。
-- 新词（首次学习）只出 `recall` + `collocation`；`production` 留到 `stability ≥ 1d` 之后。
+- 新词（首次学习）只出 `recall` + `collocation`；`production` 留到同义项 `recall`
+  毕业且 `stability ≥ 1d` 之后（由 `session.js: isUnlocked` 强制执行，不是建议）。
+
+  **为什么有这道门**：产出是「生成」，认知负荷远高于再认。在还没记住这个词时要求造句，
+  只会写出一堆错句并被记忆强化。所以每个有 `production` 的义项**必须**有 `recall` 卡，
+  否则它永远不会被解锁——`validateCardSet` 会对这种情况给警告。
 
 ## 输出结构
 
@@ -47,9 +52,12 @@
     },
     {
       "type": "collocation",
-      "prompt": "a real ____ (超值买卖)",
+      "prompt": "At that price the coat was a real ____.",
       "answer": "bargain",
-      "distractors": [],
+      "distractors": [
+        { "word": "discount", "why_wrong": "a real discount 语法可通但语义是「真正的折扣」，与「划算」的评价义不符" },
+        { "word": "cheap", "why_wrong": "a real cheap 语法错误，cheap 不作名词" }
+      ],
       "grading": ["是否为固定搭配 a real bargain"],
       "conceal_until_answer": true
     },
@@ -68,7 +76,14 @@
 ## 自检
 
 - [ ] 每个干扰项都是语义近邻，无随机词
-- [ ] 每个干扰项有 `why_wrong`
+- [ ] 每个干扰项有 `why_wrong`，且指出错在语义/词性/搭配哪个维度
+- [ ] 干扰项只写选项本身（`break down`），不夹注释或括号（`break（用 broke down）`）
 - [ ] `conceal_until_answer` 全部为 true（复习必须先回忆）
-- [ ] 新词不出 `production`
+- [ ] `recall` 题干不含答案词（写完站在「没看答案」的角度读一遍）
+- [ ] 短语动词的题干不含短语的头一个词（`deal with` 的题干里不能有 `deal`）
+- [ ] `recall`/`production` 的答案里确实出现了该词（否则进度会记到别的词名下）
+- [ ] 用了不规则形式（`ran` / `went` / `children`）时，词条 `pos_forms` 已声明该形式，
+      否则答案含 `ran` 会被误判成「没出现 run」
+- [ ] `(sense_id, type)` 无重复
+- [ ] 有 `production` 的义项同时有 `recall` 卡
 - [ ] 同语义场不连续超过 2 道

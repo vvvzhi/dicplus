@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { validateEntry, expectedSeed } from '../src/validate.js';
+import { validateEntry, expectedSeed, checkContrastSymmetry } from '../src/validate.js';
 import { createCard, review } from '../src/fsrs.js';
 
 const load = async (p) => JSON.parse(await readFile(new URL(p, import.meta.url), 'utf8'));
@@ -126,4 +126,74 @@ test('非法语域 → 阻断', async () => {
   const e = await base();
   e.senses[0].register = ['网络流行语'];
   assert.equal(validateEntry(e).ok, false);
+});
+
+// ---------------------------------------------------------------- 辨析对称性
+
+const mkContrast = (withWords) => withWords.map((w) => ({ with: w, distinction: '不同', l1_interference: '*错* → 对' }));
+const mkEntry = (headword, withWords) => ({
+  headword,
+  senses: [{ id: 's1' }],
+  memory: { contrast: mkContrast(withWords) },
+});
+
+test('对称性：互指的两条词条通过', () => {
+  const r = checkContrastSymmetry([
+    mkEntry('bargain', ['deal']),
+    mkEntry('deal', ['bargain']),
+  ]);
+  assert.equal(r.warnings.length, 0);
+});
+
+test('对称性：单向引用 → 警告，并指出缺的是哪一方', () => {
+  const r = checkContrastSymmetry([
+    mkEntry('bargain', ['deal']),
+    mkEntry('deal', ['solve']),
+  ]);
+  assert.equal(r.warnings.length, 1);
+  assert.equal(r.warnings[0].path, 'deal.memory.contrast');
+  assert.match(r.warnings[0].msg, /bargain/);
+  assert.match(r.warnings[0].msg, /deal/);
+});
+
+test('对称性：对方词条不存在时不报（允许单独写一个词）', () => {
+  const r = checkContrastSymmetry([mkEntry('bargain', ['deal', 'sale'])]);
+  assert.equal(r.warnings.length, 0, 'deal/sale 还没建档，不该逼着写');
+});
+
+test('对称性：忽略大小写与首尾空格', () => {
+  const r = checkContrastSymmetry([
+    mkEntry('Bargain ', ['Deal']),
+    mkEntry('deal', [' bargain']),
+  ]);
+  assert.equal(r.warnings.length, 0);
+});
+
+test('对称性：自指不报', () => {
+  const r = checkContrastSymmetry([mkEntry('deal', ['deal'])]);
+  assert.equal(r.warnings.length, 0);
+});
+
+test('对称性：真实数据 6 对全通', async () => {
+  const words = ['bargain', 'deal', 'discount', 'sale'];
+  const entries = await Promise.all(words.map((w) => load(`../data/entries/${w}.entry.json`)));
+  const r = checkContrastSymmetry(entries);
+
+  assert.deepEqual(r.warnings, [], '近义组 4 词的 6 对必须双向对称');
+
+  // 逐对确认
+  for (let i = 0; i < words.length; i++) {
+    for (let j = i + 1; j < words.length; j++) {
+      const a = entries[i];
+      const b = entries[j];
+      assert.ok(
+        a.memory.contrast.some((c) => c.with === b.headword),
+        `${a.headword} 的辨析缺 ${b.headword}`,
+      );
+      assert.ok(
+        b.memory.contrast.some((c) => c.with === a.headword),
+        `${b.headword} 的辨析缺 ${a.headword}`,
+      );
+    }
+  }
 });

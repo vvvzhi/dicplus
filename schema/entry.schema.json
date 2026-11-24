@@ -5,7 +5,7 @@
   "description": "记忆导向的英汉双语词典词条。字段顺序即呈现顺序。",
   "type": "object",
   "additionalProperties": false,
-  "required": ["headword", "phonetics", "senses", "memory", "meta"],
+  "required": ["headword", "phonetics", "semantic_field", "senses", "memory", "meta"],
   "properties": {
     "headword": {
       "type": "string",
@@ -54,6 +54,13 @@
         },
         "cefr": { "type": "string", "enum": ["A1", "A2", "B1", "B2", "C1", "C2"] }
       }
+    },
+    "semantic_field": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40,
+      "pattern": "^[a-z][a-z0-9 _-]*$",
+      "description": "语义场键，小写英文，如 money / food / communication。队列按它做交错练习：同一语义场连续 ≤2 张。必须写具体场域，禁止用词头本身或过宽的词（如 noun / general）。"
     },
     "senses": {
       "type": "array",
@@ -160,6 +167,11 @@
             "required": ["with", "distinction"],
             "properties": {
               "with": { "type": "string" },
+              "sense_id": {
+                "type": "string",
+                "pattern": "^(?!.*\\.\\.)[a-zA-Z0-9_.-]+$",
+                "description": "该辨析针对的义项。多义词必须填：答案页只展示训练义项的那条易错提示，不填会把别的义项的错误挂到这个义项上。"
+              },
               "distinction": { "type": "string" },
               "l1_interference": { "type": "string", "description": "中国学习者典型误用，如 *learn knowledge*。" }
             }

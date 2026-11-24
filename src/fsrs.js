@@ -16,6 +16,20 @@ export const MIN_DIFFICULTY = 1;
 export const MAX_DIFFICULTY = 10;
 export const DEFAULT_DESIRED_RETENTION = 0.9;
 
+/** 学习阶段的最小单位 */
+export const MINUTE = 60000;
+/** 毕业后的最小间隔（天） */
+export const DEFAULT_GRADUATING_INTERVAL = 1;
+
+/**
+ * 学习步骤：首次接触不直接进入天级调度，先走分钟级。
+ *
+ * 间隔效应里最关键的一次巩固就在首次接触后的十几分钟内；
+ * 直接给 1 天间隔会让首日遗忘率显著上升。
+ * 默认单步 10 分钟：new --Good--> +10min --Good--> 毕业（≥1 天）。
+ */
+export const DEFAULT_LEARNING_STEPS = Object.freeze([{ minutes: 10 }]);
+
 /** FSRS-5 默认权重（19 个参数） */
 export const DEFAULT_WEIGHTS = Object.freeze([
   0.40255, 1.18385, 3.173, 15.69105, 7.1949, 0.5345, 1.4604, 0.0046,
@@ -149,39 +163,172 @@ export function createCard(seed, now = new Date()) {
     difficulty,
     reps: 0,
     lapses: 0,
+    /** 'learning' = 分钟级步骤；'review' = 天级 FSRS 调度 */
+    state: 'learning',
+    /** 当前处于第几步（0 起）；毕业或为 review 时无意义 */
+    step: 0,
     lastReview: null,
     due: new Date(now),
   };
 }
 
 /**
+ * 学习阶段的卡片：走分钟级步骤，不改动 S/D。
+ *
+ * 为什么学习期不碰 S/D：FSRS 的 S/D 描述的是「天级间隔下的遗忘曲线」，
+ * 拿几分钟的间隔去回写会严重低估稳定性。等毕业时才用 srs_seed 初始化。
+ *
+ * step 语义 = 已完成到第几步。steps=[10] 时：
+ *   首次接触 --Good--> +10min（step 0）--Good--> 毕业 +1d
+ *
+ * @returns {{state:'learning', step:number, minutes:number, graduated:false}
+ *         | {state:'review', minutes:0, graduated:true}}
+ */
+function advanceLearning(card, grade, steps) {
+  const step = card.step ?? 0;
+
+  // Again：打回第一步
+  if (grade === 1) {
+    const first = steps[0] ?? { minutes: 10 };
+    return { state: 'learning', step: 0, minutes: first.minutes, graduated: false };
+  }
+
+  // Easy：跳过所有剩余步骤，直接毕业
+  if (grade === 4) return { state: 'review', minutes: 0, graduated: true };
+
+  // Hard：留在当前步，间隔按 1.5 倍放宽（卡住就别急着推）
+  if (grade === 2) {
+    const cur = steps[step] ?? steps[steps.length - 1] ?? { minutes: 10 };
+    return { state: 'learning', step, minutes: Math.round(cur.minutes * 1.5), graduated: false };
+  }
+
+  // Good：先排当前步的间隔；已无剩余步骤则毕业
+  const cur = steps[step];
+  if (cur) return { state: 'learning', step: step + 1, minutes: cur.minutes, graduated: false };
+  return { state: 'review', minutes: 0, graduated: true };
+}
+
+/**
  * 复习一次。不修改入参，返回新卡 + 本次结果。
- * @param {{stability:number,difficulty:number,reps?:number,lapses?:number,lastReview?:Date|null,due?:Date}} card
+ * @param {{stability:number,difficulty:number,reps?:number,lapses?:number,state?:string,step?:number,lastReview?:Date|null,due?:Date}} card
  * @param {1|2|3|4} grade
- * @param {{now?:Date, desiredRetention?:number, weights?:number[]}} [options]
+ * @param {{now?:Date, desiredRetention?:number, weights?:number[], learningSteps?:Array<{minutes:number}>}} [options]
  */
 export function review(card, grade, options = {}) {
   assertGrade(grade);
-  const { now = new Date(), desiredRetention = DEFAULT_DESIRED_RETENTION, weights = DEFAULT_WEIGHTS } =
-    options;
+  const {
+    now = new Date(),
+    desiredRetention = DEFAULT_DESIRED_RETENTION,
+    weights = DEFAULT_WEIGHTS,
+    learningSteps = DEFAULT_LEARNING_STEPS,
+  } = options;
 
   const last = card.lastReview ? new Date(card.lastReview) : null;
   const elapsedDays = last ? (now - last) / 86400000 : 0;
-
   const isFirst = !last || (card.reps ?? 0) === 0;
+
+  const wasLearning = isFirst || card.state === 'learning';
+
+  // ---------- 学习阶段 ----------
+  if (wasLearning) {
+    const adv = advanceLearning({ ...card, step: card.step ?? 0 }, grade, learningSteps);
+
+    if (!adv.graduated) {
+      return {
+        card: {
+          stability: card.stability,
+          difficulty: card.difficulty,
+          reps: (card.reps ?? 0) + 1,
+          lapses: (card.lapses ?? 0) + (grade === 1 ? 1 : 0),
+          state: 'learning',
+          step: adv.step,
+          lastReview: new Date(now),
+          due: new Date(now.getTime() + adv.minutes * MINUTE),
+        },
+        outcome: {
+          grade,
+          phase: 'learning',
+          elapsedDays,
+          retrievability: null,
+          intervalMinutes: adv.minutes,
+          intervalDays: adv.minutes / 1440,
+          step: adv.step,
+          graduated: false,
+          stabilityBefore: card.stability,
+          difficultyBefore: card.difficulty,
+          needsReview: false,
+        },
+      };
+    }
+
+    // 毕业：用 srs_seed 作锚初始化 S，按评分档缩放
+    const stability = firstStability(card.stability, grade, weights);
+    const difficulty = firstDifficulty(card.difficulty, grade, weights);
+    const intervalDays = nextInterval(stability, desiredRetention);
+
+    return {
+      card: {
+        stability,
+        difficulty,
+        reps: (card.reps ?? 0) + 1,
+        lapses: (card.lapses ?? 0) + (grade === 1 ? 1 : 0),
+        state: 'review',
+        step: undefined,
+        lastReview: new Date(now),
+        due: new Date(now.getTime() + intervalDays * 86400000),
+      },
+      outcome: {
+        grade,
+        phase: 'learning',
+        elapsedDays,
+        retrievability: null,
+        intervalDays,
+        graduated: true,
+        stabilityBefore: card.stability,
+        difficultyBefore: card.difficulty,
+        needsReview: false,
+      },
+    };
+  }
+
+  // ---------- 复习阶段 ----------
   const priorStability = card.stability;
   const priorDifficulty = card.difficulty;
+  const R = retrievability(elapsedDays, priorStability);
 
-  const R = isFirst ? null : retrievability(elapsedDays, priorStability);
+  const stability = nextStability(priorDifficulty, priorStability, R, grade, weights);
+  const difficulty = nextDifficulty(priorDifficulty, grade, weights);
 
-  // 首次复习以词条先验（srs_seed）为锚，而非丢弃它从零初始化。
-  const stability = isFirst
-    ? firstStability(priorStability, grade, weights)
-    : nextStability(priorDifficulty, priorStability, R, grade, weights);
-
-  const difficulty = isFirst
-    ? firstDifficulty(priorDifficulty, grade, weights)
-    : nextDifficulty(priorDifficulty, grade, weights);
+  // 成熟卡遗忘：与 Anki 的 relearning 一致，先回到学习步骤，
+  // 而不是给一个几天后的间隔——那等于放任遗忘。
+  if (grade === 1) {
+    const first = learningSteps[0] ?? { minutes: 10 };
+    return {
+      card: {
+        stability,
+        difficulty,
+        reps: (card.reps ?? 0) + 1,
+        lapses: (card.lapses ?? 0) + 1,
+        state: 'learning',
+        step: 0,
+        lastReview: new Date(now),
+        due: new Date(now.getTime() + first.minutes * MINUTE),
+      },
+      outcome: {
+        grade,
+        phase: 'review',
+        elapsedDays,
+        retrievability: R,
+        intervalMinutes: first.minutes,
+        intervalDays: first.minutes / 1440,
+        graduated: false,
+        relearning: true,
+        stabilityBefore: priorStability,
+        difficultyBefore: priorDifficulty,
+        needsReview: true,
+      },
+    };
+  }
 
   const intervalDays = nextInterval(stability, desiredRetention);
 
@@ -190,25 +337,28 @@ export function review(card, grade, options = {}) {
       stability,
       difficulty,
       reps: (card.reps ?? 0) + 1,
-      lapses: (card.lapses ?? 0) + (grade === 1 ? 1 : 0),
+      lapses: card.lapses ?? 0,
+      state: 'review',
       lastReview: new Date(now),
       due: new Date(now.getTime() + intervalDays * 86400000),
     },
     outcome: {
       grade,
+      phase: 'review',
       elapsedDays,
       retrievability: R,
       intervalDays,
+      graduated: true,
       stabilityBefore: priorStability,
       difficultyBefore: priorDifficulty,
-      needsReview: R !== null && R < desiredRetention,
+      needsReview: R < desiredRetention,
     },
   };
 }
 
 /**
  * 用固定评分序列推演未来日程，用于预览/教学展示。
- * @returns {Array<{step:number, grade:number, due:Date, intervalDays:number, stability:number}>}
+ * @returns {Array<{step:number, grade:number, due:Date, intervalDays:number, intervalMinutes:number, stability:number, state:string}>}
  */
 export function simulate(card, grades, options = {}) {
   let current = { ...card, lastReview: card.lastReview ?? null, reps: card.reps ?? 0 };
@@ -225,8 +375,11 @@ export function simulate(card, grades, options = {}) {
       grade,
       due: res.card.due,
       intervalDays: res.outcome.intervalDays,
+      intervalMinutes: res.outcome.intervalMinutes ?? null,
       stability: res.card.stability,
       difficulty: res.card.difficulty,
+      state: res.card.state,
+      graduated: res.outcome.graduated ?? false,
     });
   });
 

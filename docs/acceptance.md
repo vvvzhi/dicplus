@@ -43,11 +43,42 @@
 
 ```bash
 npm test                                  # 全绿
-node src/cli.js validate examples/*.json  # 0 error
+npm run validate                          # 0 error（词条 + 题库）
+npm run sample                            # 50 词抽检：0 否决
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
 - 修改 `prompts/` 中任何硬约束 → 必须同步修改 `src/validate.js` 与对应测试。
+- CI 里建议加 `node tools/sample.js --min-coverage 100`，覆盖率不足直接失败。
+
+### 抽检脚本
+
+`tools/sample.js` 是本文档第一、三、五节的执行器。它做两件事，用途不同：
+
+1. **覆盖率**：50 个词按 10 个维度分组，报告哪块还是空白、下一个该写哪个词。
+   库还小的时候这个比评分更有用——它直接告诉你缺口在哪。
+2. **否决项**：已写词条逐条体检，命中一票否决即退出码 1。
+
+```bash
+node tools/sample.js                      # 人读
+node tools/sample.js --json               # 机器可读，供 CI
+node tools/sample.js --entries data/entries --min-coverage 100
+```
+
+一票否决的三类在代码里的判定（`tools/sample.js: vetoes`）：
+
+| 类型 | 判定 |
+|---|---|
+| 循环释义 | `definition_en` 含词头或其同根词（`validate.js: detectCircular`） |
+| 假对等 | `translation_type: "等义词"` 但 `note` 为空 |
+| 伪数据 | `mnemonic.strategy: "词源理据"` 但 `meta.sources` 为空 |
+
+注意**循环释义在 `validateEntry` 里只是 warning，在验收里是否决**。这是刻意的：
+写作过程中它值得提示但不该阻断，入库验收时则必须为零。所以判定函数 `detectCircular`
+两处共用，只是处置方式不同。
+
+**rubric 评分（第二、三节）不自动化**。准确性、地道度这些要人读，
+脚本只能保证结构性缺陷为零。`accuracy` 均分 ≥4.2 这类指标仍需人工抽检记录。
 
 ## 五、回归清单（每次改提示词后）
 
@@ -56,3 +87,24 @@ node src/cli.js validate examples/*.json  # 0 error
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0
 - [ ] `srs_seed` 与 `difficulty` 推导偏离 warning = 0
+- [ ] 近义组辨析双向对称：`validate` 无「辨析不对称」告警
+
+### 辨析矩阵必须成对完备
+
+近义组是验收维度之一，所以组内辨析不能只写「主词 vs 其余」的星形结构。
+4 个词要写 6 对，且每一对都写进**双方**的词条：
+
+```
+bargain↔deal   bargain↔discount   bargain↔sale
+deal↔discount  deal↔sale          discount↔sale
+```
+
+星形结构的实际问题：学习者查 `sale` 时看不到它与 `deal` 的区别，而他很可能正是
+因为在这两个词之间犹豫才去查的。查哪个词得到不同结论，词典就不专业。
+
+```bash
+node src/cli.js validate data/entries      # 跨词条检查在这里生效
+```
+
+对称性只要求**对方词条存在时**成立——否则写第一个词时无法通过，只能整组一起写。
+缺失的一方给 warning 而非 error：不影响该词条自身可用，但必须清零后再算验收通过。

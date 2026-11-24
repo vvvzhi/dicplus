@@ -1,0 +1,65 @@
+{
+  "description": "50 词抽检集。每个词标注它考察的维度，抽检脚本按维度统计覆盖率。维度定义见 docs/acceptance.md。",
+  "version": "1.0.0",
+  "words": [
+    { "word": "bargain", "dimension": "近义易混组", "note": "bargain/deal/discount/sale 四词互辨" },
+    { "word": "deal", "dimension": "近义易混组", "note": "与 bargain 的「占便宜」色彩差" },
+    { "word": "discount", "dimension": "近义易混组", "note": "折扣比例 vs 划算的东西" },
+    { "word": "sale", "dimension": "近义易混组", "note": "促销活动 vs 交易" },
+
+    { "word": "shelf", "dimension": "高频具体名词", "note": "复数 shelves 的不规则变化" },
+    { "word": "corridor", "dimension": "高频具体名词", "note": "中英空间词对等性" },
+    { "word": "receipt", "dimension": "高频具体名词", "note": "拼写陷阱 p 不发音" },
+    { "word": "luggage", "dimension": "高频具体名词", "note": "不可数，中文可数" },
+    { "word": "furniture", "dimension": "高频具体名词", "note": "不可数，负迁移高发" },
+
+    { "word": "insight", "dimension": "高频抽象名词", "note": "可操作定义：洞察是可说的" },
+    { "word": "constraint", "dimension": "高频抽象名词", "note": "抽象词需场景" },
+    { "word": "tendency", "dimension": "高频抽象名词", "note": "易写成「……的倾向」空转" },
+    { "word": "momentum", "dimension": "高频抽象名词", "note": "物理义与引申义" },
+    { "word": "resilience", "dimension": "高频抽象名词", "note": "中文「韧性」部分对应" },
+
+    { "word": "run", "dimension": "多义动词", "note": "义项极多，考察原型义排序" },
+    { "word": "hold", "dimension": "多义动词", "note": "手持→举行→容纳" },
+    { "word": "set", "dimension": "多义动词", "note": "义项最多的词之一" },
+    { "word": "break", "dimension": "多义动词", "note": "及物/不及物双用" },
+    { "word": "draw", "dimension": "多义动词", "note": "画/拉/吸引，义项跨度大" },
+    { "word": "catch", "dimension": "多义动词", "note": "抓→赶上→感染" },
+
+    { "word": "put off", "dimension": "短语动词", "note": "推迟/使反感，双义" },
+    { "word": "carry out", "dimension": "短语动词", "note": "执行，正式语域" },
+    { "word": "give in", "dimension": "短语动词", "note": "屈服，与 give up 辨" },
+    { "word": "look into", "dimension": "短语动词", "note": "调查，非字面" },
+    { "word": "come up with", "dimension": "短语动词", "note": "三词短语，词块化" },
+    { "word": "bring up", "dimension": "短语动词", "note": "养育/提出，双义" },
+
+    { "word": "privacy", "dimension": "中文无对应", "note": "「隐私」语义范围窄于 privacy" },
+    { "word": "accountability", "dimension": "中文无对应", "note": "问责，中文无单词对应" },
+    { "word": "literacy", "dimension": "中文无对应", "note": "不止「识字」" },
+    { "word": "advocacy", "dimension": "中文无对应", "note": "倡导，名词化程度高" },
+    { "word": "wellbeing", "dimension": "中文无对应", "note": "「幸福」过窄" },
+
+    { "word": "interesting", "dimension": "中英撞词", "note": "≠「有趣」，常只是「值得注意」" },
+    { "word": "ambitious", "dimension": "中英撞词", "note": "≠「野心大」，多为褒义" },
+    { "word": "propaganda", "dimension": "中英撞词", "note": "英文强贬义，中文「宣传」中性" },
+    { "word": "individualism", "dimension": "中英撞词", "note": "英文褒/中性，中文常贬" },
+    { "word": "aggressive", "dimension": "中英撞词", "note": "商业语境可褒" },
+
+    { "word": "hypothesis", "dimension": "学术词", "note": "术语标注 + 学术例句语域" },
+    { "word": "correlation", "dimension": "学术词", "note": "与 causation 的经典混淆" },
+    { "word": "methodology", "dimension": "学术词", "note": "≠ method，层级不同" },
+    { "word": "empirical", "dimension": "学术词", "note": "中文「经验的」易误导" },
+    { "word": "paradigm", "dimension": "学术词", "note": "术语化程度高，易滥用" },
+
+    { "word": "broke", "dimension": "俚/禁忌", "note": "俚语「没钱」，与 broken 辨" },
+    { "word": "damn", "dimension": "俚/禁忌", "note": "轻度禁忌，需标注" },
+    { "word": "screw up", "dimension": "俚/禁忌", "note": "口语「搞砸」，语域标注" },
+    { "word": "bloody", "dimension": "俚/禁忌", "note": "英式加强语，语域差异大" },
+
+    { "word": "affect", "dimension": "高干扰", "note": "affect/effect 经典混淆" },
+    { "word": "effect", "dimension": "高干扰", "note": "与 affect 成对考察" },
+    { "word": "complement", "dimension": "高干扰", "note": "complement/compliment" },
+    { "word": "principal", "dimension": "高干扰", "note": "principal/principle" },
+    { "word": "stationary", "dimension": "高干扰", "note": "stationary/stationery" }
+  ]
+}

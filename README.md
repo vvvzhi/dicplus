@@ -13,33 +13,44 @@ prompts/                     提示词（主 + 4 个可插拔子提示词）
   30_synonym_contrast.md     近义辨析矩阵 + 中文负迁移
   40_bilingual_reviewer.md   批判式审校（12 类缺陷）
 src/
-  fsrs.js                    FSRS 调度核心（纯函数）
-  validate.js                结构校验 + 词典学/记忆学质量规则
+  fsrs.js                    FSRS 调度核心（学习步骤 + 复习调度，纯函数）
+  schema.js                  极简 JSON Schema 校验器（结构唯一事实源）
+  validate.js                结构校验（走 schema）+ 词典学/记忆学质量规则
   queue.js                   到期筛选 + 交错排序
+  session.js                 学习会话：出题→作答→评分→更新状态（含题型解锁）
+  ui.js                      终端交互（先回忆后揭示）
   render.js                  三层折叠渲染（L1 首屏 ≤7 信息块）
-  deck.js                    词条/卡片本地存储
+  deck.js                    词条/题库/状态三层存储
   generate.js                提示词装配 + JSON 抽取（不绑定模型）
   anki/
     apkg.js                  .apkg 生成（SQLite + 牌组/模型/卡片）
     zip.js                   ZIP 读写 + CRC32
   cli.js                     命令行
 schema/entry.schema.json     词条 JSON Schema（字段顺序即呈现顺序）
+schema/cards.schema.json     题库 JSON Schema（三类题 + 干扰项）
 examples/
   bargain.entry.json         黄金样例词条（完整通过校验）
   bargain.cards.json         对应记忆卡
 docs/acceptance.md           验收标准（抽词集、rubric、一票否决）
 docs/anki-export.md          Anki 导出说明（字段、模板、去重、限制）
+docs/cards.md                题库说明（结构、校验规则、干扰项做法）
+docs/study.md                学习会话说明（目录、交互、学习步骤、解锁门槛）
 tools/verify_apkg.py         独立校验 .apkg（Python 标准库）
-tests/                       87 个测试
+tools/sample.js              50 词抽检：维度覆盖率 + 一票否决
+tools/sample50.json          抽检词表（50 词 / 10 维度）
+tests/                       216 个测试
 ```
 
 ## 快速开始
 
 ```bash
 npm test                                       # 全部测试
-node src/cli.js validate examples/bargain.entry.json
+npm run sample                                 # 50 词抽检（覆盖率 + 否决项）
+node src/cli.js validate examples/bargain.entry.json examples/bargain.cards.json
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
+node src/cli.js study --dry-run                       # 今日队列（不交互）
+node src/cli.js study                                 # 正式学习（先回忆后揭示）
 node src/cli.js export examples/bargain.entry.json -o bargain.apkg --inspect
 python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
@@ -49,27 +60,37 @@ node src/cli.js demo                                 # FSRS 间隔演示
 
 | 原理 | 落点 | 代码位置 |
 |---|---|---|
-| 间隔效应 | 间隔按 S 与目标保留率计算 | `fsrs.js: nextInterval` |
+| 间隔效应 | 学习步骤 → 天级间隔两段 | `fsrs.js: advanceLearning / nextInterval` |
 | 遗忘曲线 | R < 0.9 触发复习 | `fsrs.js: retrievability` |
 | 合意困难 | 回忆越吃力，S 增益越大 | `fsrs.js: nextStability` |
-| 测试效应 | 复习强制「先回忆后揭示」 | `prompts/20`, `cards[].conceal_until_answer` |
-| 交错练习 | 同语义场连续 ≤2 | `queue.js: interleave` |
+| 测试效应 | 复习强制「先回忆后揭示」 | `ui.js: askCard`, `cards.schema.json` |
+| 交错练习 | 同语义场连续 ≤2（`semantic_field` 必填） | `queue.js: interleave / fieldKey` |
 | 认知负荷 | L1 首屏 ≤7 信息块 | `validate.js`, `render.js` |
+| 生成效应 | `production` 需 recall 毕业且 S ≥ 1d | `session.js: isUnlocked` |
 | 双重编码 | `core_image` 必填 | `validate.js` |
 | 精细加工 | `mnemonic` 四级优先，谐音必标低可靠 | `validate.js` |
 | 组块化 | 每义项 ≥2 条 `chunks` | `validate.js` |
 | 母语负迁移 | `contrast[].l1_interference` | `validate.js` |
-| 词条先验 | `srs_seed` 在首次复习时保留（不被丢弃） | `fsrs.js: firstStability/firstDifficulty` |
+| 词条先验 | `srs_seed` 作毕业时的 S 锚 | `fsrs.js: firstStability` |
 
-## 设计取舍（四处值得注意的地方）
+## 设计取舍（七处值得注意的地方）
 
-1. **首次复习不丢弃 `srs_seed`。** 标准 FSRS 首评会用 `w[grade-1]` 覆盖初始稳定性，
-   于是词条辛苦估出的 `difficulty` 白算。这里改为以先验为锚、按评分档同比例缩放：
-   `S0'(g) = S0(g) × S_prior / S0(Good)`，`S_prior = S0(Good)` 时退化为标准 FSRS。
-2. **难度先验同样保留。** 从先验 D 出发评级，避免「难词评 Good」被当成中等难度。
-3. **校验区分 error / warning。** 结构性问题、循环释义、原型义错位 = 阻断入库；
+1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
+   而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
+   `semantic_field`，schema 却用 `additionalProperties: false` 把它挡在门外——
+   交错练习一直静默退化成「按首字母分组」。现在这类漂移会在测试里直接暴露。
+
+2. **学习阶段与复习阶段分开。** 新词先走分钟级步骤（默认 10 分钟），此段不改动 S/D；
+   毕业时才用 `srs_seed` 作锚初始化稳定性。若一开始就给天级间隔，首日遗忘率会明显上升。
+3. **成熟卡遗忘回到重学。** 答 `Again` 不是给几天后的间隔，而是回到学习步骤，
+   与 Anki 的 relearning 一致。
+4. **难度先验保留。** 毕业时从先验 D 出发评级，避免「难词评 Good」被当成中等难度。
+5. **题型解锁在入队前，不在渲染时。** `production` 要等同义项 `recall` 毕业且 S ≥ 1d。
+   若只在渲染时隐藏，未解锁的卡仍会占掉 `--max-new` 名额，把该学的新卡挤进 backlog。
+   见 `docs/study.md`。
+6. **校验区分 error / warning。** 结构性问题、循环释义、原型义错位 = 阻断入库；
    空泛例句、缺负迁移、种子偏离 = 提示。质量规则与 `prompts/` 一一对应，改提示词须同步改测试。
-4. **Anki 卡片多一个 `ShowWord` 字段。** 主动回忆卡的词头就是答案，正面不能露。
+7. **Anki 卡片多一个 `ShowWord` 字段。** 主动回忆卡的词头就是答案，正面不能露。
    但若把 `FrontWord` 留空，排序字段 `sfld` 就与模型的 `sortf` 不一致，
    Anki 会按空值排序、重复导入也认不出同一张卡。所以词头始终存，
    由 `ShowWord` 决定模板是否渲染——见 `docs/anki-export.md`。

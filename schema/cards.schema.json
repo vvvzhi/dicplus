@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dicplus.local/schema/cards.schema.json",
+  "title": "DicPlus Card Set",
+  "description": "一个义项的题目集：recall / collocation / production 三类卡。字段顺序即呈现顺序。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["headword", "cards"],
+  "properties": {
+    "headword": {
+      "type": "string",
+      "minLength": 1,
+      "description": "必须与词条 headword 一致（校验时交叉比对）。"
+    },
+    "sense_id": {
+      "type": "string",
+      "pattern": "^(?!.*\\.\\.)[a-zA-Z0-9_.-]+$",
+      "description": "本题库默认义项；卡片可用自己的 sense_id 覆盖。"
+    },
+    "cards": {
+      "type": "array",
+      "minItems": 1,
+      "description": "同一 (sense_id, type) 只能出现一次——复习状态按这个键落盘。",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type", "prompt", "answer", "grading", "conceal_until_answer"],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["recall", "collocation", "production"],
+            "description": "recall=主动回忆；collocation=搭配填空；production=产出造句。"
+          },
+          "sense_id": {
+            "type": "string",
+            "pattern": "^(?!.*\\.\\.)[a-zA-Z0-9_.-]+$",
+            "description": "覆盖题库默认义项。"
+          },
+          "prompt": {
+            "type": "string",
+            "minLength": 4,
+            "description": "正面。recall 的正面不得出现答案词（否则主动回忆失效）。"
+          },
+          "answer": { "type": "string", "minLength": 1 },
+          "distractors": {
+            "type": "array",
+            "maxItems": 3,
+            "description": "语义近邻干扰项。recall/collocation 需 2–3 个；production 留空。",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["word", "why_wrong"],
+              "properties": {
+                "word": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^[A-Za-z][A-Za-z' -]*$",
+                  "description": "只写选项本身。干扰项会原样显示在答案页上，括号里的中文注释会跟着一起显示出来。"
+                },
+                "why_wrong": {
+                  "type": "string",
+                  "minLength": 4,
+                  "description": "必须说清「错在哪」，不能只写「不对」。"
+                }
+              }
+            }
+          },
+          "grading": {
+            "type": "array",
+            "minItems": 1,
+            "description": "评分要点，按重要性排序。",
+            "items": { "type": "string", "minLength": 2 }
+          },
+          "conceal_until_answer": {
+            "type": "boolean",
+            "const": true,
+            "description": "必须为 true：复习一律先回忆后揭示（测试效应）。"
+          }
+        }
+      }
+    }
+  }
+}

@@ -109,33 +109,81 @@ test('review 不修改入参（纯函数）', () => {
   assert.equal(JSON.stringify(card), snapshot);
 });
 
-test('review 首次评分：以词条先验为锚，而非丢弃 srs_seed', () => {
+test('review 首次评分：进入学习阶段，不改动 S/D', () => {
   const card = createCard({ initial_stability: 2, initial_difficulty: 5 }, new Date('2026-01-01T00:00:00Z'));
   const { card: next, outcome } = review(card, 3, { now: new Date('2026-01-01T00:00:00Z') });
-  // S 先验为「按 Good 预估」，Good 评分下应原样保留
-  assert.equal(next.stability, 2);
-  assert.equal(outcome.retrievability, null, '首次复习没有 R');
+  // 首评只排 10 分钟后的学习步，S/D 保持先验不动
+  assert.equal(next.state, 'learning');
+  assert.equal(outcome.phase, 'learning');
+  assert.equal(outcome.intervalMinutes, 10);
+  assert.equal(next.stability, 2, '学习期不改 S');
+  assert.equal(next.difficulty, 5, '学习期不改 D');
   assert.equal(next.reps, 1);
-  assert.equal(next.lapses, 0);
 });
 
-test('review 首次评分为 Easy 时，稳定性高于先验；Again 时低于先验', () => {
-  const mk = () => createCard({ initial_stability: 2, initial_difficulty: 5 }, new Date('2026-01-01T00:00:00Z'));
-  const easy = review(mk(), 4, { now: new Date('2026-01-01T00:00:00Z') });
-  const again = review(mk(), 1, { now: new Date('2026-01-01T00:00:00Z') });
-  assert.ok(easy.card.stability > 2);
-  assert.ok(again.card.stability < 2);
-  assert.ok(again.card.stability > 0);
+test('学习步骤：Good 走完步骤才毕业，毕业时按先验初始化 S', () => {
+  const c0 = createCard({ initial_stability: 2, initial_difficulty: 5 }, new Date('2026-01-01T00:00:00Z'));
+  const c1 = review(c0, 3, { now: c0.due });
+  assert.equal(c1.card.state, 'learning', '第一步仍是 learning');
+  assert.equal(c1.card.step, 1);
+
+  const c2 = review(c1.card, 3, { now: c1.card.due });
+  assert.equal(c2.card.state, 'review');
+  assert.equal(c2.outcome.graduated, true);
+  assert.equal(c2.card.stability, 2, 'Good 毕业时 S 等于先验');
+  assert.ok(c2.outcome.intervalDays >= 1);
 });
 
-test('review 首次评分保留先验难度：难词评 Good 仍比易词难', () => {
-  const hard = review(createCard({ initial_stability: 2, initial_difficulty: 8 }, new Date('2026-01-01T00:00:00Z')), 3, {
-    now: new Date('2026-01-01T00:00:00Z'),
-  });
-  const easyWord = review(createCard({ initial_stability: 2, initial_difficulty: 2 }, new Date('2026-01-01T00:00:00Z')), 3, {
-    now: new Date('2026-01-01T00:00:00Z'),
-  });
-  assert.ok(hard.card.difficulty > easyWord.card.difficulty);
+test('学习步骤：Easy 直接毕业，跳过剩余步骤', () => {
+  const c0 = createCard({ initial_stability: 2, initial_difficulty: 5 }, new Date('2026-01-01T00:00:00Z'));
+  const r = review(c0, 4, { now: c0.due });
+  assert.equal(r.card.state, 'review');
+  assert.equal(r.outcome.graduated, true);
+  assert.ok(r.card.stability > 2, 'Easy 毕业应高于 Good 先验');
+});
+
+test('学习步骤：Again 打回第一步并计 lapse', () => {
+  const c0 = createCard({ initial_stability: 2, initial_difficulty: 5 }, new Date('2026-01-01T00:00:00Z'));
+  const c1 = review(c0, 3, { now: c0.due });
+  const c2 = review(c1.card, 1, { now: c1.card.due });
+  assert.equal(c2.card.state, 'learning');
+  assert.equal(c2.card.step, 0);
+  assert.equal(c2.outcome.intervalMinutes, 10);
+  assert.equal(c2.card.lapses, 1);
+});
+
+test('学习步骤：Hard 留在当前步且间隔放宽 1.5 倍', () => {
+  const c0 = createCard({ initial_stability: 2, initial_difficulty: 5 }, new Date('2026-01-01T00:00:00Z'));
+  const r = review(c0, 2, { now: c0.due });
+  assert.equal(r.card.state, 'learning');
+  assert.equal(r.card.step, 0);
+  assert.equal(r.outcome.intervalMinutes, 15);
+});
+
+test('学习步骤可通过选项覆盖（多步）', () => {
+  const steps = [{ minutes: 1 }, { minutes: 10 }];
+  const c0 = createCard({ initial_stability: 2, initial_difficulty: 5 }, new Date('2026-01-01T00:00:00Z'));
+  const r1 = review(c0, 3, { now: c0.due, learningSteps: steps });
+  assert.equal(r1.outcome.intervalMinutes, 1);
+  const r2 = review(r1.card, 3, { now: r1.card.due, learningSteps: steps });
+  assert.equal(r2.outcome.intervalMinutes, 10);
+  assert.equal(r2.card.state, 'learning');
+  const r3 = review(r2.card, 3, { now: r2.card.due, learningSteps: steps });
+  assert.equal(r3.card.state, 'review');
+});
+
+test('成熟卡遗忘：回到重学步骤，而非给几天间隔', () => {
+  const c0 = createCard({ initial_stability: 2, initial_difficulty: 5 }, new Date('2026-01-01T00:00:00Z'));
+  // 走到 review
+  let cur = review(c0, 4, { now: c0.due }).card;
+  assert.equal(cur.state, 'review');
+
+  const lapse = review(cur, 1, { now: new Date('2026-02-15T00:00:00Z') });
+  assert.equal(lapse.card.state, 'learning', '遗忘后应回到 learning');
+  assert.equal(lapse.outcome.relearning, true);
+  assert.equal(lapse.outcome.intervalMinutes, 10);
+  assert.equal(lapse.card.lapses, 1);
+  assert.ok(lapse.card.stability < cur.stability, '遗忘应降低稳定性');
 });
 
 test('firstStability 在 Good 处退化为标准 FSRS', () => {
@@ -147,10 +195,11 @@ test('firstDifficulty 无先验时退化为标准初始化', () => {
   assert.equal(firstDifficulty(null, 2), initDifficulty(2));
 });
 
-test('review 第二次：产生 R，间隔随稳定性增长', () => {
+test('毕业后的复习：产生 R，间隔随稳定性增长', () => {
   const c0 = createCard({ initial_stability: 2, initial_difficulty: 5 }, new Date('2026-01-01T00:00:00Z'));
-  const c1 = review(c0, 3, { now: new Date('2026-01-01T00:00:00Z') });
-  const c2 = review(c1.card, 3, { now: new Date('2026-01-03T00:00:00Z') });
+  const c1 = review(c0, 4, { now: c0.due }); // Easy 直接毕业
+  const c2 = review(c1.card, 3, { now: c1.card.due });
+  assert.equal(c2.outcome.phase, 'review');
   assert.ok(c2.outcome.retrievability > 0 && c2.outcome.retrievability < 1);
   assert.ok(c2.outcome.intervalDays >= 1);
   assert.ok(c2.card.stability > 0);
@@ -159,29 +208,33 @@ test('review 第二次：产生 R，间隔随稳定性增长', () => {
 test('review：Again 增加 lapses', () => {
   const c0 = createCard({ initial_stability: 2, initial_difficulty: 5 }, new Date('2026-01-01T00:00:00Z'));
   const c1 = review(c0, 3, { now: new Date('2026-01-01T00:00:00Z') });
-  const c2 = review(c1.card, 1, { now: new Date('2026-01-20T00:00:00Z') });
+  const c2 = review(c1.card, 1, { now: new Date('2026-01-02T00:00:00Z') });
   assert.equal(c2.card.lapses, 1);
 });
 
 test('review：逾期太久时 needsReview 为 true', () => {
   const c0 = createCard({ initial_stability: 2, initial_difficulty: 5 }, new Date('2026-01-01T00:00:00Z'));
-  const c1 = review(c0, 3, { now: new Date('2026-01-01T00:00:00Z') });
+  const c1 = review(c0, 4, { now: new Date('2026-01-01T00:00:00Z') });
   const late = review(c1.card, 3, { now: new Date('2026-03-01T00:00:00Z') });
   assert.equal(late.outcome.needsReview, true);
 });
 
-test('simulate：间隔整体递增（除遗忘）', () => {
+test('simulate：毕业前含分钟级步骤，毕业后间隔递增', () => {
   const card = createCard({ initial_stability: 2, initial_difficulty: 3.4 }, new Date('2026-01-01T00:00:00Z'));
   const steps = simulate(card, [3, 3, 3, 3], { now: new Date('2026-01-01T00:00:00Z') });
   assert.equal(steps.length, 4);
-  for (let i = 1; i < steps.length; i++) {
-    assert.ok(steps[i].intervalDays >= steps[i - 1].intervalDays, '相同评分下间隔不应缩短');
+  assert.equal(steps[0].intervalMinutes, 10, '第一步是 10 分钟');
+  assert.equal(steps[0].state, 'learning');
+  assert.equal(steps[1].state, 'review', '第二步毕业');
+  for (let i = 2; i < steps.length; i++) {
+    assert.ok(steps[i].intervalDays >= steps[i - 1].intervalDays, '毕业后间隔不应缩短');
   }
 });
 
-test('simulate：Again 会让下一次间隔明显缩短', () => {
+test('simulate：遗忘会让下一次间隔明显缩短', () => {
   const card = createCard({ initial_stability: 2, initial_difficulty: 3.4 }, new Date('2026-01-01T00:00:00Z'));
   const good = simulate(card, [3, 3, 3, 3], { now: new Date('2026-01-01T00:00:00Z') });
   const fail = simulate(card, [3, 3, 1, 3], { now: new Date('2026-01-01T00:00:00Z') });
-  assert.ok(fail[3].intervalDays < good[3].intervalDays);
+  assert.equal(fail[2].state, 'learning', 'Again 后回到 learning');
+  assert.ok(fail[2].intervalDays < good[2].intervalDays);
 });

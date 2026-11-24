@@ -2,18 +2,23 @@
 /**
  * DicPlus CLI
  *
- *   node src/cli.js validate <file.json> [more.json...]
- *   node src/cli.js demo
+ *   node src/cli.js validate <file.json|目录> [...]
+ *   node src/cli.js show <file.json>
  *   node src/cli.js plan <file.json> [--grades 3,3,2,1,3]
+ *   node src/cli.js export <entry.json> [cards.json] [-o out.apkg] [--deck 名称] [--inspect]
+ *   node src/cli.js study [--entries 目录] [--cards 目录] [--state 目录] [--max-new 10] [--dry-run]
+ *   node src/cli.js demo
  */
 
-import { readFile } from 'node:fs/promises';
-import { resolve } from 'node:path';
-import { validateEntry, validateMany } from './validate.js';
-import { createCard, review, simulate, retrievability, nextInterval } from './fsrs.js';
+import { readFile, writeFile, readdir, stat } from 'node:fs/promises';
+import { resolve, join } from 'node:path';
+import { validateEntry, validateMany, validateCardSet, checkContrastSymmetry } from './validate.js';
+import { createCard, simulate, retrievability, nextInterval } from './fsrs.js';
 import { renderCard } from './render.js';
 import { buildApkg, buildNotes, summarizeApkg } from './anki/apkg.js';
-import { writeFile } from 'node:fs/promises';
+import { loadEntries, loadCardSets, loadState, joinDeck } from './deck.js';
+import { startSession, current, answer, persistSession, summary, humanizeMs } from './session.js';
+import { openReader, askCard, clearScreen, groupLocked, EOFError } from './ui.js';
 
 const C = {
   red: (s) => `\x1b[31m${s}\x1b[0m`,
@@ -24,7 +29,10 @@ const C = {
 };
 
 const GRADE_NAME = { 1: 'Again', 2: 'Hard', 3: 'Good', 4: 'Easy' };
-const fmtDate = (d) => d.toISOString().slice(0, 10);
+
+/** 日期显示：学习步骤是分钟级，同一天内必须能区分 */
+const fmtDate = (d, withTime = false) =>
+  withTime ? d.toISOString().slice(0, 16).replace('T', ' ') : d.toISOString().slice(0, 10);
 
 /** 终端显示宽度：CJK 与全角字符占 2 列 */
 const displayWidth = (s) =>
@@ -36,11 +44,18 @@ const padEndW = (s, width) => String(s) + ' '.repeat(Math.max(0, width - display
 const COLUMNS = [
   { key: 'step', header: '次', width: 5 },
   { key: 'grade', header: '评分', width: 8 },
+  { key: 'phase', header: '阶段', width: 11 },
   { key: 'due', header: '到期日', width: 13 },
-  { key: 'interval', header: '间隔(天)', width: 10 },
+  { key: 'interval', header: '间隔', width: 11 },
   { key: 'stability', header: 'S(天)', width: 9 },
   { key: 'difficulty', header: 'D', width: 7 },
 ];
+
+/** 学习期显示分钟，复习期显示天 */
+function fmtInterval(s) {
+  if (s.state === 'learning' && s.intervalMinutes != null) return `${s.intervalMinutes} 分钟`;
+  return `${s.intervalDays} 天`;
+}
 
 function printScheduleTable(steps) {
   console.log(COLUMNS.map((c) => padEndW(c.header, c.width)).join(''));
@@ -49,8 +64,9 @@ function printScheduleTable(steps) {
       [
         padEndW(s.step, 5),
         padEndW(GRADE_NAME[s.grade], 8),
-        padEndW(fmtDate(s.due), 13),
-        padEndW(s.intervalDays, 10),
+        padEndW(s.state ?? '-', 11),
+        padEndW(fmtDate(s.due, s.state === 'learning'), s.state === 'learning' ? 18 : 13),
+        padEndW(fmtInterval(s), 11),
         padEndW(s.stability.toFixed(2), 9),
         padEndW(s.difficulty.toFixed(2), 7),
       ].join(''),
@@ -74,31 +90,109 @@ function printResult(file, result) {
   } else {
     console.log(`${C.red('✘')} ${C.bold(name)} ${C.dim(`(${file})`)} — ${result.errors.length} 个错误`);
   }
-  for (const e of result.errors) console.log(`   ${C.red('error')} ${C.dim(e.path)} ${e.msg}`);
-  for (const w of result.warnings) console.log(`   ${C.yellow('warn ')} ${C.dim(w.path)} ${w.msg}`);
+  for (const e of result.errors) console.log(`   ${C.red('error')} ${C.dim(e.path)} ${e.msg ?? e.message}`);
+  for (const w of result.warnings) console.log(`   ${C.yellow('warn ')} ${C.dim(w.path)} ${w.msg ?? w.message}`);
 }
 
-async function cmdValidate(files) {
-  if (files.length === 0) {
-    console.error('用法: node src/cli.js validate <file.json> [...]');
+/** 题库文件（*.cards.json）与词条文件走不同规则 */
+const isCardsFile = (file, doc) =>
+  /\.cards\.json$/i.test(file) || (Array.isArray(doc?.cards) && !Array.isArray(doc?.senses));
+
+/** 从文件名取词头：`bargain.cards.json` / `bargain.entry.json` / `bargain.json` */
+function fileHeadword(file) {
+  return file.split(/[\\/]/).pop().replace(/\.(entry|cards)?\.?json$/i, '') || null;
+}
+
+/**
+ * 展开参数里的目录：`study` 收目录，用户自然会拿目录来 validate。
+ * 目录内按文件名排序，保证输出稳定、可 diff。
+ */
+async function expandTargets(targets) {
+  const out = [];
+  for (const t of targets) {
+    const abs = resolve(t);
+    let info;
+    try {
+      info = await stat(abs);
+    } catch {
+      throw new Error(`找不到 ${t}`);
+    }
+    if (!info.isDirectory()) {
+      out.push({ file: t, doc: await loadJson(t) });
+      continue;
+    }
+    const names = (await readdir(abs)).filter((n) => n.endsWith('.json')).sort();
+    for (const n of names) out.push({ file: join(t, n), doc: await loadJson(join(t, n)) });
+  }
+  return out;
+}
+
+async function cmdValidate(targets) {
+  if (targets.length === 0) {
+    console.error('用法: node src/cli.js validate <file.json|目录> [...]');
     return 1;
   }
-  const entries = [];
-  for (const f of files) entries.push(await loadJson(f));
 
-  if (entries.length === 1) {
-    const result = validateEntry(entries[0]);
-    printResult(files[0], result);
-    return result.ok ? 0 : 1;
+  const loaded = await expandTargets(targets);
+  if (loaded.length === 0) {
+    console.error('参数里的目录没有任何 .json 文件');
+    return 1;
   }
 
-  const summary = validateMany(entries);
-  summary.results.forEach((r, i) => printResult(files[i], r));
+  // 词条与题库分开校验；题库能按 headword 找到词条就做交叉比对。
+  // 用 headword 建索引而非按位置配对，这样两者放在不同目录也能交叉校验。
+  // 文件名也是线索：题库内部写错 headword 时，靠内容索引就找不到词条，
+  // 交叉比对会静默跳过——那正是这条规则要防的错误。
+  const entryByHeadword = new Map();
+  for (const { file, doc } of loaded) {
+    if (!Array.isArray(doc?.senses)) continue;
+    for (const key of [doc?.headword, fileHeadword(file)]) {
+      if (typeof key === 'string' && key) entryByHeadword.set(key, doc);
+    }
+  }
+
+  // 题库声明的 headword 与实际文件名不一致时，也要提示
+  const results = loaded.map(({ file, doc }) => {
+    if (!isCardsFile(file, doc)) return validateEntry(doc);
+
+    const fromName = fileHeadword(file);
+    const declared = typeof doc?.headword === 'string' ? doc.headword : null;
+    const r = validateCardSet(doc, { entry: entryByHeadword.get(declared) ?? entryByHeadword.get(fromName) });
+
+    if (fromName && declared && fromName !== declared) {
+      r.errors.push({
+        path: 'headword',
+        msg: `与文件名不一致：文件名是「${fromName}」，内容写的是「${declared}」`,
+      });
+      r.ok = false;
+    }
+    return r;
+  });
+
+  results.forEach((r, i) => printResult(loaded[i].file, r));
+
+  // 跨词条检查：辨析必须双向对称
+  const entries = loaded.filter(({ doc }) => Array.isArray(doc?.senses)).map(({ doc }) => doc);
+  if (entries.length > 1) {
+    const sym = checkContrastSymmetry(entries);
+    if (sym.warnings.length > 0) {
+      console.log(`\n${C.yellow('辨析不对称')} — 查哪个词看到的两套说法不一致：`);
+      for (const w of sym.warnings) {
+        console.log(`   ${C.yellow('warn ')} ${C.dim(w.path)} ${w.msg}`);
+      }
+    }
+  }
+
+  if (results.length === 1) return results[0].ok ? 0 : 1;
+
+  const ok = results.every((r) => r.ok);
+  const failed = results.filter((r) => !r.ok).length;
+  const warningCount = results.reduce((n, r) => n + r.warnings.length, 0);
   console.log(
-    `\n${summary.ok ? C.green('全部通过') : C.red('存在错误')}：` +
-      `${summary.total} 条，失败 ${summary.failed}，提示 ${summary.warningCount}`,
+    `\n${ok ? C.green('全部通过') : C.red('存在错误')}：` +
+      `${results.length} 条，失败 ${failed}，提示 ${warningCount}`,
   );
-  return summary.ok ? 0 : 1;
+  return ok ? 0 : 1;
 }
 
 function cmdDemo() {
@@ -126,6 +220,169 @@ async function cmdShow(file) {
   printResult(file, result);
   console.log(`\n${renderCard(entry)}\n`);
   return result.ok ? 0 : 1;
+}
+
+/**
+ * 学习会话
+ *   node src/cli.js study [--entries 目录] [--cards 目录] [--state 目录]
+ *                         [--max-new 10] [--dry-run]
+ *
+ * 目录约定见 src/deck.js。--dry-run 只打印队列，不进入交互、不写状态。
+ */
+async function cmdStudy(args) {
+  const flags = new Map();
+  for (let i = 0; i < args.length; i++) {
+    const a = args[i];
+    if (
+      a === '--entries' ||
+      a === '--cards' ||
+      a === '--state' ||
+      a === '--max-new' ||
+      a === '--max-review' ||
+      a === '--learning-wait'
+    ) {
+      flags.set(a, args[++i]);
+    } else if (a.startsWith('-')) {
+      flags.set(a, true);
+    }
+  }
+
+  const entriesDir = flags.get('--entries') ?? 'data/entries';
+  const cardsDir = flags.get('--cards') ?? 'data/cardsets';
+  const stateDir = flags.get('--state') ?? 'data/state';
+  const maxNew = Number(flags.get('--max-new') ?? 10);
+  const maxReview = Number(flags.get('--max-review') ?? 60);
+  const dryRun = flags.get('--dry-run') === true;
+
+  // 非交互（管道/重定向）时默认压缩学习步骤，否则会真的等满 10 分钟
+  const isTTY = Boolean(process.stdin.isTTY);
+  const learningWait = flags.get('--learning-wait') ?? (isTTY ? 'honor' : 'compress');
+
+  const entries = await loadEntries(entriesDir);
+  const cardSets = await loadCardSets(cardsDir);
+  const state = await loadState(stateDir);
+
+  if (entries.length === 0) {
+    console.error(C.red(`目录 ${entriesDir} 下没有词条。`));
+    console.error(C.dim('先放入 *.entry.json 与对应 *.cards.json，或用 --entries 指定目录。'));
+    return 1;
+  }
+
+  const items = joinDeck(entries, cardSets, state);
+  if (items.length === 0) {
+    console.error(C.red(`没有可学的题目卡。检查 ${cardsDir} 是否有对应词条的题库。`));
+    return 1;
+  }
+
+  // 题库有结构错误就别开始：否则状态会按错误的 key 落盘，事后再改很麻烦
+  for (const entry of entries) {
+    const set = cardSets.get(entry.headword);
+    if (!set) continue;
+    const r = validateCardSet(set, { entry });
+    if (!r.ok) {
+      console.error(C.red(`\n题库 ${entry.headword}.cards.json 有问题，已中止：`));
+      for (const e of r.errors) console.error(`   ${C.red('error')} ${C.dim(e.path)} ${e.msg ?? e.message}`);
+      return 1;
+    }
+    for (const w of r.warnings) {
+      console.log(`   ${C.yellow('warn ')} ${C.dim(`${entry.headword}: ${w.path}`)} ${w.msg ?? w.message}`);
+    }
+  }
+
+  const now = new Date();
+  let session = startSession(items, { now, maxNew, maxReview, learningWait });
+  const total = session.queue.length;
+
+  console.log(
+    C.bold('\n今日队列') +
+      C.dim(
+        `  复习 ${session.stats.review} · 新卡 ${session.stats.new} · 入选 ${session.stats.selected}` +
+          (session.stats.backlog ? ` · 超量 ${session.stats.backlog}` : '') +
+          (session.stats.locked ? ` · 未解锁 ${session.stats.locked}` : ''),
+      ),
+  );
+
+  // 未解锁的卡要说明原因，否则用户会以为题库丢了
+  for (const { reason, cards } of groupLocked(session.locked)) {
+    console.log(C.dim(`  未解锁 ${cards}：${reason}`));
+  }
+
+  if (total === 0) {
+    console.log(C.green('\n今天没有到期的卡。') + C.dim(' 明天再来。\n'));
+    return 0;
+  }
+
+  if (dryRun) {
+    console.log('');
+    for (const it of session.queue) {
+      const st = it.resolved.state ?? 'new';
+      console.log(
+        `  ${C.dim(String(session.queue.indexOf(it) + 1).padStart(2))}  ` +
+          `${it.entry.headword.padEnd(14)} ${(it.type ?? '').padEnd(12)} ${C.dim(st)}`,
+      );
+    }
+    console.log(C.dim('\n(--dry-run 未进入交互，未写入状态)\n'));
+    return 0;
+  }
+
+  const rl = openReader();
+  const startedAt = Date.now();
+  let cancelled = false;
+
+  try {
+    while (true) {
+      const { item, waitingMs } = current(session, new Date());
+
+      if (!item) {
+        if (waitingMs > 0) {
+          // 学习步骤的卡还没到期：等一小会再看，不空转
+          console.log(C.dim(`\n下一张还有 ${humanizeMs(waitingMs)} 到期，等待中…`));
+          await new Promise((r) => setTimeout(r, Math.min(waitingMs, 30000)));
+          continue;
+        }
+        break;
+      }
+      clearScreen();
+      console.log(
+        C.dim(`剩余 ${session.queue.length - session.cursor} 张　已答 ${session.log.length} 张`),
+      );
+
+      const { grade } = await askCard(rl, item);
+      if (grade === null) {
+        cancelled = true;
+        break;
+      }
+      session = answer(session, grade, { now: new Date() });
+    }
+  } catch (e) {
+    if (e instanceof EOFError) {
+      cancelled = true;
+    } else {
+      throw e;
+    }
+  } finally {
+    rl.close();
+  }
+
+  const written = await persistSession(session, stateDir);
+  const s = summary(session);
+  const elapsed = Math.round((Date.now() - startedAt) / 1000);
+
+  console.log('\n' + C.bold('本次小结'));
+  console.log(
+    `  作答 ${s.answered} 次 / ${s.uniqueCards} 张卡　用时 ${Math.floor(elapsed / 60)}分${elapsed % 60}秒` +
+      (cancelled ? C.yellow('　（提前结束）') : ''),
+  );
+  console.log(
+    `  Again ${s.byGrade[1]} · Hard ${s.byGrade[2]} · Good ${s.byGrade[3]} · Easy ${s.byGrade[4]}` +
+      (s.accuracy === null ? '' : `　正确率 ${(s.accuracy * 100).toFixed(0)}%`),
+  );
+  console.log(
+    `  毕业 ${s.graduated} 张　重学 ${s.relearned} 张　写入状态 ${written.length} 条`,
+  );
+  console.log('');
+
+  return 0;
 }
 
 async function cmdPlan(file, gradeArg) {
@@ -240,13 +497,16 @@ try {
     }
   } else if (cmd === 'export') {
     code = await cmdExport(rest);
+  } else if (cmd === 'study') {
+    code = await cmdStudy(rest);
   } else {
     console.log(
       'DicPlus CLI\n' +
         '  用法:\n' +
-        '    validate <file...>                       校验词条\n' +
+        '    validate <file|目录...>                  校验词条/题库，目录取其下 .json\n' +
         '    show <file>                              渲染三层卡片\n' +
         '    plan <file> [--grades 1,2,3,4]           调度预览\n' +
+        '    study [--entries d] [--cards d] [--state d] [--max-new n] [--dry-run]\n' +
         '    export <entry> [cards] [-o out.apkg] [--deck 名称] [--inspect]\n' +
         '    demo                                     FSRS 演示',
     );

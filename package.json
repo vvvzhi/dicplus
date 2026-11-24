@@ -6,7 +6,8 @@
   "description": "记忆导向的英汉双语词典：提示词 + 词条 Schema + FSRS 复习调度 + Anki 导出",
   "scripts": {
     "test": "node --test tests/",
-    "validate": "node src/cli.js validate examples/bargain.entry.json",
+    "sample": "node tools/sample.js",
+    "validate": "node src/cli.js validate examples/bargain.entry.json examples/bargain.cards.json",
     "demo": "node src/cli.js demo",
     "show": "node src/cli.js show examples/bargain.entry.json",
     "export": "node src/cli.js export examples/bargain.entry.json examples/bargain.cards.json -o bargain.apkg --inspect",

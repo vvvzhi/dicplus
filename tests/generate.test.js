@@ -3,34 +3,87 @@ import assert from 'node:assert/strict';
 import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { loadEntries, loadCards, saveCard, joinDeck } from '../src/deck.js';
+import {
+  loadEntries,
+  loadCardSets,
+  loadState,
+  saveState,
+  joinDeck,
+  cardKey,
+} from '../src/deck.js';
 import { buildMessages, extractJson, ROLES } from '../src/generate.js';
 import { createCard } from '../src/fsrs.js';
 
 test('deck：目录不存在时返回空集合', async () => {
-  assert.deepEqual(await loadEntries(join(tmpdir(), 'definitely-missing-dir-xyz')), []);
-  assert.equal((await loadCards(join(tmpdir(), 'definitely-missing-dir-xyz'))).size, 0);
+  const missing = join(tmpdir(), 'definitely-missing-dir-xyz');
+  assert.deepEqual(await loadEntries(missing), []);
+  assert.equal((await loadCardSets(missing)).size, 0);
+  assert.equal((await loadState(missing)).size, 0);
 });
 
-test('deck：保存后可读回', async () => {
+test('deck：状态按卡保存后可读回', async () => {
   const dir = await mkdtemp(join(tmpdir(), 'dicplus-'));
   try {
+    const key = cardKey('bargain', 's1', 'recall');
     const card = createCard({ initial_stability: 2, initial_difficulty: 5 });
-    const file = await saveCard(dir, 'bargain', card);
-    assert.match(file, /bargain\.json$/);
+    const file = await saveState(dir, key, card, { headword: 'bargain' });
+    assert.match(file, /bargain__s1__recall\.json$/);
 
-    const map = await loadCards(dir);
+    const map = await loadState(dir);
     assert.equal(map.size, 1);
-    assert.equal(map.get('bargain').stability, 2);
+    assert.equal(map.get(key).stability, 2);
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
 });
 
-test('joinDeck：无卡时填 null', () => {
-  const out = joinDeck([{ headword: 'a' }, { headword: 'b' }], new Map([['a', { stability: 1 }]]));
-  assert.equal(out[0].card.stability, 1);
-  assert.equal(out[1].card, null);
+test('loadCardSets：只认带 cards 的文件，词条不会覆盖同名词库', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'dicplus-deck-'));
+  try {
+    const { writeFile } = await import('node:fs/promises');
+    // 同一目录下同时放词条与题库（用户很可能这么做）
+    await writeFile(
+      join(dir, 'bargain.entry.json'),
+      JSON.stringify({ headword: 'bargain', senses: [{ id: 's1' }] }),
+      'utf8',
+    );
+    await writeFile(
+      join(dir, 'bargain.cards.json'),
+      JSON.stringify({ headword: 'bargain', sense_id: 's1', cards: [{ type: 'recall' }] }),
+      'utf8',
+    );
+
+    const sets = await loadCardSets(dir);
+    assert.equal(sets.size, 1);
+    assert.ok(Array.isArray(sets.get('bargain').cards), '取到的必须是题库而非词条');
+    assert.equal(sets.get('bargain').cards.length, 1);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
+test('joinDeck：词条 × 题库展开成题目卡，各自取状态', () => {
+  const entries = [{ headword: 'bargain', senses: [{ id: 's1' }] }];
+  const cardSets = new Map([
+    [
+      'bargain',
+      { headword: 'bargain', sense_id: 's1', cards: [{ type: 'recall' }, { type: 'collocation' }] },
+    ],
+  ]);
+  const state = new Map([[cardKey('bargain', 's1', 'recall'), { stability: 1 }]]);
+
+  const items = joinDeck(entries, cardSets, state);
+  assert.equal(items.length, 2);
+  assert.equal(items[0].key, 'bargain::s1::recall');
+  assert.equal(items[0].card.stability, 1);
+  assert.equal(items[1].key, 'bargain::s1::collocation');
+  assert.equal(items[1].card, null);
+  assert.equal(items[1].sense_id, 's1', '应回落到题库默认义项');
+});
+
+test('joinDeck：无题库的词条被跳过', () => {
+  const items = joinDeck([{ headword: 'orphan', senses: [{ id: 's1' }] }], new Map(), new Map());
+  assert.equal(items.length, 0);
 });
 
 test('buildMessages：system 含主提示词与对应子提示词', async () => {
