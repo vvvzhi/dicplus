@@ -1,0 +1,161 @@
+{
+  "headword": "bloody",
+  "pos_forms": [
+    { "form": "bloodier", "tag": "comp" },
+    { "form": "bloodiest", "tag": "sup" }
+  ],
+  "phonetics": {
+    "brE": "/ˈblʌd.i/",
+    "amE": "/ˈblʌd.i/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "swearing and strong language",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "covered in or involving blood",
+      "definition_zh": "血淋淋的、带血的（沾着血或涉及流血）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["a bloody nose", "bloody hands", "a bloody battle", "bloody murder"]
+      },
+      "examples": [
+        {
+          "en": "He came home with a bloody nose and a torn jacket.",
+          "zh": "他流着鼻血、夹克也撕破了回到家。",
+          "context": "叙述"
+        },
+        {
+          "en": "The film is surprisingly bloody for a family release.",
+          "zh": "作为一部家庭向影片，这部片子的血腥程度出人意料。",
+          "context": "影评"
+        }
+      ],
+      "chunks": ["a bloody nose", "bloody hands", "a bloody battle", "bloody murder"],
+      "translation_type": "等义词",
+      "note": "字面义，中性，新闻与小说里都常用，不带任何禁忌色彩。注意 bloody murder 是固定说法（ scream bloody murder 意为「大声抗议」），不是「血腥谋杀」的字面组合。"
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "definition_en": "(BrE, informal) used to emphasize a noun, especially when annoyed",
+      "definition_zh": "（英式口语，加强语气、多带恼怒）该死的、他妈的",
+      "register": ["口语", "禁忌"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["a bloody nuisance", "the bloody car won't start", "bloody stupid", "not a bloody thing"]
+      },
+      "examples": [
+        {
+          "en": "The bloody car won't start again.",
+          "zh": "这破车又打不着火了。",
+          "context": "英式日常抱怨"
+        },
+        {
+          "en": "It's bloody cold out there.",
+          "zh": "外面冷得要命。",
+          "context": "英式日常"
+        }
+      ],
+      "chunks": ["a bloody nuisance", "bloody stupid", "bloody cold", "the bloody car"],
+      "translation_type": "无对应词",
+      "note": "这一义项是英式英语的轻度脏话，强度大致相当于 damn，比 fuck 轻得多。它既能修饰贬义（bloody stupid），也能单纯加强（bloody good），语气靠语境。美式英语几乎不用它当加强语，美国人听到只会觉得「这人在学英国腔」。正式场合、对客户、书面报告一律不用；英式媒体一般写作 bl**dy。"
+    },
+    {
+      "id": "s3",
+      "pos": "adv.",
+      "definition_en": "(BrE, informal) used before a verb, usually in the phrase with well, to add force and show annoyance",
+      "definition_zh": "（英式口语，加强形容词或动词）非常、极度；bloody well 有「你给我……」的强硬意味",
+      "register": ["口语", "禁忌"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["bloody well do sth", "bloody nearly", "bloody good", "bloody well not"]
+      },
+      "examples": [
+        {
+          "en": "You bloody well do as you're told.",
+          "zh": "你就给我照说的做。",
+          "context": "英式口语，带火气"
+        },
+        {
+          "en": "That was bloody good acting.",
+          "zh": "那演技真是太好了。",
+          "context": "英式称赞"
+        }
+      ],
+      "chunks": ["bloody well", "bloody good", "bloody nearly"],
+      "translation_type": "无对应词",
+      "note": "作副词时多出现在 bloody well + 动词 的结构里，带明显的不耐烦或命令口吻（You bloody well do it）。注意 bloody good 是「非常好」，褒义；不能因为看到 bloody 就判定全句在骂人。中文没有对应副词，「真他妈」偏粗，「真是」太轻，翻译时通常直接省略这层强调。"
+    }
+  ],
+  "memory": {
+    "core_image": "一件白衬衫上渗出一大片暗红。",
+    "mnemonic": {
+      "text": "blood（血）+ -y（形容词后缀）。字面是「带血的」，英式口语把「血」当成情绪的脏字——骂人时说的话常和血有关，所以它从「血淋淋」滑到了「该死的」。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["bloodstained（s1）", "damn（s2，英式）", "blinking（委婉）", "sodding（更粗）"],
+      "antonyms": ["bloodless（s1）", "clean（s1）"],
+      "hyponyms": ["bloody well", "bloody murder（固定说法）"],
+      "derivatives": ["blood", "bloodily", "bloodiness", "bleed"],
+      "root_affix": "blood（古英语 blōd）+ -y（形容词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "damn",
+        "sense_id": "s2",
+        "distinction": "两者都是轻度脏话，但地域分工清楚：damn 全英语世界通用，美式口语最自然；bloody 是英式标志，美国人只在模仿英国腔或开玩笑时用。写美式对白的文本里出现 bloody 会立刻显得「不是在本地」。",
+        "l1_interference": "*（美式角色）That bloody printer is broken again.* → That damn printer is broken again."
+      },
+      {
+        "with": "bloody murder",
+        "sense_id": "s1",
+        "distinction": "scream / yell bloody murder 是固定说法，意为「大声抗议、闹翻天」，不是字面的「血案」。按字面理解会完全译错。",
+        "l1_interference": "*The child screamed bloody murder, so someone must have been hurt.* （以为真出事）→ The child screamed bloody murder—you could hear him three floors down."
+      },
+      {
+        "with": "bloodstained",
+        "sense_id": "s1",
+        "distinction": "bloodstained 特指「留有血渍的」（衣物、地板），更书面、更具体；bloody 范围更宽，还能修饰 battle、nose、film 这类涉及流血的整体。日常说 a bloody nose，不说 a bloodstained nose。",
+        "l1_interference": "*He had a bloodstained nose after the fight.* → He had a bloody nose after the fight."
+      },
+      {
+        "with": "该死的",
+        "sense_id": "s2",
+        "distinction": "中文「该死的」几乎总是贬义；英文 bloody 在英式里可以纯加强正面评价（bloody brilliant = 太棒了）。照中文语感翻译会把称赞读成咒骂。",
+        "l1_interference": "*The show was 该死的 good.* → The show was bloody brilliant."
+      },
+      {
+        "with": "bloody well",
+        "sense_id": "s3",
+        "distinction": "bloody 单独作加强语多修饰形容词（bloody cold）；bloody well 专门修饰动词，且带命令或赌气的口吻（You bloody well apologise）。两者不能互换：*bloody apologise* 不自然。",
+        "l1_interference": "*You bloody apologise right now.* → You bloody well apologise right now."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 5,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.04,
+      "initial_difficulty": 5.05,
+      "derivation": "mean=(5+5+5+3+5+4)/6=4.5 → D0=1+0.9×4.5=5.05；S0=2.5×e^(-0.35×(4.5-2))=1.04d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": ["s2/s3 的「轻/重」强度分级依地区与场合差异较大，此处按英式口语的一般感受标注"]
+  }
+}

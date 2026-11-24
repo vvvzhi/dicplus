@@ -1,0 +1,108 @@
+{
+  "headword": "bloody",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "他流着鼻血回到家。这个「带血的、血淋淋的」形容词是？He came home with a ____ nose.",
+      "answer": "bloody",
+      "distractors": [
+        { "word": "bloodstained", "why_wrong": "bloodstained 指留有血渍的衣物或地面，不修饰 nose" },
+        { "word": "bleeding", "why_wrong": "bleeding 是「正在流血的」动词形式，不与 nose 组成固定说法 a bloody nose" },
+        { "word": "bloodless", "why_wrong": "bloodless 是「无血的、不流血的」，与句意相反" }
+      ],
+      "grading": ["是否给出 bloody", "是否知道这是中性字面义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "孩子大喊大叫抗议，声音大得三层楼都听得见。固定说法是 scream ____ murder。",
+      "answer": "bloody",
+      "distractors": [
+        { "word": "blue", "why_wrong": "scream blue murder 是变体，标准说法用 bloody" },
+        { "word": "red", "why_wrong": "scream red murder 不成立；固定搭配是 bloody" },
+        { "word": "loud", "why_wrong": "loud 不能进入这个固定说法" }
+      ],
+      "grading": ["scream bloody murder 这一固定说法", "理解为「大声抗议」而非字面血案"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：影评里说这部片对家庭向发行来说血腥程度出乎意料。用 bloody 写一句英文。",
+      "answer": "The film is surprisingly bloody for a family release.",
+      "distractors": [],
+      "grading": [
+        "bloody 作表语，表示「血腥程度高」",
+        "此处中性，不含脏话色彩",
+        "for a family release 表明对比对象"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "英式口语里抱怨「这破车又打不着火了」，在 car 前加强恼怒的词是？The ____ car won't start again.",
+      "answer": "bloody",
+      "distractors": [
+        { "word": "bloodstained", "why_wrong": "bloodstained 是字面「有血渍的」，不表示恼怒" },
+        { "word": "bleeding", "why_wrong": "英式里 bleeding 也是加强语，但强度更大、更粗；此处是较轻的日常抱怨" },
+        { "word": "damned", "why_wrong": "damned 是美式更常见，英式这句习惯用 bloody" }
+      ],
+      "grading": ["是否给出 bloody", "是否知道这是英式轻度禁忌用法"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "外面冷得要命。英式口语在 cold 前加强语气：It's ____ cold out there.",
+      "answer": "bloody",
+      "distractors": [
+        { "word": "bloodstained", "why_wrong": "字面「有血渍的」不能修饰 cold" },
+        { "word": "bloodily", "why_wrong": "bloodily 是「血腥地」，修饰动作方式，不加强形容词" },
+        { "word": "bloodless", "why_wrong": "bloodless 是「无血的」，与加强语气无关" }
+      ],
+      "grading": ["bloody + 形容词 表示「极度」", "英式口语语域"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：你是英式角色，跟朋友抱怨刚才那顿饭又贵又难吃。用 bloody 写一句口语英文。",
+      "answer": "That was a bloody awful meal for the price.",
+      "distractors": [],
+      "grading": [
+        "bloody 放在形容词前加强不满",
+        "英式口语语域",
+        "不用于正式书面"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "英式口语里喝令对方「你就给我照说的做」，加强动词要用两个词：You ____ well do as you're told.",
+      "answer": "bloody",
+      "distractors": [
+        { "word": "bloodily", "why_wrong": "bloodily 是「血腥地」，不能构成这个命令结构" },
+        { "word": "bloodstained", "why_wrong": "形容词，不能修饰 well do 这一动词结构" },
+        { "word": "damned", "why_wrong": "damned well 在美式可通，但英式这一固定说法用 bloody well" }
+      ],
+      "grading": ["bloody well + 动词 这一结构", "体会其中的命令与火气"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：英式朋友看完一场戏，你想强调演技非常好（用带粗的加强语）。用 bloody 写一句口语英文。",
+      "answer": "That was bloody good acting.",
+      "distractors": [],
+      "grading": [
+        "bloody 可加强正面评价，不只是骂人",
+        "副词位置在形容词前",
+        "英式口语语域"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

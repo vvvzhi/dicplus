@@ -326,6 +326,17 @@ export function validateEntry(entry) {
     if (s.translation_type === '等义词' && !isNonEmptyStr(s.note)) {
       warn(`${p}.translation_type`, '标为「等义词」时建议在 note 说明适用边界');
     }
+
+    // 语域标注若只是标签而不交代场合，学习者无法判断什么时候能用
+    const register = Array.isArray(s.register) ? s.register : [];
+    const RISKY = ['俚', '禁忌', '古'];
+    const risky = register.filter((r) => RISKY.includes(r));
+    if (risky.length > 0 && isNonEmptyStr(s.note)) {
+      const explained = /正式|书面|口语|场合|语境|语域|粗|礼貌|冒犯|客户|长辈|媒体|电视|报(告|纸)|学(术|校)|禁用|避免/.test(s.note);
+      if (!explained) {
+        warn(`${p}.note`, `标了「${risky.join('/')}」但 note 未交代可用场合，学习者无法判断边界`);
+      }
+    }
   });
 
   // 原型义排序

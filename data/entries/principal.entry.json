@@ -1,0 +1,160 @@
+{
+  "headword": "principal",
+  "pos_forms": [
+    { "form": "principals", "tag": "pl" }
+  ],
+  "phonetics": {
+    "brE": "/ˈprɪn.sə.pəl/",
+    "amE": "/ˈprɪn.sə.pəl/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "roles and authority",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "main or most important",
+      "definition_zh": "主要的、首要的（最重要的那一个）",
+      "register": ["正式"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["the principal reason", "principal aim", "principal source of", "principal concern"]
+      },
+      "examples": [
+        {
+          "en": "The principal reason for the delay was a missing permit.",
+          "zh": "延误的主要原因是缺一张许可证。",
+          "context": "项目复盘"
+        },
+        {
+          "en": "Tourism is the principal source of income on the island.",
+          "zh": "旅游业是这个岛的主要收入来源。",
+          "context": "经济介绍"
+        }
+      ],
+      "chunks": ["the principal reason", "principal aim", "principal source of", "principal concern"],
+      "translation_type": "近义词",
+      "note": "形容词，意为「主要的那一个」，通常暗示唯一或第一位，因此很少用比较级：说 the principal reason，不说 *the more principal reason*。拼写是 -pal（pal 是「伙伴」），与 principle（原则，-ple）只差一个字母。多数场合 main 更口语，principal 更正式。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "the head of a school; (BrE) one of the main people in a organization or performance",
+      "definition_zh": "（美式）中小学校长；（英式）学院院长、机构主要负责人",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["the school principal", "the principal of the college", "a meeting with the principal"]
+      },
+      "examples": [
+        {
+          "en": "The principal called a meeting with all the parents.",
+          "zh": "校长召集全体家长开会。",
+          "context": "学校通知"
+        },
+        {
+          "en": "She was appointed principal of the college last year.",
+          "zh": "她去年被任命为学院院长。",
+          "context": "人事公告"
+        }
+      ],
+      "chunks": ["the school principal", "the principal of the college", "deputy principal"],
+      "translation_type": "近义词",
+      "note": "美式英语里中小学校长就是 principal；英式对应 head teacher。大学层面，英式用 principal 指某些学院的院长。注意 headmaster 现在被认为过时且带性别色彩。"
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "definition_en": "an amount of money lent or invested, on which interest is calculated",
+      "definition_zh": "本金（放贷或投资的本钱，利息据此计算）",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": ["repay the principal", "principal and interest", "the principal on the loan"]
+      },
+      "examples": [
+        {
+          "en": "For the first two years, the payments only cover the interest, not the principal.",
+          "zh": "前两年还款只够付利息，还不到本金。",
+          "context": "贷款说明"
+        },
+        {
+          "en": "You can repay the principal early without a penalty.",
+          "zh": "你可以提前偿还本金而不必付违约金。",
+          "context": "合同条款"
+        }
+      ],
+      "chunks": ["repay the principal", "principal and interest", "the principal on the loan"],
+      "translation_type": "等义词",
+      "note": "金融术语，与 interest（利息）成对出现：principal and interest = 本息。中文「本金」就是它，一对一。注意与 principle 完全无关，两者读音相同、拼写不同，合同里写错会被认为不专业。"
+    }
+  ],
+  "memory": {
+    "core_image": "一列人排成队，最前面那个人头上顶着一颗星。",
+    "mnemonic": {
+      "text": "princip-（第一、首要，同 prince 王子）+ -al：排第一的那个。校长是学校里排第一的人，本金是最初那笔钱，形容词义就是「首要的」——三个义项都指向「第一」。principle 则是「原理」，-ple 里有 p 就像 philosophy。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["main（s1）", "chief（s1）", "head teacher（s2，英式）", "capital（s3）"],
+      "antonyms": ["minor（s1）", "secondary（s1）", "interest（s3）"],
+      "hyponyms": ["deputy principal", "school principal"],
+      "derivatives": ["principally", "principle（不同词）"],
+      "root_affix": "princeps（第一人，拉丁 primus「第一」+ capere「取」）+ -alis"
+    },
+    "contrast": [
+      {
+        "with": "principle",
+        "sense_id": "s1",
+        "distinction": "principle 是「原则、原理」（-ple，名词，只有这一个词性）；principal 是「主要的」或「校长、本金」（-pal）。记忆法：principal 里的 pal 是「伙伴」——校长是你的伙伴；principle 结尾的 ple 像「原理」的 p。",
+        "l1_interference": "*The principle reason is cost.* → The principal reason is cost."
+      },
+      {
+        "with": "main",
+        "sense_id": "s1",
+        "distinction": "main 更口语、更常用，且可以说 the main reason；principal 更正式，暗示「排在第一位、居首」。合同、报告、学术写作偏好 principal，日常对话用 main 更自然。",
+        "l1_interference": "*The principal thing I want to say is...* （口语）→ The main thing I want to say is..."
+      },
+      {
+        "with": "head teacher",
+        "sense_id": "s2",
+        "distinction": "美式中小学校长是 principal，英式是 head teacher（口语 head）。写英式文本时说 the principal 会让读者以为是大学院长。两者不能互换成「英美通用」。",
+        "l1_interference": "*（英式语境）The principal of the primary school...* → The head teacher of the primary school..."
+      },
+      {
+        "with": "interest",
+        "sense_id": "s3",
+        "distinction": "principal 是本金，interest 是利息，两者是配套概念（principal and interest）。说 repay the interest 只还了利息，本金还在；中文「还本付息」不能笼统译成 repay the loan。",
+        "l1_interference": "*The monthly payment covers the interest but not the loan.* → The monthly payment covers the interest but not the principal."
+      },
+      {
+        "with": "principle",
+        "sense_id": "s3",
+        "distinction": "金融与法律文本里写错 -pal / -ple 会被视为不专业，因为 principle 完全不指钱。审合同的人看到 *repay the principle* 会要求重写。",
+        "l1_interference": "*You can repay the principle early.* → You can repay the principal early."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 4,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.17,
+      "initial_difficulty": 4.75,
+      "derivation": "mean=(5+4+4+3+5+4)/6=4.17 → D0=1+0.9×4.17=4.75；S0=2.5×e^(-0.35×(4.17-2))=1.17d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

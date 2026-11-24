@@ -1,0 +1,135 @@
+{
+  "headword": "interesting",
+  "pos_forms": [
+    { "form": "more interesting", "tag": "comp" },
+    { "form": "most interesting", "tag": "sup" }
+  ],
+  "phonetics": {
+    "brE": "/ˈɪn.trə.stɪŋ/",
+    "amE": "/ˈɪn.trə.stɪŋ/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "evaluation and judgement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "holding your attention because it is unusual, important, or worth thinking about",
+      "definition_zh": "值得注意的、有意思的（引发思考，不一定好玩）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["an interesting point", "that's interesting", "find sth interesting", "interesting to note that"]
+      },
+      "examples": [
+        {
+          "en": "An interesting point came up in the meeting: nobody had checked the figures.",
+          "zh": "会上有个值得注意的点：数字根本没人核过。",
+          "context": "工作汇报"
+        },
+        {
+          "en": "It is interesting to note that sales fell exactly when the ads stopped.",
+          "zh": "有意思的是，销量下滑正好发生在广告停投的时候。",
+          "context": "数据分析"
+        }
+      ],
+      "chunks": ["an interesting point", "that's interesting", "find sth interesting", "interesting to note that", "an interesting question"],
+      "translation_type": "近义词",
+      "note": "中文「有趣」偏「好玩、逗乐」，英文 interesting 的第一要义是「值得琢磨」。说 a meeting was interesting 通常不是「会上很好玩」，而是「会上有些值得想的东西」，甚至可能是委婉地说「有点问题」。英式口语里 That's interesting 常是礼貌的保留意见（有点不对劲），不是称赞。"
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "definition_en": "enjoyable and holding your attention in a pleasant way",
+      "definition_zh": "有趣的、好玩的（真的让人觉得愉快、不无聊）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["an interesting book", "interesting people", "something interesting to do", "keep sb interested"]
+      },
+      "examples": [
+        {
+          "en": "It's an interesting book—I read it in two days.",
+          "zh": "这本书挺好看，我两天就读完了。",
+          "context": "读书"
+        },
+        {
+          "en": "She's the most interesting person I've met this year.",
+          "zh": "她是我今年遇到的最有意思的人。",
+          "context": "社交"
+        }
+      ],
+      "chunks": ["an interesting book", "interesting people", "something interesting to do", "a really interesting film"],
+      "translation_type": "等义词",
+      "note": "这一义项才接近中文「有趣」，指真的吸引人、让人愉快。区别靠语境：修饰人、书、电影、旅行这类本身以「体验」为目的的对象，多是这个义项；修饰观点、现象、数据，多是 s1 的「值得注意」。"
+    }
+  ],
+  "memory": {
+    "core_image": "有人指着报表上一条奇怪的曲线说「你看这里」。",
+    "mnemonic": {
+      "text": "interest 有两层：一是「利息、利害」，二是「引起关注」。interesting 就是「把注意力勾住了」。勾住的原因可以很好玩，也可以只是「这事不对劲」——所以它天然涵盖「值得注意」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["intriguing", "noteworthy", "engaging", "absorbing"],
+      "antonyms": ["boring", "dull", "tedious", "unremarkable"],
+      "hyponyms": [],
+      "derivatives": ["interest", "interested", "interestingly", "uninteresting"],
+      "root_affix": "inter-（在……之间）+ esse（存在，拉丁语）→ interest「介于其间、与之相关」→ 引起关注"
+    },
+    "contrast": [
+      {
+        "with": "interested",
+        "sense_id": "s1",
+        "distinction": "interested 是「人感到兴趣」（主语是人）；interesting 是「事物让人感兴趣」（主语是物或事）。*I am interesting in music* 是超高频错误，因为中文「我对音乐感兴趣」把人放在了主语位。",
+        "l1_interference": "*I am very interesting in this job.* → I am very interested in this job."
+      },
+      {
+        "with": "funny",
+        "sense_id": "s2",
+        "distinction": "funny 是「好笑的、逗人笑的」，一定引发笑声；interesting 只是吸引注意，可能是严肃的。讲一个笑话用 funny，聊一个话题用 interesting。另外 funny 还可表示「奇怪的」，那反而是 s1 的邻居。",
+        "l1_interference": "*The lecture was very funny and I learned a lot.* （若没有笑点）→ The lecture was very interesting and I learned a lot."
+      },
+      {
+        "with": "fun",
+        "sense_id": "s2",
+        "distinction": "fun 是「玩得开心」这种愉悦感，偏活动与体验；interesting 偏「内容吸引人」。a fun party 是好玩，an interesting party 是「有些值得聊的东西」，甚至可能不怎么热闹。",
+        "l1_interference": "*The museum was very fun and interesting.* （若强调学到东西）→ The museum was both fun and interesting."
+      },
+      {
+        "with": "有趣",
+        "sense_id": "s1",
+        "distinction": "中文「有趣」几乎等于「好玩」，用在严肃内容上会显得轻浮；英文 interesting 可以用在很严肃的场合，甚至是负面暗示（That's interesting… 意思是「这有点可疑」）。中文说「这个数据很有趣」听起来像在夸，英文说 The data is interesting 可能是在提醒「有异常」。",
+        "l1_interference": "*Your report is very interesting.* （想表达「做得好」）→ Your report is very useful. / Your report raises some interesting points."
+      },
+      {
+        "with": "noteworthy",
+        "sense_id": "s1",
+        "distinction": "noteworthy 是纯粹客观的「值得记一笔」，书面、冷静；interesting 一定带说话人的主观关注，甚至带情绪。表格注释用 noteworthy，口头评论用 interesting。",
+        "l1_interference": "*A noteworthy problem is that nobody checked the figures.* （口语里过重）→ An interesting point is that nobody checked the figures."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 5,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(1+4+3+5+5+3)/6=3.5 → D0=1+0.9×3.5=4.15；S0=2.5×e^(-0.35×(3.5-2))=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

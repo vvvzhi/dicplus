@@ -1,0 +1,135 @@
+{
+  "headword": "aggressive",
+  "pos_forms": [
+    { "form": "more aggressive", "tag": "comp" },
+    { "form": "most aggressive", "tag": "sup" }
+  ],
+  "phonetics": {
+    "brE": "/əˈɡres.ɪv/",
+    "amE": "/əˈɡres.ɪv/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "character and attitude",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "angry and ready to attack or argue, often without being provoked",
+      "definition_zh": "好斗的、有攻击性的（容易发火、随时准备动手或争吵）",
+      "register": ["贬"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["an aggressive dog", "become aggressive", "aggressive behaviour", "aggressive towards sb"]
+      },
+      "examples": [
+        {
+          "en": "The dog turns aggressive if you go near its food.",
+          "zh": "那条狗一旦有人靠近它的食物就会变得凶。",
+          "context": "养犬"
+        },
+        {
+          "en": "He gets aggressive after a few drinks.",
+          "zh": "他喝几杯酒就容易动粗。",
+          "context": "社交场合"
+        }
+      ],
+      "chunks": ["an aggressive dog", "aggressive behaviour", "become aggressive", "aggressive towards sb"],
+      "translation_type": "近义词",
+      "note": "原型义是贬义，指真的会动手或动怒。中文「有攻击性」基本只用于这个义项，而英文的贬义范围更宽：aggressive driving 是危险驾驶，aggressive questioning 是不留余地的追问，未必动手。"
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "definition_en": "very determined to succeed, using strong and forceful methods",
+      "definition_zh": "（商业、策略上）积极的、强势进取的（肯下重手去抢市场，中性偏褒）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["an aggressive marketing campaign", "aggressive growth targets", "aggressive pricing", "be aggressive in doing sth"]
+      },
+      "examples": [
+        {
+          "en": "They took an aggressive approach to entering the Asian market.",
+          "zh": "他们以强势的姿态切入亚洲市场。",
+          "context": "商业报道"
+        },
+        {
+          "en": "The company set aggressive growth targets for the next two years.",
+          "zh": "公司为未来两年定下了很高的增长目标。",
+          "context": "财报说明"
+        }
+      ],
+      "chunks": ["aggressive marketing", "aggressive growth targets", "aggressive pricing", "an aggressive approach"],
+      "translation_type": "近义词",
+      "note": "商业语境里 aggressive 常是褒义或中性，意思是「敢投入、敢抢、不保守」；中文对应「积极进取」「强势」，说「激进的」会带上批评。说一家公司 aggressive 是夸它动作快，不是骂它凶。判断靠宾语：修饰人、动物、行为是 s1，修饰营销、定价、增长目标、策略是 s2。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只狗压低身体往前逼，另一边是一支队伍冲进新市场。",
+    "mnemonic": {
+      "text": "ad-（向）+ gress（走，同 progress、congress）+ -ive：朝别人走过去。走向对方身体就是攻击（s1），走向对方市场就是强势扩张（s2）——同一个「往前压」的动作，看走向哪里。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["hostile（s1）", "forceful（s2）", "assertive", "pushy"],
+      "antonyms": ["passive", "peaceful", "cautious（s2）"],
+      "hyponyms": ["passive-aggressive"],
+      "derivatives": ["aggression", "aggressively", "aggressiveness"],
+      "root_affix": "ad-（向）+ gress-（走，拉丁 gradi）+ -ive（形容词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "assertive",
+        "sense_id": "s1",
+        "distinction": "assertive 是「敢于明确表达自己的立场」，褒义，不含攻击；aggressive 一定带「压过对方」的意味。培训课上教人说「要 assertive，不要 aggressive」，就是在区分这两者。",
+        "l1_interference": "*She is aggressive in meetings, which is good.* （想说敢表达）→ She is assertive in meetings, which is good."
+      },
+      {
+        "with": "ambitious",
+        "sense_id": "s2",
+        "distinction": "ambitious 说目标定得高，aggressive 说手段下得重。an ambitious plan 是「范围大」，an aggressive plan 是「攻势猛、投入狠」。两者可同时成立。",
+        "l1_interference": "*They set aggressive targets and worked hard to reach them.* （若只强调目标高）→ They set ambitious targets and worked hard to reach them."
+      },
+      {
+        "with": "激进",
+        "sense_id": "s2",
+        "distinction": "中文「激进」多指政治立场偏极端，带批评；英文 aggressive 在商业语境里是「敢冲」，是优点。把 aggressive marketing 译成「激进营销」会让读者以为在指责。",
+        "l1_interference": "*Their aggressive marketing was criticised as too radical.* （若想夸动作快）→ Their aggressive marketing helped them win the market quickly."
+      },
+      {
+        "with": "violent",
+        "sense_id": "s1",
+        "distinction": "violent 一定涉及实际的暴力伤害，程度重；aggressive 可以是态度凶、语气冲，未必动手。aggressive dog 是龇牙低吼，violent dog 是已经咬过人。",
+        "l1_interference": "*He became violent in the argument.* （只是吵得凶）→ He became aggressive in the argument."
+      },
+      {
+        "with": "hostile",
+        "sense_id": "s1",
+        "distinction": "hostile 是敌意明确、立场对抗（hostile takeover 敌意收购），偏态度与关系；aggressive 偏行为方式。hostile 更冷，aggressive 更冲。",
+        "l1_interference": "*The audience was aggressive to the speaker from the start.* （立场对立）→ The audience was hostile to the speaker from the start."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 5,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.32,
+      "initial_difficulty": 4.45,
+      "derivation": "mean=(3+5+4+3+5+3)/6=3.83 → D0=1+0.9×3.83=4.45；S0=2.5×e^(-0.35×(3.83-2))=1.32d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

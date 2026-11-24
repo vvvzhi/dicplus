@@ -1,0 +1,68 @@
+{
+  "headword": "advocacy",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "一家机构常年替无家可归者去说服议员修改住房法规，自己并不从中赚钱。这种持续投入的公开争取叫什么？",
+      "answer": "advocacy",
+      "distractors": [
+        { "word": "promotion", "why_wrong": "promotion 是为卖东西宣传，受益方是自己；这里受益的是别人，目标是改法规" },
+        { "word": "lobbying", "why_wrong": "lobbying 只是与议员私下接触这一种手段，范围窄；公开呼吁、草根动员也算 advocacy" },
+        { "word": "advertising", "why_wrong": "advertising 是付费广告，目标是促成购买；这里靠论点与道义说服" }
+      ],
+      "grading": ["是否给出 advocacy", "是否与 promotion（促销宣传）区分受益方"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The charity's ____ work led to a change in the law on housing.",
+      "answer": "advocacy",
+      "distractors": [
+        { "word": "promotion", "why_wrong": "promotion work 指推广自家业务，公益组织推动立法不这么说" },
+        { "word": "advertising", "why_wrong": "advertising work 是广告业务；改法规不是广告能达成的" },
+        { "word": "advocate", "why_wrong": "advocate 是动词或指人的名词（an advocate），不能修饰 work" }
+      ],
+      "grading": ["advocacy work 这一固定搭配", "名词形式而非 advocate"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你要介绍一位同事的工作——她十年间一直替无法为自己发声的病人争取权益。用 advocacy 写一句英文。",
+      "answer": "She spent ten years in advocacy for patients who cannot speak for themselves.",
+      "distractors": [],
+      "grading": [
+        "advocacy for + 受益群体 这一结构",
+        "advocacy 不可数（不加 an）",
+        "体现「替别人发声」而不是「宣传产品」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "法学院开设课程，训练出庭律师在法官面前陈述与辩论的能力。这种「法庭辩护」用哪个名词？training in oral ____",
+      "answer": "advocacy",
+      "distractors": [
+        { "word": "argument", "why_wrong": "argument 指具体的论点或一次争论；这里指辩护这项技能" },
+        { "word": "debate", "why_wrong": "debate 是双方对等的辩论赛形式，法庭上律师不是与法官辩论" },
+        { "word": "defence", "why_wrong": "defence 是被告一方的抗辩；advocacy 涵盖原被告双方的出庭陈述" }
+      ],
+      "grading": ["是否给出 advocacy", "是否认出这是法律义项（出庭辩护）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：你要在律所简介里写某位律师在庭上表现出色、辩护沉稳有力。用 advocacy 写一句英文。",
+      "answer": "Her advocacy in court was calm and devastating.",
+      "distractors": [],
+      "grading": [
+        "advocacy in court 这一搭配",
+        "不可数用法",
+        "语义是出庭辩护，不是公益倡导"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

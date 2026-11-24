@@ -1,0 +1,68 @@
+{
+  "headword": "methodology",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "论文里有一章专门论证「为什么用访谈而不是问卷」，讲的是整套研究设计的合理性。这一章讲的是？",
+      "answer": "methodology",
+      "distractors": [
+        { "word": "method", "why_wrong": "method 是具体工具（访谈、问卷）本身，不回答「为什么这样选」" },
+        { "word": "approach", "why_wrong": "approach 是着手方式，口头也用，层级不够，撑不起论文的论证章节" },
+        { "word": "procedure", "why_wrong": "procedure 是操作步骤清单，更窄，不含原则论证" }
+      ],
+      "grading": ["是否给出 methodology", "是否知道它比 method 高一层"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Critics questioned the ____ rather than the results.",
+      "answer": "methodology",
+      "distractors": [
+        { "word": "method", "why_wrong": "the method 指某一个具体做法；此处批评的是整套设计是否合理" },
+        { "word": "procedure", "why_wrong": "procedure 是步骤，难以「被质疑而不是结果」这种整体性批评" },
+        { "word": "approach", "why_wrong": "approach 也可说，但学术批评的固定用词是 methodology" }
+      ],
+      "grading": ["methodology 指研究设计的整体", "与 results 形成对照"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：审稿人要你说明这套设计为何把访谈与问卷结合起来。用 methodology 写一句英文。",
+      "answer": "Our methodology combines interviews and a survey so that the numbers can be checked against what people actually said.",
+      "distractors": [],
+      "grading": [
+        "methodology 指整套设计，不是单个工具",
+        "说清「为什么这样搭配」而不是只列工具",
+        "可数用法：our methodology 单数"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "一门给一年级博士生开的课，研究「研究该怎么做」。这门学问叫什么？a course in ____",
+      "answer": "methodology",
+      "distractors": [
+        { "word": "method", "why_wrong": "method 是可数的具体做法，不成其为学科名" },
+        { "word": "statistics", "why_wrong": "statistics 只是方法论里的一部分，不能概括这门课" },
+        { "word": "research", "why_wrong": "a course in research 太笼统，不指向方法论" }
+      ],
+      "grading": ["是否给出 methodology", "是否认得 -ology 表示学科"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：你要在学科介绍里写定量与定性两大传统源自方法论上的不同争论。用 methodology 写一句英文。",
+      "answer": "Quantitative and qualitative traditions grew out of different debates in methodology.",
+      "distractors": [],
+      "grading": [
+        "debates in methodology 这一结构",
+        "此处指学科本身，不加 a",
+        "不写成 a methodology（那是某个具体体系）"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -197,3 +197,44 @@ test('对称性：真实数据 6 对全通', async () => {
     }
   }
 });
+
+// ---------------- 语域标注
+
+/** 把首个义项的语域与 note 换成指定值 */
+const withRegister = async (register, note) => {
+  const e = await base();
+  e.senses[0].register = register;
+  if (note === undefined) delete e.senses[0].note;
+  else e.senses[0].note = note;
+  return e;
+};
+
+test('语域：标「禁忌」但 note 不谈场合 → 警告', async () => {
+  const r = validateEntry(await withRegister(['口语', '禁忌'], '语气比 shit 轻一些，用法很灵活。'));
+  assert.ok(
+    r.warnings.some((w) => w.path.endsWith('note') && /可用场合/.test(w.msg)),
+    JSON.stringify(r.warnings),
+  );
+});
+
+test('语域：标「俚」且 note 交代场合 → 不警告', async () => {
+  const r = validateEntry(await withRegister(['口语', '俚'], '口语词，正式报告里改用 make a mistake。'));
+  assert.ok(!r.warnings.some((w) => /可用场合/.test(w.msg)), JSON.stringify(r.warnings));
+});
+
+test('语域：中性/术语不触发该规则', async () => {
+  const r = validateEntry(await withRegister(['中性', '术语'], '随便写点什么。'));
+  assert.ok(!r.warnings.some((w) => /可用场合/.test(w.msg)));
+});
+
+test('语域：真实俚/禁忌词条必须都已交代场合', async () => {
+  const words = ['broke', 'damn', 'screw up', 'bloody'];
+  const entries = await Promise.all(words.map((w) => load(`../data/entries/${w}.entry.json`)));
+  for (const e of entries) {
+    const r = validateEntry(e);
+    assert.ok(
+      !r.warnings.some((w) => /可用场合/.test(w.msg)),
+      `${e.headword} 的俚/禁忌义项未交代使用场合`,
+    );
+  }
+});

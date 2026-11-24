@@ -1,0 +1,150 @@
+{
+  "headword": "empirical",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪmˈpɪr.ɪ.kəl/",
+    "amE": "/ɪmˈpɪr.ɪ.kəl/"
+  },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "research and evidence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "based on observation, experiment, or data rather than on ideas alone",
+      "definition_zh": "实证的、经验性的（靠观察、实验或数据得来，不是纯推理）",
+      "register": ["术语"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["empirical evidence", "empirical research", "empirical data", "empirical support for sth"]
+      },
+      "examples": [
+        {
+          "en": "There is little empirical evidence for that claim.",
+          "zh": "这个说法几乎没有实证依据。",
+          "context": "文献综述"
+        },
+        {
+          "en": "The theory is elegant but has never been tested empirically.",
+          "zh": "这个理论很漂亮，但从未经过实证检验。",
+          "context": "学术评论"
+        }
+      ],
+      "chunks": ["empirical evidence", "empirical research", "empirical data", "empirical support", "test empirically"],
+      "translation_type": "近义词",
+      "note": "术语。中文常译「经验的」，但这里的「经验」指**可观察的事实**，不是「个人阅历丰富」。所以 empirical evidence 是「实证依据」，说某人「很有经验」绝不能用 empirical。反义词是 theoretical（理论的）与 anecdotal（个例传闻的）：anecdotal evidence 来自个人见闻，empirical evidence 来自系统观察。"
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "definition_en": "relying on practical experience and observation rather than on theory or rules",
+      "definition_zh": "（做法、态度上）凭实际观察的、务实的（不照本本，看实际发生什么）",
+      "register": ["正式"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["an empirical approach", "empirical medicine", "empirical knowledge"]
+      },
+      "examples": [
+        {
+          "en": "Early medicine was largely empirical: people tried things and kept what worked.",
+          "zh": "早期医学基本是靠试出来的：试了有效就留下。",
+          "context": "医学史"
+        },
+        {
+          "en": "They took an empirical approach—adjust the dose until the readings improved.",
+          "zh": "他们采取的是凭实际反馈调整的做法——加到指标好转为止。",
+          "context": "工程实践"
+        }
+      ],
+      "chunks": ["an empirical approach", "empirical medicine", "empirical knowledge"],
+      "translation_type": "近义词",
+      "note": "这一义项偏「靠试、靠观察，不靠理论推导」。中文对应「经验性的」在医学史语境里也说得通，但仍与「经验丰富」无关。注意 empirical 修饰方法时不带贬义，只是说明知识来源。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人先做实验，再在记录本上写下读数。",
+    "mnemonic": {
+      "text": "em-（在内）+ peir（尝试，同 experience 的 peri-）+ -ical：从实际尝试里出来的。experience 与 experiment 同根——所以 empirical 指「试过、测过得到的」，不是「见多识广」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["observed", "experimental", "evidence-based", "practical"],
+      "antonyms": ["theoretical", "speculative", "anecdotal"],
+      "hyponyms": [],
+      "derivatives": ["empirically", "empiricism", "empiricist"],
+      "root_affix": "em-（在内）+ peiria（尝试，希腊语）+ -ical（形容词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "theoretical",
+        "sense_id": "s1",
+        "distinction": "theoretical 是从原理推出来的，可以没有数据；empirical 是从观察测出来的，可以没有理论解释。论文里 theoretical framework 与 empirical results 是两节，不能互换。",
+        "l1_interference": "*The theoretical results were confirmed by the empirical framework.* （颠倒）→ The theoretical predictions were confirmed by the empirical results."
+      },
+      {
+        "with": "anecdotal",
+        "sense_id": "s1",
+        "distinction": "anecdotal 来自零散的个人见闻，不系统、不能推广；empirical 来自系统的观察与测量。说「我认识的人都这样」是 anecdotal，做问卷统计才是 empirical。",
+        "l1_interference": "*The evidence is only empirical—a few friends told me.* （实为个例）→ The evidence is only anecdotal—a few friends told me."
+      },
+      {
+        "with": "experiential",
+        "sense_id": "s2",
+        "distinction": "experiential 指「亲身经历的、体验式学习」，主语通常是人（experiential learning）；empirical 指「靠观察与测量得到的知识」，主语通常是研究或证据。",
+        "l1_interference": "*The course is empirical; students learn by doing.* → The course is experiential; students learn by doing."
+      },
+      {
+        "with": "hypothesis",
+        "sense_id": "s1",
+        "distinction": "hypothesis 是一条待检验的命题，empirical 描述检验它时用的证据性质。hypothesis 本身没有「实证/非实证」之分，只有「验过/没验过」；说 *an empirical hypothesis* 容易让人误以为它已被数据支持。",
+        "l1_interference": "*It is an empirical hypothesis, so it must be true.* → It is a hypothesis that still needs empirical testing."
+      },
+      {
+        "with": "methodology",
+        "sense_id": "s1",
+        "distinction": "methodology 是收集证据的设计与原则，empirical 是证据本身的性质。方法论决定你能不能拿到 empirical data；没有设计就谈不上实证，只有零散印象。",
+        "l1_interference": "*We got the empirical data first and designed the methodology afterwards.* → We designed the methodology first, and then collected the empirical data."
+      },
+      {
+        "with": "paradigm",
+        "sense_id": "s1",
+        "distinction": "paradigm 是一整套「什么算好问题、什么算证据」的共识；empirical 只说证据的性质。范式转换会改变「什么样的实证研究算数」，但 empirical 本身不随范式变化。",
+        "l1_interference": "*The empirical paradigm changed after the discovery.* （混淆两层）→ The dominant paradigm changed after the discovery, and so did what counted as good empirical evidence."
+      },
+      {
+        "with": "经验的",
+        "sense_id": "s1",
+        "distinction": "中文「经验的」还常指「人干得久、熟」（有经验的司机）；empirical 完全不表示熟练度，只表示知识来源。把「他很有经验」译成 He is empirical 是错的，应为 He is experienced。",
+        "l1_interference": "*She is very empirical, so she knows how to handle it.* → She is very experienced, so she knows how to handle it."
+      },
+      {
+        "with": "empiric",
+        "sense_id": "s1",
+        "distinction": "empiric 是罕用形式，多作名词指「江湖医生」；形容词标准形式是 empirical。日常写作不要用 empiric 代替 empirical。",
+        "l1_interference": "*The empiric study shows ...* → The empirical study shows ..."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 5,
+      "spelling": 5,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.17,
+      "initial_difficulty": 4.75,
+      "derivation": "mean=(4+5+5+4+5+2)/6=4.17 → D0=1+0.9×4.17=4.75；S0=2.5×e^(-0.35×(4.17-2))=1.17d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

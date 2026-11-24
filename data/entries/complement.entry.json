@@ -1,0 +1,137 @@
+{
+  "headword": "complement",
+  "pos_forms": [
+    { "form": "complements", "tag": "3sg" },
+    { "form": "complemented", "tag": "past" },
+    { "form": "complemented", "tag": "pp" },
+    { "form": "complementing", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/ˈkɒm.plɪ.ment/",
+    "amE": "/ˈkɑːm.plə.ment/"
+  },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "combination and fit",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to go well with something and make it better or more complete",
+      "definition_zh": "与……相配、补足（两者合起来更完整、更好）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["complement each other", "complement the design", "be complemented by", "perfectly complement"]
+      },
+      "examples": [
+        {
+          "en": "The sharp sauce complements the mild fish.",
+          "zh": "这个酸辣的酱汁正好配这道清淡的鱼。",
+          "context": "餐厅点评"
+        },
+        {
+          "en": "Their skills complement each other—one builds, the other tests.",
+          "zh": "两人的技能互补：一个负责搭建，一个负责测试。",
+          "context": "团队介绍"
+        }
+      ],
+      "chunks": ["complement each other", "perfectly complement", "be complemented by", "complement the design"],
+      "translation_type": "近义词",
+      "note": "重音在第一音节 /ˈkɒmplɪment/，与 compliment（赞美，/ˈkɒmplɪmənt/）只差一个字母。核心是「补足使完整」：一加一大于二，不是夸对方。常见误写是把 compliment 的 i 借过来，写成 *This wine compliments the fish*——那成了「这酒夸这条鱼」。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "a thing that goes well with another and makes it complete; the number needed to make a full amount",
+      "definition_zh": "补充物、搭配得当的东西；（数量上的）补足部分、补集",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["a complement to sth", "the full complement of staff", "a natural complement", "complement of a set"]
+      },
+      "examples": [
+        {
+          "en": "The cheese is a good complement to the fruit.",
+          "zh": "奶酪和这些水果很搭。",
+          "context": "饮食"
+        },
+        {
+          "en": "The ship sailed with its full complement of crew.",
+          "zh": "这艘船载着满编船员出海。",
+          "context": "航海"
+        }
+      ],
+      "chunks": ["a complement to sth", "the full complement of", "a natural complement"],
+      "translation_type": "近义词",
+      "note": "作名词时介词是 to（a complement to sth），不是 *of*；*a complement of sth* 只在「定额、满编」这一数量义上用（the full complement of staff）。重音同样在第一音节。"
+    }
+  ],
+  "memory": {
+    "core_image": "两块拼图咬合在一起，拼出一个完整方形。",
+    "mnemonic": {
+      "text": "com-（共同、完全）+ ple（填满，同 complete、supply）：把它填满、凑完整。所以 complement 是「补足」；compliment 里的 i 可以想成 «I like it»——那是「赞美」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["go with", "match", "enhance（s1）", "counterpart（s2）"],
+      "antonyms": ["clash with", "contrast with"],
+      "hyponyms": ["complementary", "full complement"],
+      "derivatives": ["complementary", "complementation", "complementarity"],
+      "root_affix": "com-（完全）+ plere（填满，拉丁语）→ complementum「补足之物」"
+    },
+    "contrast": [
+      {
+        "with": "compliment",
+        "sense_id": "s1",
+        "distinction": "compliment 是「赞美、恭维」（动词/名词），重音位置相同但拼写是 -i-；complement 是「补足、相配」，-e-。电脑拼写检查不会替你改，因为两词都合法——写错只会在语义上闹笑话。",
+        "l1_interference": "*This wine compliments the fish.* （成了「酒夸鱼」）→ This wine complements the fish."
+      },
+      {
+        "with": "supplement",
+        "sense_id": "s1",
+        "distinction": "supplement 是「额外加上去补不足」（supplement your income），两者可以各自独立存在；complement 是「彼此成全、合起来更完整」，缺了对方就不完整。保健品叫 supplement，不叫 complement。",
+        "l1_interference": "*He complements his income with freelance work.* → He supplements his income with freelance work."
+      },
+      {
+        "with": "complementary",
+        "sense_id": "s2",
+        "distinction": "complementary 是形容词「互补的」（complementary skills）；complimentary 是「免费的」或「称赞的」（a complimentary copy）。这两个形容词的混淆比动词更常见，且后果更尴尬。",
+        "l1_interference": "*The hotel offers a complementry breakfast.* → The hotel offers a complimentary breakfast."
+      },
+      {
+        "with": "match",
+        "sense_id": "s1",
+        "distinction": "match 是「相同、配套」（颜色一致、型号配对），强调相似；complement 强调差异互补。同一色的沙发和墙用 match，深浅对比更好看用 complement。",
+        "l1_interference": "*The dark sofa matches the pale walls perfectly—that contrast works.* → The dark sofa complements the pale walls perfectly."
+      },
+      {
+        "with": "补充",
+        "sense_id": "s2",
+        "distinction": "中文「补充」多指「再添一点」（补充说明、补充材料），对应 supplement / add；complement 强调「凑成完整的一对」，中文更贴「相配、补足」。把「补充材料」译成 complement 会让读者以为两者是配套关系。",
+        "l1_interference": "*Please send the complement materials by Friday.* → Please send the supplementary materials by Friday."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 5,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.24,
+      "initial_difficulty": 4.6,
+      "derivation": "mean=(4+5+4+3+5+3)/6=4.0 → D0=1+0.9×4.0=4.6；S0=2.5×e^(-0.35×(4.0-2))=1.24d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

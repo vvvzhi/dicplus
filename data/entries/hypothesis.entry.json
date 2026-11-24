@@ -1,0 +1,146 @@
+{
+  "headword": "hypothesis",
+  "pos_forms": [
+    { "form": "hypotheses", "tag": "pl" }
+  ],
+  "phonetics": {
+    "brE": "/haɪˈpɒθ.ə.sɪs/",
+    "amE": "/haɪˈpɑː.θə.sɪs/"
+  },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "research and evidence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "an idea that is suggested as an explanation and can be tested by evidence",
+      "definition_zh": "假说、假设（提出一种解释，且能用数据检验对错）",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["test a hypothesis", "support a hypothesis", "the hypothesis that ...", "reject the null hypothesis"]
+      },
+      "examples": [
+        {
+          "en": "The researchers tested the hypothesis that sleep loss raises appetite.",
+          "zh": "研究者检验了「睡眠不足会提高食欲」这一假说。",
+          "context": "论文方法"
+        },
+        {
+          "en": "The data did not support our hypothesis, so we revised it.",
+          "zh": "数据不支持我们的假设，于是我们做了修改。",
+          "context": "实验报告"
+        }
+      ],
+      "chunks": ["test a hypothesis", "support a hypothesis", "the hypothesis that", "reject the null hypothesis", "working hypothesis"],
+      "translation_type": "近义词",
+      "note": "术语，核心条件是「可被证据检验」。中文「假设」也用得很泛（假设明天下雨），但英文 hypothesis 在学术语境里一定是可验证的命题，不能随便当成「猜测」用。复数是不规则形式 hypotheses，读 /haɪˈpɒθəsiːz/。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "a guess that is made in order to explain something, without much evidence",
+      "definition_zh": "（日常）猜测、假定（没有多少依据的设想）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["a reasonable hypothesis", "on the hypothesis that ...", "work on the hypothesis that ..."]
+      },
+      "examples": [
+        {
+          "en": "My hypothesis is that he simply forgot, not that he ignored you.",
+          "zh": "我猜他只是忘了，不是故意不理你。",
+          "context": "日常推测"
+        },
+        {
+          "en": "We're working on the hypothesis that the leak came from inside.",
+          "zh": "我们现在的假定是，泄露来自内部。",
+          "context": "调查"
+        }
+      ],
+      "chunks": ["my hypothesis is that", "on the hypothesis that", "a reasonable hypothesis"],
+      "translation_type": "近义词",
+      "note": "日常义项仍保留「可检验」的底色——说 My hypothesis is that… 时，说话人暗示这个猜测有办法验证，只是还没验。它比 guess 正式，比 theory 弱。"
+    }
+  ],
+  "memory": {
+    "core_image": "黑板上一个待检验的等式，旁边打了个问号。",
+    "mnemonic": {
+      "text": "hypo-（在下）+ thesis（放置、命题）：先放在下面垫着的一个命题，撑着后续研究。thesis 是「放」，hypothesis 是「垫在底下的那一放」；thesis 是学位论文的核心主张，hypothesis 是待检验的那一条。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["proposition", "conjecture", "premise", "supposition"],
+      "antonyms": ["established fact", "conclusion"],
+      "hyponyms": ["null hypothesis", "working hypothesis"],
+      "derivatives": ["hypothesise", "hypothetical", "hypothetically"],
+      "root_affix": "hypo-（在下）+ thesis（放置，希腊 tithenai）"
+    },
+    "contrast": [
+      {
+        "with": "theory",
+        "sense_id": "s1",
+        "distinction": "theory 是已被大量证据支持的解释体系（evolutionary theory），科学地位高于 hypothesis；日常中文说「理论上」的猜测义，英文对应的是 in theory，不是 a theory。把 hypothesis 译成「理论」会抬高它的地位，把 theory 译成「假说」会贬低它。",
+        "l1_interference": "*Einstein's hypothesis of relativity* → Einstein's theory of relativity"
+      },
+      {
+        "with": "guess",
+        "sense_id": "s2",
+        "distinction": "guess 是随口一猜，可以完全没依据，也不需要验证；hypothesis 暗示这个猜测有办法查证。和朋友闲聊用 guess，写进调查报告用 hypothesis。",
+        "l1_interference": "*My guess is that the leak came from inside, and we will check it.* → Our working hypothesis is that the leak came from inside, and we will check it."
+      },
+      {
+        "with": "assumption",
+        "sense_id": "s1",
+        "distinction": "assumption 是「当成已知条件先接受」的前提，通常不去检验，错了整个论证就塌；hypothesis 是「摆出来准备检验」的命题。回归模型里的正态性假设是 assumption，被检验的效应是 hypothesis。",
+        "l1_interference": "*The hypothesis that the data are normally distributed was violated.* （这是前提）→ The assumption that the data are normally distributed was violated."
+      },
+      {
+        "with": "hypotheses",
+        "sense_id": "s1",
+        "distinction": "复数是 hypotheses（希腊语第三变格），不是 *hypothesises*；动词形式才是 hypothesise / hypothesize。写作里两个形式容易混。",
+        "l1_interference": "*We tested three hypothesises.* → We tested three hypotheses."
+      },
+      {
+        "with": "empirical",
+        "sense_id": "s1",
+        "distinction": "empirical 说的是「依据从哪来」（观察与数据），hypothesis 说的是「命题处在什么位置」（待检验）。一个假说可以完全没经过实证检验，那就是 an untested hypothesis；也可以已有实证支持，但不能因此叫 empirical。",
+        "l1_interference": "*This is an empirical hypothesis, so it is already supported.* → This hypothesis still needs empirical support."
+      },
+      {
+        "with": "correlation",
+        "sense_id": "s1",
+        "distinction": "correlation 是两个变量同变的模式，hypothesis 是一条待检验的命题。看到相关性之后才有假说可提，两者是「观察到的」与「要检验的」之分。",
+        "l1_interference": "*The hypothesis between sleep and scores was strong.* → The correlation between sleep and scores was strong."
+      },
+      {
+        "with": "假说",
+        "sense_id": "s1",
+        "distinction": "中文「假设」既作名词也作连词（假设明天下雨），英文 hypothesis 只是名词，连词义要用 if / suppose / assuming。*Hypothesis it rains tomorrow* 是典型误用。",
+        "l1_interference": "*Hypothesis it rains tomorrow, we will cancel.* → If it rains tomorrow, we will cancel."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 5,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.24,
+      "initial_difficulty": 4.6,
+      "derivation": "mean=(4+5+5+3+4+3)/6=4.0 → D0=1+0.9×4.0=4.6；S0=2.5×e^(-0.35×(4.0-2))=1.24d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

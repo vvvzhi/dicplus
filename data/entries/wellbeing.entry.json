@@ -1,0 +1,132 @@
+{
+  "headword": "wellbeing",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌwelˈbiː.ɪŋ/",
+    "amE": "/ˌwelˈbiː.ɪŋ/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "health and comfort",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the state of feeling healthy and reasonably happy in your life",
+      "definition_zh": "身心状态、康乐（身体过得去、心情也不太差）",
+      "register": ["正式"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["health and wellbeing", "emotional wellbeing", "staff wellbeing", "a sense of wellbeing"]
+      },
+      "examples": [
+        {
+          "en": "The report looks at the health and wellbeing of children in care.",
+          "zh": "这份报告考察受照护儿童的身心状况。",
+          "context": "社会政策"
+        },
+        {
+          "en": "The company now budgets for staff wellbeing programmes.",
+          "zh": "公司现在为员工关怀项目拨了预算。",
+          "context": "人力资源"
+        }
+      ],
+      "chunks": ["health and wellbeing", "emotional wellbeing", "staff wellbeing", "a sense of wellbeing", "mental wellbeing"],
+      "translation_type": "无对应词",
+      "note": "中文「幸福」太窄，只覆盖「心情好、日子满意」；wellbeing 还包含身体、睡眠、压力、安全感这些基础条件。反过来译成「健康」又丢了主观感受这一半。所以英文常并列写 health and wellbeing，中文对应「身心健康」或「身心状况」。注意它是不可数，不说 *a wellbeing*。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "the condition of a place, group, or system in terms of how well it is doing",
+      "definition_zh": "（社区、群体、系统的）福祉、良性状态",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["the wellbeing of the community", "economic wellbeing", "promote the wellbeing of sth"]
+      },
+      "examples": [
+        {
+          "en": "Any policy should be judged by its effect on the wellbeing of the poorest.",
+          "zh": "任何政策都该用「是否改善最贫困者的生活」来衡量。",
+          "context": "政策评估"
+        },
+        {
+          "en": "Economic wellbeing is measured differently from GDP.",
+          "zh": "经济福祉和 GDP 不是一回事。",
+          "context": "经济学"
+        }
+      ],
+      "chunks": ["the wellbeing of the community", "economic wellbeing", "promote wellbeing"],
+      "translation_type": "近义词",
+      "note": "这一义项是政策与经济文本里的「福祉」，常与 welfare 互换，但 welfare 更偏「救助、福利金」，wellbeing 更偏「过得好不好」这一总体判断。它属于统计与评估语言，不是个人感受。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人睡得足、吃得下、有人说话，脸上不紧。",
+    "mnemonic": {
+      "text": "well（好）+ being（存在、活着的方式）：活得好不好，就是 wellbeing。拆开读很直观——不是「没有病」，而是「日子还过得下去」。分隔符在英式写作里常保留 well-being，美式多写 wellbeing。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["welfare", "health", "comfort", "quality of life"],
+      "antonyms": ["ill-being", "distress", "hardship"],
+      "hyponyms": ["emotional wellbeing", "financial wellbeing", "staff wellbeing"],
+      "derivatives": ["well", "well-being（英式拼写）"],
+      "root_affix": "well（好）+ being（存在、生活）"
+    },
+    "contrast": [
+      {
+        "with": "happiness",
+        "sense_id": "s1",
+        "distinction": "happiness 是情绪上的快乐，是感受；wellbeing 是「总的来说过得不错」，包含睡眠、健康、安全感、人际这些条件。一个人可能不特别快乐但 wellbeing 良好，也可能一时很兴奋却长期身心受损。",
+        "l1_interference": "*The project aims to improve the happiness of the elderly.* （偏一时心情）→ The project aims to improve the wellbeing of the elderly."
+      },
+      {
+        "with": "welfare",
+        "sense_id": "s2",
+        "distinction": "welfare 指福利制度与救助（welfare payments、social welfare），是政府做什么；wellbeing 指人过得怎么样，是结果。判断政策看 wellbeing，发放补助看 welfare。",
+        "l1_interference": "*The policy improved the welfare of the poorest.* （若指生活变好）→ The policy improved the wellbeing of the poorest."
+      },
+      {
+        "with": "health",
+        "sense_id": "s1",
+        "distinction": "health 严格指身体状况（有无疾病），wellbeing 还要算上情绪、压力、关系。体检报告给的是 health，问「最近过得怎么样」问的是 wellbeing。因此英文常并列：health and wellbeing。",
+        "l1_interference": "*We measure the health of employees every year.* （若包含情绪与压力）→ We measure employee health and wellbeing every year."
+      },
+      {
+        "with": "well-being",
+        "sense_id": "s1",
+        "distinction": "带连字符的 well-being 是英式常见拼法，wellbeing 是合写形式，两者都对；同一篇文档里要统一。GDPR 等法规文本用 well-being，人力资源材料多写 wellbeing。",
+        "l1_interference": "*The well being of the team* → The wellbeing of the team"
+      },
+      {
+        "with": "幸福",
+        "sense_id": "s1",
+        "distinction": "中文「幸福」带较强的价值判断与文学色彩，通常指很正面、很理想的状态；wellbeing 的门槛低得多——只要健康、压力可控、基本满意就算。所以英文 report on wellbeing 不等于「幸福报告」，更像「生活状况调查」。",
+        "l1_interference": "*The survey shows a high level of happiness among farmers.* （若指生活条件与健康）→ The survey shows a high level of wellbeing among farmers."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(3+4+4+4+4+2)/6=3.5 → D0=1+0.9×3.5=4.15；S0=2.5×e^(-0.35×(3.5-2))=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

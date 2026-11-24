@@ -1,0 +1,68 @@
+{
+  "headword": "literacy",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "一个地区有多少成年人能读会写，用哪个名词？The survey measured adult ____ in the region.",
+      "answer": "literacy",
+      "distractors": [
+        { "word": "literature", "why_wrong": "literature 是「文学、文献」，不是读写能力" },
+        { "word": "literary", "why_wrong": "literary 是形容词「文学的」，不能作名词宾语" },
+        { "word": "education", "why_wrong": "education 指受教育的整体过程，不特指读写字的能力" }
+      ],
+      "grading": ["是否给出 literacy", "是否知道它专指读写能力"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "成人识字率十年间稳步上升。Adult ____ rates have risen steadily over the decade.",
+      "answer": "literacy",
+      "distractors": [
+        { "word": "literature", "why_wrong": "literature rates 不是说法；literature 是文学或文献" },
+        { "word": "literate", "why_wrong": "literate 是形容词，不能修饰 rates" },
+        { "word": "reading", "why_wrong": "reading rates 通常指阅读量或借阅率，不是识字率" }
+      ],
+      "grading": ["literacy rate 这一固定搭配", "不可数名词，不加 a"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：教育报告要写这个项目让农村成年人的读写能力有了提高。用 literacy 写一句英文。",
+      "answer": "The programme improved adult literacy in rural areas.",
+      "distractors": [],
+      "grading": [
+        "literacy 作不可数名词",
+        "improve literacy 这一搭配",
+        "不写成 literature（文学）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "判断网上的图表是否可信，这种能力叫？Statistical ____ means reading a chart without being fooled.",
+      "answer": "literacy",
+      "distractors": [
+        { "word": "literature", "why_wrong": "literature 是文学或文献，不是能力" },
+        { "word": "knowledge", "why_wrong": "knowledge 太宽泛，撑不起「能识破误导」这层" },
+        { "word": "skill", "why_wrong": "skill 太泛，且此处是固定说法 statistical literacy" }
+      ],
+      "grading": ["是否给出 literacy", "是否知道它可指某领域的基本素养"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：你想说员工得会看数据、不被数字骗。用 literacy 写一句英文。",
+      "answer": "Staff need data literacy—they should be able to question a number, not just read it.",
+      "distractors": [],
+      "grading": [
+        "data literacy 这一复合说法",
+        "literacy 不可数",
+        "语义是「用得对、不被糊弄」，不只是认字"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

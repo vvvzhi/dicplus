@@ -1,0 +1,68 @@
+{
+  "headword": "broke",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "发工资前一周，你身上一分钱没有，朋友约你出去你只能说去不了。这个「身无分文」的口语词是？I'm completely ____ until payday.",
+      "answer": "broke",
+      "distractors": [
+        { "word": "broken", "why_wrong": "broken 指东西坏了或人垮了；口语说没钱用 broke（break 的过去式，不是过去分词）" },
+        { "word": "poor", "why_wrong": "poor 指长期贫困，正式；这里只是发工资前一时没钱" },
+        { "word": "bankrupt", "why_wrong": "bankrupt 是法律上的破产，个人手头紧用不上这个词" }
+      ],
+      "grading": ["是否给出 broke", "是否知道它指一时没钱而非长期贫困"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "His three companies ____ in the same year.（口语：都倒闭了）",
+      "answer": "went broke",
+      "distractors": [
+        { "word": "went broken", "why_wrong": "broken 不用于「倒闭」；固定说法是 go broke" },
+        { "word": "became broke", "why_wrong": "become 与 broke 不搭；固定搭配是 go broke" },
+        { "word": "got broken", "why_wrong": "get broken 是「被弄坏」，主语通常不是公司" }
+      ],
+      "grading": ["go broke 这一固定搭配", "公司倒闭用 went broke（口语）或 went bankrupt（正式）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你月底账户只剩几块钱，跟朋友解释为什么这周不聚餐。用 broke 写一句英文。",
+      "answer": "I can't join you this week—I'm completely broke until payday.",
+      "distractors": [],
+      "grading": [
+        "broke 作表语，跟 be 连用",
+        "体现「暂时」而不是长期贫困",
+        "不用 broken（那是东西坏了）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "部门差旅费花光，四月前出不了差。「预算见底」怎么说？The department is ____—no budget until April.",
+      "answer": "broke",
+      "distractors": [
+        { "word": "broken", "why_wrong": "broken 指损坏；预算用完不用这个词" },
+        { "word": "empty", "why_wrong": "empty 形容容器是空的，不说 the department is empty" },
+        { "word": "bankrupt", "why_wrong": "bankrupt 指资不抵债，一个部门预算用完远没到这一步" }
+      ],
+      "grading": ["是否给出 broke", "是否认得这是「某项资源见底」的引申用法"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：团队讨论卡住了，你想说我们不缺钱，缺的是新点子。用 broke 写一句英文。",
+      "answer": "We're broke for ideas, not for cash.",
+      "distractors": [],
+      "grading": [
+        "be broke for sth 这一引申结构",
+        "broke 只作表语，不修饰名词",
+        "体现「资源见底」的引申义"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

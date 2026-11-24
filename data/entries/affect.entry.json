@@ -1,0 +1,137 @@
+{
+  "headword": "affect",
+  "pos_forms": [
+    { "form": "affected", "tag": "past" },
+    { "form": "affected", "tag": "pp" },
+    { "form": "affecting", "tag": "ing" },
+    { "form": "affects", "tag": "3sg" }
+  ],
+  "phonetics": {
+    "brE": "/əˈfekt/",
+    "amE": "/əˈfekt/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "cause and consequence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to produce a change in someone or something",
+      "definition_zh": "影响（使某人或某事物发生变化）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["affect sth", "be affected by", "seriously affect", "affect how ...", "affect the quality of"]
+      },
+      "examples": [
+        {
+          "en": "The delay affected every shipment that week.",
+          "zh": "那次延误影响了那一周的所有货运。",
+          "context": "物流汇报"
+        },
+        {
+          "en": "Rising costs have affected how we plan next year.",
+          "zh": "成本上涨已经影响到我们对明年的规划方式。",
+          "context": "预算会议"
+        }
+      ],
+      "chunks": ["affect sth", "be affected by", "seriously affect", "affect the quality of", "affect how"],
+      "translation_type": "近义词",
+      "note": "及物动词，后面必须直接跟宾语，不加介词：*affect on sth* 是高频错误。重音在第二音节 /əˈfekt/。affect 强调「施加影响」这个动作本身，后果是什么用 effect 说：The delay affected the shipment（动作）／The delay had an effect on the shipment（后果）。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "definition_en": "to pretend to have a particular feeling, quality, or way of speaking",
+      "definition_zh": "（贬）假装有、故作（某种情感、口音、姿态）",
+      "register": ["正式", "贬"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["affect an accent", "affect indifference", "affect a manner", "affect not to know"]
+      },
+      "examples": [
+        {
+          "en": "He affects a British accent when he talks to clients.",
+          "zh": "他跟客户说话时爱拿腔拿调地装英国口音。",
+          "context": "同事观察"
+        },
+        {
+          "en": "She affected indifference, though everyone knew she cared.",
+          "zh": "她故作冷淡，其实谁都知道她在意。",
+          "context": "小说描写"
+        }
+      ],
+      "chunks": ["affect an accent", "affect indifference", "affect a manner"],
+      "translation_type": "近义词",
+      "note": "正式且带贬义：装出来的东西，别人看得出来。中文「假装」最贴，但 affect 后面直接跟名词（affect indifference），不说 *affect to be indifferent*（那是 pretend）。日常口语不用这个义项，说装都用 pretend / put on。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只手推倒第一张骨牌，后面整排跟着倒。",
+    "mnemonic": {
+      "text": "af-（=ad-，向）+ fect（做，同 factory、effect）：朝某物「做」一下，就是施加影响。a 开头的是**动作**（affect = 去影响），e 开头的是**结果**（effect = 影响的结果）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["influence", "impact（更口语）", "have an effect on（改写）", "pretend（s2）"],
+      "antonyms": ["leave unchanged", "be unaffected by"],
+      "hyponyms": [],
+      "derivatives": ["affected（受影响的／做作的）", "affecting（动人的）", "affective", "affectation"],
+      "root_affix": "ad-（向）+ facere（做，拉丁语）→ afficere「对……做某事」"
+    },
+    "contrast": [
+      {
+        "with": "effect",
+        "sense_id": "s1",
+        "distinction": "affect 是动词（去影响），effect 通常作名词（影响、结果）。记忆口诀：A（affect）= Action（动作），E（effect）= End result（结果）。只有 effect 作动词，且只用于「实现、促成」（effect change），此时与 affect 意思完全不同。",
+        "l1_interference": "*The rain effected our plans.* → The rain affected our plans."
+      },
+      {
+        "with": "influence",
+        "sense_id": "s1",
+        "distinction": "influence 偏「逐渐地、间接地左右（人或决定）」，主语多为人、观点、环境；affect 更中性、更宽，可以是一次性的、物理性的改变（温度影响收成）。说药物、天气、故障这类直接作用，用 affect 更自然。",
+        "l1_interference": "*The power cut influenced the whole factory for six hours.* （一次性直接影响）→ The power cut affected the whole factory for six hours."
+      },
+      {
+        "with": "impact",
+        "sense_id": "s1",
+        "distinction": "impact 作动词是商业套话，被不少写作指南批评，且常被误加介词（*impact on sth* 作动词时错）；affect 更朴素可靠。正式写作优先 affect，名词用 effect / impact。",
+        "l1_interference": "*The policy impacted on small firms.* → The policy affected small firms."
+      },
+      {
+        "with": "pretend",
+        "sense_id": "s2",
+        "distinction": "pretend 是日常的「假装」，可接 to do 或 that 从句（pretend to be ill）；affect 是书面贬义，后面直接跟名词（affect an accent），不能接 to do。日常对话用 pretend，文学评论用 affect。",
+        "l1_interference": "*He affected to be surprised.* → He pretended to be surprised. / He affected surprise."
+      },
+      {
+        "with": "affected",
+        "sense_id": "s2",
+        "distinction": "affected 作形容词有两个意思：受影响的（the affected areas）与做作的（an affected accent）。看到它先看主语是地区还是人，别一律译成「受影响」。",
+        "l1_interference": "*His affected manner means he was influenced by someone.* （误读）→ His affected manner means he was putting on airs."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 5,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.17,
+      "initial_difficulty": 4.75,
+      "derivation": "mean=(5+5+4+3+5+3)/6=4.17 → D0=1+0.9×4.17=4.75；S0=2.5×e^(-0.35×(4.17-2))=1.17d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

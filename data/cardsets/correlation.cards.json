@@ -1,0 +1,68 @@
+{
+  "headword": "correlation",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "研究发现睡眠时长与考试成绩同增同减，但不能说明谁导致谁。这种统计关系用哪个术语？a strong ____ between sleep and scores",
+      "answer": "correlation",
+      "distractors": [
+        { "word": "causation", "why_wrong": "causation 是「一个导致另一个」；题目明确说不能说明因果" },
+        { "word": "relationship", "why_wrong": "relationship 范围太宽，且不排除因果；统计口径要的是专指同变的词" },
+        { "word": "influence", "why_wrong": "influence 本身就暗含「施加影响」，即因果方向" }
+      ],
+      "grading": ["是否给出 correlation", "是否理解它明确排除因果"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "There is a strong ____ between hours of sleep and test scores.",
+      "answer": "correlation",
+      "distractors": [
+        { "word": "causation", "why_wrong": "causation 不可数且不说 between A and B 这种统计搭配；此处也没证明因果" },
+        { "word": "connection", "why_wrong": "connection 太泛，可指各种关系；学术统计固定说法是 correlation" },
+        { "word": "ratio", "why_wrong": "ratio 是两者的比例，不是同变关系" }
+      ],
+      "grading": ["correlation between A and B 这一搭配（介词是 between）", "单数可数，带 a"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：审稿人提醒你，你的数据只能说明两件事同变，不能说明因果。用 correlation 写一句英文把这个限度写清楚。",
+      "answer": "The correlation does not tell us which way the effect runs, so we cannot claim causation.",
+      "distractors": [],
+      "grading": [
+        "correlation 与 causation 形成对照",
+        "体现「同变≠因果」",
+        "correlation 单数带 the，causation 不可数不加 a"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "电影花多少钱和好不好看之间看不出什么对应关系。这里用哪个名词填空？there's no ____ between cost and quality",
+      "answer": "correlation",
+      "distractors": [
+        { "word": "relationship", "why_wrong": "there is no relationship between cost and quality 语法可通，但此处强调的是两者不一起变动这一统计式判断" },
+        { "word": "comparison", "why_wrong": "comparison 是主动比较的动作，不是两者之间的对应关系" },
+        { "word": "difference", "why_wrong": "difference 是差异，与「是否同步变化」无关" }
+      ],
+      "grading": ["是否给出 correlation", "是否认出这是日常的「对应关系」义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：你观察到同事的心情和天气有些对应，写一句英文记下来。用 correlation 写一句英文。",
+      "answer": "I noticed a correlation between his mood and the weather.",
+      "distractors": [],
+      "grading": [
+        "a correlation between A and B 结构",
+        "可数用法（带 a）",
+        "语气是观察到的对应，不是断言因果"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

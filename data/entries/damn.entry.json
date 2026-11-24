@@ -1,0 +1,169 @@
+{
+  "headword": "damn",
+  "pos_forms": [
+    { "form": "damned", "tag": "past" },
+    { "form": "damned", "tag": "pp" },
+    { "form": "damning", "tag": "ing" },
+    { "form": "damns", "tag": "3sg" }
+  ],
+  "phonetics": {
+    "brE": "/dæm/",
+    "amE": "/dæm/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "swearing and strong language",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "int.",
+      "is_prototype": true,
+      "definition_en": "used to express anger, frustration, or annoyance",
+      "definition_zh": "（表恼怒、懊恼的感叹词）该死、糟了",
+      "register": ["口语", "禁忌"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["Damn!", "Damn it!", "Oh damn, ...", "damn, I forgot"]
+      },
+      "examples": [
+        {
+          "en": "Damn! I left my keys in the office.",
+          "zh": "糟了！我把钥匙落在办公室了。",
+          "context": "自言自语"
+        },
+        {
+          "en": "Oh damn, the shop closes in five minutes.",
+          "zh": "坏了，店五分钟后就关门。",
+          "context": "赶时间"
+        }
+      ],
+      "chunks": ["Damn!", "Damn it!", "Oh damn", "damn, I forgot"],
+      "translation_type": "近义词",
+      "note": "轻度脏话（mild swear word），英语世界普遍能接受，但正式场合、书面报告、对长辈或客户都不该用。语气强度大致相当于中文「该死」「靠」，比 shit / fuck 轻得多。美式口语里常只表懊恼，不针对任何人。"
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "definition_en": "used as a strong intensifier before a noun, showing annoyance or emphasis",
+      "definition_zh": "（加强语气，带不耐烦）该死的、他妈的（放在名词前）",
+      "register": ["口语", "禁忌"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["that damn dog", "this damn computer", "a damn good idea", "not a damn thing"]
+      },
+      "examples": [
+        {
+          "en": "This damn printer has jammed again.",
+          "zh": "这破打印机又卡纸了。",
+          "context": "办公室抱怨"
+        },
+        {
+          "en": "That was a damn good performance.",
+          "zh": "那场表演真他妈精彩。",
+          "context": "看演出后"
+        }
+      ],
+      "chunks": ["that damn dog", "this damn computer", "a damn good idea", "not a damn thing"],
+      "translation_type": "无对应词",
+      "note": "作加强语时可褒可贬：this damn printer 是嫌它烦，a damn good idea 是强调「真好」。中文没有对应的单一词，「该死的」偏贬，「真他妈」太粗，多数场合要按语气改写（this stupid printer / a really good idea）。注意位置：只能紧贴名词或形容词前，不单独作表语。"
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "definition_en": "to condemn someone to hell; (figuratively) to condemn or ruin someone's reputation",
+      "definition_zh": "（宗教）罚入地狱；（引申）谴责、彻底否定",
+      "register": ["正式", "古"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["be damned to hell", "damn sb for sth", "damning evidence", "damn sb with faint praise"]
+      },
+      "examples": [
+        {
+          "en": "The report damns the company for ignoring repeated warnings.",
+          "zh": "报告严厉谴责公司多次无视警告。",
+          "context": "新闻评论"
+        },
+        {
+          "en": "Damning evidence emerged in the final week of the trial.",
+          "zh": "庭审最后一周出现了决定性的不利证据。",
+          "context": "法庭报道"
+        }
+      ],
+      "chunks": ["damning evidence", "damning report", "damn sb for sth", "be damned"],
+      "translation_type": "近义词",
+      "note": "原义是宗教上的「罚入地狱」，现代多见于两个固定说法：damning evidence / a damning report（足以定罪的、极不利的证据或报告），以及 be damned（下地狱、见鬼去）。这一义项不带俚语色彩，正式文本里常见，写作中不要因为看到 damn 就以为整句粗俗。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人把文件摔在桌上，纸上盖着一个红色的「罚」字。",
+    "mnemonic": {
+      "text": "damn 与 condemn（谴责）、damage（损害）同源：判你有罪、让你受损。所以它一头连着宗教的「下地狱」，一头连着日常的「该死」——都是「判你不好」。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["darn（委婉）", "blast", "curse", "condemn（s3）"],
+      "antonyms": ["bless", "praise（s3）"],
+      "hyponyms": ["damn it", "god damn"],
+      "derivatives": ["damned", "damning", "damnation"],
+      "root_affix": "拉丁 damnare「判定有罪、罚」→ 古法语 damner → 英语 damn"
+    },
+    "contrast": [
+      {
+        "with": "bloody",
+        "sense_id": "s1",
+        "distinction": "地域分工：damn 全英语世界通用，美式口语最自然；bloody 是英式标志性轻度脏话，美国人只在模仿英国腔或开玩笑时用。写美式对白的文本里出现 bloody 会立刻显得不在地。",
+        "l1_interference": "*（美式角色）That bloody printer is broken again.* → That damn printer is broken again."
+      },
+      {
+        "with": "darn",
+        "sense_id": "s1",
+        "distinction": "darn 是 damn 的委婉替代，用于不想真的说脏话时（Darn it!）；语气轻到可以在小孩面前说。想表达真实情绪用 damn，需要注意场合才改用 darn。",
+        "l1_interference": "*I said \"darn it\" when I was really furious.* （若表达真实怒意）→ I said \"damn it\" when I was really furious."
+      },
+      {
+        "with": "condemn",
+        "sense_id": "s3",
+        "distinction": "condemn 是正式的公开谴责，及物、语域中性；damn 作动词时几乎只活在 damning evidence / a damning report 这类固定搭配里，日常叙述不用它当 condemn 用。",
+        "l1_interference": "*The government damned the attack.* → The government condemned the attack."
+      },
+      {
+        "with": "damned",
+        "sense_id": "s2",
+        "distinction": "damned 与 damn 作加强语时几乎同义，但 damned 在书面里更常见、也更老派（a damned good book）；口语里 damn 更常用。别把 damning（定罪的）当加强语用：*a damning good idea* 是错的。",
+        "l1_interference": "*That's a damning good idea.* → That's a damn good idea."
+      },
+      {
+        "with": "该死的",
+        "sense_id": "s2",
+        "distinction": "中文「该死的」几乎总是贬义、针对人或物发泄；英文 damn 放在形容词前可以纯粹加强正面评价（a damn good meal）。照中文语感翻译会漏掉这层「其实在夸」。",
+        "l1_interference": "*He cooked a 该死的 good meal.* → He cooked a damn good meal."
+      },
+      {
+        "with": "fuck",
+        "sense_id": "s1",
+        "distinction": "强度差别很大：fuck 是重度脏话，电视要消音，正式场合说出口会真的冒犯人；damn 只是轻度，多数英语环境里属于「不太雅但能接受」。把 damn 当 fuck 一样避开，会让口语表达过度拘谨。",
+        "l1_interference": "*（因为怕粗俗而把 Damn it! 全部改成 Oh no!）* 在朋友间其实可以直接说 Damn it!"
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 5,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.1,
+      "initial_difficulty": 4.9,
+      "derivation": "mean=(5+5+4+3+5+4)/6=4.33 → D0=1+0.9×4.33=4.90；S0=2.5×e^(-0.35×(4.33-2))=1.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": ["https://www.etymonline.com/word/damn"],
+    "uncertain_fields": []
+  }
+}

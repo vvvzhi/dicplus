@@ -1,0 +1,68 @@
+{
+  "headword": "ambitious",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "面试官问你如何形容自己：你想表达「想做成大事，也肯吃苦」，希望这是正面评价。用哪个形容词？",
+      "answer": "ambitious",
+      "distractors": [
+        { "word": "greedy", "why_wrong": "greedy 是要得多、不知足，贬义，多指钱物；说自己是 greedy 等于自贬" },
+        { "word": "aspiring", "why_wrong": "aspiring 只用在名词前（an aspiring writer），不单独作表语形容性格" },
+        { "word": "opportunistic", "why_wrong": "opportunistic 是「见风使舵、投机」，带明显贬义" }
+      ],
+      "grading": ["是否给出 ambitious", "是否知道它在英文里是褒义或中性"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "His parents were ____ for him, which he found exhausting.",
+      "answer": "ambitious",
+      "distractors": [
+        { "word": "greedy", "why_wrong": "greedy for him 语法可通但语义是「替他贪」，与「期望高」不符" },
+        { "word": "aspiring", "why_wrong": "aspiring for sb 不成立；aspiring 只修饰身份未达成的人" },
+        { "word": "hopeful", "why_wrong": "hopeful for him 是「替他抱有希望」，程度太轻，不含「逼得他累」" }
+      ],
+      "grading": ["be ambitious for sb 这一结构（替某人期望高）", "与 greedy 的意义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你要写一段人物介绍，说这个人有抱负但不狠。用 ambitious 写一句英文。",
+      "answer": "She's ambitious without being ruthless—rare in that industry.",
+      "distractors": [],
+      "grading": [
+        "ambitious 作表语形容人",
+        "体现褒义或中性，不是「野心勃勃」的贬义",
+        "搭配 without being ruthless 说明它本身不含狠"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "四个人的团队要在三个月内做完两年的活，这个时间表定得规模太大、不现实。用哪个形容词？The timetable was too ____.",
+      "answer": "ambitious",
+      "distractors": [
+        { "word": "optimistic", "why_wrong": "optimistic 是「相信能成」的判断；这里说的是目标本身定得太大" },
+        { "word": "greedy", "why_wrong": "greedy 形容人要得多，不修饰时间表这类计划" },
+        { "word": "heavy", "why_wrong": "heavy 是份量重；时间表的问题是范围太大，不是分量" }
+      ],
+      "grading": ["是否给出 ambitious", "是否认出这是「计划规模大」的义项"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：公司在战略文件里定下 2030 年零废弃的目标，规模超出常规。用 ambitious 写一句英文。",
+      "answer": "They set an ambitious target: zero waste by 2030.",
+      "distractors": [],
+      "grading": [
+        "ambitious 修饰 target / plan / project 这类计划名词",
+        "语义是「规模大、要求高」，不涉及人的品格",
+        "可数名词前用 an"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

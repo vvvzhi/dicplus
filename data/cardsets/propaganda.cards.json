@@ -1,0 +1,68 @@
+{
+  "headword": "propaganda",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "那些传单没有来源、没有数字，只有标语，目标是让人相信某个立场。这种带偏向的信息用哪个强贬义名词？",
+      "answer": "propaganda",
+      "distractors": [
+        { "word": "publicity", "why_wrong": "publicity 是「让人知道」，中性，多为推广目的；这里强调的是片面且不可信" },
+        { "word": "advertising", "why_wrong": "advertising 是付费商业广告，目的是卖东西；传单卖的是立场" },
+        { "word": "education", "why_wrong": "education 给方法、允许质疑；这里只给结论不给来源" }
+      ],
+      "grading": ["是否给出 propaganda", "是否知道它本身带强贬义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Both sides ran ____ campaigns before the vote.",
+      "answer": "propaganda",
+      "distractors": [
+        { "word": "publicity", "why_wrong": "publicity campaign 也可说，但中性偏推广；选举中互相攻击、扭曲信息的语境是 propaganda" },
+        { "word": "advertising", "why_wrong": "advertising campaign 是买广告位；propaganda campaign 指整套传播攻势，不必付费" },
+        { "word": "election", "why_wrong": "election campaign 是竞选活动本身，中性；此处强调的是信息操纵" }
+      ],
+      "grading": ["propaganda campaign 这一固定搭配", "不可数用法（不加 a）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你要批评某国教科书只在吹捧领导人、不许质疑。用 propaganda 写一句英文。",
+      "answer": "In that country, school textbooks are pure propaganda about the leader.",
+      "distractors": [],
+      "grading": [
+        "propaganda 不可数（不加 a）",
+        "语义是「带操纵意图的片面信息」，不是中性「宣传」",
+        "不误用 publicity（中性）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "1622 年成立的天主教机构，拉丁原名意为「传播信仰」，英文专名由两个词组成，第一部分是哪个名词？____ Fide",
+      "answer": "propaganda",
+      "distractors": [
+        { "word": "propagation", "why_wrong": "propagation 是「传播」这个动作的名词；专名是 Propaganda Fide" },
+        { "word": "propagandist", "why_wrong": "propagandist 指做宣传的人，不是机构名" },
+        { "word": "mission", "why_wrong": "mission 是传教差会，与这个机构专名不同" }
+      ],
+      "grading": ["是否给出 propaganda", "是否知道这是历史专名，不推翻现代贬义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：你在写教会史的作业，要说明 1622 年那个机构的拉丁原名直译是「传播信仰」，它后来被英文直接借用。用 propaganda 写一句英文。",
+      "answer": "The Latin name of the office literally meant 'for the propagation of the faith', which is where propaganda comes from.",
+      "distractors": [],
+      "grading": [
+        "说明 propaganda 这一形式来自拉丁语，不是现代贬义用法",
+        "用 propaganda 作名词（不加 a）",
+        "能让读者看出它与 propagate 同源"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

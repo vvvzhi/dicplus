@@ -1,0 +1,132 @@
+{
+  "headword": "advocacy",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈæd.və.kə.si/",
+    "amE": "/ˈæd.və.kə.si/"
+  },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "persuasion and policy",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "public support for a cause, group, or policy, especially the work of persuading those in power",
+      "definition_zh": "倡导、呼吁（公开为某个群体或主张争取，尤其是去说服掌权的一方）",
+      "register": ["正式"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["advocacy for sth", "advocacy work", "an advocacy group", "policy advocacy"]
+      },
+      "examples": [
+        {
+          "en": "The charity's advocacy work led to a change in the law on housing.",
+          "zh": "这家慈善机构的倡导工作促成了住房法规的修改。",
+          "context": "公益报道"
+        },
+        {
+          "en": "She spent ten years in advocacy for patients who cannot speak for themselves.",
+          "zh": "她为那些无法为自己发声的病人奔走了十年。",
+          "context": "医疗伦理"
+        }
+      ],
+      "chunks": ["advocacy work", "advocacy for sth", "an advocacy group", "policy advocacy"],
+      "translation_type": "无对应词",
+      "note": "中文「倡导」是动作，「倡议」偏具体主张，「维权」只覆盖一部分。advocacy 的核心是「替那些说不上话的人去说服掌权者」：不只是表态支持，而是持续投入争取资源或改规则。所以 advocacy group 常译「维权组织」或「倡议团体」，但简单译成「宣传」会丢掉「面向决策者」这一层。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "the work of a lawyer who speaks in court for a client",
+      "definition_zh": "（法庭上的）辩护、（律师的）出庭辩护工作",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["a career in advocacy", "advocacy skills", "the advocacy of counsel"]
+      },
+      "examples": [
+        {
+          "en": "Her advocacy in court was calm and devastating.",
+          "zh": "她在庭上的辩护沉稳而致命。",
+          "context": "法律评论"
+        },
+        {
+          "en": "The course trains barristers in written and oral advocacy.",
+          "zh": "这门课训练出庭律师的书面与口头辩护能力。",
+          "context": "法学院"
+        }
+      ],
+      "chunks": ["advocacy skills", "a career in advocacy", "oral advocacy", "the advocacy of counsel"],
+      "translation_type": "近义词",
+      "note": "法律义项在苏格兰与英式法律语境里很常见，等于「出庭辩护」。与 s1 共用「替别人说话」这个意象，但这里的听众是法官，目标是说服法庭而不是推动政策。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人站在会议厅门口，替进不去的人把话带进去。",
+    "mnemonic": {
+      "text": "ad-（向）+ voc（叫、说，同 voice、vocal）+ -acy：朝着某个方向替人发声。voice 是「声音」，advocate 就是「替没声音的人发声的那个」，名词形式即 advocacy。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["campaigning", "lobbying", "promotion", "support"],
+      "antonyms": ["opposition", "apathy"],
+      "hyponyms": ["policy advocacy", "patient advocacy", "self-advocacy"],
+      "derivatives": ["advocate", "advocate for", "advocative"],
+      "root_affix": "ad-（向）+ voc（呼唤，拉丁 vocare）+ -acy（行为、状态）"
+    },
+    "contrast": [
+      {
+        "with": "promotion",
+        "sense_id": "s1",
+        "distinction": "promotion 是为卖东西而宣传，受益方是自己或自家产品；advocacy 是为一个主张或群体争取，受益方通常不是说话的人。卖保健品是 promotion，推动医保覆盖某种药是 advocacy。",
+        "l1_interference": "*The company's advocacy of its new phone was everywhere.* → The company's promotion of its new phone was everywhere."
+      },
+      {
+        "with": "lobbying",
+        "sense_id": "s1",
+        "distinction": "lobbying 专指游说议员、官员，方式是与决策者私下接触，常带利益集团色彩；advocacy 范围更大，包含公开呼吁、宣传、诉讼、草根动员。lobbying 是 advocacy 的一种手段。",
+        "l1_interference": "*The group spent years lobbying the public to recycle more.* （对象是公众）→ The group spent years advocating recycling."
+      },
+      {
+        "with": "advertising",
+        "sense_id": "s1",
+        "distinction": "advertising 是付费投放的广告，目标是促成购买；advocacy 靠论点与道义说服，目标是改政策或改观念，通常没有购买行为。",
+        "l1_interference": "*They ran advocacy in the newspaper to sell more cars.* → They ran advertisements in the newspaper to sell more cars."
+      },
+      {
+        "with": "倡导",
+        "sense_id": "s1",
+        "distinction": "中文「倡导」可以是自上而下发起的（政府倡导节约），说话人本身有权力；英文 advocacy 多是民间向掌权者施压，说话人通常处在权力下游。政府发文推广垃圾分类，英文不用 advocacy。",
+        "l1_interference": "*The government's advocacy of garbage sorting started last year.* （自上而下推行）→ The government launched a campaign to promote garbage sorting last year."
+      },
+      {
+        "with": "advocate",
+        "sense_id": "s1",
+        "distinction": "advocate 既是动词也是名词：动词直接接宾语（advocate reform），不加 for；名词指人时用 an advocate of/for sth，指「支持者」。*advocate for reform* 作动词时是常见错误。",
+        "l1_interference": "*We advocate for a change in the law.* （作动词）→ We advocate a change in the law. / We are advocates for a change in the law."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 5,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.24,
+      "initial_difficulty": 4.6,
+      "derivation": "mean=(4+5+4+4+4+3)/6=4.0 → D0=1+0.9×4.0=4.6；S0=2.5×e^(-0.35×(4.0-2))=1.24d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

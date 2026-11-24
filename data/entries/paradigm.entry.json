@@ -1,0 +1,138 @@
+{
+  "headword": "paradigm",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈpær.ə.daɪm/",
+    "amE": "/ˈper.ə.daɪm/"
+  },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "research and evidence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a set of basic assumptions and methods that defines how a subject is studied at a given time",
+      "definition_zh": "范式（一个时期里被共同接受的基本假设与方法框架）",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["a paradigm shift", "the dominant paradigm", "within the existing paradigm", "a new paradigm for sth"]
+      },
+      "examples": [
+        {
+          "en": "The discovery forced a paradigm shift in how the field thinks about time.",
+          "zh": "这个发现迫使该领域对时间的思考发生了范式转变。",
+          "context": "科学史"
+        },
+        {
+          "en": "Most of the work still sits within the old paradigm.",
+          "zh": "大部分研究仍在旧范式之内。",
+          "context": "文献评论"
+        }
+      ],
+      "chunks": ["a paradigm shift", "the dominant paradigm", "within the existing paradigm", "a new paradigm for"],
+      "translation_type": "近义词",
+      "note": "术语，来自库恩《科学革命的结构》：范式是一整套「什么问题值得问、什么算答案」的共识，不是单个理论。因此 paradigm shift 的分量很重，指整个提问方式换了，不是「思路调整」。中文常把它泛化成「模式」，说「换个范式」；英文 paradigm 仍偏学术，日常说「换个做法」用 approach。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "a typical example or model of something",
+      "definition_zh": "典范、典型模式（某一类事物的样板）",
+      "register": ["正式"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["a paradigm of sth", "the paradigm case", "a paradigm example"]
+      },
+      "examples": [
+        {
+          "en": "The case is often cited as a paradigm of good regulation.",
+          "zh": "这个案例常被举为良好监管的典范。",
+          "context": "政策研究"
+        },
+        {
+          "en": "It became the paradigm example of how not to run a merger.",
+          "zh": "它成了「并购别这么搞」的典型反面教材。",
+          "context": "商业案例"
+        }
+      ],
+      "chunks": ["a paradigm of sth", "the paradigm case", "a paradigm example"],
+      "translation_type": "近义词",
+      "note": "这一义项是「样板、典型」，来自希腊语 paradeigma 的本义，与 s1 同源但不同层级：paradigm of X 是「X 的样板」，不是「研究 X 的框架」。写作里 paradigm case 与 typical case 近似，但前者更正式、暗示「可作标准」。"
+    }
+  ],
+  "memory": {
+    "core_image": "一群人围着同一张地图找路，后来有人把地图换了一张。",
+    "mnemonic": {
+      "text": "para-（旁边）+ deigma（展示，同 deictic「指示」）：摆在旁边给人看的样板。先有「样板」，后来库恩用它指「整套看问题的样板」——换地图就是 paradigm shift。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["framework", "model", "worldview（s1）", "exemplar（s2）"],
+      "antonyms": [],
+      "hyponyms": ["paradigm shift", "research paradigm"],
+      "derivatives": ["paradigmatic", "paradigmatically"],
+      "root_affix": "para-（旁）+ deigma（展示，希腊 deiknynai「指示」）"
+    },
+    "contrast": [
+      {
+        "with": "theory",
+        "sense_id": "s1",
+        "distinction": "theory 是对某类现象的解释，可以被单个实验推翻；paradigm 是更底层的共识，包含「什么算好问题、什么算证据」。范式转换不是「理论被推翻」，而是「提问方式整体换掉」。",
+        "l1_interference": "*Einstein's paradigm of relativity replaced Newton's.* → Einstein's theory of relativity replaced Newton's."
+      },
+      {
+        "with": "model",
+        "sense_id": "s1",
+        "distinction": "model 是具体可操作的简化表示（回归模型、气候模型）；paradigm 是模型背后的假设框架。一个范式下可以有多个模型。",
+        "l1_interference": "*We built a paradigm to predict sales.* → We built a model to predict sales."
+      },
+      {
+        "with": "approach",
+        "sense_id": "s1",
+        "distinction": "approach 是「着手方式」，轻重最轻，日常也用；paradigm 讲的是整个共同体的共识，用在小事上是夸张。团队改个流程说 paradigm shift 会被当成笑话。",
+        "l1_interference": "*We changed our paradigm and now answer emails in the morning.* → We changed our routine and now answer emails in the morning."
+      },
+      {
+        "with": "pattern",
+        "sense_id": "s2",
+        "distinction": "pattern 是可观察的重复规律（消费模式、行为模式）；paradigm 是「可作标准的样板」，带评价意味。说 consumption patterns，不说 consumption paradigms。",
+        "l1_interference": "*Their spending paradigm changed after the pandemic.* → Their spending patterns changed after the pandemic."
+      },
+      {
+        "with": "empirical",
+        "sense_id": "s1",
+        "distinction": "empirical 描述证据来源（观察、测量），paradigm 描述共同体共享的假设框架。范式里会规定「什么样的实证证据才算充分」，所以两者常同句出现但不是同层概念。",
+        "l1_interference": "*The paradigm evidence was weak.* → The empirical evidence was weak, and it did not fit the dominant paradigm."
+      },
+      {
+        "with": "范式",
+        "sense_id": "s1",
+        "distinction": "中文「范式」近年被泛用成「套路、模板」（写作范式、答题范式），语气比英文轻得多；英文 paradigm 用于学术时分量很重。中文说「这是一种新的商业模式范式」，英文更自然的是 a new business model。",
+        "l1_interference": "*This is a new paradigm of online shopping.* （只是新玩法）→ This is a new model of online shopping."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 5,
+      "spelling": 5,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.17,
+      "initial_difficulty": 4.75,
+      "derivation": "mean=(4+5+5+4+4+3)/6=4.17 → D0=1+0.9×4.17=4.75；S0=2.5×e^(-0.35×(4.17-2))=1.17d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": ["https://www.etymonline.com/word/paradigm"],
+    "uncertain_fields": []
+  }
+}

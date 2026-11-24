@@ -1,0 +1,68 @@
+{
+  "headword": "aggressive",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "那条狗一有人靠近它的食盆就龇牙低吼，随时准备扑上去。用哪个形容词？The dog turns ____ if you go near its food.",
+      "answer": "aggressive",
+      "distractors": [
+        { "word": "ambitious", "why_wrong": "ambitious 是人有抱负、想成事，不能形容狗的攻击性" },
+        { "word": "assertive", "why_wrong": "assertive 是敢于明确表达、褒义，不含威胁对方的意味" },
+        { "word": "hostile", "why_wrong": "hostile 是立场上的敌意，偏人际关系与态度；狗扑食盆是行为上的攻击" }
+      ],
+      "grading": ["是否给出 aggressive", "是否知道原型义是贬义（会攻击）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "He gets ____ after a few drinks and starts shouting at people.",
+      "answer": "aggressive",
+      "distractors": [
+        { "word": "assertive", "why_wrong": "assertive 是敢表达立场，褒义，不会用来描述喝了酒对人吼" },
+        { "word": "ambitious", "why_wrong": "ambitious 与饮酒后的情绪变化无关" },
+        { "word": "passive", "why_wrong": "passive 是消极被动，与「开始对人吼」正相反" }
+      ],
+      "grading": ["aggressive 描述人的行为倾向", "与 assertive（褒义）区分褒贬"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你要在培训材料里区分两种沟通风格——敢于明确表达立场是好的，但不能带压迫感。用 aggressive 写一句英文说明这条界线。",
+      "answer": "You need to be assertive in that meeting, not aggressive—state your view without pushing others down.",
+      "distractors": [],
+      "grading": [
+        "aggressive 与 assertive 形成对照",
+        "体现 aggressive 带「压过对方」的意味",
+        "语法上是 be + 形容词，不是名词"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "一家公司为抢亚洲市场投入重金、动作很快，报道用「强势进取」形容它。这个形容词是？They took an ____ approach.",
+      "answer": "aggressive",
+      "distractors": [
+        { "word": "hostile", "why_wrong": "hostile 指敌意姿态，与本句的正面扩张语气不符" },
+        { "word": "violent", "why_wrong": "violent 涉及暴力，不能修饰市场策略" },
+        { "word": "assertive", "why_wrong": "assertive 多形容人的沟通风格，不修饰「切入市场的方式」" }
+      ],
+      "grading": ["是否给出 aggressive", "是否认出商业语境下它是中性偏褒"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：财报说明里要写公司为未来两年定下了很高的增长目标、并准备重投入。用 aggressive 写一句英文。",
+      "answer": "The company set aggressive growth targets for the next two years.",
+      "distractors": [],
+      "grading": [
+        "aggressive 修饰 targets / marketing / pricing 这类商业名词",
+        "语义是「投入狠、动作快」，不是「凶」",
+        "不写成临界、贬义的「激进」"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

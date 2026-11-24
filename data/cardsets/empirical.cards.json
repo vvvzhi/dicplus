@@ -1,0 +1,68 @@
+{
+  "headword": "empirical",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "有人说这个说法缺少系统的观察与数据支撑。用哪个形容词？There is little ____ evidence for that claim.",
+      "answer": "empirical",
+      "distractors": [
+        { "word": "anecdotal", "why_wrong": "anecdotal evidence 指零散的个人见闻；这里说「几乎没有依据」，指缺系统数据，不是指只有传闻" },
+        { "word": "theoretical", "why_wrong": "theoretical evidence 是矛盾说法，理论不提供证据" },
+        { "word": "experiential", "why_wrong": "experiential 指亲身经历、体验式，主语通常是人，不修饰 evidence" }
+      ],
+      "grading": ["是否给出 empirical", "是否知道它指「系统观察所得」而非「经验丰富」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The theory is elegant but has never been tested ____.",
+      "answer": "empirically",
+      "distractors": [
+        { "word": "theoretically", "why_wrong": "理论上已被检验说法自相矛盾；句子说的是缺实测" },
+        { "word": "experientially", "why_wrong": "experientially 指亲身体验，不用于检验理论" },
+        { "word": "practically", "why_wrong": "practically 是「实际上、几乎」，不是「用实证方法」" }
+      ],
+      "grading": ["副词形式 empirically", "test empirically 这一搭配"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你要在文献综述里说，某个流行说法缺少实测数据支撑。用 empirical 写一句英文。",
+      "answer": "The claim is widely repeated but there is little empirical evidence for it.",
+      "distractors": [],
+      "grading": [
+        "empirical evidence 这一搭配",
+        "语义是缺系统观察与数据，不是缺理论",
+        "不是「经验丰富」的意思"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "早期医学基本靠试：试了有效就留下，不照理论推导。这种「凭实际观察的做法」用哪个形容词？Early medicine was largely ____.",
+      "answer": "empirical",
+      "distractors": [
+        { "word": "experiential", "why_wrong": "experiential 指体验式学习，主语通常是人；此处描述一门学科的运作方式" },
+        { "word": "practical", "why_wrong": "practical 是「实用的」，不含「靠观察积累知识」这层方法论含义" },
+        { "word": "experimental", "why_wrong": "experimental 指有意设计的实验；早期医学是有意试错，不是对照实验" }
+      ],
+      "grading": ["是否给出 empirical", "是否理解「靠试出来」这一方法论含义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：工程师不看说明书，直接调参数看指标变化，直到效果变好。用 empirical 写一句英文描述这种做法。",
+      "answer": "They took an empirical approach—adjust the dose until the readings improve.",
+      "distractors": [],
+      "grading": [
+        "an empirical approach 这一搭配",
+        "体现「靠实际反馈调整」",
+        "不理解为「经验丰富」"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

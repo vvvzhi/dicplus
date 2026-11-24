@@ -1,0 +1,68 @@
+{
+  "headword": "affect",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "停电让整间工厂六小时没法干活。「对……产生作用」的动词是？The power cut ____ the whole factory for six hours.",
+      "answer": "affected",
+      "distractors": [
+        { "word": "effected", "why_wrong": "effect 作动词意为「实现、促成」，不表示施加影响" },
+        { "word": "impacted on", "why_wrong": "impact 作动词时后面不接 on，且属商业套话" },
+        { "word": "influenced", "why_wrong": "influence 偏逐渐、间接地左右；一次性停电的直接作用用 affect" }
+      ],
+      "grading": ["是否给出 affected", "是否知道 affect 及物、后面不加介词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "成本上涨影响了我们对明年的规划方式。Rising costs have ____ how we plan next year.",
+      "answer": "affected",
+      "distractors": [
+        { "word": "effected", "why_wrong": "effect 作动词是「促成」，不能说 effect how we plan" },
+        { "word": "affected on", "why_wrong": "affect 是及物动词，后面不接 on" },
+        { "word": "impacted", "why_wrong": "impact 作动词属套话，且此处不如 affect 自然" }
+      ],
+      "grading": ["affect how + 从句 这一结构", "affect 及物，无介词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你要在邮件里说明这次延误波及了那一周的所有货运。用 affect 写一句英文。",
+      "answer": "The delay affected every shipment that week.",
+      "distractors": [],
+      "grading": [
+        "affect 直接带宾语",
+        "过去式 affected",
+        "不写成 have an effect on（那是名词结构，也对但更啰嗦）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他跟客户说话时爱拿腔拿调地装英国口音。这里「故作、装着有」的书面动词是？He ____ a British accent with clients.",
+      "answer": "affects",
+      "distractors": [
+        { "word": "pretends", "why_wrong": "pretend 后面接 to do 或 that 从句，不直接跟名词" },
+        { "word": "effects", "why_wrong": "effect 作动词是「促成」，与「装」无关" },
+        { "word": "adopts", "why_wrong": "adopt 是「采用」，可中性可褒，没有「装出来给人看」的贬义" }
+      ],
+      "grading": ["是否给出 affects", "是否知道这一义项是书面贬义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：小说里写女主角故作冷淡，其实谁都知道她在意。用 affect 写一句英文。",
+      "answer": "She affected indifference, though everyone knew she cared.",
+      "distractors": [],
+      "grading": [
+        "affect + 抽象名词（indifference）",
+        "过去式 affected",
+        "带贬义：装出来的"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

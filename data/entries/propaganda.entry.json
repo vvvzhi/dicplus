@@ -1,0 +1,127 @@
+{
+  "headword": "propaganda",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌprɒp.əˈɡæn.də/",
+    "amE": "/ˌprɑː.pəˈɡæn.də/"
+  },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "persuasion and policy",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "information that is spread to make people believe a particular view, especially when it is one-sided or untrue",
+      "definition_zh": "政治宣传（带偏向或虚假的信息，目的是让人相信某个立场）",
+      "register": ["贬"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["government propaganda", "propaganda campaign", "a piece of propaganda", "propaganda against sth"]
+      },
+      "examples": [
+        {
+          "en": "The leaflets were pure propaganda—no sources, no figures, just slogans.",
+          "zh": "那些传单纯粹是宣传品，没有来源、没有数字，只有标语。",
+          "context": "媒体分析"
+        },
+        {
+          "en": "Both sides ran propaganda campaigns before the vote.",
+          "zh": "投票前双方都在搞宣传攻势。",
+          "context": "选举报道"
+        }
+      ],
+      "chunks": ["government propaganda", "propaganda campaign", "a piece of propaganda", "propaganda machine"],
+      "translation_type": "无对应词",
+      "note": "英文 propaganda 是强贬义，隐含「片面、操纵、不可信」；中文「宣传」是中性甚至褒义（宣传活动、宣传部）。所以把「宣传部门」直接译成 propaganda department 会让英文读者读成「造谣部门」，规范译法是 publicity / communications department。反过来，中文说「这是他们的宣传」，英文要判断说话人是否在指责：指责才用 propaganda，中性陈述用 publicity / marketing。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "a group organised to spread a particular belief, especially within a church",
+      "definition_zh": "（天主教会的）传信部、宣教团体",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": ["the Congregation for the Propagation of the Faith", "Propaganda Fide"]
+      },
+      "examples": [
+        {
+          "en": "The office was known as Propaganda Fide, founded in 1622.",
+          "zh": "这个机构叫传信部，成立于 1622 年。",
+          "context": "教会史"
+        }
+      ],
+      "chunks": ["Propaganda Fide", "the Congregation for the Propagation of the Faith"],
+      "translation_type": "无对应词",
+      "note": "这一用法是历史专名，来自拉丁语「传播信仰」，与贬义的现代义项同源但不同义。只在教会史与专名里出现，现代文本基本不用；勿据此认为 propaganda 有时是中性词。"
+    }
+  ],
+  "memory": {
+    "core_image": "一面墙上贴满同一种口号，落款被撕掉了。",
+    "mnemonic": {
+      "text": "源自拉丁 Congregatio de Propaganda Fide「传播信仰委员会」——propagare 是「插枝繁殖」。同一词根长出 propagate（传播）。词本身只说「往外传」，贬义是二十世纪加上去的：传得广而不给来源，就成了宣传。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["disinformation", "spin", "brainwashing", "agitprop"],
+      "antonyms": ["factual reporting", "objective information"],
+      "hyponyms": ["war propaganda", "political propaganda"],
+      "derivatives": ["propagandist", "propagandise", "propagate", "propagation"],
+      "root_affix": "propag-（插枝、繁殖，拉丁 propagare）+ -anda（应被传播之物，拉丁将来分词）"
+    },
+    "contrast": [
+      {
+        "with": "publicity",
+        "sense_id": "s1",
+        "distinction": "publicity 是「让人知道」，中性，可褒可贬，目的多为推广；propaganda 一定是贬义，指为操纵立场而传播的片面信息。公司发新品是 publicity，战时鼓动仇恨是 propaganda。",
+        "l1_interference": "*The company's propaganda for the new phone worked well.* → The company's publicity for the new phone worked well."
+      },
+      {
+        "with": "宣传",
+        "sense_id": "s1",
+        "distinction": "中文「宣传」中性，「宣传部」「宣传活动」都正常；英文 propaganda 直接对应会让读者以为在指控造谣。中译英时要按语境换词：公关用 publicity，政策推广用 campaign，只有确实在批评操纵时才用 propaganda。",
+        "l1_interference": "*The Propaganda Department of the city government issued a notice.* → The Communications Office of the city government issued a notice."
+      },
+      {
+        "with": "advertising",
+        "sense_id": "s1",
+        "distinction": "advertising 是付费的商业广告，卖东西；propaganda 传播的是立场与信仰，不卖货。卖车是 advertising，说服你相信某场战争正义是 propaganda。",
+        "l1_interference": "*The government spent millions on advertising to make people support the war.* （若指操纵舆论）→ The government spent millions on propaganda to make people support the war."
+      },
+      {
+        "with": "education",
+        "sense_id": "s1",
+        "distinction": "education 教人怎么想、给方法；propaganda 教人该信什么、不给反驳空间。区别不在内容真假，而在是否允许质疑。",
+        "l1_interference": "*School textbooks in that country are pure education about the leader.* （实为吹捧）→ School textbooks in that country are pure propaganda about the leader."
+      },
+      {
+        "with": "propagate",
+        "sense_id": "s2",
+        "distinction": "propagate 是动词「传播（观点、疾病、植物）」，中性；propaganda 是名词且贬义。别因为词源相同就当同义词替换。",
+        "l1_interference": "*They propaganda the idea through posters.* → They propagate the idea through posters. / They spread propaganda through posters."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 5,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.32,
+      "initial_difficulty": 4.45,
+      "derivation": "mean=(3+5+5+3+5+2)/6=3.83 → D0=1+0.9×3.83=4.45；S0=2.5×e^(-0.35×(3.83-2))=1.32d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": ["https://www.etymonline.com/word/propaganda"],
+    "uncertain_fields": []
+  }
+}

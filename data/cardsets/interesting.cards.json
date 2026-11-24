@@ -1,0 +1,68 @@
+{
+  "headword": "interesting",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "会上有人指出：这份报表的数字根本没人核过。你觉得这一点值得注意。用形容词说「这一点很有意思」，但意思是「值得琢磨」而不是「好玩」。",
+      "answer": "interesting",
+      "distractors": [
+        { "word": "funny", "why_wrong": "funny 是好笑的、逗乐的；这条信息并不引人发笑，反而有点严重" },
+        { "word": "fun", "why_wrong": "fun 是玩得开心这种愉悦感，修饰「没人核对数字」这种问题不成立" },
+        { "word": "amusing", "why_wrong": "amusing 是「消遣性的、逗人乐的」，语气更轻，用在严肃问题上会显得不当" }
+      ],
+      "grading": ["是否给出 interesting", "是否理解此处是「值得注意」而非「好玩」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "It is ____ to note that sales fell exactly when the ads stopped.",
+      "answer": "interesting",
+      "distractors": [
+        { "word": "funny", "why_wrong": "It is funny to note 不是英语说法；funny 不用在这个分析句式中" },
+        { "word": "interested", "why_wrong": "interested 只能修饰感到兴趣的人，不能形容 to note 这件事" },
+        { "word": "amused", "why_wrong": "amused 是「被逗乐的」，主语是人；此处无人在笑" }
+      ],
+      "grading": ["It is interesting to note that 这一固定句式", "interesting 与 interested 的分工"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：同事做了一份报告，内容扎实但你不想只说「做得好」。你说报告里提出了几个值得琢磨的点。用 interesting 写一句英文。",
+      "answer": "Your report raises some interesting points about how the figures were checked.",
+      "distractors": [],
+      "grading": [
+        "interesting 修饰 points 这类抽象内容",
+        "语义是值得琢磨，不是「好玩」",
+        "不是 interested（那是人的感受）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "一本书你两天就读完了，因为它真的吸引人、读着愉快。这里「有意思、好看」用哪个形容词？",
+      "answer": "interesting",
+      "distractors": [
+        { "word": "interested", "why_wrong": "interested 形容人的感受，不能形容书；书是让人感兴趣的" },
+        { "word": "noteworthy", "why_wrong": "noteworthy 是「值得记一笔」的客观判断，不含「读着愉快」" },
+        { "word": "formal", "why_wrong": "formal 是「正式的、规矩的」，与是否吸引人无关" }
+      ],
+      "grading": ["是否给出 interesting", "是否避开了 interested 这个高频错误"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：你想夸一个人很吸引人、跟他聊天从不无聊。用 interesting 写一句英文。",
+      "answer": "She's the most interesting person I've met this year.",
+      "distractors": [],
+      "grading": [
+        "interesting 的最高级 most interesting（不能写 *interestinger*）",
+        "修饰人时表示「有内容、不无聊」",
+        "不是 funny（好笑）"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

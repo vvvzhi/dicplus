@@ -1,0 +1,138 @@
+{
+  "headword": "correlation",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌkɒr.əˈleɪ.ʃən/",
+    "amE": "/ˌkɔːr.əˈleɪ.ʃən/"
+  },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "research and evidence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a statistical relationship in which two things change together, without showing that one causes the other",
+      "definition_zh": "相关性（两者同增同减的统计关系，不代表谁导致谁）",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["a strong correlation between A and B", "correlate with", "positive / negative correlation", "correlation does not imply causation"]
+      },
+      "examples": [
+        {
+          "en": "There is a strong correlation between hours of sleep and test scores.",
+          "zh": "睡眠时长与考试成绩之间有很强的相关性。",
+          "context": "研究结果"
+        },
+        {
+          "en": "The correlation does not tell us which way the effect runs.",
+          "zh": "这个相关性并不能告诉我们因果方向。",
+          "context": "方法讨论"
+        }
+      ],
+      "chunks": ["a strong correlation between", "positive correlation", "negative correlation", "correlation does not imply causation"],
+      "translation_type": "近义词",
+      "note": "术语，核心是「同变但不涉及因果」。中文「相关」在口语里常被当成「有关系、有影响」，英文 correlation 严格排除因果。学术写作里必须区分 correlation（一起变）、association（统计上有联系，更宽）、causation（导致）。常见搭配是 between A and B，不是 *of A and B*。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "a clear connection between two sets of facts or events",
+      "definition_zh": "（日常）对应关系、关联（两件事看起来彼此呼应）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["a clear correlation between", "no correlation with", "there is little correlation"]
+      },
+      "examples": [
+        {
+          "en": "There's no correlation between how much a film costs and how good it is.",
+          "zh": "电影花多少钱和好不好看没有对应关系。",
+          "context": "影评"
+        },
+        {
+          "en": "I noticed a correlation between his mood and the weather.",
+          "zh": "我注意到他的心情和天气有点对应。",
+          "context": "日常观察"
+        }
+      ],
+      "chunks": ["no correlation between", "a clear correlation", "little correlation with"],
+      "translation_type": "近义词",
+      "note": "日常义项仍保留「只是同时发生、未必有因果」的底色，但语气比 s1 轻。中文说「两者高度相关」在英文里若想表达因果关系，应改用 linked / leads to；只写 correlation 会被学术读者理解为「未证明因果」。"
+    }
+  ],
+  "memory": {
+    "core_image": "两条折线在同一张图上一起上下起伏，中间没有箭头。",
+    "mnemonic": {
+      "text": "co-（共同）+ relation（关系）：两条线彼此呼应地动，就是共同关系。注意图里**没有箭头**——没有箭头就只是 correlation，加了箭头才是 causation。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["association", "link", "relationship（但更弱）"],
+      "antonyms": ["independence", "randomness"],
+      "hyponyms": ["positive correlation", "negative correlation", "spurious correlation"],
+      "derivatives": ["correlate", "correlated", "correlational"],
+      "root_affix": "co-（共同）+ relatio（关系，拉丁 referre「带回」）"
+    },
+    "contrast": [
+      {
+        "with": "hypothesis",
+        "sense_id": "s1",
+        "distinction": "hypothesis 是单个待检验的命题（「睡眠不足会提高食欲」），correlation 是两个变量同变的模式。一个相关性可以支持或推翻多个假说，但它本身不是假说。",
+        "l1_interference": "*Our hypothesis is a strong correlation between sleep and scores.* → Our hypothesis is that sleep loss raises scores; we found a strong correlation between them."
+      },
+      {
+        "with": "causation",
+        "sense_id": "s1",
+        "distinction": "causation 是「一个导致另一个」；correlation 只说两者同变。经典例子：冰淇淋销量与溺水人数高度相关，但原因是天气热，不是冰淇淋导致溺水。学术写作必须写清是哪一种。",
+        "l1_interference": "*The correlation shows that sleep loss causes bad grades.* → The correlation suggests an association; it does not establish that sleep loss causes bad grades."
+      },
+      {
+        "with": "relationship",
+        "sense_id": "s2",
+        "distinction": "relationship 范围最宽，可以指人际、因果、结构关系；correlation 专指「同变」这一种，且通常是统计口径。说两者有关系不能直接说 correlation。",
+        "l1_interference": "*There is a correlation between the two countries.* （指外交关系）→ There is a relationship between the two countries."
+      },
+      {
+        "with": "相关",
+        "sense_id": "s1",
+        "distinction": "中文「相关」在日常里常暗含「有影响」，而英文 correlation 明确排除因果；把中文「吸烟与肺癌相关」译成 smoking is correlated with lung cancer 会削弱原有力度，公卫文本通常直接写 smoking causes lung cancer。",
+        "l1_interference": "*Smoking is correlated with lung cancer, so be careful.* （想表达因果警告）→ Smoking causes lung cancer, so don't start."
+      },
+      {
+        "with": "correlate",
+        "sense_id": "s1",
+        "distinction": "correlate 是动词，用法是 A correlates with B（不及物）或 correlate A with B（及物，表示「把两者对应起来看」）。*A is correlated to B* 是高频错误，介词是 with。",
+        "l1_interference": "*Income is correlated to education level.* → Income is correlated with education level."
+      },
+      {
+        "with": "link",
+        "sense_id": "s2",
+        "distinction": "link 可以是因果、机制、结构上的连接，语气比 correlation 强；研究里说 X is linked to Y 通常暗示可能有害，而 correlated with 更中性、更谨慎。",
+        "l1_interference": "*The study found a link, so we can say one causes the other.* → The study found a link, which is not the same as causation."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 5,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.24,
+      "initial_difficulty": 4.6,
+      "derivation": "mean=(4+5+4+3+5+3)/6=4.0 → D0=1+0.9×4.0=4.6；S0=2.5×e^(-0.35×(4.0-2))=1.24d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

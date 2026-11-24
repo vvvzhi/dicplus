@@ -1,0 +1,68 @@
+{
+  "headword": "individualism",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "有人说美国文化里最核心的一条是「个人独立与自由优先于集体」。这个主张的名词是？",
+      "answer": "individualism",
+      "distractors": [
+        { "word": "selfishness", "why_wrong": "selfishness 是只顾自己、损害他人，明确贬义；这里描述的是价值排序，不是道德批评" },
+        { "word": "independence", "why_wrong": "independence 是「不依赖他人」的状态，偏能力；这里说的是「个人应优先于集体」的信念" },
+        { "word": "individuality", "why_wrong": "individuality 是个性、独特之处，讲的是特质，不是社会价值立场" }
+      ],
+      "grading": ["是否给出 individualism", "是否知道它在英文里是中性或褒义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The book contrasts ____ with collective responsibility.",
+      "answer": "individualism",
+      "distractors": [
+        { "word": "selfishness", "why_wrong": "selfishness 与 collective responsibility 不是一对学术对照概念；社会学的标准对立面是 individualism" },
+        { "word": "individuality", "why_wrong": "individuality 是个性，不能与集体责任构成价值排序上的对立" },
+        { "word": "independence", "why_wrong": "independence 与 responsibility 搭配不成对照；此处对照的是两种价值本位" }
+      ],
+      "grading": ["individualism 与 collectivism / collective responsibility 的对照", "不可数用法"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你在写文化观察文章，说美国的这类价值塑造了从住房到医疗的各种安排。用 individualism 写一句英文，并保持中性描述的语气。",
+      "answer": "American individualism shapes everything from housing to healthcare.",
+      "distractors": [],
+      "grading": [
+        "individualism 作不可数名词",
+        "语气是描述文化特征，不是道德批评",
+        "不换成 selfishness（会变成指责）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她设计的每样东西都带一股不随大流的劲，教练也容忍他自作主张。这种「按自己方式来」的特质用哪个名词？",
+      "answer": "individualism",
+      "distractors": [
+        { "word": "individuality", "why_wrong": "individuality 是「个性、独特之处」本身；这里说的是做事方式上不服从常规的倾向" },
+        { "word": "creativity", "why_wrong": "creativity 是创造力，强调产出新东西；这里强调不按常规行事" },
+        { "word": "independence", "why_wrong": "independence 是不依赖他人，不涉及是否随大流" }
+      ],
+      "grading": ["是否给出 individualism", "是否认出这是风格/行为义项"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：体育报道里说教练容忍某球员自己决定怎么踢，因为他能进球。用 individualism 写一句英文。",
+      "answer": "The coach tolerated his individualism because he scored.",
+      "distractors": [],
+      "grading": [
+        "individualism 指行为上的自作主张",
+        "不可数（不加 a）",
+        "语义不是「自私」，而是「不按团队常规」"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

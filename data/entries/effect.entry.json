@@ -1,0 +1,168 @@
+{
+  "headword": "effect",
+  "pos_forms": [
+    { "form": "effects", "tag": "pl" },
+    { "form": "effected", "tag": "past" },
+    { "form": "effecting", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/ɪˈfekt/",
+    "amE": "/ɪˈfekt/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "cause and consequence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a change that is caused by something else",
+      "definition_zh": "影响、结果（某事造成的变化）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["have an effect on sth", "the effect of sth on sth", "side effects", "little effect", "a lasting effect"]
+      },
+      "examples": [
+        {
+          "en": "The new rule had little effect on how people actually worked.",
+          "zh": "新规定对大家实际怎么干活几乎没有影响。",
+          "context": "政策评估"
+        },
+        {
+          "en": "We are still measuring the effect of the change on delivery times.",
+          "zh": "我们还在测量这项改动对交货时间的影响。",
+          "context": "运营复盘"
+        }
+      ],
+      "chunks": ["have an effect on", "the effect of X on Y", "side effects", "little effect", "a lasting effect"],
+      "translation_type": "近义词",
+      "note": "核心结构是 have an effect on，介词必须是 on：*have an effect to sth* 是错误。可数：an effect / effects；说「几乎没影响」用 had little effect（不加 a）。中文「影响」既能当动词也能当名词，英文必须分工：动词位置用 affect，名词位置用 effect。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "the state of being in force; the result produced by a law, rule, or drug",
+      "definition_zh": "（法律、规则）效力、生效；（药物）药效",
+      "register": ["正式"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["come into effect", "in effect", "take effect", "of no effect", "the effect of the drug"]
+      },
+      "examples": [
+        {
+          "en": "The ban comes into effect on 1 January.",
+          "zh": "禁令自 1 月 1 日起生效。",
+          "context": "法规公告"
+        },
+        {
+          "en": "The drug takes effect within twenty minutes.",
+          "zh": "这种药二十分钟内起效。",
+          "context": "用药说明"
+        }
+      ],
+      "chunks": ["come into effect", "take effect", "in effect", "of no effect"],
+      "translation_type": "近义词",
+      "note": "这一义项不可数，且不说 *have an effect*。三个固定说法要分清：come into effect（法规开始生效）、take effect（药物起效或措施开始起作用）、in effect（实际上、在施行中）。中文「生效」对应的就是前两个，不能直译成 *become effective on*。"
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "definition_en": "to make something happen, especially a change",
+      "definition_zh": "（正式）实现、促成（尤指变革）",
+      "register": ["正式"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["effect a change", "effect a solution", "effect savings", "effect a cure"]
+      },
+      "examples": [
+        {
+          "en": "The new director effected a complete change in how the team reported.",
+          "zh": "新主管彻底改变了团队的汇报方式。",
+          "context": "管理变革"
+        },
+        {
+          "en": "No single policy can effect such a rapid shift.",
+          "zh": "没有任何单一政策能促成这样快速的转变。",
+          "context": "政策讨论"
+        }
+      ],
+      "chunks": ["effect a change", "effect a solution", "effect savings"],
+      "translation_type": "近义词",
+      "note": "作动词时意思是「把某事做成、带来」，不是「影响」：to effect a change = to bring it about。这是正式书面用法，日常几乎不出现，所以写作里看到 effect 当动词就该警惕是不是把 affect 写错了。"
+    }
+  ],
+  "memory": {
+    "core_image": "一颗石子落进水面，涟漪一圈圈荡开。",
+    "mnemonic": {
+      "text": "ef-（=ex-，出）+ fect（做）：做出来的那个「东西」就是结果。e 开头是 End result（结果），a 开头是 Action（动作）。记成「A 动手，E 收果」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["result", "consequence", "impact（名词，更口语）", "influence（名词）"],
+      "antonyms": ["cause", "cause（s1 反向）"],
+      "hyponyms": ["side effect", "placebo effect", "knock-on effect"],
+      "derivatives": ["effective", "effectively", "effectiveness", "ineffective"],
+      "root_affix": "ex-（出）+ facere（做，拉丁语）→ effectus「做出来的结果」"
+    },
+    "contrast": [
+      {
+        "with": "affect",
+        "sense_id": "s1",
+        "distinction": "affect 是动词（去影响），effect 主要作名词（影响、结果）。想表达「某事物影响了某物」，动词位置只能放 affect；effect 放进去就得改成 have an effect on + 名词。",
+        "l1_interference": "*The rain effected our plans.* → The rain affected our plans."
+      },
+      {
+        "with": "impact",
+        "sense_id": "s1",
+        "distinction": "impact 指强烈的冲击式影响，语气重，商业文本泛滥；effect 中性、范围宽。说「有一点影响」用 a slight effect，不用 *a slight impact*。名词结构都是 have an effect/impact on。",
+        "l1_interference": "*The change had a slight impact on the schedule.* （若影响很小）→ The change had a slight effect on the schedule."
+      },
+      {
+        "with": "result",
+        "sense_id": "s1",
+        "distinction": "result 是最终结局，通常可量化、可陈述（the result of the vote）；effect 强调「由某原因引起的变化」，常需要说明作用对象（the effect on prices）。说 the result on prices 不成立。",
+        "l1_interference": "*We studied the results of the tax on small shops.* → We studied the effects of the tax on small shops."
+      },
+      {
+        "with": "effective",
+        "sense_id": "s2",
+        "distinction": "effective 是形容词「有效的」；effect 是名词。法规「生效」用 come into effect，说某措施「有效」用 effective。别把 *come into effective* 当成固定说法。",
+        "l1_interference": "*The law came into effective last month.* → The law came into effect last month."
+      },
+      {
+        "with": "affect",
+        "sense_id": "s3",
+        "distinction": "effect 作动词是「促成、实现」（effect a change），宾语通常是 change / reform / savings 这类抽象结果，且不能带人；affect 可以带人（affect the staff）。*effect the staff* 是错的。",
+        "l1_interference": "*The new rules effected the staff badly.* → The new rules affected the staff badly."
+      },
+      {
+        "with": "副作用",
+        "sense_id": "s1",
+        "distinction": "中文「副作用」在药物语境是 side effect（可数，常用复数 side effects）；在一般语境（政策的意外后果）更常说 unintended consequences / knock-on effects，不说 *side effects* 就完事。",
+        "l1_interference": "*The policy had many side effects on the industry.* → The policy had many knock-on effects on the industry."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 5,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.1,
+      "initial_difficulty": 4.9,
+      "derivation": "mean=(5+5+4+3+5+4)/6=4.33 → D0=1+0.9×4.33=4.90；S0=2.5×e^(-0.35×(4.33-2))=1.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

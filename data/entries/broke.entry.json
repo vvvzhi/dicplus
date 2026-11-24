@@ -1,0 +1,138 @@
+{
+  "headword": "broke",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/brəʊk/",
+    "amE": "/broʊk/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "money and trade",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "having no money at all, especially for a short time",
+      "definition_zh": "没钱的、身无分文的（多指一时手头紧）",
+      "register": ["口语", "俚"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["be broke", "go broke", "flat broke", "broke by Friday"]
+      },
+      "examples": [
+        {
+          "en": "I can't come out tonight—I'm completely broke until payday.",
+          "zh": "我今晚出不去，发工资前我彻底没钱了。",
+          "context": "朋友约饭"
+        },
+        {
+          "en": "Three of his companies went broke in the same year.",
+          "zh": "他名下的三家公司在同一年破产了。",
+          "context": "商业报道"
+        }
+      ],
+      "chunks": ["be broke", "go broke", "flat broke", "dead broke", "broke until payday"],
+      "translation_type": "近义词",
+      "note": "口语词，几乎只作表语：be / go broke 常见，*a broke man* 虽能说但很土。核心是「现金见底」，常暗示暂时的（发工资前），与 poor（长期贫穷）不同。go broke 是「破产倒闭」，用于公司；个人破产是 go bankrupt。"
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "definition_en": "having no money left for a particular purpose; (of an organization) out of funds",
+      "definition_zh": "（某项开支）钱花光了、预算见底的",
+      "register": ["口语"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["broke for sth", "run out of money", "the department is broke"]
+      },
+      "examples": [
+        {
+          "en": "The department is broke—there's no travel budget until April.",
+          "zh": "部门没钱了，四月前没有差旅预算。",
+          "context": "公司内部"
+        },
+        {
+          "en": "We're broke for ideas, not for cash.",
+          "zh": "我们缺的是点子，不是钱。",
+          "context": "团队会议"
+        }
+      ],
+      "chunks": ["the department is broke", "broke for ideas", "no budget left"],
+      "translation_type": "近义词",
+      "note": "引申用法：某项资源见底（broke for ideas / broke for time 较少见）。这一义项仍是表语，且比 s1 更常出现在机构语境里。注意不能说 *a broke budget*，要说 the budget is gone / used up。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个翻过来的空钱包，抖出两枚硬币。",
+    "mnemonic": {
+      "text": "broke 就是 break 的过去式——钱包被「掰断」了，里面掉空了。记住这条等式：break（断）→ broke（断了）→ 钱包断了 = 没钱。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["penniless", "flat broke", "short of money", "hard up"],
+      "antonyms": ["flush", "well-off", "loaded"],
+      "hyponyms": ["flat broke", "dead broke"],
+      "derivatives": ["break", "broken", "bankrupt（不同词）"],
+      "root_affix": "break 的过去式形式，18 世纪起口语中作形容词「没钱」"
+    },
+    "contrast": [
+      {
+        "with": "broken",
+        "sense_id": "s1",
+        "distinction": "broken 是「坏了的、破碎的」（a broken window），也可形容人「身心垮了」；broke 只表示没钱。两者都是 break 的形式，但 broken 是过去分词作形容词，broke 是过去式被借来当形容词。",
+        "l1_interference": "*My phone is broke.* → My phone is broken.（东西坏了用 broken）"
+      },
+      {
+        "with": "break",
+        "sense_id": "s1",
+        "distinction": "break 是动词「弄坏」，broke / broken 是它的两个形式。broke 当形容词只表示「没钱」，broken 当形容词表示「坏了的」：*My phone is broke* 是错的，应为 broken。完成时与被动也一律用 broken。",
+        "l1_interference": "*I have broke my phone.* → I have broken my phone. / I'm broke, so I can't buy a new phone."
+      },
+      {
+        "with": "poor",
+        "sense_id": "s1",
+        "distinction": "poor 是长期的、结构性的贫穷，正式且中性；broke 是手头一时没钱，口语，甚至有钱人月底也能说 I'm broke。描述发展中国家的贫困不能写 broke。",
+        "l1_interference": "*Many families in the region are broke.* （长期贫困）→ Many families in the region are poor."
+      },
+      {
+        "with": "bankrupt",
+        "sense_id": "s1",
+        "distinction": "bankrupt 是法律状态，经法院程序认定无力偿债；go broke 是口语的「倒闭、赔光」，未必走破产程序。正式文本写 went bankrupt，口语写 went broke。",
+        "l1_interference": "*The firm was declared broke by the court.* → The firm was declared bankrupt by the court."
+      },
+      {
+        "with": "afford",
+        "sense_id": "s1",
+        "distinction": "中文「我买不起」常被直译成 I am broke，但那是在陈述「我没钱」；只想说这件东西超出预算时用 can't afford it 更准确，不涉及整体财务状况。",
+        "l1_interference": "*I'm broke for this bag.* → I can't afford this bag."
+      },
+      {
+        "with": "broken",
+        "sense_id": "s2",
+        "distinction": "描述预算、资金用完时用 run out / used up，不用 broke 修饰名词；broke 只能跟在 be / go 后面。*The broke budget* 是典型错误。",
+        "l1_interference": "*The broke budget stopped the project.* → The budget ran out, and the project stopped."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 4,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.17,
+      "initial_difficulty": 4.75,
+      "derivation": "mean=(5+4+4+4+5+3)/6=4.17 → D0=1+0.9×4.17=4.75；S0=2.5×e^(-0.35×(4.17-2))=1.17d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

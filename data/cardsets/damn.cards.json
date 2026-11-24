@@ -1,0 +1,94 @@
+{
+  "headword": "damn",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "把钥匙落在办公室了，你低声骂了一句（轻度脏话，不算很粗）。这个感叹词是？____! I left my keys in the office.",
+      "answer": "Damn",
+      "distractors": [
+        { "word": "Darn", "why_wrong": "darn 是委婉替代，情绪很轻；题目说的是真的骂了一句" },
+        { "word": "Condemn", "why_wrong": "condemn 是正式的公开谴责，不能当感叹词用" },
+        { "word": "Damnation", "why_wrong": "damnation 是名词「罚入地狱」，不作感叹词" }
+      ],
+      "grading": ["是否给出 Damn", "是否知道它属轻度脏话，正式场合要避开"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "螺丝刀滑了一下，手被划破，你脱口而出一句抱怨。英文常说的两个词是？____ it!",
+      "answer": "Damn",
+      "distractors": [
+        { "word": "Darn", "why_wrong": "darn it 语气太轻，更像在小孩面前说的替代说法" },
+        { "word": "Curse", "why_wrong": "curse it 不是英语里的固定感叹，位置也不对" },
+        { "word": "Blast", "why_wrong": "blast it 是英式老派说法，远不如 damn it 常用" }
+      ],
+      "grading": ["Damn it! 这一固定感叹", "理解它表达的是懊恼而非针对某人"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你在办公室发现打印好的文件拿错了版本，忍不住低声抱怨一句。用 damn 写一句英文感叹。",
+      "answer": "Damn! I printed the wrong version.",
+      "distractors": [],
+      "grading": [
+        "damn 作独立感叹，后面可接逗号或感叹号",
+        "语境是轻度懊恼，不针对人",
+        "知道这是口语/轻度禁忌，不用于正式书面"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "打印机又卡纸，你拍了一下机器说「这破打印机」。这里放在名词前加强不满的词是？This ____ printer has jammed again.",
+      "answer": "damn",
+      "distractors": [
+        { "word": "damned", "why_wrong": "damned 也能用，但更老派、更书面；口语里紧贴名词前的是 damn" },
+        { "word": "damning", "why_wrong": "damning 是「足以定罪的」，不能当加强语" },
+        { "word": "condemned", "why_wrong": "condemned 指「被判死刑的、被宣布不安全的」，语义不对" }
+      ],
+      "grading": ["是否给出 damn", "是否知道它紧贴名词前作加强语"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：朋友做了顿饭，你想强调「真的很好吃」，语气随意带点粗。用 damn 写一句英文。",
+      "answer": "That was a damn good meal.",
+      "distractors": [],
+      "grading": [
+        "damn 放在形容词 good 前加强语气",
+        "可用于正面评价，不只是骂人",
+        "口语语域，不用于正式书面"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "庭审最后一周出现一批足以定罪的证据。修饰 evidence 的形容词是？____ evidence emerged in the final week.",
+      "answer": "Damning",
+      "distractors": [
+        { "word": "Damned", "why_wrong": "damned 是加强语或「下地狱的」，不表示「足以定罪」" },
+        { "word": "Condemning", "why_wrong": "condemning 虽也说得通，但法律报道的固定搭配是 damning evidence" },
+        { "word": "Damaged", "why_wrong": "damaged 指物品受损，不修饰 evidence 的这个意思" }
+      ],
+      "grading": ["是否给出 damning", "是否知道这是正式义项、不带俚语色彩"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：一份调查报告严厉谴责公司多次无视警告。用 damn 的动词派生形式写一句英文。",
+      "answer": "The report damns the company for ignoring repeated warnings.",
+      "distractors": [],
+      "grading": [
+        "damn sb for sth 这一结构",
+        "第三人称单数 damns",
+        "此义项正式，不视为脏话"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "headword": "accountability",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "一个决定谁批的、谁执行的全查不到，出了事也没人需要向谁解释。这种「没人需要交代」的缺失，用哪个名词？",
+      "answer": "accountability",
+      "distractors": [
+        { "word": "responsibility", "why_wrong": "responsibility 只说明这事归谁管，不含「要向人交代」这一层；此处缺的正是被追问的义务" },
+        { "word": "liability", "why_wrong": "liability 是法律上的赔偿责任，能上法庭赔钱；这里说的是没人需要解释" },
+        { "word": "transparency", "why_wrong": "transparency 是让人看得见；这里的问题是看得见也追不到具体的人" }
+      ],
+      "grading": ["是否给出 accountability", "是否与 responsibility（只管不交代）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The report called for greater ____ from senior managers.",
+      "answer": "accountability",
+      "distractors": [
+        { "word": "responsibility", "why_wrong": "call for greater responsibility from sb 偏「要求他们更主动担事」；报告的重点是要求接受监督" },
+        { "word": "accounting", "why_wrong": "accounting 是会计工作本身，不是被问责" },
+        { "word": "accountableness", "why_wrong": "英语里不说这个词；accountable 的名词形式就是 accountability" }
+      ],
+      "grading": ["accountability 作不可数名词", "from sb 表示被要求的一方"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：公司出了数据泄露事故，你在声明里承诺今后会有人对这类事负责、接受外界监督。用 accountability 写一句英文。",
+      "answer": "We owe our users real accountability, not just an apology—someone has to answer for this.",
+      "distractors": [],
+      "grading": [
+        "accountability 不可数（不加 an）",
+        "体现「有人要交代、要被追究」的意味",
+        "不写成 responsibility（只担责不交代）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "捐助方要求先看到一套能查、能追到人的制度，才肯放款。这套制度层面的说法是？stronger ____ mechanisms",
+      "answer": "accountability",
+      "distractors": [
+        { "word": "transparency", "why_wrong": "transparency 是公开让人看见，是这套制度的一半；能追到人要靠 accountability" },
+        { "word": "audit", "why_wrong": "audit 是具体的审计动作，通常用复数 audits 或 audit system；此处修饰 mechanisms 的是制度属性" },
+        { "word": "responsibility", "why_wrong": "responsibility mechanism 不是英语固定说法；制度层面的固定搭配是 accountability mechanism" }
+      ],
+      "grading": ["accountability mechanism 这一固定说法", "是否理解此处指制度而非个人担责"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：你要在政策文章里说「只公开、不追责，改变不了什么」。用 accountability 写一句英文。",
+      "answer": "Transparency without accountability changes very little.",
+      "distractors": [],
+      "grading": [
+        "transparency 与 accountability 并列对比，两者不可混用",
+        "accountability 不可数",
+        "句式简洁，体现制度层面的对照"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

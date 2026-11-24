@@ -1,0 +1,68 @@
+{
+  "headword": "wellbeing",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "报告考察的是受照护儿童的身体状况、睡眠、情绪和安全感，而不是单纯的疾病与否。这个整体状态用哪个名词？",
+      "answer": "wellbeing",
+      "distractors": [
+        { "word": "health", "why_wrong": "health 严格指身体状况、有无疾病；这里还包含情绪、睡眠与安全感" },
+        { "word": "happiness", "why_wrong": "happiness 只是情绪上的快乐，不含健康与安全感这些条件" },
+        { "word": "welfare", "why_wrong": "welfare 指福利制度与救助，是政府做什么；这里说的是孩子过得怎么样" }
+      ],
+      "grading": ["是否给出 wellbeing", "是否理解它包含身体与情绪两半"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The report looks at the health and ____ of children in care.",
+      "answer": "wellbeing",
+      "distractors": [
+        { "word": "happiness", "why_wrong": "health and happiness 也可说，但政策文本的固定并列是 health and wellbeing" },
+        { "word": "welfare", "why_wrong": "health and welfare 偏制度语境，且 welfare 重复了「福利」这层" },
+        { "word": "wellness", "why_wrong": "wellness 多指养生、健康产业（a wellness retreat），不作统计口径" }
+      ],
+      "grading": ["health and wellbeing 这一固定并列", "不可数用法"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：公司要给员工开设心理支持与运动补贴项目，你在预算说明里写这是为了改善员工的整体状态。用 wellbeing 写一句英文。",
+      "answer": "The company now budgets for staff wellbeing programmes.",
+      "distractors": [],
+      "grading": [
+        "staff wellbeing 这一搭配",
+        "wellbeing 不可数（不说 a wellbeing）",
+        "整体状态，不只是身体健康"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "评估一项政策时，要看的不是 GDP，而是最贫困者的生活有没有变好。这种「福祉」用哪个名词？the ____ of the poorest",
+      "answer": "wellbeing",
+      "distractors": [
+        { "word": "welfare", "why_wrong": "welfare 指福利补助制度；这里衡量的是生活水平的总体结果" },
+        { "word": "wealth", "why_wrong": "wealth 是财富存量，只看钱；福祉还包括健康、教育、安全" },
+        { "word": "standard", "why_wrong": "standard of living 才是生活水平，单说 standard 不成" }
+      ],
+      "grading": ["是否给出 wellbeing", "是否区分 welfare（制度）与 wellbeing（结果）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：你在经济学文章里说「经济福祉和 GDP 不是一回事」。用 wellbeing 写一句英文。",
+      "answer": "Economic wellbeing is measured differently from GDP.",
+      "distractors": [],
+      "grading": [
+        "economic wellbeing 这一固定说法",
+        "is measured differently from 的比较结构",
+        "wellbeing 不可数"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

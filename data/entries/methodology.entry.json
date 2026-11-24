@@ -1,0 +1,140 @@
+{
+  "headword": "methodology",
+  "pos_forms": [
+    { "form": "methodologies", "tag": "pl" }
+  ],
+  "phonetics": {
+    "brE": "/ˌmeθ.əˈdɒl.ə.dʒi/",
+    "amE": "/ˌmeθ.əˈdɑː.lə.dʒi/"
+  },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "research and evidence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the set of methods and principles used to carry out research in a field",
+      "definition_zh": "方法论（研究某一领域时采用的方法体系与原则）",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": ["research methodology", "the methodology of the study", "a mixed-methods methodology", "methodological choices"]
+      },
+      "examples": [
+        {
+          "en": "The paper's methodology section explains why they used interviews rather than a survey.",
+          "zh": "论文的方法部分解释了为什么采用访谈而不是问卷。",
+          "context": "论文结构"
+        },
+        {
+          "en": "Critics questioned the methodology rather than the results.",
+          "zh": "批评者质疑的是方法体系，而不是结果。",
+          "context": "学术争论"
+        }
+      ],
+      "chunks": ["research methodology", "the methodology of the study", "methodology section", "methodological choices"],
+      "translation_type": "近义词",
+      "note": "层级高于 method：method 是具体的做法（发问卷、做访谈），methodology 是「为什么这样选、整套怎么搭」的体系与原则。论文里的 Methodology 章节不是「用了什么方法」的清单，而是论证方法选择合理的地方。把 methodology 当 method 的同义替换会用错层级——说 the methodology is a questionnaire 是把体系说成了一个工具。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "the study of how research should be done, as a subject in itself",
+      "definition_zh": "方法论学科（研究「研究该怎么做」这门学问）",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["a course in methodology", "debates in methodology", "methodology as a field"]
+      },
+      "examples": [
+        {
+          "en": "She teaches methodology to first-year doctoral students.",
+          "zh": "她给一年级博士生上方法论课。",
+          "context": "研究生课程"
+        },
+        {
+          "en": "Quantitative and qualitative traditions grew out of different debates in methodology.",
+          "zh": "定量与定性两大传统源自方法论上的不同争论。",
+          "context": "学科史"
+        }
+      ],
+      "chunks": ["a course in methodology", "debates in methodology", "methodology as a field"],
+      "translation_type": "近义词",
+      "note": "这一义项指学科本身，不加冠词、不说 a methodology。与 s1 的区别：s1 是「某一项研究的方法体系」，可以说 the methodology of this study；s2 是「方法论这门学问」，只能说 studies in methodology。"
+    }
+  ],
+  "memory": {
+    "core_image": "一张图纸上画着整条研究路线，每个岔口都标了理由。",
+    "mnemonic": {
+      "text": "method（方法）+ -ology（学问、体系）：不是「一个方法」，而是「关于方法的整套学问」。凡是 -ology 结尾都是体系或学科（biology、psychology），所以 methodology 永远是「体系层」，method 是「工具层」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["approach", "framework", "procedure（更窄）"],
+      "antonyms": [],
+      "hyponyms": ["mixed-methods methodology", "qualitative methodology"],
+      "derivatives": ["method", "methodological", "methodologically", "methodologist"],
+      "root_affix": "meta-（沿着）+ hodos（路，希腊语）→ method「路径」；+ -logia（学问）"
+    },
+    "contrast": [
+      {
+        "with": "method",
+        "sense_id": "s1",
+        "distinction": "method 是具体工具与步骤（问卷、访谈、回归），可数、可列举；methodology 是选择与搭配这些工具的原则体系，回答「为什么这样设计」。论文写 methods 章节列做法，写 methodology 论证合理性。",
+        "l1_interference": "*The methodology we used was a questionnaire.* （把一个工具说成体系）→ The method we used was a questionnaire. / Our methodology combined interviews and a survey."
+      },
+      {
+        "with": "approach",
+        "sense_id": "s1",
+        "distinction": "approach 是「着手方式」，语气最轻，日常也用（a new approach to teaching）；methodology 是学术术语，特指研究设计层面的体系。日常说「换个思路」用 approach，写论文用 methodology。",
+        "l1_interference": "*We need a better methodology to fix this bug.* （软件开发日常）→ We need a better approach to fix this bug."
+      },
+      {
+        "with": "empirical",
+        "sense_id": "s1",
+        "distinction": "empirical 指证据来自观察与测量；methodology 指你打算怎么收集这些证据。先定 methodology，才谈得上有没有 empirical support——顺序反了就是「先有数据再想怎么做」。",
+        "l1_interference": "*The empirical results were collected before we wrote the methodology.* （逻辑倒置）→ We set out the methodology first, then collected empirical data."
+      },
+      {
+        "with": "methods",
+        "sense_id": "s1",
+        "distinction": "methods（复数）常指论文里的「方法」章节，列具体做法；methodology 指整章的论证逻辑。很多期刊要求标题写 Methods，正文讨论 methodology。混用会被审稿人指出。",
+        "l1_interference": "*Please describe your methodology in detail: how many people did you interview?* （问具体做法）→ Please describe your methods in detail: how many people did you interview?"
+      },
+      {
+        "with": "方法论",
+        "sense_id": "s2",
+        "distinction": "中文「方法论」有时被泛化成「办法、思路」，甚至当作「方法」的正式说法（这套方法论很实用）；英文 methodology 不作日常「办法」用，也不用于软件工程口语。中文的泛化用法译成英文要降级为 approach / method。",
+        "l1_interference": "*Their sales methodology is to call every customer twice.* （日常做法）→ Their sales approach is to call every customer twice."
+      },
+      {
+        "with": "methodological",
+        "sense_id": "s1",
+        "distinction": "methodological 是形容词，常见搭配 methodological problem / choice / rigour，不能说 *methodology problem*。写作中形容词与名词形式容易混。",
+        "l1_interference": "*This is a methodology problem.* → This is a methodological problem."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 5,
+      "spelling": 5,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.17,
+      "initial_difficulty": 4.75,
+      "derivation": "mean=(4+5+5+4+4+3)/6=4.17 → D0=1+0.9×4.17=4.75；S0=2.5×e^(-0.35×(4.17-2))=1.17d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

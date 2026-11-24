@@ -1,0 +1,68 @@
+{
+  "headword": "stationary",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "司机撞上了在红灯前停着的那辆车。修饰 car、表示「静止不动的」形容词是？The driver hit a ____ car at the lights.",
+      "answer": "stationary",
+      "distractors": [
+        { "word": "stationery", "why_wrong": "stationery 是「文具」，结尾 -ery" },
+        { "word": "stagnant", "why_wrong": "stagnant 指水不流动或经济死气沉沉，带贬义，不修饰车辆" },
+        { "word": "steady", "why_wrong": "steady 是「稳定的、持续的」，暗示在动且平稳" }
+      ],
+      "grading": ["是否给出 stationary", "结尾是 -ary，与 stationery 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "打开面板时机器必须保持静止。The machine must remain ____ while the panel is open.",
+      "answer": "stationary",
+      "distractors": [
+        { "word": "stationery", "why_wrong": "stationery 是名词「文具」，不能作表语形容词" },
+        { "word": "still", "why_wrong": "still 可用于人，机器安全说明的固定说法是 remain stationary" },
+        { "word": "stagnant", "why_wrong": "stagnant 指液体不流动，不用于机器状态" }
+      ],
+      "grading": ["remain stationary 这一搭配", "形容词拼写 -ary"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：安全须知要写明机器运转时人不能站在运动部件旁边，且要保持不动。用 stationary 写一句英文。",
+      "answer": "Stay clear of moving parts and keep the machine stationary before servicing.",
+      "distractors": [],
+      "grading": [
+        "stationary 作宾语补足语（keep sth stationary）",
+        "拼写 -ary",
+        "语域是安全说明，偏正式"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "销售额连续三个季度没有变化。这里表示「持平、无变化」的形容词是？Sales have remained ____ for three quarters.",
+      "answer": "stationary",
+      "distractors": [
+        { "word": "stagnant", "why_wrong": "stagnant 带贬义，暗示情况糟糕；此处只是中性描述没变化" },
+        { "word": "steady", "why_wrong": "steady 隐含还在增长，只是速度平稳" },
+        { "word": "stationery", "why_wrong": "stationery 是「文具」名词，不能作表语" }
+      ],
+      "grading": ["是否给出 stationary", "知道这一义项是中性「无变化」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：人口统计报告写这个地区人口自 1990 年代以来一直持平。用 stationary 写一句英文。",
+      "answer": "The population has been stationary since the 1990s.",
+      "distractors": [],
+      "grading": [
+        "stationary 作表语，表示数量持平",
+        "现在完成时搭配 since",
+        "拼写 -ary"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "headword": "principal",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "延误最主要的原因是缺一张许可证。修饰 reason 的词是？The ____ reason was a missing permit.",
+      "answer": "principal",
+      "distractors": [
+        {
+          "word": "principle",
+          "why_wrong": "principle 是名词「原则」，不能修饰 reason"
+        },
+        {
+          "word": "principled",
+          "why_wrong": "principled 意为「有原则的」，用于形容人"
+        },
+        {
+          "word": "prime",
+          "why_wrong": "prime 也可表「首要」，但此处固定搭配是 principal reason"
+        }
+      ],
+      "grading": [
+        "是否给出 principal",
+        "拼写为 -pal，不是 -ple"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "旅游业是这个岛的主要收入来源。Tourism is the ____ source of income on the island.",
+      "answer": "principal",
+      "distractors": [
+        {
+          "word": "principle",
+          "why_wrong": "principle 是「原则」，语义完全不符"
+        },
+        {
+          "word": "mainly",
+          "why_wrong": "mainly 是副词，不能修饰名词 source"
+        },
+        {
+          "word": "primary",
+          "why_wrong": "primary 也可，但 principal source 是更固定的书面搭配"
+        }
+      ],
+      "grading": [
+        "principal source of 这一搭配",
+        "形容词位置在名词前"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：报告开头写明这次延误最主要的两个原因之一。用 principal 写一句英文。",
+      "answer": "The principal reason for the delay was a missing permit.",
+      "distractors": [],
+      "grading": [
+        "principal 作前置定语修饰 reason",
+        "拼写 -pal",
+        "不用比较级（principal 已含「居首」义）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "美式学校里，召集全体家长开会的那位负责人是？The ____ called a meeting with all the parents.",
+      "answer": "principal",
+      "distractors": [
+        {
+          "word": "principle",
+          "why_wrong": "principle 是「原则」，不是人"
+        },
+        {
+          "word": "headmaster",
+          "why_wrong": "headmaster 是英式且被认为过时、带性别色彩"
+        },
+        {
+          "word": "president",
+          "why_wrong": "president 用于大学或机构最高负责人，中小学不用"
+        }
+      ],
+      "grading": [
+        "是否给出 principal",
+        "知道美式中小学校长用这个词"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：英式学院公告里写她去年被任命为院长。用 principal 写一句英文。",
+      "answer": "She was appointed principal of the college last year.",
+      "distractors": [],
+      "grading": [
+        "appoint sb principal of + 机构",
+        "principal 作表语时不加冠词",
+        "拼写 -pal"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "前两年还款只够付利息，还没碰到本金。这里「本金」是？The payments only cover the interest, not the ____.",
+      "answer": "principal",
+      "distractors": [
+        {
+          "word": "principle",
+          "why_wrong": "principle 是「原则」，合同里写错会被要求重写"
+        },
+        {
+          "word": "capital",
+          "why_wrong": "capital 指资本、资金总额，与 interest 对举时用 principal"
+        },
+        {
+          "word": "deposit",
+          "why_wrong": "deposit 是押金或存款，不是待偿还的本金"
+        }
+      ],
+      "grading": [
+        "是否给出 principal",
+        "知道它与 interest 成对出现"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：合同条款里写可以提前偿还本金且不付违约金。用 principal 写一句英文。",
+      "answer": "You can repay the principal early without a penalty.",
+      "distractors": [],
+      "grading": [
+        "repay the principal 这一搭配",
+        "principal 与 interest 对举",
+        "拼写 -pal"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

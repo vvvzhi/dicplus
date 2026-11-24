@@ -1,0 +1,132 @@
+{
+  "headword": "stationary",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈsteɪ.ʃən.ər.i/",
+    "amE": "/ˈsteɪ.ʃə.ner.i/"
+  },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "position and movement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "not moving; standing still",
+      "definition_zh": "静止的、不动的（停在原地、没有移动）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["remain stationary", "a stationary vehicle", "stationary for hours", "hit a stationary object"]
+      },
+      "examples": [
+        {
+          "en": "The driver hit a stationary car at the lights.",
+          "zh": "司机撞上了在红灯前停着的那辆车。",
+          "context": "交通事故报告"
+        },
+        {
+          "en": "The machine must remain stationary while the panel is open.",
+          "zh": "打开面板时机器必须保持静止。",
+          "context": "安全说明"
+        }
+      ],
+      "chunks": ["remain stationary", "a stationary vehicle", "hit a stationary object", "stationary for hours"],
+      "translation_type": "近义词",
+      "note": "结尾是 -ary（与 station 同源：停在站上不动）。核心是「本来可以动，但此刻没动」，所以 stationary car 是停着的车，未必坏了。中文「静止的」常偏物理术语，日常更常说「停着的」「不动的」。"
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "definition_en": "not changing or increasing; staying at the same level",
+      "definition_zh": "（数量、水平）没有变化的、停滞的",
+      "register": ["正式"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["remain stationary", "stationary prices", "stationary population", "stationary demand"]
+      },
+      "examples": [
+        {
+          "en": "Sales have remained stationary for three quarters.",
+          "zh": "销售额连续三个季度没有变化。",
+          "context": "财报"
+        },
+        {
+          "en": "The population has been stationary since the 1990s.",
+          "zh": "人口自 1990 年代以来一直持平。",
+          "context": "人口统计"
+        }
+      ],
+      "chunks": ["remain stationary", "stationary prices", "a stationary population"],
+      "translation_type": "近义词",
+      "note": "引申义：数字不动了。中文说「停滞」带贬义（该涨没涨），而英文 stationary 只是中性描述「没变化」，褒贬靠语境。说经济 stationary 未必在批评，但说 stagnant 一定是。"
+    }
+  ],
+  "memory": {
+    "core_image": "一辆车停在站台上，车轮下面画着冻结的符号。",
+    "mnemonic": {
+      "text": "station（车站）+ -ary：车停在站上不动——stationary 就是「停着的」。对比 stationery（文具）：-ery 那一串像「文具店货架上的信封」。两个词只差一个字母，记法：stationery 里的 e 属于 envelope（信封）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["motionless", "immobile", "still", "unchanged（s2）"],
+      "antonyms": ["moving", "mobile", "rising（s2）"],
+      "hyponyms": [],
+      "derivatives": ["station", "stationarily", "stationariness"],
+      "root_affix": "statio（站立、停留，拉丁语 stare「站」）+ -ary"
+    },
+    "contrast": [
+      {
+        "with": "stationery",
+        "sense_id": "s1",
+        "distinction": "stationery 是「文具」（信纸、信封），不可数名词，结尾 -ery；stationary 是形容词「静止的」，结尾 -ary。记法：stationery 的 e 来自 envelope。这两个词拼错时拼写检查不会报错，只会让句子莫名其妙。",
+        "l1_interference": "*The car was stationery at the lights.* → The car was stationary at the lights."
+      },
+      {
+        "with": "still",
+        "sense_id": "s1",
+        "distinction": "still 是日常口语的「不动」（keep still、sit still），也可作副词「仍然」；stationary 更正式，多用于车辆、机器、物体的技术描述。对孩子说别动用 keep still，不说 *remain stationary*。",
+        "l1_interference": "*Stay stationary while I tie your shoelace.* → Stay still while I tie your shoelace."
+      },
+      {
+        "with": "stagnant",
+        "sense_id": "s2",
+        "distinction": "stagnant 是「停滞的、不流动的」，带明显贬义（stagnant water 是死水，stagnant economy 是死气沉沉）；stationary 中性，只是说数量没变。财报里写 stationary 是描述，写 stagnant 是批评。",
+        "l1_interference": "*Sales were stationary and everyone was worried.* （若想说情况糟糕）→ Sales were stagnant and everyone was worried."
+      },
+      {
+        "with": "steady",
+        "sense_id": "s2",
+        "distinction": "steady 是「稳定地持续」（steady growth 稳定增长），隐含还在涨；stationary 是完全不动，既不涨也不跌。说 steady sales 和 stationary sales 意思不同。",
+        "l1_interference": "*We saw stationary growth of 5% a year.* → We saw steady growth of 5% a year."
+      },
+      {
+        "with": "静止",
+        "sense_id": "s1",
+        "distinction": "中文「静止」偏物理与书面（静止状态、静止画面）；日常说车、人不动，用「停着的」「不动」。把「前面有辆停着的车」译成 a stationary car 是对的，但说「别动」不能用 stationary。",
+        "l1_interference": "*Stationary! Don't move!* → Stay still! Don't move!"
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 5,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.24,
+      "initial_difficulty": 4.6,
+      "derivation": "mean=(4+5+4+3+5+3)/6=4.0 → D0=1+0.9×4.0=4.6；S0=2.5×e^(-0.35×(4.0-2))=1.24d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

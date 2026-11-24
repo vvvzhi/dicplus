@@ -1,0 +1,169 @@
+{
+  "headword": "screw up",
+  "pos_forms": [
+    { "form": "screwed up", "tag": "past" },
+    { "form": "screwed up", "tag": "pp" },
+    { "form": "screwing up", "tag": "ing" },
+    { "form": "screws up", "tag": "3sg" }
+  ],
+  "phonetics": {
+    "brE": "/ˌskruː ˈʌp/",
+    "amE": "/ˌskruː ˈʌp/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "mistakes and failure",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to make a serious mistake or do something badly, especially through carelessness",
+      "definition_zh": "搞砸、弄糟（因疏忽把事办坏）",
+      "register": ["口语", "俚"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["screw up a job", "screw it up", "screw up badly", "screw up the timing"]
+      },
+      "examples": [
+        {
+          "en": "I screwed up the presentation—the slides were in the wrong order.",
+          "zh": "我把演示搞砸了，幻灯片顺序全乱了。",
+          "context": "工作复盘"
+        },
+        {
+          "en": "He had one chance and he screwed it up.",
+          "zh": "他就一次机会，还被他弄砸了。",
+          "context": "评价他人"
+        }
+      ],
+      "chunks": ["screw up a job", "screw it up", "screw up badly", "really screw up"],
+      "translation_type": "近义词",
+      "note": "口语，正式文本用 make a mistake / ruin。可分离：宾语是代词时必须插在中间（screw it up，不是 *screw up it）。语气比 mess up 重一些，暗示后果不小；比 ruin 轻，ruin 常用于不可挽回的破坏。承认自己 screw up 比 blame 别人更显得负责，职场里常见 I screwed up, I'll fix it。"
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "definition_en": "to crush or twist something into a tight ball or shape",
+      "definition_zh": "把（纸等）揉成一团、拧紧",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["screw up a piece of paper", "screw up your eyes", "screw up your face", "screw the lid up"]
+      },
+      "examples": [
+        {
+          "en": "She screwed the letter up and threw it in the bin.",
+          "zh": "她把信揉成一团扔进垃圾桶。",
+          "context": "叙述"
+        },
+        {
+          "en": "He screwed up his eyes against the sun.",
+          "zh": "他眯起眼睛挡阳光。",
+          "context": "描写动作"
+        }
+      ],
+      "chunks": ["screw up a piece of paper", "screw up your eyes", "screw up your face"],
+      "translation_type": "近义词",
+      "note": "字面义，来自 screw（拧）。screw up your eyes / face 是「眯眼、皱脸」，screw up paper 是「揉成团」——中文都得换动词，不能译成「搞砸」。这一义项中性，不带俚语色彩。"
+    },
+    {
+      "id": "s3",
+      "pos": "adj.",
+      "definition_en": "(of a face) twisted with worry, pain, or strong feeling",
+      "definition_zh": "（脸）皱起来的、扭曲的（因痛苦或紧张）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["a screwed-up face", "screwed-up eyes"]
+      },
+      "examples": [
+        {
+          "en": "He opened the envelope with a screwed-up face, as if expecting bad news.",
+          "zh": "他皱着眉拆开信封，像是预感到坏消息。",
+          "context": "小说描写"
+        },
+        {
+          "en": "Her screwed-up eyes told me she had been crying.",
+          "zh": "她皱着的眼睛告诉我她哭过。",
+          "context": "观察他人"
+        }
+      ],
+      "chunks": ["a screwed-up face", "screwed-up eyes"],
+      "translation_type": "近义词",
+      "note": "由 s2 的过去分词转成的形容词，必须带连字符（screwed-up）。另有口语义「（人）心理有问题的」——he's pretty screwed up——属贬义、非正式，本词条不展开。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只手把写好的纸越拧越紧，最后捏成一团。",
+    "mnemonic": {
+      "text": "screw（拧）+ up：把一件本来平整的事「拧」得皱巴巴——纸揉成团是 s2，事情办坏了是 s1。同一个动作，物件不同：揉的是纸，毁的是事。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["mess up", "bungle", "ruin（s1）", "crumple（s2）"],
+      "antonyms": ["get it right", "smooth out（s2）"],
+      "hyponyms": [],
+      "derivatives": ["screwed-up", "screw-up（名词：差错）"],
+      "root_affix": "screw（螺旋、拧，古法语 escroue「螺母」）+ up（向上、完全）"
+    },
+    "contrast": [
+      {
+        "with": "mess up",
+        "sense_id": "s1",
+        "distinction": "mess up 更轻，日常琐事也用（I messed up my hair）；screw up 暗示后果较重且带自责或懊恼。两者都可分离，代词必须插中间。",
+        "l1_interference": "*I messed up it again.* → I messed it up again."
+      },
+      {
+        "with": "ruin",
+        "sense_id": "s1",
+        "distinction": "ruin 是彻底毁掉，常指不可挽回（ruin a reputation）；screw up 通常还能补救，语气更口语。说 *I ruined the slides* 会显得过于严重。",
+        "l1_interference": "*I ruined the slide order, but I fixed it in a minute.* → I screwed up the slide order, but I fixed it in a minute."
+      },
+      {
+        "with": "mistake",
+        "sense_id": "s1",
+        "distinction": "mistake 是名词，指具体的错处（make a mistake）；screw up 是动词短语，指「把事办砸」这个过程与结果。正式报告写 errors were made，不写 we screwed up。",
+        "l1_interference": "*I screwed up a mistake in the report.* → I made a mistake in the report."
+      },
+      {
+        "with": "crumple",
+        "sense_id": "s2",
+        "distinction": "crumple 是「压皱、揉皱」，纸、布、衣服都用，语域中性；screw up 更强调拧成紧实的一团，且是英式口语里更常见的说法。写作用 crumple，口语用 screw up。",
+        "l1_interference": "*He crumpled the paper up into a tight ball.* （可用，但口语更常说）→ He screwed the paper up into a tight ball."
+      },
+      {
+        "with": "搞砸",
+        "sense_id": "s1",
+        "distinction": "中文「搞砸」在口语里几乎无禁忌，还能开玩笑说别人；英文 screw up 带轻微粗俗色彩（源自 screw 的俚语用法），对客户、上级或正式场合要换成 make a mistake。",
+        "l1_interference": "*I'm sorry I screwed up your schedule.* （对客户说）→ I'm sorry I made a mistake with your schedule."
+      },
+      {
+        "with": "screw-up",
+        "sense_id": "s1",
+        "distinction": "screw-up（带连字符）是名词，指「差错、纰漏」：a major screw-up。动词短语分开写、不带连字符。两者混写会造成语法错误。",
+        "l1_interference": "*That was a big screw up in the launch.* → That was a big screw-up in the launch."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 5,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.24,
+      "initial_difficulty": 4.6,
+      "derivation": "mean=(4+5+4+4+4+3)/6=4.0 → D0=1+0.9×4.0=4.6；S0=2.5×e^(-0.35×(4.0-2))=1.24d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

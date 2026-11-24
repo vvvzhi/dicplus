@@ -1,0 +1,105 @@
+{
+  "headword": "complement",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "酸辣的酱汁正好配这道清淡的鱼，两者合起来更好。这个「相配、补足」的动词是？The sauce ____ the mild fish.",
+      "answer": "complements",
+      "distractors": [
+        {
+          "word": "compliments",
+          "why_wrong": "compliment 是「赞美」，那成了「酱汁夸这条鱼」"
+        },
+        {
+          "word": "supplements",
+          "why_wrong": "supplement 是「额外补充、增加」，不表示彼此成全"
+        },
+        {
+          "word": "matches",
+          "why_wrong": "match 强调相似、一致；这里说的是差异互补"
+        }
+      ],
+      "grading": [
+        "是否给出 complements",
+        "是否区分 complement 与 compliment 的拼写"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "两人的技能互补：一个搭建，一个测试。Their skills ____ each other.",
+      "answer": "complement",
+      "distractors": [
+        {
+          "word": "compliment",
+          "why_wrong": "compliment each other 是「互相称赞」"
+        },
+        {
+          "word": "supplement",
+          "why_wrong": "supplement each other 不常见，且意为「互相补充不足」而非互补成全"
+        },
+        {
+          "word": "complete",
+          "why_wrong": "complete each other 是「使对方完整」，语气过重且不是固定搭配"
+        }
+      ],
+      "grading": [
+        "complement each other 这一搭配",
+        "拼写为 -e-"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：室内设计师说深色沙发让浅色墙面更好看，是色彩互补。用 complement 写一句英文。",
+      "answer": "The dark sofa complements the pale walls perfectly.",
+      "distractors": [],
+      "grading": [
+        "complement + 宾语（及物，不加介词）",
+        "第三人称单数 complements",
+        "不用 compliment（那是赞美）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "奶酪和这些水果很搭，名词后接 to。空格填哪个词？The cheese is a good ____ to the fruit.",
+      "answer": "complement",
+      "distractors": [
+        {
+          "word": "compliment",
+          "why_wrong": "compliment 是「赞美」，a compliment to the fruit 意为对水果的称赞"
+        },
+        {
+          "word": "supplement",
+          "why_wrong": "supplement 是额外补充、加量，不表示搭配成全"
+        },
+        {
+          "word": "completion",
+          "why_wrong": "completion 是「完成」，不表搭配关系"
+        }
+      ],
+      "grading": [
+        "名词形式 complement + to",
+        "可数，带 a",
+        "拼写为 -e-，不是 compliment"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：菜单介绍里写这款奶酪是那些水果的好搭配。用 complement 的名词形式写一句英文。",
+      "answer": "The cheese is a good complement to the fruit.",
+      "distractors": [],
+      "grading": [
+        "a complement to sth 结构",
+        "可数名词，带 a",
+        "拼写为 -e-，不是 compliment"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

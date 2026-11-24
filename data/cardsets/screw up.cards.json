@@ -1,0 +1,94 @@
+{
+  "headword": "screw up",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "演示时幻灯片顺序全乱了，你把这件事办砸了。口语说法是？I ____ the presentation—the slides were out of order.",
+      "answer": "screwed up",
+      "distractors": [
+        { "word": "ruined", "why_wrong": "ruin 是彻底毁掉、难以挽回；这里只是顺序错，还能补救" },
+        { "word": "mistook", "why_wrong": "mistake 的过去式是「误认」，不是「办砸」" },
+        { "word": "broke down", "why_wrong": "break down 是机器故障或人崩溃，不表示把事情办坏" }
+      ],
+      "grading": ["是否给出 screwed up", "是否知道它是口语说法，正式文本用 make a mistake"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "他只有一次机会，还被他弄砸了。He had one chance and he ____ it up.",
+      "answer": "screwed",
+      "distractors": [
+        { "word": "tore", "why_wrong": "tear it up 是撕碎，与「办砸」无关" },
+        { "word": "broke", "why_wrong": "break it up 是打散、解散，不能表示办砸" },
+        { "word": "cut", "why_wrong": "cut it up 是剪碎，纸会变成碎片" }
+      ],
+      "grading": ["可分离短语：代词插在动词与 up 之间（screwed it up）", "小品词是 up"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：上线出了纰漏，是你的疏忽。你要在群里承认并说会补救，语气口语。用 screw up 写一句英文。",
+      "answer": "I screwed up the launch—I'll fix it today.",
+      "distractors": [],
+      "grading": [
+        "screw up + 宾语 这一及物用法",
+        "过去式 screwed up",
+        "承认疏忽但不把责任推给别人"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她把信揉成一团扔进垃圾桶。这里表示「揉成团」的动词是？She ____ the letter up and threw it in the bin.",
+      "answer": "screwed",
+      "distractors": [
+        { "word": "tore", "why_wrong": "tear up 是撕碎，不是揉成团" },
+        { "word": "broke", "why_wrong": "break up 是打散、解散，不能用于把纸揉团" },
+        { "word": "cut", "why_wrong": "cut up 是剪碎，纸会变成碎片而不是一团" }
+      ],
+      "grading": ["是否给出 screwed", "是否知道这是字面义「揉、拧」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：阳光很刺眼，你眯起眼睛。用 screw up 写一句英文描述这个动作。",
+      "answer": "He screwed up his eyes against the sun.",
+      "distractors": [],
+      "grading": [
+        "screw up your eyes 这一搭配",
+        "此处是字面动作义，不是「搞砸」",
+        "过去式 screwed"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "他皱着眉拆开信封，像预感到坏消息。修饰 face 的形容词是（带连字符）？He opened it with a ____ face.",
+      "answer": "screwed-up",
+      "distractors": [
+        { "word": "screwing-up", "why_wrong": "进行式不能这样作前置定语；形容词形式是过去分词" },
+        { "word": "screw-up", "why_wrong": "screw-up 是名词「差错」，不能修饰 face" },
+        { "word": "screwed", "why_wrong": "单说 screwed 是「被拧的」或俚语「完蛋了」，构不成「皱着」" }
+      ],
+      "grading": ["过去分词作形容词，必须带连字符", "与名词 screw-up 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：你注意到她眼睛皱着，看得出刚哭过。用 screwed-up 写一句英文。",
+      "answer": "Her screwed-up eyes told me she had been crying.",
+      "distractors": [],
+      "grading": [
+        "screwed-up 作前置定语并带连字符",
+        "修饰 eyes / face 这类身体部位",
+        "不写成名词 screw-up"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

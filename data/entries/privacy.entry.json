@@ -1,0 +1,138 @@
+{
+  "headword": "privacy",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈprɪv.ə.si/",
+    "amE": "/ˈpraɪ.və.si/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "personal boundaries",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the right to keep your personal details and activities away from other people and organisations",
+      "definition_zh": "私密、隐私（个人资料与生活不被人查看和传播）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["invade sb's privacy", "protect privacy", "a privacy setting", "privacy laws", "in privacy"]
+      },
+      "examples": [
+        {
+          "en": "The app was accused of invading users' privacy by selling their location data.",
+          "zh": "这款应用被指出售用户位置数据，侵犯了隐私。",
+          "context": "科技新闻"
+        },
+        {
+          "en": "He asked for privacy while the family dealt with the news.",
+          "zh": "他请求外界给他们一家留出空间，让他们先消化这个消息。",
+          "context": "声明"
+        }
+      ],
+      "chunks": ["invade sb's privacy", "protect your privacy", "privacy setting", "privacy law", "a private matter"],
+      "translation_type": "近义词",
+      "note": "中文「隐私」偏「不愿被人知道的私事」，常带一点见不得光的意味（「揭人隐私」是贬义动作）；英文 privacy 是中性的**权利**，被侵犯的是权利本身，不涉及内容是否丢人。所以公司收集你的购物记录侵犯 privacy，即使你买的只是纸巾。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "the state of being alone, where other people cannot see or interrupt you",
+      "definition_zh": "不被打扰的清静（能独处，没人看着也没人插话）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["some privacy", "in the privacy of your own home", "give sb privacy", "no privacy"]
+      },
+      "examples": [
+        {
+          "en": "In a shared flat you get very little privacy.",
+          "zh": "合租的话，几乎没什么私人空间。",
+          "context": "租房"
+        },
+        {
+          "en": "She read the letter in the privacy of her own room.",
+          "zh": "她躲在自己房间里看那封信。",
+          "context": "家庭"
+        }
+      ],
+      "chunks": ["in the privacy of your own home", "give sb privacy", "some privacy", "very little privacy"],
+      "translation_type": "无对应词",
+      "note": "这一义项中文没有单词对应：说「隐私」会偏到「秘密」上去，说「清静」又丢掉了「别人看不见我」这层。最接近的是「私人空间」，但它更像 physical space。英文里「想要独处」就说 I need some privacy，中文若说「我需要一点隐私」，听者会以为你有事瞒着。"
+    }
+  ],
+  "memory": {
+    "core_image": "浴室的磨砂玻璃门：外面看得见有人，看不见在做什么。",
+    "mnemonic": {
+      "text": "privacy 与 private 同源，来自拉丁 privatus「被拿走的、属于个别人的」——把某部分生活从公共领域里拿出来，只留给自己。磨砂玻璃就是这个动作的实物版：存在被看见，内容不给看。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["seclusion", "solitude", "confidentiality"],
+      "antonyms": ["publicity", "exposure", "intrusion"],
+      "hyponyms": ["data privacy", "digital privacy"],
+      "derivatives": ["private", "privately"],
+      "root_affix": "priv-（个人的、被分开的，拉丁 privatus）+ -acy（状态名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "secrecy",
+        "sense_id": "s1",
+        "distinction": "secrecy 是「刻意隐瞒」，重点在有人想知道而你不让知道，常带算计；privacy 是「本来就该归我管」，不预设有人在打听。公司要求员工保密是 secrecy，员工要求公司别公开病历是 privacy。",
+        "l1_interference": "*He kept his illness in privacy for years.* → He kept his illness secret for years. / He kept his illness private."
+      },
+      {
+        "with": "隐私",
+        "sense_id": "s1",
+        "distinction": "中文「隐私」常指向「不光彩、怕人知道的事」，说出来带评判；英文 privacy 是权利，不带道德判断。所以「保护隐私」在英文里是正面诉求，「揭隐私」在中文里才成立为负面动作。",
+        "l1_interference": "*I don't want to talk about my privacy.* （想表达「不想说私事」）→ I don't want to talk about my personal life."
+      },
+      {
+        "with": "solitude",
+        "sense_id": "s2",
+        "distinction": "solitude 是「独处」这种状态本身，可以是主动选择、带正面色彩（the joys of solitude）；privacy 强调「不受他人干扰」，是被保护的状态。想安静待着是 solitude，想不被人看见是 privacy。",
+        "l1_interference": "*I enjoy the privacy of walking alone in the mountains.* → I enjoy the solitude of walking alone in the mountains."
+      },
+      {
+        "with": "personal space",
+        "sense_id": "s2",
+        "distinction": "personal space 指身体周围那一圈物理距离，被人贴太近就叫 invades my personal space；privacy 是信息与注视的边界，隔着屏幕也能被侵犯。",
+        "l1_interference": "*He stood too close and invaded my privacy.* → He stood too close and invaded my personal space."
+      },
+      {
+        "with": "accountability",
+        "sense_id": "s1",
+        "distinction": "accountability 是「必须向人交代并把后果担下来」，一定有被追问的一方；privacy 是「不让人查看与传播」，是要求别人退出去。一个是「你得说清楚」，一个是「你别看」。",
+        "l1_interference": "*Users should have accountability over their data.* → Users should have privacy over their data. / Companies should have accountability for how they use it."
+      },
+      {
+        "with": "private",
+        "sense_id": "s2",
+        "distinction": "private 是形容词，privacy 是名词：in private = 私下地，in privacy 极少这么用；说「私人的事」用 private life，不是 *privacy life*。",
+        "l1_interference": "*I want to discuss it in privacy.* → I want to discuss it in private."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.4,
+      "initial_difficulty": 4.3,
+      "derivation": "mean=(3+4+3+4+5+3)/6=3.67 → D0=1+0.9×3.67=4.3；S0=2.5×e^(-0.35×(3.67-2))=1.40d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

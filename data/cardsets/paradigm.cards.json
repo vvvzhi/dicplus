@@ -1,0 +1,68 @@
+{
+  "headword": "paradigm",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "一项发现让整个领域对「什么问题值得问、什么算证据」都换了，不只是某个理论被推翻。这种整体框架的更换叫什么？a ____ shift",
+      "answer": "paradigm",
+      "distractors": [
+        { "word": "theory", "why_wrong": "theory 是具体解释，被推翻的是单个理论；这里说的是底层的提问方式整体换掉" },
+        { "word": "model", "why_wrong": "model 是可操作的简化表示；框架的更换层级高于模型" },
+        { "word": "approach", "why_wrong": "approach 语气太轻，日常也用；撑不起「整个领域换了共识」" }
+      ],
+      "grading": ["是否给出 paradigm", "是否理解 shift 指整套假设的更换"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Most of the work still sits within the old ____.",
+      "answer": "paradigm",
+      "distractors": [
+        { "word": "theory", "why_wrong": "within the old theory 不自然；theory 讲的是内容真假，不是「在哪套框架内做研究」" },
+        { "word": "method", "why_wrong": "within the old method 搭配不成立；method 是可数的具体做法" },
+        { "word": "pattern", "why_wrong": "within the old pattern 不是学术说法；pattern 指可观察的重复规律" }
+      ],
+      "grading": ["within the existing/old paradigm 这一介词框架", "单数可数，带 the"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你在科学史文章里写，某次发现迫使该领域改变了对时间的基本看法。用 paradigm 写一句英文。",
+      "answer": "The discovery forced a paradigm shift in how the field thinks about time.",
+      "distractors": [],
+      "grading": [
+        "a paradigm shift 这一固定说法",
+        "体现整体框架的更换，而不是单个理论被推翻",
+        "单数可数，带 a"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "一个案例常被举为「良好监管的样板」，可作标准。这里的「典范」用哪个词？a ____ of good regulation",
+      "answer": "paradigm",
+      "distractors": [
+        { "word": "pattern", "why_wrong": "pattern 是可观察的重复规律，不含「可作标准」的评价" },
+        { "word": "model", "why_wrong": "model 也可指样板，但学术文本中作「典范」讲更常用 paradigm" },
+        { "word": "theory", "why_wrong": "theory 是解释，不是样板" }
+      ],
+      "grading": ["是否给出 paradigm", "是否认出这是「样板、典型」义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：商业案例里说某次并购成了「别这么干」的典型反面教材。用 paradigm 写一句英文。",
+      "answer": "It became the paradigm example of how not to run a merger.",
+      "distractors": [],
+      "grading": [
+        "the paradigm example 这一搭配",
+        "体现「可作标准的样板」",
+        "不写成 paradigm shift（那是框架更换）"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "headword": "privacy",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "一款应用把用户的位置数据卖给了广告商，监管机构说它侵犯了用户的一项权利。这个权利的名词是？",
+      "answer": "privacy",
+      "distractors": [
+        { "word": "secrecy", "why_wrong": "secrecy 是刻意隐瞒，预设有人在打听；这里是「这些信息本来就归我管」，与隐瞒无关" },
+        { "word": "confidentiality", "why_wrong": "confidentiality 是受托方必须保密的义务（医生、律师），指向的是责任方而不是用户的权利" },
+        { "word": "security", "why_wrong": "security 是防入侵、防泄露的措施本身；被侵犯的是「不让人收集」的权利，不是安全措施" }
+      ],
+      "grading": ["是否给出 privacy", "是否与 secrecy（刻意隐瞒）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The app was accused of invading users' ____ by selling their location data.",
+      "answer": "privacy",
+      "distractors": [
+        { "word": "secrecy", "why_wrong": "invade sb's secrecy 不是英语说法；secrecy 不作「被侵犯的权利」" },
+        { "word": "security", "why_wrong": "invade security 搭配不成立；security 是被破坏、被攻破，不是被 invade" },
+        { "word": "freedom", "why_wrong": "invade freedom 少见且笼统；隐私权这一固定说法是 invade sb's privacy" }
+      ],
+      "grading": ["invade sb's privacy 这一固定搭配", "复数所有格 users' 的位置"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：公司要上线一个功能，会把用户的通讯录上传到服务器。你在评审会上反对，理由是这会让用户的信息暴露出去。用 privacy 写一句英文。",
+      "answer": "This feature invades users' privacy—we'd be uploading their contact lists to our servers.",
+      "distractors": [],
+      "grading": [
+        "privacy 作不可数名词，不加 a/an",
+        "用 invade / protect / respect 等与 privacy 搭配的动词",
+        "语义是「权利被侵犯」，而不是「秘密被说出去」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "合租的房子隔音差、室友随时推门进来，你说在这里几乎没什么「独处的清静」。用哪个名词？I get very little ____ here.",
+      "answer": "privacy",
+      "distractors": [
+        { "word": "solitude", "why_wrong": "solitude 是独处这种状态，偏主动选择、带正面色彩；这里抱怨的是被人打扰" },
+        { "word": "silence", "why_wrong": "silence 只是没有声音；室友安静地走进来一样没有 privacy" },
+        { "word": "space", "why_wrong": "space 是物理面积；两居室也可能毫无 privacy，只要门不能关" }
+      ],
+      "grading": ["是否给出 privacy", "是否理解此处指「不被打扰」，不是「秘密」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：记者围在家门口，家属发声明请大家别再拍摄，让他们能安静处理这件事。用 privacy 写一句英文。",
+      "answer": "The family has asked for privacy while they deal with the news.",
+      "distractors": [],
+      "grading": [
+        "ask for privacy 这一固定说法",
+        "privacy 不可数（不加 a）",
+        "语义是请求留出空间，不是请求保守秘密"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

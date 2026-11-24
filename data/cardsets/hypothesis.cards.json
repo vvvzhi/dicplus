@@ -1,0 +1,68 @@
+{
+  "headword": "hypothesis",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "研究者提出「睡眠不足会提高食欲」这一命题，并用两组数据去检验它对不对。这个「待检验的解释」用哪个术语？",
+      "answer": "hypothesis",
+      "distractors": [
+        { "word": "theory", "why_wrong": "theory 是有大量证据支持的解释体系，地位高于待检验的命题；这里还没验" },
+        { "word": "assumption", "why_wrong": "assumption 是先接受、不检验的前提；这里恰恰是要拿数据去检验的" },
+        { "word": "conclusion", "why_wrong": "conclusion 是研究得出的结论，位置在这件事之后" }
+      ],
+      "grading": ["是否给出 hypothesis", "是否理解「可被证据检验」是它的必要条件"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The researchers ____ the hypothesis that sleep loss raises appetite.",
+      "answer": "tested",
+      "distractors": [
+        { "word": "proved", "why_wrong": "单个研究几乎不能 prove 一个假说；学术写作写 test / support / fail to support" },
+        { "word": "checked", "why_wrong": "check a hypothesis 不是固定搭配，学术文本用 test" },
+        { "word": "examined", "why_wrong": "examine 后常接数据或样本；接 hypothesis 时标准动词是 test" }
+      ],
+      "grading": ["test a hypothesis 这一固定搭配", "避免用 prove 断言单个研究"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：论文结果和预期不符，你要在讨论部分说明数据没能支持原来的假说，并且你们改了它。用 hypothesis 写一句英文。",
+      "answer": "The data did not support our hypothesis, so we revised it.",
+      "distractors": [],
+      "grading": [
+        "support / fail to support a hypothesis 这一学术搭配",
+        "不用 prove / disprove 这类过强的断言",
+        "单数 hypothesis 指那一条具体命题；复数是不规则的 hypotheses"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "调查未定论，你说「目前的假定」是泄露来自内部。这个词是？We're working on the ____ that it came from inside.",
+      "answer": "hypothesis",
+      "distractors": [
+        { "word": "assumption", "why_wrong": "assumption 是当成已知前提、不打算验证；这里明确说要去查" },
+        { "word": "theory", "why_wrong": "theory 语气过重，暗示已有大量证据；调查刚开始不这么说" },
+        { "word": "conclusion", "why_wrong": "conclusion 是已经有答案，与此处的「还没查」矛盾" }
+      ],
+      "grading": ["是否给出 hypothesis", "是否理解它暗示「可以验证」，比 guess 正式"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：朋友觉得对方故意不理他，你说你猜只是忘了，而且这个猜测能验证。用 hypothesis 写一句英文。",
+      "answer": "My hypothesis is that he simply forgot—we can check the timestamps.",
+      "distractors": [],
+      "grading": [
+        "My hypothesis is that + 从句 这一结构",
+        "hypothesis 可数，需带 a / my",
+        "体现「可以验证」这层，而不是随口一猜"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

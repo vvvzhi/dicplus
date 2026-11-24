@@ -1,0 +1,132 @@
+{
+  "headword": "literacy",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈlɪt.ər.ə.si/",
+    "amE": "/ˈlɪt̬.ɚ.ə.si/"
+  },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "knowledge and skills",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the ability to read and write",
+      "definition_zh": "读写能力（会不会认字、写字）",
+      "register": ["正式"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["adult literacy", "literacy rates", "a literacy programme", "basic literacy"]
+      },
+      "examples": [
+        {
+          "en": "Adult literacy in the region has risen sharply in the past twenty years.",
+          "zh": "这一地区的成人识字率在过去二十年里大幅上升。",
+          "context": "教育统计"
+        },
+        {
+          "en": "The programme runs evening classes for adults who need basic literacy.",
+          "zh": "这个项目为需要补习基础读写的成年人开设夜校。",
+          "context": "社区教育"
+        }
+      ],
+      "chunks": ["adult literacy", "literacy rate", "literacy programme", "basic literacy"],
+      "translation_type": "无对应词",
+      "note": "中文「识字」是动作，「识字率」才是比率，而 literacy 兼指能力与水平，可说 literacy rates 也可说 improve literacy。注意反义词是 illiteracy，但当面说人 illiterate 很冒犯，正式文本才用。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "knowledge of a particular subject that is enough to use it sensibly",
+      "definition_zh": "（某一领域的）基本素养——懂到能正确使用、不被糊弄",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["financial literacy", "digital literacy", "media literacy", "data literacy", "health literacy"]
+      },
+      "examples": [
+        {
+          "en": "Financial literacy matters more than the size of your salary.",
+          "zh": "会不会管钱，比工资多少更要紧。",
+          "context": "理财"
+        },
+        {
+          "en": "Schools are adding media literacy so that students can spot fake news.",
+          "zh": "学校在加开媒介素养课，让学生能识别假新闻。",
+          "context": "课程改革"
+        }
+      ],
+      "chunks": ["financial literacy", "digital literacy", "media literacy", "data literacy", "health literacy"],
+      "translation_type": "无对应词",
+      "note": "这一义项是中文最容易漏掉的一半：中文说「财务素养」「媒介素养」时借的是「素养」，但日常口语更常说「懂不懂」「会不会」，很少说「素养」。literacy 的重点不是知识量，而是「够用、能判断」——financial literacy 不是会算复利，而是知道高息贷款是怎么回事、不会被话术骗。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人从只能按手印，到能在合同上写下自己的名字。",
+    "mnemonic": {
+      "text": "liter-（字母，同 letter）+ -acy（能力）：认得字母、能用字母，就是 literacy。同源的 literature 是「用字母写出来的东西」。从认字母扩到认门道——认得财经这套符号，就是 financial literacy。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["competence", "proficiency", "numeracy（仅数学）"],
+      "antonyms": ["illiteracy", "ignorance"],
+      "hyponyms": ["financial literacy", "digital literacy", "media literacy", "health literacy"],
+      "derivatives": ["literate", "illiterate", "illiteracy", "literature", "literal"],
+      "root_affix": "liter-（字母，拉丁 littera）+ -acy（能力、状态）"
+    },
+    "contrast": [
+      {
+        "with": "illiteracy",
+        "sense_id": "s1",
+        "distinction": "literacy 是「会读写」，illiteracy 是「不会」，两者都是统计口径；但形容人时 illiterate 是骂人的话，正式文本才用。口头说某人「不识字」，英文更委婉的说法是 he can't read or write。",
+        "l1_interference": "*He is illiteracy.* → He is illiterate. / He can't read or write."
+      },
+      {
+        "with": "education",
+        "sense_id": "s1",
+        "distinction": "education 指受教育的经历与年限，literacy 指具体会不会读写。一个人可能上过很多年学（long education）却仍有读写困难（low literacy）。",
+        "l1_interference": "*The village has low education.* → The village has low literacy rates."
+      },
+      {
+        "with": "knowledge",
+        "sense_id": "s2",
+        "distinction": "knowledge 是知道多少，可以很零散；literacy 是够不够用、能不能判断。读过一百篇财经报道不等于有 financial literacy，能识破一个高息陷阱才算。",
+        "l1_interference": "*He has a lot of financial knowledge, so he won't be cheated.* （知道多≠会判断）→ He has enough financial literacy to spot a bad loan."
+      },
+      {
+        "with": "素养",
+        "sense_id": "s2",
+        "distinction": "中文「素养」偏书面、偏教育评价体系，日常口语少用；英文 literacy 在职场与政策文件里是常用词，搭配固定（financial / digital / media literacy）。中文说「他很有数字素养」很别扭，英文 digital literacy 很自然。",
+        "l1_interference": "*I need to improve my computer literacy skills.* （literacy 已含 skills）→ I need to improve my digital literacy."
+      },
+      {
+        "with": "literate",
+        "sense_id": "s1",
+        "distinction": "literate 是形容词（a literate population），literacy 是名词；*literacy people* 是错的。另外 literate in 可表示「熟悉某领域」：literate in two programming languages。",
+        "l1_interference": "*The literacy people in this city are increasing.* → The literacy rate in this city is rising."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4.0,
+      "derivation": "mean=(3+3+4+3+4+3)/6=3.33 → D0=1+0.9×3.33=4.0；S0=2.5×e^(-0.35×(3.33-2))=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "headword": "accountability",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/əˌkaʊn.təˈbɪl.ə.ti/",
+    "amE": "/əˌkaʊn.t̬əˈbɪl.ə.t̬i/"
+  },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "responsibility and governance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the fact of being required to explain and take responsibility for what you have done",
+      "definition_zh": "问责、受监督的责任（必须交代清楚并把后果担下来）",
+      "register": ["正式"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["demand accountability", "accountability for sth", "public accountability", "there is no accountability"]
+      },
+      "examples": [
+        {
+          "en": "The report called for greater accountability from senior managers.",
+          "zh": "报告要求高管承担更多责任、接受更严格的监督。",
+          "context": "调查报告"
+        },
+        {
+          "en": "There is no accountability when nobody knows who signed off on the decision.",
+          "zh": "没人知道这个决定是谁批的，就谈不上追责。",
+          "context": "公司治理"
+        }
+      ],
+      "chunks": ["demand accountability", "accountability for sth", "public accountability", "hold sb to account", "a lack of accountability"],
+      "translation_type": "无对应词",
+      "note": "中文没有单词对应：「问责」是动词性的说法，「责任制」偏制度名称，「负责」又太泛（responsibility）。关键差别在于 accountability 一定含「要向某人交代」这一层——responsible 可以只是「这事归我管」，accountable 必然是「出了事我得解释、得担」。所以英文常说 accountability to the public，中文更自然的是「向公众交代」。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "definition_en": "a system in which the work of an organisation can be checked by people outside it",
+      "definition_zh": "（制度层面的）可追查性、透明可查（外人能核对它是怎么运作的）",
+      "register": ["术语"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["accountability mechanisms", "accountability framework", "improve accountability", "transparency and accountability"]
+      },
+      "examples": [
+        {
+          "en": "Donors want stronger accountability mechanisms before they release the funds.",
+          "zh": "捐助方希望先看到更硬的监督机制，才肯放款。",
+          "context": "国际援助"
+        },
+        {
+          "en": "Transparency without accountability changes very little.",
+          "zh": "只有公开、没有追责，改变不了什么。",
+          "context": "政策评论"
+        }
+      ],
+      "chunks": ["accountability mechanism", "accountability framework", "transparency and accountability", "improve accountability"],
+      "translation_type": "无对应词",
+      "note": "这一义项已经名词化成「一套可查的机制」，常与 transparency 并列但不等于它：transparency 是「让你看得见」，accountability 是「看见了能追到人」。中文文件里译作「问责机制」尚可，但单说「问责」丢掉了制度义。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人站在讲台前，手里举着账本，台下有人逐条核对。",
+    "mnemonic": {
+      "text": "account（账目、交代）+ -able（能……的）+ -ity（性质）：能被人拿着账本一条条问「这笔怎么花的」，就是 accountability。核心不是「负责做事」，而是「能被人叫来对账」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["answerability", "liability", "oversight"],
+      "antonyms": ["impunity", "unaccountability"],
+      "hyponyms": ["public accountability", "corporate accountability"],
+      "derivatives": ["accountable", "accountably", "account"],
+      "root_affix": "ac-（向）+ count（计算、陈述）+ -able + -ity"
+    },
+    "contrast": [
+      {
+        "with": "responsibility",
+        "sense_id": "s1",
+        "distinction": "responsibility 是「这事归我管」，可以有责无权；accountability 是「出了事我要向人交代」，一定有上级或公众在看着。可以 responsible 而不 accountable（背锅的基层），也可以 accountable 而不负责执行（签字的主管）。",
+        "l1_interference": "*I have the accountability for this project.* （想说自己负责执行）→ I'm responsible for this project. / I'm accountable to the board for it."
+      },
+      {
+        "with": "问责",
+        "sense_id": "s1",
+        "distinction": "中文「问责」几乎专指事后追责、处理人，语气重且多见于官方；accountability 包含事前的「必须交代」这一常态机制，不必已经出事。日常说「他对这件事有 accountability」是「他得对这件事有个交代」，不是「要处理他」。",
+        "l1_interference": "*The manager was accountability for the delay.* → The manager was held accountable for the delay."
+      },
+      {
+        "with": "liability",
+        "sense_id": "s1",
+        "distinction": "liability 是法律上的赔偿责任，能上法庭、能赔钱；accountability 是治理层面的交代义务，不一定违法。产品出事故可能既有 liability（赔钱）也有 accountability（下台或解释）。",
+        "l1_interference": "*The company accepted accountability and paid 2 million in damages.* → The company accepted liability and paid 2 million in damages."
+      },
+      {
+        "with": "transparency",
+        "sense_id": "s2",
+        "distinction": "transparency 是「让人看得见」，accountability 是「看得见之后能追到具体的人」。公开会议记录是 transparency；纪要里写明谁批的、谁执行、出了问题找谁，才是 accountability。",
+        "l1_interference": "*We publish all the minutes, so we have full accountability.* （只有公开）→ We publish all the minutes, so we have full transparency."
+      },
+      {
+        "with": "privacy",
+        "sense_id": "s1",
+        "distinction": "privacy 是要求别人别看、别收集；accountability 是要求自己说清、被追问。数据治理里两者常并列：privacy 管「能不能拿」，accountability 管「拿了怎么交代」。",
+        "l1_interference": "*The company has full privacy for how it uses the data.* （想表达要交代）→ The company has full accountability for how it uses the data."
+      },
+      {
+        "with": "accountable",
+        "sense_id": "s1",
+        "distinction": "accountable 是形容词，作表语时接 to（向谁）与 for（为什么）：accountable to the board for the budget。写成 *accountable of* 或 *accountable on* 都是错的。",
+        "l1_interference": "*He is accountable of the budget.* → He is accountable for the budget."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 5,
+      "spelling": 5,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.1,
+      "initial_difficulty": 4.9,
+      "derivation": "mean=(4+5+5+4+5+3)/6=4.33 → D0=1+0.9×4.33=4.9；S0=2.5×e^(-0.35×(4.33-2))=1.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
