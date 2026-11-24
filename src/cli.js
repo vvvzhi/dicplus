@@ -6,7 +6,7 @@
  *   node src/cli.js show <file.json>
  *   node src/cli.js plan <file.json> [--grades 3,3,2,1,3]
  *   node src/cli.js export <entry.json> [cards.json] [-o out.apkg] [--deck 名称] [--inspect]
- *   node src/cli.js study [--entries 目录] [--cards 目录] [--state 目录] [--max-new 10] [--dry-run]
+ *   node src/cli.js study [--entries 目录] [--cards 目录] [--state 目录] [--max-new 10 | --all-new] [--dry-run]
  *   node src/cli.js demo
  */
 
@@ -225,9 +225,10 @@ async function cmdShow(file) {
 /**
  * 学习会话
  *   node src/cli.js study [--entries 目录] [--cards 目录] [--state 目录]
- *                         [--max-new 10] [--dry-run]
+ *                         [--max-new 10 | --all-new] [--dry-run]
  *
  * 目录约定见 src/deck.js。--dry-run 只打印队列，不进入交互、不写状态。
+ * --all-new 取消新卡上限（把库里所有新卡一次排进来），仍受 --max-review 约束。
  */
 async function cmdStudy(args) {
   const flags = new Map();
@@ -250,7 +251,14 @@ async function cmdStudy(args) {
   const entriesDir = flags.get('--entries') ?? 'data/entries';
   const cardsDir = flags.get('--cards') ?? 'data/cardsets';
   const stateDir = flags.get('--state') ?? 'data/state';
-  const maxNew = Number(flags.get('--max-new') ?? 10);
+
+  const allNew = flags.get('--all-new') === true;
+  if (allNew && flags.has('--max-new')) {
+    console.error(C.red('--all-new 与 --max-new 不能同时用：前者是不设上限，后者是设上限。'));
+    return 1;
+  }
+  // Infinity 让 buildQueue 的 slice(0, Infinity) 取全部，backlog 自然为 0
+  const maxNew = allNew ? Number.POSITIVE_INFINITY : Number(flags.get('--max-new') ?? 10);
   const maxReview = Number(flags.get('--max-review') ?? 60);
   const dryRun = flags.get('--dry-run') === true;
 
@@ -506,7 +514,7 @@ try {
         '    validate <file|目录...>                  校验词条/题库，目录取其下 .json\n' +
         '    show <file>                              渲染三层卡片\n' +
         '    plan <file> [--grades 1,2,3,4]           调度预览\n' +
-        '    study [--entries d] [--cards d] [--state d] [--max-new n] [--dry-run]\n' +
+        '    study [--entries d] [--cards d] [--state d] [--max-new n | --all-new] [--dry-run]\n' +
         '    export <entry> [cards] [-o out.apkg] [--deck 名称] [--inspect]\n' +
         '    demo                                     FSRS 演示',
     );

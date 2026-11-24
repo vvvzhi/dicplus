@@ -28,9 +28,17 @@ node src/cli.js study
 # 限制新卡数量
 node src/cli.js study --max-new 5
 
+# 不管上限，把库里所有新卡一次排进来
+node src/cli.js study --all-new
+
 # 管道输入（脚本化测试用）——自动压缩学习步骤，不会真的等 10 分钟
 @("", "3", "", "3") | node src/cli.js study
 ```
+
+`--all-new` 与 `--max-new` 互斥（同时给会退出 1）。两者只影响**新卡**：
+`--max-review` 仍然限制复习量。词库刚建起来时，新卡远多于复习卡，
+每天 10 张的上限会让 backlog 一直涨——`--all-new` 是给这种情况用的；
+真按这个量学，当天负担会很重，量力而行。
 
 ## 交互
 

@@ -7,7 +7,7 @@
   "scripts": {
     "test": "node --test tests/",
     "sample": "node tools/sample.js",
-    "validate": "node src/cli.js validate examples/bargain.entry.json examples/bargain.cards.json",
+    "validate": "node src/cli.js validate data/entries data/cardsets",
     "demo": "node src/cli.js demo",
     "show": "node src/cli.js show examples/bargain.entry.json",
     "export": "node src/cli.js export examples/bargain.entry.json examples/bargain.cards.json -o bargain.apkg --inspect",

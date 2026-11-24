@@ -119,3 +119,47 @@ test('validate：文件与目录可以混用', async () => {
     assert.ok(!/与词条不一致/.test(r.out));
   });
 });
+
+// ---------------- study --all-new
+
+/** examples/ 下只有 bargain 一个词，2 张可学新卡（production 未解锁） */
+const studyArgs = (stateDir, extra) => [
+  'study',
+  '--entries',
+  'examples',
+  '--cards',
+  'examples',
+  '--state',
+  stateDir,
+  '--dry-run',
+  ...extra,
+];
+
+test('study：默认 --max-new 10 会截断并报超量', async () => {
+  await withDirs(async ({ root }) => {
+    const state = join(root, 'state');
+    const r = await run(studyArgs(state, ['--max-new', '1']));
+    assert.equal(r.code, 0, r.out);
+    assert.match(r.out, /入选 1/);
+    assert.match(r.out, /超量 1/);
+  });
+});
+
+test('study：--all-new 收全部新卡，不再有超量', async () => {
+  await withDirs(async ({ root }) => {
+    const state = join(root, 'state');
+    const r = await run(studyArgs(state, ['--all-new']));
+    assert.equal(r.code, 0, r.out);
+    assert.match(r.out, /入选 2/);
+    assert.ok(!/超量/.test(r.out), '--all-new 下不该出现超量');
+  });
+});
+
+test('study：--all-new 与 --max-new 同时给 → 退出 1 并说明原因', async () => {
+  await withDirs(async ({ root }) => {
+    const state = join(root, 'state');
+    const r = await run(studyArgs(state, ['--all-new', '--max-new', '5']));
+    assert.equal(r.code, 1);
+    assert.match(r.out, /不能同时用/);
+  });
+});

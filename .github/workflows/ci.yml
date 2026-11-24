@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # 零依赖：没有 npm install 这一步，跑不起来说明引入了依赖
+      - name: 单元测试
+        run: npm test
+
+      - name: 校验词条与题库（0 error）
+        run: node src/cli.js validate data/entries data/cardsets
+
+      - name: 50 词抽检（覆盖率 100%，0 否决）
+        run: node tools/sample.js --min-coverage 100

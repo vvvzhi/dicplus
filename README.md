@@ -31,22 +31,24 @@ schema/cards.schema.json     题库 JSON Schema（三类题 + 干扰项）
 examples/
   bargain.entry.json         黄金样例词条（完整通过校验）
   bargain.cards.json         对应记忆卡
-docs/acceptance.md           验收标准（抽词集、rubric、一票否决）
+docs/acceptance.md           验收标准（抽词集、rubric、一票否决、CI 门槛）
 docs/anki-export.md          Anki 导出说明（字段、模板、去重、限制）
 docs/cards.md                题库说明（结构、校验规则、干扰项做法）
 docs/study.md                学习会话说明（目录、交互、学习步骤、解锁门槛）
+.github/workflows/ci.yml     CI：测试 + 校验 + 抽检覆盖率
 tools/verify_apkg.py         独立校验 .apkg（Python 标准库）
 tools/sample.js              50 词抽检：维度覆盖率 + 一票否决
 tools/sample50.json          抽检词表（50 词 / 10 维度）
-tests/                       216 个测试
+tests/                       230 个测试
 ```
 
 ## 快速开始
 
 ```bash
 npm test                                       # 全部测试
-npm run sample                                 # 50 词抽检（覆盖率 + 否决项）
-node src/cli.js validate examples/bargain.entry.json examples/bargain.cards.json
+npm run validate                               # 词条 + 题库：0 error
+npm run sample -- --min-coverage 100           # 50 词抽检：覆盖率 100% + 0 否决
+node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
 node src/cli.js study --dry-run                       # 今日队列（不交互）
@@ -55,6 +57,9 @@ node src/cli.js export examples/bargain.entry.json -o bargain.apkg --inspect
 python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
+
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三条：`npm test`、
+`npm run validate`、`node tools/sample.js --min-coverage 100`。
 
 ## 记忆原理 → 实现映射
 

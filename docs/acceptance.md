@@ -43,13 +43,15 @@
 
 ```bash
 npm test                                  # 全绿
-npm run validate                          # 0 error（词条 + 题库）
+npm run validate                          # 0 error（data/entries + data/cardsets）
 npm run sample                            # 50 词抽检：0 否决
+node tools/sample.js --min-coverage 100   # 覆盖率不足直接失败（CI 用这条）
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
 - 修改 `prompts/` 中任何硬约束 → 必须同步修改 `src/validate.js` 与对应测试。
-- CI 里建议加 `node tools/sample.js --min-coverage 100`，覆盖率不足直接失败。
+- 这三条已写进 `.github/workflows/ci.yml`，push 到 `main` 与 PR 时自动跑。
+  工作流里**没有 `npm install`**——项目零依赖，哪天需要装东西了，这一步会立刻暴露出来。
 
 ### 语域必须落到「场合」，不只是标签
 
