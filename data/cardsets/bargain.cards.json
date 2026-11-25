@@ -27,10 +27,55 @@
     },
     {
       "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：你在二手市场花 100 元买到一件原价 600 元的外套。用 bargain 写一句英文，说明这是笔划算的买卖。",
+      "answer": "That jacket was a real bargain at 100 yuan.",
+      "distractors": [],
+      "grading": [
+        "bargain 作可数名词，可带 a real",
+        "未用 discount 表达「划算」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "在夜市，你为了把一条围巾从 800 砍到 500，和摊主来回讲了五分钟。这个「讨价还价」的动词是？",
+      "answer": "bargain",
+      "distractors": [
+        { "word": "discount", "why_wrong": "discount 作动词是卖方「打折」，主语是卖家；这里主语是买家在压价" },
+        { "word": "negotiate", "why_wrong": "negotiate 用于正式谈判（合同、条约、薪资），夜市砍价用它过于正式" },
+        { "word": "lower", "why_wrong": "lower 只说「降低」这个结果，不含来回讲价的过程" }
+      ],
+      "grading": [
+        "是否给出动词 bargain",
+        "是否搭配 over / with / down"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
       "prompt": "情境：你在集市把 200 元的包砍到 120 元。用 bargain 写一句英文。",
       "answer": "I bargained the price down to 120 yuan.",
       "distractors": [],
       "grading": ["bargain 作动词并搭配 down / to", "时态与语域自然", "未误用 discount 作动词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "工会和厂方各让一步，最后握手成交，双方都觉得这个结果可以接受。这个「双方让步达成的协议」用哪个名词？",
+      "answer": "bargain",
+      "distractors": [
+        { "word": "contract", "why_wrong": "contract 是书面合同这份文件，强调法律效力；这里指谈成的结果本身" },
+        { "word": "compromise", "why_wrong": "compromise 是「折中方案」，只强调让步，不含「成交」这层" },
+        { "word": "sale", "why_wrong": "sale 是单方面的售出或促销活动，不指双方谈成的协议" }
+      ],
+      "grading": [
+        "是否给出名词 bargain",
+        "是否知道 strike a bargain 这个固定说法"
+      ],
       "conceal_until_answer": true
     }
   ]

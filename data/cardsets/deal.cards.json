@@ -35,6 +35,22 @@
       "conceal_until_answer": true
     },
     {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "同事抱怨这个项目占去了他「大量」时间，用的那个名词本身还有「交易」的意思。这个表示「大量」的名词是？",
+      "answer": "deal",
+      "distractors": [
+        { "word": "number", "why_wrong": "a great number of 只接可数复数（books），time 不可数" },
+        { "word": "many", "why_wrong": "a great many 直接接可数复数，后面不加 of + 不可数名词" },
+        { "word": "plenty", "why_wrong": "plenty of 前面不加 a great，a great plenty of 不是英语说法" }
+      ],
+      "grading": [
+        "是否给出 a great deal of",
+        "是否注意到 time 不可数"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "collocation",
       "sense_id": "s2",
       "prompt": "She spent a great ____ of time on the report.",
@@ -43,7 +59,10 @@
         { "word": "number", "why_wrong": "a great number of 只接可数复数（a great number of books），time 不可数" },
         { "word": "many", "why_wrong": "a great many 后直接跟可数复数，不加 of + 不可数名词" }
       ],
-      "grading": ["是否为固定搭配 a great deal of", "是否注意到 time 不可数"],
+      "grading": [
+        "是否给出 a great deal of 里的 deal",
+        "是否注意到 time 不可数，不能用 number/many"
+      ],
       "conceal_until_answer": true
     },
     {
@@ -56,6 +75,22 @@
         { "word": "deal out", "why_wrong": "deal out 是「分发」，对象是牌或份额，不接 problem / complaint" }
       ],
       "grading": ["是否给出 deal with", "是否混淆 deal in 的经营义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "打牌前，你把整副牌一张张分给四个人。这个「发牌」的动词是？",
+      "answer": "deal",
+      "distractors": [
+        { "word": "distribute", "why_wrong": "distribute 是正式地分发物资（救援物资、传单），发扑克牌不用它" },
+        { "word": "share", "why_wrong": "share 是「分享、共用」，不是按人头把一副牌分完" },
+        { "word": "spread", "why_wrong": "spread 是「摊开、铺开」，把牌摊在桌上，不是分给各人" }
+      ],
+      "grading": [
+        "是否给出 deal",
+        "是否知道 deal out 也可表示分发"
+      ],
       "conceal_until_answer": true
     }
   ]

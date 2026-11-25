@@ -51,6 +51,21 @@
       "conceal_until_answer": true
     },
     {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "评论文章说，真正拍板的地方不在议会，而在政商决策者每天走动的那几条走廊里。中文说「权力中心」，英文用「走廊」的复数来表示，是哪个词？",
+      "answer": "corridors",
+      "distractors": [
+        { "word": "halls", "why_wrong": "the halls of power 也有人用，但这里要的是本词的固定说法 corridors of power" },
+        { "word": "corridor", "why_wrong": "固定说法几乎只用复数 the corridors of power，单数不成搭配" }
+      ],
+      "grading": [
+        "是否给出 corridors（复数）",
+        "是否知道 corridors of power 这个固定说法"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "collocation",
       "sense_id": "s3",
       "prompt": "The decision was made in the ____ of power, not in parliament.",

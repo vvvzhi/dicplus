@@ -40,6 +40,37 @@
     },
     {
       "type": "recall",
+      "sense_id": "s2",
+      "prompt": "季末清仓，店家把冬装一律按原价的七折卖。这个「把商品降价出售」的动词是？",
+      "answer": "discount",
+      "distractors": [
+        { "word": "reduce", "why_wrong": "reduce 的宾语是价格或金额（reduce the price by 30%），不能直接以商品作宾语" },
+        { "word": "sell", "why_wrong": "sell 只说卖出，不含「按折后价」这层" },
+        { "word": "cheapen", "why_wrong": "cheapen 是「使显得廉价、降低档次」，不是定价上打折" }
+      ],
+      "grading": [
+        "是否给出 discount 的动词用法",
+        "是否用 by 引出幅度"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "All winter coats are ____ by 30% this week.",
+      "answer": "discounted",
+      "distractors": [
+        { "word": "reduced", "why_wrong": "reduce 也能搭 by，但主语通常是价格（prices reduced by 30%），商品作主语惯用 discounted" },
+        { "word": "discount", "why_wrong": "此处是 are ____ by 的被动结构，需要过去分词 discounted，原形不成立" }
+      ],
+      "grading": [
+        "是否为 be discounted by + 幅度",
+        "是否用过去分词"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
       "sense_id": "s3",
       "prompt": "分析师看了那则传闻，认为它不可信、不值得当真。这个「不予采信」的动词是？",
       "answer": "discount",

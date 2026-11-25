@@ -508,6 +508,65 @@ test('cards：有 production 但没有 recall → 警告（永远解锁不了）
   assert.ok(r.warnings.some((w) => w.path === 'cards' && /永远不出现/.test(w.msg)));
 });
 
+test('cards：词条的义项没有被题库覆盖 → 警告（写进词条却学不到）', async () => {
+  const set = await baseSet();
+  const entry = await baseEntry();
+  entry.senses.push({ id: 's2', pos: 'v.', definition_zh: '讨价还价' });
+  const r = validateCardSet(set, { entry });
+  assert.equal(r.ok, true);
+  assert.ok(r.warnings.some((w) => w.path === 'cards' && /没有任何题目卡/.test(w.msg) && /s2/.test(w.msg)));
+});
+
+test('cards：义项只有 collocation、没有 recall → 警告', async () => {
+  const set = await baseSet();
+  const entry = await baseEntry();
+  entry.senses.push({ id: 's2', pos: 'v.', definition_zh: '讨价还价' });
+  set.cards = set.cards.filter((c) => c.type === 'collocation');
+  set.cards.push({
+    type: 'collocation',
+    sense_id: 's2',
+    prompt: 'He ____ with the seller for ten minutes.',
+    answer: 'bargained',
+    distractors: [
+      { word: 'discounted', why_wrong: 'discount 是卖方打折，主语不对' },
+      { word: 'lowered', why_wrong: 'lower 只指结果，不含来回讲价' },
+    ],
+    grading: ['bargain with sb'],
+    conceal_until_answer: true,
+  });
+  const r = validateCardSet(set, { entry });
+  assert.ok(
+    r.warnings.some((w) => w.path === 'cards' && /没有 recall 卡/.test(w.msg) && /s2/.test(w.msg)),
+    JSON.stringify(r.warnings),
+  );
+});
+
+test('cards：真实数据里每个义项都有 recall', async () => {
+  // 曾漏过的真实缺口：bargain/s2、bargain/s3、deal/s4、discount/s2 一张卡都没有；
+  // corridor/s3、deal/s2 只有 collocation。词条写着 3 个义项，实际只能学到 1 个。
+  const fs = await import('node:fs');
+  const entryDir = new URL('../data/entries/', import.meta.url);
+  const cardDir = new URL('../data/cardsets/', import.meta.url);
+  const entries = new Map(
+    fs.readdirSync(entryDir).map((f) => {
+      const e = JSON.parse(fs.readFileSync(new URL(f, entryDir), 'utf8'));
+      return [e.headword, e];
+    }),
+  );
+
+  const bad = [];
+  for (const f of fs.readdirSync(cardDir)) {
+    const set = JSON.parse(fs.readFileSync(new URL(f, cardDir), 'utf8'));
+    const entry = entries.get(set.headword);
+    if (!entry) continue;
+    for (const s of entry.senses ?? []) {
+      const cards = (set.cards ?? []).filter((c) => (c.sense_id ?? set.sense_id) === s.id);
+      if (!cards.some((c) => c.type === 'recall')) bad.push(`${set.headword}/${s.id}`);
+    }
+  }
+  assert.deepEqual(bad, [], `这些义项没有 recall 卡，永远学不到：${bad.join('、')}`);
+});
+
 test('cards：与词条 headword 不一致 → 阻断', async () => {
   const set = await baseSet();
   set.headword = 'bargainn';

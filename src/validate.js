@@ -674,5 +674,22 @@ export function validateCardSet(set, opts = {}) {
     }
   }
 
+  // 义项有没有卡，决定了「这个词到底能不能学会」。
+  //
+  // 词条写了 3 个义项、题库只覆盖 1 个，另外两个永远进不了复习队列——词条看起来完整，
+  // 实际上学不到。recall 又是入口：没有 recall 就没有主动回忆这一关，
+  // production 也解锁不了（见上一条）。两者都只在有 entry 时才能判。
+  if (entry) {
+    const entrySenseIds = (entry.senses ?? []).map((s) => s?.id).filter(isNonEmptyStr);
+    const noCard = entrySenseIds.filter((id) => !typesBySense.has(id));
+    const noRecall = entrySenseIds.filter((id) => typesBySense.has(id) && !typesBySense.get(id).has('recall'));
+    if (noCard.length > 0) {
+      warn('cards', `义项 ${noCard.join('、')} 没有任何题目卡：写进词条但学不到`);
+    }
+    if (noRecall.length > 0) {
+      warn('cards', `义项 ${noRecall.join('、')} 没有 recall 卡：没有主动回忆这一关，production 也解锁不了`);
+    }
+  }
+
   return { ok: errors.length === 0, headword: set.headword ?? null, errors, warnings };
 }
