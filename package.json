@@ -5,7 +5,7 @@
   "type": "module",
   "description": "记忆导向的英汉双语词典：提示词 + 词条 Schema + FSRS 复习调度 + Anki 导出",
   "scripts": {
-    "test": "node --test tests/",
+    "test": "node --test",
     "sample": "node tools/sample.js",
     "validate": "node src/cli.js validate data/entries data/cardsets",
     "demo": "node src/cli.js demo",

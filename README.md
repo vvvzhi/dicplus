@@ -39,7 +39,7 @@ docs/study.md                学习会话说明（目录、交互、学习步骤
 tools/verify_apkg.py         独立校验 .apkg（Python 标准库）
 tools/sample.js              50 词抽检：维度覆盖率 + 一票否决
 tools/sample50.json          抽检词表（50 词 / 10 维度）
-tests/                       230 个测试
+tests/                       270 个测试
 ```
 
 ## 快速开始
