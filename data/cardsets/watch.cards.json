@@ -1,0 +1,81 @@
+{
+  "headword": "watch",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "在酒吧里从头到尾看完了一场球赛——注意力一直跟着画面。这个动词是？",
+      "answer": "watch",
+      "distractors": [
+        { "word": "see", "why_wrong": "see 是撞见画面，没有「持续守着看」这层；*see a match* 不地道" },
+        { "word": "look", "why_wrong": "look 必须加 at，而且只是把目光投过去看一眼，不强调过程" },
+        { "word": "notice", "why_wrong": "notice 是一瞬间注意到，不能覆盖整场球赛" }
+      ],
+      "grading": ["是否给出 watch", "是否与 see（无意看到）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "We ____ the match at a bar near the station.",
+      "answer": "watched",
+      "distractors": [
+        { "word": "saw", "why_wrong": "saw the match 在英文里指「碰巧看到那场比赛」，与「守着看完」不符" },
+        { "word": "looked", "why_wrong": "looked 必须接 at，looked the match 语法不成立" },
+        { "word": "noticed", "why_wrong": "noticed 只是注意到，不能表达整场观看" }
+      ],
+      "grading": ["watch + 比赛/电视这类持续内容", "过去式 watched"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：朋友问你昨晚干什么了，你要说「在家看了一晚上电视」。用 watch 写一句英文。",
+      "answer": "I watched TV at home all evening.",
+      "distractors": [],
+      "grading": [
+        "watch TV 这一固定搭配，不能用 see TV",
+        "过去式 watched",
+        "时间状语 all evening 与「一晚上」对应"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "保洁刚拖完地，提醒你「小心脚下」。这个祈使句里的动词是 ____ your step。",
+      "answer": "watch",
+      "distractors": [
+        { "word": "look", "why_wrong": "look your step 语法不成立，必须加 at 或 out" },
+        { "word": "see", "why_wrong": "see your step 不表示「小心」" },
+        { "word": "mind", "why_wrong": "mind your step 也成立，但此处考的是 watch your step 这一高频固定说法" }
+      ],
+      "grading": ["watch your step 固定搭配", "是否知道该义是祈使句用法"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ your language at the dinner table.",
+      "answer": "Watch",
+      "distractors": [
+        { "word": "Look", "why_wrong": "look your language 不成立，look 不接这个宾语" },
+        { "word": "See", "why_wrong": "see your language 不表示「说话注意」" },
+        { "word": "Notice", "why_wrong": "notice your language 是「注意到自己的措辞」，不是提醒别人注意" }
+      ],
+      "grading": ["watch your language 固定说法", "祈使句用原形"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "这个名词戴在手腕上，看时间用。它是？",
+      "answer": "watch",
+      "distractors": [
+        { "word": "clock", "why_wrong": "clock 是挂墙或摆在桌上的钟，不戴在手腕上" },
+        { "word": "alarm", "why_wrong": "alarm 是闹钟或警报，不指手表的日常佩戴物" },
+        { "word": "timer", "why_wrong": "timer 是计时器，用于倒计时，不是戴在手上的表" }
+      ],
+      "grading": ["是否给出 watch", "是否与 clock（挂钟）区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

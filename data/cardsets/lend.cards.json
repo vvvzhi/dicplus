@@ -1,0 +1,68 @@
+{
+  "headword": "lend",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "邻居把电钻交到你手上用一周末，周一他来取回。这个「把东西给别人用、之后收回」的动词是？",
+      "answer": "lend",
+      "distractors": [
+        { "word": "borrow", "why_wrong": "borrow 方向相反：主语是拿走东西的人，不是给出的人" },
+        { "word": "give", "why_wrong": "give 是给出不收回，lend 的核心是约定之后要还" },
+        { "word": "offer", "why_wrong": "offer 只是提出愿意给，东西还没交出去，也不含归还约定" }
+      ],
+      "grading": ["是否给出 lend", "是否与 borrow（方向相反）区分", "是否知道过去式是 lent"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "My neighbour ____ me a drill for the weekend.",
+      "answer": "lent",
+      "distractors": [
+        { "word": "borrowed", "why_wrong": "borrowed 是借入，主语该是拿到电钻的人；此处主语是邻居，方向相反" },
+        { "word": "lended", "why_wrong": "lend 的过去式是 lent，不是规则变化的 *lended*" },
+        { "word": "gave", "why_wrong": "gave 是白给、不收回，与「周末用完还回来」不符" }
+      ],
+      "grading": ["lend sb sth 双宾语结构", "过去式是否写成 lent"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：同学想借你的计算器，你说「可以，但我下周考试要用，记得还我」。用 lend 写一句英文。",
+      "answer": "I can lend you my calculator, but I need it back for my exam next week.",
+      "distractors": [],
+      "grading": [
+        "lend sb sth 或 lend sth to sb，不能用 borrow 代替",
+        "代词宾语紧跟在动词后：lend you my calculator",
+        "明确表达出「要还」这层约定"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "中介说这栋老房子「很适合」改造成小旅馆。用 ____ itself to 这个固定说法，填哪个动词？",
+      "answer": "lend",
+      "distractors": [
+        { "word": "give", "why_wrong": "give itself to 不表示「适合」，常被理解成「献身于」" },
+        { "word": "suit", "why_wrong": "suit 后面不能接 itself to，也不能构成这个固定框架" },
+        { "word": "fit", "why_wrong": "fit 可直接说 fit for，但没有 fit itself to 这种表示「便于改造」的说法" }
+      ],
+      "grading": ["是否给出 lend itself to", "是否知道主语应是物不是人"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The old house ____ itself to conversion into a small hotel.",
+      "answer": "lends",
+      "distractors": [
+        { "word": "gives", "why_wrong": "gives itself to 是「献身于」，不表示「适合改造」" },
+        { "word": "suits", "why_wrong": "suits itself to 不是固定搭配，语义也不成立" },
+        { "word": "lend", "why_wrong": "主语 the old house 是第三人称单数，需要 lends，原形在这里语法不成立" }
+      ],
+      "grading": ["lend itself to + 名词/动名词", "主谓一致：第三人称单数加 -s"],
+      "conceal_until_answer": true
+    }
+  ]
+}

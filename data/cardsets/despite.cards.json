@@ -1,0 +1,42 @@
+{
+  "headword": "despite",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "下着大雨，比赛还是照常进行。要表达「尽管」，后面直接跟名词 the heavy rain 的那个词是？",
+      "answer": "despite",
+      "distractors": [
+        { "word": "although", "why_wrong": "although 是连词，后面必须跟完整从句（it rained），不能直接接名词" },
+        { "word": "however", "why_wrong": "however 是副词，只能另起一句或插在句中，不能引出名词短语" },
+        { "word": "because of", "why_wrong": "because of 表原因，语义正好相反" }
+      ],
+      "grading": ["是否给出介词 despite", "是否知道它后面接名词而非从句"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ the heavy rain, the match went ahead.",
+      "answer": "Despite",
+      "distractors": [
+        { "word": "Although", "why_wrong": "Although 后面必须跟从句，the heavy rain 只是名词短语" },
+        { "word": "Despite of", "why_wrong": "despite 与 of 不能连用；要么 despite，要么 in spite of" },
+        { "word": "Because of", "why_wrong": "because of 表原因，与「尽管下雨仍然开赛」的让步关系相反" }
+      ],
+      "grading": ["Despite + 名词短语", "未写成 *Despite of*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：她缺了一半的课，还是通过了考试。用 despite 加动名词写一句英文。",
+      "answer": "She passed the exam despite having missed half the classes.",
+      "distractors": [],
+      "grading": [
+        "despite + 动名词（having missed），不能接从句",
+        "没有写成 *despite she missed*",
+        "主句结果是「通过了」，让步部分是「缺课」"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

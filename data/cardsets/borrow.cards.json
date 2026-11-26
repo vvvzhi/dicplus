@@ -1,0 +1,68 @@
+{
+  "headword": "borrow",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "电钻是邻居的，你拿回家用一个周末，周一还回去。这个「往自己这边拿、用完归还」的动词是？",
+      "answer": "borrow",
+      "distractors": [
+        { "word": "lend", "why_wrong": "lend 方向相反：主语是给出东西的人，不是拿走的人" },
+        { "word": "rent", "why_wrong": "rent 要付钱给商家，归还的是同类物品；借邻居的电钻不付钱，且要还原件" },
+        { "word": "steal", "why_wrong": "steal 是偷，没有归还的约定，也没有对方同意这一层" }
+      ],
+      "grading": ["是否给出 borrow", "是否与 lend（方向相反）区分", "是否用 from 引出出借方"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "I ____ a drill from my neighbour to fix the shelf.",
+      "answer": "borrowed",
+      "distractors": [
+        { "word": "lent", "why_wrong": "lent 是「借出」，主语应是邻居；此处主语是 I，方向是借入" },
+        { "word": "rented", "why_wrong": "rented 需要付租金给商家，且不强调归还原件" },
+        { "word": "bought", "why_wrong": "bought 是买下，东西归你了，就不存在归还" }
+      ],
+      "grading": ["borrow sth from sb 这个句法型式", "过去式用 borrowed，不是 *borrowd*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你要跟同学说「我从图书馆借了三本书写论文，下周三到期」。用 borrow 写一句英文。",
+      "answer": "I borrowed three books from the library for my essay, and they are due next Wednesday.",
+      "distractors": [],
+      "grading": [
+        "borrow sth from sb 结构，介词必须是 from",
+        "三本书用复数 books，borrow 用过去式 borrowed",
+        "没写成 *borrow the library three books* 这类双宾语结构"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "语言课上老师说 kindergarten 这个词不是英语本土的，是十九世纪从德语吸收进来的。这个「（词）借入」的动词是？",
+      "answer": "borrow",
+      "distractors": [
+        { "word": "lend", "why_wrong": "lend 是「借出」：德语是出借方，英语是借入方" },
+        { "word": "translate", "why_wrong": "translate 是翻译，指换成另一种语言的表达，不是把词原样吸收进来" },
+        { "word": "derive", "why_wrong": "derive from 说的是来源与演化，主语常是词本身；此处强调的是「把它拿进来用」这个动作" }
+      ],
+      "grading": ["是否给出 borrow 的「借词」义", "是否与 lend / translate 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The word \"kindergarten\" was ____ from German in the nineteenth century.",
+      "answer": "borrowed",
+      "distractors": [
+        { "word": "lent", "why_wrong": "lent 方向相反，出借方应是德语，主语不该是英语里的这个单词" },
+        { "word": "translated", "why_wrong": "translated from German 指「从德语翻译过来」，而 kindergarten 是被原样搬进英语的" },
+        { "word": "invented", "why_wrong": "invented 是造出新词，与「从别的语言拿过来」正好相反" }
+      ],
+      "grading": ["be borrowed from + 语言名", "是否理解这是术语用法，不是「借东西」"],
+      "conceal_until_answer": true
+    }
+  ]
+}

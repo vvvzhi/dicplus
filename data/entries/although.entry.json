@@ -1,0 +1,95 @@
+{
+  "headword": "although",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɔːlˈðəʊ/",
+    "amE": "/ɔːlˈðoʊ/"
+  },
+  "frequency": { "band": "top1000", "cefr": "B1" },
+  "semantic_field": "concession and contrast",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conj.",
+      "is_prototype": true,
+      "definition_en": "used to introduce a statement that makes the main statement seem surprising",
+      "definition_zh": "虽然、尽管（引导从句，与主句的让步关系）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["although + 从句", "although + 形容词（省略形式）"]
+      },
+      "examples": [
+        {
+          "en": "Although it was raining, the match went ahead.",
+          "zh": "虽然下着雨，比赛还是照常进行。",
+          "context": "体育新闻"
+        },
+        {
+          "en": "She passed the exam although she had missed half the classes.",
+          "zh": "她缺了一半的课，居然还是通过了考试。",
+          "context": "学业"
+        }
+      ],
+      "chunks": ["although it was late", "although + 主语 + 谓语", "although the weather was bad"],
+      "translation_type": "近义词",
+      "note": "中文「虽然……但是……」是固定搭配，英文 although 与 but 不能同现：一句话里只能留一个连词。这是中国学习者最难改的错之一，因为中文的双连词结构已经成了语感。想保留 but 就得去掉 although 的从句结构，改用 however / but 另开一句。"
+    }
+  ],
+  "memory": {
+    "core_image": "两句话被一根钩子拉住：一根往下拽，一根往上走。",
+    "mnemonic": {
+      "text": "al + though：就算（though）有这件事，也照样……。though 本身就能表让步，although 只是更正式的版本，所以两者不能与 but 同时出现——一个连词就够拉住两句话了。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["though", "even though", "while"],
+      "antonyms": ["because", "since"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "中古英语 al thogh「尽管所有」"
+    },
+    "contrast": [
+      {
+        "with": "despite",
+        "distinction": "although 接完整从句（有主语和谓语），despite 是介词，只接名词或动名词。把从句硬塞给 despite 是中国学习者最典型的错误。",
+        "l1_interference": "*Although the heavy rain, the match went ahead.* → Despite the heavy rain, ... / Although it rained heavily, ..."
+      },
+      {
+        "with": "but",
+        "distinction": "although 与 but 不能出现在同一个句子里，这是英文的硬规则；两者只能选一个。中文「虽然……但是……」直译过来必然出双连词。",
+        "l1_interference": "*Although it was raining, but the match went ahead.* → Although it was raining, the match went ahead."
+      },
+      {
+        "with": "whereas",
+        "distinction": "although 是让步：一件事本该妨碍另一件，结果没妨碍，主句才是重点。whereas 是对比：两件事并置、都成立、只是不同，没有哪一边更重要。",
+        "l1_interference": "*Although the north is dry, whereas the south gets heavy rain.* → Although the north is dry, the south still gets heavy rain. / The north is dry, whereas the south gets heavy rain."
+      },
+      {
+        "with": "though",
+        "distinction": "although 更正式、更常出现在句首；though 更口语，还能放在句末（It's fine, though.），although 不能这么用。",
+        "l1_interference": "*It's quite cheap. Although, I'm not sure.* → It's quite cheap, though. I'm not sure."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+4+3+3+5+1)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×(2.83-2))=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "headword": "see",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "今早你在花园里撞见一只狐狸——没特意去看，画面自己进了眼睛。这个动词是？",
+      "answer": "see",
+      "distractors": [
+        { "word": "watch", "why_wrong": "watch 是持续有意注视，撞见是一瞬间、不费力的" },
+        { "word": "look", "why_wrong": "look 是主动把目光投过去，且不及物，必须加 at 才能接宾语" },
+        { "word": "notice", "why_wrong": "notice 是注意到，带一点「意识到」的判断，撞见画面不必含这层" }
+      ],
+      "grading": ["是否给出 see", "是否与 watch（持续）区分", "过去式 saw / 过去分词 seen"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "I ____ a fox in the garden this morning.",
+      "answer": "saw",
+      "distractors": [
+        { "word": "watched", "why_wrong": "watched a fox 意味着一只狐狸持续做动作、你一直看，此处只是撞见" },
+        { "word": "looked", "why_wrong": "looked 必须接 at 才能带宾语，looked a fox 语法不成立" },
+        { "word": "seed", "why_wrong": "seed 是名词「种子」，与动词 see 无关" }
+      ],
+      "grading": ["see + 宾语", "过去式 saw，不是 *seed* / *sawed*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你要问同事「我昨天发的那封邮件你看到了吗」。用 see 写一句英文。",
+      "answer": "Did you see the email I sent yesterday?",
+      "distractors": [],
+      "grading": [
+        "用 see 而不是 watch（邮件是静态内容，看一眼就收到）",
+        "疑问句用 Did you see，不是 *Did you saw*",
+        "定语从句 I sent yesterday 不缺成分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "同事解释完，你说「哦，我明白了」——口语里最常用的两个词是 I ____。",
+      "answer": "see",
+      "distractors": [
+        { "word": "watch", "why_wrong": "I watch 不表示「我明白」，只说「我在看」" },
+        { "word": "look", "why_wrong": "I look 不能单独表示理解，必须带 at 或副词" },
+        { "word": "know", "why_wrong": "I know 是「我早就知道」，不是「听懂了」" }
+      ],
+      "grading": ["I see 这一口语应答", "与 know（已知）区别"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I ____ what you mean—the second version is much clearer.",
+      "answer": "see",
+      "distractors": [
+        { "word": "watch", "why_wrong": "watch what you mean 不成立，watch 不表示理解" },
+        { "word": "look", "why_wrong": "look 不能直接接 what 从句表示理解" },
+        { "word": "listen", "why_wrong": "listen 是听这个动作，不表示听懂了" }
+      ],
+      "grading": ["see what you mean 固定说法", "理解义常跟从句"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "他们从去年春天起「一直在交往」。英文必须用进行时 ____ each other。填哪个动词？",
+      "answer": "seeing",
+      "distractors": [
+        { "word": "watching", "why_wrong": "watch each other 是互相盯着看，不是交往" },
+        { "word": "looking", "why_wrong": "look each other 语法不成立，须加 at" },
+        { "word": "meeting", "why_wrong": "meet each other 是一次次碰面，不含恋爱关系" }
+      ],
+      "grading": ["be seeing sb 表示交往", "必须用进行时"],
+      "conceal_until_answer": true
+    }
+  ]
+}

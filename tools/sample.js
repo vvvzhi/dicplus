@@ -10,10 +10,15 @@
  *   node tools/sample.js --entries 目录
  *   node tools/sample.js --json                 # 机器可读，供 CI
  *   node tools/sample.js --min-coverage 50      # 覆盖率低于阈值则以 1 退出
+ *   node tools/sample.js --list tools/batch2.json   # 换一份词表（扩展集）
+ *
+ * 为什么要有 --list：验收集（sample50）写满之后，`--min-coverage 100` 就永远通过，
+ * 门槛从此不会再失败——一个不会失败的检查等于没有检查。扩词时新增一份词表、
+ * 各自卡 100%，门槛才继续有效；每一批都是「先列词，再逐词写完才允许合入」。
  */
 
 import { readFile, readdir } from 'node:fs/promises';
-import { join, dirname } from 'node:path';
+import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validateEntry, detectCircular } from '../src/validate.js';
 
@@ -40,11 +45,12 @@ function parseArgs(argv) {
   const flags = new Map();
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
-    if (a === '--entries' || a === '--min-coverage') flags.set(a, argv[++i]);
+    if (a === '--entries' || a === '--min-coverage' || a === '--list') flags.set(a, argv[++i]);
     else if (a.startsWith('-')) flags.set(a, true);
   }
   return {
     entriesDir: flags.get('--entries') ?? 'data/entries',
+    list: flags.get('--list') ?? null,
     json: flags.get('--json') === true,
     minCoverage: flags.has('--min-coverage') ? Number(flags.get('--min-coverage')) : null,
   };
@@ -52,8 +58,20 @@ function parseArgs(argv) {
 
 // ---------------------------------------------------------------- 读取
 
-async function loadSample() {
-  return JSON.parse(await readFile(join(HERE, 'sample50.json'), 'utf8'));
+async function loadSample(list) {
+  const file = list ?? join(HERE, 'sample50.json');
+  // --list 可以给相对 cwd 的路径，也可以给裸文件名（此时按 tools/ 找）
+  let path = file;
+  try {
+    await readFile(path, 'utf8');
+  } catch {
+    path = join(HERE, file);
+  }
+  const doc = JSON.parse(await readFile(path, 'utf8'));
+  if (!Array.isArray(doc?.words) || doc.words.length === 0) {
+    throw new Error(`${path} 里没有 words 数组`);
+  }
+  return { ...doc, path };
 }
 
 async function loadEntries(dir) {
@@ -154,7 +172,7 @@ function reportCoverage(rows) {
 function reportSuggestions(rows, limit = 10) {
   const next = rows.filter((r) => !r.done).slice(0, limit);
   if (next.length === 0) {
-    console.log(C.green('\n50 词全部已写。'));
+    console.log(C.green(`\n词表里的 ${rows.length} 个词全部已写。`));
     return;
   }
   console.log(C.bold(`\n建议接下来写（按抽检表顺序取前 ${next.length} 个）`));
@@ -194,8 +212,9 @@ function reportChecks(details) {
 
 async function main() {
   const args = parseArgs(process.argv.slice(2));
-  const sample = await loadSample();
+  const sample = await loadSample(args.list);
   const entries = await loadEntries(args.entriesDir);
+  const listName = basename(sample.path);
 
   const byHeadword = new Map(entries.map((e) => [e.doc.headword.trim().toLowerCase(), e]));
 
@@ -231,6 +250,7 @@ async function main() {
       JSON.stringify(
         {
           total: rows.length,
+          list: listName,
           written: written.length,
           coverage: Number(coverage.toFixed(1)),
           byDimension: byDim,
@@ -248,7 +268,7 @@ async function main() {
     return 0;
   }
 
-  console.log(C.bold('\n50 词抽检'));
+  console.log(C.bold(`\n${listName} 抽检`));
   console.log(
     `  已写 ${C.bold(String(written.length))} / ${rows.length}` +
       `　覆盖率 ${coverage >= 100 ? C.green(`${coverage.toFixed(0)}%`) : `${coverage.toFixed(0)}%`}`,

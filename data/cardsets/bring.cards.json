@@ -1,0 +1,68 @@
+{
+  "headword": "bring",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "朋友要来你家吃饭，出门前你提醒他「把护照带上」——东西往你这边来。这个动词是？",
+      "answer": "bring",
+      "distractors": [
+        { "word": "take", "why_wrong": "take 是离开这里往别处去，方向与「到我这儿来」相反" },
+        { "word": "fetch", "why_wrong": "fetch 是去取了再回来这一整个来回，此处只是顺手带来" },
+        { "word": "carry", "why_wrong": "carry 只描述搬着东西这个动作，不指定朝谁移动" }
+      ],
+      "grading": ["是否给出 bring", "是否与 take（方向相反）区分", "过去式是否知道是 brought"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ your passport to the interview tomorrow.",
+      "answer": "Bring",
+      "distractors": [
+        { "word": "Take", "why_wrong": "take 是离开说话人往别处去；这里是让对方把东西带到我这儿，方向反了" },
+        { "word": "Fetch", "why_wrong": "fetch 要有一个去取再回来的来回，此处护照就在对方手上" },
+        { "word": "Carry", "why_wrong": "carry 不指示方向，也不接双宾语结构 bring sb sth" }
+      ],
+      "grading": ["祈使句用原形 Bring", "bring sth to sb 结构"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：明天面试，你提醒对方「记得把简历带上，交给我」。用 bring 写一句英文。",
+      "answer": "Remember to bring your CV to the interview tomorrow.",
+      "distractors": [],
+      "grading": [
+        "用 bring 而不是 take（终点是说话人这一侧）",
+        "bring sth to + 地点/人 的结构",
+        "remember to do 而不是 *remember doing*（还没发生）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "新修的路给村子「带来了」大量车流。用这个动词填空：The new road ____ a lot of traffic to the village.",
+      "answer": "brought",
+      "distractors": [
+        { "word": "took", "why_wrong": "took 是带走，方向相反，且不表示「导致」" },
+        { "word": "carried", "why_wrong": "carried 是搬运这个动作本身，不表示引起结果" },
+        { "word": "fetched", "why_wrong": "fetched 是去取回来，与「带来车流」这层因果关系无关" }
+      ],
+      "grading": ["是否给出 bring 的「导致」义", "过去式 brought"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The rain ____ some relief after a week of heat.",
+      "answer": "brought",
+      "distractors": [
+        { "word": "caused", "why_wrong": "caused 偏负面与正式，relief 是好事，惯用 brought" },
+        { "word": "took", "why_wrong": "took 是带走，与「带来缓解」语义相反" },
+        { "word": "bring", "why_wrong": "此处是过去发生的事，需要过去式 brought，原形语法不成立" }
+      ],
+      "grading": ["bring + 抽象名词（relief/change/trouble）", "时态为过去式"],
+      "conceal_until_answer": true
+    }
+  ]
+}

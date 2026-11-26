@@ -1,0 +1,20 @@
+{
+  "description": "第二批扩展词表。验收集（sample50.json）覆盖的是「词的种类」，这一批补的是「词类与句法」——前一批 50 词里没有一个介词、连词，也没有一对方向性动词。维度定义见 docs/acceptance.md。",
+  "version": "1.0.0",
+  "words": [
+    { "word": "borrow", "dimension": "借还方向", "note": "中文「借」不分方向，英文按主语分：借入 vs 借出" },
+    { "word": "lend", "dimension": "借还方向", "note": "与 borrow 成对；lend sb sth 双宾语" },
+    { "word": "bring", "dimension": "借还方向", "note": "朝说话人移动，与 take 相反" },
+    { "word": "take", "dimension": "借还方向", "note": "离开说话人；兼「花费时间」「乘坐」「服用」" },
+
+    { "word": "say", "dimension": "言说与感知", "note": "say sth (to sb)，不能接人作宾语" },
+    { "word": "tell", "dimension": "言说与感知", "note": "tell sb sth 双宾语，与 say 分工" },
+    { "word": "see", "dimension": "言说与感知", "note": "看见（无意）/ 明白；与 watch 的注意力差" },
+    { "word": "watch", "dimension": "言说与感知", "note": "持续注视；与 see / look 三分" },
+
+    { "word": "despite", "dimension": "让步与条件", "note": "介词，后接名词/动名词；*despite of* 是高频错" },
+    { "word": "although", "dimension": "让步与条件", "note": "连词，后接从句；*although ... but* 是高频错" },
+    { "word": "unless", "dimension": "让步与条件", "note": "= if not，从句不用将来时" },
+    { "word": "whereas", "dimension": "让步与条件", "note": "对比而非让步，正式语域，多用于书面" }
+  ]
+}

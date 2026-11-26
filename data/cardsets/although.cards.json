@@ -1,0 +1,42 @@
+{
+  "headword": "although",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "「虽然下着雨，比赛还是照常进行」——要引导一个完整从句（it was raining）的那个连词是？",
+      "answer": "although",
+      "distractors": [
+        { "word": "despite", "why_wrong": "despite 是介词，后面只能接名词或动名词，不能接从句" },
+        { "word": "however", "why_wrong": "however 是副词，不能把两个分句连进一句" },
+        { "word": "unless", "why_wrong": "unless 表条件「除非」，不表让步" }
+      ],
+      "grading": ["是否给出连词 although", "是否知道它接从句"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ it was raining, the match went ahead.",
+      "answer": "Although",
+      "distractors": [
+        { "word": "Despite", "why_wrong": "Despite 后面不能跟 it was raining 这样的完整从句" },
+        { "word": "Even", "why_wrong": "even 是副词，单用不能引导从句；要连用须是 even though" },
+        { "word": "Unless", "why_wrong": "unless 表「除非」，此处是让步关系" }
+      ],
+      "grading": ["Although + 完整从句", "是否避免与 but 同时出现"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句「虽然天很晚了，他们还是继续干活」。用 although 写一句英文，注意别多带一个转折词。",
+      "answer": "Although it was getting late, they carried on working.",
+      "distractors": [],
+      "grading": [
+        "Although 引导从句，主句前不加 but",
+        "没有写成 *Although ..., but ...*",
+        "carry on doing 的搭配正确"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -23,5 +23,10 @@ jobs:
       - name: 校验词条与题库（0 error）
         run: node src/cli.js validate data/entries data/cardsets
 
-      - name: 50 词抽检（覆盖率 100%，0 否决）
+      - name: 验收集抽检（50 词，覆盖率 100%，0 否决）
         run: node tools/sample.js --min-coverage 100
+
+      # 每批扩展词表各自卡 100%。第一份写满后 --min-coverage 100 永远通过，
+      # 门槛就失效了；扩词必须新增一份词表，先列词、再逐词写完。
+      - name: 扩展集抽检（batch2，覆盖率 100%，0 否决）
+        run: node tools/sample.js --list tools/batch2.json --min-coverage 100

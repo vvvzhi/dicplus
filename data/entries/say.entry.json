@@ -1,0 +1,126 @@
+{
+  "headword": "say",
+  "pos_forms": [
+    { "form": "said", "tag": "past" },
+    { "form": "said", "tag": "pp" },
+    { "form": "says", "tag": "3sg" },
+    { "form": "saying", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/seɪ/",
+    "amE": "/seɪ/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "speaking and reporting",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to express something in words, especially in order to give information",
+      "definition_zh": "说、讲（用话把内容表达出来）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["say sth", "say sth to sb", "say that ...", "say hello"]
+      },
+      "examples": [
+        {
+          "en": "She said nothing and walked out of the room.",
+          "zh": "她什么也没说，就走出了房间。",
+          "context": "争执之后"
+        },
+        {
+          "en": "What did the doctor say about your back?",
+          "zh": "关于你的背，医生怎么说？",
+          "context": "看诊后"
+        }
+      ],
+      "chunks": ["say sth to sb", "say that ...", "say hello", "say a few words"],
+      "translation_type": "近义词",
+      "note": "说不出「对谁说」这件事本身：say 的内容是直接宾语，人必须用 to 引出（say something to me）。想把人放在前面当宾语，就得换成 tell。所以 *say me* 是错的，*say me the truth* 也是错的。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to give information in written form, as a sign or notice does",
+      "definition_zh": "（牌子、书、告示上）写着、显示",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["the sign says ...", "the letter says that ...", "it says here that ..."]
+      },
+      "examples": [
+        {
+          "en": "The sign says the museum closes at five.",
+          "zh": "牌子上写着博物馆五点关门。",
+          "context": "博物馆门口"
+        },
+        {
+          "en": "It says here that the train is delayed by twenty minutes.",
+          "zh": "这儿显示火车晚点二十分钟。",
+          "context": "车站看板"
+        }
+      ],
+      "chunks": ["the sign says", "it says here that", "the instructions say"],
+      "translation_type": "近义词",
+      "note": "指书面内容时用 say 而不用 write，这是英文的固定说法：the letter says，不说 *the letter writes*。中文「信上写着」直译成 writes 是最常见的错之一。"
+    }
+  ],
+  "memory": {
+    "core_image": "话从嘴里出来，落到空气里，不带方向。",
+    "mnemonic": {
+      "text": "say 后面只跟「说了什么」，人要用 to 绕过去（say to sb）；tell 直接把「告诉谁」放在前面（tell sb）。记住一句话：say 的内容在前，tell 的人在先。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["state", "utter", "mention"],
+      "antonyms": ["keep quiet", "withhold"],
+      "hyponyms": ["say out loud", "say again"],
+      "derivatives": ["saying", "said"],
+      "root_affix": "古英语 secgan「说」"
+    },
+    "contrast": [
+      {
+        "with": "tell",
+        "sense_id": "s1",
+        "distinction": "say 接内容（say the truth / say something），人用 to 引出；tell 接人（tell me the truth），可以直接双宾语。tell 还能接 story / joke / lie，say 不能。",
+        "l1_interference": "*He said me the truth.* → He told me the truth."
+      },
+      {
+        "with": "speak",
+        "sense_id": "s1",
+        "distinction": "speak 强调「开口说话」这个能力或行为，多用于正式场合与语言名（speak English / speak at the meeting）；say 必须带具体内容。不能说 *speak the truth* 之外的孤立用法，也不能 *speak me*。",
+        "l1_interference": "*She speaks that she is tired.* → She says that she is tired."
+      },
+      {
+        "with": "write",
+        "sense_id": "s2",
+        "distinction": "书面材料上「写着」用 say，不用 write。write 的主语必须是人，物作主语时是 write 不成立的。",
+        "l1_interference": "*The letter writes that he is coming.* → The letter says that he is coming."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+2+5+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×(2.17-2))=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

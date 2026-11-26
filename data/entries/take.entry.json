@@ -1,0 +1,176 @@
+{
+  "headword": "take",
+  "pos_forms": [
+    { "form": "took", "tag": "past" },
+    { "form": "taken", "tag": "pp" },
+    { "form": "takes", "tag": "3sg" },
+    { "form": "taking", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/teɪk/",
+    "amE": "/teɪk/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "movement and direction",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to carry or lead someone or something away from the place where you are",
+      "definition_zh": "带走、拿走（从所在地往别处移动）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["take sth to a place", "take sth with you", "take sb somewhere"]
+      },
+      "examples": [
+        {
+          "en": "Take this letter to the post office on your way out.",
+          "zh": "出去的时候把这封信带去邮局。",
+          "context": "办公室"
+        },
+        {
+          "en": "We took the kids to the beach on Sunday.",
+          "zh": "周日我们带孩子去了海边。",
+          "context": "周末安排"
+        }
+      ],
+      "chunks": ["take sth to a place", "take sb somewhere", "take sth with you", "take it away"],
+      "translation_type": "近义词",
+      "note": "方向与 bring 相反：take 是从说话人这里往别处去。中文「带」两个方向通用，所以最典型的错误是把「带去学校」说成 *bring to school*。判断方法：东西是离你而去还是朝你来。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to need a certain amount of time to do something or for something to happen",
+      "definition_zh": "花费（时间），需要（多少时间）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["it takes sb + 时间 + to do", "take + 时间", "sth takes time"]
+      },
+      "examples": [
+        {
+          "en": "It takes about forty minutes to get to the airport.",
+          "zh": "到机场大概要四十分钟。",
+          "context": "出行"
+        },
+        {
+          "en": "Learning to swim properly takes years.",
+          "zh": "把游泳真正学好要花好几年。",
+          "context": "训练"
+        }
+      ],
+      "chunks": ["it takes sb + time + to do", "take time", "take ages", "take a while"],
+      "translation_type": "近义词",
+      "note": "中文「我花了两个小时写报告」的主语是我，英文用 take 时必须让 it 作形式主语：It took me two hours to write the report。若坚持用 I 作主语，动词要换成 spend，且后面接 -ing：I spent two hours writing the report。"
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to travel by using a bus, train, taxi, or other form of public transport",
+      "definition_zh": "乘坐（公共交通）；搭乘",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["take a bus / train / taxi", "take the metro"]
+      },
+      "examples": [
+        {
+          "en": "I usually take the bus to work, but today I walked.",
+          "zh": "我平时坐公交上班，今天走过去的。",
+          "context": "通勤"
+        }
+      ],
+      "chunks": ["take a bus", "take a taxi", "take the metro", "take a train"],
+      "translation_type": "近义词",
+      "note": "只用于需要买票、有固定线路的交通工具：bus / train / taxi / plane / metro 用 take。自己开车用 drive，骑车用 ride，走路用 walk。中文「坐车」不能一律译成 take，要看你坐的是什么。"
+    },
+    {
+      "id": "s4",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to swallow a medicine or drug",
+      "definition_zh": "服用（药）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["take a pill", "take medicine", "take two tablets a day"]
+      },
+      "examples": [
+        {
+          "en": "Take one tablet with water after each meal.",
+          "zh": "每次饭后用水送服一片。",
+          "context": "药品说明"
+        }
+      ],
+      "chunks": ["take a pill", "take medicine", "take two tablets a day", "take it with food"],
+      "translation_type": "近义词",
+      "note": "中文「吃药」是固定搭配，英文不能说 *eat medicine*——eat 是吃东西，药是吞下去的，所以用 take。drink medicine 也只在指药水时才勉强成立。"
+    }
+  ],
+  "memory": {
+    "core_image": "手里拿着东西，转身往门外走。",
+    "mnemonic": {
+      "text": "take 的 t 像一只伸向远处的手（往外递），bring 的 b 像把东西往怀里搂（往里拿）。四个义项都是同一个动作的延伸：把东西「拿走」→ 把时间「拿走」→ 把人「带走」（坐车）→ 把药「拿走」（吞下）。",
+      "strategy": "语义联想",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": ["carry", "remove", "require", "use"],
+      "antonyms": ["bring", "give"],
+      "hyponyms": ["take off", "take up", "take over", "take after"],
+      "derivatives": ["taker", "taking"],
+      "root_affix": "古诺斯语 taka「抓住、握住」"
+    },
+    "contrast": [
+      {
+        "with": "bring",
+        "sense_id": "s1",
+        "distinction": "take 离开说话人往别处，bring 朝说话人来。同一件东西，说话人位置一变，两个词就对调。",
+        "l1_interference": "*Please bring this file to the manager's office.* （说话人不在经理办公室）→ Please take this file to the manager's office."
+      },
+      {
+        "with": "spend",
+        "sense_id": "s2",
+        "distinction": "take 用 it 作形式主语（It took me two hours）；spend 用人作主语，后面接 -ing 或 on（I spent two hours on it）。两个词都译「花时间」，句法完全不同。",
+        "l1_interference": "*I took two hours to write the report.* （可通但不如 it 结构自然）→ It took me two hours to write the report. / I spent two hours writing it."
+      },
+      {
+        "with": "drive",
+        "sense_id": "s3",
+        "distinction": "take 只指「作为乘客搭乘」；drive 是自己开车。中文都说「坐车/开车」，但 take a car 在英文里几乎不成立，除非指搭别人的车。",
+        "l1_interference": "*I take my car to work every day.* → I drive to work every day."
+      },
+      {
+        "with": "eat",
+        "sense_id": "s4",
+        "distinction": "药是吞服，用 take；eat 只用于食物。中文「吃药」的「吃」不能直译。",
+        "l1_interference": "*I eat medicine twice a day.* → I take medicine twice a day."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 5
+    },
+    "srs_seed": {
+      "initial_stability": 1.42,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(1+2+2+4+5+5)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×(3.17-2))=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

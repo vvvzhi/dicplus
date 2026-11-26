@@ -1,0 +1,95 @@
+{
+  "headword": "take",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "你正要出门，顺手把桌上的信拿去邮局——东西离开你，往别处去。这个动词是？",
+      "answer": "take",
+      "distractors": [
+        { "word": "bring", "why_wrong": "bring 是朝说话人来，方向与「带出去」相反" },
+        { "word": "carry", "why_wrong": "carry 只说明搬着，不指示方向，也不接 to a place 这种终点" },
+        { "word": "fetch", "why_wrong": "fetch 是去取了再回来，这里只需要单程送出去" }
+      ],
+      "grading": ["是否给出 take", "是否与 bring（方向相反）区分", "过去式 took / 过去分词 taken"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ this letter to the post office on your way out.",
+      "answer": "Take",
+      "distractors": [
+        { "word": "Bring", "why_wrong": "bring 朝说话人来；信要送出这栋楼，方向反了" },
+        { "word": "Fetch", "why_wrong": "fetch 是去取了再回来，这里信已经在手上" },
+        { "word": "Carry", "why_wrong": "carry 不表示「送到某处」，也不指示方向" }
+      ],
+      "grading": ["祈使句用原形 Take", "take sth to + 地点"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「到机场大概要四十分钟」：It ____ about forty minutes to get to the airport.",
+      "answer": "takes",
+      "distractors": [
+        { "word": "spends", "why_wrong": "spend 的主语必须是人，It spends 不成立" },
+        { "word": "costs", "why_wrong": "cost 用于花钱或付出代价，时间不用 cost" },
+        { "word": "needs", "why_wrong": "need 不构成 it needs + 时间 + to do 这个句型" }
+      ],
+      "grading": ["it takes + 时间 + to do 句型", "第三人称单数 takes"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：同事问你昨天写报告花了多久，你要说「我花了两个小时」。用 take 的句型写一句英文。",
+      "answer": "It took me two hours to write the report.",
+      "distractors": [],
+      "grading": [
+        "用 It took me + 时间 + to do 的形式主语结构",
+        "没有写成 *I took two hours to write*（虽可通但非本句型考点）",
+        "took 为过去式"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "平时坐公交上班，今天走路去的。「搭乘」这个动词是？",
+      "answer": "take",
+      "distractors": [
+        { "word": "drive", "why_wrong": "drive 是自己开车，坐公交的人是乘客" },
+        { "word": "ride", "why_wrong": "ride 用于自行车、摩托车、马，公交不说 ride the bus" },
+        { "word": "sit", "why_wrong": "sit 只描述坐着的动作，不表示「搭乘这条线路」" }
+      ],
+      "grading": ["是否给出 take a bus", "是否与 drive / ride 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "I usually ____ the bus to work, but today I walked.",
+      "answer": "take",
+      "distractors": [
+        { "word": "drive", "why_wrong": "drive the bus 是开公交，主语变成司机了" },
+        { "word": "ride", "why_wrong": "ride the bus 在美式口语里偶见，但标准搭配与考题语境是 take" },
+        { "word": "go", "why_wrong": "go the bus 语法不成立，go 不接交通工具作宾语" }
+      ],
+      "grading": ["take + 交通工具", "一般现在时表习惯"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "药盒上写「每次饭后用水送服一片」。「服用」这个动词是？",
+      "answer": "take",
+      "distractors": [
+        { "word": "eat", "why_wrong": "eat 只用于食物，中文「吃药」的「吃」不能直译" },
+        { "word": "drink", "why_wrong": "drink 只用于液体，药片是吞下去的" },
+        { "word": "use", "why_wrong": "use 太笼统，说明书上的固定说法是 take a tablet" }
+      ],
+      "grading": ["是否给出 take medicine / take a tablet", "是否避免 eat medicine 这一高频错"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -2,9 +2,9 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（50 词，正式验收用 200 词）
+## 一、抽词集（验收集 50 + 扩展集 12，正式验收用 200 词）
 
-覆盖维度，缺一不可：
+验收集覆盖「词的种类」，缺一不可：
 
 | 维度 | 示例 | 考察点 |
 |---|---|---|
@@ -18,6 +18,14 @@
 | 学术词 | `hypothesis` | 术语标注、例句语域 |
 | 俚/禁忌 | `broke` `damn` | 语域与禁忌标注 |
 | 高干扰 | `affect/effect` | `interference` 维度、辨析 |
+
+扩展集（`tools/batch2.json`）补「词类与句法」，验收集里一个介词、连词都没有：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 借还方向 | `borrow` `lend` `bring` `take` | 中文不分方向，英文按主语与说话人位置分 |
+| 言说与感知 | `say` `tell` `see` `watch` | 双宾语分工、有意无意之别 |
+| 让步与条件 | `despite` `although` `unless` `whereas` | 介词 vs 连词、让步 vs 对比 |
 
 ## 二、评分 rubric（1–5 分，5 项）
 
@@ -44,14 +52,34 @@
 ```bash
 npm test                                  # 全绿
 npm run validate                          # 0 error（data/entries + data/cardsets）
-npm run sample                            # 50 词抽检：0 否决
-node tools/sample.js --min-coverage 100   # 覆盖率不足直接失败（CI 用这条）
+npm run sample                            # 验收集抽检：0 否决
+node tools/sample.js --min-coverage 100   # 覆盖率不足直接失败
+node tools/sample.js --list tools/batch2.json --min-coverage 100   # 扩展集同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
 - 修改 `prompts/` 中任何硬约束 → 必须同步修改 `src/validate.js` 与对应测试。
-- 这三条已写进 `.github/workflows/ci.yml`，push 到 `main` 与 PR 时自动跑。
+- 这几条已写进 `.github/workflows/ci.yml`，push 到 `main` 与 PR 时自动跑。
   工作流里**没有 `npm install`**——项目零依赖，哪天需要装东西了，这一步会立刻暴露出来。
+
+### 每批词表各自卡 100%
+
+覆盖率门槛的价值来自「会失败」。`sample50.json` 的 50 个词写满之后，
+`--min-coverage 100` 就永远通过，从此形同虚设——扩词只会让分母之外的数据变多，
+检查却不会更严。
+
+所以扩词的做法是**加一份词表**：先把这一批要写的词列进 `tools/batch2.json`，
+再逐词写完。CI 对每份词表分别跑 100%，`tests/sample.test.js` 另有一条测试扫
+`tools/*.json`，要求每份词表里的词都在 `data/entries/` 有对应文件。列了没写，
+本地就红，不必等 CI。
+
+第二批补的是**词类与句法**，前 50 词没有覆盖的部分：
+
+| 维度 | 词 | 考察点 |
+|---|---|---|
+| 借还方向 | `borrow` `lend` `bring` `take` | 中文一个「借」/「带」不分方向，英文按主语与说话人位置分开 |
+| 言说与感知 | `say` `tell` `see` `watch` | 双宾语分工（say/tell）、有意无意之分（see/watch/look） |
+| 让步与条件 | `despite` `although` `unless` `whereas` | 介词 vs 连词、让步 vs 对比、`*despite of*` 与 `*although...but*` |
 
 ### 语域必须落到「场合」，不只是标签
 
@@ -67,7 +95,7 @@ node tools/sample.js --min-coverage 100   # 覆盖率不足直接失败（CI 用
 
 `tools/sample.js` 是本文档第一、三、五节的执行器。它做两件事，用途不同：
 
-1. **覆盖率**：50 个词按 10 个维度分组，报告哪块还是空白、下一个该写哪个词。
+1. **覆盖率**：词表按维度分组，报告哪块还是空白、下一个该写哪个词。
    库还小的时候这个比评分更有用——它直接告诉你缺口在哪。
 2. **否决项**：已写词条逐条体检，命中一票否决即退出码 1。
 
@@ -94,7 +122,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 50 词抽检，一票否决项为 0
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json` 与 `tools/batch2.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

@@ -1,0 +1,132 @@
+{
+  "headword": "borrow",
+  "pos_forms": [
+    { "form": "borrowed", "tag": "past" },
+    { "form": "borrowed", "tag": "pp" },
+    { "form": "borrows", "tag": "3sg" },
+    { "form": "borrowing", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/ˈbɒr.əʊ/",
+    "amE": "/ˈbɑːr.oʊ/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "borrowing and lending",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to take something that belongs to someone else and give it back after a time",
+      "definition_zh": "借入、借用（从别人那里拿来，用完归还）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["borrow sth from sb", "borrow sth for a week", "borrow money from a bank"]
+      },
+      "examples": [
+        {
+          "en": "I borrowed a drill from my neighbour to fix the shelf.",
+          "zh": "我跟邻居借了把电钻来修架子。",
+          "context": "邻里互助"
+        },
+        {
+          "en": "She borrowed three books from the library for her essay.",
+          "zh": "她为了写论文从图书馆借了三本书。",
+          "context": "图书馆"
+        }
+      ],
+      "chunks": ["borrow sth from sb", "borrow a book from the library", "borrow money from a bank"],
+      "translation_type": "近义词",
+      "note": "中文一个「借」字两个方向都管，英文按主语分：主语是拿东西的人用 borrow，是给东西的人用 lend。所以「我跟他借了钱」是 I borrowed money from him，「我借钱给他」才是 I lent him money。borrow 后面必须用 from 引出出借方，不能说 *borrow him money*。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to take a word or idea from another language or group and make it part of your own",
+      "definition_zh": "（语言、说法、概念）借入、吸收外来成分",
+      "register": ["术语"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["be borrowed from French", "a borrowed word", "borrow an idea from sb"]
+      },
+      "examples": [
+        {
+          "en": "The word \"kindergarten\" was borrowed from German in the nineteenth century.",
+          "zh": "kindergarten 这个词是十九世纪从德语借进来的。",
+          "context": "词源讨论"
+        },
+        {
+          "en": "The design borrows heavily from Japanese minimalism.",
+          "zh": "这个设计大量借鉴了日式极简风格。",
+          "context": "设计评审"
+        }
+      ],
+      "chunks": ["be borrowed from French", "a borrowed word", "borrow heavily from sth"],
+      "translation_type": "近义词",
+      "note": "指语言成分时是术语用法，中性的「吸收」；指风格、想法时是「借鉴」，仍不含抄袭的贬义。要表达抄袭得用 plagiarize 或 copy。"
+    }
+  ],
+  "memory": {
+    "core_image": "手里拿着一把不属于自己的电钻，用完要还回去。",
+    "mnemonic": {
+      "text": "borrow 里有「orrow」，念起来像「哦，拿走」：东西是被你拿走的那个方向。borrow = 往自己这边拿，lend = 往外递。记方向就够，不必记两个中文释义。",
+      "strategy": "谐音",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": ["take on loan", "adopt"],
+      "antonyms": ["lend", "return"],
+      "hyponyms": [],
+      "derivatives": ["borrower", "borrowing"],
+      "root_affix": "古英语 borgian「以抵押作保取得」"
+    },
+    "contrast": [
+      {
+        "with": "lend",
+        "sense_id": "s1",
+        "distinction": "同一笔钱，拿的人 borrow，给的人 lend，主语一换方向就反。borrow 必须用 from 引出对方；lend 用双宾语或 to（lend sb sth / lend sth to sb）。",
+        "l1_interference": "*Can you borrow me your pen?* → Can you lend me your pen?"
+      },
+      {
+        "with": "rent",
+        "sense_id": "s1",
+        "distinction": "borrow 是免费借、要归还本人；rent 是付钱租用，对方是商家，归还的是同一类东西而非原件。中文「租」和「借」区分清楚，英文这两个词也分得清。",
+        "l1_interference": "*I borrowed a car from the rental company for three days.* → I rented a car for three days."
+      },
+      {
+        "with": "quote",
+        "sense_id": "s2",
+        "distinction": "borrow 是把外来成分吸收进自己的体系，长期使用、通常不注出处；quote 是逐字引用并标明来源。语言学讨论外来词只用 borrow。",
+        "l1_interference": "*This idiom is quoted from Chinese.* → This idiom is borrowed from Chinese."
+      },
+      {
+        "with": "owe",
+        "sense_id": "s1",
+        "distinction": "borrow 是取得这个动作，owe 是「欠着」这个状态。借到手之后你就 owe 对方，还完才两清。",
+        "l1_interference": "*I borrow you 200 yuan.* （想说你欠我钱）→ You owe me 200 yuan."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+2+2+4+5+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×(2.83-2))=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "headword": "despite",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/dɪˈspaɪt/",
+    "amE": "/dɪˈspaɪt/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "concession and contrast",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "used to say that something happens even though something else makes it surprising",
+      "definition_zh": "尽管、虽然（后接名词或动名词，不接从句）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["despite + 名词", "despite + 动名词", "despite the fact that ...", "despite oneself"]
+      },
+      "examples": [
+        {
+          "en": "Despite the heavy rain, the match went ahead.",
+          "zh": "尽管下着大雨，比赛还是照常进行。",
+          "context": "体育新闻"
+        },
+        {
+          "en": "She passed the exam despite having missed half the classes.",
+          "zh": "她缺了一半的课，还是通过了考试。",
+          "context": "学业"
+        }
+      ],
+      "chunks": ["despite the fact that", "despite the rain", "despite having done", "despite oneself"],
+      "translation_type": "近义词",
+      "note": "despite 是介词，后面只能接名词、代词或动名词，不能直接接从句。要接从句必须补 the fact that。中文「尽管」后面可以直接跟主谓结构，所以 *despite it rained* 是母语负迁移最典型的产物。另有一个高频错是把 despite 和 in spite of 混成一个词 *despite of*——两者选一个，不能叠加。"
+    }
+  ],
+  "memory": {
+    "core_image": "一堵墙挡在前面，人还是照样往前走过去了。",
+    "mnemonic": {
+      "text": "de + spite：spite 是「恶意、作对」，de 是往下压——把「作对的东西」压下去，就是「不顾它、照样做」。despite = 不顾阻力继续。记住它是介词，所以后面只能跟名词性成分。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["in spite of", "notwithstanding", "regardless of"],
+      "antonyms": ["because of", "owing to"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古法语 despit「蔑视」，源自拉丁 despicere「向下看」"
+    },
+    "contrast": [
+      {
+        "with": "although",
+        "distinction": "despite 是介词，后接名词/动名词；although 是连词，后接完整从句。这是中国学习者最高频的错：*despite it rained* 与 *although the rain* 都不成立。",
+        "l1_interference": "*Despite it rained heavily, the match went ahead.* → Despite the heavy rain, the match went ahead. / Although it rained heavily, ..."
+      },
+      {
+        "with": "in spite of",
+        "distinction": "两者意思与用法完全相同，但 despite 更书面、更简洁。不能叠加成 *despite of*，也不能 *in despite of*（古旧）。",
+        "l1_interference": "*despite of the rain* → despite the rain / in spite of the rain"
+      },
+      {
+        "with": "regardless of",
+        "distinction": "despite 承认阻力存在且确实造成了困难；regardless of 是「不管、不论」，把某个因素整个排除在外，不含「仍然克服了」的意味。",
+        "l1_interference": "*Despite of your opinion, we will proceed.* → Regardless of your opinion, we will proceed."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+4+2+3+5+1)/6=3.0 → D0=1+0.9×3.0=3.70；S0=2.5×e^(-0.35×(3.0-2))=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

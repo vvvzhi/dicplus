@@ -1,0 +1,94 @@
+{
+  "headword": "tell",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "同事把会议改期这件事「告诉」了你。「告知对象在前、内容在后」的动词是？",
+      "answer": "tell",
+      "distractors": [
+        { "word": "say", "why_wrong": "say 先接内容（say sth to sb），人要用 to 引出，不能直接说 *say me*" },
+        { "word": "speak", "why_wrong": "speak 是不及物的「说话」，不接「告诉谁」这个宾语" },
+        { "word": "inform", "why_wrong": "inform 要接 of 或 about（inform sb of sth），且偏正式公文语域" }
+      ],
+      "grading": ["是否给出 tell", "是否与 say（先接内容）区分", "过去式 told"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "He ____ me the meeting had been moved to Thursday.",
+      "answer": "told",
+      "distractors": [
+        { "word": "said", "why_wrong": "said 不能直接接人作宾语，*said me* 不成立，须说 said to me" },
+        { "word": "spoke", "why_wrong": "spoke me 不成立，speak 不接「告诉谁」" },
+        { "word": "talked", "why_wrong": "talked me 也不成立，talk 需带 to/with" }
+      ],
+      "grading": ["tell sb sth 双宾语结构", "过去式 told，不是 *telled*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你想请对方「老实说，你觉得这份初稿怎么样」。用 tell 写一句英文。",
+      "answer": "Tell me honestly what you think of the draft.",
+      "distractors": [],
+      "grading": [
+        "tell sb + 疑问从句，人紧跟动词",
+        "没有写成 *Say me honestly*",
+        "语气是请求式的祈使句"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这对双胞胎连老师都分不清。用 can't ____ them apart 这个说法，填哪个动词？",
+      "answer": "tell",
+      "distractors": [
+        { "word": "say", "why_wrong": "say 不能构成 *say them apart*，它不表示「凭外观辨认」" },
+        { "word": "know", "why_wrong": "know 是已经知道，不含「从迹象里辨认出来」这层动作" },
+        { "word": "notice", "why_wrong": "notice 是注意到，双胞胎同时在场时才成立；这里说的是分辨两个人" }
+      ],
+      "grading": ["tell sb/sth apart 这一固定短语", "是否知道该义常与 can / can't 连用"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "You can ____ he has been running from the sweat on his shirt.",
+      "answer": "tell",
+      "distractors": [
+        { "word": "say", "why_wrong": "you can say 后面不接「看出来」这层推断；此处是凭迹象判断" },
+        { "word": "speak", "why_wrong": "speak 不表示「看得出」，也不接 that 从句作宾语" },
+        { "word": "know", "why_wrong": "know 是已经知道，不是「从迹象判断出来」" }
+      ],
+      "grading": ["you can tell that 推断句型", "与 say / speak 的语义分工"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "护士「让」他卧床两天。「吩咐某人做某事」的动词是？",
+      "answer": "tell",
+      "distractors": [
+        { "word": "say", "why_wrong": "say 不能接不定式作宾语补足语，*say sb to do* 结构不成立" },
+        { "word": "speak", "why_wrong": "speak 不接 sb to do 这种结构" },
+        { "word": "ask", "why_wrong": "ask sb to do 是请求，护士的吩咐没有选择的余地" }
+      ],
+      "grading": ["tell sb to do sth 结构", "与 ask（请求）的语气差别"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "I ____ you not to leave the door open.",
+      "answer": "told",
+      "distractors": [
+        { "word": "said", "why_wrong": "said you not to leave 结构不成立，say 不接不定式补语" },
+        { "word": "asked", "why_wrong": "asked 也可通，但此处是抱怨对方没听话，语气上 told 更贴合" },
+        { "word": "tell", "why_wrong": "此处是过去已经说过，需要 told，原形不成立" }
+      ],
+      "grading": ["tell sb not to do sth 的否定不定式", "过去式 told"],
+      "conceal_until_answer": true
+    }
+  ]
+}

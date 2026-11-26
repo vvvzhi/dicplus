@@ -1,0 +1,68 @@
+{
+  "headword": "say",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "争执之后她一句话没说就走了。「用话把内容表达出来」这个动词是？",
+      "answer": "say",
+      "distractors": [
+        { "word": "tell", "why_wrong": "tell 必须带上听的人（tell sb sth）；此处只强调内容，没有对象" },
+        { "word": "speak", "why_wrong": "speak 强调开口的能力或行为，通常不接具体内容作宾语" },
+        { "word": "talk", "why_wrong": "talk 是不及物的「交谈」，要带内容得用 about，不能直接接 nothing" }
+      ],
+      "grading": ["是否给出 say", "是否与 tell（需要人作宾语）区分", "过去式 said"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "She ____ nothing and walked out of the room.",
+      "answer": "said",
+      "distractors": [
+        { "word": "told", "why_wrong": "told 后面必须跟人（told me nothing）；此处 nothing 直接作宾语，缺听者" },
+        { "word": "spoke", "why_wrong": "spoke nothing 不是地道说法，speak 通常不带内容宾语" },
+        { "word": "talked", "why_wrong": "talked 不及物，不能直接接 nothing 作宾语" }
+      ],
+      "grading": ["say + 内容作宾语", "过去式 said，不是 *sayd*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你要把医生的话转述给家人：「医生对我说要多休息」。用 say 写一句英文。",
+      "answer": "The doctor said to me that I should rest more.",
+      "distractors": [],
+      "grading": [
+        "人必须用 to 引出：said to me",
+        "没有写成 *said me* 这类把 say 当双宾语动词的错句",
+        "从句结构完整（that I should rest more）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "博物馆门口的牌子上「写着」五点关门。这个用于书面内容的动词是？",
+      "answer": "says",
+      "distractors": [
+        { "word": "writes", "why_wrong": "write 的主语必须是人；物作主语时英文固定用 say" },
+        { "word": "tells", "why_wrong": "tell 需要人作宾语，牌子不能 tell 某人" },
+        { "word": "speaks", "why_wrong": "speak 不表示书面材料上「写着」，主语也不能是 sign" }
+      ],
+      "grading": ["the sign says 这一固定说法", "第三人称单数 says"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "It ____ here that the train is delayed by twenty minutes.",
+      "answer": "says",
+      "distractors": [
+        { "word": "writes", "why_wrong": "it writes here 不成立，书面显示用 says" },
+        { "word": "tells", "why_wrong": "tells 后面必须跟人，这里没有告知对象" },
+        { "word": "say", "why_wrong": "主语 it 是第三人称单数，需要 says" }
+      ],
+      "grading": ["it says here that 这一固定句型", "主谓一致"],
+      "conceal_until_answer": true
+    }
+  ]
+}

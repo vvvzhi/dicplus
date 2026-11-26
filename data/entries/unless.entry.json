@@ -1,0 +1,90 @@
+{
+  "headword": "unless",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ənˈles/",
+    "amE": "/ənˈles/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "concession and contrast",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conj.",
+      "is_prototype": true,
+      "definition_en": "except if something happens or is true; if not",
+      "definition_zh": "除非（= if not，指出唯一的例外条件）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["unless + 一般现在时", "unless + 从句（不加 not）", "unless otherwise stated"]
+      },
+      "examples": [
+        {
+          "en": "The event will go ahead unless it rains.",
+          "zh": "除非下雨，活动照常举行。",
+          "context": "活动通知"
+        },
+        {
+          "en": "You cannot enter unless you have a ticket.",
+          "zh": "没有票不能进场。",
+          "context": "场馆门口"
+        }
+      ],
+      "chunks": ["unless it rains", "unless otherwise stated", "unless you have", "not ... unless"],
+      "translation_type": "近义词",
+      "note": "unless 本身已经含否定（= if not），所以从句里不能再用 not：*unless you don't have a ticket* 等于「除非你没票」，意思反了。另外从句用一般现在时表将来，与 if 从句规则相同：*unless it will rain* 是错的。"
+    }
+  ],
+  "memory": {
+    "core_image": "一扇只留一个缝的门：除了这一种情况，其余一律挡住。",
+    "mnemonic": {
+      "text": "un（否定）+ less（少）：条件少了一个就不成立。把 unless 直接换成 if not 读一遍，句子意思不变，就知道从句里不该再有 not 了。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["if not", "except if", "apart from when"],
+      "antonyms": ["if", "provided that"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "中古英语 on lesse that「在更少的情况下」"
+    },
+    "contrast": [
+      {
+        "with": "if not",
+        "distinction": "两者同义，可以互换；但 unless 更书面，且只能引导条件从句，不能像 if not 那样接名词或短语（*unless the rain* 不成立）。",
+        "l1_interference": "*Unless the rain, we will go.* → Unless it rains, we will go. / If not for the rain, ..."
+      },
+      {
+        "with": "if",
+        "distinction": "if 是中性条件，正反都可能；unless 只保留「不满足条件」这一种例外。说 unless 就等于把条件反过来说，所以从句不能再加 not。",
+        "l1_interference": "*I won't go unless you don't come with me.* → I won't go unless you come with me."
+      },
+      {
+        "with": "until",
+        "distinction": "unless 讲条件（是否发生），until 讲时间（到什么时候为止）。中文「除非」和「直到」不会混，但英文拼写与发音接近，学习者常看错。",
+        "l1_interference": "*Wait here unless I come back.* （想说等到我回来）→ Wait here until I come back."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+4+2+3+5+1)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×(2.83-2))=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

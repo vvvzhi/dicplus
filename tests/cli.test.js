@@ -279,7 +279,9 @@ test('export：--all 导出整库，无参数时给出用法', async () => {
     const out = join(root, 'all.apkg');
     const r = await run(['export', '--all', '-o', out]);
     assert.equal(r.code, 0, r.out);
-    assert.match(r.out, /整库导出：50 个词条/);
+    // 数字刻意不写死：每加一批词都会变，写死只会让人反复改测试而不是看结果。
+    // 这里守的是「读到了整库、并且确实报出词条数与卡片数」。
+    assert.match(r.out, /整库导出：\d+ 个词条/);
     assert.match(r.out, /\d+ 张卡/);
 
     const empty = await run(['export']);

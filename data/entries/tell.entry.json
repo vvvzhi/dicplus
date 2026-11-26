@@ -1,0 +1,165 @@
+{
+  "headword": "tell",
+  "pos_forms": [
+    { "form": "told", "tag": "past" },
+    { "form": "told", "tag": "pp" },
+    { "form": "tells", "tag": "3sg" },
+    { "form": "telling", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/tel/",
+    "amE": "/tel/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "speaking and reporting",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to give someone information by speaking to them",
+      "definition_zh": "告诉（把信息说给人听）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["tell sb sth", "tell sb about sth", "tell sb that ...", "tell sb to do sth"]
+      },
+      "examples": [
+        {
+          "en": "He told me the meeting had been moved to Thursday.",
+          "zh": "他告诉我会议改到周四了。",
+          "context": "同事转告"
+        },
+        {
+          "en": "Tell me honestly what you think of the draft.",
+          "zh": "老实说，你觉得这份初稿怎么样。",
+          "context": "改稿"
+        }
+      ],
+      "chunks": ["tell sb sth", "tell sb about sth", "tell sb to do sth", "tell the truth"],
+      "translation_type": "近义词",
+      "note": "必须是「告知对象 + 内容」的结构：tell sb sth 双宾语，或 tell sb about sth。所以 I told him the news 对，*I told the news* 错——缺了听的人。这一点与 say 正好相反。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to recognize or know something from what you see or hear",
+      "definition_zh": "辨别出、看得出（凭外观或声音认出来）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["can tell the difference", "tell A from B", "you can tell that ..."]
+      },
+      "examples": [
+        {
+          "en": "It is hard to tell the twins apart, even for their teacher.",
+          "zh": "这对双胞胎很难分辨，连老师都分不清。",
+          "context": "学校"
+        },
+        {
+          "en": "You can tell he has been running from the sweat on his shirt.",
+          "zh": "看他衬衫上的汗就知道他刚跑过步。",
+          "context": "健身房"
+        }
+      ],
+      "chunks": ["tell the difference", "tell A from B", "tell the twins apart", "you can tell that"],
+      "translation_type": "近义词",
+      "note": "这个义项几乎总带 can 或 could：you can tell / I can't tell。中文「分得清 / 看得出」都是可能性的判断，英文用 tell 时也相应加上情态动词。"
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to order or advise someone to do something",
+      "definition_zh": "吩咐、让（某人做某事）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["tell sb to do sth", "tell sb not to do sth", "do as you are told"]
+      },
+      "examples": [
+        {
+          "en": "The nurse told him to stay in bed for two days.",
+          "zh": "护士让他卧床两天。",
+          "context": "医院"
+        },
+        {
+          "en": "I told you not to leave the door open.",
+          "zh": "我跟你说过别把门开着。",
+          "context": "家里"
+        }
+      ],
+      "chunks": ["tell sb to do sth", "tell sb not to do sth", "do as you are told"],
+      "translation_type": "近义词",
+      "note": "否定式必须是否定不定式：tell sb not to do，不能说 *tell sb to not do* 之外的形式，也不能 *tell sb don't do*——后者结构直接不成立。"
+    }
+  ],
+  "memory": {
+    "core_image": "一句话递到具体某个人耳朵里，落点是人。",
+    "mnemonic": {
+      "text": "tell 的结构是「人 + 话」：tell me a story。say 的结构是「话（+ to 人）」：say a story to me。记句子而不是记中文释义——中文都译「说」，靠句子结构才能分开。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["inform", "notify", "relate"],
+      "antonyms": ["hide", "conceal"],
+      "hyponyms": ["tell off", "tell apart"],
+      "derivatives": ["telling", "teller"],
+      "root_affix": "古英语 tellan「计数、叙述」，与 tale 同源"
+    },
+    "contrast": [
+      {
+        "with": "say",
+        "sense_id": "s1",
+        "distinction": "tell 必须有人作宾语（tell sb sth），say 必须有内容作宾语（say sth to sb）。一句话记住：tell 先找人，say 先找话。",
+        "l1_interference": "*She told that she was tired.* → She said that she was tired."
+      },
+      {
+        "with": "speak",
+        "sense_id": "s1",
+        "distinction": "speak 是不及物的「说话」或接语言名（speak Chinese），不接「告诉谁」。tell 一定要有听的人。",
+        "l1_interference": "*He spoke me the truth.* → He told me the truth."
+      },
+      {
+        "with": "say",
+        "sense_id": "s3",
+        "distinction": "吩咐、让某人做事只能用 tell sb to do；say 不能接不定式作宾语补足语，*said me to go* 不成立。",
+        "l1_interference": "*The nurse said him to stay in bed.* → The nurse told him to stay in bed."
+      },
+      {
+        "with": "say",
+        "sense_id": "s2",
+        "distinction": "「看得出、分辨出」只能用 tell，而且几乎总带 can / could；say 完全不表达这个意思，*I can say he is tired* 是「我可以说他累了」，不是「我看得出」。",
+        "l1_interference": "*I can say from his face that he is tired.* → I can tell from his face that he is tired."
+      },
+      {
+        "with": "ask",
+        "sense_id": "s3",
+        "distinction": "tell sb to do 是吩咐，对方没有选择；ask sb to do 是请求，语气客气。对上级或客户用 tell 会显得冒犯。",
+        "l1_interference": "*I told my manager to send me the file.* （对上级不妥）→ I asked my manager to send me the file."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+1+1+3+5+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×(2.33-2))=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

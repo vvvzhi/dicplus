@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
+import { readdirSync, readFileSync } from 'node:fs';
 import { spawn } from 'node:child_process';
 import { mkdtemp, rm, writeFile, mkdir } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
@@ -201,4 +202,59 @@ test('detectCircular：屈折形式也算循环', () => {
   assert.equal(detectCircular('a pleasant surprise', 'bargain'), null);
   assert.equal(detectCircular('', 'bargain'), null);
   assert.equal(detectCircular('a deal', ''), null);
+});
+
+// ---------------------------------------------------------------- 扩展词表
+
+test('sample 脚本：--list 可以换一份词表，并在输出里标出文件名', async () => {
+  const r = await run(['--list', 'tools/batch2.json', '--entries', join(tmpdir(), 'definitely-missing-xyz'), '--json']);
+  const json = JSON.parse(r.out);
+  assert.equal(json.list, 'batch2.json');
+  assert.equal(json.total, 12);
+  assert.equal(json.written, 0);
+});
+
+test('sample 脚本：--list 也接受裸文件名（按 tools/ 找）', async () => {
+  const r = await run(['--list', 'batch2.json', '--entries', join(tmpdir(), 'definitely-missing-xyz'), '--json']);
+  assert.equal(r.code, 0);
+  assert.equal(JSON.parse(r.out).total, 12);
+});
+
+test('sample 脚本：--list 指向不存在的文件时给出明确错误', async () => {
+  const r = await run(['--list', 'no-such-list.json']);
+  assert.equal(r.code, 1);
+  assert.match(r.out, /no-such-list\.json/);
+});
+
+test('sample 脚本：扩展词表的覆盖率门槛同样生效', async () => {
+  const base = await entry();
+  await withEntries([{ ...base, headword: 'borrow' }], async (dir) => {
+    const r = await run(['--list', 'tools/batch2.json', '--entries', dir, '--min-coverage', '100']);
+    assert.equal(r.code, 1, '只写了 1/12 不该通过 100% 门槛');
+    assert.match(r.out, /低于阈值/);
+  });
+});
+
+test('每份词表都必须 100% 覆盖：扩词不许先列词后慢慢补', async () => {
+  // 门槛的价值来自「会失败」。第一份词表写满之后，--min-coverage 100 就永远通过；
+  // 扩词若只加数据不加词表，覆盖检查会静默失效。这条测试要求 tools/ 下每一份
+  // 词表都在 data/entries 里有对应词条，新一批词一列出来就必须当天写完。
+  const toolsDir = new URL('../tools/', import.meta.url);
+  const entryDir = new URL('../data/entries/', import.meta.url);
+  const lists = readdirSync(toolsDir).filter((f) => f.endsWith('.json'));
+  assert.ok(lists.length >= 2, `应有至少两份词表，实际 ${lists.join(', ')}`);
+
+  const written = new Set(
+    readdirSync(entryDir)
+      .filter((f) => f.endsWith('.entry.json'))
+      .map((f) => JSON.parse(readFileSync(new URL(f, entryDir), 'utf8')).headword?.toLowerCase())
+      .filter(Boolean),
+  );
+
+  for (const file of lists) {
+    const doc = JSON.parse(readFileSync(new URL(file, toolsDir), 'utf8'));
+    if (!Array.isArray(doc?.words)) continue;
+    const missing = doc.words.map((w) => w.word.toLowerCase()).filter((w) => !written.has(w));
+    assert.deepEqual(missing, [], `${file} 里这些词还没写：${missing.join('、')}`);
+  }
 });

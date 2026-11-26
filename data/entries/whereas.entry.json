@@ -1,0 +1,90 @@
+{
+  "headword": "whereas",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌweərˈæz/",
+    "amE": "/ˌwerˈæz/"
+  },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "concession and contrast",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conj.",
+      "is_prototype": true,
+      "definition_en": "used to compare two facts and show how they are different",
+      "definition_zh": "而、然而（把两件事并置对比，正式书面语）",
+      "register": ["正式"],
+      "grammar": {
+        "colligation": ["A ..., whereas B ...", "whereas + 从句", "逗号 + whereas"]
+      },
+      "examples": [
+        {
+          "en": "The north of the country is dry, whereas the south gets heavy rain.",
+          "zh": "这个国家北部干燥，而南部雨量很大。",
+          "context": "地理教材"
+        },
+        {
+          "en": "He earns far more than his brother, whereas she works fewer hours.",
+          "zh": "他挣得比他哥哥多得多，而她工作时间更短。",
+          "context": "家庭讨论"
+        }
+      ],
+      "chunks": ["..., whereas ...", "whereas in contrast", "whereas the opposite is true"],
+      "translation_type": "近义词",
+      "note": "whereas 是**对比**不是**让步**：它并置两个不同的事实，不表示「虽然」。中文「而」可以既表对比也表递进，所以常被误用来替代 although。另外它几乎只用于书面与正式报告，口语里说 while 或 but 更自然。"
+    }
+  ],
+  "memory": {
+    "core_image": "两张表并排贴在墙上，一行对一行地比。",
+    "mnemonic": {
+      "text": "where + as：在「哪儿」这件事上，一边是这样，另一边是那样。whereas 的核心是「并排比较」，所以它一定需要前后两件事彼此对照，而不是一件事压过另一件。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["while", "in contrast", "on the other hand"],
+      "antonyms": ["similarly", "likewise"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "中古英语 wher + as「哪里如此」"
+    },
+    "contrast": [
+      {
+        "with": "although",
+        "distinction": "whereas 是对比（两件事不同），although 是让步（一件事本该阻碍另一件却没阻碍）。说 whereas 时两件事都成立、都重要；说 although 时主句才是重点。",
+        "l1_interference": "*Whereas it was raining, the match went ahead.* → Although it was raining, the match went ahead."
+      },
+      {
+        "with": "while",
+        "distinction": "while 既能表对比也能表时间「当……时」，口语中可替代 whereas；whereas 只有对比义，且更书面。需要明确「同时发生」时只能用 while。",
+        "l1_interference": "*Whereas I was cooking, the phone rang.* （想表同时）→ While I was cooking, the phone rang."
+      },
+      {
+        "with": "but",
+        "distinction": "but 是句内转折，语气轻、可用于任何语域；whereas 要求两边结构对称、内容可比，是分析性写作的标志。日常口语用 whereas 会显得生硬。",
+        "l1_interference": "*It's cheap whereas I don't like it.* （不是对比，是转折）→ It's cheap, but I don't like it."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(4+4+3+3+4+1)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×(3.17-2))=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

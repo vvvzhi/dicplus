@@ -1,0 +1,126 @@
+{
+  "headword": "lend",
+  "pos_forms": [
+    { "form": "lent", "tag": "past" },
+    { "form": "lent", "tag": "pp" },
+    { "form": "lends", "tag": "3sg" },
+    { "form": "lending", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/lend/",
+    "amE": "/lend/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "borrowing and lending",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to give something to someone for a time, expecting to get it back",
+      "definition_zh": "借出、借给（把东西给别人用，之后要收回）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["lend sb sth", "lend sth to sb", "lend money at interest"]
+      },
+      "examples": [
+        {
+          "en": "My neighbour lent me a drill for the weekend.",
+          "zh": "邻居把电钻借给我用了一个周末。",
+          "context": "邻里互助"
+        },
+        {
+          "en": "The bank will not lend money without a credit check.",
+          "zh": "银行不做信用审查就不放贷。",
+          "context": "银行柜台"
+        }
+      ],
+      "chunks": ["lend sb sth", "lend sth to sb", "lend money at interest"],
+      "translation_type": "近义词",
+      "note": "方向与 borrow 相反：主语是给出东西的一方。可以接双宾语（lend me your pen），也可以用 to（lend your pen to me），但代词必须紧跟在动词后：lend it to me，不说 *lend to me it*。lent 是过去式和过去分词，不是 *lended*。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to be naturally suitable for a particular use or kind of treatment",
+      "definition_zh": "（事物）适合（某种用途、处理方式），常用于 lend itself to",
+      "register": ["正式"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["lend itself to sth/doing sth", "lend itself well to"]
+      },
+      "examples": [
+        {
+          "en": "The old house lends itself to conversion into a small hotel.",
+          "zh": "这栋老房子很适合改造成小旅馆。",
+          "context": "房产中介"
+        },
+        {
+          "en": "Her style of writing does not lend itself to short summaries.",
+          "zh": "她的写法不适合压缩成简短摘要。",
+          "context": "编辑反馈"
+        }
+      ],
+      "chunks": ["lend itself to sth", "lend itself well to", "does not lend itself to"],
+      "translation_type": "无对应词",
+      "note": "中文没有单词对应，只能译成「适合」「便于」。这是评价性说法，主语通常是物或做法，不能是人：*He lends himself to hard work* 不成立。"
+    }
+  ],
+  "memory": {
+    "core_image": "把电钻递到别人手里，心里记着周末要拿回来。",
+    "mnemonic": {
+      "text": "lend 的 l 像一条伸出去的手臂：手往外递，所以是「借出」。borrow 的 b 像把东西往怀里抱（借入）。两个词的首字母就是方向。",
+      "strategy": "语义联想",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": ["loan", "advance"],
+      "antonyms": ["borrow", "keep"],
+      "hyponyms": [],
+      "derivatives": ["lender", "lending"],
+      "root_affix": "古英语 lǣnan「出借」，与 loan 同源"
+    },
+    "contrast": [
+      {
+        "with": "borrow",
+        "sense_id": "s1",
+        "distinction": "lend 是给出，borrow 是取得。中文「借」不分方向，所以中国学习者最常说的错句是把 borrow 当双宾语动词用。判断方法：句子主语是物品的新主人还是原主人。",
+        "l1_interference": "*He borrowed me his bike for the afternoon.* → He lent me his bike for the afternoon."
+      },
+      {
+        "with": "loan",
+        "sense_id": "s1",
+        "distinction": "loan 作动词多见于美式英语与金融语境（loan sb money、bank loans），金额大、期限正式；日常小物件仍旧用 lend。英式英语里 loan 基本只作名词。",
+        "l1_interference": "*Could you loan me your eraser?* （英式语境不自然）→ Could you lend me your eraser?"
+      },
+      {
+        "with": "suit",
+        "sense_id": "s2",
+        "distinction": "lend itself to 是固定说法，主语是物，后面直接跟名词或动名词；suit 后面不能接 to do，也不能用 itself。中文都译成「适合」，但句法完全不同。",
+        "l1_interference": "*The novel suits to be filmed.* → The novel lends itself to being filmed."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+1+4+5+2)/6=2.67 → D0=1+0.9×2.67=3.4；S0=2.5×e^(-0.35×(2.67-2))=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

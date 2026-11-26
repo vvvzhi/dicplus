@@ -1,0 +1,154 @@
+{
+  "headword": "watch",
+  "pos_forms": [
+    { "form": "watched", "tag": "past" },
+    { "form": "watched", "tag": "pp" },
+    { "form": "watches", "tag": "3sg" },
+    { "form": "watching", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/wɒtʃ/",
+    "amE": "/wɑːtʃ/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "sight and attention",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to look at something for a period of time, paying attention to what happens",
+      "definition_zh": "观看、注视（持续把注意力放在会变化的画面上）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["watch TV", "watch a match", "watch sb do sth", "watch sb doing sth"]
+      },
+      "examples": [
+        {
+          "en": "We watched the match at a bar near the station.",
+          "zh": "我们在车站附近的一家酒吧看了那场比赛。",
+          "context": "看球"
+        },
+        {
+          "en": "She watched the kettle until it boiled.",
+          "zh": "她盯着水壶，直到水烧开。",
+          "context": "厨房"
+        }
+      ],
+      "chunks": ["watch TV", "watch a match", "watch sb doing sth", "watch out"],
+      "translation_type": "近义词",
+      "note": "watch 的对象通常是「会动的、有过程的」：比赛、电视、孩子、水壶。静态的东西不必守着看，用 look at 更自然。中文「看」一个词通吃，所以最容易出的错是 *see TV*——see 没有持续这层。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to be careful about something, especially something that might cause harm",
+      "definition_zh": "当心、留意（可能出问题的事）",
+      "register": ["口语"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["watch your step", "watch your language", "watch what you say"]
+      },
+      "examples": [
+        {
+          "en": "Watch your step—the floor is wet.",
+          "zh": "小心脚下，地板是湿的。",
+          "context": "保洁提醒"
+        },
+        {
+          "en": "Watch your language at the dinner table.",
+          "zh": "吃饭的时候说话注意点。",
+          "context": "家里"
+        }
+      ],
+      "chunks": ["watch your step", "watch your language", "watch what you say", "watch it"],
+      "translation_type": "近义词",
+      "note": "这个义项是祈使句的固定说法，宾语多是 step / language / mouth 这类具体的点，不接从句。中文「小心」能接任何内容，英文这里只能是几个固定搭配。"
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a small clock that you wear on your wrist",
+      "definition_zh": "手表（戴在手腕上的）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["wear a watch", "my watch is fast", "set a watch"]
+      },
+      "examples": [
+        {
+          "en": "My watch is five minutes fast, so I'm always early.",
+          "zh": "我的表快五分钟，所以我总是早到。",
+          "context": "上班路上"
+        }
+      ],
+      "chunks": ["wear a watch", "my watch is fast", "set your watch"],
+      "translation_type": "近义词",
+      "note": "手表是 watch，钟或挂钟是 clock。中文「表」和「钟」分得清楚，英文也分得清楚，只是「看时间」这个动作都用 check the time。"
+    }
+  ],
+  "memory": {
+    "core_image": "眼睛跟着画面走，画面一变，注意力就跟上。",
+    "mnemonic": {
+      "text": "watch 有「守」的意思（watchman 是守夜人、watchdog 是看门狗）：守着不离开，就是持续看。守住时间的东西就是手表——同一层「持续盯住」。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["observe", "view", "monitor"],
+      "antonyms": ["ignore", "look away"],
+      "hyponyms": ["watch out", "watch over", "watch for"],
+      "derivatives": ["watcher", "watchful"],
+      "root_affix": "古英语 wæccan「保持清醒、守卫」"
+    },
+    "contrast": [
+      {
+        "with": "see",
+        "sense_id": "s1",
+        "distinction": "watch 有持续过程、需要注意力；see 是画面自己进来。看电视、看比赛用 watch，路上看见熟人用 see。",
+        "l1_interference": "*I saw TV all evening.* → I watched TV all evening."
+      },
+      {
+        "with": "look",
+        "sense_id": "s1",
+        "distinction": "look at 是「把目光投过去看一眼」，可以是静态的、瞬时的；watch 一定是持续且对象在变化。看一幅画用 look at，看一场戏用 watch。",
+        "l1_interference": "*Let's watch at the map.* → Let's look at the map."
+      },
+      {
+        "with": "be careful",
+        "sense_id": "s2",
+        "distinction": "watch 后面必须紧跟一个具体对象（step / language / head），是祈使句里的固定搭配；泛指「小心」用 be careful，它可以直接单独成句，也可以接 of / with。中文「小心！」两个字就能说，英文不能只说 *Watch!*。",
+        "l1_interference": "*Watch! The road is icy.* → Be careful—the road is icy. / Watch your step."
+      },
+      {
+        "with": "clock",
+        "sense_id": "s3",
+        "distinction": "watch 戴在手腕上，clock 挂墙或摆在桌上。中文「钟表」是合称，英文不能混用：a clock on the wall、a watch on my wrist。",
+        "l1_interference": "*There is a watch on the wall.* → There is a clock on the wall."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+2+3+4+3)/6=2.5 → D0=1+0.9×2.5=3.25；S0=2.5×e^(-0.35×(2.5-2))=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

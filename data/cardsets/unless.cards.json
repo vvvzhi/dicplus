@@ -1,0 +1,42 @@
+{
+  "headword": "unless",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "「除非下雨，活动照常举行」——等于 if not 的那个连词是？",
+      "answer": "unless",
+      "distractors": [
+        { "word": "although", "why_wrong": "although 表让步「虽然」，不表「除非」这种唯一例外" },
+        { "word": "whereas", "why_wrong": "whereas 表两件事对比，不表条件" },
+        { "word": "until", "why_wrong": "until 讲时间「到……为止」，不表条件" }
+      ],
+      "grading": ["是否给出 unless", "是否知道它等于 if not"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The event will go ahead ____ it rains.",
+      "answer": "unless",
+      "distractors": [
+        { "word": "until", "why_wrong": "until it rains 是「直到下雨为止」，与「除非」的条件义不同" },
+        { "word": "although", "why_wrong": "although it rains 是「虽然下雨」，语义相反" },
+        { "word": "despite", "why_wrong": "despite 后面不能跟从句" }
+      ],
+      "grading": ["unless + 一般现在时表将来", "是否理解「除非」这一层"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：场馆规定「没有票不能进」。用 unless 写一句英文。",
+      "answer": "You cannot enter unless you have a ticket.",
+      "distractors": [],
+      "grading": [
+        "主句已是否定，unless 从句不再加 not",
+        "没有写成 *unless you don't have a ticket*",
+        "unless 从句用一般现在时"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

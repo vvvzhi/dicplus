@@ -1,0 +1,42 @@
+{
+  "headword": "whereas",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "「这个国家北部干燥，而南部雨量很大」——把两件不同的事实并置对比的正式连词是？",
+      "answer": "whereas",
+      "distractors": [
+        { "word": "although", "why_wrong": "although 是让步（一件本该阻碍另一件），不是两件事并置对比" },
+        { "word": "unless", "why_wrong": "unless 表条件例外，与对比无关" },
+        { "word": "despite", "why_wrong": "despite 是介词，不能连接两个从句" }
+      ],
+      "grading": ["是否给出 whereas", "是否知道它是对比而非让步"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The north of the country is dry, ____ the south gets heavy rain.",
+      "answer": "whereas",
+      "distractors": [
+        { "word": "although", "why_wrong": "although 会让南部变成「本该妨碍北部」的让步，逻辑不对" },
+        { "word": "unless", "why_wrong": "unless 表条件，此处是南北对照" },
+        { "word": "despite", "why_wrong": "despite 是介词，后面不能接 the south gets heavy rain 这样的从句" }
+      ],
+      "grading": ["逗号 + whereas 引出对照分句", "两边结构对称"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：报告里要对比两种人群——A 组每天睡八小时，B 组只睡五小时。用 whereas 写一句英文。",
+      "answer": "Group A sleeps eight hours a night, whereas Group B gets only five.",
+      "distractors": [],
+      "grading": [
+        "whereas 前有逗号，连接两个完整分句",
+        "两边内容是可比的同类事实",
+        "未把 whereas 当成 although 用"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

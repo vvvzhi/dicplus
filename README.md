@@ -38,8 +38,9 @@ docs/cards.md                题库说明（结构、校验规则、干扰项做
 docs/study.md                学习会话说明（目录、交互、学习步骤、解锁门槛、统计）
 .github/workflows/ci.yml     CI：测试 + 校验 + 抽检覆盖率
 tools/verify_apkg.py         独立校验 .apkg（Python 标准库）
-tools/sample.js              50 词抽检：维度覆盖率 + 一票否决
-tools/sample50.json          抽检词表（50 词 / 10 维度）
+tools/sample.js              抽检：维度覆盖率 + 一票否决（--list 换词表）
+tools/sample50.json          验收集词表（50 词 / 10 维度）
+tools/batch2.json            扩展集词表（12 词 / 3 维度：方向、言说、让步）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -48,7 +49,8 @@ tests/                       单元测试（Node 内置 runner，零依赖）
 ```bash
 npm test                                       # 全部测试
 npm run validate                               # 词条 + 题库：0 error
-npm run sample -- --min-coverage 100           # 50 词抽检：覆盖率 100% + 0 否决
+npm run sample -- --min-coverage 100           # 验收集 50 词：覆盖率 100% + 0 否决
+node tools/sample.js --list tools/batch2.json --min-coverage 100   # 扩展集 12 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -60,8 +62,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三条：`npm test`、
-`npm run validate`、`node tools/sample.js --min-coverage 100`。
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样四条：`npm test`、
+`npm run validate`、验收集抽检、扩展集抽检。两份词表各自卡 100%——第一份写满后
+门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
 
@@ -82,7 +85,7 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三条：`npm test
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（九处值得注意的地方）
+## 设计取舍（十处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -111,6 +114,12 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三条：`npm test
    从来不是解法。`stats` 把它读成**内容问题的信号**：忘到第 4 次就进顽固名单，
    并列出这个词当前的 `mnemonic` 策略与可靠性——谐音类最常失效。
    调度层发现问题，内容层修，这才让「记忆原理落成规则」闭环。
+10. **覆盖率门槛要能失败，否则等于没有。** 50 词验收集写满之后，`--min-coverage 100`
+    就永远通过——数据越加越多，检查却越来越松。所以扩词的正确做法是**新增一份词表**
+    （`tools/batch2.json`），让这一批词在写完之前一直红着；CI 对每份词表分别卡 100%，
+    测试再扫一遍 `tools/*.json` 确认词表里的词都真有文件。第二批刻意补前 50 词
+    的空白：一个介词、连词都没有，而 `*despite of*`、`*although...but*`
+    正是中文负迁移最集中的地方。
 
 ## 扩展方向
 
