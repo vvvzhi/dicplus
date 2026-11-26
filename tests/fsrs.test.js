@@ -212,6 +212,39 @@ test('review：Again 增加 lapses', () => {
   assert.equal(c2.card.lapses, 1);
 });
 
+test('relearn 标记：只有复习卡遗忘才置位，新卡 Again 不算重学', () => {
+  const c0 = createCard({ initial_stability: 2, initial_difficulty: 5 }, new Date('2026-01-01T00:00:00Z'));
+  assert.equal(c0.relearn, false, '新卡不在重学循环');
+
+  // 新卡第一次就 Again：lapses 会 +1，但它从没毕业过，不算重学
+  const fresh = review(c0, 1, { now: c0.due });
+  assert.equal(fresh.card.state, 'learning');
+  assert.equal(fresh.card.lapses, 1);
+  assert.equal(fresh.card.relearn, false);
+
+  // Easy 毕业 → 进入 review，relearn 必须复位
+  const grad = review(c0, 4, { now: c0.due });
+  assert.equal(grad.card.state, 'review');
+  assert.equal(grad.card.relearn, false);
+
+  // 复习卡遗忘 → 进入重学循环
+  const lapse = review(grad.card, 1, { now: new Date('2026-03-01T00:00:00Z') });
+  assert.equal(lapse.card.relearn, true);
+  assert.equal(lapse.outcome.relearning, true);
+
+  // 重学里再按 Again 仍是重学
+  const again = review(lapse.card, 1, { now: lapse.card.due });
+  assert.equal(again.card.relearn, true);
+
+  // 走完学习步骤才毕业 → 复位（默认 1 步，所以先 Good 到下一步再 Good 毕业）
+  const step1 = review(again.card, 3, { now: again.card.due });
+  assert.equal(step1.card.state, 'learning');
+  assert.equal(step1.card.relearn, true, '重学循环里还没毕业时仍然是重学');
+  const done = review(step1.card, 3, { now: step1.card.due });
+  assert.equal(done.card.state, 'review');
+  assert.equal(done.card.relearn, false);
+});
+
 test('review：逾期太久时 needsReview 为 true', () => {
   const c0 = createCard({ initial_stability: 2, initial_difficulty: 5 }, new Date('2026-01-01T00:00:00Z'));
   const c1 = review(c0, 4, { now: new Date('2026-01-01T00:00:00Z') });

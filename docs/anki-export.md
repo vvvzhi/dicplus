@@ -25,8 +25,10 @@ node src/cli.js export examples/bargain.entry.json --deck "雅思核心词" -o i
 | `--entries <目录>` | `--all` 时的词条来源，默认 `data/entries` |
 | `--cards <目录>` | `--all` 时的题库来源，默认 `data/cardsets` |
 | `--state <目录>` | 复习状态来源，默认 `data/state`；目录不存在等于全新导出 |
+| `--history <目录>` | 复习历史来源，默认状态目录的兄弟目录（`data/history`） |
 | `--media <目录>` | 音频相对路径的基准目录，默认当前目录 |
-| `--no-progress` | 不带复习进度，全部按新卡导出 |
+| `--no-progress` | 不带复习进度，全部按新卡导出，也不写 `revlog` |
+| `--no-history` | 只读状态不读历史，`revlog` 退化为最后一条 |
 | `--inspect` | 导出后回读 `.apkg`，打印表结构、模型数、媒体数、每张卡的进度 |
 
 导入 Anki：`文件 → 导入 → 选择 .apkg`。词条会出现在牌组「DicPlus · 英汉记忆词典」下。
@@ -110,18 +112,48 @@ media            {"0": "dicplus-bargain-brE.mp3", "1": "dicplus-bargain-amE.mp3"
 |---|---|
 | 无 `lastReview` | `type=0 queue=0`，`due` = 队列位置 |
 | `state=learning` | `type=1 queue=1`，`due` = unix 秒，`left=1` |
+| `state=learning` 且 `relearn=true` | `type=3 queue=1`（重学），其余同上 |
 | `state=review` | `type=2 queue=2`，`due` = 建库日算起的天数，`ivl` = 天数 |
 
 FSRS 的 S/D 写进 `cards.data` 的 JSON：`{"s": …, "d": …, "lrt": …}`。
 这是 Anki 自己也用的字段，导入后它直接接管，不需要重新学一遍。
 
-**`revlog` 只在真实评过分时写。** `data/state` 里现在会记录 `lastGrade`
-（`review()` 每次写入），导出时用它生成一条 history。旧状态没有这个字段时
-就**不写**——编一个假的评分会被 Anki 拿去算 retention 和优化 FSRS 参数，
-比少一条记录危害大得多。
+### 完整复习曲线（`revlog`）
+
+`study` 每作答一次就往 `data/history/<key>.jsonl` 追加一行（只追加、不重写），
+导出时逐行翻成 `revlog`，所以 **Anki 里的复习曲线与本地一致**，不是只留最后一条。
+
+每行记录的字段与 `revlog` 的对应关系：
+
+| history 字段 | `revlog` 列 | 说明 |
+|---|---|---|
+| `at` | `id` | 毫秒时间戳；同毫秒顺延，见下 |
+| `grade` | `ease` | 1–4，只写真评过的 |
+| `stateBefore` + `relearnBefore` | `type` | 0 学习 / 1 复习 / 2 重学，取**作答前**的状态 |
+| `intervalDays` / `intervalMinutes` | `ivl` | 正数=天，负数=秒 |
+| `prevIntervalDays` / `prevIntervalMinutes` | `lastIvl` | 同上 |
+| `difficulty` | `factor` | `((D−1)/9 + 0.1) × 1000`，学习阶段写 0 |
+
+`type` 和 `ivl` 的取值时机不同，这点最容易搞错：Anki 的 `type` 来自
+`current.revlog_kind()`（**作答前**），`ivl` 来自 `next.interval_kind()`（**作答后**）。
+所以「学习卡毕业」这条记录是 `type=0` 配正数天数，不是 `type=1`。
+
+同理，`type=2` 不能用 `lapses > 0` 判定：新卡第一次按 Again 也会 `+lapse`，
+但它从没毕业过，Anki 那边算学习。用状态里的显式 `relearn` 标记才准。
+
+**旧数据兼容。** 只有 `data/state` 没有 `data/history` 时（例如从旧版本升级），
+退化为用状态里的 `lastGrade` 补**一条**记录——这已经是能拿到的最真实信息。
+连 `lastGrade` 都没有就**不写**：编一个假评分会被 Anki 拿去算 retention
+和优化 FSRS 参数，比少一条危害大得多。
 
 `revlog.id` 是毫秒时间戳且为主键。同一毫秒内导出的多张卡自动往后顺延几毫秒，
 避免主键冲突。
+
+### 关掉进度或历史
+
+- `--no-progress`：完全不读 `data/state`，全部导出为新卡。
+- `--no-history`：不读 `data/history`，只用状态补最后一条（仅在想瘦身时用）。
+- `--history <目录>`：历史不在默认的兄弟目录时显式指定。
 
 ## 去重与重复导入
 
@@ -150,13 +182,15 @@ python tools/verify_apkg.py bargain.apkg
 
 会检查：ZIP 完整性、SQLite `integrity_check`、表结构、`col.ver`、每个模型的
 字段数/`sortf`/`req` 下标、`media` 清单与编号条目一一对应（且没有把文件名当条目名）、
-`cards` 状态与 `type/queue/ivl/left/data` 自洽、`revlog` 的 `ease` 与外键、
-guid 唯一、revlog 主键唯一。
+`cards` 状态与 `type/queue/ivl/left/data` 自洽、`revlog` 的 `ease`/`type`/`ivl`/`factor`
+与 `factor` 合法区间、revlog 外键、guid 唯一、revlog 主键唯一。
 
 ## 已知限制
 
 - **不下载在线音频**：`audio` 里写 URL 会被跳过并告警。
-- **进度只映射到「最近一次」**：`data/state` 只存最终状态，不含完整复习历史，
-  所以 `revlog` 只有一条。要完整曲线，得让 `study` 逐次记录历史。
-- **`ivl` 由 `due − lastReview` 反推**：本地状态不单独存间隔；
-  若 `due` 被手工改过，间隔会跟着变。
+- **没有 `data/history` 时只剩最后一条**：从旧版本升级、或手工删掉历史目录时，
+  `revlog` 只能补一条（还得状态里有 `lastGrade`）。往前补历史没有意义——
+  编不出来的就是编不出来。
+- **`ivl` 由 `due − lastReview` 反推**：`cards` 的状态里不单独存间隔；
+  若 `due` 被手工改过，间隔会跟着变。`revlog` 不受影响（它用历史里的真值）。
+- **回答耗时写 0**：`revlog.time` 恒为 0，本仓库不记录每题用时。

@@ -139,7 +139,7 @@ test('persistSession：按卡写入，同一 key 以最后一次为准', async (
     const due = s1.queue[1].repeatAt;
     const s2 = answer(s1, 3, { now: due });
 
-    const written = await persistSession(s2, dir);
+    const { keys: written } = await persistSession(s2, dir);
     assert.equal(written.length, 1);
 
     const files = await readdir(dir);
@@ -169,7 +169,7 @@ test('persistSession：多张卡分别落盘', async () => {
       s = answer(s, 4, { now: new Date(NOW.getTime() + i * 1000) });
     }
 
-    const written = await persistSession(s, dir);
+    const { keys: written } = await persistSession(s, dir);
     assert.equal(written.length, 3);
 
     const state = await loadState(dir);

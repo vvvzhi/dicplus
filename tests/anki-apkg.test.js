@@ -12,6 +12,9 @@ import {
   readMediaMap,
   summarizeApkg,
   scheduleFor,
+  historyFor,
+  revlogKindOf,
+  revlogFactorOf,
   modelIdFor,
   mediaFilename,
   MODEL_FIELDS,
@@ -227,8 +230,8 @@ test('音频缺失或为 URL 时告警但不阻断导出', async () => {
 test('scheduleFor：无状态即新卡，due 为队列位置', () => {
   const s = scheduleFor(null, 1000, 7);
   assert.deepEqual(
-    { type: s.type, queue: s.queue, due: s.due, reps: s.reps, revlog: s.revlog },
-    { type: 0, queue: 0, due: 7, reps: 0, revlog: null },
+    { type: s.type, queue: s.queue, due: s.due, reps: s.reps },
+    { type: 0, queue: 0, due: 7, reps: 0 },
   );
 });
 
@@ -253,18 +256,21 @@ test('scheduleFor：复习卡映射为 type=2/queue=2，S/D 写进 data', () => 
   assert.equal(data.lrt, Math.floor(last.getTime() / 1000));
 });
 
-test('scheduleFor：没有真实评分就不编 revlog', () => {
+test('historyFor：没有真实评分就不编 revlog', () => {
   const last = new Date(NOW.getTime() - 3 * DAY);
   const base = {
     state: 'review', stability: 8, difficulty: 4, reps: 3, lapses: 0,
     lastReview: last, due: new Date(NOW.getTime() + 5 * DAY),
   };
-  assert.equal(scheduleFor(base, 0, 1).revlog, null, '不知道评了几档就不能写历史');
+  assert.deepEqual(historyFor(undefined, base), [], '不知道评了几档就不能写历史');
+  assert.deepEqual(historyFor([], base), [], '空历史同样不该编');
 
-  const withGrade = scheduleFor({ ...base, lastGrade: 4 }, 0, 1);
-  assert.equal(withGrade.revlog.ease, 4);
-  assert.equal(withGrade.revlog.kind, 1);
-  assert.equal(withGrade.revlog.ivl, 8);
+  const rows = historyFor(undefined, { ...base, lastGrade: 4 });
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0].ease, 4);
+  assert.equal(rows[0].kind, 1, '复习卡作答前的状态是 review → type=1');
+  assert.equal(rows[0].ivl, 8);
+  assert.equal(rows[0].factor, revlogFactorOf(4), 'FSRS 难度要压成 0.1–1.1 再乘 1000');
 });
 
 test('scheduleFor：复习卡 overdue 时 due 不出现负数', () => {
@@ -291,8 +297,81 @@ test('scheduleFor：学习卡映射为 type=1/queue=1，due 是 unix 秒', () =>
   assert.equal(s.queue, 1);
   assert.equal(s.due, Math.floor(due.getTime() / 1000), '学习卡 due 必须是时间戳');
   assert.equal(s.left, 1, '还剩 1 个学习步骤');
-  assert.ok(s.revlog.ivl < 0, '学习步骤在 revlog 里用负秒数表示');
-  assert.equal(s.revlog.ease, 3);
+  assert.equal(s.ivl, 0, '学习卡的 cells.ivl 恒为 0');
+});
+
+test('scheduleFor：重学循环里的卡是 type=3，不是 type=1', () => {
+  const last = new Date(NOW.getTime() - 60000);
+  const due = new Date(NOW.getTime() + 9 * 60000);
+  const s = scheduleFor(
+    {
+      state: 'learning', relearn: true, step: 0, stability: 2, difficulty: 4,
+      reps: 3, lapses: 1, lastReview: last, due, lastGrade: 1,
+    },
+    0,
+    1,
+  );
+  assert.equal(s.type, 3, 'Anki 用 CardType::Relearn(3) 区分重学');
+  assert.equal(s.queue, 1, '重学卡与学习卡同在 queue=1');
+});
+
+test('historyFor：学习步骤用负秒数，重学前的记录标 type=2', () => {
+  const at = new Date('2026-11-20T00:00:00Z');
+  const rows = historyFor(
+    [
+      {
+        at: at.toISOString(), grade: 3,
+        stateBefore: null, state: 'learning',
+        prevIntervalDays: 0, prevIntervalMinutes: 0,
+        intervalDays: 10 / 1440, intervalMinutes: 10,
+        difficulty: 4,
+      },
+      {
+        at: new Date(at.getTime() + 600000).toISOString(), grade: 3,
+        stateBefore: 'learning', state: 'review',
+        prevIntervalDays: 0, prevIntervalMinutes: 10,
+        intervalDays: 5, intervalMinutes: null,
+        difficulty: 4,
+      },
+      {
+        at: new Date(at.getTime() + 5 * DAY).toISOString(), grade: 1,
+        stateBefore: 'review', state: 'learning',
+        prevIntervalDays: 5, prevIntervalMinutes: 5 * 1440,
+        intervalDays: 10 / 1440, intervalMinutes: 10,
+        difficulty: 6,
+      },
+    ],
+    null,
+  );
+
+  assert.equal(rows.length, 3);
+  assert.equal(rows[0].ivl, -600, '学习步骤写负秒数');
+  assert.equal(rows[0].kind, 0, '新卡（作答前没有状态）算学习');
+  assert.equal(rows[0].factor, 0, '学习阶段没有 FSRS 难度可写');
+
+  assert.equal(rows[1].ivl, 5, '毕业后写天数');
+  assert.equal(rows[1].kind, 0, '作答前还在 learning → 仍算学习记录');
+  assert.equal(rows[1].factor, revlogFactorOf(4));
+
+  assert.equal(rows[2].ivl, -600, '遗忘后回到分钟级步骤');
+  assert.equal(rows[2].kind, 1, '作答前是 review → 这条是复习记录（type 由前态决定）');
+  assert.equal(rows[2].lastIvl, 5, 'lastIvl 是上一次的天级间隔');
+});
+
+test('revlogKindOf：新卡首次按 Again 不算重学', () => {
+  assert.equal(revlogKindOf(null, false), 0, '新卡第一次作答就是学习');
+  assert.equal(revlogKindOf('learning', false), 0, '学习步骤里也是学习');
+  assert.equal(revlogKindOf('review', false), 1, '复习卡作答即复习');
+  assert.equal(revlogKindOf('learning', true), 2, '重学循环里是重学');
+  assert.equal(revlogKindOf('review', true), 1, '前态是 review 时仍按复习算');
+});
+
+test('revlogFactorOf：FSRS 难度压到 0.1–1.1 区间', () => {
+  assert.equal(revlogFactorOf(1), 100);
+  assert.equal(revlogFactorOf(5), 544);
+  assert.equal(revlogFactorOf(10), 1100);
+  assert.equal(revlogFactorOf(undefined), 0, '没有难度就写 0，与 SM-2 学习记录一致');
+  assert.equal(revlogFactorOf(11), 0, '越界同样退化为 0');
 });
 
 test('导出时带上状态：cards 与 revlog 都反映既有进度', async () => {

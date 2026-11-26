@@ -167,6 +167,14 @@ export function createCard(seed, now = new Date()) {
     state: 'learning',
     /** 当前处于第几步（0 起）；毕业或为 review 时无意义 */
     step: 0,
+    /**
+     * 是否处于「重学」循环（曾经毕业过，又因遗忘回到学习步骤）。
+     *
+     * 只靠 lapses > 0 判断不出来：新卡第一次就按 Again，lapses 也会 +1，
+     * 但它从没毕业过，Anki 那边算 learning（type=0）而不是 relearning（type=2）。
+     * 所以用显式标记，导出 revlog 时才能写对 type。
+     */
+    relearn: false,
     lastReview: null,
     due: new Date(now),
     /** 最近一次评分 1..4；导出到 Anki 的 revlog 要用它，未作答时为 null */
@@ -244,8 +252,10 @@ export function review(card, grade, options = {}) {
           lapses: (card.lapses ?? 0) + (grade === 1 ? 1 : 0),
           state: 'learning',
           step: adv.step,
+          // 重学循环中再按 Again 仍是重学；新卡按 Again 仍只是学习
+          relearn: card.relearn ?? false,
           lastReview: new Date(now),
-        lastGrade: grade,
+          lastGrade: grade,
           due: new Date(now.getTime() + adv.minutes * MINUTE),
         },
         outcome: {
@@ -277,6 +287,8 @@ export function review(card, grade, options = {}) {
         lapses: (card.lapses ?? 0) + (grade === 1 ? 1 : 0),
         state: 'review',
         step: undefined,
+        // 毕业（含从重学毕业）：不再是重学循环
+        relearn: false,
         lastReview: new Date(now),
         lastGrade: grade,
         due: new Date(now.getTime() + intervalDays * 86400000),
@@ -315,6 +327,8 @@ export function review(card, grade, options = {}) {
         lapses: (card.lapses ?? 0) + 1,
         state: 'learning',
         step: 0,
+        // 复习卡遗忘 → 进入重学循环，后续在 learning 里也标着重学
+        relearn: true,
         lastReview: new Date(now),
         lastGrade: grade,
         due: new Date(now.getTime() + first.minutes * MINUTE),
@@ -345,7 +359,8 @@ export function review(card, grade, options = {}) {
       lapses: card.lapses ?? 0,
       state: 'review',
       lastReview: new Date(now),
-        lastGrade: grade,
+      lastGrade: grade,
+      relearn: false,
       due: new Date(now.getTime() + intervalDays * 86400000),
     },
     outcome: {

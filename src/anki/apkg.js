@@ -444,7 +444,7 @@ export async function prepareMedia(notes, opts = {}) {
 const LEARNING_STEP_MINUTES = 10;
 
 /**
- * 把本地复习状态翻译成 Anki 的 cards/revlog 取值。
+ * 把本地复习状态翻译成 Anki 的 cards 取值。
  *
  * 关键语义（Anki 官方 schema）：
  *  - 复习卡 type=2 / queue=2，`due` 是「自建库日算起的天数」，`ivl` 是天数；
@@ -453,8 +453,7 @@ const LEARNING_STEP_MINUTES = 10;
  *  - FSRS 的 S/D 存在 `cards.data` 的 JSON 里（`s` / `d` / `lrt`），
  *    这是 Anki 自己也用的字段，导入后 FSRS 调度能无缝接上。
  *
- * revlog 只在「确实评过分」时写：`lastGrade` 缺失就当没有评分历史。
- * 宁可少一条记录，也不要编一条假的——Anki 会拿它算 retention 与优化参数。
+ * 这里只产出「当前状态」，不产出历史——revlog 由 historyFor 单独生成。
  *
  * @param {object|null} state data/state 里的 srs card
  * @param {number} crtSec 建库时间（秒），复习卡的 due 以此为原点
@@ -462,7 +461,7 @@ const LEARNING_STEP_MINUTES = 10;
  */
 export function scheduleFor(state, crtSec, fallbackDue) {
   if (!state || !state.lastReview) {
-    return { type: 0, queue: 0, due: fallbackDue, ivl: 0, factor: 0, reps: 0, lapses: 0, left: 0, data: '', revlog: null };
+    return { type: 0, queue: 0, due: fallbackDue, ivl: 0, factor: 0, reps: 0, lapses: 0, left: 0, data: '' };
   }
 
   const last = new Date(state.lastReview);
@@ -471,9 +470,6 @@ export function scheduleFor(state, crtSec, fallbackDue) {
   const lapses = Number(state.lapses ?? 0);
   const s = Number(state.stability);
   const d = Number(state.difficulty);
-  /** 只有真实评过分才给 revlog；旧状态可能没有 lastGrade 字段 */
-  const grade = Number(state.lastGrade ?? state.grade);
-  const hasGrade = Number.isInteger(grade) && grade >= 1 && grade <= 4;
 
   if (state.state === 'review' && s > 0 && d >= 1) {
     const ivl = Math.max(1, Math.round((due.getTime() - last.getTime()) / DAY));
@@ -493,36 +489,136 @@ export function scheduleFor(state, crtSec, fallbackDue) {
         d: Number(d.toFixed(3)),
         lrt: Math.floor(last.getTime() / 1000),
       }),
-      revlog: hasGrade ? { at: last, ease: grade, ivl, lastIvl: 0, kind: 1 } : null,
     };
   }
 
-  // 学习阶段：due 必须是 unix 秒，否则 Anki 会把它当成第 N 天
-  const minutesLeft = Math.max(1, Math.round((due.getTime() - last.getTime()) / 60000));
-  // 我们只配了一个学习步骤（10 分钟）：学习卡必然还剩这一步要走，
-  // 因此 left 恒为 1。Anki 也要求学习卡 left ≥ 1，走完就该毕业。
-  const left = 1;
+  // 学习阶段：due 必须是 unix 秒，否则 Anki 会把它当成第 N 天。
+  // 重学循环里的卡在 Anki 是 CardType::Relearn(3)，不是 Learn(1)——两者
+  // 的队列相同（queue=1），但 type 决定统计口径与「重学」计数。
   return {
-    type: 1,
+    type: state.relearn ? 3 : 1,
     queue: 1,
     due: Math.floor(due.getTime() / 1000),
     ivl: 0,
     factor: 2500,
     reps,
     lapses,
-    left,
+    // 我们只配了一个学习步骤（10 分钟）：学习卡必然还剩这一步要走
+    left: 1,
     data: JSON.stringify({ lrt: Math.floor(last.getTime() / 1000) }),
-    revlog: hasGrade
-      ? {
-          at: last,
-          ease: grade,
-          // 学习步骤在 revlog 里用「负的秒数」表示
-          ivl: -Math.max(60, minutesLeft * 60),
-          lastIvl: 0,
-          kind: lapses > 0 ? 2 : 0,
-        }
-      : null,
   };
+}
+
+/**
+ * 把 FSRS 难度换算成 revlog 的 `factor`。
+ *
+ * Anki 在 FSRS 下的 `factor` 不是 SM-2 的 ease，而是把难度压到 0.1–1.1 再乘 1000：
+ *   shifted = (D − 1) / 9 + 0.1
+ * 所以 D=5 写 544，D=1 写 100，D=10 写 1100。这样 Anki 能用 `factor <= 100`
+ * 之类的判断区分「FSRS 生成的记录」和「SM-2 记录」。
+ */
+export function revlogFactorOf(difficulty) {
+  const d = Number(difficulty);
+  if (!Number.isFinite(d) || d < 1 || d > 10) return 0;
+  return Math.round(((d - 1) / 9 + 0.1) * 1000);
+}
+
+/**
+ * revlog.type：由「作答前」的卡状态决定（Anki 用的是 current.revlog_kind()）。
+ *
+ *   0 学习（新卡 / 学习步骤）　1 复习　2 重学
+ *
+ * 注意不能用 lapses > 0 判断重学：新卡第一次就按 Again 也会 +lapse，
+ * 但它从没毕业过，Anki 那边是学习而不是重学。
+ */
+export function revlogKindOf(stateBefore, relearning, isNew = false) {
+  if (stateBefore === 'review') return 1;
+  if (relearning && !isNew) return 2;
+  return 0;
+}
+
+/**
+ * revlog 的间隔字段：正数=天，负数=秒。
+ *
+ * 天数优先；不足一天就用分钟换算成负秒；都没有就 0（新卡上一次间隔就是 0）。
+ */
+function revlogInterval(days, minutes) {
+  const d = Number(days);
+  const m = Number(minutes);
+  if (Number.isFinite(d) && d >= 1) return Math.round(d);
+  if (Number.isFinite(m) && m > 0) return -Math.max(60, Math.round(m * 60));
+  if (Number.isFinite(d) && d > 0) return -Math.max(1, Math.round(d * 86400));
+  return 0;
+}
+
+/**
+ * 生成一张卡的 revlog 行。
+ *
+ * 数据来源优先级：
+ *  1. `data/history` 的逐次记录——这才是完整曲线；
+ *  2. 没有历史时，用状态里的 `lastGrade` 补一条；
+ *  3. 都没有就不写 —— 编一条假评分会被 Anki 拿去算 retention
+ *     并反过来优化 FSRS 参数，比少一条记录危害大得多。
+ *
+ * @param {Array<object>|undefined} records 该 key 的历史记录（按时间升序）
+ * @param {object|null} state
+ * @returns {Array<{at: Date, ease: number, ivl: number, lastIvl: number, factor: number, kind: number}>}
+ */
+export function historyFor(records, state) {
+  if (Array.isArray(records) && records.length > 0) {
+    const rows = [];
+    for (const r of records) {
+      const at = new Date(r.at);
+      const ease = Number(r.grade);
+      if (Number.isNaN(at.getTime())) continue;
+      if (!Number.isInteger(ease) || ease < 1 || ease > 4) continue;
+
+      const after = r.state ?? 'learning';
+      const before = r.stateBefore ?? null;
+
+      rows.push({
+        at,
+        ease,
+        ivl: revlogInterval(r.intervalDays, after === 'learning' ? r.intervalMinutes : null),
+        lastIvl: revlogInterval(
+          r.prevIntervalDays,
+          before === 'learning' ? r.prevIntervalMinutes : null,
+        ),
+        factor: after === 'review' ? revlogFactorOf(r.difficulty) : 0,
+        kind: revlogKindOf(before, r.relearnBefore ?? r.relearn ?? false, r.newBefore === true),
+      });
+    }
+    return rows;
+  }
+
+  const grade = Number(state?.lastGrade ?? state?.grade);
+  if (!Number.isInteger(grade) || grade < 1 || grade > 4 || !state?.lastReview) return [];
+
+  const last = new Date(state.lastReview);
+  if (Number.isNaN(last.getTime())) return [];
+  const due = new Date(state.due ?? last);
+  const spanMs = Math.max(0, due.getTime() - last.getTime());
+
+  if (state.state === 'review') {
+    return [{
+      at: last,
+      ease: grade,
+      ivl: Math.max(1, Math.round(spanMs / DAY)),
+      // 只有一次作答可考时拿不到「上一次间隔」，留 0 比猜一个更安全
+      lastIvl: 0,
+      factor: revlogFactorOf(state.difficulty),
+      kind: 1,
+    }];
+  }
+
+  return [{
+    at: last,
+    ease: grade,
+    ivl: -Math.max(60, Math.round(spanMs / 60000) * 60),
+    lastIvl: 0,
+    factor: 0,
+    kind: revlogKindOf(null, Boolean(state.relearn)),
+  }];
 }
 
 // ---------------------------------------------------------------- SQLite
@@ -602,7 +698,7 @@ create index ix_notes_csum on notes (csum);
 `;
 
 /** 写出 SQLite 并读回字节 */
-async function buildCollectionBytes(notes, { deckName, now, state }) {
+async function buildCollectionBytes(notes, { deckName, now, state, history }) {
   const file = join(tmpdir(), `dicplus-${process.pid}-${Date.now()}.anki2`);
   const db = new DatabaseSync(file);
 
@@ -635,7 +731,7 @@ async function buildCollectionBytes(notes, { deckName, now, state }) {
     );
     const insertRevlog = db.prepare(
       `insert into revlog (id, cid, usn, ease, ivl, lastIvl, factor, time, type)
-       values (?, ?, -1, ?, ?, ?, 2500, 0, ?)`,
+       values (?, ?, -1, ?, ?, ?, ?, 0, ?)`,
     );
 
     let newPos = 0;
@@ -674,20 +770,13 @@ async function buildCollectionBytes(notes, { deckName, now, state }) {
         sched.data,
       );
 
-      if (sched.revlog) {
+      for (const r of historyFor(history?.get(n.key), state?.get(n.key) ?? null)) {
         // revlog.id 是毫秒时间戳且为主键：同一毫秒答完两张卡时往后顺延，
         // 只挪几毫秒，Anki 用它算 lrt 时看不出差别。
-        let rid = sched.revlog.at.getTime();
+        let rid = r.at.getTime();
         while (usedRevlogIds.has(rid)) rid++;
         usedRevlogIds.add(rid);
-        insertRevlog.run(
-          rid,
-          cid,
-          sched.revlog.ease,
-          sched.revlog.ivl,
-          sched.revlog.lastIvl,
-          sched.revlog.kind,
-        );
+        insertRevlog.run(rid, cid, r.ease, r.ivl, r.lastIvl, r.factor, r.kind);
       }
     });
 
@@ -709,7 +798,8 @@ async function buildCollectionBytes(notes, { deckName, now, state }) {
  * 生成 .apkg 字节。
  * @param {Array<{entry: object, cards: object}>} items  entry + 对应 JSON 卡片文档
  * @param {{deckName?: string, now?: Date, state?: Map<string, object>,
- *          mediaDir?: string, warn?: (msg: string) => void}} [opts]
+ *          history?: Map<string, object[]>, mediaDir?: string,
+ *          warn?: (msg: string) => void}} [opts]
  * @returns {Promise<Buffer>}
  */
 export async function buildApkg(items, opts = {}) {
@@ -717,6 +807,7 @@ export async function buildApkg(items, opts = {}) {
     deckName = 'DicPlus · 英汉记忆词典',
     now = new Date(),
     state = null,
+    history = null,
     mediaDir = '.',
     warn = () => {},
   } = opts;
@@ -734,7 +825,7 @@ export async function buildApkg(items, opts = {}) {
   if (notes.length === 0) throw new Error('没有可导出的卡片');
 
   const { files: mediaFiles, mapping } = await prepareMedia(notes, { mediaDir, warn });
-  const dbBytes = await buildCollectionBytes(notes, { deckName, now, state });
+  const dbBytes = await buildCollectionBytes(notes, { deckName, now, state, history });
 
   const entries = [
     { name: 'collection.anki2', data: dbBytes },

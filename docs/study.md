@@ -8,13 +8,15 @@
 data/
   entries/<headword>.entry.json    词条（内容，见 schema/entry.schema.json）
   cardsets/<headword>.cards.json   题库（题目卡，见 prompts/20）
-  state/<headword>__<sense>__<type>.json   复习状态（一张卡一条）
+  state/<headword>__<sense>__<type>.json    复习状态（一张卡一条，只存最新）
+  history/<headword>__<sense>__<type>.jsonl 复习历史（每次作答一行，只追加）
 ```
 
 状态**必须按单张题目卡记录**。同一个词的三张卡（`recall` / `collocation` /
 `production`）遗忘曲线各不相同，不能共用一条状态。
 
-用 `--entries` / `--cards` / `--state` 可指向其它目录。
+用 `--entries` / `--cards` / `--state` 可指向其它目录。历史默认跟进状态目录：
+`--state data/state` → `--history data/history`，只给一个参数就够。
 
 ## 用法
 
@@ -22,7 +24,7 @@ data/
 # 先看看今天有什么，不进入交互
 node src/cli.js study --dry-run
 
-# 正式学习
+# 正式学习（同时写状态与复习历史）
 node src/cli.js study
 
 # 限制新卡数量
@@ -30,6 +32,9 @@ node src/cli.js study --max-new 5
 
 # 不管上限，把库里所有新卡一次排进来
 node src/cli.js study --all-new
+
+# 只试跑，不留痕迹（不写 data/history）
+node src/cli.js study --no-history
 
 # 管道输入（脚本化测试用）——自动压缩学习步骤，不会真的等 10 分钟
 @("", "3", "", "3") | node src/cli.js study
@@ -210,6 +215,15 @@ node src/cli.js study --all-new
 
 ## 状态文件
 
+状态与历史分成两层，都是为了同一个理由：**状态是「现在」，历史是「发生过什么」**。
+
+```
+data/state/bargain__s1__recall.json    最新状态（每次会话重写）
+data/history/bargain__s1__recall.jsonl  逐次作答（只追加，永不重写）
+```
+
+状态里的 `card`：
+
 ```json
 {
   "key": "bargain::s1::recall",
@@ -222,6 +236,7 @@ node src/cli.js study --all-new
     "reps": 2,
     "lapses": 0,
     "state": "review",
+    "relearn": false,
     "lastReview": "2026-11-23T06:37:34.200Z",
     "lastGrade": 3,
     "due": "2026-11-25T06:37:34.200Z"
@@ -229,18 +244,45 @@ node src/cli.js study --all-new
 }
 ```
 
-`lastGrade` 是最近一次评分（1–4）。它本身不参与调度，但导出 `.apkg` 时
-要拿它写 Anki 的 `revlog`——编一个不存在的评分会污染 Anki 的参数优化，
-所以没有这个字段就不写历史。
+历史文件每行一条 JSON，字段见 [`anki-export.md`](anki-export.md) 的「完整复习曲线」。
+关键几条：
 
-同一 key 在会话中多次作答时，落盘取**最后**状态（`session.states`），
-不是队列里的第一条——否则刚毕业的卡会被写回成 `learning`。
+```json
+{"at":"2026-11-23T06:27:34.200Z","grade":3,"stateBefore":"learning","state":"learning",
+ "intervalDays":0.0069,"intervalMinutes":10,"difficulty":3.4}
+{"at":"2026-11-23T06:37:34.200Z","grade":3,"stateBefore":"learning","state":"review",
+ "intervalDays":2,"intervalMinutes":null,"prevIntervalMinutes":10,"difficulty":3.399}
+```
+
+`relearn` 标记这张卡是否处于「重学」循环（曾毕业、又因遗忘回到学习步骤）。
+不能靠 `lapses > 0` 判断：新卡第一次按 Again 也会 `+lapse`，但它从没毕业过，
+Anki 那边算学习（`type=0`）而不是重学（`type=2`）。
+
+`lastGrade` 是最近一次评分（1–4）。它本身不参与调度，只在**没有历史文件**时
+用来给 Anki 补最后一条 `revlog`——编一个不存在的评分会污染 Anki 的参数优化，
+所以没有这个字段就不写。
+
+同一 key 在会话中多次作答时，状态落盘取**最后**那份（`session.states`），
+不是队列里的第一条——否则刚毕业的卡会被写回成 `learning`。历史则相反：
+每一次作答都要留一行，包括同一张卡的分钟级重练。
+
+**为什么历史不塞进状态文件**（`src/deck.js` 顶部也写了同样的理由）：
+
+- 状态每会话都要重写，历史只追加。混在一起会让每次作答重写整份历史。
+- 历史是既成事实，不该因为状态被修正而消失。
+- 导出 Anki 的 `revlog` 需要逐条记录，光看最终状态还原不出来。
+
+用 JSONL 而不是一个大 JSON 数组：追加时不必读出全部再写回，会话中途崩溃
+最多丢最后一行不完整的（`loadHistory` 会跳过解析失败的行，而不是整份丢掉）。
+
+不想留痕迹时用 `--no-history`（`study`）或 `--no-history`（`export`）。
 
 ## 与 Anki 的分工
 
-- `study` 用本仓库的 FSRS 实现，状态存在 `data/state/`。
-- `.apkg` 导出可以读同一份状态：`export --state data/state` 会把 S/D/due
-  映射成 Anki 的 `cards` 字段，导入后接着原来的进度走。
+- `study` 用本仓库的 FSRS 实现，状态存在 `data/state/`，逐次作答记录在 `data/history/`。
+- `.apkg` 导出读这份状态与历史：`export --state data/state` 把 S/D/due 映射成
+  Anki 的 `cards` 字段，`data/history` 逐行翻成 `revlog`，导入后进度与**复习曲线**
+  都接着走。
 - 但**只有一方该继续写状态**。导入后进度在 Anki 里推进，本地的
   `data/state` 就旧了；再导出一次会用旧进度覆盖 Anki。
   要么固定用 Anki，要么固定用 `study`，别两头同时学。

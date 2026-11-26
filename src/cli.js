@@ -16,7 +16,7 @@ import { validateEntry, validateMany, validateCardSet, checkContrastSymmetry } f
 import { createCard, simulate, retrievability, nextInterval } from './fsrs.js';
 import { renderCard } from './render.js';
 import { buildApkg, buildNotes, summarizeApkg } from './anki/apkg.js';
-import { loadEntries, loadCardSets, loadState, joinDeck } from './deck.js';
+import { loadEntries, loadCardSets, loadState, loadHistory, joinDeck } from './deck.js';
 import { startSession, current, answer, persistSession, summary, humanizeMs } from './session.js';
 import { openReader, askCard, clearScreen, groupLocked, EOFError } from './ui.js';
 
@@ -34,8 +34,21 @@ const GRADE_NAME = { 1: 'Again', 2: 'Hard', 3: 'Good', 4: 'Easy' };
 const fmtDate = (d, withTime = false) =>
   withTime ? d.toISOString().slice(0, 16).replace('T', ' ') : d.toISOString().slice(0, 10);
 
-/** 终端显示宽度：CJK 与全角字符占 2 列 */
-const displayWidth = (s) =>
+/** 状态目录的兄弟目录放历史：`data/state` → `data/history`，其它名字加后缀 */
+function siblingHistoryDir(stateDir) {
+  const sep = stateDir.includes('\\') ? '\\' : '/';
+  const parts = stateDir.split(/[\\/]/).filter(Boolean);
+  if (parts.length === 0) return 'history';
+  if (parts[parts.length - 1] === 'state') {
+    parts[parts.length - 1] = 'history';
+  } else {
+    parts[parts.length - 1] += '-history';
+  }
+  const joined = parts.join(sep);
+  return stateDir.startsWith(sep) ? sep + joined : joined;
+}
+
+/** 终端显示宽度：CJK 与全角字符占 2 列 */const displayWidth = (s) =>
   [...String(s)].reduce((w, ch) => w + (/[\u1100-\u115F\u2E80-\uA4CF\uAC00-\uD7A3\uF900-\uFAFF\uFE30-\uFE6F\uFF00-\uFF60\uFFE0-\uFFE6]/.test(ch) ? 2 : 1), 0);
 
 /** 按显示宽度右填充 */
@@ -225,10 +238,13 @@ async function cmdShow(file) {
 /**
  * 学习会话
  *   node src/cli.js study [--entries 目录] [--cards 目录] [--state 目录]
- *                         [--max-new 10 | --all-new] [--dry-run]
+ *                         [--history 目录 | --no-history]
+ *                         [--max-new 10 | --all-new] [--learning-wait honor|compress]
+ *                         [--dry-run]
  *
  * 目录约定见 src/deck.js。--dry-run 只打印队列，不进入交互、不写状态。
  * --all-new 取消新卡上限（把库里所有新卡一次排进来），仍受 --max-review 约束。
+ * 每次作答都会追加到历史（默认在状态目录的兄弟目录），导出 Anki 时据此写 revlog。
  */
 async function cmdStudy(args) {
   const flags = new Map();
@@ -238,6 +254,7 @@ async function cmdStudy(args) {
       a === '--entries' ||
       a === '--cards' ||
       a === '--state' ||
+      a === '--history' ||
       a === '--max-new' ||
       a === '--max-review' ||
       a === '--learning-wait'
@@ -251,6 +268,13 @@ async function cmdStudy(args) {
   const entriesDir = flags.get('--entries') ?? 'data/entries';
   const cardsDir = flags.get('--cards') ?? 'data/cardsets';
   const stateDir = flags.get('--state') ?? 'data/state';
+  // 历史默认放在状态目录的兄弟目录：data/state → data/history，
+  // 这样只给一个 --state 就能同时定位两者，用户不必记两个路径。
+  // --no-history 关掉记录（例如只想试跑、不想留痕迹）。
+  const historyDir =
+    flags.get('--no-history') === true
+      ? null
+      : flags.get('--history') ?? siblingHistoryDir(stateDir);
 
   const allNew = flags.get('--all-new') === true;
   if (allNew && flags.has('--max-new')) {
@@ -372,7 +396,9 @@ async function cmdStudy(args) {
     rl.close();
   }
 
-  const written = await persistSession(session, stateDir);
+  const { keys: written, history: historyCount } = await persistSession(session, stateDir, {
+    historyDir,
+  });
   const s = summary(session);
   const elapsed = Math.round((Date.now() - startedAt) / 1000);
 
@@ -386,7 +412,8 @@ async function cmdStudy(args) {
       (s.accuracy === null ? '' : `　正确率 ${(s.accuracy * 100).toFixed(0)}%`),
   );
   console.log(
-    `  毕业 ${s.graduated} 张　重学 ${s.relearned} 张　写入状态 ${written.length} 条`,
+    `  毕业 ${s.graduated} 张　重学 ${s.relearned} 张　写入状态 ${written.length} 条` +
+      (historyDir ? `　追加历史 ${historyCount} 条` : ''),
   );
   console.log('');
 
@@ -429,7 +456,9 @@ async function cmdPlan(file, gradeArg) {
 async function cmdExport(args) {
   const positional = [];
   const flags = new Map();
-  const STRING_FLAGS = new Set(['-o', '--deck', '--state', '--media', '--entries', '--cards']);
+  const STRING_FLAGS = new Set([
+    '-o', '--deck', '--state', '--history', '--media', '--entries', '--cards',
+  ]);
 
   for (let i = 0; i < args.length; i++) {
     const a = args[i];
@@ -446,12 +475,17 @@ async function cmdExport(args) {
   const deckName = flags.get('--deck') ?? 'DicPlus · 英汉记忆词典';
   const inspect = flags.get('--inspect') === true;
   const stateDir = flags.get('--state') ?? 'data/state';
+  const historyDir =
+    flags.get('--no-history') === true
+      ? null
+      : flags.get('--history') ?? siblingHistoryDir(stateDir);
   const mediaDir = flags.get('--media') ?? '.';
   const exportAll = flags.get('--all') === true;
   const withProgress = flags.get('--no-progress') !== true;
   const usage =
     '用法: node src/cli.js export <entry.json> [cards.json] [-o out.apkg] [--deck 名称]\n' +
-    '         [--state data/state] [--media 目录] [--no-progress] [--inspect]\n' +
+    '         [--state data/state] [--history data/history] [--media 目录]\n' +
+    '         [--no-progress | --no-history] [--inspect]\n' +
     '       node src/cli.js export --all [-o out.apkg] [--entries d] [--cards d]';
 
   if (!exportAll && positional.length === 0) {
@@ -506,19 +540,22 @@ async function cmdExport(args) {
     items.push({ entry, cards: await loadJson(cardsFile) });
   }
 
-  // 复习进度：缺目录就等于全新导出，不该报错
+  // 复习进度：缺目录就等于全新导出，不该报错。
+  // 历史与状态分开读：历史给完整 revlog，状态给「当前」的 S/D/due。
   const state = withProgress ? await loadState(stateDir) : null;
+  const history = withProgress && historyDir ? await loadHistory(historyDir) : null;
   const noteCount = items.reduce((n, it) => n + buildNotes(it.entry, it.cards).length, 0);
 
-  const apkg = await buildApkg(items, { deckName, state, mediaDir, warn });
+  const apkg = await buildApkg(items, { deckName, state, history, mediaDir, warn });
   await writeFile(outFile, apkg);
 
   const resumed = [...(state?.values() ?? [])].filter((c) => c?.lastReview).length;
+  const historyRows = [...(history?.values() ?? [])].reduce((n, l) => n + l.length, 0);
   console.log(
     `${C.green('✔')} 已导出 ${C.bold(outFile)} ` +
       C.dim(
         `(${noteCount} 张卡 · ${(apkg.length / 1024).toFixed(1)} KB · 牌组「${deckName}」` +
-          ` · 带进度 ${Math.min(resumed, noteCount)} 张)`,
+          ` · 带进度 ${Math.min(resumed, noteCount)} 张 · 历史 ${historyRows} 条)`,
       ),
   );
 

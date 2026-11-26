@@ -10,7 +10,7 @@
 
 import { createCard, review, retrievability, MINUTE } from './fsrs.js';
 import { buildQueue, isDue } from './queue.js';
-import { saveState, cardKey } from './deck.js';
+import { saveState, appendHistory, cardKey } from './deck.js';
 
 const DAY = 86400000;
 
@@ -37,6 +37,31 @@ export const PRODUCTION_MIN_STABILITY = 1;
 /** 同义项的 recall 状态键 */
 function recallKeyOf(item) {
   return cardKey(item.entry.headword, item.sense_id, 'recall');
+}
+
+/**
+ * 一张卡在 `now` 时刻的「当前间隔」（天）。
+ *
+ * 复习卡：due − lastReview 就是这一轮排定的间隔。
+ * 学习卡：间隔是分钟级的，换算成天；没答过则为 0。
+ * 这个值要写进 revlog 的 lastIvl 字段——Anki 用它算「这次比上次长了多少」。
+ */
+export function intervalDaysOf(card, now = new Date()) {
+  return intervalSpanOf(card).days;
+}
+
+/**
+ * 上一次排定的间隔，同时给出天与分钟。
+ *
+ * revlog 的 lastIvl 按 Anki 规则「正数=天、负数=秒」编码，所以判定时
+ * 必须知道这个间隔是复习卡的天级间隔还是学习卡的分钟级间隔。
+ * @returns {{days: number, minutes: number}}
+ */
+export function intervalSpanOf(card) {
+  if (!card?.lastReview || !card?.due) return { days: 0, minutes: 0 };
+  const ms = new Date(card.due).getTime() - new Date(card.lastReview).getTime();
+  if (!Number.isFinite(ms) || ms <= 0) return { days: 0, minutes: 0 };
+  return { days: ms / DAY, minutes: ms / MINUTE };
 }
 
 /**
@@ -164,8 +189,11 @@ export function answer(session, grade, opts = {}) {
   const { item } = current(session, now);
   if (!item) throw new Error('当前没有可作答的卡片');
 
-  const result = review(item.resolved, grade, { now });
+  /** 作答前的卡：历史记录要用它算「上一次间隔」与复习类型 */
+  const before = item.resolved;
+  const result = review(before, grade, { now });
   const card = result.card;
+  const prevSpan = intervalSpanOf(before);
 
   const entry = {
     key: item.key,
@@ -184,6 +212,14 @@ export function answer(session, grade, opts = {}) {
     difficulty: card.difficulty,
     state: card.state,
     step: card.step ?? null,
+    // 以下用于还原 Anki 的 revlog：上一次间隔（天/分钟两种刻度）、
+    // 作答前的状态与是否为新卡、作答前是否处于重学循环
+    prevIntervalDays: prevSpan.days,
+    prevIntervalMinutes: prevSpan.minutes,
+    stateBefore: before?.state ?? null,
+    newBefore: (before?.reps ?? 0) === 0,
+    relearnBefore: before?.relearn ?? false,
+    stabilityBefore: before?.stability ?? null,
   };
 
   const queue = [...session.queue];
@@ -226,12 +262,19 @@ export function answer(session, grade, opts = {}) {
 }
 
 /**
- * 把会话中的最新状态写入存储。
- * 同一 key 多次作答时以最后状态为准（学习步骤会重复出现），
+ * 把会话中的最新状态写入存储，并把本次每一次作答追加进历史。
+ *
+ * 状态：同一 key 多次作答时以最后状态为准（学习步骤会重复出现），
  * 所以必须取 session.states 而非队列里的第一条。
- * @returns {Promise<string[]>} 已写入的 key
+ * 历史：每一次作答都要留一行，包括同一张卡的分钟级重练。
+ *
+ * @param {object} session
+ * @param {string} stateDir
+ * @param {{historyDir?: string}} [opts] 传 null/缺省则不记历史
+ * @returns {Promise<{keys: string[], history: number}>}
  */
-export async function persistSession(session, stateDir) {
+export async function persistSession(session, stateDir, opts = {}) {
+  const { historyDir = null } = opts;
   const written = [];
   for (const [key, card] of session.states) {
     // 从任意一条同 key 的队列记录取词条/题型元信息
@@ -244,7 +287,36 @@ export async function persistSession(session, stateDir) {
     });
     written.push(key);
   }
-  return written;
+
+  let historyCount = 0;
+  if (historyDir) {
+    for (const e of session.log) {
+      await appendHistory(historyDir, e.key, {
+        at: e.at instanceof Date ? e.at.toISOString() : e.at,
+        headword: e.headword,
+        type: e.type,
+        sense_id: e.sense_id,
+        grade: e.grade,
+        stateBefore: e.stateBefore ?? null,
+        state: e.state,
+        newBefore: e.newBefore ?? false,
+        relearnBefore: e.relearnBefore ?? false,
+        stabilityBefore: e.stabilityBefore ?? null,
+        stability: e.stability,
+        difficulty: e.difficulty,
+        prevIntervalDays: e.prevIntervalDays ?? 0,
+        prevIntervalMinutes: e.prevIntervalMinutes ?? 0,
+        intervalDays: e.intervalDays,
+        intervalMinutes: e.intervalMinutes ?? null,
+        due: e.due instanceof Date ? e.due.toISOString() : e.due,
+        graduated: e.graduated ?? false,
+        relearning: e.relearning ?? false,
+      });
+      historyCount++;
+    }
+  }
+
+  return { keys: written, history: historyCount };
 }
 
 /** 会话小结 */

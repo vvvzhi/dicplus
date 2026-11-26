@@ -99,10 +99,15 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三条：`npm test
    不是内容差异：主动回忆的正面永远没有词头，搭配填空永远有。用 `ShowWord`
    字段做开关，等于让数据承担模板的职责。拆开后 `FrontWord` 仍然始终存词头——
    `sfld`/`csum` 依赖它排序与查重，只是模板不渲染。另见 `docs/anki-export.md`。
+8. **复习历史单独一层，只追加不重写。** 状态回答「现在是什么水平」，历史回答
+   「怎么走到这一步」。`study` 每作答一次写一行 `data/history/*.jsonl`，导出时逐行
+   翻成 Anki 的 `revlog`，所以两边看到的是同一条复习曲线，不是只剩最后一点。
+   混进状态文件不行：状态要反复重写，而既成事实不该被覆盖。
 
 ## 扩展方向
 
 - 接 LLM：`src/generate.js` 已把 `prompts/*.md` 装配成 system + user 并附带 schema。
   你只需发请求 → `extractJson` → `validateEntry`，**校验器就是提示词的执行器**。
 - 换模型不换规则：质量约束在代码里，不在模型里。
-- Anki：已支持 `.apkg` 导出，含三模板、音频 `media` 与复习进度映射（`docs/anki-export.md`）。
+- Anki：已支持 `.apkg` 导出，含三模板、音频 `media`、复习进度与**完整 `revlog` 曲线**
+  （`docs/anki-export.md`）。

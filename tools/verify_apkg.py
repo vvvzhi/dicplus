@@ -102,16 +102,28 @@ def main(path):
                     assert mem.get("s", 0) > 0, "复习卡必须带 FSRS 稳定性"
                     assert 1 <= mem.get("d", 0) <= 10, "FSRS 难度必须在 [1,10]"
                     assert mem.get("lrt", 0) > 0, "复习卡必须记录上次复习时间"
-                elif ctype == 1:
-                    assert queue == 1, "学习卡必须在 queue=1"
+                elif ctype in (1, 3):
+                    assert queue == 1, "学习/重学卡必须在 queue=1"
                     assert due > 1_000_000_000, "学习卡的 due 必须是 unix 秒"
+                    assert ivl == 0, "学习/重学卡不该有天数间隔"
 
             print("\nrevlog:")
             for rid, cid, ease, ivl, last_ivl, factor, rtype in c.execute(
                 "select id, cid, ease, ivl, lastIvl, factor, type from revlog order by id"
             ):
-                print(f"  id={rid} cid={cid} ease={ease} ivl={ivl} type={rtype}")
+                print(
+                    f"  id={rid} cid={cid} ease={ease} ivl={ivl} lastIvl={last_ivl}"
+                    f" factor={factor} type={rtype}"
+                )
                 assert 1 <= ease <= 4, "revlog.ease 必须是 1..4"
+                # Anki 的 type 取自「作答前」的状态、ivl 取自「作答后」的状态，
+                # 所以「学习卡毕业」是 type=0 配正数天数，不是 type=1。
+                assert 0 <= rtype <= 2, "revlog.type 只能是 0 学习 / 1 复习 / 2 重学"
+                assert ivl != 0, "revlog.ivl 不应为 0：正数=天，负数=秒"
+                # factor：0=无 FSRS 难度；100..1100=FSRS 难度压缩；2500=SM-2 初始
+                assert factor == 0 or 100 <= factor <= 1100 or factor == 2500, (
+                    f"revlog.factor={factor} 不在合法范围"
+                )
                 assert c.execute("select 1 from cards where id = ?", (cid,)).fetchone(), "revlog 指向不存在的卡"
 
             guids = [r[0] for r in c.execute("select guid from notes")]

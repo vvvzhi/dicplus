@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile, mkdtemp, rm, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, readdir, mkdtemp, rm, writeFile, mkdir } from 'node:fs/promises';
 import { spawn } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
@@ -12,7 +12,7 @@ const CLI = join(ROOT, 'src', 'cli.js');
 const load = async (p) => JSON.parse(await readFile(new URL(p, import.meta.url), 'utf8'));
 
 /** 跑 CLI，返回 {code, out} */
-function run(args) {
+function run(args, input = null) {
   return new Promise((resolve, reject) => {
     const child = spawn(process.execPath, [CLI, ...args], { cwd: ROOT });
     let out = '';
@@ -20,6 +20,8 @@ function run(args) {
     child.stderr.on('data', (d) => (out += d));
     child.on('error', reject);
     child.on('close', (code) => resolve({ code, out }));
+    if (input !== null) child.stdin.end(input);
+    else child.stdin.end();
   });
 }
 
@@ -164,6 +166,100 @@ test('study：--all-new 与 --max-new 同时给 → 退出 1 并说明原因', a
   });
 });
 
+// ---------------- 复习历史
+
+/**
+ * 真正跑一次交互式 study（管道喂评分），检查历史文件。
+ * 非 TTY 会自动 compress 学习步骤，所以不必真的等 10 分钟。
+ */
+test('study：逐次作答写进 data/history，毕业前那条也在', async () => {
+  await withDirs(async ({ root }) => {
+    const state = join(root, 'state');
+    const history = join(root, 'history');
+    // 3 次 Good：第一步 10 分钟、第二步毕业、collocation 也走一遍
+    const r = await run(
+      [
+        'study', '--entries', 'examples', '--cards', 'examples',
+        '--state', state, '--history', history, '--all-new', '--learning-wait', 'compress',
+      ],
+      '3\n3\n3\n3\n3\n3\n',
+    );
+    assert.equal(r.code, 0, r.out);
+    assert.match(r.out, /追加历史/);
+
+    const files = (await readdir(history)).filter((f) => f.endsWith('.jsonl'));
+    assert.ok(files.length >= 2, `每张卡一个历史文件，实际：${files.join(',')}`);
+
+    // 取记录最多的那个文件（readdir 按字母序，recall 不一定排第一）
+    const all = [];
+    for (const f of files) {
+      const lines = (await readFile(join(history, f), 'utf8'))
+        .split('\n')
+        .filter(Boolean)
+        .map((l) => JSON.parse(l));
+      all.push(lines);
+    }
+    const lines = all.sort((a, b) => b.length - a.length)[0];
+    assert.ok(lines.length >= 2, '同一张卡的学习步骤与毕业要各留一条');
+    for (const rec of lines) {
+      assert.ok(rec.key, '每条历史都要带 key');
+      assert.ok(Number.isInteger(rec.grade) && rec.grade >= 1 && rec.grade <= 4);
+      assert.ok(rec.at, '要记真实时间');
+      assert.ok('stateBefore' in rec, '作答前状态必须显式记录（新卡为 null）');
+      assert.equal(typeof rec.intervalDays, 'number');
+      assert.equal(typeof rec.prevIntervalDays, 'number');
+    }
+    // 第一条是「新卡第一次作答」：没有上一次间隔，也不算重学
+    assert.equal(lines[0].newBefore, true, '第一次作答时还是新卡');
+    assert.equal(lines[0].prevIntervalDays, 0);
+    assert.equal(lines[0].prevIntervalMinutes, 0);
+    assert.equal(lines[0].relearnBefore, false, '新卡不是重学');
+    assert.equal(lines[0].state, 'learning', '第一步留 10 分钟');
+    // 最后一条必然已经毕业（管道喂了足够多的 Good）
+    assert.equal(lines[lines.length - 1].state, 'review');
+    assert.ok(lines[lines.length - 1].intervalDays >= 1);
+  });
+});
+
+test('study：默认历史目录是状态目录的兄弟目录', async () => {
+  await withDirs(async ({ root }) => {
+    const state = join(root, 'state');
+    const r = await run(
+      [
+        'study', '--entries', 'examples', '--cards', 'examples',
+        '--state', state, '--all-new', '--learning-wait', 'compress',
+      ],
+      '3\n3\n',
+    );
+    assert.equal(r.code, 0, r.out);
+    // --state <root>/state → 历史落在 <root>/history，不用显式给 --history
+    const files = (await readdir(join(root, 'history'))).filter((f) => f.endsWith('.jsonl'));
+    assert.ok(files.length >= 1);
+  });
+});
+
+test('study：--no-history 不写任何历史文件', async () => {
+  await withDirs(async ({ root }) => {
+    const state = join(root, 'state');
+    const r = await run(
+      [
+        'study', '--entries', 'examples', '--cards', 'examples',
+        '--state', state, '--no-history', '--all-new', '--learning-wait', 'compress',
+      ],
+      '3\n3\n',
+    );
+    assert.equal(r.code, 0, r.out);
+    assert.ok(!/追加历史/.test(r.out), '关掉后小结里不该再提历史');
+    let names = [];
+    try {
+      names = await readdir(join(root, 'history'));
+    } catch {
+      /* 目录都不该被创建 */
+    }
+    assert.deepEqual(names, []);
+  });
+});
+
 // ---------------- export
 
 test('export：单个词条能导出，自检显示三个模型', async () => {
@@ -233,6 +329,73 @@ test('export：--state 把既有进度写进 cards，--no-progress 则不写', a
     ]);
     assert.equal(r2.code, 0, r2.out);
     assert.match(r2.out, /带进度\s*0\s*张/);
+  });
+});
+
+test('export：--history 把逐次作答翻成多条 revlog', async () => {
+  await withDirs(async ({ root }) => {
+    const state = join(root, 'state');
+    const history = join(root, 'history');
+    await mkdir(state, { recursive: true });
+    await mkdir(history, { recursive: true });
+
+    const key = 'bargain::s1::recall';
+    await writeFile(
+      join(state, 'bargain__s1__recall.json'),
+      JSON.stringify({
+        key, headword: 'bargain', type: 'recall', sense_id: 's1',
+        card: {
+          stability: 6, difficulty: 4, reps: 3, lapses: 0,
+          state: 'review', lastReview: '2026-11-22T09:00:00Z',
+          due: '2026-11-28T09:00:00Z',
+        },
+      }),
+      'utf8',
+    );
+    const rows = [
+      // 学习步骤：10 分钟后
+      {
+        key, at: '2026-11-21T09:00:00Z', grade: 3, stateBefore: null, state: 'learning',
+        newBefore: true, relearnBefore: false, prevIntervalDays: 0, prevIntervalMinutes: 0,
+        intervalDays: 10 / 1440, intervalMinutes: 10, difficulty: 4,
+      },
+      // 毕业：2 天
+      {
+        key, at: '2026-11-21T09:10:00Z', grade: 3, stateBefore: 'learning', state: 'review',
+        newBefore: false, relearnBefore: false, prevIntervalDays: 0, prevIntervalMinutes: 10,
+        intervalDays: 2, intervalMinutes: null, difficulty: 4,
+      },
+      // 复习：6 天
+      {
+        key, at: '2026-11-22T09:00:00Z', grade: 4, stateBefore: 'review', state: 'review',
+        newBefore: false, relearnBefore: false, prevIntervalDays: 2, prevIntervalMinutes: 48 * 60,
+        intervalDays: 6, intervalMinutes: null, difficulty: 3.8,
+      },
+    ];
+    await writeFile(
+      join(history, 'bargain__s1__recall.jsonl'),
+      rows.map((r) => JSON.stringify(r)).join('\n') + '\n',
+      'utf8',
+    );
+
+    const out = join(root, 'h.apkg');
+    const r = await run([
+      'export', 'examples/bargain.entry.json', '-o', out,
+      '--state', state, '--history', history, '--inspect',
+    ]);
+    assert.equal(r.code, 0, r.out);
+    assert.match(r.out, /历史 3 条/, '三条记录都要读进来');
+    assert.match(r.out, /revlog=3/, '每条历史对应一条 revlog');
+
+    // 只读状态不读历史时退化为一 条
+    const out2 = join(root, 'h2.apkg');
+    const r2 = await run([
+      'export', 'examples/bargain.entry.json', '-o', out2,
+      '--state', state, '--history', history, '--no-history', '--inspect',
+    ]);
+    assert.equal(r2.code, 0, r2.out);
+    assert.equal((r2.out.match(/revlog=(\d+)/) ?? [])[1], '0',
+      '没有 lastGrade 的状态补不出记录，宁可不写');
   });
 });
 
