@@ -13,17 +13,26 @@
 import { readFile, writeFile, readdir, stat } from 'node:fs/promises';
 import { resolve, join } from 'node:path';
 import { validateEntry, validateMany, validateCardSet, checkContrastSymmetry } from './validate.js';
-import { createCard, simulate, retrievability, nextInterval } from './fsrs.js';
+import { createCard, simulate, retrievability, nextInterval, DEFAULT_DESIRED_RETENTION } from './fsrs.js';
 import { renderCard } from './render.js';
 import { buildApkg, buildNotes, summarizeApkg } from './anki/apkg.js';
 import { loadEntries, loadCardSets, loadState, loadHistory, joinDeck } from './deck.js';
 import { startSession, current, answer, persistSession, summary, humanizeMs } from './session.js';
+import {
+  DEFAULT_LEECH_THRESHOLD,
+  newLeechesInLog,
+  forecast,
+  retentionStats,
+  collectLeeches,
+  formatPct,
+} from './stats.js';
 import { openReader, askCard, clearScreen, groupLocked, EOFError } from './ui.js';
 
 const C = {
   red: (s) => `\x1b[31m${s}\x1b[0m`,
   green: (s) => `\x1b[32m${s}\x1b[0m`,
   yellow: (s) => `\x1b[33m${s}\x1b[0m`,
+  cyan: (s) => `\x1b[36m${s}\x1b[0m`,
   dim: (s) => `\x1b[2m${s}\x1b[0m`,
   bold: (s) => `\x1b[1m${s}\x1b[0m`,
 };
@@ -88,7 +97,9 @@ function printScheduleTable(steps) {
 }
 
 async function loadJson(file) {
-  const text = await readFile(resolve(file), 'utf8');
+  // 手工编辑过的词条常常带 BOM（Windows 记事本 / PowerShell 默认行为），
+  // 直接 JSON.parse 会报「Unexpected token」，看着像内容坏了。
+  const text = (await readFile(resolve(file), 'utf8')).replace(/^\uFEFF/, '');
   try {
     return JSON.parse(text);
   } catch (e) {
@@ -233,6 +244,142 @@ async function cmdShow(file) {
   printResult(file, result);
   console.log(`\n${renderCard(entry)}\n`);
   return result.ok ? 0 : 1;
+}
+
+/**
+ * 学习统计
+ *   node src/cli.js stats [--entries d] [--state d] [--history d]
+ *                         [--days 7] [--leech 4] [--retention 0.9]
+ *
+ * 三块内容，都来自状态与历史的聚合：
+ *   1. 到期预测——未来 N 天每天欠多少张，判断要不要提前补
+ *   2. 保留率——答 Again 的比例 vs 设定的 desiredRetention，看参数准不准
+ *   3. 顽固词——lapses ≥ 阈值的卡，附上它的记忆策略（多半是编码问题）
+ */
+async function cmdStats(args) {
+  const flags = new Map();
+  for (let i = 0; i < args.length; i++) {
+    const a = args[i];
+    if (['--entries', '--state', '--history', '--days', '--leech', '--retention'].includes(a)) {
+      flags.set(a, args[++i]);
+    } else if (a.startsWith('-')) {
+      flags.set(a, true);
+    }
+  }
+
+  const entriesDir = flags.get('--entries') ?? 'data/entries';
+  const stateDir = flags.get('--state') ?? 'data/state';
+  const historyDir =
+    flags.get('--no-history') === true
+      ? null
+      : flags.get('--history') ?? siblingHistoryDir(stateDir);
+  const days = Math.max(1, Number(flags.get('--days') ?? 7));
+  const leechThreshold = Math.max(1, Number(flags.get('--leech') ?? DEFAULT_LEECH_THRESHOLD));
+  const target = Number(flags.get('--retention') ?? DEFAULT_DESIRED_RETENTION);
+
+  const entries = await loadEntries(entriesDir);
+  const states = await loadState(stateDir);
+  const history = historyDir ? await loadHistory(historyDir) : new Map();
+
+  const forecasted = forecast(states, { days });
+  const retention = retentionStats(history);
+  const leeches = collectLeeches(states, entries, { threshold: leechThreshold });
+
+  console.log(C.bold('\n学习统计'));
+  console.log(
+    C.dim(
+      `  状态 ${states.size} 张卡 · 历史 ${history.size} 个键` +
+        (historyDir ? C.dim(`（${historyDir}）`) : '') +
+        ` · 顽固阈值 ${leechThreshold} 次遗忘`,
+    ),
+  );
+
+  // ---------- 到期预测 ----------
+  console.log(C.bold('\n到期预测'));
+  if (forecasted.scheduled === 0) {
+    console.log(C.dim('  还没有已安排的卡。先跑 study 建立复习节奏。'));
+  } else {
+    const width = Math.max(...forecasted.buckets.map((b) => b.count), 1);
+    for (const b of forecasted.buckets) {
+      const label = b.offset === 0 ? '今天' : `+${b.offset} 天`;
+      const bar = '█'.repeat(Math.round((b.count / width) * 24));
+      console.log(
+        `  ${padEndW(label, 7)}${padEndW(String(b.count), 5)}` +
+          (b.count ? C.green(bar) : C.dim('·')),
+      );
+    }
+    console.log(
+      C.dim(
+        `  ${days} 天内 ${forecasted.buckets.reduce((n, b) => n + b.count, 0)} 张` +
+          (forecasted.overdue ? `，其中逾期 ${forecasted.overdue} 张` : '') +
+          ` · 学习 ${forecasted.learning} / 复习 ${forecasted.reviewing}`,
+      ),
+    );
+  }
+
+  // ---------- 保留率 ----------
+  console.log(C.bold('\n保留率'));
+  if (retention.reviews === 0) {
+    console.log(C.dim('  还没有复习记录（学习步骤不计入）。'));
+  } else {
+    const gap = retention.retention - target;
+    const verdict =
+      Math.abs(gap) <= 0.05
+        ? C.green('符合预期')
+        : gap < 0
+          ? C.yellow('低于设定')
+          : C.cyan('高于设定');
+    console.log(
+      `  ${C.bold(formatPct(retention.retention))} ${verdict}` +
+        C.dim(`　${retention.reviews} 次复习提取，遗忘 ${retention.again} 次 · 目标 ${formatPct(target, 0)}`),
+    );
+    for (const t of retention.byType) {
+      console.log(
+        `  ${C.dim(padEndW(t.type, 13))}${padEndW(formatPct(t.retention), 8)}` +
+          C.dim(`${t.reviews} 次，遗忘 ${t.again}`),
+      );
+    }
+    if (gap < -0.05) {
+      console.log(
+        C.dim('  → 实际遗忘比设定多。要么把目标保留率调高，要么检查这些卡是否编码太弱（见下方顽固词）。'),
+      );
+    } else if (gap > 0.05) {
+      console.log(C.dim('  → 记得比设定牢，间隔可以放长：调低目标保留率反而省时间。'));
+    }
+  }
+
+  // ---------- 顽固词 ----------
+  console.log(C.bold('\n顽固词'));
+  if (leeches.length === 0) {
+    console.log(C.dim(`  没有遗忘 ${leechThreshold} 次以上的卡。`));
+  } else {
+    for (const l of leeches) {
+      const label = l.sense_id ? `${l.headword}(${l.sense_id})` : l.headword;
+      console.log(
+        `  ${C.yellow('!')} ${C.bold(padEndW(label, 22))}${padEndW(l.types.join('/') || '—', 30)}` +
+          C.yellow(`遗忘 ${l.maxLapses} 次`) +
+          C.dim(`　S=${l.stability.toFixed(2)}d`),
+      );
+      if (l.definition_zh) console.log(`    ${C.dim(l.definition_zh)}`);
+      if (l.strategy) {
+        const weak = l.reliability === '低';
+        console.log(
+          `    ${C.dim('记忆策略')} ${weak ? C.yellow(l.strategy) : l.strategy}` +
+            C.dim(`（可靠性 ${l.reliability ?? '未标'}）`) +
+            (weak ? C.yellow('  ← 谐音/无锚点最常失效，优先换编码') : ''),
+        );
+      }
+    }
+    console.log(
+      C.dim(
+        `\n  顽固不是练得不够：同一张卡忘到 ${leechThreshold} 次，多半是 mnemonic / core_image 没建立连接。` +
+          `\n  用 node src/cli.js show <词条> 重看三层卡，换锚点比多刷几遍有效。`,
+      ),
+    );
+  }
+
+  console.log('');
+  return 0;
 }
 
 /**
@@ -415,6 +562,19 @@ async function cmdStudy(args) {
     `  毕业 ${s.graduated} 张　重学 ${s.relearned} 张　写入状态 ${written.length} 条` +
       (historyDir ? `　追加历史 ${historyCount} 条` : ''),
   );
+
+  // 刚跨过顽固阈值的卡：这是唯一值得当场说的一句，
+  // 已经顽固的卡不再重复提醒，否则每次会话都在报同一批。
+  const fresh = newLeechesInLog(session.log);
+  if (fresh.length) {
+    console.log('');
+    for (const l of fresh) {
+      console.log(
+        C.yellow(`  ${l.label} ${l.type ?? ''} 累计遗忘 ${l.lapses} 次`) +
+          C.dim('　→ 换锚点比多刷有效，见 stats 的顽固词一节'),
+      );
+    }
+  }
   console.log('');
 
   return 0;
@@ -609,6 +769,8 @@ try {
     code = await cmdExport(rest);
   } else if (cmd === 'study') {
     code = await cmdStudy(rest);
+  } else if (cmd === 'stats') {
+    code = await cmdStats(rest);
   } else {
     console.log(
       'DicPlus CLI\n' +
@@ -617,6 +779,7 @@ try {
         '    show <file>                              渲染三层卡片\n' +
         '    plan <file> [--grades 1,2,3,4]           调度预览\n' +
         '    study [--entries d] [--cards d] [--state d] [--max-new n | --all-new] [--dry-run]\n' +
+        '    stats [--state d] [--history d] [--days 7] [--leech 4] [--retention 0.9]\n' +
         '    export <entry> [cards] [-o out.apkg] [--deck 名称] [--inspect]\n' +
         '    demo                                     FSRS 演示',
     );

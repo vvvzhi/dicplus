@@ -12,6 +12,7 @@
     "show": "node src/cli.js show examples/bargain.entry.json",
     "export": "node src/cli.js export examples/bargain.entry.json examples/bargain.cards.json -o bargain.apkg --inspect",
     "export:all": "node src/cli.js export --all -o data/_all.apkg",
+    "stats": "node src/cli.js stats",
     "verify": "python tools/verify_apkg.py bargain.apkg"
   },
   "engines": {

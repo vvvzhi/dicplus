@@ -28,6 +28,16 @@ export function keyToFilename(key) {
   return `${key.replace(/::/g, '__').replace(/[\\/:*?"<>|]/g, '_')}.json`;
 }
 
+/**
+ * 去掉 UTF-8 BOM。
+ *
+ * Windows 上 PowerShell 的 `Out-File -Encoding utf8`、记事本「UTF-8 带 BOM」
+ * 都会在文件开头写 EF BB BF，而 JSON.parse 不认它，报的错是
+ * `Unexpected token '\uFEFF'` —— 看起来像内容坏了，其实是编码头。
+ * 词条与状态文件都可能被人手工编辑，所以读取时统一剥掉。
+ */
+const stripBom = (text) => (text.charCodeAt(0) === 0xfeff ? text.slice(1) : text);
+
 async function readJsonDir(dir) {
   let files;
   try {
@@ -38,7 +48,13 @@ async function readJsonDir(dir) {
   }
   const out = [];
   for (const f of files.filter((n) => n.endsWith('.json'))) {
-    out.push(JSON.parse(await readFile(join(dir, f), 'utf8')));
+    const text = stripBom(await readFile(join(dir, f), 'utf8'));
+    try {
+      out.push(JSON.parse(text));
+    } catch (e) {
+      // 带上文件名：目录里有几十个文件时，光报 JSON 语法错没法定位
+      throw new Error(`${join(dir, f)} 不是合法 JSON：${e.message}`);
+    }
   }
   return out;
 }
@@ -119,7 +135,7 @@ export async function loadHistory(dir) {
 
   const map = new Map();
   for (const f of files.filter((n) => n.endsWith('.jsonl')).sort()) {
-    const text = await readFile(join(dir, f), 'utf8');
+    const text = stripBom(await readFile(join(dir, f), 'utf8'));
     // 最后一行可能因为中断而残缺：跳过解析失败的，而不是整份丢掉
     for (const line of text.split('\n')) {
       if (!line.trim()) continue;

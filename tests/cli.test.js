@@ -332,6 +332,98 @@ test('export：--state 把既有进度写进 cards，--no-progress 则不写', a
   });
 });
 
+test('stats：读状态与历史，三节都输出', async () => {
+  await withDirs(async ({ root }) => {
+    const state = join(root, 'state');
+    const history = join(root, 'history');
+    await mkdir(state, { recursive: true });
+    await mkdir(history, { recursive: true });
+
+    const now = Date.now();
+    const day = 86400000;
+    await writeFile(
+      join(state, 'bargain__s1__recall.json'),
+      JSON.stringify({
+        key: 'bargain::s1::recall', headword: 'bargain', type: 'recall', sense_id: 's1',
+        card: {
+          stability: 5, difficulty: 4, reps: 9, lapses: 5, state: 'review',
+          lastReview: new Date(now - day).toISOString(),
+          due: new Date(now + 2 * day).toISOString(),
+        },
+      }),
+      'utf8',
+    );
+    await writeFile(
+      join(history, 'bargain__s1__recall.jsonl'),
+      [
+        { key: 'bargain::s1::recall', at: new Date(now - 8 * day).toISOString(), grade: 1, stateBefore: 'review', state: 'learning', type: 'recall' },
+        { key: 'bargain::s1::recall', at: new Date(now - 4 * day).toISOString(), grade: 3, stateBefore: 'review', state: 'review', type: 'recall' },
+        { key: 'bargain::s1::recall', at: new Date(now - 2 * day).toISOString(), grade: 1, stateBefore: 'review', state: 'learning', type: 'recall' },
+        { key: 'bargain::s1::recall', at: new Date(now - day).toISOString(), grade: 3, stateBefore: 'review', state: 'review', type: 'recall' },
+      ].map((r) => JSON.stringify(r)).join('\n') + '\n',
+      'utf8',
+    );
+
+    const r = await run([
+      'stats', '--entries', 'examples', '--state', state, '--history', history, '--days', '5',
+    ]);
+    assert.equal(r.code, 0, r.out);
+    assert.match(r.out, /到期预测/);
+    assert.match(r.out, /保留率/);
+    assert.match(r.out, /顽固词/);
+    // 4 次复习提取、2 次遗忘 → 50%
+    assert.match(r.out, /50\.0%/);
+    assert.match(r.out, /低于设定/, '50% 明显低于 90% 的目标');
+    assert.match(r.out, /bargain/, '顽固词要把词头列出来');
+    assert.match(r.out, /遗忘 5 次/);
+  });
+});
+
+test('stats：--leech 调阈值，空目录也不报错', async () => {
+  await withDirs(async ({ root }) => {
+    const empty = join(root, 'empty');
+    await mkdir(empty, { recursive: true });
+    const r = await run(['stats', '--entries', 'examples', '--state', empty, '--no-history']);
+    assert.equal(r.code, 0, r.out);
+    assert.match(r.out, /还没有已安排的卡/);
+    assert.match(r.out, /没有复习记录/);
+    assert.match(r.out, /没有遗忘 4 次以上的卡/);
+
+    const r2 = await run(['stats', '--entries', 'examples', '--state', empty, '--leech', '2']);
+    assert.equal(r2.code, 0, r2.out);
+    assert.match(r2.out, /没有遗忘 2 次以上的卡/, '阈值要跟着参数走');
+  });
+});
+
+test('stats：--retention 改变比较基准', async () => {
+  await withDirs(async ({ root }) => {
+    const state = join(root, 'state');
+    const history = join(root, 'history');
+    await mkdir(state, { recursive: true });
+    await mkdir(history, { recursive: true });
+    const now = Date.now();
+    const day = 86400000;
+
+    await writeFile(
+      join(history, 'x__s1__recall.jsonl'),
+      [
+        { key: 'x::s1::recall', at: new Date(now - 3 * day).toISOString(), grade: 3, stateBefore: 'review', state: 'review', type: 'recall' },
+        { key: 'x::s1::recall', at: new Date(now - day).toISOString(), grade: 3, stateBefore: 'review', state: 'review', type: 'recall' },
+      ].map((r) => JSON.stringify(r)).join('\n') + '\n',
+      'utf8',
+    );
+
+    const hi = await run(['stats', '--entries', 'examples', '--state', state, '--history', history]);
+    assert.match(hi.out, /100\.0%/, '两次都答对');
+    assert.match(hi.out, /高于设定/, '100% > 90% 默认目标');
+
+    const low = await run([
+      'stats', '--entries', 'examples', '--state', state, '--history', history, '--retention', '0.99',
+    ]);
+    assert.match(low.out, /符合预期/, '99% 的目标下 100% 算符合');
+  });
+});
+
 test('export：--history 把逐次作答翻成多条 revlog', async () => {
   await withDirs(async ({ root }) => {
     const state = join(root, 'state');

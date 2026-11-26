@@ -222,6 +222,9 @@ export function answer(session, grade, opts = {}) {
     newBefore: (before?.reps ?? 0) === 0,
     relearnBefore: before?.relearn ?? false,
     stabilityBefore: before?.stability ?? null,
+    /** 作答前的遗忘次数；stats 用它判断「这张卡是不是刚刚跨过顽固阈值」 */
+    lapsesBefore: before?.lapses ?? 0,
+    lapses: card.lapses ?? 0,
     /** 作答耗时（毫秒）；无交互来源时为 null，导出写 0 */
     elapsedMs: Number.isFinite(elapsedMs) && elapsedMs >= 0 ? Math.round(elapsedMs) : null,
   };
@@ -306,6 +309,8 @@ export async function persistSession(session, stateDir, opts = {}) {
         newBefore: e.newBefore ?? false,
         relearnBefore: e.relearnBefore ?? false,
         stabilityBefore: e.stabilityBefore ?? null,
+        lapsesBefore: e.lapsesBefore ?? 0,
+        lapses: e.lapses ?? 0,
         stability: e.stability,
         difficulty: e.difficulty,
         prevIntervalDays: e.prevIntervalDays ?? 0,

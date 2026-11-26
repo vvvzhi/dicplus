@@ -18,6 +18,7 @@ src/
   validate.js                结构校验（走 schema）+ 词典学/记忆学质量规则
   queue.js                   到期筛选 + 交错排序
   session.js                 学习会话：出题→作答→评分→更新状态（含题型解锁）
+  stats.js                   学习统计：到期预测、保留率、顽固词（纯函数）
   ui.js                      终端交互（先回忆后揭示）
   render.js                  三层折叠渲染（L1 首屏 ≤7 信息块）
   deck.js                    词条/题库/状态三层存储
@@ -34,7 +35,7 @@ examples/
 docs/acceptance.md           验收标准（抽词集、rubric、一票否决、CI 门槛）
 docs/anki-export.md          Anki 导出说明（字段、模板、去重、限制）
 docs/cards.md                题库说明（结构、校验规则、干扰项做法）
-docs/study.md                学习会话说明（目录、交互、学习步骤、解锁门槛）
+docs/study.md                学习会话说明（目录、交互、学习步骤、解锁门槛、统计）
 .github/workflows/ci.yml     CI：测试 + 校验 + 抽检覆盖率
 tools/verify_apkg.py         独立校验 .apkg（Python 标准库）
 tools/sample.js              50 词抽检：维度覆盖率 + 一票否决
@@ -53,6 +54,7 @@ node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
 node src/cli.js study --dry-run                       # 今日队列（不交互）
 node src/cli.js study                                 # 正式学习（先回忆后揭示）
+node src/cli.js stats                                 # 到期预测 + 保留率 + 顽固词
 node src/cli.js export examples/bargain.entry.json -o bargain.apkg --inspect
 python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
@@ -77,8 +79,10 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三条：`npm test
 | 组块化 | 每义项 ≥2 条 `chunks` | `validate.js` |
 | 母语负迁移 | `contrast[].l1_interference` | `validate.js` |
 | 词条先验 | `srs_seed` 作毕业时的 S 锚 | `fsrs.js: firstStability` |
+| 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
+| 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（八处值得注意的地方）
+## 设计取舍（九处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -103,6 +107,10 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三条：`npm test
    「怎么走到这一步」。`study` 每作答一次写一行 `data/history/*.jsonl`，导出时逐行
    翻成 Anki 的 `revlog`，所以两边看到的是同一条复习曲线，不是只剩最后一点。
    混进状态文件不行：状态要反复重写，而既成事实不该被覆盖。
+9. **`lapses` 要被消费，否则等于没记。** FSRS 算了遗忘次数，但调度上「多刷几遍」
+   从来不是解法。`stats` 把它读成**内容问题的信号**：忘到第 4 次就进顽固名单，
+   并列出这个词当前的 `mnemonic` 策略与可靠性——谐音类最常失效。
+   调度层发现问题，内容层修，这才让「记忆原理落成规则」闭环。
 
 ## 扩展方向
 
