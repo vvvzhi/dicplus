@@ -249,10 +249,14 @@ data/history/bargain__s1__recall.jsonl  逐次作答（只追加，永不重写�
 
 ```json
 {"at":"2026-11-23T06:27:34.200Z","grade":3,"stateBefore":"learning","state":"learning",
- "intervalDays":0.0069,"intervalMinutes":10,"difficulty":3.4}
+ "intervalDays":0.0069,"intervalMinutes":10,"difficulty":3.4,"elapsedMs":8200}
 {"at":"2026-11-23T06:37:34.200Z","grade":3,"stateBefore":"learning","state":"review",
- "intervalDays":2,"intervalMinutes":null,"prevIntervalMinutes":10,"difficulty":3.399}
+ "intervalDays":2,"intervalMinutes":null,"prevIntervalMinutes":10,"difficulty":3.399,
+ "elapsedMs":4100}
 ```
+
+`elapsedMs` 是这张卡的作答耗时（题目出现到评分落键），导出时成为 Anki 的
+`revlog.time`。非交互来源（测试、脚本）写 `null`，导出写 0。
 
 `relearn` 标记这张卡是否处于「重学」循环（曾毕业、又因遗忘回到学习步骤）。
 不能靠 `lapses > 0` 判断：新卡第一次按 Again 也会 `+lapse`，但它从没毕业过，

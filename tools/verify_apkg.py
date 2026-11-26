@@ -108,12 +108,12 @@ def main(path):
                     assert ivl == 0, "学习/重学卡不该有天数间隔"
 
             print("\nrevlog:")
-            for rid, cid, ease, ivl, last_ivl, factor, rtype in c.execute(
-                "select id, cid, ease, ivl, lastIvl, factor, type from revlog order by id"
+            for rid, cid, ease, ivl, last_ivl, factor, rtime, rtype in c.execute(
+                "select id, cid, ease, ivl, lastIvl, factor, time, type from revlog order by id"
             ):
                 print(
                     f"  id={rid} cid={cid} ease={ease} ivl={ivl} lastIvl={last_ivl}"
-                    f" factor={factor} type={rtype}"
+                    f" factor={factor} time={rtime} type={rtype}"
                 )
                 assert 1 <= ease <= 4, "revlog.ease 必须是 1..4"
                 # Anki 的 type 取自「作答前」的状态、ivl 取自「作答后」的状态，
@@ -124,6 +124,8 @@ def main(path):
                 assert factor == 0 or 100 <= factor <= 1100 or factor == 2500, (
                     f"revlog.factor={factor} 不在合法范围"
                 )
+                # time 是「作答耗时（毫秒）」，Anki 自己封顶 60 秒；0 表示没记时间
+                assert 0 <= rtime <= 60000, f"revlog.time={rtime} 超出 0..60000"
                 assert c.execute("select 1 from cards where id = ?", (cid,)).fetchone(), "revlog 指向不存在的卡"
 
             guids = [r[0] for r in c.execute("select guid from notes")]

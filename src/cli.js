@@ -379,12 +379,12 @@ async function cmdStudy(args) {
         C.dim(`剩余 ${session.queue.length - session.cursor} 张　已答 ${session.log.length} 张`),
       );
 
-      const { grade } = await askCard(rl, item);
+      const { grade, elapsedMs } = await askCard(rl, item);
       if (grade === null) {
         cancelled = true;
         break;
       }
-      session = answer(session, grade, { now: new Date() });
+      session = answer(session, grade, { now: new Date(), elapsedMs });
     }
   } catch (e) {
     if (e instanceof EOFError) {

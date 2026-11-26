@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, rm, readdir } from 'node:fs/promises';
+import { mkdtemp, rm, readdir, readFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
@@ -17,7 +17,7 @@ import {
   PRODUCTION_MIN_STABILITY,
 } from '../src/session.js';
 import { createCard, MINUTE } from '../src/fsrs.js';
-import { loadState, cardKey, keyToFilename } from '../src/deck.js';
+import { loadState, cardKey, keyToFilename, keyToHistoryFilename } from '../src/deck.js';
 
 const entry = {
   headword: 'bargain',
@@ -129,6 +129,28 @@ test('answer：不修改入参会话', () => {
     JSON.stringify({ cursor: s0.cursor, log: s0.log.length, q: s0.queue.length }),
     snapshot,
   );
+});
+
+test('persistSession：把作答耗时写进历史，缺省则留 null', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'dicplus-hist-'));
+  try {
+    const s0 = startSession([item('recall')], { now: NOW });
+    const s1 = answer(s0, 3, { now: NOW, elapsedMs: 4321 });
+    const due = s1.queue[1].repeatAt;
+    const s2 = answer(s1, 3, { now: due });
+
+    const { history } = await persistSession(s2, dir, { historyDir: dir });
+    assert.equal(history, 2);
+
+    const rows = (await readFile(join(dir, keyToHistoryFilename(cardKey('bargain', 's1', 'recall'))), 'utf8'))
+      .trim()
+      .split('\n')
+      .map((l) => JSON.parse(l));
+    assert.equal(rows[0].elapsedMs, 4321, '有交互来源就记真实耗时');
+    assert.equal(rows[1].elapsedMs, null, '没给就不编一个数');
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
 });
 
 test('persistSession：按卡写入，同一 key 以最后一次为准', async () => {

@@ -155,9 +155,12 @@ export function openReader() {
 
 /**
  * 单卡交互：先只给题目，按键后揭示，再读评分。
- * @returns {Promise<{grade: number|null, revealedAt?: Date}>} grade=null 表示用户结束
+ * @returns {Promise<{grade: number|null, revealedAt?: Date, elapsedMs?: number}>}
+ *   grade=null 表示用户结束。elapsedMs 是从题目出现到评分落键的毫秒数，
+ *   对应 Anki 的 revlog.time（Anki 自己封顶 60 秒）。
  */
 export async function askCard(rl, item) {
+  const shownAt = Date.now();
   output.write('\n' + C.dim('─'.repeat(56)) + '\n\n');
   output.write(renderPrompt(item) + '\n\n');
 
@@ -172,7 +175,9 @@ export async function askCard(rl, item) {
     if (raw === 'q') return { grade: null, revealedAt };
 
     const grade = Number(raw);
-    if (Number.isInteger(grade) && grade >= 1 && grade <= 4) return { grade, revealedAt };
+    if (Number.isInteger(grade) && grade >= 1 && grade <= 4) {
+      return { grade, revealedAt, elapsedMs: Date.now() - shownAt };
+    }
 
     output.write(C.red('  请输入 1–4，或 q 结束\n'));
   }

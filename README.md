@@ -39,7 +39,7 @@ docs/study.md                学习会话说明（目录、交互、学习步骤
 tools/verify_apkg.py         独立校验 .apkg（Python 标准库）
 tools/sample.js              50 词抽检：维度覆盖率 + 一票否决
 tools/sample50.json          抽检词表（50 词 / 10 维度）
-tests/                       270 个测试
+tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
 ## 快速开始
@@ -78,7 +78,7 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三条：`npm test
 | 母语负迁移 | `contrast[].l1_interference` | `validate.js` |
 | 词条先验 | `srs_seed` 作毕业时的 S 锚 | `fsrs.js: firstStability` |
 
-## 设计取舍（七处值得注意的地方）
+## 设计取舍（八处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读

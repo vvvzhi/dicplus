@@ -551,6 +551,19 @@ function revlogInterval(days, minutes) {
   return 0;
 }
 
+/** Anki 的 revlog.time 单位是毫秒，且自己封顶 60 秒 */
+const REVLOG_MAX_MS = 60000;
+
+/**
+ * 作答耗时。缺失时写 0（与 Anki 对「没记时间」的处理一致），
+ * 超过 60 秒的截断到 60 秒——否则统计里的平均耗时会失真。
+ */
+function revlogTime(ms) {
+  const v = Number(ms);
+  if (!Number.isFinite(v) || v <= 0) return 0;
+  return Math.min(REVLOG_MAX_MS, Math.round(v));
+}
+
 /**
  * 生成一张卡的 revlog 行。
  *
@@ -562,7 +575,8 @@ function revlogInterval(days, minutes) {
  *
  * @param {Array<object>|undefined} records 该 key 的历史记录（按时间升序）
  * @param {object|null} state
- * @returns {Array<{at: Date, ease: number, ivl: number, lastIvl: number, factor: number, kind: number}>}
+ * @returns {Array<{at: Date, ease: number, ivl: number, lastIvl: number,
+ *                  factor: number, kind: number, time: number}>}
  */
 export function historyFor(records, state) {
   if (Array.isArray(records) && records.length > 0) {
@@ -586,6 +600,7 @@ export function historyFor(records, state) {
         ),
         factor: after === 'review' ? revlogFactorOf(r.difficulty) : 0,
         kind: revlogKindOf(before, r.relearnBefore ?? r.relearn ?? false, r.newBefore === true),
+        time: revlogTime(r.elapsedMs),
       });
     }
     return rows;
@@ -608,6 +623,8 @@ export function historyFor(records, state) {
       lastIvl: 0,
       factor: revlogFactorOf(state.difficulty),
       kind: 1,
+      // 状态里不存耗时（那是历史的职责），退化补录时只能写 0
+      time: 0,
     }];
   }
 
@@ -618,6 +635,7 @@ export function historyFor(records, state) {
     lastIvl: 0,
     factor: 0,
     kind: revlogKindOf(null, Boolean(state.relearn)),
+    time: 0,
   }];
 }
 
@@ -731,7 +749,7 @@ async function buildCollectionBytes(notes, { deckName, now, state, history }) {
     );
     const insertRevlog = db.prepare(
       `insert into revlog (id, cid, usn, ease, ivl, lastIvl, factor, time, type)
-       values (?, ?, -1, ?, ?, ?, ?, 0, ?)`,
+       values (?, ?, -1, ?, ?, ?, ?, ?, ?)`,
     );
 
     let newPos = 0;
@@ -776,7 +794,7 @@ async function buildCollectionBytes(notes, { deckName, now, state, history }) {
         let rid = r.at.getTime();
         while (usedRevlogIds.has(rid)) rid++;
         usedRevlogIds.add(rid);
-        insertRevlog.run(rid, cid, r.ease, r.ivl, r.lastIvl, r.factor, r.kind);
+        insertRevlog.run(rid, cid, r.ease, r.ivl, r.lastIvl, r.factor, r.time ?? 0, r.kind);
       }
     });
 

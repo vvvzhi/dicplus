@@ -182,10 +182,12 @@ export function remaining(session) {
  * 作答一张卡，返回新的会话（不改入参）。
  * @param {object} session
  * @param {1|2|3|4} grade
- * @param {{now?: Date}} [opts]
+ * @param {{now?: Date, elapsedMs?: number}} [opts]
+ *   elapsedMs 是这张卡的实际作答耗时（毫秒），会写进历史并最终成为
+ *   Anki 的 `revlog.time`。缺省（如测试、批量脚本）则记 null，导出时写 0。
  */
 export function answer(session, grade, opts = {}) {
-  const { now = new Date() } = opts;
+  const { now = new Date(), elapsedMs = null } = opts;
   const { item } = current(session, now);
   if (!item) throw new Error('当前没有可作答的卡片');
 
@@ -220,6 +222,8 @@ export function answer(session, grade, opts = {}) {
     newBefore: (before?.reps ?? 0) === 0,
     relearnBefore: before?.relearn ?? false,
     stabilityBefore: before?.stability ?? null,
+    /** 作答耗时（毫秒）；无交互来源时为 null，导出写 0 */
+    elapsedMs: Number.isFinite(elapsedMs) && elapsedMs >= 0 ? Math.round(elapsedMs) : null,
   };
 
   const queue = [...session.queue];
@@ -311,6 +315,7 @@ export async function persistSession(session, stateDir, opts = {}) {
         due: e.due instanceof Date ? e.due.toISOString() : e.due,
         graduated: e.graduated ?? false,
         relearning: e.relearning ?? false,
+        elapsedMs: e.elapsedMs ?? null,
       });
       historyCount++;
     }

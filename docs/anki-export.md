@@ -133,6 +133,7 @@ FSRS 的 S/D 写进 `cards.data` 的 JSON：`{"s": …, "d": …, "lrt": …}`�
 | `intervalDays` / `intervalMinutes` | `ivl` | 正数=天，负数=秒 |
 | `prevIntervalDays` / `prevIntervalMinutes` | `lastIvl` | 同上 |
 | `difficulty` | `factor` | `((D−1)/9 + 0.1) × 1000`，学习阶段写 0 |
+| `elapsedMs` | `time` | 作答耗时（毫秒），封顶 60 秒；没记时间写 0 |
 
 `type` 和 `ivl` 的取值时机不同，这点最容易搞错：Anki 的 `type` 来自
 `current.revlog_kind()`（**作答前**），`ivl` 来自 `next.interval_kind()`（**作答后**）。
@@ -148,6 +149,10 @@ FSRS 的 S/D 写进 `cards.data` 的 JSON：`{"s": …, "d": …, "lrt": …}`�
 
 `revlog.id` 是毫秒时间戳且为主键。同一毫秒内导出的多张卡自动往后顺延几毫秒，
 避免主键冲突。
+
+**`revlog.time` 是真实作答耗时**，由 `askCard` 从「题目出现」记到「评分落键」，
+截断到 60 秒（Anki 自己也这么做，否则平均耗时会失真）。没有交互来源时——
+测试、批量脚本、`--state` 直接导入——写 0，与 Anki 对「没记时间」的处理一致。
 
 ### 关掉进度或历史
 
@@ -193,4 +198,5 @@ python tools/verify_apkg.py bargain.apkg
   编不出来的就是编不出来。
 - **`ivl` 由 `due − lastReview` 反推**：`cards` 的状态里不单独存间隔；
   若 `due` 被手工改过，间隔会跟着变。`revlog` 不受影响（它用历史里的真值）。
-- **回答耗时写 0**：`revlog.time` 恒为 0，本仓库不记录每题用时。
+- **状态退化补录时 `time` 为 0**：耗时不进状态文件（那是历史的职责），
+  所以「只有 `data/state` 没有 `data/history`」时补出的那一条只能写 0。

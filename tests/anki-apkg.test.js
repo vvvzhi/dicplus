@@ -374,6 +374,23 @@ test('revlogFactorOf：FSRS 难度压到 0.1–1.1 区间', () => {
   assert.equal(revlogFactorOf(11), 0, '越界同样退化为 0');
 });
 
+test('historyFor：把作答耗时写进 revlog.time，并封顶 60 秒', () => {
+  const at = new Date('2026-11-20T00:00:00Z');
+  const rec = (elapsedMs) => ({
+    at: at.toISOString(), grade: 3,
+    stateBefore: 'review', state: 'review',
+    prevIntervalDays: 2, prevIntervalMinutes: 2 * 1440,
+    intervalDays: 5, intervalMinutes: null,
+    difficulty: 4, elapsedMs,
+  });
+
+  assert.equal(historyFor([rec(3200)], null)[0].time, 3200, '毫秒原样写入');
+  assert.equal(historyFor([rec(90000)], null)[0].time, 60000, 'Anki 封顶 60 秒');
+  assert.equal(historyFor([rec(null)], null)[0].time, 0, '没有耗时写 0');
+  assert.equal(historyFor([rec(-5)], null)[0].time, 0, '负值退化为 0');
+  assert.equal(historyFor([rec(12.6)], null)[0].time, 13, '取整到毫秒');
+});
+
 test('导出时带上状态：cards 与 revlog 都反映既有进度', async () => {
   const state = new Map([
     [
