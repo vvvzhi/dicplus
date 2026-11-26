@@ -169,6 +169,8 @@ export function createCard(seed, now = new Date()) {
     step: 0,
     lastReview: null,
     due: new Date(now),
+    /** 最近一次评分 1..4；导出到 Anki 的 revlog 要用它，未作答时为 null */
+    lastGrade: null,
   };
 }
 
@@ -243,6 +245,7 @@ export function review(card, grade, options = {}) {
           state: 'learning',
           step: adv.step,
           lastReview: new Date(now),
+        lastGrade: grade,
           due: new Date(now.getTime() + adv.minutes * MINUTE),
         },
         outcome: {
@@ -275,6 +278,7 @@ export function review(card, grade, options = {}) {
         state: 'review',
         step: undefined,
         lastReview: new Date(now),
+        lastGrade: grade,
         due: new Date(now.getTime() + intervalDays * 86400000),
       },
       outcome: {
@@ -312,6 +316,7 @@ export function review(card, grade, options = {}) {
         state: 'learning',
         step: 0,
         lastReview: new Date(now),
+        lastGrade: grade,
         due: new Date(now.getTime() + first.minutes * MINUTE),
       },
       outcome: {
@@ -340,6 +345,7 @@ export function review(card, grade, options = {}) {
       lapses: card.lapses ?? 0,
       state: 'review',
       lastReview: new Date(now),
+        lastGrade: grade,
       due: new Date(now.getTime() + intervalDays * 86400000),
     },
     outcome: {

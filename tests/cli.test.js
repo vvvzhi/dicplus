@@ -163,3 +163,92 @@ test('study：--all-new 与 --max-new 同时给 → 退出 1 并说明原因', a
     assert.match(r.out, /不能同时用/);
   });
 });
+
+// ---------------- export
+
+test('export：单个词条能导出，自检显示三个模型', async () => {
+  await withDirs(async ({ root }) => {
+    const out = join(root, 'one.apkg');
+    const r = await run(['export', 'examples/bargain.entry.json', '-o', out, '--inspect']);
+    assert.equal(r.code, 0, r.out);
+    assert.match(r.out, /models=3/);
+    assert.match(r.out, /notes=3/);
+    const buf = await readFile(out);
+    assert.equal(buf.subarray(0, 2).toString('latin1'), 'PK', '应为 ZIP');
+  });
+});
+
+test('export：--all 导出整库，无参数时给出用法', async () => {
+  await withDirs(async ({ root }) => {
+    const out = join(root, 'all.apkg');
+    const r = await run(['export', '--all', '-o', out]);
+    assert.equal(r.code, 0, r.out);
+    assert.match(r.out, /整库导出：50 个词条/);
+    assert.match(r.out, /\d+ 张卡/);
+
+    const empty = await run(['export']);
+    assert.equal(empty.code, 1);
+    assert.match(empty.out, /用法/);
+  });
+});
+
+test('export：--all 与单个文件互斥', async () => {
+  const r = await run(['export', '--all', 'examples/bargain.entry.json']);
+  assert.equal(r.code, 1);
+  assert.match(r.out, /不能同时用/);
+});
+
+test('export：--state 把既有进度写进 cards，--no-progress 则不写', async () => {
+  await withDirs(async ({ root }) => {
+    const state = join(root, 'state');
+    await mkdir(state, { recursive: true });
+    await writeFile(
+      join(state, 'bargain__s1__recall.json'),
+      JSON.stringify({
+        key: 'bargain::s1::recall',
+        headword: 'bargain',
+        type: 'recall',
+        sense_id: 's1',
+        card: {
+          stability: 12.5,
+          difficulty: 4.2,
+          reps: 3,
+          lapses: 0,
+          state: 'review',
+          lastReview: '2026-11-20T09:00:00Z',
+          due: '2026-11-30T09:00:00Z',
+        },
+      }),
+      'utf8',
+    );
+
+    const withState = join(root, 'with.apkg');
+    const r1 = await run(['export', 'examples/bargain.entry.json', '-o', withState, '--state', state]);
+    assert.equal(r1.code, 0, r1.out);
+    assert.match(r1.out, /带进度\s*1\s*张/);
+
+    const without = join(root, 'without.apkg');
+    const r2 = await run([
+      'export', 'examples/bargain.entry.json', '-o', without, '--state', state, '--no-progress',
+    ]);
+    assert.equal(r2.code, 0, r2.out);
+    assert.match(r2.out, /带进度\s*0\s*张/);
+  });
+});
+
+test('export：--media 指向缺文件目录时告警但不失败', async () => {
+  await withDirs(async ({ root }) => {
+    const entry = await load('../examples/bargain.entry.json');
+    entry.phonetics.audio = { brE: 'nope.mp3' };
+    const file = join(root, 'bargain.entry.json');
+    await writeFile(file, JSON.stringify(entry), 'utf8');
+    const out = join(root, 'x.apkg');
+
+    const r = await run([
+      'export', file, 'examples/bargain.cards.json', '-o', out, '--media', root,
+    ]);
+    assert.equal(r.code, 0, r.out);
+    assert.match(r.out, /warn/);
+    assert.match(r.out, /找不到/);
+  });
+});

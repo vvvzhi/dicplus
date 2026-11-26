@@ -3,24 +3,34 @@
  *
  * 布局（与 genanki 一致，Anki 全版本可导入）：
  *   collection.anki2   SQLite 库：col / notes / cards / revlog / graves
+ *   media              JSON 清单：{"0": "dicplus-bargain-brE.mp3", ...}
+ *   0, 1, 2 …          音频等媒体，文件名按清单编号存放
  *
  * 设计取舍：
  *  - 不写 meta 文件：Anki 会走 legacy 路径，用 col.ver=11 判版本并自动升级，
  *    兼容性最好；第三方生成器（genanki）同样如此。
  *  - 一道 JSON 卡 = 一条 note = 一张 card，各自独立调度。
  *  - guid 由「词头+义项+题型」派生，重复导入是更新而非新增。
+ *  - 三种题型各一个 note type（模型）：题面差异是结构差异，不该靠模板里的
+ *    条件与「是否显示词头」的开关字段模拟。见 docs/anki-export.md。
+ *  - 已有复习进度按 Anki 的 cards/revlog 语义写入，导入后接着原来的进度走。
  */
 
 import { createHash } from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { extname, isAbsolute, join } from 'node:path';
 import { readFile, rm } from 'node:fs/promises';
 import { zipSync, unzipSync } from './zip.js';
+import { cardKey } from '../deck.js';
 
 const DEFAULT_DECK_ID = 1721000000001;
 const DEFAULT_MODEL_ID = 1721000000002;
 const FIELD_SEP = '\x1f';
+const DAY = 86400000;
+
+/** 题型顺序即模板/模型顺序，ord 由此确定 */
+export const CARD_TYPES = Object.freeze(['recall', 'collocation', 'production']);
 
 const sha1 = (s) => createHash('sha1').update(s, 'utf8').digest('hex');
 const stripHtml = (s) => String(s ?? '').replace(/<[^>]*>/g, '');
@@ -46,6 +56,13 @@ const TYPE_LABEL = { recall: '主动回忆', collocation: '搭配填空', produc
 
 // ---------------------------------------------------------------- 模型定义
 
+/**
+ * 字段表。三种题型共用同一套字段，模型只差模板。
+ *
+ * 没有 ShowWord：拆模板之后「正面是否显示词头」由模板决定，
+ * 不再需要一个开关字段。FrontWord 仍然始终存词头——`sfld`（排序字段）
+ * 必须与模型声明的 `sortf` 一致，留空会让 Anki 按空值排序。
+ */
 export const MODEL_FIELDS = [
   'FrontWord',
   'Phonetic',
@@ -55,8 +72,20 @@ export const MODEL_FIELDS = [
   'Distractors',
   'Grading',
   'Source',
-  'ShowWord',
+  'Audio',
 ];
+
+/** 字段下标，避免模板/写入两边各写一份魔法数字 */
+const F = Object.freeze(
+  Object.fromEntries(MODEL_FIELDS.map((name, i) => [name, i])),
+);
+
+/** 题型 → 模型 id。稳定派生，重复导入时同一张卡仍落在同一个模型里。 */
+export function modelIdFor(type) {
+  const ord = CARD_TYPES.indexOf(type);
+  if (ord < 0) throw new RangeError(`未知题型：${type}`);
+  return DEFAULT_MODEL_ID + ord;
+}
 
 const CSS = `
 .card { font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
@@ -65,6 +94,7 @@ const CSS = `
 .nightMode .card { color: #e6e6e6; }
 .dp-hw { font-size: 30px; font-weight: 700; letter-spacing: .2px; }
 .dp-ipa { font-size: 17px; font-weight: 400; color: #6b6b76; margin-left: .5em; }
+.dp-audio { margin-top: 6px; }
 .dp-q { margin-top: 12px; font-size: 19px; }
 .dp-ans { margin-top: 14px; font-size: 24px; font-weight: 700; color: #0b6e4f; }
 .nightMode .dp-ans { color: #4ade80; }
@@ -80,41 +110,56 @@ const CSS = `
 hr#answer { border: 0; border-top: 1px solid #ddd; margin: 16px 0; }
 `;
 
-const QFMT = `
-{{#ShowWord}}
-<div class="dp-hw">{{FrontWord}}<span class="dp-ipa">{{Phonetic}}</span></div>
-{{/ShowWord}}
-<div class="dp-q">{{Prompt}}</div>
-`;
+const FMT_WORD = `<div class="dp-hw">{{FrontWord}}<span class="dp-ipa">{{Phonetic}}</span></div>
+{{#Audio}}<div class="dp-audio">{{Audio}}</div>{{/Audio}}`;
 
-const AFMT = `
-{{FrontSide}}
-<hr id="answer">
-<div class="dp-ans">{{Answer}}</div>
-{{#Detail}}<div class="dp-detail">{{Detail}}</div>{{/Detail}}
+const FMT_BACK_TAIL = `{{#Detail}}<div class="dp-detail">{{Detail}}</div>{{/Detail}}
 {{#Distractors}}<div class="dp-dist">{{Distractors}}</div>{{/Distractors}}
 {{#Grading}}<div class="dp-grade">{{Grading}}</div>{{/Grading}}
-{{#Source}}<div class="dp-src">{{Source}}</div>{{/Source}}
-`;
+{{#Source}}<div class="dp-src">{{Source}}</div>{{/Source}}`;
 
-export function buildModel(now = new Date()) {
+/** 主动回忆：正面只有题目，词头就是答案 */
+const RECALL_QFMT = `<div class="dp-q">{{Prompt}}</div>`;
+
+const RECALL_AFMT = `{{FrontSide}}
+<hr id="answer">
+<div class="dp-ans">{{Answer}}</div>
+{{#Audio}}<div class="dp-audio">{{Audio}}</div>{{/Audio}}
+${FMT_BACK_TAIL}`;
+
+/** 搭配填空 / 产出造句：正面给词与音标，题目里才有语境 */
+const CONTEXT_QFMT = `${FMT_WORD}
+<div class="dp-q">{{Prompt}}</div>`;
+
+const CONTEXT_AFMT = `{{FrontSide}}
+<hr id="answer">
+<div class="dp-ans">{{Answer}}</div>
+${FMT_BACK_TAIL}`;
+
+const TMPL = {
+  recall: { name: '主动回忆', qfmt: RECALL_QFMT, afmt: RECALL_AFMT },
+  collocation: { name: '搭配填空', qfmt: CONTEXT_QFMT, afmt: CONTEXT_AFMT },
+  production: { name: '产出造句', qfmt: CONTEXT_QFMT, afmt: CONTEXT_AFMT },
+};
+
+function buildModel(type, now = new Date()) {
   const mod = Math.floor(now.getTime() / 1000);
   return {
-    id: DEFAULT_MODEL_ID,
-    name: 'DicPlus 记忆卡',
+    id: modelIdFor(type),
+    name: `DicPlus 记忆卡 · ${TYPE_LABEL[type]}`,
     type: 0,
     mod,
     usn: 0,
-    // 排序字段用 FrontWord：它始终存词头（是否显示由 ShowWord 控制），
-    // sfld/csum 因此与 sortf 一致，词条按字母排序、重复导入可正确识别。
-    sortf: 0,
+    // 排序字段用 FrontWord：它始终存词头，sfld/csum 因此与 sortf 一致，
+    // 词条按字母排序、重复导入也可正确识别。
+    sortf: F.FrontWord,
     did: DEFAULT_DECK_ID,
     tmpls: [
       {
-        name: '回忆卡',
+        name: TMPL[type].name,
         ord: 0,
-        qfmt: QFMT.trim(),
-        afmt: AFMT.trim(),
+        qfmt: TMPL[type].qfmt,
+        afmt: TMPL[type].afmt,
         bqfmt: '',
         bafmt: '',
         did: null,
@@ -135,10 +180,17 @@ export function buildModel(now = new Date()) {
     latexPre: '\\documentclass[12pt]{article}\n\\special{papersize=3in,5in}\n\\usepackage[utf8]{inputenc}\n\\usepackage{amssymb,amsmath}\n\\pagestyle{empty}\n\\setlength{\\parindent}{0in}\n\\begin{document}\n',
     latexPost: '\\end{document}',
     latexsvg: false,
-    req: [[0, 'any', [2]]],
+    // req 的第 3 项是「必须非空的字段下标」。题目是三种题型唯一的共同必填项，
+    // 用它生成而不是用 FrontWord——FrontWord 永远非空，失去区分意义。
+    req: [[0, 'any', [F.Prompt]]],
     tags: [],
     vers: [],
   };
+}
+
+/** 三个模型，按题型索引 */
+export function buildModels(now = new Date()) {
+  return Object.fromEntries(CARD_TYPES.map((t) => [String(modelIdFor(t)), buildModel(t, now)]));
 }
 
 function buildDeck(deckName, now) {
@@ -176,7 +228,7 @@ const CONF = {
   newBury: true,
   newSpread: 0,
   dueCounts: true,
-  curModel: DEFAULT_MODEL_ID,
+  curModel: modelIdFor('recall'),
   collapseTime: 1200,
 };
 
@@ -245,8 +297,11 @@ function renderDetail(entry, senseId) {
     parts.push(`<div>搭配：${sense.chunks.map((c) => `<code>${escapeHtml(c)}</code>`).join('、')}</div>`);
   }
   const contrast = entry?.memory?.contrast ?? [];
-  if (contrast[0]?.l1_interference) {
-    parts.push(`<div>易错：${escapeHtml(contrast[0].l1_interference)}</div>`);
+  // 只取与本义项相关的易错提示：多义词的负迁移是按义项分开的，
+  // 随便取第一条会把「折扣」的坑贴到「协议」的卡上。
+  const hit = contrast.find((c) => !c.sense_id || c.sense_id === senseId) ?? contrast[0];
+  if (hit?.l1_interference) {
+    parts.push(`<div>易错：${escapeHtml(hit.l1_interference)}</div>`);
   }
   return parts.join('');
 }
@@ -259,35 +314,39 @@ function renderGrading(card) {
 
 /**
  * 一张 JSON 卡 → 一条 note。
- * 主动回忆卡不显示词头（那就是答案），其余卡显示。
+ * Audio 字段留空，等 prepareMedia 填 `[sound:...]`（那时才知道媒体文件名）。
  */
 export function noteFromCard(entry, card) {
   const senseId = card.sense_id ?? entry.senses?.[0]?.id ?? 's1';
   const type = card.type ?? 'recall';
-  const showWord = type !== 'recall';
+  if (!CARD_TYPES.includes(type)) throw new RangeError(`未知题型：${type}`);
 
-  const flds = [
-    escapeHtml(entry.headword),
-    escapeHtml(entry.phonetics?.brE ?? ''),
-    escapeHtml(card.prompt ?? ''),
-    escapeHtml(card.answer ?? ''),
-    renderDetail(entry, senseId),
-    renderDistractors(card.distractors),
-    renderGrading(card),
-    escapeHtml(`DicPlus · ${entry.headword} / ${senseId} · ${TYPE_LABEL[type] ?? type}`),
-    showWord ? '1' : '',
-  ];
+  const fields = [];
+  fields[F.FrontWord] = escapeHtml(entry.headword);
+  fields[F.Phonetic] = escapeHtml(entry.phonetics?.brE ?? '');
+  fields[F.Prompt] = escapeHtml(card.prompt ?? '');
+  fields[F.Answer] = escapeHtml(card.answer ?? '');
+  fields[F.Detail] = renderDetail(entry, senseId);
+  fields[F.Distractors] = renderDistractors(card.distractors);
+  fields[F.Grading] = renderGrading(card);
+  fields[F.Source] = escapeHtml(
+    `DicPlus · ${entry.headword} / ${senseId} · ${TYPE_LABEL[type] ?? type}`,
+  );
+  fields[F.Audio] = '';
 
   return {
     guid: sha1(`${entry.headword}|${senseId}|${type}`).slice(0, 10),
-    mid: DEFAULT_MODEL_ID,
+    mid: modelIdFor(type),
     tags: ['DicPlus', `dp::${type}`, `dp::cefr-${entry.frequency?.cefr ?? 'NA'}`],
-    fields: flds,
+    fields,
     sortField: entry.headword,
     type,
     senseId,
     headword: entry.headword,
-    card,
+    /** 待打包的音频路径（相对 mediaDir 或绝对路径） */
+    audio: entry.phonetics?.audio ?? {},
+    /** 复习状态的键，与 data/state 里的文件名同源 */
+    key: cardKey(entry.headword, senseId, type),
   };
 }
 
@@ -296,6 +355,174 @@ export function buildNotes(entry, cardsDoc) {
   const list = Array.isArray(cardsDoc) ? cardsDoc : (cardsDoc?.cards ?? []);
   const senseId = cardsDoc?.sense_id;
   return list.map((card) => noteFromCard(entry, { ...card, sense_id: card.sense_id ?? senseId }));
+}
+
+// ---------------------------------------------------------------- 媒体
+
+const AUDIO_LOCALES = ['brE', 'amE'];
+
+/** 媒体文件名：稳定、扁平、可读，且不会因为源目录不同而重名 */
+export function mediaFilename(headword, locale, srcPath) {
+  const ext = (extname(String(srcPath)) || '.mp3').toLowerCase();
+  const slug = String(headword)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+  return `dicplus-${slug}-${locale}${ext}`;
+}
+
+/**
+ * 收集媒体文件并回填 Audio 字段。
+ *
+ * 文件名从词头派生，所以两个词条引用同一份音频也只打包一次；
+ * 相对路径按 mediaDir 解析；URL 不下载，记为告警（离线导出不该偷偷联网）；
+ * 文件缺失只告警，不中断：缺音频不影响文字卡，硬失败反而挡住整库导出。
+ *
+ * 注意 ZIP 里的条目名是 `0`、`1`…（Anki 约定的编号），真实文件名只出现在
+ * `media` 清单里。直接把真实文件名当条目名，Anki 会找不到音频。
+ *
+ * @param {Array<object>} notes
+ * @param {{mediaDir?: string, warn?: (msg: string) => void}} [opts]
+ * @returns {Promise<{files: Array<{name: string, data: Buffer}>, mapping: Record<string, string>,
+ *                    entryNames: string[]}>}
+ */
+export async function prepareMedia(notes, opts = {}) {
+  const { mediaDir = '.', warn = () => {} } = opts;
+  const files = [];
+  /** 真实文件名 → 编号（同一份音频被多张卡引用时复用） */
+  const indexByName = new Map();
+  const entryNames = [];
+  const warned = new Set();
+
+  const warnOnce = (key, msg) => {
+    if (warned.has(key)) return;
+    warned.add(key);
+    warn(msg);
+  };
+
+  const register = async (headword, locale, src) => {
+    const filename = mediaFilename(headword, locale, src);
+    const known = indexByName.get(filename);
+    if (known !== undefined) return filename;
+
+    if (/^[a-z]+:\/\//i.test(src)) {
+      warnOnce(`url|${filename}`, `${headword} 的 ${locale} 音频是 URL，离线导出不下载：${src}`);
+      return null;
+    }
+    const full = isAbsolute(src) ? src : join(mediaDir, src);
+    let data;
+    try {
+      data = await readFile(full);
+    } catch {
+      warnOnce(`missing|${filename}`, `${headword} 的 ${locale} 音频找不到，已跳过：${full}`);
+      return null;
+    }
+    indexByName.set(filename, files.length);
+    files.push({ name: String(indexByName.get(filename)), data });
+    entryNames.push(filename);
+    return filename;
+  };
+
+  for (const note of notes) {
+    const tags = [];
+    for (const locale of AUDIO_LOCALES) {
+      const src = note.audio?.[locale];
+      if (!src) continue;
+      const filename = await register(note.headword, locale, src);
+      if (filename) tags.push(`[sound:${filename}]`);
+    }
+    if (tags.length > 0) note.fields[F.Audio] = tags.join('');
+  }
+
+  const mapping = Object.fromEntries(entryNames.map((name, i) => [String(i), name]));
+  return { files, mapping, entryNames };
+}
+
+// ---------------------------------------------------------------- 调度映射
+
+/** FSRS 学习步骤：与 src/fsrs.js 的 DEFAULT_LEARNING_STEPS 对齐（单步 10 分钟） */
+const LEARNING_STEP_MINUTES = 10;
+
+/**
+ * 把本地复习状态翻译成 Anki 的 cards/revlog 取值。
+ *
+ * 关键语义（Anki 官方 schema）：
+ *  - 复习卡 type=2 / queue=2，`due` 是「自建库日算起的天数」，`ivl` 是天数；
+ *  - 学习卡 type=1 / queue=1，`due` 是 unix 秒，`left` 是剩余步骤数；
+ *  - 新卡 type=0 / queue=0，`due` 是队列位置。
+ *  - FSRS 的 S/D 存在 `cards.data` 的 JSON 里（`s` / `d` / `lrt`），
+ *    这是 Anki 自己也用的字段，导入后 FSRS 调度能无缝接上。
+ *
+ * revlog 只在「确实评过分」时写：`lastGrade` 缺失就当没有评分历史。
+ * 宁可少一条记录，也不要编一条假的——Anki 会拿它算 retention 与优化参数。
+ *
+ * @param {object|null} state data/state 里的 srs card
+ * @param {number} crtSec 建库时间（秒），复习卡的 due 以此为原点
+ * @param {number} fallbackDue 新卡的队列位置
+ */
+export function scheduleFor(state, crtSec, fallbackDue) {
+  if (!state || !state.lastReview) {
+    return { type: 0, queue: 0, due: fallbackDue, ivl: 0, factor: 0, reps: 0, lapses: 0, left: 0, data: '', revlog: null };
+  }
+
+  const last = new Date(state.lastReview);
+  const due = new Date(state.due ?? last);
+  const reps = Number(state.reps ?? 0);
+  const lapses = Number(state.lapses ?? 0);
+  const s = Number(state.stability);
+  const d = Number(state.difficulty);
+  /** 只有真实评过分才给 revlog；旧状态可能没有 lastGrade 字段 */
+  const grade = Number(state.lastGrade ?? state.grade);
+  const hasGrade = Number.isInteger(grade) && grade >= 1 && grade <= 4;
+
+  if (state.state === 'review' && s > 0 && d >= 1) {
+    const ivl = Math.max(1, Math.round((due.getTime() - last.getTime()) / DAY));
+    const dayNum = Math.max(0, Math.round((due.getTime() - crtSec * 1000) / DAY));
+    return {
+      type: 2,
+      queue: 2,
+      due: dayNum,
+      ivl,
+      factor: 2500,
+      reps,
+      lapses,
+      left: 0,
+      // Anki 自己也会把 s 保留 4 位、d 保留 3 位
+      data: JSON.stringify({
+        s: Number(s.toFixed(4)),
+        d: Number(d.toFixed(3)),
+        lrt: Math.floor(last.getTime() / 1000),
+      }),
+      revlog: hasGrade ? { at: last, ease: grade, ivl, lastIvl: 0, kind: 1 } : null,
+    };
+  }
+
+  // 学习阶段：due 必须是 unix 秒，否则 Anki 会把它当成第 N 天
+  const minutesLeft = Math.max(1, Math.round((due.getTime() - last.getTime()) / 60000));
+  // 我们只配了一个学习步骤（10 分钟）：学习卡必然还剩这一步要走，
+  // 因此 left 恒为 1。Anki 也要求学习卡 left ≥ 1，走完就该毕业。
+  const left = 1;
+  return {
+    type: 1,
+    queue: 1,
+    due: Math.floor(due.getTime() / 1000),
+    ivl: 0,
+    factor: 2500,
+    reps,
+    lapses,
+    left,
+    data: JSON.stringify({ lrt: Math.floor(last.getTime() / 1000) }),
+    revlog: hasGrade
+      ? {
+          at: last,
+          ease: grade,
+          // 学习步骤在 revlog 里用「负的秒数」表示
+          ivl: -Math.max(60, minutesLeft * 60),
+          lastIvl: 0,
+          kind: lapses > 0 ? 2 : 0,
+        }
+      : null,
+  };
 }
 
 // ---------------------------------------------------------------- SQLite
@@ -375,7 +602,7 @@ create index ix_notes_csum on notes (csum);
 `;
 
 /** 写出 SQLite 并读回字节 */
-async function buildCollectionBytes(notes, { deckName, now }) {
+async function buildCollectionBytes(notes, { deckName, now, state }) {
   const file = join(tmpdir(), `dicplus-${process.pid}-${Date.now()}.anki2`);
   const db = new DatabaseSync(file);
 
@@ -393,7 +620,7 @@ async function buildCollectionBytes(notes, { deckName, now }) {
       nowMs,
       nowMs,
       JSON.stringify(CONF),
-      JSON.stringify({ [String(DEFAULT_MODEL_ID)]: buildModel(now) }),
+      JSON.stringify(buildModels(now)),
       JSON.stringify(buildDeck(deckName, now)),
       JSON.stringify(DCONF),
     );
@@ -404,10 +631,17 @@ async function buildCollectionBytes(notes, { deckName, now }) {
     );
     const insertCard = db.prepare(
       `insert into cards (id, nid, did, ord, mod, usn, type, queue, due, ivl, factor, reps, lapses, left, odue, odid, flags, data)
-       values (?, ?, ?, 0, ?, -1, 0, 0, ?, 0, 0, 0, 0, 0, 0, 0, 0, '')`,
+       values (?, ?, ?, 0, ?, -1, ?, ?, ?, ?, ?, ?, ?, ?, 0, 0, 0, ?)`,
+    );
+    const insertRevlog = db.prepare(
+      `insert into revlog (id, cid, usn, ease, ivl, lastIvl, factor, time, type)
+       values (?, ?, -1, ?, ?, ?, 2500, 0, ?)`,
     );
 
-    notes.forEach((n, i) => {
+    let newPos = 0;
+    const usedRevlogIds = new Set();
+
+    notes.forEach((n) => {
       const nid = stableId(`note|${n.headword}|${n.senseId}|${n.type}`);
       const cid = stableId(`card|${n.headword}|${n.senseId}|${n.type}`);
       const tags = ` ${n.tags.join(' ')} `;
@@ -419,10 +653,42 @@ async function buildCollectionBytes(notes, { deckName, now }) {
         tags,
         n.fields.join(FIELD_SEP),
         n.sortField,
-        fieldChecksum(n.fields[0] || n.sortField),
+        fieldChecksum(n.fields[F.FrontWord] || n.sortField),
       );
-      // 新卡 due = 队列位置，从 1 开始
-      insertCard.run(cid, nid, DEFAULT_DECK_ID, nowSec, i + 1);
+
+      const sched = scheduleFor(state?.get(n.key) ?? null, nowSec, newPos + 1);
+      if (sched.type === 0) newPos++;
+      insertCard.run(
+        cid,
+        nid,
+        DEFAULT_DECK_ID,
+        nowSec,
+        sched.type,
+        sched.queue,
+        sched.due,
+        sched.ivl,
+        sched.factor,
+        sched.reps,
+        sched.lapses,
+        sched.left,
+        sched.data,
+      );
+
+      if (sched.revlog) {
+        // revlog.id 是毫秒时间戳且为主键：同一毫秒答完两张卡时往后顺延，
+        // 只挪几毫秒，Anki 用它算 lrt 时看不出差别。
+        let rid = sched.revlog.at.getTime();
+        while (usedRevlogIds.has(rid)) rid++;
+        usedRevlogIds.add(rid);
+        insertRevlog.run(
+          rid,
+          cid,
+          sched.revlog.ease,
+          sched.revlog.ivl,
+          sched.revlog.lastIvl,
+          sched.revlog.kind,
+        );
+      }
     });
 
     db.close();
@@ -442,11 +708,18 @@ async function buildCollectionBytes(notes, { deckName, now }) {
 /**
  * 生成 .apkg 字节。
  * @param {Array<{entry: object, cards: object}>} items  entry + 对应 JSON 卡片文档
- * @param {{deckName?: string, now?: Date}} [opts]
+ * @param {{deckName?: string, now?: Date, state?: Map<string, object>,
+ *          mediaDir?: string, warn?: (msg: string) => void}} [opts]
  * @returns {Promise<Buffer>}
  */
 export async function buildApkg(items, opts = {}) {
-  const { deckName = 'DicPlus · 英汉记忆词典', now = new Date() } = opts;
+  const {
+    deckName = 'DicPlus · 英汉记忆词典',
+    now = new Date(),
+    state = null,
+    mediaDir = '.',
+    warn = () => {},
+  } = opts;
 
   const notes = [];
   const seen = new Set();
@@ -460,8 +733,17 @@ export async function buildApkg(items, opts = {}) {
   }
   if (notes.length === 0) throw new Error('没有可导出的卡片');
 
-  const dbBytes = await buildCollectionBytes(notes, { deckName, now });
-  return zipSync([{ name: 'collection.anki2', data: dbBytes }], { now });
+  const { files: mediaFiles, mapping } = await prepareMedia(notes, { mediaDir, warn });
+  const dbBytes = await buildCollectionBytes(notes, { deckName, now, state });
+
+  const entries = [
+    { name: 'collection.anki2', data: dbBytes },
+    // media 清单必须与编号文件成对出现；没有音频时写空对象，
+    // 比「缺文件」更不容易让第三方导入器走异常分支。
+    { name: 'media', data: JSON.stringify(mapping) },
+    ...mediaFiles,
+  ];
+  return zipSync(entries, { now });
 }
 
 /** 读回 .apkg 做自检（测试与 CLI 共用） */
@@ -469,12 +751,19 @@ export function inspectApkg(buffer) {
   const files = unzipSync(buffer);
   const dbBuf = files.get('collection.anki2');
   if (!dbBuf) throw new Error('.apkg 中缺少 collection.anki2');
-  return { files: [...files.keys()], dbBytes: dbBuf };
+  return { files: [...files.keys()], dbBytes: dbBuf, archive: files };
+}
+
+/** 读回 media 清单（没有则为空对象） */
+export function readMediaMap(archive) {
+  const buf = archive.get('media');
+  if (!buf) return {};
+  return JSON.parse(buf.toString('utf8'));
 }
 
 /** 在内存中打开导出的库并汇总（需要临时文件，因为 node:sqlite 只接路径） */
 export async function summarizeApkg(buffer) {
-  const { dbBytes } = inspectApkg(buffer);
+  const { dbBytes, archive } = inspectApkg(buffer);
   const file = join(tmpdir(), `dicplus-inspect-${process.pid}-${Date.now()}.anki2`);
   const { writeFile } = await import('node:fs/promises');
   await writeFile(file, dbBytes);
@@ -486,23 +775,36 @@ export async function summarizeApkg(buffer) {
       .map((r) => r.name);
     const noteCount = db.prepare('select count(*) as c from notes').get().c;
     const cardCount = db.prepare('select count(*) as c from cards').get().c;
+    const revlogCount = db.prepare('select count(*) as c from revlog').get().c;
     const col = db.prepare('select ver, conf, models, decks from col where id = 1').get();
     return {
       tables,
       noteCount,
       cardCount,
+      revlogCount,
       ver: col.ver,
       conf: JSON.parse(col.conf),
       models: JSON.parse(col.models),
       decks: JSON.parse(col.decks),
+      media: readMediaMap(archive),
       notes: db
         .prepare(
-          `select n.guid, n.tags, n.flds, n.sfld, n.csum, c.due
+          `select n.id as nid, n.guid, n.mid, n.tags, n.flds, n.sfld, n.csum,
+                  c.due, c.type, c.queue, c.ord, c.ivl
              from notes n join cards c on c.nid = n.id
             order by c.due, n.id`,
         )
         .all(),
-      cards: db.prepare('select nid, did, due, type, queue from cards order by due').all(),
+      cards: db
+        .prepare(
+          `select id, nid, did, ord, type, queue, due, ivl, factor, reps, lapses, left, data
+             from cards order by due, id`,
+        )
+        .all()
+        .map((c) => ({ ...c, data: c.data ? JSON.parse(c.data) : null })),
+      revlog: db
+        .prepare('select id, cid, ease, ivl, lastIvl, factor, type from revlog order by id')
+        .all(),
     };
   } finally {
     db.close();

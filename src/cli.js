@@ -419,15 +419,21 @@ async function cmdPlan(file, gradeArg) {
 
 /**
  * 导出 .apkg
- *   node src/cli.js export <entry.json> [cards.json] [-o out.apkg] [--deck 名称] [--inspect]
+ *   node src/cli.js export <entry.json> [cards.json] [-o out.apkg] [--deck 名称]
+ *                           [--state 目录] [--media 目录] [--no-progress] [--inspect]
+ *   node src/cli.js export --all [-o out.apkg] [--entries d] [--cards d] [--state d]
+ *
+ * 与 study 共用 data/entries、data/cardsets、data/state：导出的卡直接接着
+ * 本地练习的进度走，不是从零开始的一堆新卡。
  */
 async function cmdExport(args) {
   const positional = [];
   const flags = new Map();
+  const STRING_FLAGS = new Set(['-o', '--deck', '--state', '--media', '--entries', '--cards']);
 
   for (let i = 0; i < args.length; i++) {
     const a = args[i];
-    if (a === '-o' || a === '--deck') {
+    if (STRING_FLAGS.has(a)) {
       flags.set(a, args[++i]);
     } else if (a.startsWith('-')) {
       flags.set(a, true);
@@ -439,46 +445,105 @@ async function cmdExport(args) {
   const outFile = flags.get('-o') ?? 'dicplus.apkg';
   const deckName = flags.get('--deck') ?? 'DicPlus · 英汉记忆词典';
   const inspect = flags.get('--inspect') === true;
+  const stateDir = flags.get('--state') ?? 'data/state';
+  const mediaDir = flags.get('--media') ?? '.';
+  const exportAll = flags.get('--all') === true;
+  const withProgress = flags.get('--no-progress') !== true;
+  const usage =
+    '用法: node src/cli.js export <entry.json> [cards.json] [-o out.apkg] [--deck 名称]\n' +
+    '         [--state data/state] [--media 目录] [--no-progress] [--inspect]\n' +
+    '       node src/cli.js export --all [-o out.apkg] [--entries d] [--cards d]';
 
-  if (positional.length === 0) {
-    console.error(
-      '用法: node src/cli.js export <entry.json> [cards.json] [-o out.apkg] [--deck 名称] [--inspect]',
+  if (!exportAll && positional.length === 0) {
+    console.error(usage);
+    return 1;
+  }
+  if (exportAll && positional.length > 0) {
+    console.error(C.red('--all 与单个词条文件不能同时用。'));
+    return 1;
+  }
+
+  const warns = [];
+  const warn = (m) => warns.push(m);
+
+  /** @type {Array<{entry: object, cards: object}>} */
+  const items = [];
+
+  if (exportAll) {
+    const entries = await loadEntries(flags.get('--entries') ?? 'data/entries');
+    const cardSets = await loadCardSets(flags.get('--cards') ?? 'data/cardsets');
+    if (entries.length === 0) {
+      console.error(C.red('没有找到词条；先确认 data/entries 下有 *.entry.json。'));
+      return 1;
+    }
+    for (const entry of entries) {
+      const cards = cardSets.get(entry.headword);
+      if (!cards) {
+        warn(`${entry.headword} 有词条但没有题库，已跳过`);
+        continue;
+      }
+      const verdict = validateEntry(entry);
+      if (!verdict.ok) {
+        console.error(`${C.red('✘')} ${C.bold(entry.headword)} 未通过校验，已跳过导出。`);
+        return 1;
+      }
+      items.push({ entry, cards });
+    }
+    console.log(
+      C.dim(`整库导出：${items.length} 个词条，来自 ${flags.get('--entries') ?? 'data/entries'}`),
     );
-    return 1;
+  } else {
+    const entryFile = positional[0];
+    const cardsFile = positional[1] ?? entryFile.replace(/\.entry\.json$/, '.cards.json');
+
+    const entry = await loadJson(entryFile);
+    const verdict = validateEntry(entry);
+    printResult(entryFile, verdict);
+    if (!verdict.ok) {
+      console.error(C.red('词条未通过校验，已中止导出。'));
+      return 1;
+    }
+    items.push({ entry, cards: await loadJson(cardsFile) });
   }
 
-  const entryFile = positional[0];
-  const cardsFile = positional[1] ?? entryFile.replace(/\.entry\.json$/, '.cards.json');
+  // 复习进度：缺目录就等于全新导出，不该报错
+  const state = withProgress ? await loadState(stateDir) : null;
+  const noteCount = items.reduce((n, it) => n + buildNotes(it.entry, it.cards).length, 0);
 
-  const entry = await loadJson(entryFile);
-  const verdict = validateEntry(entry);
-  printResult(entryFile, verdict);
-  if (!verdict.ok) {
-    console.error(C.red('词条未通过校验，已中止导出。'));
-    return 1;
-  }
-
-  const cardsDoc = await loadJson(cardsFile);
-  const items = [{ entry, cards: cardsDoc }];
-
-  const noteCount = buildNotes(entry, cardsDoc).length;
-  const apkg = await buildApkg(items, { deckName });
+  const apkg = await buildApkg(items, { deckName, state, mediaDir, warn });
   await writeFile(outFile, apkg);
 
+  const resumed = [...(state?.values() ?? [])].filter((c) => c?.lastReview).length;
   console.log(
     `${C.green('✔')} 已导出 ${C.bold(outFile)} ` +
-      C.dim(`(${noteCount} 张卡 · ${(apkg.length / 1024).toFixed(1)} KB · 牌组「${deckName}」)`),
+      C.dim(
+        `(${noteCount} 张卡 · ${(apkg.length / 1024).toFixed(1)} KB · 牌组「${deckName}」` +
+          ` · 带进度 ${Math.min(resumed, noteCount)} 张)`,
+      ),
   );
+
+  for (const w of warns) console.log(`   ${C.yellow('warn ')} ${w}`);
 
   if (inspect) {
     const s = await summarizeApkg(apkg);
+    const mediaCount = Object.keys(s.media).length;
     console.log(
-      C.dim(`\n自检：tables=${s.tables.join(',')}  ver=${s.ver}  notes=${s.noteCount}  cards=${s.cardCount}`),
+      C.dim(
+        `\n自检：tables=${s.tables.join(',')}  ver=${s.ver}  notes=${s.noteCount}  cards=${s.cardCount}` +
+          `  models=${Object.keys(s.models).length}  media=${mediaCount}  revlog=${s.revlogCount}`,
+      ),
     );
-    for (const n of s.notes) {
+    for (const n of s.notes.slice(0, 20)) {
       const [, , prompt, answer] = n.flds.split('\x1f');
-      console.log(`  ${C.bold(n.sfld || '—')}  ${prompt.slice(0, 26)}…  → ${answer}`);
+      const tag = n.tags.includes('dp::recall')
+        ? 'recall'
+        : n.tags.includes('dp::collocation')
+          ? 'colloc'
+          : 'prod';
+      const prog = n.type === 2 ? `ivl=${s.cards.find((c) => c.nid === n.nid)?.ivl ?? '?'}d` : '新卡';
+      console.log(`  ${C.dim(tag.padEnd(7))} ${C.bold(n.sfld || '—')}  ${prompt.slice(0, 22)}…  → ${answer}  ${C.dim(prog)}`);
     }
+    if (s.notes.length > 20) console.log(C.dim(`  … 另有 ${s.notes.length - 20} 张`));
   }
 
   return 0;

@@ -12,9 +12,23 @@ if hasattr(sys.stdout, "reconfigure"):
 
 def main(path):
     z = zipfile.ZipFile(path)
-    print("zip entries :", z.namelist())
+    names = z.namelist()
+    print("zip entries :", names)
     print("testzip     :", z.testzip())
-    assert "collection.anki2" in z.namelist(), "缺少 collection.anki2"
+    assert "collection.anki2" in names, "缺少 collection.anki2"
+    assert "media" in names, "缺少 media 清单（没有音频时应是空对象 {}）"
+
+    # ---- 媒体清单：编号条目必须真实存在，且不能把文件名当条目名 ----
+    media = json.loads(z.read("media").decode("utf-8"))
+    print("media map   :", media)
+    assert isinstance(media, dict), "media 必须是 JSON 对象"
+    for idx, filename in media.items():
+        assert idx.isdigit(), f"media 的键必须是编号，收到 {idx!r}"
+        assert idx in names, f"media 声明了 {idx}，但 ZIP 里没有这个条目"
+        assert filename not in names, f"{filename} 不该作为条目名出现，Anki 只认编号"
+        assert z.getinfo(idx).file_size > 0, f"媒体 {idx} 是空文件"
+    numbered = [n for n in names if n.isdigit()]
+    assert len(numbered) == len(media), "编号条目数与 media 清单不一致"
 
     d = tempfile.mkdtemp()
     db_path = os.path.join(d, "c.anki2")
@@ -39,32 +53,71 @@ def main(path):
 
             n = c.execute("select count(*) from notes").fetchone()[0]
             k = c.execute("select count(*) from cards").fetchone()[0]
-            print("notes/cards :", n, k)
+            rl = c.execute("select count(*) from revlog").fetchone()[0]
+            print("notes/cards :", n, k, "| revlog", rl)
 
             models = json.loads(c.execute("select models from col").fetchone()[0])
-            mdl = list(models.values())[0]
-            print("model       :", mdl["name"], "| type", mdl["type"], "| tmpl", len(mdl["tmpls"]))
-            print("fields      :", [f["name"] for f in mdl["flds"]])
-            print("req         :", mdl["req"])
+            print("models      :", [m["name"] for m in models.values()])
+            used_mids = {r[0] for r in c.execute("select distinct mid from notes")}
+            assert used_mids <= {int(x) for x in models}, "notes 引用了未声明的模型"
+            for mid, mdl in models.items():
+                flds = [f["name"] for f in mdl["flds"]]
+                print(f"  {mdl['name']}: tmpl={len(mdl['tmpls'])} fields={len(flds)} req={mdl['req']}")
+                assert len(mdl["tmpls"]) == 1, "每种题型应只有一个模板"
+                assert "Audio" in flds, "缺少 Audio 字段"
+                assert "ShowWord" not in flds, "ShowWord 开关字段已废弃"
+                assert mdl["flds"][mdl["sortf"]]["name"] == "FrontWord", "sortf 必须指向 FrontWord"
+                # req 里的字段下标必须真实存在
+                for tmpl_ord, kind, idxs in mdl["req"]:
+                    assert tmpl_ord < len(mdl["tmpls"]), "req 指向不存在的模板"
+                    for i in idxs:
+                        assert i < len(flds), f"req 字段下标 {i} 越界"
 
             decks = json.loads(c.execute("select decks from col").fetchone()[0])
             print("decks       :", [x["name"] for x in decks.values()])
 
             print("\nnotes by due:")
             q = (
-                "select c.due, c.type, c.queue, n.sfld, n.tags, n.flds, n.csum"
+                "select c.due, c.type, c.queue, c.ivl, c.left, c.data, n.mid, n.sfld, n.tags, n.flds, n.csum"
                 " from notes n join cards c on c.nid = n.id order by c.due"
             )
-            for due, ctype, queue, sfld, tags, flds, csum in c.execute(q):
+            for due, ctype, queue, ivl, left, data, mid, sfld, tags, flds, csum in c.execute(q):
                 fields = flds.split("\x1f")
-                print(f"  due={due} type={ctype} queue={queue} sfld={sfld!r} csum={csum}")
-                print(f"    tags={tags!r}")
+                print(
+                    f"  due={due} type={ctype} queue={queue} ivl={ivl} left={left}"
+                    f" sfld={sfld!r} csum={csum}"
+                )
+                print(f"    tags={tags!r} data={data!r}")
                 print(f"    front={fields[2][:50]!r} -> answer={fields[3]!r}")
-                assert len(fields) == len(mdl["flds"]), "字段数与模型不符"
+                assert len(fields) == len(models[str(mid)]["flds"]), "字段数与模型不符"
                 assert csum > 0, "csum 必须非零"
+                # 卡状态与字段必须自洽
+                if ctype == 0:
+                    assert queue == 0, "新卡必须在 queue=0"
+                    assert ivl == 0, "新卡没有间隔"
+                elif ctype == 2:
+                    assert queue == 2, "复习卡必须在 queue=2"
+                    assert ivl >= 1, "复习卡间隔至少 1 天"
+                    mem = json.loads(data)
+                    assert mem.get("s", 0) > 0, "复习卡必须带 FSRS 稳定性"
+                    assert 1 <= mem.get("d", 0) <= 10, "FSRS 难度必须在 [1,10]"
+                    assert mem.get("lrt", 0) > 0, "复习卡必须记录上次复习时间"
+                elif ctype == 1:
+                    assert queue == 1, "学习卡必须在 queue=1"
+                    assert due > 1_000_000_000, "学习卡的 due 必须是 unix 秒"
+
+            print("\nrevlog:")
+            for rid, cid, ease, ivl, last_ivl, factor, rtype in c.execute(
+                "select id, cid, ease, ivl, lastIvl, factor, type from revlog order by id"
+            ):
+                print(f"  id={rid} cid={cid} ease={ease} ivl={ivl} type={rtype}")
+                assert 1 <= ease <= 4, "revlog.ease 必须是 1..4"
+                assert c.execute("select 1 from cards where id = ?", (cid,)).fetchone(), "revlog 指向不存在的卡"
 
             guids = [r[0] for r in c.execute("select guid from notes")]
             assert len(guids) == len(set(guids)), "guid 重复"
+            rids = [r[0] for r in c.execute("select id from revlog")]
+            assert len(rids) == len(set(rids)), "revlog 主键重复"
             print("\nall assertions passed")
         finally:
             c.close()  # Windows 上必须先关闭才能删文件

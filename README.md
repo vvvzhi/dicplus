@@ -95,14 +95,14 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三条：`npm test
    见 `docs/study.md`。
 6. **校验区分 error / warning。** 结构性问题、循环释义、原型义错位 = 阻断入库；
    空泛例句、缺负迁移、种子偏离 = 提示。质量规则与 `prompts/` 一一对应，改提示词须同步改测试。
-7. **Anki 卡片多一个 `ShowWord` 字段。** 主动回忆卡的词头就是答案，正面不能露。
-   但若把 `FrontWord` 留空，排序字段 `sfld` 就与模型的 `sortf` 不一致，
-   Anki 会按空值排序、重复导入也认不出同一张卡。所以词头始终存，
-   由 `ShowWord` 决定模板是否渲染——见 `docs/anki-export.md`。
+7. **Anki 拆成三个模型，而不是一个带开关的模型。** 题面差异是结构差异，
+   不是内容差异：主动回忆的正面永远没有词头，搭配填空永远有。用 `ShowWord`
+   字段做开关，等于让数据承担模板的职责。拆开后 `FrontWord` 仍然始终存词头——
+   `sfld`/`csum` 依赖它排序与查重，只是模板不渲染。另见 `docs/anki-export.md`。
 
 ## 扩展方向
 
 - 接 LLM：`src/generate.js` 已把 `prompts/*.md` 装配成 system + user 并附带 schema。
   你只需发请求 → `extractJson` → `validateEntry`，**校验器就是提示词的执行器**。
 - 换模型不换规则：质量约束在代码里，不在模型里。
-- Anki：已支持 `.apkg` 导出（`docs/anki-export.md`）。待补音频 `media` 与既有复习进度映射。
+- Anki：已支持 `.apkg` 导出，含三模板、音频 `media` 与复习进度映射（`docs/anki-export.md`）。

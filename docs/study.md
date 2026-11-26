@@ -223,10 +223,15 @@ node src/cli.js study --all-new
     "lapses": 0,
     "state": "review",
     "lastReview": "2026-11-23T06:37:34.200Z",
+    "lastGrade": 3,
     "due": "2026-11-25T06:37:34.200Z"
   }
 }
 ```
+
+`lastGrade` 是最近一次评分（1–4）。它本身不参与调度，但导出 `.apkg` 时
+要拿它写 Anki 的 `revlog`——编一个不存在的评分会污染 Anki 的参数优化，
+所以没有这个字段就不写历史。
 
 同一 key 在会话中多次作答时，落盘取**最后**状态（`session.states`），
 不是队列里的第一条——否则刚毕业的卡会被写回成 `learning`。
@@ -234,5 +239,8 @@ node src/cli.js study --all-new
 ## 与 Anki 的分工
 
 - `study` 用本仓库的 FSRS 实现，状态存在 `data/state/`。
-- `.apkg` 导出交给 Anki 自己的调度（见 `docs/anki-export.md`）。
-- 两者不要混用同一份状态：Anki 导入后是全新卡片。
+- `.apkg` 导出可以读同一份状态：`export --state data/state` 会把 S/D/due
+  映射成 Anki 的 `cards` 字段，导入后接着原来的进度走。
+- 但**只有一方该继续写状态**。导入后进度在 Anki 里推进，本地的
+  `data/state` 就旧了；再导出一次会用旧进度覆盖 Anki。
+  要么固定用 Anki，要么固定用 `study`，别两头同时学。
