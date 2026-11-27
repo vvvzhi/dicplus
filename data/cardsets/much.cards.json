@@ -1,0 +1,81 @@
+{
+  "headword": "much",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "赶车前「没多少时间了」——接不可数名词 time 的词是？",
+      "answer": "much",
+      "distractors": [
+        { "word": "many", "why_wrong": "many 接复数可数名词，time 在此不可数" },
+        { "word": "few", "why_wrong": "few 既接复数可数，也是「很少」的否定说法，与 not ... much 结构不符" },
+        { "word": "a lot", "why_wrong": "not a lot of time 可通，但本题是否定句里的固定形式 not much" }
+      ],
+      "grading": ["much + 不可数名词", "是否与 many 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "How ____ sugar do you want in your tea?",
+      "answer": "much",
+      "distractors": [
+        { "word": "many", "why_wrong": "many 接复数可数，sugar 不可数" },
+        { "word": "few", "why_wrong": "how few 问「少到什么程度」，不用于询问数量" },
+        { "word": "more", "why_wrong": "how more 结构不成立" }
+      ],
+      "grading": ["how much + 不可数名词", "与 how many 的分工"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你要说「火车开车前我们时间不多了」。用 much 写一句英文。",
+      "answer": "We don't have much time before the train leaves.",
+      "distractors": [],
+      "grading": [
+        "not much + 不可数名词",
+        "没有写成 *not many time*",
+        "before 从句用一般现在时表将来"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这一版比初稿清楚得多」——修饰比较级 clearer、表示「……得多」的那个词是？",
+      "answer": "much",
+      "distractors": [
+        { "word": "very", "why_wrong": "very 只能修饰原级（very clear），不能修饰比较级 clearer" },
+        { "word": "many", "why_wrong": "many 是数量词，不修饰形容词比较级" },
+        { "word": "more", "why_wrong": "more clearer 是双重比较，结构不成立" }
+      ],
+      "grading": ["much + 比较级", "是否与 very + 原级区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The new flat is ____ too small for four people.",
+      "answer": "much",
+      "distractors": [
+        { "word": "very", "why_wrong": "very too small 不成立，very 不能修饰 too" },
+        { "word": "many", "why_wrong": "many too small 结构不成立" },
+        { "word": "more", "why_wrong": "more too small 不成立，且语义重复" }
+      ],
+      "grading": ["much too + 形容词 这一强化结构", "与 very 的搭配差别"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "学校重新开学以来「变化很大」。单独作主语、指不可数事物的词是 ____ has changed。",
+      "answer": "Much",
+      "distractors": [
+        { "word": "Many", "why_wrong": "many 代复数，谓语需用 have，与 has changed 不符" },
+        { "word": "Few", "why_wrong": "few has changed 主谓不一致，且语义相反" },
+        { "word": "A lot", "why_wrong": "a lot has changed 口语可通，但此处考的是单独作主语的 much" }
+      ],
+      "grading": ["much 单独作主语", "谓语用单数 has"],
+      "conceal_until_answer": true
+    }
+  ]
+}

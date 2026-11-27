@@ -1,0 +1,68 @@
+{
+  "headword": "too",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "咖啡烫得现在喝不了，你想说「超过能接受的程度」。这个带「过分」评价的词是？",
+      "answer": "too",
+      "distractors": [
+        { "word": "very", "why_wrong": "very 只表程度高，不带「过分、不合适」的评价" },
+        { "word": "quite", "why_wrong": "quite 是「相当」，仍属可接受范围，没有越界" },
+        { "word": "enough", "why_wrong": "enough 是「够用」，与「烫得不能喝」方向相反" }
+      ],
+      "grading": ["是否给出 too", "是否知道 too 含「不合适」的评价", "是否与 very 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The box is ____ heavy for me to lift.",
+      "answer": "too",
+      "distractors": [
+        { "word": "very", "why_wrong": "very heavy for me to lift 不成立，very 不能引出 to do 的否定结果" },
+        { "word": "enough", "why_wrong": "enough 后置（heavy enough），且语义是「够轻能搬」，与句意相反" },
+        { "word": "much", "why_wrong": "much 修饰比较级，不能直接修饰原级 heavy" }
+      ],
+      "grading": ["too + 形容词 + for sb + to do 结构", "是否知道该结构自带否定结果"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：汤太咸了，你吃不下去。用 too 写一句英文，说明「咸到不能吃」的结果。",
+      "answer": "The soup is too salty for me to eat.",
+      "distractors": [],
+      "grading": [
+        "too + 形容词 + for sb + to do，而非 that 从句",
+        "没有写成 *too salty that I can't eat*",
+        "没有在 to do 前再加 not"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她弹钢琴，她弟弟也弹。」肯定句末表示「也」的那个词是？",
+      "answer": "too",
+      "distractors": [
+        { "word": "either", "why_wrong": "either 用于否定句末，本句是肯定句" },
+        { "word": "also", "why_wrong": "also 多放在动词前或句中，不用于句末" },
+        { "word": "neither", "why_wrong": "neither 是「也不」，用于否定呼应，且要倒装" }
+      ],
+      "grading": ["肯定句末用 too", "是否与 either（否定）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "\"I'm starving.\" \"Me ____.\"",
+      "answer": "too",
+      "distractors": [
+        { "word": "either", "why_wrong": "me either 在标准英语里不成立，否定呼应才用 either" },
+        { "word": "also", "why_wrong": "me also 不是英语的固定应答，且位置不对" },
+        { "word": "neither", "why_wrong": "me neither 只用于回应否定句，此处对方是肯定陈述" }
+      ],
+      "grading": ["me too 这一固定应答", "是否按句子的肯定/否定选词"],
+      "conceal_until_answer": true
+    }
+  ]
+}

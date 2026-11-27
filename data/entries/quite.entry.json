@@ -1,0 +1,131 @@
+{
+  "headword": "quite",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/kwaɪt/",
+    "amE": "/kwaɪt/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "degree and intensity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "to a fairly large degree, but not completely; used especially with adjectives",
+      "definition_zh": "相当、颇为（程度较高，但不到「完全」）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["quite + 形容词", "quite a + 形容词 + 名词", "quite a lot of", "quite a few"]
+      },
+      "examples": [
+        {
+          "en": "The exam was quite difficult, but I think I passed.",
+          "zh": "考试相当难，不过我觉得我过了。",
+          "context": "考后"
+        },
+        {
+          "en": "It's quite a long walk from the station to the hotel.",
+          "zh": "从车站到酒店要走相当一段路。",
+          "context": "问路"
+        }
+      ],
+      "chunks": ["quite difficult", "quite a long way", "quite a lot of", "quite a few"],
+      "translation_type": "近义词",
+      "note": "quite 的强度随重音和搭配变：quite good 在英式常是「还不错」（打折的评价），在美式多当 very 用（「很好」）。夸人时若语气不明确，用 very 更安全。另外 quite a few 是「相当多」，不是「几个」——加了 a 反而变多。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "completely or exactly, used with absolute adjectives and verbs of agreement",
+      "definition_zh": "完全、的确（与「绝对」类形容词或同意类动词连用）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["quite impossible", "quite sure", "quite right", "I quite agree"]
+      },
+      "examples": [
+        {
+          "en": "I'm quite sure I locked the door before leaving.",
+          "zh": "我确定出门前锁了门。",
+          "context": "出门后回想"
+        },
+        {
+          "en": "\"That's not what we agreed.\" \"Quite right—let me check.\"",
+          "zh": "「那不是我们商量好的。」「说得对，我查一下。」",
+          "context": "会议"
+        }
+      ],
+      "chunks": ["quite sure", "quite right", "quite impossible", "not quite finished"],
+      "translation_type": "近义词",
+      "note": "修饰「不可分级」的形容词（impossible / certain / right / wrong）时，quite 是「完全」，不是「相当」：quite impossible 是「完全不可能」，不是「有点不可能」。判断方法：这个形容词能不能加 very——能加 very 的是可分级，quite 取「相当」；不能加的是绝对形容词，quite 取「完全」。"
+    }
+  ],
+  "memory": {
+    "core_image": "温度计停在中上段，离顶端还差一截。",
+    "mnemonic": {
+      "text": "quite 的本义是「完全达到」（与 quit 同源，都是「了结、到底」）。所以它碰上「绝对」形容词就往「完全」走（quite sure），碰上「可分级」形容词就往「相当」走（quite good）。一句话：能不能说 very，决定 quite 是「完全」还是「相当」。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["fairly", "rather", "pretty", "completely"],
+      "antonyms": ["slightly", "a little", "hardly"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "中古英语 quite「了结的、完全的」，源自 quit「使免除」"
+    },
+    "contrast": [
+      {
+        "with": "too",
+        "sense_id": "s1",
+        "distinction": "quite 只是标注程度，不带评价；too 一定带「过分、不合适」。quite hot 是「挺热」，too hot 是「热得受不了」。中文「太」既能夸也能怨，英文里夸要用 very / quite，怨才用 too。",
+        "l1_interference": "*This tea is too nice, I love it.* → This tea is really nice, I love it."
+      },
+      {
+        "with": "enough",
+        "sense_id": "s1",
+        "distinction": "quite 回答「程度高不高」，enough 回答「够不够用」。quite a few 是「相当多」，enough 是「够用」——一个是量的评价，一个是需求的满足，不能互换。",
+        "l1_interference": "*There are quite people for the meeting.* → There are enough people for the meeting."
+      },
+      {
+        "with": "rather",
+        "sense_id": "s1",
+        "distinction": "quite 中性偏好，rather 常带不满或意外（rather cold 有点嫌冷）；quite 可修饰绝对形容词表「完全」，rather 不能。语气上 quite 更安全，rather 更主观。",
+        "l1_interference": "*The film was rather good, I really enjoyed it.* （rather 略带勉强）→ The film was quite good / really good."
+      },
+      {
+        "with": "completely",
+        "sense_id": "s2",
+        "distinction": "与绝对形容词连用时 quite 才等于 completely；换成可分级形容词，quite 立刻退回「相当」，而 completely 仍然只能配绝对形容词——*completely good*、*completely tired* 都不成立。",
+        "l1_interference": "*I am completely tired after the trip.* → I am quite tired after the trip. / I am completely exhausted."
+      },
+      {
+        "with": "very",
+        "sense_id": "s1",
+        "distinction": "very 只表示程度高、客观；quite 在英式里常是「还行」的委婉说法。被问「好不好」时答 quite good，对方听到的可能不是称赞。要明确夸赞就用 very good。",
+        "l1_interference": "*\"How was the meal?\" \"Quite good.\"* （想表达「非常好」）→ \"Very good, thanks.\""
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(2+4+2+4+5+4)/6=3.5 → D0=1+0.9×3.5=4.15；S0=2.5×e^(-0.35×(3.5-2))=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

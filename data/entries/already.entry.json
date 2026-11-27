@@ -1,0 +1,125 @@
+{
+  "headword": "already",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɔːlˈred.i/",
+    "amE": "/ɑːlˈred.i/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "time and aspect",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "before now or before the expected time, used mainly in positive sentences",
+      "definition_zh": "已经（比预期早，多用于肯定句）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["have already done", "already + 一般过去时", "already at + 时间点"]
+      },
+      "examples": [
+        {
+          "en": "I've already sent the file, so you can check your inbox.",
+          "zh": "文件我已经发了，你可以查一下邮箱。",
+          "context": "办公"
+        },
+        {
+          "en": "By nine o'clock she was already at her desk.",
+          "zh": "九点时她已经坐在办公桌前了。",
+          "context": "上班"
+        }
+      ],
+      "chunks": ["have already done", "already finished", "already know", "not already"],
+      "translation_type": "近义词",
+      "note": "already 的核心不是「完成」，而是「比预期早」——所以它常带一点意外或催促的语气。中文「已经」只标完成，不带这层比较，因此说 *I have already eaten* 时语气比中文重。另外 already 基本不出现在否定句和疑问句里，那两处换 yet。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used in questions and exclamations to show surprise that something happened so early",
+      "definition_zh": "（用于疑问句、感叹句）竟然已经……（表惊讶）",
+      "register": ["口语"],
+      "grammar": {
+        "colligation": ["Have you already ...?", "Already finished?", "Not ... already?"]
+      },
+      "examples": [
+        {
+          "en": "Have you finished the report already? That was fast.",
+          "zh": "你报告就已经写完了？够快的。",
+          "context": "同事之间"
+        },
+        {
+          "en": "You're leaving already? The party just started.",
+          "zh": "你这就要走了？派对才刚开始。",
+          "context": "聚会"
+        }
+      ],
+      "chunks": ["already?", "leaving already", "finished already", "so soon already"],
+      "translation_type": "近义词",
+      "note": "疑问句里的 already 不是错误，而是「惊讶于太早」。这与 yet 正好对照：Have you finished yet? 是中性询问「完了吗」；Have you finished already? 是「竟然已经完了」。中文「已经……？」两个都能译，但语气差别很大。"
+    }
+  ],
+  "memory": {
+    "core_image": "表针还没到点，事情却已经办完了。",
+    "mnemonic": {
+      "text": "already = all + ready，全都准备好了——赶在时间前面完成。所以它天然带「比预期早」这层意思，也就解释了为什么它偏爱肯定句：否定和疑问里那个「还没到」的位置留给 yet。一句话：肯定用 already，否定疑问用 yet。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["by now", "so soon", "previously"],
+      "antonyms": ["yet", "not yet", "still"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "中古英语 al + redy「完全准备好的」"
+    },
+    "contrast": [
+      {
+        "with": "yet",
+        "sense_id": "s1",
+        "distinction": "already 用于肯定句（已经），yet 用于否定句与疑问句（还没 / 已经了吗）。中文「已经」和「还没」是两个词，英文的分界其实是句子的肯定与否定，而不是时间的先后。",
+        "l1_interference": "*I haven't finished already.* → I haven't finished yet."
+      },
+      {
+        "with": "still",
+        "sense_id": "s1",
+        "distinction": "already 是「提前完成」，still 是「本该结束却持续着」（still working 还在工作）。两者方向相反：already 让人意外地早，still 让人意外地晚。中文「还」既可以是 still 也可以是 yet，最易混。",
+        "l1_interference": "*He is already waiting for two hours.* → He has been waiting for two hours. / He is still waiting."
+      },
+      {
+        "with": "just",
+        "sense_id": "s1",
+        "distinction": "just 是「刚刚」，指时间点极近；already 是「早就」，指比预期早。I've just eaten 是刚吃完，I've already eaten 是已经吃过了（不用再安排）。",
+        "l1_interference": "*I have just already finished it.* → I have just finished it. / I have already finished it."
+      },
+      {
+        "with": "yet",
+        "sense_id": "s2",
+        "distinction": "疑问句里的 already 表惊讶（竟然已经），yet 表中性询问（到现在为止了吗）。问 Have you finished already? 时对方会听出「你怎么这么快」的意思。",
+        "l1_interference": "*Have you finished yet?* （想表达惊讶）→ Have you finished already?"
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(1+4+3+3+5+3)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×(3.17-2))=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

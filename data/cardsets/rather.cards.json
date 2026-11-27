@@ -1,0 +1,68 @@
+{
+  "headword": "rather",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "电影「相当长」，而且你觉得长是缺点——带一点不满或意外的那程度词是？",
+      "answer": "rather",
+      "distractors": [
+        { "word": "quite", "why_wrong": "quite 中性偏好，不暗示不满，语气比 rather 保守" },
+        { "word": "too", "why_wrong": "too 是「长到不行」，与后半句「结尾显得仓促」的陈述不接" },
+        { "word": "fairly", "why_wrong": "fairly 偏保守、常用来把话说轻，与「长」这种负面评价不搭" }
+      ],
+      "grading": ["是否给出 rather", "是否知道 rather 常带不满或意外的色彩"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "It's ____ cold in here—could you close the window?",
+      "answer": "rather",
+      "distractors": [
+        { "word": "enough", "why_wrong": "enough 修饰形容词须后置（cold enough），且表「够用」" },
+        { "word": "too", "why_wrong": "too cold 是「冷到受不了」，与「能把窗关上吗」这种商量语气不符" },
+        { "word": "much", "why_wrong": "much 修饰比较级，不能直接修饰原级 cold" }
+      ],
+      "grading": ["rather + 形容词（前置）", "是否体现「偏冷、不太满意」这一语气"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你觉得酒店房间偏小，语气上带点不满但只是随口一提。用 rather 写一句英文。",
+      "answer": "The room is rather small for two people.",
+      "distractors": [],
+      "grading": [
+        "rather + 形容词，前置",
+        "没有用 too（会把「偏小」说成「小到不能用」）",
+        "语序为 rather small，不是 small rather"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「与其在雨里等公交，我宁愿走过去」——would ____ walk than wait。填哪个词？",
+      "answer": "rather",
+      "distractors": [
+        { "word": "prefer", "why_wrong": "prefer 不与 would 连用构成 would prefer do than 这样的结构" },
+        { "word": "better", "why_wrong": "had better 是「最好」，表建议而非偏好，且不接 than" },
+        { "word": "like", "why_wrong": "would like to do 是「想要」，不接 than 表比较偏好" }
+      ],
+      "grading": ["would rather do sth 结构", "是否知道后面接动词原形、比较用 than"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I'd ____ stay at home tonight than go out in this weather.",
+      "answer": "rather",
+      "distractors": [
+        { "word": "prefer", "why_wrong": "would prefer 后接 to do，且比较用 to 而非 than：prefer to stay ... to going out" },
+        { "word": "better", "why_wrong": "had better stay 后不接 than，也不表偏好比较" },
+        { "word": "sooner", "why_wrong": "would sooner 虽存在但极少用，且不属于本词条要掌握的搭配" }
+      ],
+      "grading": ["would rather do ... than do 结构", "than 后也用原形"],
+      "conceal_until_answer": true
+    }
+  ]
+}

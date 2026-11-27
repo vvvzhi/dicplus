@@ -1,0 +1,68 @@
+{
+  "headword": "yet",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "成绩「还没」出来，大家都在等。否定句末表示「到此刻为止尚未」的那个词是？",
+      "answer": "yet",
+      "distractors": [
+        { "word": "already", "why_wrong": "already 用于肯定句，否定句里不成立" },
+        { "word": "still", "why_wrong": "still 是「仍在持续」，且位置在否定词后、动词前" },
+        { "word": "ever", "why_wrong": "ever 表「曾经」，不表「到现在还没」" }
+      ],
+      "grading": ["是否给出 yet", "是否知道 yet 用于否定句", "是否与 already 按句型分工"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The results haven't come out ____, so we just wait.",
+      "answer": "yet",
+      "distractors": [
+        { "word": "already", "why_wrong": "haven't ... already 不成立，否定句用 yet" },
+        { "word": "still", "why_wrong": "haven't come out still 语序与语义都不对，still 应放助动词前" },
+        { "word": "ago", "why_wrong": "ago 配一般过去时与时间段，不能与现在完成时连用" }
+      ],
+      "grading": ["not ... yet 的句末位置", "是否用现在完成时"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：朋友问你怎么还没交申请，你说「还没写完」。用 yet 写一句英文。",
+      "answer": "I haven't finished the application yet.",
+      "distractors": [],
+      "grading": [
+        "haven't + 过去分词 + yet（句末）",
+        "没有写成 *I haven't finished already*",
+        "用现在完成时，不用一般过去时"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「方案看起来简单，可就是没人能达成一致」——引出意外反差的书面连词是？",
+      "answer": "yet",
+      "distractors": [
+        { "word": "although", "why_wrong": "although 引导让步从句，不能像这样连接两个独立分句" },
+        { "word": "already", "why_wrong": "already 是副词，不能连接分句" },
+        { "word": "since", "why_wrong": "since 表原因或时间，不表反差" }
+      ],
+      "grading": ["yet 作连词表「然而」", "是否与 although 的句法区别开"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He was tired, and ____ he kept working until midnight.",
+      "answer": "yet",
+      "distractors": [
+        { "word": "although", "why_wrong": "and although 需要再接一个从句，不能直接接主句 he kept working" },
+        { "word": "already", "why_wrong": "already 是副词，无法连接两个分句" },
+        { "word": "since", "why_wrong": "since 表原因，与「却很累还继续干」的反差不符" }
+      ],
+      "grading": ["and yet 这一强调反差的固定说法", "是否知道 yet 在此是连词"],
+      "conceal_until_answer": true
+    }
+  ]
+}

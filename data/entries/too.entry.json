@@ -1,0 +1,137 @@
+{
+  "headword": "too",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/tuː/",
+    "amE": "/tuː/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "degree and sufficiency",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "to a higher degree than is wanted, acceptable, or suitable",
+      "definition_zh": "太、过于（超过合适或可接受的程度）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["too + 形容词/副词", "too much / too many", "too ... to do sth", "too ... for sb"]
+      },
+      "examples": [
+        {
+          "en": "The coffee is too hot to drink right now.",
+          "zh": "咖啡太烫了，现在没法喝。",
+          "context": "咖啡店"
+        },
+        {
+          "en": "There were too many people on the bus to get on.",
+          "zh": "公交车上人太多，上不去。",
+          "context": "早高峰"
+        }
+      ],
+      "chunks": ["too hot to drink", "too much", "too many people", "far too late"],
+      "translation_type": "近义词",
+      "note": "too 永远带「过分、不该这样」的判断，中文「太」在「太好了！」里却是褒义——那是 very，不是 too。所以 *It's too good!* 是「好过头了」，夸人不能这么说。另外 too ... to do 本身已含否定结果（太……以致不能），后面不能再用 not：*too tired to not go* 是错的。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "also, in addition, used at the end of a positive sentence",
+      "definition_zh": "也（用于肯定句句末）",
+      "register": ["口语"],
+      "grammar": {
+        "colligation": ["句末 too", "me too", "sb is ... too"]
+      },
+      "examples": [
+        {
+          "en": "She plays the piano, and her brother does too.",
+          "zh": "她弹钢琴，她弟弟也弹。",
+          "context": "介绍家庭"
+        },
+        {
+          "en": "\"I'm starving.\" \"Me too.\"",
+          "zh": "「我饿死了。」「我也是。」",
+          "context": "午饭前"
+        }
+      ],
+      "chunks": ["me too", "... does too", "too, and so does", "you too"],
+      "translation_type": "近义词",
+      "note": "「也」在肯定句用 too（句末），在否定句用 either：I don't like it either。中文「我也不喜欢」里的「也」看不出肯定否定，所以这条必须靠句子极性判断。too 还必须放在句末或紧接所修饰的部分，不能像中文「也」那样插在动词前：*I too like it* 书面可通，口语别扭。"
+    }
+  ],
+  "memory": {
+    "core_image": "水位越过杯口那条线，再倒一点就溢出来。",
+    "mnemonic": {
+      "text": "too 比 to 多一个 o——多出来的那一个就是「过头」。看到 too 先想「超出线了」；想夸「很好」要用 very。至于「也」这个意思，记一条：肯定句末用 too，否定句末用 either。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["excessively", "overly", "also", "as well"],
+      "antonyms": ["enough", "not enough", "neither"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 tō「到……程度」，与 to 同源，后分出「过度」义"
+    },
+    "contrast": [
+      {
+        "with": "quite",
+        "sense_id": "s1",
+        "distinction": "too 是「过头」，quite 是「到某种程度」——quite good 是「还不错」或「很好」，都不含「不合适」的评价。会说 quite 的场合基本都能换成 fairly，而 too 换成 fairly 之后意思就没了。",
+        "l1_interference": "*This soup is quite salty, I can't eat it.* （想说不合适）→ This soup is too salty for me."
+      },
+      {
+        "with": "rather",
+        "sense_id": "s1",
+        "distinction": "too 是「过了界、用不了」，rather 是「偏高、但还能接受」；rather 还能再加 too（rather too late）表示「偏晚了些」，说明它本身还没到 too 的程度。",
+        "l1_interference": "*It's too late, but we can still catch the last bus.* （自相矛盾）→ It's rather late, but we can still catch the last bus."
+      },
+      {
+        "with": "enough",
+        "sense_id": "s1",
+        "distinction": "enough 是「刚好够」，too 是「超过需要」。语序也不同：too 前置（too hot），enough 后置（hot enough）。另外 too ... to do 表否定结果，不能说 too hot that I can't。",
+        "l1_interference": "*The box is too heavy that I can't lift it.* → The box is too heavy for me to lift."
+      },
+      {
+        "with": "very",
+        "sense_id": "s1",
+        "distinction": "very 只表示程度高，不带褒贬；too 一定带「过分、不合适」的评价。中文「太好了」是 very good，*too good* 反而成了「好得不正常」。夸人、称赞一律用 very。",
+        "l1_interference": "*Your English is too good!* （想夸人）→ Your English is very good!"
+      },
+      {
+        "with": "either",
+        "sense_id": "s2",
+        "distinction": "「也」分极性：肯定句末用 too，否定句末用 either。中文一个「也」通吃，所以这是最容易漏的一处。",
+        "l1_interference": "*I don't like coffee too.* → I don't like coffee either."
+      },
+      {
+        "with": "as well",
+        "sense_id": "s2",
+        "distinction": "as well 与 too 同义，但更书面、更常用于英式；too 更口语且在美式里更常见。两者都放句末，不能同时用。",
+        "l1_interference": "*He speaks French too as well.* → He speaks French too. / He speaks French as well."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+4+1+3+5+4)/6=3.0 → D0=1+0.9×3.0=3.70；S0=2.5×e^(-0.35×(3.0-2))=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

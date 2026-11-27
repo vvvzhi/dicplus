@@ -1,0 +1,125 @@
+{
+  "headword": "yet",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/jet/",
+    "amE": "/jet/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "time and aspect",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "up to now, used in negative sentences and questions to say something has not happened",
+      "definition_zh": "（用于否定句、疑问句）还（没）、已经（……了吗）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["not ... yet", "Have you ... yet?", "yet another", "as yet"]
+      },
+      "examples": [
+        {
+          "en": "The results haven't come out yet, so we just wait.",
+          "zh": "结果还没出来，我们只能等。",
+          "context": "等成绩"
+        },
+        {
+          "en": "Have you decided yet which course to take?",
+          "zh": "你决定选哪门课了吗？",
+          "context": "选课"
+        }
+      ],
+      "chunks": ["not yet", "have you ... yet", "as yet", "yet another"],
+      "translation_type": "近义词",
+      "note": "yet 在否定句里是「还没」，在疑问句里是中性的「……了吗」。它与 already 的分界不是时间而是句型：肯定用 already，否定疑问用 yet。中文「还没」与「已经」分得很清楚，反而容易在英文里按中文选词，导致 *I haven't finished already*。另外 yet 常放句末，也可放 not 之后（not yet）。"
+    },
+    {
+      "id": "s2",
+      "pos": "conj.",
+      "is_prototype": false,
+      "definition_en": "used to introduce a fact that is surprising after what has just been said",
+      "definition_zh": "然而、却（引出与前文形成反差的事实）",
+      "register": ["正式"],
+      "grammar": {
+        "colligation": ["A, yet B", "and yet", "yet + 从句"]
+      },
+      "examples": [
+        {
+          "en": "The plan looked simple, yet nobody could agree on it.",
+          "zh": "方案看起来简单，可就是没人能达成一致。",
+          "context": "开会"
+        },
+        {
+          "en": "He was tired, and yet he kept working until midnight.",
+          "zh": "他很累了，却一直干到半夜。",
+          "context": "加班"
+        }
+      ],
+      "chunks": ["and yet", "yet still", "simple, yet effective"],
+      "translation_type": "近义词",
+      "note": "作连词时 yet 与 but 意思接近，但更书面、反差更明显，且可与 and 连用（and yet）强调意外。它连接的是两个独立分句，不能像 but 那样随便放在口语里；口语中用 but 或 though 更自然。"
+    }
+  ],
+  "memory": {
+    "core_image": "饭菜还没端上来，桌上只摆着空盘子。",
+    "mnemonic": {
+      "text": "yet 是「到此刻为止，那件事还没到位」。记它的最佳办法是记住它跟 already 的分工：肯定的位置 already 占着，剩下的否定和疑问全归 yet。第二义「然而」是同一种「还没对上」——前面说了一套，后面偏不照办。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["so far", "still", "however", "nevertheless"],
+      "antonyms": ["already", "by now"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 gīet「直到现在、仍然」"
+    },
+    "contrast": [
+      {
+        "with": "already",
+        "sense_id": "s1",
+        "distinction": "yet 用于否定句和疑问句，already 用于肯定句。判断顺序是先看句子是肯定还是否定：肯定 → already，否定/疑问 → yet。中文「已经 / 还没」的差别在英文里改由句型承担。",
+        "l1_interference": "*She has already not arrived.* → She hasn't arrived yet."
+      },
+      {
+        "with": "still",
+        "sense_id": "s1",
+        "distinction": "still 表「一直持续到现在」，肯定句里用（He is still working）；yet 表「到此刻还没发生」，否定句里用（He hasn't finished yet）。两者都译「还」，但一个说「还在」，一个说「还没」。",
+        "l1_interference": "*He hasn't still finished.* → He hasn't finished yet. / He is still working."
+      },
+      {
+        "with": "but",
+        "sense_id": "s2",
+        "distinction": "yet 作连词更书面、反差更强，常与 and 连用（and yet）；but 中性、口语通用。日常对话里说 yet 会显得像在写文章。",
+        "l1_interference": "*It's cheap, yet I don't like it.* （口语偏生硬）→ It's cheap, but I don't like it."
+      },
+      {
+        "with": "although",
+        "sense_id": "s2",
+        "distinction": "yet 连接两个并列分句，前后都是独立陈述；although 引导的是让步从句，必须依附一个主句，且不能在主句前再加 but。",
+        "l1_interference": "*Although it was late, yet we kept working.* → Although it was late, we kept working. / It was late, and yet we kept working."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4.00,
+      "derivation": "mean=(1+4+3+3+5+4)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×(3.33-2))=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

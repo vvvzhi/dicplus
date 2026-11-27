@@ -1,0 +1,68 @@
+{
+  "headword": "few",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "讲座只来了两三个人，主办方觉得「少得不正常」。这个直接接复数可数名词、带否定色彩的词是？",
+      "answer": "few",
+      "distractors": [
+        { "word": "little", "why_wrong": "little 接不可数名词，people 是复数可数" },
+        { "word": "less", "why_wrong": "less 是 little 的比较级，也接不可数；且此处不需要比较" },
+        { "word": "some", "why_wrong": "some 不带「比预期少」这层否定评价" }
+      ],
+      "grading": ["是否给出 few", "是否知道只能接复数可数", "是否与 a few（肯定）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "There are very ____ jobs in the village for young people.",
+      "answer": "few",
+      "distractors": [
+        { "word": "little", "why_wrong": "little 只能修饰不可数名词，jobs 是复数可数" },
+        { "word": "less", "why_wrong": "less 用于不可数，且是比较级，此处没有比较对象" },
+        { "word": "much", "why_wrong": "much 修饰不可数名词，不能接复数 jobs" }
+      ],
+      "grading": ["very few + 复数可数", "是否与 little / much 的可数性分工区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你要说「村里几乎没有给年轻人的工作」，强调少到成问题。用 few 写一句英文。",
+      "answer": "There are few jobs in the village for young people.",
+      "distractors": [],
+      "grading": [
+        "few + 复数可数名词，不加 a",
+        "没有写成 *few job* 或 *little jobs*",
+        "语气是否定性的（不够、成问题）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "回程时在京都「待了几天」——有几个、不算少。这个肯定语气的说法是 ____ days。",
+      "answer": "a few",
+      "distractors": [
+        { "word": "few", "why_wrong": "few days 是「没几天、少得可怜」，与「待了几天」的肯定语气相反" },
+        { "word": "a little", "why_wrong": "a little 接不可数名词，days 是可数复数" },
+        { "word": "little", "why_wrong": "little 既接不可数，又是否定语气，两处都不对" }
+      ],
+      "grading": ["a few + 复数可数", "是否知道 a 的有无改变语气"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ a few colleagues have asked about the new policy.",
+      "answer": "Quite",
+      "distractors": [
+        { "word": "Only", "why_wrong": "only a few 是「只有几个」，与 quite a few（相当多）方向相反" },
+        { "word": "Very", "why_wrong": "very a few 不成立，very 不能直接修饰 a few" },
+        { "word": "Too", "why_wrong": "too a few 不成立，too 不修饰 a few 这一结构" }
+      ],
+      "grading": ["quite a few = 相当多这一固定说法", "是否知道 quite 在这里加强而非削弱"],
+      "conceal_until_answer": true
+    }
+  ]
+}

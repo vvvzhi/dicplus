@@ -1,0 +1,93 @@
+{
+  "headword": "ago",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/əˈɡəʊ/",
+    "amE": "/əˈɡoʊ/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "time and aspect",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "before now, used after a period of time and with the past simple",
+      "definition_zh": "（时间段 + ago）……以前，与一般过去时连用",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["时间段 + ago", "three years ago", "a long time ago", "long ago"]
+      },
+      "examples": [
+        {
+          "en": "We moved to this flat two years ago.",
+          "zh": "我们两年前搬到这套房子。",
+          "context": "介绍住处"
+        },
+        {
+          "en": "She left the company a long time ago.",
+          "zh": "她很久以前就离开公司了。",
+          "context": "同事闲聊"
+        }
+      ],
+      "chunks": ["two years ago", "a long time ago", "long ago", "not long ago"],
+      "translation_type": "近义词",
+      "note": "ago 前面必须是**时间段**（two years / a week），后面不加 since，也不能配现在完成时：*I have met him three years ago* 是典型错误。原因是 ago 已经把「从现在往回数」这件事做完了，句子的参照点就在现在，动作自然只能用一般过去时。中文「三年前」看不出这个限制，所以要说清：过去时的动作才能带 ago。"
+    }
+  ],
+  "memory": {
+    "core_image": "从今天这个点，倒着数回去一段路，插一面旗。",
+    "mnemonic": {
+      "text": "a + go：go 是走，a 表「一段」——往回走了一段路，就是「……以前」。方向是从现在往回，所以句子的落脚点永远在现在，动词只能用过去时。与 since 正好相反：since 从过去往现在拉，必须用完成时。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["before", "earlier", "back"],
+      "antonyms": ["from now", "in the future", "hence"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "中古英语 ago「过去的」，由古英语 āgān「走开、过去」演变"
+    },
+    "contrast": [
+      {
+        "with": "since",
+        "sense_id": "s1",
+        "distinction": "ago 与一般过去时连用，从现在的视角往回数；since 与现在完成时连用，从过去的点延续到现在。两者方向相反、时态相反，中文「三年前」和「三年来」都看不出这层对立。",
+        "l1_interference": "*I have known her since three years ago.* → I have known her for three years. / I met her three years ago."
+      },
+      {
+        "with": "for",
+        "sense_id": "s1",
+        "distinction": "ago 指「多久以前」（时间点，过去时），for 指「持续多久」（时段长度，可配完成时）。three years ago 是 2023 年那个时刻，for three years 是一段长度为三年的区间。",
+        "l1_interference": "*I studied English for three years ago.* → I studied English three years ago. / I studied English for three years."
+      },
+      {
+        "with": "before",
+        "sense_id": "s1",
+        "distinction": "ago 以现在为参照（three years ago = 三年前，到现在为止）；before 以过去的某一时刻为参照（He said he had met her three years before = 在那之前三年）。有过去时主句作背景时用 before。",
+        "l1_interference": "*He told me he had left the job two years ago.* （转述时参照点在过去）→ He told me he had left the job two years before."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+4+1+3+5+1)/6=2.5 → D0=1+0.9×2.5=3.25；S0=2.5×e^(-0.35×(2.5-2))=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

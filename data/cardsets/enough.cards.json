@@ -1,0 +1,81 @@
+{
+  "headword": "enough",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "椅子不够所有人坐——直接放在名词前、表示「数量达到需要」的那个词是？",
+      "answer": "enough",
+      "distractors": [
+        { "word": "quite", "why_wrong": "quite 表「相当」，不涉及够不够用" },
+        { "word": "too", "why_wrong": "too 是「超过需要」，与「不够」方向相反" },
+        { "word": "plenty", "why_wrong": "plenty of 表「充足有余」，与 not ... 的不足语境相反" }
+      ],
+      "grading": ["是否给出 enough", "是否知道 enough 修饰名词时前置"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "We don't have ____ chairs for everyone.",
+      "answer": "enough",
+      "distractors": [
+        { "word": "quite", "why_wrong": "quite chairs 结构不成立，quite 不能直接修饰名词表数量" },
+        { "word": "too", "why_wrong": "too chairs 不成立，且语义是「太多」" },
+        { "word": "much", "why_wrong": "much 接不可数名词，chairs 是复数可数" }
+      ],
+      "grading": ["enough + 名词（前置）", "是否与 much/many 的可数性分工区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：汤够四个人喝。用 enough 写一句英文。",
+      "answer": "There is enough soup for four people.",
+      "distractors": [],
+      "grading": [
+        "enough 放在名词 soup 之前",
+        "没有写成 *soup enough*",
+        "there is 而非 there are（soup 不可数）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这间屋子放两张桌子够大了」——修饰形容词、且必须放在它后面的那个词是？",
+      "answer": "enough",
+      "distractors": [
+        { "word": "very", "why_wrong": "very 放在形容词前（very big），且不表「够用」" },
+        { "word": "quite", "why_wrong": "quite 也前置（quite big），且不回答「够不够」" },
+        { "word": "too", "why_wrong": "too 前置表「过大」，与「够大」相反" }
+      ],
+      "grading": ["形容词 + enough（后置）", "是否知道 enough 修饰形容词必须后置"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The room is big ____ for two desks.",
+      "answer": "enough",
+      "distractors": [
+        { "word": "too", "why_wrong": "big too 语序不成立，且 too 要前置" },
+        { "word": "very", "why_wrong": "big very 语序不成立，very 只能前置" },
+        { "word": "much", "why_wrong": "big much 不成立，much 不能后置修饰原级形容词" }
+      ],
+      "grading": ["big enough 的固定语序", "是否避免 *enough big*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：她说话声音够大，所有人都听得见。用 enough 和 to do 写一句英文。",
+      "answer": "She spoke loudly enough for everyone to hear.",
+      "distractors": [],
+      "grading": [
+        "副词 loudly + enough（后置）",
+        "enough for sb to do 结构",
+        "没有写成 *enough loudly*"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

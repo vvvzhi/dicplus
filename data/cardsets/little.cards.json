@@ -1,0 +1,81 @@
+{
+  "headword": "little",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "那只狗今晚找到的希望「几乎没有」——接不可数名词 hope 的词是？",
+      "answer": "little",
+      "distractors": [
+        { "word": "few", "why_wrong": "few 接复数可数名词，hope 是不可数" },
+        { "word": "less", "why_wrong": "less 是比较级，此处没有比较对象，且语义是「几乎没有」" },
+        { "word": "many", "why_wrong": "many 接复数可数，且表「多」而非「少」" }
+      ],
+      "grading": ["是否给出 little", "是否知道只能接不可数", "是否与 few 按可数性分工"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "He had very ____ time to prepare.",
+      "answer": "little",
+      "distractors": [
+        { "word": "few", "why_wrong": "few 只能接复数可数名词，time 不可数" },
+        { "word": "less", "why_wrong": "less 是比较级，此处没有比较对象" },
+        { "word": "much", "why_wrong": "much time 是「很多时间」，与「几乎没有」相反" }
+      ],
+      "grading": ["very little + 不可数名词", "是否与 few 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：你要说「冰箱里几乎没有牛奶了，得去买」。用 little 写一句英文。",
+      "answer": "There is very little milk left in the fridge.",
+      "distractors": [],
+      "grading": [
+        "little + 不可数名词 milk",
+        "there is 而非 there are（milk 不可数）",
+        "没有写成 *few milk*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "做菜时「加一点盐」——肯定语气、接不可数名词的说法是 ____ salt。",
+      "answer": "a little",
+      "distractors": [
+        { "word": "little", "why_wrong": "little salt 是「几乎没有盐」，与「加一点」的肯定语气相反" },
+        { "word": "a few", "why_wrong": "a few 接复数可数名词，salt 不可数" },
+        { "word": "few", "why_wrong": "few 既接可数又是否定语气，两处都不对" }
+      ],
+      "grading": ["a little + 不可数", "是否知道 a 的有无改变语气"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I am ____ tired today—I didn't sleep well.",
+      "answer": "a little",
+      "distractors": [
+        { "word": "a few", "why_wrong": "a few 接复数可数名词，不能修饰形容词 tired" },
+        { "word": "few", "why_wrong": "few 同样不能修饰形容词，且是否定语气" },
+        { "word": "little", "why_wrong": "little tired 结构不成立，修饰形容词必须带 a" }
+      ],
+      "grading": ["a little 修饰形容词表程度", "是否避免用 a few 修饰形容词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "他们住在河边「一栋小房子」里，带点可爱、亲切的感情色彩。这个形容词是？",
+      "answer": "little",
+      "distractors": [
+        { "word": "small", "why_wrong": "small 是中性客观的尺寸描述，不带可爱的感情色彩" },
+        { "word": "few", "why_wrong": "few 是数量词，不能修饰单数可数名词 house" },
+        { "word": "short", "why_wrong": "short 指长度或身高，不指房子的小巧" }
+      ],
+      "grading": ["是否给出 little 的形容词义", "是否与 small（中性）区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

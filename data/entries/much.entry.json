@@ -1,0 +1,150 @@
+{
+  "headword": "much",
+  "pos_forms": [
+    { "form": "more", "tag": "comp" },
+    { "form": "most", "tag": "sup" }
+  ],
+  "phonetics": {
+    "brE": "/mʌtʃ/",
+    "amE": "/mʌtʃ/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "quantity and countability",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "used with uncountable nouns, especially in questions and negatives, to talk about a large amount",
+      "definition_zh": "许多、大量（接不可数名词，多用于否定与疑问）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["how much", "not much", "much of the + 不可数", "too much"]
+      },
+      "examples": [
+        {
+          "en": "We don't have much time before the train leaves.",
+          "zh": "火车开车前我们没多少时间了。",
+          "context": "赶车"
+        },
+        {
+          "en": "How much sugar do you want in your tea?",
+          "zh": "茶里要放多少糖？",
+          "context": "泡茶"
+        }
+      ],
+      "chunks": ["how much", "not much", "too much", "much of the"],
+      "translation_type": "近义词",
+      "note": "肯定陈述句里 much 很少单用，除非带 too / so / very：*I have much money* 不自然，要说 I have a lot of money 或 I don't have much money。这一点与 many 相同——两者都偏爱否定和疑问。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used before a comparative adjective to say that something is a lot more than something else",
+      "definition_zh": "（修饰比较级）……得多",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["much better", "much more expensive", "much too + 形容词"]
+      },
+      "examples": [
+        {
+          "en": "This version is much clearer than the first draft.",
+          "zh": "这一版比初稿清楚得多。",
+          "context": "改稿"
+        },
+        {
+          "en": "The new flat is much too small for four people.",
+          "zh": "这套新房子对四口人来说太小了。",
+          "context": "看房"
+        }
+      ],
+      "chunks": ["much better", "much more", "much too", "much the same"],
+      "translation_type": "近义词",
+      "note": "much 修饰比较级（much better），不能修饰原级：*much good* 不成立，要用 very good。中文「好得多」的「多」正是这个 much，但位置固定在比较级前，不能挪到后面。"
+    },
+    {
+      "id": "s3",
+      "pos": "pron.",
+      "is_prototype": false,
+      "definition_en": "a large amount, used without a following noun",
+      "definition_zh": "许多（单独作代词，指不可数的事物）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["much of it", "much has changed", "not much is known"]
+      },
+      "examples": [
+        {
+          "en": "Much has changed since the school reopened.",
+          "zh": "学校重新开学以来，变化很大。",
+          "context": "校庆"
+        }
+      ],
+      "chunks": ["much of it", "much has changed", "not much is known"],
+      "translation_type": "近义词",
+      "note": "单独作主语时谓语用单数：Much has changed。中文「很多」看不出单复数，这一点与 many 正好相对，两个词要靠谓语形式反过来印证。"
+    }
+  ],
+  "memory": {
+    "core_image": "一杯倒不清的糖，只能看着估个大概。",
+    "mnemonic": {
+      "text": "much 和 many 同源不同用：much 配倒不清的（水、糖、时间），many 配能数清的（人、书）。再记一条搭配：much 只能修饰比较级（much better），原级要用 very。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["a lot of", "a great deal of", "plenty of"],
+      "antonyms": ["little", "a little"],
+      "hyponyms": [],
+      "derivatives": ["more", "most"],
+      "root_affix": "古英语 mycel「大、多」"
+    },
+    "contrast": [
+      {
+        "with": "many",
+        "sense_id": "s1",
+        "distinction": "much 接不可数，many 接复数可数。中文「很多」不区分，所以要靠名词能否加 -s 来判断。",
+        "l1_interference": "*He has much books and much money.* → He has many books and much money."
+      },
+      {
+        "with": "very",
+        "sense_id": "s2",
+        "distinction": "much 只修饰比较级（much better），very 只修饰原级（very good）。两者不能互换，也不能叠加：*very much better* 勉强成立但啰嗦，*much good* 直接错。",
+        "l1_interference": "*This one is much good.* → This one is very good. / This one is much better."
+      },
+      {
+        "with": "many",
+        "sense_id": "s3",
+        "distinction": "单独作主语时，much 指不可数事物、谓语用单数（Much has changed）；many 指人或多件事、谓语用复数（Many have changed）。中文「很多」看不出单复数，但英文谓语会露出来。",
+        "l1_interference": "*Much of the students were late.* → Many of the students were late."
+      },
+      {
+        "with": "a lot of",
+        "sense_id": "s1",
+        "distinction": "肯定句里 a lot of 比 much 自然得多；much 主要活在否定与疑问里。说 *I have much work* 语法可通但不像母语者。",
+        "l1_interference": "*I have much work to do today.* → I have a lot of work to do today."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+3+1+3+5+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×(2.67-2))=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

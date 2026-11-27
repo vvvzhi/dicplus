@@ -1,0 +1,68 @@
+{
+  "headword": "quite",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "考试「相当难」，但还不到「太难」——程度较高、语气中性的那个词是？",
+      "answer": "quite",
+      "distractors": [
+        { "word": "too", "why_wrong": "too 带「过分、受不了」的评价，与「不过我觉得我过了」不搭" },
+        { "word": "enough", "why_wrong": "enough 判断够不够用，不标注程度高低" },
+        { "word": "very", "why_wrong": "very 程度更高且更绝对，与后半句「但我觉得我过了」的保留语气不合" }
+      ],
+      "grading": ["是否给出 quite", "是否知道 quite 表「相当但不到完全」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "It's ____ a long walk from the station to the hotel.",
+      "answer": "quite",
+      "distractors": [
+        { "word": "too", "why_wrong": "too 要放在 a 之后（too long a walk），不能直接接 a long walk" },
+        { "word": "very", "why_wrong": "very a long walk 不成立，very 不能放在 a 之前" },
+        { "word": "enough", "why_wrong": "enough 修饰形容词须后置（long enough），且语义不符" }
+      ],
+      "grading": ["quite a + 形容词 + 名词 的语序", "是否知道 too/very 在此位置不成立"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：同事问会议开得怎么样，你想说「相当长，但还能接受」。用 quite 写一句英文。",
+      "answer": "The meeting was quite long, but it was useful.",
+      "distractors": [],
+      "grading": [
+        "quite + 形容词，不带「过分」评价",
+        "没有用 too（会把「还能接受」变成「受不了」）",
+        "语序为 quite long，不是 long quite"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我确定出门前锁了门」——与 sure 连用、表示「完全」的那个词是？",
+      "answer": "quite",
+      "distractors": [
+        { "word": "very", "why_wrong": "very sure 也常见，但表示「很确定」而非「完全确定」，且本题考的是与绝对形容词连用的 quite" },
+        { "word": "too", "why_wrong": "too sure 会变成「过于自信」，带贬义" },
+        { "word": "enough", "why_wrong": "enough sure 结构不成立，enough 不能前置修饰形容词" }
+      ],
+      "grading": ["quite + 绝对形容词 = 完全", "是否知道此处 quite 不表示「相当」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "\"That's not what we agreed.\" \"____ right—let me check.\"",
+      "answer": "Quite",
+      "distractors": [
+        { "word": "Very", "why_wrong": "very right 不是英语的固定说法，此处应答用 quite right" },
+        { "word": "Too", "why_wrong": "too right 是英式俚语「太对了」，语域不符且不用于此正式应答" },
+        { "word": "Enough", "why_wrong": "enough right 结构不成立" }
+      ],
+      "grading": ["quite right 这一固定应答", "是否知道 quite 在绝对形容词前是「完全」"],
+      "conceal_until_answer": true
+    }
+  ]
+}

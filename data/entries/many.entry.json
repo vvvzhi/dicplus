@@ -1,0 +1,118 @@
+{
+  "headword": "many",
+  "pos_forms": [
+    { "form": "more", "tag": "comp" },
+    { "form": "most", "tag": "sup" }
+  ],
+  "phonetics": {
+    "brE": "/ˈmen.i/",
+    "amE": "/ˈmen.i/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "quantity and countability",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "used with plural countable nouns to ask about or talk about a large number",
+      "definition_zh": "许多（接复数可数名词）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["many + 复数名词", "how many", "many of the + 复数", "too many"]
+      },
+      "examples": [
+        {
+          "en": "How many people are coming to the dinner?",
+          "zh": "晚饭有多少人来？",
+          "context": "筹备聚会"
+        },
+        {
+          "en": "Many of the students had never been abroad.",
+          "zh": "那些学生里有很多人从没出过国。",
+          "context": "课堂"
+        }
+      ],
+      "chunks": ["how many", "many of them", "too many", "not many"],
+      "translation_type": "近义词",
+      "note": "many 接复数可数名词，不可数用 much。更值得注意的是语域：肯定陈述句里英文更常说 a lot of / lots of，many 偏正式或用于否定、疑问（not many / how many）。*I have many friends* 语法对，但听起来像课本，口语是 I've got a lot of friends。"
+    },
+    {
+      "id": "s2",
+      "pos": "pron.",
+      "is_prototype": false,
+      "definition_en": "a large number of people or things, used without a following noun",
+      "definition_zh": "许多人/物（单独作代词，不接名词）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["many of us", "many were", "many said that"]
+      },
+      "examples": [
+        {
+          "en": "Many were injured when the roof collapsed.",
+          "zh": "屋顶塌下来时很多人受了伤。",
+          "context": "事故报道"
+        }
+      ],
+      "chunks": ["many of us", "many were", "many said"],
+      "translation_type": "近义词",
+      "note": "单独作主语时谓语用复数：Many were injured，不是 *Many was*。中文「很多人」的主谓关系看不出单复数，这一点必须靠英文的形态记忆。"
+    }
+  ],
+  "memory": {
+    "core_image": "一堆可以一个一个点数的东西，点到手指发麻。",
+    "mnemonic": {
+      "text": "many 和 much 都以 m 开头，区别在词尾：many 短促，配能点清的东西（复数可数）；much 拖长，配倒不清的东西（不可数）。记不住就看名词：能加 -s 的用 many。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["a lot of", "lots of", "numerous", "plenty of"],
+      "antonyms": ["few", "a few"],
+      "hyponyms": [],
+      "derivatives": ["more", "most"],
+      "root_affix": "古英语 manig「许多」"
+    },
+    "contrast": [
+      {
+        "with": "much",
+        "sense_id": "s1",
+        "distinction": "many 接复数可数（many books），much 接不可数（much water）。中文「很多」不分，所以先判断可数性。",
+        "l1_interference": "*There is many water in the lake.* → There is much water in the lake. / There is a lot of water in the lake."
+      },
+      {
+        "with": "a lot of",
+        "sense_id": "s1",
+        "distinction": "a lot of 在肯定句里更自然，且可数不可数都能接；many 偏正式，主要用于否定与疑问。写作里用 many 没问题，口语里 a lot of 更地道。",
+        "l1_interference": "*I have many friends in this city.* （口语中偏生硬）→ I have a lot of friends in this city."
+      },
+      {
+        "with": "much",
+        "sense_id": "s2",
+        "distinction": "作代词时 many 代复数（Many were injured），much 代不可数（Much has changed），谓语分别是复数与单数。",
+        "l1_interference": "*Much of the students were late.* → Many of the students were late."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+3+1+3+5+2)/6=2.5 → D0=1+0.9×2.5=3.25；S0=2.5×e^(-0.35×(2.5-2))=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "headword": "enough",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪˈnʌf/",
+    "amE": "/ɪˈnʌf/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "degree and sufficiency",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "as much or as many as needed for a particular purpose",
+      "definition_zh": "足够的（量），修饰名词时前置",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["enough + 名词", "enough time", "enough money for sth", "enough of the"]
+      },
+      "examples": [
+        {
+          "en": "We don't have enough chairs for everyone.",
+          "zh": "椅子不够所有人坐。",
+          "context": "布置会场"
+        },
+        {
+          "en": "There is enough soup for four people.",
+          "zh": "汤够四个人喝。",
+          "context": "做饭"
+        }
+      ],
+      "chunks": ["enough time", "enough money for", "not enough", "enough of the"],
+      "translation_type": "近义词",
+      "note": "修饰名词时 enough 放在前面（enough chairs），这与中文「椅子够」正好相反的顺序并不冲突；真正的问题是修饰形容词或副词时必须后置：good enough，不能 *enough good*。中文「够好」的语序直接搬过来就一定错。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "to the degree that is needed, used after an adjective or adverb",
+      "definition_zh": "（修饰形容词/副词）足够地，放在被修饰词之后",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["形容词 + enough", "副词 + enough", "enough to do sth", "sure enough"]
+      },
+      "examples": [
+        {
+          "en": "The room is big enough for two desks.",
+          "zh": "这间屋子放两张桌子够大了。",
+          "context": "看房"
+        },
+        {
+          "en": "She spoke loudly enough for everyone to hear.",
+          "zh": "她说话的声音大得所有人都听得见。",
+          "context": "会议"
+        }
+      ],
+      "chunks": ["big enough", "good enough", "enough to do", "strangely enough"],
+      "translation_type": "近义词",
+      "note": "必须后置：good enough。中文「够好」把「够」放前面，直译成 *enough good* 是最稳定的错误之一。接不定式时用 enough to do；否定句里「不够……做某事」用 too ... to 更自然。"
+    }
+  ],
+  "memory": {
+    "core_image": "杯子倒到那条刻线，刚好不再添。",
+    "mnemonic": {
+      "text": "enough 站在名词前面（enough chairs），却站在形容词后面（good enough）。记成一句话：名词跟在 enough 后面，形容词把 enough 甩在后面。两条语序正好相反，只记一条必然出错。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["sufficient", "adequate", "plenty of"],
+      "antonyms": ["not enough", "insufficient", "too little"],
+      "hyponyms": [],
+      "derivatives": ["enoughness"],
+      "root_affix": "古英语 genōh「足够」，与 near 同源"
+    },
+    "contrast": [
+      {
+        "with": "too",
+        "sense_id": "s2",
+        "distinction": "enough 是「刚好达到需要」，too 是「超过需要」。同样是形容词，enough 后置（big enough）、too 前置（too big），而且 too 后面不能接 for sb to do 的肯定形式，要用 too ... for sb to do 表示否定结果。",
+        "l1_interference": "*The room is enough big for two desks.* → The room is big enough for two desks."
+      },
+      {
+        "with": "very",
+        "sense_id": "s2",
+        "distinction": "very 只表示程度高，不涉及「够不够」；enough 是相对于某个需要的判断。*very good* 是「很好」，*good enough* 是「够用了，不必更好」——后者常带一点勉强的意味。",
+        "l1_interference": "*The coffee is very hot enough.* → The coffee is hot enough. / The coffee is very hot."
+      },
+      {
+        "with": "quite",
+        "sense_id": "s1",
+        "distinction": "quite 是程度副词，回答「多不多」；enough 回答「够不够」。中文「人相当多」对应 quite a lot of / quite a few，不能用 enough——enough 一出现就带上「刚好够用」的判断，说成「相当多」就错了。",
+        "l1_interference": "*There were enough many people at the party.* （想说人相当多）→ There were quite a lot of people at the party."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+3+3+3+5+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×(2.83-2))=1.87d，取保守值 1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

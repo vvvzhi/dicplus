@@ -27,6 +27,14 @@
 | 言说与感知 | `say` `tell` `see` `watch` | 双宾语分工、有意无意之别 |
 | 让步与条件 | `despite` `although` `unless` `whereas` | 介词 vs 连词、让步 vs 对比 |
 
+扩展集（`tools/batch3.json`）补「量」与「时间」，前两批里一条数量词、一条时体副词都没有：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 数量与可数性 | `few` `little` `many` `much` | 英文强制分可数/不可数，中文「很少/很多」不分 |
+| 程度与量级 | `enough` `too` `quite` `rather` | 语序（`big enough` vs `too big`）、强度与褒贬 |
+| 时体与时间 | `already` `yet` `since` `ago` | 句型决定选词（肯定/否定）、时间点 vs 时间段、时态绑定 |
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -55,6 +63,7 @@ npm run validate                          # 0 error（data/entries + data/cardse
 npm run sample                            # 验收集抽检：0 否决
 node tools/sample.js --min-coverage 100   # 覆盖率不足直接失败
 node tools/sample.js --list tools/batch2.json --min-coverage 100   # 扩展集同样卡 100%
+node tools/sample.js --list tools/batch3.json --min-coverage 100   # 第三批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -80,6 +89,14 @@ node tools/sample.js --list tools/batch2.json --min-coverage 100   # 扩展集�
 | 借还方向 | `borrow` `lend` `bring` `take` | 中文一个「借」/「带」不分方向，英文按主语与说话人位置分开 |
 | 言说与感知 | `say` `tell` `see` `watch` | 双宾语分工（say/tell）、有意无意之分（see/watch/look） |
 | 让步与条件 | `despite` `although` `unless` `whereas` | 介词 vs 连词、让步 vs 对比、`*despite of*` 与 `*although...but*` |
+
+第三批补的是**量**与**时间**，这两块英文都强制区分，中文基本无标记：
+
+| 维度 | 词 | 考察点 |
+|---|---|---|
+| 数量与可数性 | `few` `little` `many` `much` | 先判名词能否数清，再选词；`few`/`a few` 一个冠词改态度；`much` 只修饰比较级 |
+| 程度与量级 | `enough` `too` `quite` `rather` | `big enough` 后置 vs `too big` 前置；`quite` 英式「还行」/ 美式「很好」；`rather` 带不满 |
+| 时体与时间 | `already` `yet` `since` `ago` | 选词由句型决定（肯定 `already` / 否定疑问 `yet`）；`since` 接时间点、`ago` 接时间段，时态相反 |
 
 ### 语域必须落到「场合」，不只是标签
 
@@ -122,7 +139,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json` 与 `tools/batch2.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

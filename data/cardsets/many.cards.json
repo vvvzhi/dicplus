@@ -1,0 +1,55 @@
+{
+  "headword": "many",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "晚饭要来「多少人」，问句里用 how ____ people。填哪个词？",
+      "answer": "many",
+      "distractors": [
+        { "word": "much", "why_wrong": "much 接不可数名词，people 是复数可数" },
+        { "word": "few", "why_wrong": "how few 问的是「少到什么程度」，不是询问数量" },
+        { "word": "long", "why_wrong": "how long 问的是时长，不能接 people" }
+      ],
+      "grading": ["how many + 复数可数", "是否与 how much 的可数性分工区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ of the students had never been abroad.",
+      "answer": "Many",
+      "distractors": [
+        { "word": "Much", "why_wrong": "much 接不可数名词，students 是复数可数" },
+        { "word": "Few", "why_wrong": "few of 虽语法可通，但与「很多人没出过国」的语义相反" },
+        { "word": "A lot", "why_wrong": "a lot of 可通，但此处已有 of，a lot of of 重复；单独 a lot 不能直接接 of the students" }
+      ],
+      "grading": ["Many of the + 复数名词", "是否用复数谓语"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：会议上你要说「这些学生里有很多人从没出过国」。用 many 写一句英文。",
+      "answer": "Many of the students have never been abroad.",
+      "distractors": [],
+      "grading": [
+        "Many of the + 复数名词",
+        "谓语用复数 have，不用 has",
+        "没有写成 *Much of the students*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "屋顶塌下来时「很多人」受了伤。单独作主语、不接名词的那个词是？",
+      "answer": "Many",
+      "distractors": [
+        { "word": "Much", "why_wrong": "much 代不可数事物，且谓语要用单数，与 were injured 不符" },
+        { "word": "Few", "why_wrong": "few 是「很少人」，与事故报道的语义相反" },
+        { "word": "Most", "why_wrong": "most 需要上下文明确范围（most of them），此处直接作主语指「很多人」用 many" }
+      ],
+      "grading": ["many 单独作代词", "谓语用复数 were"],
+      "conceal_until_answer": true
+    }
+  ]
+}

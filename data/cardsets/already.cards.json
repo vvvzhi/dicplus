@@ -1,0 +1,68 @@
+{
+  "headword": "already",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "文件「已经」发出去了，比对方预期还早。肯定句里表示「提前完成」的那个词是？",
+      "answer": "already",
+      "distractors": [
+        { "word": "yet", "why_wrong": "yet 用于否定句和疑问句，本句是肯定句" },
+        { "word": "still", "why_wrong": "still 是「仍在持续」，不表「提前完成」" },
+        { "word": "just", "why_wrong": "just 是「刚刚」，强调时间点极近，不是「比预期早」" }
+      ],
+      "grading": ["是否给出 already", "是否知道它带「比预期早」的意思", "是否与 yet 按句型分工"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "I've ____ sent the file, so you can check your inbox.",
+      "answer": "already",
+      "distractors": [
+        { "word": "yet", "why_wrong": "yet 不用于肯定句的完成时陈述" },
+        { "word": "still", "why_wrong": "still 不表示完成，且位置通常在助动词前" },
+        { "word": "ago", "why_wrong": "ago 要与时间段和一般过去时连用，不能放在 have 与过去分词之间" }
+      ],
+      "grading": ["have already + 过去分词", "是否知道 already 位于助动词后"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：同事以为你还没交表，你想说「已经交了」。用 already 写一句英文。",
+      "answer": "I have already handed in the form.",
+      "distractors": [],
+      "grading": [
+        "already 放在 have 与过去分词之间",
+        "用现在完成时，不用一般过去时配 already 表提前",
+        "没有写成 *I have handed in already the form*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「你报告就已经写完了？」——疑问句里表示「竟然这么早」的那个词是？",
+      "answer": "already",
+      "distractors": [
+        { "word": "yet", "why_wrong": "yet 在疑问句里是中性的「……了吗」，听不出惊讶" },
+        { "word": "still", "why_wrong": "still 表持续，与「已经写完」相矛盾" },
+        { "word": "ever", "why_wrong": "ever 问的是「曾经有没有」，不表「这么早」" }
+      ],
+      "grading": ["疑问句中的 already 表惊讶", "是否与疑问句中的 yet 区分语气"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "You're leaving ____? The party just started.",
+      "answer": "already",
+      "distractors": [
+        { "word": "yet", "why_wrong": "leaving yet 不成立，yet 不用于这种感叹式追问" },
+        { "word": "still", "why_wrong": "still 是「还在」，与「这就要走了」相反" },
+        { "word": "ago", "why_wrong": "ago 需接时间段，且配一般过去时" }
+      ],
+      "grading": ["句末 already 表「这么早」", "是否避免在感叹句里用 yet"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "headword": "since",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "「她 2019 年起就在这里工作」——接时间点、与现在完成时连用的那个介词是？",
+      "answer": "since",
+      "distractors": [
+        { "word": "for", "why_wrong": "for 接时间段（for three years），2019 是时间点" },
+        { "word": "from", "why_wrong": "from 只标起点，不表示持续到现在，且常与一般过去时连用" },
+        { "word": "ago", "why_wrong": "ago 是副词，接在时间段之后并用一般过去时" }
+      ],
+      "grading": ["是否给出 since", "是否知道 since 接时间点", "是否用现在完成时"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "I haven't seen him ____ the wedding.",
+      "answer": "since",
+      "distractors": [
+        { "word": "for", "why_wrong": "for 需接时间段，the wedding 是一个时间点" },
+        { "word": "ago", "why_wrong": "ago 需前置时间段且配一般过去时，不能与现在完成时连用" },
+        { "word": "before", "why_wrong": "before the wedding 是「婚礼之前」，与「婚礼之后一直没见过」相反" }
+      ],
+      "grading": ["since + 时间点", "是否用现在完成时表达持续"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：同事问你在这家公司待了多久，你想说「从 2019 年到现在」。用 since 写一句英文。",
+      "answer": "I have worked here since 2019.",
+      "distractors": [],
+      "grading": [
+        "since + 具体年份（时间点），不是 for 2019",
+        "主句用现在完成时 have worked",
+        "没有写成 *I work here since 2019*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「既然你已经来了，不如留下吃午饭」——引出对方已知前提的连词是？",
+      "answer": "since",
+      "distractors": [
+        { "word": "because", "why_wrong": "because 回答「为什么」，是新信息；此处前提对方已知" },
+        { "word": "although", "why_wrong": "although 表让步，与「既然」的顺推关系相反" },
+        { "word": "unless", "why_wrong": "unless 表唯一例外条件，不表已知原因" }
+      ],
+      "grading": ["since 表「既然」的已知原因", "是否与 because 的信息地位区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ the shop was closed, we went to the one across the road.",
+      "answer": "Since",
+      "distractors": [
+        { "word": "Although", "why_wrong": "although 表让步，与「因为关门了所以去对面」的因果不符" },
+        { "word": "Unless", "why_wrong": "unless 表唯一例外条件，逻辑不通" },
+        { "word": "Despite", "why_wrong": "despite 是介词，后面不能直接接从句" }
+      ],
+      "grading": ["since 引导原因从句", "是否与 although / unless 的逻辑区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：外面在下雨，你建议别出门了，理由是对方也知道在下雨。用 since 写一句英文。",
+      "answer": "Since it's raining, let's stay in.",
+      "distractors": [],
+      "grading": [
+        "since 引导从句并置于句首",
+        "原因表述为双方已知的事实",
+        "没有用 because 引出这个显然的前提（虽不算错，但语感不如 since）"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

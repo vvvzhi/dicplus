@@ -1,0 +1,125 @@
+{
+  "headword": "rather",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈrɑː.ðər/",
+    "amE": "/ˈræð.ɚ/"
+  },
+  "frequency": { "band": "top1000", "cefr": "B1" },
+  "semantic_field": "degree and intensity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "to a fairly large degree, often when something is surprising or unwelcome",
+      "definition_zh": "相当、有点（程度偏高，常带意外或不满）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["rather + 形容词", "rather a + 形容词 + 名词", "rather too + 形容词"]
+      },
+      "examples": [
+        {
+          "en": "The film was rather long, and the ending felt rushed.",
+          "zh": "这电影相当长，结尾又显得仓促。",
+          "context": "影评"
+        },
+        {
+          "en": "It's rather cold in here—could you close the window?",
+          "zh": "这里挺冷的，能把窗关上吗？",
+          "context": "办公室"
+        }
+      ],
+      "chunks": ["rather long", "rather cold", "rather a good idea", "rather too late"],
+      "translation_type": "近义词",
+      "note": "rather 与 quite 都能译「相当」，但 rather 常暗示说话人不太满意或有点意外：rather cold 是「偏冷、我不太喜欢」。要中性地说「挺冷」用 quite cold 或 pretty cold。另外 rather 可直接加比较级（rather better），quite 不能。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used with would to express preference",
+      "definition_zh": "（would rather）宁愿、更想",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["would rather do sth", "would rather do A than do B", "would rather sb did sth"]
+      },
+      "examples": [
+        {
+          "en": "I'd rather walk than wait for the bus in this rain.",
+          "zh": "与其在雨里等公交，我宁愿走过去。",
+          "context": "下雨天"
+        },
+        {
+          "en": "Would you rather I called back later?",
+          "zh": "你要不要我晚点再打过来？",
+          "context": "电话里"
+        }
+      ],
+      "chunks": ["would rather", "rather than", "would rather not", "I'd rather you didn't"],
+      "translation_type": "近义词",
+      "note": "would rather 后面跟动词原形，不加 to：*I'd rather to stay* 是错的。比较结构是 would rather do A than do B——than 后面也是原形，不是 to do。中文「宁愿……也不愿……」是两个分句，英文是一个 than 结构。"
+    }
+  ],
+  "memory": {
+    "core_image": "尝了一口，眉头微皱：不是不能接受，但确实偏了。",
+    "mnemonic": {
+      "text": "rather 与 rate（评价）同源，本质是「评了一句」。所以它不中性：说 rather cold，等于已经表了态——偏冷、不太满意。要中性就用 quite / fairly。第二义 would rather 是「更愿意」，比较对象用 than，两边都是动词原形。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["fairly", "quite", "pretty", "preferably"],
+      "antonyms": ["slightly", "hardly", "very"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 hraþor「更快地」，是 rathe「早的」的比较级，后引申为「更愿意」"
+    },
+    "contrast": [
+      {
+        "with": "quite",
+        "sense_id": "s1",
+        "distinction": "两者都表「相当」，quite 中性偏好、在英式还能表示「勉强还行」，rather 明显偏向不满或意外。rather 可加比较级（rather better），quite 不行。拿不准语气时用 quite。",
+        "l1_interference": "*The service was rather good, we'll come again.* （rather 略带抱怨）→ The service was very good, we'll come again."
+      },
+      {
+        "with": "too",
+        "sense_id": "s1",
+        "distinction": "rather 是「程度偏高」的评价，too 是「已经越界、不能用」。rather cold 还能忍，too cold 是受不了。rather 可加 too 强化（rather too cold 偏冷了点），但仍不到 too 的程度。",
+        "l1_interference": "*The soup is rather hot to eat.* （想说吃不了）→ The soup is too hot to eat."
+      },
+      {
+        "with": "prefer",
+        "sense_id": "s2",
+        "distinction": "would rather 后接动词原形，prefer 后接 to do 或 -ing（prefer A to B）；两者的比较词也不同：would rather ... than ...，prefer ... to ...。中文都译「宁愿/更喜欢」，结构完全不同。",
+        "l1_interference": "*I'd rather to stay at home.* → I'd rather stay at home. / I prefer to stay at home."
+      },
+      {
+        "with": "fairly",
+        "sense_id": "s1",
+        "distinction": "fairly 是中性偏保守的评价（fairly good = 还算好），常用来避免把话说满；rather 常带不满或意外。想留余地用 fairly，想表达勉强接受用 rather。",
+        "l1_interference": "*The room is rather clean.* （想客观评价）→ The room is fairly clean."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.39,
+      "initial_difficulty": 4.30,
+      "derivation": "mean=(2+4+3+4+5+4)/6=3.67 → D0=1+0.9×3.67=4.30；S0=2.5×e^(-0.35×(3.67-2))=1.39d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

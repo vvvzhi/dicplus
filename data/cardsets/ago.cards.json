@@ -1,0 +1,42 @@
+{
+  "headword": "ago",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "「我们两年前搬到这套房子」——放在时间段之后、表示「……以前」的那个词是？",
+      "answer": "ago",
+      "distractors": [
+        { "word": "since", "why_wrong": "since 接时间点并配现在完成时，不跟在时间段之后" },
+        { "word": "before", "why_wrong": "before 以过去某时刻为参照，单说「两年前」用 ago" },
+        { "word": "for", "why_wrong": "for 表持续时长，句子就要用完成时，与「两年前搬来」不符" }
+      ],
+      "grading": ["是否给出 ago", "是否知道 ago 跟在时间段之后", "是否用一般过去时"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "We moved to this flat two years ____.",
+      "answer": "ago",
+      "distractors": [
+        { "word": "before", "why_wrong": "two years before 需有过去时参照点，单独说「两年前」用 ago" },
+        { "word": "since", "why_wrong": "since 不能跟在时间段之后，且要配现在完成时" },
+        { "word": "later", "why_wrong": "later 指向将来或过去之后的某点，与「两年前」方向相反" }
+      ],
+      "grading": ["时间段 + ago 的语序", "是否用一般过去时"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：别人问你们什么时候搬来的，你想说「三年前」。用 ago 写一句英文。",
+      "answer": "We moved here three years ago.",
+      "distractors": [],
+      "grading": [
+        "three years ago 的语序（时间段在前）",
+        "动词用一般过去时 moved",
+        "没有写成 *We have moved here three years ago*"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
