@@ -65,6 +65,15 @@
       "conceal_until_answer": true
     },
     {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：告诉对方汤里加一点盐就够，语气是「加一些」，不是「几乎没有」。用 little 写一句英文。",
+      "answer": "Add a little salt to the soup.",
+      "distractors": [],
+      "grading": ["a little + 不可数名词 salt", "a 不能省：little salt 是「几乎没有盐」", "没有写成 *a few salt*"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s3",
       "prompt": "他们住在河边「一栋小房子」里，带点可爱、亲切的感情色彩。这个形容词是？",
@@ -75,6 +84,28 @@
         { "word": "short", "why_wrong": "short 指长度或身高，不指房子的小巧" }
       ],
       "grading": ["是否给出 little 的形容词义", "是否与 small（中性）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The kitten was shivering, so she picked it up and said, poor ____ thing.",
+      "answer": "little",
+      "distractors": [
+        { "word": "small", "why_wrong": "poor small thing 不是固定说法；带怜爱的固定搭配是 poor little thing" },
+        { "word": "tiny", "why_wrong": "tiny 只强调极小，不与 poor 构成固定搭配；此处考的是这个固定说法" },
+        { "word": "short", "why_wrong": "short 指长度或身高，不能修饰 thing 表示小巧" }
+      ],
+      "grading": ["poor little thing 这一固定说法", "little 修饰名词时带主观感情色彩"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句描写奶奶住的那栋小房子，带点亲切感。用 little 写一句英文。",
+      "answer": "My grandmother lives in a little house with a red door.",
+      "distractors": [],
+      "grading": ["little 作定语修饰 house，带亲切的感情色彩", "没有换成中性的 small", "冠词与介词搭配正确"],
       "conceal_until_answer": true
     }
   ]

@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "It was such an ____ talk that nobody checked their phone.",
+      "answer": "interesting",
+      "distractors": [
+        { "word": "interested", "why_wrong": "interested 是「（人）感兴趣的」，修饰 talk 要用 -ing 形式" },
+        { "word": "funny", "why_wrong": "funny 是「好笑的」；这场演讲只是吸引人，未必好笑" },
+        { "word": "amusing", "why_wrong": "amusing 指「逗乐的」，只覆盖好笑这一面，范围比 interesting 窄" }
+      ],
+      "grading": ["-ing 形容词修饰事物本身有吸引力", "与 interested（人感到兴趣）区分"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：你想夸一个人很吸引人、跟他聊天从不无聊。用 interesting 写一句英文。",

@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ literacy means knowing how to question a chart instead of just reading it.",
+      "answer": "Data",
+      "distractors": [
+        { "word": "Number", "why_wrong": "number literacy 不是通行说法；这一能力的固定名称是 data literacy" },
+        { "word": "Math", "why_wrong": "math literacy 指运算能力，不含「判断数据可不可信」这层" },
+        { "word": "Computer", "why_wrong": "computer literacy 是会用电脑，与解读数据无关" }
+      ],
+      "grading": ["data literacy 这一领域搭配", "literacy 在此表示「够用、能判断」"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：你想说员工得会看数据、不被数字骗。用 literacy 写一句英文。",

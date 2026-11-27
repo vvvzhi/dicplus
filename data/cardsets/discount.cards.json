@@ -70,6 +70,15 @@
       "conceal_until_answer": true
     },
     {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说季末这家店把所有商品都降价三成。用 discount 写一句英文。",
+      "answer": "At the end of the season they discount everything in the store by 30%.",
+      "distractors": [],
+      "grading": ["discount 作及物动词，宾语是商品", "用 by 引出降价幅度", "没有写成 *reduce the goods by 30%*"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s3",
       "prompt": "分析师看了那则传闻，认为它不可信、不值得当真。这个「不予采信」的动词是？",
@@ -92,6 +101,15 @@
         { "word": "dismissed", "why_wrong": "dismissed ... as 语法可通且近义，但语域更口语、更决断；财经报道惯用 discounted" }
       ],
       "grading": ["是否为 discount sth as sth 的句法型式", "时态与语域是否合适"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说投资者认为那则警告不可信，只是选举年的危言耸听。用 discount 写一句英文。",
+      "answer": "Investors discounted the warning as election-year scaremongering.",
+      "distractors": [],
+      "grading": ["discount sth as sth 表示「判定不可信」", "宾语是说法、警告这类内容", "没有误用 ignore / dismiss"],
       "conceal_until_answer": true
     }
   ]

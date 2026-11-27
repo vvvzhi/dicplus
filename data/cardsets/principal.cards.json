@@ -88,6 +88,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ____ announced that the school would close early because of the storm.",
+      "answer": "principal",
+      "distractors": [
+        { "word": "principle", "why_wrong": "principle 是「原则」，拼写只差一个字母，但完全是另一个词" },
+        { "word": "president", "why_wrong": "president 是大学校长或总统，中小学负责人不用它" },
+        { "word": "headmaster", "why_wrong": "headmaster 是英式旧称且带性别色彩，现代美式语境用 principal" }
+      ],
+      "grading": ["principal 指美式中小学校长", "与 principle（原则）拼写区分"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：英式学院公告里写她去年被任命为院长。用 principal 写一句英文。",
@@ -123,6 +136,19 @@
         "是否给出 principal",
         "知道它与 interest 成对出现"
       ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Each monthly payment is split into interest and ____.",
+      "answer": "principal",
+      "distractors": [
+        { "word": "principle", "why_wrong": "principle 是「原则」，与利息相对的本金是 principal，拼写不同" },
+        { "word": "capital", "why_wrong": "capital 指投入的资本总额；还款结构里与 interest 成对的说法是 principal" },
+        { "word": "deposit", "why_wrong": "deposit 是「押金、存款」，不是每期要偿还的本金部分" }
+      ],
+      "grading": ["principal and interest 这一成对说法", "principal 指本金"],
       "conceal_until_answer": true
     },
     {

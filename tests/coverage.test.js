@@ -113,9 +113,9 @@ test('worstSenses：齐全的义项不出现', () => {
   assert.deepEqual(worstSenses(report), []);
 });
 
-test('真实数据：recall 覆盖 100%，且每个词条都有题库', async () => {
-  // 这是本轮报告的主要用途：recall 是入口，缺它义项就学不到，
-  // 所以它必须满覆盖；collocation / production 是待补的缺口，不作断言。
+test('真实数据：三种题型各 100% 覆盖，且没有缺口', async () => {
+  // 这一轮把缺口补到零之后，门槛从「recall 必须满覆盖」抬到三态全满：
+  // 再加词条却不加卡，测试会直接失败，不必等 coverage 报告凭空回落。
   const dir = 'data/cardsets';
   const files = (await import('node:fs')).readdirSync(dir).filter((f) => f.endsWith('.cards.json'));
   const entries = [];
@@ -128,9 +128,16 @@ test('真实数据：recall 覆盖 100%，且每个词条都有题库', async ()
   }
 
   const report = coverageReport(entries, sets);
-  assert.equal(report.byType.recall.have, report.byType.recall.total);
+  for (const type of ['recall', 'collocation', 'production']) {
+    assert.equal(
+      report.byType[type].have,
+      report.byType[type].total,
+      `${type} 未满覆盖：${report.byType[type].have}/${report.byType[type].total}`,
+    );
+  }
   assert.equal(report.totalSenses, report.byType.recall.total);
-  assert.ok(report.completeSenses > 0, '至少要有义项三态齐全，否则说明报告读错了数据');
+  assert.equal(report.completeSenses, report.totalSenses, '仍有义项三态不齐');
+  assert.deepEqual(worstSenses(report), [], '仍有缺口义项');
 });
 
 test('真实数据：每条缺口都能定位到存在的词条', async () => {

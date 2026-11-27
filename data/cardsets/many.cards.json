@@ -50,6 +50,28 @@
       ],
       "grading": ["many 单独作代词", "谓语用复数 were"],
       "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The roof collapsed and ____ were hurt.",
+      "answer": "many",
+      "distractors": [
+        { "word": "much", "why_wrong": "much 代不可数事物，谓语要用单数，与 were 不符" },
+        { "word": "few", "why_wrong": "few 语义相反，说的是「几乎没有」；此处是数量多" },
+        { "word": "a great deal", "why_wrong": "a great deal 代不可数，谓语用单数，与复数 were 不符" }
+      ],
+      "grading": ["many 单独作主语，后面不接名词", "谓语用复数 were"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说开门时还有很多人等在外面。用 many 开头。",
+      "answer": "Many were still waiting outside when the doors opened.",
+      "distractors": [],
+      "grading": ["many 单独作主语，不接名词", "谓语用复数 were，不是 *Many was*", "when 从句时态与主句一致"],
+      "conceal_until_answer": true
     }
   ]
 }

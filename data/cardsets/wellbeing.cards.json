@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The report measures the ____ of the community, not just its income.",
+      "answer": "wellbeing",
+      "distractors": [
+        { "word": "welfare", "why_wrong": "welfare 偏「救助、福利金」这套制度，此处说的是「过得好不好」这一总体状态" },
+        { "word": "wealth", "why_wrong": "wealth 只是「财富」，不含健康与生活质量" },
+        { "word": "health", "why_wrong": "health 只覆盖身体这一面，而报告衡量的是整体状况" }
+      ],
+      "grading": ["the wellbeing of + 群体 这一搭配", "与 welfare（福利救助）分工"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：你在经济学文章里说「经济福祉和 GDP 不是一回事」。用 wellbeing 写一句英文。",

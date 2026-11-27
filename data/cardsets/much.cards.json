@@ -65,6 +65,15 @@
       "conceal_until_answer": true
     },
     {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说新供暖系统比旧的安静得多。用 much 写一句英文。",
+      "answer": "The new heating system is much quieter than the old one.",
+      "distractors": [],
+      "grading": ["much 修饰比较级 quieter", "没有用 very（very 只修饰原级）", "than 后接比较对象"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s3",
       "prompt": "学校重新开学以来「变化很大」。单独作主语、指不可数事物的词是 ____ has changed。",
@@ -75,6 +84,28 @@
         { "word": "A lot", "why_wrong": "a lot has changed 口语可通，但此处考的是单独作主语的 much" }
       ],
       "grading": ["much 单独作主语", "谓语用单数 has"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Not ____ is known about how the disease spreads.",
+      "answer": "much",
+      "distractors": [
+        { "word": "many", "why_wrong": "many 代复数，谓语须用 are，与单数 is 不符" },
+        { "word": "few", "why_wrong": "few 代复数，谓语也须用复数，且语义相反" },
+        { "word": "more", "why_wrong": "more 是比较级，需要上文有比较对象，本句没有" }
+      ],
+      "grading": ["much 单独作主语，指不可数事物", "谓语用单数 is"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说自从上次见面以来，很多事都变了。用 much 开头。",
+      "answer": "Much has changed since we last met.",
+      "distractors": [],
+      "grading": ["much 单独作主语", "谓语用单数 has，不是 *Much have*", "since 从句用一般过去时"],
       "conceal_until_answer": true
     }
   ]

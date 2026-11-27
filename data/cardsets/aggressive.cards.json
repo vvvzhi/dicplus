@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The firm set ____ growth targets for the next three years.",
+      "answer": "aggressive",
+      "distractors": [
+        { "word": "violent", "why_wrong": "violent 指暴力行为，与商业目标和投入无关" },
+        { "word": "hostile", "why_wrong": "hostile 是「带敌意的」，说的是态度；此处指敢投入、目标定得高" },
+        { "word": "angry", "why_wrong": "angry 是人的情绪，不修饰增长目标" }
+      ],
+      "grading": ["aggressive 修饰目标、营销，表「强势进取」", "商业语境里中性偏褒"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：财报说明里要写公司为未来两年定下了很高的增长目标、并准备重投入。用 aggressive 写一句英文。",

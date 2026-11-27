@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ the fridge to see if there was any milk left.",
+      "answer": "looked into",
+      "distractors": [
+        { "word": "looked after", "why_wrong": "look after 是「照顾」，宾语应是人或物，不含往冰箱里看" },
+        { "word": "looked for", "why_wrong": "look for 是「寻找」，后面接要找的东西，而不是看向某物内部" },
+        { "word": "looked through", "why_wrong": "look through 是「翻查一遍」，与「朝里面看一眼」的动作不同" }
+      ],
+      "grading": ["look into + 具体容器，取字面义「往里看」", "与 look after / for / through 区分"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：你听到门外有声音，走过去往房间里看了一眼确认有没有人。用 look into 写一句英文。",

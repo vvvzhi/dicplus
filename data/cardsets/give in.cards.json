@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Students must ____ their forms to the office by the end of the month.",
+      "answer": "give in",
+      "distractors": [
+        { "word": "give up", "why_wrong": "give up 是「放弃」，give up their forms 意思是不交了，与「交上去」相反" },
+        { "word": "give out", "why_wrong": "give out 是「分发」或「耗尽」，分发表格的是办公室，不是学生" },
+        { "word": "give away", "why_wrong": "give away 是「送掉、泄露」，不含交给负责人这层" }
+      ],
+      "grading": ["give in sth 表示「上交（作业、表格）」", "与 give up / out / away 区分"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：你上周递了辞呈，周五正式离职。用 give in 写一句英文说明这件事。",

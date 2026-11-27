@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We still have to ____ the deposit before Friday.",
+      "answer": "come up with",
+      "distractors": [
+        { "word": "come up against", "why_wrong": "come up against 是「遇到（困难、反对）」，后面接的是障碍，不是钱" },
+        { "word": "come up to", "why_wrong": "come up to 是「走近」或「达到（标准）」，带不出「凑出这笔钱」" },
+        { "word": "come down with", "why_wrong": "come down with 是「染上（病）」，宾语只能是 illness 这类词" }
+      ],
+      "grading": ["come up with + money / the goods 表示「凑出、拿出」", "成语后接具体所需之物"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：球队上半场踢得很差，教练赛后说下半场必须拿出真本事。用这个短语写一句英文。",

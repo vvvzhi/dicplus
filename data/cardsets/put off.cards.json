@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I was going to try that place, but the reviews rather put me ____.",
+      "answer": "off",
+      "distractors": [
+        { "word": "out", "why_wrong": "put sb out 是「给某人添麻烦」，不是「让人不想去」" },
+        { "word": "away", "why_wrong": "put sth away 是「收起来放好」，宾语是东西而不是人的兴趣" },
+        { "word": "up", "why_wrong": "put sb up 是「留某人过夜」，与打消兴趣无关" }
+      ],
+      "grading": ["put sb off 表示「使某人不想再碰某事」", "与 put out / away / up 区分"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：你想劝朋友别因为一条差评就不去试那家店。用 put off 写一句英文。",

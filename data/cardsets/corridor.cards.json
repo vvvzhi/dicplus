@@ -51,6 +51,28 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Both sides were urged to keep a humanitarian ____ open.",
+      "answer": "corridor",
+      "distractors": [
+        { "word": "passage", "why_wrong": "passage 指具体的通路本身（a passage between the houses），新闻里说「让物资通过的狭长地带」是 humanitarian corridor" },
+        { "word": "lane", "why_wrong": "lane 是划定的车道、小巷，不含「跨境、可整条通行」这层政治地理含义" },
+        { "word": "route", "why_wrong": "route 只强调路线，可随时改；corridor 强调一块可以安全通行的地带" }
+      ],
+      "grading": ["a humanitarian corridor 这一新闻固定说法", "区分 passage（具体通路）与 corridor（狭长地带）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句新闻稿，说救援机构正争取一条通道，好把药品运进城里。用 corridor 写一句英文。",
+      "answer": "The agency is pressing for a humanitarian corridor for medical supplies.",
+      "distractors": [],
+      "grading": ["用 a humanitarian corridor 表示跨境/跨区通道", "介词用 for 引出用途", "没有把 corridor 理解成楼里的走廊"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s3",
       "prompt": "评论文章说，真正拍板的地方不在议会，而在政商决策者每天走动的那几条走廊里。中文说「权力中心」，英文用「走廊」的复数来表示，是哪个词？",
@@ -75,6 +97,15 @@
         { "word": "halls", "why_wrong": "the halls of power 也有人用，但惯用说法是 corridors of power，且此处考的是本词" }
       ],
       "grading": ["是否为 the corridors of power 且用复数"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句评论，说权力圈内部不经过一番较量就什么都不会变。用 corridor 写一句英文。",
+      "answer": "Nothing changes in the corridors of power without a fight.",
+      "distractors": [],
+      "grading": ["用 the corridors of power 这一固定说法，且用复数", "介词用 in", "没有写成 *the power corridor*（中文直译）"],
       "conceal_until_answer": true
     }
   ]

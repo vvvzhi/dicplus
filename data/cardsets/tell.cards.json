@@ -65,6 +65,15 @@
       "conceal_until_answer": true
     },
     {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说从口音就能听出她在北方长大。用 tell 写一句英文。",
+      "answer": "You can tell from her accent that she grew up in the north.",
+      "distractors": [],
+      "grading": ["can tell from sth that ... 这一推断句型", "tell 前带情态动词 can", "没有用 know 代替「从迹象辨认」"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s3",
       "prompt": "护士「让」他卧床两天。「吩咐某人做某事」的动词是？",
@@ -88,6 +97,15 @@
         { "word": "tell", "why_wrong": "此处是过去已经说过，需要 told，原形不成立" }
       ],
       "grading": ["tell sb not to do sth 的否定不定式", "过去式 told"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说医生吩咐他一周内别用脚走路。用 tell 写一句英文。",
+      "answer": "The doctor told him to stay off his feet for a week.",
+      "distractors": [],
+      "grading": ["tell sb to do sth 结构", "过去式 told", "没有写成 *told him stay* 或缺 to"],
       "conceal_until_answer": true
     }
   ]

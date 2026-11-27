@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ Fide is the Latin name of the office founded in 1622 to train missionaries.",
+      "answer": "Propaganda",
+      "distractors": [
+        { "word": "Propagation", "why_wrong": "propagation 是「传播」这个动作，专名的固定形式是拉丁语 Propaganda Fide" },
+        { "word": "Congregation", "why_wrong": "Congregation 是机构类别词（Congregation for the Propagation of the Faith），不能与 Fide 组成这个专名" },
+        { "word": "Mission", "why_wrong": "Mission 是「传教团」，与这一历史专名的固定拉丁形式无关" }
+      ],
+      "grading": ["Propaganda Fide 这一历史专名", "首字母大写，作专有名词"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：你在写教会史的作业，要说明 1622 年那个机构的拉丁原名直译是「传播信仰」，它后来被英文直接借用。用 propaganda 写一句英文。",

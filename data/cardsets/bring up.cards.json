@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Nobody dared ____ the subject of the missing money.",
+      "answer": "bring up",
+      "distractors": [
+        { "word": "bring in", "why_wrong": "bring in 是「引入（新规则、新人）」或「带来收入」，宾语是话题时说不通" },
+        { "word": "bring about", "why_wrong": "bring about 是「导致、促成」某个结果，宾语不能是「要讨论的问题」" },
+        { "word": "bring along", "why_wrong": "bring along 是「把东西随身带来」，宾语必须是可以带着走的东西" }
+      ],
+      "grading": ["bring up 表示「提出（话题）」", "宾语是 subject / topic / question 这类词"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：会上没人愿意谈预算超支，你决定由自己把这件事摆到桌面上。用 bring up 写一句英文。",

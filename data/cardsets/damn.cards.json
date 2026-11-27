@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ____ lift is broken again.",
+      "answer": "damn",
+      "distractors": [
+        { "word": "damning", "why_wrong": "damning 只用于 evidence / report 这类「足以定罪的」东西，不修饰电梯" },
+        { "word": "damaged", "why_wrong": "damaged 语法可通，但意思是「坏掉的」，成了陈述故障而不是加强不满" },
+        { "word": "damage", "why_wrong": "damage 是名词或动词「损坏」，不能放在名词前作定语" }
+      ],
+      "grading": ["damn 紧贴名词前作加强语", "与 damning / damaged 区分"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：朋友做了顿饭，你想强调「真的很好吃」，语气随意带点粗。用 damn 写一句英文。",
@@ -75,6 +88,19 @@
         { "word": "Damaged", "why_wrong": "damaged 指物品受损，不修饰 evidence 的这个意思" }
       ],
       "grading": ["是否给出 damning", "是否知道这是正式义项、不带俚语色彩"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The inquiry ____ the ministry for ignoring the warnings.",
+      "answer": "damned",
+      "distractors": [
+        { "word": "blamed", "why_wrong": "blame sb for sth 语法可通，但只是「归咎」，没有「公开判定其有罪」的力度" },
+        { "word": "accused", "why_wrong": "accuse 必须搭 of（accuse sb of sth），不能直接接 for" },
+        { "word": "criticized", "why_wrong": "criticize 是一般批评，damn 在这里接近「定罪式谴责」" }
+      ],
+      "grading": ["damn sb for sth 这一句法型式", "过去式 damned"],
       "conceal_until_answer": true
     },
     {

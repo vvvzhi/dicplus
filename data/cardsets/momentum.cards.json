@@ -51,6 +51,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The campaign ____ momentum after the first two cities signed up.",
+      "answer": "gained",
+      "distractors": [
+        { "word": "took", "why_wrong": "take momentum 不是英语说法；势头是用 gain / build / gather 这几个动词" },
+        { "word": "made", "why_wrong": "make momentum 不成立，make 不能与 momentum 搭配表示「势头起来」" },
+        { "word": "did", "why_wrong": "do momentum 结构不成立，momentum 需要实义动词带出变化" }
+      ],
+      "grading": ["gain momentum 这一动宾搭配", "与 build / gather momentum 同族"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：销售例会上你要说「这个季度得把现在的势头接住，别断掉」。用 momentum 写一句英文。",

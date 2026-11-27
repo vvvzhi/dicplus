@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The deadline was too ____ for a team working part-time.",
+      "answer": "ambitious",
+      "distractors": [
+        { "word": "hard", "why_wrong": "hard 只说难度，不含「期限定得超出常规」这层规模判断" },
+        { "word": "heavy", "why_wrong": "heavy 修饰工作量或负担，不修饰期限本身" },
+        { "word": "eager", "why_wrong": "eager 形容人的热切，不修饰期限" }
+      ],
+      "grading": ["ambitious 修饰期限、目标，指定得超出常规", "too ambitious 常是委婉的否定"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：公司在战略文件里定下 2030 年零废弃的目标，规模超出常规。用 ambitious 写一句英文。",

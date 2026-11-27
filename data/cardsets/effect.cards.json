@@ -149,6 +149,28 @@
         "知道它意为「促成」而非「影响」"
       ],
       "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The reforms ____ a lasting change in how schools are funded.",
+      "answer": "effected",
+      "distractors": [
+        { "word": "affected", "why_wrong": "affect 是「影响到」某个已有对象；说「影响了一个变化」讲不通，这里要的是「使变化发生」" },
+        { "word": "executed", "why_wrong": "execute 是「执行」已经定好的方案或命令；effect 的宾语是结果本身，不是被执行的计划" },
+        { "word": "produced", "why_wrong": "produce a change 语法可通，但那是中性的「产生」；effected 强调「正式地使之发生」，且本句时态与语域要求正式动词" }
+      ],
+      "grading": ["effect sth 作动词表示「促成、实现」", "过去式 effected，与 affected 拼写区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：正式报告里要写「新政策带来了候诊时间的显著改善」。用 effect 的动词形式写一句英文。",
+      "answer": "The new policy effected a marked improvement in waiting times.",
+      "distractors": [],
+      "grading": ["effect 作及物动词，宾语是 change / improvement / solution 这类结果名词", "没有误写成 affect（影响）", "语域为正式书面"],
+      "conceal_until_answer": true
     }
   ]
 }

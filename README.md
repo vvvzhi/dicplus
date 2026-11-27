@@ -92,7 +92,7 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样七条：`npm test
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（十六处值得注意的地方）
+## 设计取舍（十八处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -173,6 +173,20 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样七条：`npm test
     **原型义的那个词**，否则学生分不清「同一个词的另一个意思」和「另一个词」。
     所以 `furniture` 的 s3 卡里，干扰项就是单数的 `furniture`（室内家具义），
     `receipt` 的 s3 卡里干扰项是单数的 `receipt`（一张小票义）。
+17. **缺口清零之后，门槛要从「recall 满覆盖」抬到「三态各满覆盖」。** 补到 219/219
+    之前，`tests/coverage.test.js` 只断言 recall 100%，因为另外两态本来就是待补的，
+    断言它们只会让测试长期红着，久了就没人看。清零后再保留这条弱门槛，等于给未来的
+    自己留了个「加义项不加卡也能过」的口子：新写一个三义项词条、只补 recall，
+    测试照样绿。所以门槛跟着数据状态走，一次性抬成
+    `byType[t].have === byType[t].total` 加 `worstSenses(report)` 为空，
+    不合格的提交会在 CI 里立刻失败。
+18. **最后 78 格里的 60 格是「只差一张」，这类缺口最容易一直留着。** 三态里
+    recall 是入口，写作时自然补齐；collocation 和 production 各自只有一种考法，
+    缺了不影响「这个词能不能被复习到」，于是一直排在队尾。但它们承担的东西不一样：
+    搭配卡负责「用对位置」（`put sb off sth` 的宾语顺序、`a little` 的 `a`），
+    产出卡负责「自己造出来」（`effect a change` 而不是 `affect`）。缺这两类，
+    学生只能认出词，不会用。所以收尾是按词扫一遍 `worstSenses`，
+    每个词的每个义项补齐，而不是挑「看起来重要」的词补。
 
 ## 扩展方向
 

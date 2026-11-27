@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The village is often held up as a ____ of sustainable farming.",
+      "answer": "paradigm",
+      "distractors": [
+        { "word": "paragon", "why_wrong": "paragon 指「（品德上的）完美典范」，几乎只用于人；这里是可作标准的样板案例" },
+        { "word": "pattern", "why_wrong": "pattern 是反复出现的形态，中性描述，不含「可作标准」的评价" },
+        { "word": "paradox", "why_wrong": "paradox 是「悖论」，与典范毫无关系，只是拼写相近" }
+      ],
+      "grading": ["a paradigm of sth 这一搭配", "与 paragon（人的完美典范）区分"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：商业案例里说某次并购成了「别这么干」的典型反面教材。用 paradigm 写一句英文。",

@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The unit is ____ until the new budget comes through.",
+      "answer": "broke",
+      "distractors": [
+        { "word": "broken", "why_wrong": "broken 是「坏了的、破碎的」，修饰物件或制度，不能表示「没钱了」" },
+        { "word": "bankrupt", "why_wrong": "bankrupt 是法律意义上的「破产」，部门预算见底不用它" },
+        { "word": "empty", "why_wrong": "empty 形容容器内部是空的，不能描述预算状况" }
+      ],
+      "grading": ["broke 作表语表示「钱花光了」", "与 broken / bankrupt 区分"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：团队讨论卡住了，你想说我们不缺钱，缺的是新点子。用 broke 写一句英文。",

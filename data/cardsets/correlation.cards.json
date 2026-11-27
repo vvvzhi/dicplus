@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "There's little ____ between price and quality in this market.",
+      "answer": "correlation",
+      "distractors": [
+        { "word": "relation", "why_wrong": "relation 多指抽象关系或亲属关系，说两组数据同增同减要用 correlation" },
+        { "word": "causation", "why_wrong": "causation 是「因果关系」，而本句恰恰只谈同变、不谈因果" },
+        { "word": "connection", "why_wrong": "connection 太泛，指任何联系；表达「两组数据同步变动」的统计说法是 correlation" }
+      ],
+      "grading": ["little correlation between A and B 这一结构", "与 causation（因果）区分"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：你观察到同事的心情和天气有些对应，写一句英文记下来。用 correlation 写一句英文。",

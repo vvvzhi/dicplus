@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The new rules create stronger ____ mechanisms for how the money is spent.",
+      "answer": "accountability",
+      "distractors": [
+        { "word": "responsibility", "why_wrong": "responsibility 是个人职责，这里说的是「外人能查、能追到人」的制度" },
+        { "word": "transparency", "why_wrong": "transparency 只是「让你看得见」，不含「看见了能追到人」这层" },
+        { "word": "control", "why_wrong": "control mechanisms 是控制装置或控制手段，与「可被外部核对」无关" }
+      ],
+      "grading": ["accountability mechanisms 这一制度搭配", "与 transparency（透明）分工"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：你要在政策文章里说「只公开、不追责，改变不了什么」。用 accountability 写一句英文。",

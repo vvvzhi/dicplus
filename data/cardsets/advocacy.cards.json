@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Her calm ____ in court persuaded the jury within an hour.",
+      "answer": "advocacy",
+      "distractors": [
+        { "word": "argument", "why_wrong": "argument 是具体的论点或争吵，不指整套出庭陈述的功力" },
+        { "word": "defence", "why_wrong": "defence 是辩方的立场与举证，此处评价的是陈述时的表现" },
+        { "word": "plea", "why_wrong": "plea 是具体的恳求或认罪答辩，不含整体辩护能力" }
+      ],
+      "grading": ["advocacy 指法庭上的出庭辩护", "与 argument / defence 的语义分工"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：你要在律所简介里写某位律师在庭上表现出色、辩护沉稳有力。用 advocacy 写一句英文。",

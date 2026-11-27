@@ -65,6 +65,15 @@
       "conceal_until_answer": true
     },
     {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：同事解释完改方案的原因，你回一句「哦，我明白你为什么这么做了」。用 see 写一句。",
+      "answer": "I see why you did it that way.",
+      "distractors": [],
+      "grading": ["I see 表示「明白了」", "see 后接 why 从句，理解义常带从句", "没有误用 watch / look"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s3",
       "prompt": "他们从去年春天起「一直在交往」。英文必须用进行时 ____ each other。填哪个动词？",
@@ -75,6 +84,28 @@
         { "word": "meeting", "why_wrong": "meet each other 是一次次碰面，不含恋爱关系" }
       ],
       "grading": ["be seeing sb 表示交往", "必须用进行时"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Are you two ____ each other, or just friends?",
+      "answer": "seeing",
+      "distractors": [
+        { "word": "watching", "why_wrong": "watch each other 是互相盯着看，不是交往" },
+        { "word": "looking", "why_wrong": "look each other 语法不成立，须加 at 才能带宾语" },
+        { "word": "meeting", "why_wrong": "meet each other 是一次次碰面，不含恋爱关系" }
+      ],
+      "grading": ["be seeing sb 表示交往", "必须用进行时 seeing"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说他们交往大约一年了。用 see 写一句英文。",
+      "answer": "They've been seeing each other for about a year now.",
+      "distractors": [],
+      "grading": ["用进行时 be seeing sb 表示交往", "for 引出持续时长", "没有用一般现在时 *they see each other*"],
       "conceal_until_answer": true
     }
   ]

@@ -54,6 +54,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She bargained him ____ to half the asking price.",
+      "answer": "down",
+      "distractors": [
+        { "word": "off", "why_wrong": "bargain sb off 不成立；off 表「离开、去掉」，接不出「压到某个价」这个结果" },
+        { "word": "out", "why_wrong": "bargain sb out 不成立，out 不与 bargain 组成「砍下价来」的说法" },
+        { "word": "over", "why_wrong": "bargain over 只接所议的对象（bargain over the price），不能带出 down to 的结果" }
+      ],
+      "grading": ["bargain sb down to sth 这一句法型式", "down 与 to 连用表示压到的价位"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：你在集市把 200 元的包砍到 120 元。用 bargain 写一句英文。",
@@ -76,6 +89,28 @@
         "是否给出名词 bargain",
         "是否知道 strike a bargain 这个固定说法"
       ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The union and the management finally ____ a bargain on overtime pay.",
+      "answer": "struck",
+      "distractors": [
+        { "word": "reached", "why_wrong": "reach 搭配的是 agreement / deal，不说 *reach a bargain*；bargain 的固定动词是 strike" },
+        { "word": "closed", "why_wrong": "close a deal 可通，但 close a bargain 不是英语说法" },
+        { "word": "took", "why_wrong": "take a bargain 是「捡了个便宜」，把 bargain 当「划算货」用了，与「达成协议」不符" }
+      ],
+      "grading": ["strike a bargain 这一固定搭配的过去式 struck", "宾语是谈成的协议，不是买到的东西"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说劳资双方在工作时长上各让一步、达成了协议。用 bargain 写一句英文。",
+      "answer": "After long talks the two sides struck a bargain on working hours.",
+      "distractors": [],
+      "grading": ["用 strike a bargain 表「双方让步达成协议」", "介词用 on，不是 for / about", "没有把 bargain 当成「买到的便宜货」"],
       "conceal_until_answer": true
     }
   ]

@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Their knowledge of the process was ____ rather than theoretical.",
+      "answer": "empirical",
+      "distractors": [
+        { "word": "experimental", "why_wrong": "experimental 是「试验性的、尚未定型的」，不强调知识来自实际观察" },
+        { "word": "practical", "why_wrong": "practical 是「实用的」，说的是好不好用，不是知识从哪来" },
+        { "word": "technical", "why_wrong": "technical 是「技术性的」，讲的是专业程度，不涉及知识的来源" }
+      ],
+      "grading": ["empirical 表示「凭实际观察与经验」", "与 theoretical 构成对照"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：工程师不看说明书，直接调参数看指标变化，直到效果变好。用 empirical 写一句英文描述这种做法。",

@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Her ____ was that the delay came from a paperwork error.",
+      "answer": "hypothesis",
+      "distractors": [
+        { "word": "theory", "why_wrong": "theory 是有证据支撑的成体系解释，比这个「还没验的猜测」强得多" },
+        { "word": "assumption", "why_wrong": "assumption 是直接接受、不打算去验的前提，hypothesis 恰恰是要验的" },
+        { "word": "conclusion", "why_wrong": "conclusion 是已经定下的结论，与「待验证」相反" }
+      ],
+      "grading": ["hypothesis 指待检验的猜测", "与 theory / assumption / conclusion 的程度差别"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：朋友觉得对方故意不理他，你说你猜只是忘了，而且这个猜测能验证。用 hypothesis 写一句英文。",

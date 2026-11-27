@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The first term is devoted to ____ and research design.",
+      "answer": "methodology",
+      "distractors": [
+        { "word": "method", "why_wrong": "method 是一门具体做法，作为学科名要用 methodology" },
+        { "word": "methods", "why_wrong": "复数指一堆具体方法，不是「方法论」这门学问" },
+        { "word": "methodism", "why_wrong": "Methodism 是基督教卫理公会，与研究方法无关" }
+      ],
+      "grading": ["methodology 作不可数名词指学科本身", "不加冠词，不说 *a methodology*"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：你要在学科介绍里写定量与定性两大传统源自方法论上的不同争论。用 methodology 写一句英文。",

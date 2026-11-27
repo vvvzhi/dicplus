@@ -65,6 +65,15 @@
       "conceal_until_answer": true
     },
     {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：朋友要去谈薪资，你提醒他说话注意分寸。用 watch 写一句英文。",
+      "answer": "Watch what you say when you talk about salary.",
+      "distractors": [],
+      "grading": ["watch + what 从句，表示「当心、留意」", "祈使句语气", "没有写成 *Care what you say*"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s3",
       "prompt": "这个名词戴在手腕上，看时间用。它是？",
@@ -75,6 +84,28 @@
         { "word": "timer", "why_wrong": "timer 是计时器，用于倒计时，不是戴在手上的表" }
       ],
       "grading": ["是否给出 watch", "是否与 clock（挂钟）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He checked his ____ and realised he was ten minutes late.",
+      "answer": "watch",
+      "distractors": [
+        { "word": "clock", "why_wrong": "clock 是钟或挂钟，不戴在手腕上，没法「check his clock」随身看" },
+        { "word": "time", "why_wrong": "time 是抽象的时间，check his time 不是「看表」的说法" },
+        { "word": "hour", "why_wrong": "hour 是时长单位，不是计时器具" }
+      ],
+      "grading": ["watch 指手表", "与 clock（钟）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说你把表落在酒店房间了。用 watch 写一句英文。",
+      "answer": "I left my watch in the hotel room.",
+      "distractors": [],
+      "grading": ["watch 作可数名词指手表", "用 left 表「落下」", "没有用 clock（钟不随身）"],
       "conceal_until_answer": true
     }
   ]

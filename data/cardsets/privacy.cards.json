@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She finally opened the letter in the ____ of her own home.",
+      "answer": "privacy",
+      "distractors": [
+        { "word": "quiet", "why_wrong": "in the quiet of your own home 只说「没有声音」，缺少「别人看不见、不会被打断」这层；固定说法是 in the privacy of" },
+        { "word": "silence", "why_wrong": "silence 同样只指无声，且不与 in the ... of your own home 构成惯用搭配" },
+        { "word": "peace", "why_wrong": "peace 是「平静、和平」，指心境或局势，不含独处不被看见" }
+      ],
+      "grading": ["in the privacy of your own home 这一固定说法", "privacy 表「不被打扰、不被看见」"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：记者围在家门口，家属发声明请大家别再拍摄，让他们能安静处理这件事。用 privacy 写一句英文。",

@@ -89,6 +89,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The sharp sauce is a good ____ to the mild fish.",
+      "answer": "complement",
+      "distractors": [
+        { "word": "compliment", "why_wrong": "compliment 是「恭维、赞美的话」，与拼写只差一个字母但意思完全不同" },
+        { "word": "supplement", "why_wrong": "supplement 是「额外补充」，强调往上加，不含「搭配得当、凑成完整」" },
+        { "word": "substitute", "why_wrong": "substitute 是「替代品」，要顶替掉原来的东西，与「相配」相反" }
+      ],
+      "grading": ["a complement to sth 中的介词是 to", "与 compliment（恭维）拼写区分"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：菜单介绍里写这款奶酪是那些水果的好搭配。用 complement 的名词形式写一句英文。",

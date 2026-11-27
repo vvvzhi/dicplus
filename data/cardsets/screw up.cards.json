@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ the receipt up and dropped it in the bin.",
+      "answer": "screwed",
+      "distractors": [
+        { "word": "tore", "why_wrong": "tear up 是「撕碎」，纸会变成碎片；这里揉成团，纸还是整的" },
+        { "word": "folded", "why_wrong": "fold up 是「折叠整齐」，不含用力揉成一团" },
+        { "word": "crushed", "why_wrong": "crush up 多用于压碎成粉末，纸张揉团惯用 screw up" }
+      ],
+      "grading": ["screw up 表示「把纸揉成团」", "过去式 screwed"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：阳光很刺眼，你眯起眼睛。用 screw up 写一句英文描述这个动作。",
@@ -75,6 +88,19 @@
         { "word": "screwed", "why_wrong": "单说 screwed 是「被拧的」或俚语「完蛋了」，构不成「皱着」" }
       ],
       "grading": ["过去分词作形容词，必须带连字符", "与名词 screw-up 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The baby ____ up her face and began to cry.",
+      "answer": "screwed",
+      "distractors": [
+        { "word": "pulled", "why_wrong": "pull a face 是「做鬼脸」，但 pull up her face 结构不成立" },
+        { "word": "made", "why_wrong": "make up her face 是「化妆」，与因难受而皱脸完全相反" },
+        { "word": "put", "why_wrong": "put up her face 不是英语说法，put up 是「举起、搭建」" }
+      ],
+      "grading": ["screw up your face 表示「皱起脸」", "过去式 screwed，与 screwed-up 形容词区分"],
       "conceal_until_answer": true
     },
     {

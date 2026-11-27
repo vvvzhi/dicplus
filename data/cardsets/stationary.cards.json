@@ -52,6 +52,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Prices have remained ____ since the spring.",
+      "answer": "stationary",
+      "distractors": [
+        { "word": "stagnant", "why_wrong": "stagnant 带贬义，暗示「该动没动、停滞不前」；这里只是中性地说数字没变" },
+        { "word": "stable", "why_wrong": "stable 是「稳定、不易变」，偏褒义，强调不会出问题；此处只说数值持平" },
+        { "word": "still", "why_wrong": "still 作形容词是「静止的、无风的」，不用于描述价格水平" }
+      ],
+      "grading": ["remain stationary 表示数量持平", "与 stagnant（带贬义的停滞）区分"],
+      "conceal_until_answer": true
+    },
+    {
       "type": "production",
       "sense_id": "s2",
       "prompt": "情境：人口统计报告写这个地区人口自 1990 年代以来一直持平。用 stationary 写一句英文。",
