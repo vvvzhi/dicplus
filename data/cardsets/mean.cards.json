@@ -1,0 +1,108 @@
+{
+  "headword": "mean",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "查词典时问「这个词是什么意思」。这个问词义的动词是？",
+      "answer": "mean",
+      "distractors": [
+        { "word": "signify", "why_wrong": "signify 过于正式、学术，日常问词义只用 mean" },
+        { "word": "refer", "why_wrong": "refer to 是「指称、提及」，需加 to 且偏学术" },
+        { "word": "define", "why_wrong": "define 是「下定义」这个动作，不是「含义是什么」" }
+      ],
+      "grading": ["是否给出 mean", "是否知道问词义的固定句型", "与 define（下定义）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "What does this word ____?",
+      "answer": "mean",
+      "distractors": [
+        { "word": "means", "why_wrong": "助动词 does 后须用动词原形，不能加 s" },
+        { "word": "meaning", "why_wrong": "meaning 是名词，此处需要动词原形" },
+        { "word": "signify", "why_wrong": "语法可通但过于正式，日常问词义不用" }
+      ],
+      "grading": ["What does X mean 固定句型", "does 后接原形", "mean 与名词 meaning 的词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说明红灯表示你必须停车。用 mean 写一句英文。",
+      "answer": "A red light means you must stop.",
+      "distractors": [],
+      "grading": ["mean + that 从句（that 可省）", "must 表规定", "主谓一致 means"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她本来想打电话，结果号码弄丢了没打成。这个「打算做」的动词是？",
+      "answer": "mean",
+      "distractors": [
+        { "word": "intend", "why_wrong": "intend 更正式，且不带「本想却没做成」的遗憾色彩" },
+        { "word": "plan", "why_wrong": "plan 是「计划」，通常更周密，不含「本来想」的落空感" },
+        { "word": "suppose", "why_wrong": "suppose 是「认为、假定」，不是「打算」" }
+      ],
+      "grading": ["是否给出 mean", "是否知道 to do 表主观意图", "与 intend（更正式）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I didn't ____ to hurt you.",
+      "answer": "mean",
+      "distractors": [
+        { "word": "meaning", "why_wrong": "didn't 后须用动词原形，不能接 -ing" },
+        { "word": "meant", "why_wrong": "didn't 已表过去，后面用原形 mean" },
+        { "word": "intend", "why_wrong": "语法可通但偏冷硬，道歉场景用 mean 更自然" }
+      ],
+      "grading": ["didn't mean to do 表并非有意", "didn't 后接原形", "道歉语境用 mean"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句解释她本来想打电话，但把你的号码弄丢了。用 mean 写一句英文。",
+      "answer": "She meant to call, but she lost your number.",
+      "distractors": [],
+      "grading": ["mean to do 表本来打算", "meant 是过去式", "but 引出落空的原因"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "错过末班车的后果就是只能走回家。这个「意味着（带来某种后果）」的动词是？",
+      "answer": "mean",
+      "distractors": [
+        { "word": "result", "why_wrong": "result 须搭 in（result in doing），不能直接接宾语" },
+        { "word": "involve", "why_wrong": "involve 是「涉及、包含」，语气比「必然导致」弱" },
+        { "word": "lead", "why_wrong": "lead 须搭 to（lead to doing），不能直接接 doing" }
+      ],
+      "grading": ["是否给出 mean", "是否知道 doing 表客观后果", "与 result in / lead to 的结构区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Missing the last train ____ walking home.",
+      "answer": "means",
+      "distractors": [
+        { "word": "means to walk", "why_wrong": "mean to do 是「打算做」，主语须是人；此处是客观后果，用 doing" },
+        { "word": "mean", "why_wrong": "动名词短语作主语视为单数，动词要加 s" },
+        { "word": "results", "why_wrong": "result 须加 in 才能接宾语，不能直接接 walking" }
+      ],
+      "grading": ["mean + doing 表意味着某后果", "动名词主语配单数动词", "与 mean to do（打算）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说接受这份工作意味着要搬到另一个城市。用 mean 写一句英文。",
+      "answer": "Taking this job means moving to another city.",
+      "distractors": [],
+      "grading": ["动名词作主语", "mean + doing 表后果", "means 单数一致"],
+      "conceal_until_answer": true
+    }
+  ]
+}

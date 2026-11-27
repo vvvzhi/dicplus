@@ -1,0 +1,108 @@
+{
+  "headword": "try",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "窗卡住了，他使劲去推，但还是没推开。这个「努力去做（尽力，未必成功）」的动词是？",
+      "answer": "try",
+      "distractors": [
+        { "word": "manage", "why_wrong": "manage to do 是「设法做成了」，与「没推开」的结果矛盾" },
+        { "word": "attempt", "why_wrong": "attempt 更书面，日常使劲做用 try" },
+        { "word": "succeed", "why_wrong": "succeed 是「成功」，与「没推开」相反" }
+      ],
+      "grading": ["是否给出 try", "是否知道 to do 表努力", "与 manage（做成了）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "I tried ____ the window, but it was stuck.",
+      "answer": "to open",
+      "distractors": [
+        { "word": "opening", "why_wrong": "tried opening 是「试着用开窗这个办法」，但没开的窗谈不上「试这个办法」" },
+        { "word": "open", "why_wrong": "try 后不能直接接动词原形" },
+        { "word": "for opening", "why_wrong": "try for doing 不成立，for 不构成这个结构" }
+      ],
+      "grading": ["try + to do 表努力做", "与 try doing（试办法）区分", "but 从句表失败结果"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说她努力忍住不笑。用 try 写一句英文。",
+      "answer": "She tried hard not to laugh.",
+      "distractors": [],
+      "grading": ["try hard to do 表使劲", "not to do 表否定目的", "tried 变 y 为 ied"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "电脑卡了，客服说「试试关了再开」，看这个办法有没有效。这个「试一试（某办法）」的动词是？",
+      "answer": "try",
+      "distractors": [
+        { "word": "attempt", "why_wrong": "attempt 是「尝试一次」的正式说法，不含「看有没有效」的试验味" },
+        { "word": "test", "why_wrong": "test 是「检测、测试」，宾语是被检测的对象，不是「采用某办法」" },
+        { "word": "practise", "why_wrong": "practise 是「练习」，目的是熟练而非验证效果" }
+      ],
+      "grading": ["是否给出 try", "是否知道 doing 表试办法", "与 test（检测对象）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Try ____ it off and on again.",
+      "answer": "turning",
+      "distractors": [
+        { "word": "to turn", "why_wrong": "try to turn 是「努力去关」，客服建议的是「试这个操作」，用 doing" },
+        { "word": "turn", "why_wrong": "try 后不能直接接动词原形" },
+        { "word": "turn it", "why_wrong": "此处需要动名词形式，且宾语已在后文" }
+      ],
+      "grading": ["try + doing 表试某办法", "与 try to do（努力）区分", "turn 变 turning"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句建议对方如果还疼就试试泡个热水澡。用 try 写一句英文。",
+      "answer": "If the pain continues, try taking a warm bath.",
+      "distractors": [],
+      "grading": ["try doing 表试办法", "if 从句用一般现在时", "take a bath 固定搭配"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "他因欺诈受审，最后被判无罪。这个法律语境「审理」的动词是？",
+      "answer": "try",
+      "distractors": [
+        { "word": "hear", "why_wrong": "hear a case 只指开庭听取陈述，不含判决" },
+        { "word": "judge", "why_wrong": "judge 是「评判、判断」，法律上指法官，不作「审理案件」的动词" },
+        { "word": "charge", "why_wrong": "charge sb with 是「指控」，发生在审理之前" }
+      ],
+      "grading": ["try sb for 这一法律用法", "与 hear（只听取）区分", "知道它是术语义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He was ____ for fraud and found not guilty.",
+      "answer": "tried",
+      "distractors": [
+        { "word": "charged", "why_wrong": "charged for fraud 是「被指控欺诈」，但后半句 found not guilty 是判决结果，前面应为受审" },
+        { "word": "judged", "why_wrong": "judged for fraud 不是英语的法律搭配" },
+        { "word": "heard", "why_wrong": "heard for fraud 不成立，hear 的宾语是案件不是人" }
+      ],
+      "grading": ["be tried for + 罪名", "被动语态 was tried", "与 charged（指控）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说这个案子下个月开庭审理。用 try 写一句英文。",
+      "answer": "The case will be tried next month.",
+      "distractors": [],
+      "grading": ["try a case 表审理案件", "被动语态 will be tried", "tried 拼写"],
+      "conceal_until_answer": true
+    }
+  ]
+}

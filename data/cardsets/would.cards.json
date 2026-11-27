@@ -1,0 +1,108 @@
+{
+  "headword": "would",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "小时候每天早上一起走路去上学，反复如此。这个「过去常常（反复的动作）」的词是？",
+      "answer": "would",
+      "distractors": [
+        { "word": "used to", "why_wrong": "used to 也能表过去常做，但这里考的是只用于反复动作的 would" },
+        { "word": "will", "why_wrong": "will 表将来或现在的习惯，不能回指童年" },
+        { "word": "often", "why_wrong": "often 是频率副词，本身不能带出「过去」这一时态信息" }
+      ],
+      "grading": ["是否给出 would", "是否知道它只用于反复动作", "与 used to 的分工"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "When we were kids, we ____ walk to school together every morning.",
+      "answer": "would",
+      "distractors": [
+        { "word": "will", "why_wrong": "when we were kids 是过去，will 不能用于过去反复" },
+        { "word": "are used to", "why_wrong": "are used to walking 是「现在习惯」，时态与从句冲突" },
+        { "word": "would to", "why_wrong": "would 后直接接动词原形，不加 to" }
+      ],
+      "grading": ["would + 动词原形", "与过去时间状语搭配", "would 后不加 to"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说他过去总会给孩子们带糖。用 would 写一句英文。",
+      "answer": "He would always bring sweets for the children.",
+      "distractors": [],
+      "grading": ["would + always + 原形", "bring sth for sb 结构", "反复动作才能用 would"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「如果我有更多时间，我会再学一门语言」——这是想像中的情形。这个「就会」是？",
+      "answer": "would",
+      "distractors": [
+        { "word": "will", "why_wrong": "will 表真会发生的将来，条件句里的假设要用 would" },
+        { "word": "should", "why_wrong": "should 是「应该」，不含假设结果的意思" },
+        { "word": "could", "why_wrong": "could 表能力或可能性，此处是假设的必然结果" }
+      ],
+      "grading": ["是否给出 would", "是否知道 if + 过去式配 would", "与 will（真实将来）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "If I had more time, I ____ learn another language.",
+      "answer": "would",
+      "distractors": [
+        { "word": "will", "why_wrong": "if 从句用过去式 had，主句须用 would，不能用 will" },
+        { "word": "would have", "why_wrong": "would have learned 是与过去事实相反，此处 had 是虚拟现在" },
+        { "word": "am going to", "why_wrong": "be going to 表真实计划，与假设语气冲突" }
+      ],
+      "grading": ["虚拟条件句 if + 过去式 → would + 原形", "与第三条件句（would have done）区分", "would 后接原形"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说换成是你，你绝不会对老板那样说。用 would 写一句英文。",
+      "answer": "If I were you, I would never say that to my boss.",
+      "distractors": [],
+      "grading": ["if I were you 虚拟条件句", "would never + 原形", "say sth to sb 结构"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "请同事关窗，语气客气不生硬。这个礼貌请求用的词是？",
+      "answer": "would",
+      "distractors": [
+        { "word": "will", "why_wrong": "Will you close...? 偏直接甚至命令，对同事不够客气" },
+        { "word": "can", "why_wrong": "Can you 也可以，但不如 Would you 客气" },
+        { "word": "should", "why_wrong": "should 是「应该」，带责备意味，不是请求" }
+      ],
+      "grading": ["是否给出 would", "是否知道它的礼貌功能", "与 will / can 的语气差别"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Would you mind ____ the window?",
+      "answer": "closing",
+      "distractors": [
+        { "word": "to close", "why_wrong": "mind 后接 doing，不接 to do" },
+        { "word": "close", "why_wrong": "mind 后不能直接接动词原形" },
+        { "word": "closed", "why_wrong": "mind 后接动名词主动形式，不用过去分词" }
+      ],
+      "grading": ["Would you mind + doing 固定结构", "mind 后接动名词", "close 变 closing 去 e"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句客气地问客人要不要来点咖啡。用 would 写一句英文。",
+      "answer": "Would you like some coffee?",
+      "distractors": [],
+      "grading": ["Would you like...? 待客套语", "some 用于期待肯定回答的疑问句", "would 后接原形 like"],
+      "conceal_until_answer": true
+    }
+  ]
+}

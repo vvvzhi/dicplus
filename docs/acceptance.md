@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9 = 107 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9 + 9 = 116 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -51,6 +51,13 @@
 | 位置与范围 | `between` `among` `within` | 可分辨个体 vs 不加区分的群体；`within` 是「不越界」而非「在里面」 |
 | 方向与端点 | `into` `onto` `towards` | 静态 `in`/`on` vs 位移 `into`/`onto`；`towards` 不保证到达 |
 
+扩展集（`tools/batch7.json`）补「补语模式」，前六批都在挑词，没有一批处理「同一个词后面接什么」：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 补语时间线 | `remember` `forget` `regret` `stop` `try` `go on` `mean` | 两种补语都合语法、意思却相反：`remember doing`（做过）/ `remember to do`（要做）、`stop doing`（戒掉）/ `stop to do`（停下来去做）、`mean doing`（意味着）/ `mean to do`（打算） |
+| 过去习惯 | `used to` `would` | `used to` 可接状态（used to live），`would` 只能接反复动作（would visit）；`be used to doing`（习惯）与 `be used to do`（被用来）只差一词 |
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -83,6 +90,7 @@ node tools/sample.js --list tools/batch3.json --min-coverage 100   # 第三批�
 node tools/sample.js --list tools/batch4.json --min-coverage 100   # 第四批同样卡 100%
 node tools/sample.js --list tools/batch5.json --min-coverage 100   # 第五批同样卡 100%
 node tools/sample.js --list tools/batch6.json --min-coverage 100   # 第六批同样卡 100%
+node tools/sample.js --list tools/batch7.json --min-coverage 100   # 第七批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -148,6 +156,14 @@ node tools/sample.js --list tools/batch6.json --min-coverage 100   # 第六批�
 | 位置与范围 | `between` `among` `within` | `between` 要求对象可逐个分辨（四个各自独立的人也用它）、`among` 是「混在一团里」；`within` 是「不越界」，`in three days` 会被读成「三天后」而 `within three days` 才是承诺上限 |
 | 方向与端点 | `into` `onto` `towards` | `in`/`on` 是照片（静态）、`into`/`onto` 是视频（位移）；`towards` 只给方向不担保到达，`to` 通常意味着走到了 |
 
+第七批补的是**补语模式**。前六批都在解决「选哪个词」，这一批处理的是「同一个词后面接 to do 还是 doing」——
+两种写法都合语法，意思却相反或差很远，而且中文完全没有对应的形态标记：
+
+| 维度 | 词 | 考察点 |
+|---|---|---|
+| 补语时间线 | `remember` `forget` `regret` `stop` `try` `go on` `mean` | 判断法只有一条：动作发生在谓语之前还是之后。之前用 doing（`remember locking` 记得锁过、`regret saying` 后悔说过），之后用 to do（`remember to lock` 记得要锁、`stop to rest` 停下来去歇）。`try doing`（试这个办法）/ `try to do`（使劲做）、`mean doing`（客观后果）/ `mean to do`（主观打算）同理 |
+| 过去习惯 | `used to` `would` | `would` 只能接反复的动作（`would visit`），状态一律用 `used to`（`used to live` / `used to have`）；`be used to doing`（习惯于）与 `be used to do`（被用来）只差一个词，靠主语是人还是物分辨 |
+
 ### 语域必须落到「场合」，不只是标签
 
 `register` 的固定集合里有 `俚`、`禁忌`、`古`，但标签本身不告诉学习者**什么时候能用**。
@@ -189,7 +205,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

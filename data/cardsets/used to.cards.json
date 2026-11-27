@@ -1,0 +1,108 @@
+{
+  "headword": "used to",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "小时候在上海住过，现在不住了。这个「过去曾经（现已不这样）」的说法是？",
+      "answer": "used to",
+      "distractors": [
+        { "word": "would", "why_wrong": "would 只能用于反复的动作，不能用于「住」这类状态" },
+        { "word": "be used to", "why_wrong": "be used to doing 是「习惯于」，含 still 的意思，与「现在不住了」矛盾" },
+        { "word": "once", "why_wrong": "once 是副词，不能接动词原形构成谓语" }
+      ],
+      "grading": ["是否给出 used to", "是否知道它可接状态动词", "与 would（只接动作）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "I ____ live in Shanghai when I was a child.",
+      "answer": "used to",
+      "distractors": [
+        { "word": "would", "why_wrong": "would live 表「过去住」不成立，would 不用于状态" },
+        { "word": "am used to", "why_wrong": "am used to living 是「现在习惯」，与 when I was a child 矛盾" },
+        { "word": "use to", "why_wrong": "肯定句须写 used to，丢掉 d 是拼写错误" }
+      ],
+      "grading": ["used to + 动词原形", "可接状态动词 live", "used 的 d 不可省"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说她以前不喜欢咖啡，现在天天喝。用 used to 写一句英文。",
+      "answer": "She didn't use to like coffee, but now she drinks it every day.",
+      "distractors": [],
+      "grading": ["否定式 didn't use to（去 d）", "like 是状态动词，只能用 used to", "but now 与过去形成对照"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "五点起床一开始很难，现在不觉得了，已经适应。这个「习惯于」的说法是？",
+      "answer": "be used to",
+      "distractors": [
+        { "word": "used to", "why_wrong": "used to do 是「过去常做」，与「现在适应了」无关" },
+        { "word": "be used to do", "why_wrong": "be used to do 是「被用来做」，主语通常是物" },
+        { "word": "get used", "why_wrong": "get used 缺 to，不能接 doing" }
+      ],
+      "grading": ["be used to doing 表习惯于", "to 是介词后接 doing", "与 used to do（过去常做）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I'm used to ____ up at five.",
+      "answer": "getting",
+      "distractors": [
+        { "word": "get", "why_wrong": "be used to 的 to 是介词，后接 doing，不接原形" },
+        { "word": "have got", "why_wrong": "结构混乱，此处需要动名词" },
+        { "word": "getting to", "why_wrong": "多了一个 to，get up 是固定短语" }
+      ],
+      "grading": ["be used to + doing", "to 作介词后接动名词", "getting 双写 t"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说她花了一阵子才适应寒冷。用 used to 写一句英文。",
+      "answer": "It took her a while to get used to the cold.",
+      "distractors": [],
+      "grading": ["get used to + 名词", "It took sb time to do 句型", "the cold 用定冠词表泛指寒冷"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "这种木材被拿去造纸，主语是材料。这个「被用来做」的说法是？",
+      "answer": "be used to do",
+      "distractors": [
+        { "word": "be used to doing", "why_wrong": "be used to doing 是「习惯于」，主语须是人或动物" },
+        { "word": "used to do", "why_wrong": "used to do 是「过去常做」，主语是有生命的执行者" },
+        { "word": "be using to", "why_wrong": "be using to 不是英语结构" }
+      ],
+      "grading": ["be used to do 表被用来做", "to 是不定式后接原形", "主语为物这一判别线索"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "This wood is used to ____ paper.",
+      "answer": "make",
+      "distractors": [
+        { "word": "making", "why_wrong": "be used to making 是「习惯于造」，与「木材被用来造纸」不符" },
+        { "word": "be made", "why_wrong": "is used to be made 结构重复，语义也不通" },
+        { "word": "made", "why_wrong": "to 后须接动词原形，此处是主动形式的目的不定式" }
+      ],
+      "grading": ["be used to + 动词原形 表被用来", "to 是不定式不是介词", "与 be used to doing 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说这个房间用来存放旧档案。用 used to 写一句英文。",
+      "answer": "The room is used to store old files.",
+      "distractors": [],
+      "grading": ["be used to do 表用途", "store 用原形", "is used 被动结构"],
+      "conceal_until_answer": true
+    }
+  ]
+}

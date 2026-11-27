@@ -1,0 +1,73 @@
+{
+  "headword": "regret",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "话已说出口，事后非常懊悔，觉得当初不该说。这个「后悔」的动词是？",
+      "answer": "regret",
+      "distractors": [
+        { "word": "apologise", "why_wrong": "apologise 是「道歉」这个动作，不含「希望当初没做」" },
+        { "word": "repent", "why_wrong": "repent 是宗教或文学色彩的「悔改」，日常不用" },
+        { "word": "remorse", "why_wrong": "remorse 是名词（悔恨），不能直接作谓语" }
+      ],
+      "grading": ["是否给出 regret", "是否知道它指向已发生且不可改的事", "与 apologise（道歉动作）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "I deeply regret ____ that to her.",
+      "answer": "saying",
+      "distractors": [
+        { "word": "to say", "why_wrong": "regret to say 只用于「很遗憾地告知」这个正式用法，不表示后悔" },
+        { "word": "say", "why_wrong": "regret 后不能直接接动词原形" },
+        { "word": "to have said", "why_wrong": "regret 用 doing 表「后悔做过」，不用完成式不定式" }
+      ],
+      "grading": ["regret + doing 表后悔做过", "与 regret to say（正式告知）区分", "say 变 saying 去 e"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说他后悔有机会时没去上大学。用 regret 写一句英文。",
+      "answer": "He regrets not going to university when he had the chance.",
+      "distractors": [],
+      "grading": ["regret not doing 表后悔没做", "when 从句用过去时", "没有写成 *regret to not go*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "招聘拒信开头「很遗憾地通知您，申请未通过」。这个正式告知用的动词是？",
+      "answer": "regret",
+      "distractors": [
+        { "word": "sorry", "why_wrong": "sorry 是形容词，须写 I'm sorry to inform，正式拒信固定用 regret" },
+        { "word": "apologise", "why_wrong": "apologise 是「为过错道歉」，拒信不是为过错道歉" },
+        { "word": "unfortunately", "why_wrong": "unfortunately 是副词，无法与 to inform 构成谓语" }
+      ],
+      "grading": ["regret to inform 这一正式套语", "知道它只接告知类动词", "与 sorry 的词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We ____ to inform you that your application was unsuccessful.",
+      "answer": "regret",
+      "distractors": [
+        { "word": "sorry", "why_wrong": "sorry 是形容词，需系动词（We are sorry to inform），此处缺 be" },
+        { "word": "apologise", "why_wrong": "apologise to inform 不成立，apologise 后接 for / to sb" },
+        { "word": "regrets", "why_wrong": "主语 We 是复数，动词不能加 s" }
+      ],
+      "grading": ["We regret to inform you 固定套语", "主谓一致（We 配 regret）", "识别正式语域"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句机场广播，很遗憾地通知旅客航班已取消。用 regret 写一句英文。",
+      "answer": "We regret to inform you that the flight has been cancelled.",
+      "distractors": [],
+      "grading": ["regret to inform 表正式告知", "that 从句用现在完成被动", "cancelled 双写 l（英式）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

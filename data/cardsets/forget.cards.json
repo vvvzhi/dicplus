@@ -1,0 +1,108 @@
+{
+  "headword": "forget",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "她的名字怎么也想不起来了——那事曾经知道。这个「忘记、想不起来」的动词是？",
+      "answer": "forget",
+      "distractors": [
+        { "word": "remember", "why_wrong": "remember 是「记得」，方向相反" },
+        { "word": "lose", "why_wrong": "lose 是「丢失」，用于实物，不用来指记忆内容" },
+        { "word": "miss", "why_wrong": "miss 是「错过、想念」，不含「记不住」" }
+      ],
+      "grading": ["是否给出 forget", "是否知道它指向已发生的信息", "与 lose / miss 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "He never forgot ____ the sea for the first time.",
+      "answer": "seeing",
+      "distractors": [
+        { "word": "to see", "why_wrong": "forget to see 是「忘了去看」，与「第一次见到海」这个已发生的事矛盾" },
+        { "word": "see", "why_wrong": "forget 后不能直接接动词原形" },
+        { "word": "to have seen", "why_wrong": "forget 不用完成式不定式表先发生，用 doing" }
+      ],
+      "grading": ["forget + doing 表「忘了做过」", "never forgot 仍是过去时", "与 to do 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说你把她名字忘得一干二净了。用 forget 写一句英文。",
+      "answer": "I've completely forgotten her name.",
+      "distractors": [],
+      "grading": ["现在完成 have forgotten 表结果状态", "completely 修饰遗忘程度", "forgotten 是不规则过去分词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "昨晚该锁门却忘了锁，结果门开着。这个「该做而没做」的动词是？",
+      "answer": "forget",
+      "distractors": [
+        { "word": "remember", "why_wrong": "remember to do 是「记着并做了」，与门开着的结果矛盾" },
+        { "word": "miss", "why_wrong": "miss 是「错过」，如 miss the bus，不用于「忘了该做的事」" },
+        { "word": "neglect", "why_wrong": "neglect 偏「疏于照顾（责任）」，语气重且多接名词" }
+      ],
+      "grading": ["是否给出 forget", "是否知道 to do 表该做没做", "与 neglect 的语域区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I ____ to lock the door last night.",
+      "answer": "forgot",
+      "distractors": [
+        { "word": "forgot locking", "why_wrong": "forgot locking 是「想不起锁没锁」，门可能锁了；这里要说门没锁" },
+        { "word": "forgot lock", "why_wrong": "forget 后不能直接接动词原形，必须 to do" },
+        { "word": "forgotten", "why_wrong": "有明确过去时间 last night，用一般过去时 forgot，不用过去分词" }
+      ],
+      "grading": ["forget + to do 表「忘了去做」", "last night 决定一般过去时", "forgot 拼写"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句提醒对方别忘了带护照。用 forget 写一句英文。",
+      "answer": "Don't forget to bring your passport.",
+      "distractors": [],
+      "grading": ["Don't forget to do 表提醒", "bring 而非 take（朝说话人方向）", "passport 可数需限定词 your"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "争执没意义了，你说「算了，别提了」。这个收尾用的固定说法是？",
+      "answer": "Forget it",
+      "distractors": [
+        { "word": "Never mind", "why_wrong": "Never mind 更偏「没关系」，用于接受道歉；此处是「这事到此为止」" },
+        { "word": "Forget about it", "why_wrong": "意思接近，但作为独立的收尾语，Forget it 更短更常用" },
+        { "word": "Don't mind", "why_wrong": "Don't mind 不是英语的独立用语，须有宾语" }
+      ],
+      "grading": ["Forget it 作独立语用单位", "与 Never mind 的语气差别", "知道它不是字面「忘掉它」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "____ it — it doesn't matter anymore.",
+      "answer": "Forget",
+      "distractors": [
+        { "word": "Mind", "why_wrong": "Mind it 是「当心它」，与「不重要了」矛盾" },
+        { "word": "Leave", "why_wrong": "Leave it 是「别管了」的另一种说法，但与 it doesn't matter 搭配不自然" },
+        { "word": "Drop", "why_wrong": "Drop it 有「别说了」的意思，但语气更冲，且此处固定用 Forget it" }
+      ],
+      "grading": ["Forget it 固定搭配", "祈使句动词原形", "与 Mind / Leave / Drop 的语用区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句安慰对方别管钱的事，先好好休息。用 forget 写一句英文。",
+      "answer": "Forget about the money; just get some rest.",
+      "distractors": [],
+      "grading": ["Forget about + 名词 表「别管」", "分号连接两个祈使句", "get some rest 固定搭配"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "headword": "go on",
+  "pos_forms": [
+    { "form": "went on", "tag": "past" },
+    { "form": "gone on", "tag": "pp" },
+    { "form": "going on", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/ɡəʊ ɒn/",
+    "amE": "/ɡoʊ ɑːn/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "cognition and memory",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to continue doing something without stopping",
+      "definition_zh": "继续（做同一件事，不停）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["~ + doing（继续同一件事）", "go on doing sth", "go on with sth"]
+      },
+      "examples": [
+        {
+          "en": "She went on talking as if nothing had happened.",
+          "zh": "她继续说着，好像什么都没发生。",
+          "context": "冷场"
+        },
+        {
+          "en": "The rain went on falling all night.",
+          "zh": "雨下了一整夜。",
+          "context": "天气"
+        }
+      ],
+      "chunks": ["go on doing sth", "go on with sth", "go on and on", "keep going on"],
+      "translation_type": "近义词",
+      "note": "doing 是同一个动作在延续：went on talking 说的是同一段话接着往下说。中文「继续」正是这个意思，所以这一义项最直观。想表达「继续另一件事」才用 to do。"
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "definition_en": "to move on to a new stage or a different activity after finishing the previous one",
+      "definition_zh": "接着做（下一件事，换内容）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["~ + to do（接着做下一件）", "go on to do sth", "go on to become"]
+      },
+      "examples": [
+        {
+          "en": "After university she went on to become a doctor.",
+          "zh": "大学毕业后她接着成了一名医生。",
+          "context": "履历"
+        },
+        {
+          "en": "Let's go on to discuss the second point.",
+          "zh": "我们接着讨论第二点。",
+          "context": "会议"
+        }
+      ],
+      "chunks": ["go on to do sth", "go on to become", "go on to discuss", "go on to the next"],
+      "translation_type": "近义词",
+      "note": "to do 是换到下一件事：做完 A，接着做 B。went on to become a doctor 不是「继续成为」，而是「后来成了」。中文「接着」有时也含「继续同一件」的意思，这是主要干扰源。"
+    },
+    {
+      "id": "s3",
+      "pos": "phrase",
+      "definition_en": "to happen or take place, especially of an event",
+      "definition_zh": "发生、进行（某事正在上演）",
+      "register": ["口语"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["What's going on?", "go on with sth", "there's a lot going on"]
+      },
+      "examples": [
+        {
+          "en": "What's going on here?",
+          "zh": "这儿出什么事了？",
+          "context": "撞见争执"
+        },
+        {
+          "en": "There's a lot going on at work right now.",
+          "zh": "最近工作上事情很多。",
+          "context": "闲聊"
+        }
+      ],
+      "chunks": ["What's going on?", "there's a lot going on", "goings-on"],
+      "translation_type": "近义词",
+      "note": "进行义的 go on 是进行体常用搭配，主语是事件而非人：What's going on 问的是「发生什么」。中文「怎么了」正是这个用法，不能直译成 *What's happening on*。"
+    }
+  ],
+  "memory": {
+    "core_image": "传送带上同一件行李一直往前，到尽头才换下一件。",
+    "mnemonic": {
+      "text": "go on 的 on 是「向前、不停」：加 doing 是同一件行李继续走；加 to do 是走到尽头换下一件。中文「继续」只对应第一种，「接着」才对应第二种。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["continue", "carry on", "proceed"],
+      "antonyms": ["stop", "give up", "break off"],
+      "hyponyms": [],
+      "derivatives": ["ongoing", "goings-on"],
+      "root_affix": "go + on（on 表「向前、持续」，同 on and on）"
+    },
+    "contrast": [
+      {
+        "with": "carry on",
+        "sense_id": "s1",
+        "distinction": "carry on doing 与 go on doing 都可表「继续」，但 carry on 更偏「在困难或中断之后坚持」，常带一点勉强的意味；go on 中性。carry on 还可表示「举止失当」（carry on like a child），go on 没有这个意思。",
+        "l1_interference": "*The meeting went on with the same topic.* → The meeting carried on with the same topic.（强调中断后仍在继续）"
+      },
+      {
+        "with": "go on",
+        "sense_id": "s2",
+        "distinction": "go on doing 是同一件事继续，go on to do 是换下一件事——只差一个 to，意思完全不同。She went on talking 是「接着说下去」，She went on to talk about 是「接着（换话题）说起」。中文「继续说」与「接着说」在口语里常混用，英文必须分清。",
+        "l1_interference": "*After the break, she went on talking about the budget.*（想表达换话题 → she went on to talk about the budget）"
+      },
+      {
+        "with": "happen",
+        "sense_id": "s3",
+        "distinction": "What's going on 口语、带关切或质问；What's happening 中性、只是问进展。中文「怎么了」两种语气都有，看场合选。正式报告用 What is happening，不用 What's going on。",
+        "l1_interference": "*What is going on with the project?* 对上级略显质问，改 What is the current status of the project? 更稳。"
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.80,
+      "initial_difficulty": 3.6,
+      "derivation": "mean=(2+3+3+3+5+3)/6=3.17 → D0=1+0.9×3.17=3.85；三义项且 s1/s2 只差 to，S0 取 1.80d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

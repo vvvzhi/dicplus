@@ -1,0 +1,150 @@
+{
+  "headword": "mean",
+  "pos_forms": [
+    { "form": "meant", "tag": "past" },
+    { "form": "meant", "tag": "pp" },
+    { "form": "meaning", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/miːn/",
+    "amE": "/miːn/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "cognition and memory",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to represent a particular idea, or to be a sign of something",
+      "definition_zh": "意思是、表示（词或符号的含义）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["~ + 名词", "What does X mean?", "~ that-clause"]
+      },
+      "examples": [
+        {
+          "en": "What does this word mean?",
+          "zh": "这个词是什么意思？",
+          "context": "查词"
+        },
+        {
+          "en": "A red light means you must stop.",
+          "zh": "红灯表示你必须停车。",
+          "context": "交通规则"
+        }
+      ],
+      "chunks": ["What does it mean?", "mean a lot to sb", "mean well", "I see what you mean"],
+      "translation_type": "近义词",
+      "note": "这个义项是静态的「符号→含义」，补语通常是名词或从句，不用 to do / doing。中文「意思是」与它一一对应，是本词最省力的部分。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "definition_en": "to intend to do something",
+      "definition_zh": "打算、有意（主观意图）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["~ + to do（打算做）", "mean to do sth", "didn't mean to"]
+      },
+      "examples": [
+        {
+          "en": "I didn't mean to hurt you.",
+          "zh": "我不是有意要伤害你。",
+          "context": "道歉"
+        },
+        {
+          "en": "She meant to call, but she lost your number.",
+          "zh": "她本来想打电话的，但把你的号码弄丢了。",
+          "context": "解释"
+        }
+      ],
+      "chunks": ["mean to do sth", "didn't mean to", "mean no harm", "I meant to tell you"],
+      "translation_type": "近义词",
+      "note": "to do 是「打算做」，指向未来、讲主观意图。所以 I meant to call 是「我本打算打」，实际可能没打。中文「打算」正是这个意思，而「意味着」不是。"
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "definition_en": "to have something as a likely result or consequence",
+      "definition_zh": "意味着（会带来某种后果）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["~ + doing（意味着某种后果）", "mean doing sth", "This means working late"]
+      },
+      "examples": [
+        {
+          "en": "Missing the last train means walking home.",
+          "zh": "错过末班车意味着只能走回家。",
+          "context": "赶车"
+        },
+        {
+          "en": "Taking this job means moving to another city.",
+          "zh": "接受这份工作意味着要搬到另一个城市。",
+          "context": "职业选择"
+        }
+      ],
+      "chunks": ["mean doing sth", "this means working", "mean spending more"],
+      "translation_type": "近义词",
+      "note": "doing 是「客观后果」，主语通常是某件事而不是人：Missing the train means walking。所以不能说 *I mean walking* 表「我打算走」。这一对与 s2 只差补语，一个是主观打算、一个是客观导致。"
+    }
+  ],
+  "memory": {
+    "core_image": "两个箭头：一个指向心里的打算，一个指向事情的结果。",
+    "mnemonic": {
+      "text": "to do 是「心里指向前方」= 打算；doing 是「事情本身连带出来」= 意味着。问自己：主语是「人」还是「一件事」？人 + to do 是打算，事 + doing 是后果。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["signify", "intend", "involve"],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": ["meaning", "meaningful", "meaningless"],
+      "root_affix": "古英语 mǣnan「打算、示意」，与德语 meinen 同源"
+    },
+    "contrast": [
+      {
+        "with": "signify",
+        "sense_id": "s1",
+        "distinction": "signify 更正式、更学术，多用于符号学、语言学；日常问词义只用 mean。中文「表示」在正式文本里可译 signify，口语一律 mean。",
+        "l1_interference": "*What does this word signify?* 语法无误但过于生硬，日常应说 What does this word mean?"
+      },
+      {
+        "with": "intend",
+        "sense_id": "s2",
+        "distinction": "intend to do 比 mean to do 更正式、更明确，且不带「本来想但没做」的遗憾色彩。I meant to call 有「可惜没打」的意味，I intended to call 只是陈述意图。道歉场景用 mean 更自然。",
+        "l1_interference": "*I didn't intend to hurt you.* 语法正确但偏冷，道歉时说 I didn't mean to hurt you 更贴切。"
+      },
+      {
+        "with": "mean",
+        "sense_id": "s3",
+        "distinction": "mean to do 是「打算做」（人作主语），mean doing 是「意味着」（事作主语）。判断法：把主语换成 it，如果句子还通就是 doing。所以 Missing the train means walking 成立，*Missing the train means to walk* 不成立。",
+        "l1_interference": "*Taking this job means to move to another city.* → Taking this job means moving to another city."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.90,
+      "initial_difficulty": 3.45,
+      "derivation": "mean=(1+2+3+2+5+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d，取 1.90d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

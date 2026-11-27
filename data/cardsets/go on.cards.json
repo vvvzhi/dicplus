@@ -1,0 +1,108 @@
+{
+  "headword": "go on",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "她像什么都没发生一样，接着往下说同一段话。这个「继续（同一件事）」的说法是？",
+      "answer": "go on",
+      "distractors": [
+        { "word": "go on to", "why_wrong": "go on to do 是「接着做下一件事」，此处说的还是同一段话" },
+        { "word": "go over", "why_wrong": "go over 是「过一遍、检查」，不是继续" },
+        { "word": "go through", "why_wrong": "go through 是「经历、翻阅」，不含持续义" }
+      ],
+      "grading": ["是否给出 go on", "是否知道 doing 表同一动作延续", "与 go on to do（换下一件）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "She went on ____ as if nothing had happened.",
+      "answer": "talking",
+      "distractors": [
+        { "word": "to talk", "why_wrong": "went on to talk 是「接着（换话题）说起」，与 as if nothing had happened 的连贯语气不合" },
+        { "word": "talk", "why_wrong": "go on 后不能直接接动词原形" },
+        { "word": "with talking", "why_wrong": "go on with 后接名词或代词，不接 doing" }
+      ],
+      "grading": ["go on + doing 表继续同一件事", "与 go on to do 区分", "talk 变 talking"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句鼓励对方别放弃，继续试下去。用 go on 写一句英文。",
+      "answer": "Don't give up — go on trying.",
+      "distractors": [],
+      "grading": ["go on doing 表持续同一动作", "祈使句并列结构", "trying 与前文 give up 形成对照"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "大学毕业后她接着当了医生——先毕业，再换一件事。这个「接着做下一件」的说法是？",
+      "answer": "go on to",
+      "distractors": [
+        { "word": "go on", "why_wrong": "go on doing 是同一件事继续，这里已经换到「当医生」" },
+        { "word": "go in for", "why_wrong": "go in for 是「爱好、从事」，不含时间上的接续" },
+        { "word": "go about", "why_wrong": "go about 是「着手处理」，与先后顺序无关" }
+      ],
+      "grading": ["是否给出 go on to", "是否知道 to do 表换下一件事", "与 go on doing 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "After university she went on ____ a doctor.",
+      "answer": "to become",
+      "distractors": [
+        { "word": "becoming", "why_wrong": "went on becoming 是「继续变成」，与「后来成了」的阶段性转变不符" },
+        { "word": "become", "why_wrong": "go on 后不能直接接动词原形" },
+        { "word": "to becoming", "why_wrong": "to 后接动词原形，不接动名词" }
+      ],
+      "grading": ["go on to do 表接着做下一件", "to 后接原形", "与 go on doing 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说我们接着讨论第二点。用 go on 写一句英文。",
+      "answer": "Let's go on to discuss the second point.",
+      "distractors": [],
+      "grading": ["go on to do 表换到下一项", "Let's 后接原形", "discuss 是及物动词不加 about"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "撞见两个人在吵，你问「这儿出什么事了」。这个口语问法是？",
+      "answer": "What's going on",
+      "distractors": [
+        { "word": "What's happening on", "why_wrong": "happen on 不是这个结构，多了一个 on" },
+        { "word": "What's going on with", "why_wrong": "加了 with 需要宾语，单独问「出什么事」不用" },
+        { "word": "What goes on", "why_wrong": "一般现在时问当下正在发生的事不自然，须用进行体" }
+      ],
+      "grading": ["What's going on 这一固定问法", "进行体表当下", "与 happen 的区别"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "What's ____ on here?",
+      "answer": "going",
+      "distractors": [
+        { "word": "go", "why_wrong": "What's go on 语法不成立，be 后须用 -ing" },
+        { "word": "gone", "why_wrong": "What's gone on 是「发生了什么」的完成体，语气与当场质问不同" },
+        { "word": "getting", "why_wrong": "get on 是「进展、相处」，不是「发生」" }
+      ],
+      "grading": ["be going on 进行体", "What's = What is", "与 get on（进展）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说最近工作上事情很多。用 go on 写一句英文。",
+      "answer": "There's a lot going on at work right now.",
+      "distractors": [],
+      "grading": ["there's a lot going on 表事情多", "现在进行表当前状态", "right now 与进行体呼应"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -46,6 +46,7 @@ tools/batch3.json            扩展集词表（12 词 / 3 维度：数量、程�
 tools/batch4.json            扩展集词表（12 词 / 3 维度：情态、推测、条件）
 tools/batch5.json            扩展集词表（12 词 / 3 维度：转折递进、因果推论、话语标记）
 tools/batch6.json            扩展集词表（9 词 / 3 维度：穿越与路径、位置与范围、方向与端点）
+tools/batch7.json            扩展集词表（9 词 / 2 维度：补语时间线、过去习惯）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -60,6 +61,7 @@ node tools/sample.js --list tools/batch3.json --min-coverage 100   # 第三批 1
 node tools/sample.js --list tools/batch4.json --min-coverage 100   # 第四批 12 词
 node tools/sample.js --list tools/batch5.json --min-coverage 100   # 第五批 12 词
 node tools/sample.js --list tools/batch6.json --min-coverage 100   # 第六批 9 词
+node tools/sample.js --list tools/batch7.json --min-coverage 100   # 第七批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -71,9 +73,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样八条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样九条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -95,7 +97,7 @@ batch6 抽检。每份词表各自卡 100%——第一份
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（十九处值得注意的地方）
+## 设计取舍（二十处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -202,6 +204,20 @@ batch6 抽检。每份词表各自卡 100%——第一份
     另外这批第一次把「同一词的不同义项对应不同对手词」写进题库：`over` 的 s2（覆盖）
     与 s3（数量）分别向 `on` 与 `more than` 辨析——一个词的两个义项常常对应两个完全
     不同的干扰源，`contrast` 只写一条就漏掉一半。
+20. **补语是「同一个词」内部的第二个维度。** 前六批解决的都是「选哪个词」：在词与词
+    之间画边界（`through` / `across` / `over`）。第七批换成另一类难点——词选对了，
+    后面的形式选错，句子照样错，而且错得毫无语法痕迹：
+    `stop smoking`（戒了）与 `stop to smoke`（停下来去抽）都是合法英语，意思正相反；
+    `remember doing`（记得做过）与 `remember to do`（记得要做）只差一个形式，时间
+    方向完全颠倒。中文没有这个形态标记，学生只能靠死记「哪些词接 to do」——而那
+    恰恰是最不可靠的记忆方式。
+    所以这批词条把判断法压成**一条可执行规则**：看动作发生在谓语之前还是之后，
+    之前的用 doing、之后的用 to do。`forget` / `regret` / `try` / `mean` / `go on`
+    全部由这一条推出，不需要五个特例。题库也照着这条规则造干扰项：错项不是随便
+    换个动词，而是**同一个词的另一半形式**（`stop smoking` 的干扰项是 `to smoke`），
+    逼学习者在两种形式之间判断，而不是在四个不同的词之间猜。
+    另外 `be used to doing`（习惯于）/ `be used to do`（被用来）说明补语模式还能
+    反过来当**辨义线索**：同一个 `used to`，后面接 doing 还是原形，决定它是哪个义项。
 
 ## 扩展方向
 

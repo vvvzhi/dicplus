@@ -1,0 +1,118 @@
+{
+  "headword": "regret",
+  "pos_forms": [
+    { "form": "regretted", "tag": "past" },
+    { "form": "regretted", "tag": "pp" },
+    { "form": "regretting", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈɡret/",
+    "amE": "/rɪˈɡret/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "cognition and memory",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to feel sorry or sad about something that has already happened and cannot be changed",
+      "definition_zh": "后悔、懊悔（对已经发生的事）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["~ + doing（后悔做过）", "~ + 名词", "~ + that-clause", "deeply ~"]
+      },
+      "examples": [
+        {
+          "en": "I deeply regret saying that to her.",
+          "zh": "我非常后悔对她说了那些话。",
+          "context": "事后道歉"
+        },
+        {
+          "en": "He regrets not going to university when he had the chance.",
+          "zh": "他后悔有机会时没去上大学。",
+          "context": "人生回顾"
+        }
+      ],
+      "chunks": ["regret doing sth", "deeply regret", "regret not doing", "live to regret"],
+      "translation_type": "近义词",
+      "note": "补语用 doing，因为那件事已经做了、无法改。否定的后悔用 regret not doing（后悔没做），不能说 *regret to not do*。中文「后悔」后面也能接「没做」，但英文只有 not doing 这一种形式。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "definition_en": "used in formal letters or announcements to say that you are sorry about bad news you must give",
+      "definition_zh": "（正式）很遗憾地（告知坏消息）",
+      "register": ["正式"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["~ + to say / tell / inform / announce", "We regret to inform you that..."]
+      },
+      "examples": [
+        {
+          "en": "We regret to inform you that your application was unsuccessful.",
+          "zh": "我们很遗憾地通知您，您的申请未获通过。",
+          "context": "招聘拒信"
+        },
+        {
+          "en": "I regret to say that the flight has been cancelled.",
+          "zh": "很遗憾地通知您，该航班已取消。",
+          "context": "机场广播"
+        }
+      ],
+      "chunks": ["regret to inform you", "regret to say", "regret to tell you", "We regret that"],
+      "translation_type": "近义词",
+      "note": "补语只能用 to do，且只限 say / tell / inform / announce 这一小类「告知」动词，因为它们要说的正是随后的坏消息。不能写 *I regret to break the window*。中文「很遗憾地通知」正是这个用法的对应说法，邮件里几乎固定。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人翻看旧照片，摇头叹气。",
+    "mnemonic": {
+      "text": "re-（回）+ gret（古英语 grētan「哭泣」）——「回头哭」就是后悔。s1 回头看已发生的事（doing）；s2 是当面把坏消息递出去（to say / to inform），所以只能跟告知类动词。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["rue", "be sorry about", "repent"],
+      "antonyms": ["welcome", "celebrate"],
+      "hyponyms": [],
+      "derivatives": ["regretful", "regrettable", "regrettably"],
+      "root_affix": "古法语 regreter，re- + 日耳曼语 grētan「weep」"
+    },
+    "contrast": [
+      {
+        "with": "be sorry",
+        "sense_id": "s1",
+        "distinction": "be sorry about sth 是「为某事感到抱歉/难过」，可以指向别人的遭遇；regret doing 只指向自己做过的决定，含「要是没做就好了」。所以听到坏消息说 I'm sorry，不能换成 I regret。",
+        "l1_interference": "*I regret about your loss.* → I'm sorry about your loss."
+      },
+      {
+        "with": "be sorry",
+        "sense_id": "s2",
+        "distinction": "道歉说 I'm sorry to hear that（听到消息难过），告知坏消息说 I regret to inform you（我要说的事不好）。前者是对已发生消息的反应，后者是主动递出消息，位置正好相反。",
+        "l1_interference": "*I'm sorry to inform you that your application was unsuccessful.* 语法可通但过于口语，正式拒信固定用 We regret to inform you。"
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.80,
+      "initial_difficulty": 3.6,
+      "derivation": "mean=(2+3+4+3+4+3)/6=3.17 → D0=1+0.9×3.17=3.85；s2 语域受限（只在正式告知），S0 取 1.80d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

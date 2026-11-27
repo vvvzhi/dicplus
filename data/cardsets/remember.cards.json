@@ -1,0 +1,73 @@
+{
+  "headword": "remember",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "你清楚地记得走之前锁了门——那事已经发生了。这个「记得做过」的动词是？",
+      "answer": "remember",
+      "distractors": [
+        { "word": "remind", "why_wrong": "remind 是「提醒别人」，主语是提醒者，不能说自己记得" },
+        { "word": "memorise", "why_wrong": "memorise 是「背下来」这个刻意的动作，不是事后回想" },
+        { "word": "recall", "why_wrong": "recall 也能表想起，但更正式、偏「努力回忆」，日常口语用 remember" }
+      ],
+      "grading": ["是否给出 remember", "是否知道搭配 doing 表已发生", "与 remind（提醒别人）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "I clearly remember ____ the door before we left.",
+      "answer": "locking",
+      "distractors": [
+        { "word": "to lock", "why_wrong": "remember to lock 是「记得要去锁（还没锁）」，与 before we left 的已发生矛盾" },
+        { "word": "lock", "why_wrong": "remember 后面不能直接接动词原形" },
+        { "word": "to have locked", "why_wrong": "remember 不用完成式不定式表示先发生，改用 doing" }
+      ],
+      "grading": ["remember + doing 表「记得做过」", "与 to do（记得要做）区分", "识别 before we left 的时间信号"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句问对方还记不记得去年在会上见过她。用 remember 写一句英文。",
+      "answer": "Do you remember meeting her at the conference last year?",
+      "distractors": [],
+      "grading": ["remember + meeting（doing 形式）", "meet 变 meeting 的拼写", "一般疑问句用 Do you"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "出门前叮嘱对方「别忘了锁门」——那件事还没发生。这个「记得要做」的动词是？",
+      "answer": "remember",
+      "distractors": [
+        { "word": "remind", "why_wrong": "remind 要有人被提醒（remind me to lock），单说自己记得用 remember" },
+        { "word": "mind", "why_wrong": "mind 在疑问句里是「介意」，不是「记得」" },
+        { "word": "recall", "why_wrong": "recall 只能回指过去，不能用于「别忘了要做」" }
+      ],
+      "grading": ["是否给出 remember", "是否知道 to do 表将来要做", "与 remind 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ to lock the door when you leave.",
+      "answer": "Remember",
+      "distractors": [
+        { "word": "Remind", "why_wrong": "Remind 需要宾语（Remind me to lock），这里没有人被提醒" },
+        { "word": "Mind", "why_wrong": "Mind to lock 不是英语说法，mind 后接 doing 表「介意」" },
+        { "word": "Forget", "why_wrong": "Forget to lock 是「别忘了锁」的否定面，但肯定祈使句要 Remember" }
+      ],
+      "grading": ["Remember + to do 表提醒将来", "祈使句首字母大写", "与 Remind 的及物性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说自己明天得记着给牙医打电话。用 remember 写一句英文。",
+      "answer": "I must remember to call the dentist tomorrow.",
+      "distractors": [],
+      "grading": ["remember to call 表将来要做", "must 表自己的必要", "tomorrow 与 to do 的时间方向一致"],
+      "conceal_until_answer": true
+    }
+  ]
+}

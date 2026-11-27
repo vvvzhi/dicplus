@@ -1,0 +1,150 @@
+{
+  "headword": "forget",
+  "pos_forms": [
+    { "form": "forgot", "tag": "past" },
+    { "form": "forgotten", "tag": "pp" },
+    { "form": "forgetting", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/fəˈɡet/",
+    "amE": "/fɚˈɡet/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "cognition and memory",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to be unable to remember a fact or an experience",
+      "definition_zh": "忘记、想不起来（已经发生的事记不住了）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["~ + 名词", "~ + doing（忘了做过）", "~ + that-clause", "~ + wh-clause"]
+      },
+      "examples": [
+        {
+          "en": "I've completely forgotten her name.",
+          "zh": "我把她的名字忘得一干二净。",
+          "context": "见面想不起人"
+        },
+        {
+          "en": "He never forgot seeing the sea for the first time.",
+          "zh": "他一直没忘记第一次看到大海的情景。",
+          "context": "回忆童年"
+        }
+      ],
+      "chunks": ["forget sb's name", "never forget doing sth", "forget all about it", "I forgot"],
+      "translation_type": "近义词",
+      "note": "这个义项后面接 doing，因为那件事已经发生过：先看见了海，后来才（没）忘。中文「忘记做过」的「过」就是这层信号，英文用 doing 承载。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "definition_en": "to not do something because you did not think of it at the right time",
+      "definition_zh": "忘了去做（该做而没做）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["~ + to do（忘了要做）", "forget to do sth"]
+      },
+      "examples": [
+        {
+          "en": "I forgot to lock the door last night.",
+          "zh": "我昨晚忘了锁门。",
+          "context": "事后发现"
+        },
+        {
+          "en": "Don't forget to bring your passport.",
+          "zh": "别忘了带护照。",
+          "context": "出行提醒"
+        }
+      ],
+      "chunks": ["forget to do sth", "don't forget to", "forget to mention", "I forgot to say"],
+      "translation_type": "近义词",
+      "note": "补语是 to do：事情该做但没做，动作停在「未发生」的状态。所以 forget to lock 的结果是门没锁；forget locking 只是「想不起锁没锁」，门可能锁了。中文「忘了锁门」有歧义，英文靠补语定死。"
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "definition_en": "used in commands to tell someone not to worry about something",
+      "definition_zh": "（祈使）别放在心上、不用管",
+      "register": ["口语"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["Forget it.", "Forget about sth", "Forget the whole thing."]
+      },
+      "examples": [
+        {
+          "en": "Forget it — it doesn't matter anymore.",
+          "zh": "算了，已经不重要了。",
+          "context": "结束争执"
+        },
+        {
+          "en": "Forget about the money; just get some rest.",
+          "zh": "钱的事别管了，先好好休息。",
+          "context": "安慰"
+        }
+      ],
+      "chunks": ["Forget it.", "Forget about it", "forget the whole thing"],
+      "translation_type": "无对应词",
+      "note": "祈使的 Forget it 是独立的语用单位，意思是「这事到此为止」，不是字面的「忘掉它」。中文最接近的是「算了」「别提了」。回答别人的道歉时也用 Forget it，等于 Never mind。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人摸遍口袋，发现钥匙还在家里桌上。",
+    "mnemonic": {
+      "text": "for + get：get 是「拿到」，for- 带「离开、失去」的意思（forgo 放弃、forgive 原宥）——「本该拿到却失去了」就是忘。补语照 remember 的规则取反：doing 管过去，to do 管未来。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["fail to remember", "leave behind", "overlook"],
+      "antonyms": ["remember", "recall"],
+      "hyponyms": [],
+      "derivatives": ["forgetful", "forgetfulness", "unforgettable"],
+      "root_affix": "古英语 forgietan，for-「away」+ gietan「grasp」，字面「失去把握」"
+    },
+    "contrast": [
+      {
+        "with": "remember",
+        "sense_id": "s1",
+        "distinction": "forget doing 与 remember doing 是一对反义，都指向过去：前者是想不起来，后者是能想起来。但否定的 remember doing（I don't remember locking it）语义几乎等于 forget doing，所以中文「我不记得锁了」两种译法都可，不要用 *I don't remember to lock*。",
+        "l1_interference": "*I don't remember to lock the door yesterday.* → I don't remember locking the door yesterday."
+      },
+      {
+        "with": "remember",
+        "sense_id": "s2",
+        "distinction": "forget to do 是「该做而没做」，remember to do 是「记着做并做了」。这一对的差别不在记忆本身，而在动作有没有发生：forget to lock 的结果是门开着，remember to lock 的结果是门锁上了。中文「忘了锁门」与「记着锁门」同样只给动词，不给完成信息。",
+        "l1_interference": "*I remembered to lock the door, so I was surprised to find it open.*（想表达「记得锁过」→ I remembered locking the door）"
+      },
+      {
+        "with": "never mind",
+        "sense_id": "s3",
+        "distinction": "Never mind 主要是「没关系，别在意」，用来接受道歉或安抚；Forget it 更像「这事别提了」，可以是善意收尾，也可以带一点不耐。所以别人道歉时 Never mind 最稳，Forget it 语气偏硬，对客户或上级慎用。",
+        "l1_interference": "中文「没事没事」对任何对象都通用，直译成 Forget it 会显得冷淡；对长辈或客户改用 That's all right 或 Never mind。"
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.70,
+      "initial_difficulty": 3.8,
+      "derivation": "mean=(1+2+4+2+5+3)/6=2.83 → D0=1+0.9×2.83=3.55；不规则过去式 forgot/forgotten 再加补语对立，S0 取 1.70d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "headword": "remember",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/rɪˈmem.bər/",
+    "amE": "/rɪˈmem.bɚ/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "cognition and memory",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to have an image or fact in your mind again, after it has left it",
+      "definition_zh": "记得、想起（把已经发生的事重新调出来）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["~ + 名词", "~ + doing（记得做过）", "~ + that-clause", "~ + wh-clause"]
+      },
+      "examples": [
+        {
+          "en": "I clearly remember locking the door before we left.",
+          "zh": "我清楚地记得我们走之前我锁了门。",
+          "context": "出门后回想"
+        },
+        {
+          "en": "Do you remember meeting her at the conference last year?",
+          "zh": "你记得去年在会上见过她吗？",
+          "context": "叙旧"
+        }
+      ],
+      "chunks": ["remember doing sth", "clearly remember", "remember the name", "as far as I remember"],
+      "translation_type": "近义词",
+      "note": "这个义项的补语是 doing，因为动作发生在「记得」之前：先锁了门，后来才记得。中文「记得」后面接「做过」的形式（我记得锁了门），英文靠 doing 体现这层先后，不用 have done。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "definition_en": "to not forget to do something that you have to do",
+      "definition_zh": "记得去做（还没做的事别忘了）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["~ + to do（记得要做）", "~ to do sth for sb"]
+      },
+      "examples": [
+        {
+          "en": "Remember to lock the door when you leave.",
+          "zh": "走的时候记得锁门。",
+          "context": "临出门叮嘱"
+        },
+        {
+          "en": "I must remember to call the dentist tomorrow.",
+          "zh": "我明天得记着给牙医打电话。",
+          "context": "记待办"
+        }
+      ],
+      "chunks": ["remember to do sth", "remember to call", "must remember to"],
+      "translation_type": "近义词",
+      "note": "补语是 to do，因为动作还发生在未来：现在提醒，将来才做。中文「记得锁门」的「锁门」还没发生，英文必须用 to do。这一对是全批最典型的「同句换补语、时间方向反转」：remember locking 是回想过去，remember to lock 是提醒将来。"
+    }
+  ],
+  "memory": {
+    "core_image": "一张便签贴在门上，写着「锁门」。",
+    "mnemonic": {
+      "text": "记一条时间线：doing 的 -ing 像「已经发生、正在回放」的录像，to do 的 to 像「指向未来」的箭头。所以 remember + 录像 = 记得做过，remember + 箭头 = 记得要做。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["recall", "recollect", "keep in mind"],
+      "antonyms": ["forget"],
+      "hyponyms": [],
+      "derivatives": ["remembrance", "memorable"],
+      "root_affix": "re-「again」+ 拉丁 memor「mindful」，同源 memory / memo"
+    },
+    "contrast": [
+      {
+        "with": "forget",
+        "sense_id": "s1",
+        "distinction": "remember doing 是「记得做过」，forget doing 是「忘了做过」——两者都指向过去。否定的 remember doing（I don't remember locking it）意思几乎等于 forget doing，这是中文「我不记得锁了」逐字直译反而正确的一个例外。",
+        "l1_interference": "中文「我不记得锁了门」可以直接说 I don't remember locking the door，不要写成 *I don't remember to lock the door*（那就变成「我忘了要去锁门」）。"
+      },
+      {
+        "with": "forget",
+        "sense_id": "s2",
+        "distinction": "remember to do 是「记着要做（并做了）」，forget to do 是「忘了要做（没做）」——两者都指向未来。所以 Remember to lock the door 的反面不是「不记得锁」，而是 Forget to lock the door（结果门没锁）。这一点与 s1 不同：s1 的否定几乎等于 forget doing，s2 的否定才是 forget to do。",
+        "l1_interference": "*I forgot locking the door.*（想表达「忘了要去锁门」→ 应为 I forgot to lock the door）"
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.72,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+2+4+2+5+2)/6=2.67 → D0=1+0.9×2.67=3.40；补语对立使干扰项极强，S0 取 1.72d 低于公式值 1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

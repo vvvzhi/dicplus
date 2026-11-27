@@ -1,0 +1,146 @@
+{
+  "headword": "used to",
+  "pos_forms": [{ "form": "use to", "tag": "variant" }],
+  "phonetics": {
+    "brE": "/ˈjuːst tə/",
+    "amE": "/ˈjuːst tə/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "cognition and memory",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "describes something that happened regularly or was true in the past, but no longer happens or is no longer true",
+      "definition_zh": "过去常常、过去曾经（现在已不这样）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["used to + 动词原形", "didn't use to", "did you use to...?"]
+      },
+      "examples": [
+        {
+          "en": "I used to live in Shanghai when I was a child.",
+          "zh": "我小时候曾在上海住过。",
+          "context": "讲过去"
+        },
+        {
+          "en": "She didn't use to like coffee, but now she drinks it every day.",
+          "zh": "她以前不喜欢咖啡，现在天天喝。",
+          "context": "习惯变化"
+        }
+      ],
+      "chunks": ["used to do sth", "didn't use to", "used to live", "there used to be"],
+      "translation_type": "近义词",
+      "note": "后面固定接动词原形，且句子必须是过去：used to 本身已含「过去」，不能再加 *I use to*。否定与疑问写 didn't use to / did you use to，去掉 d 是纯拼写规则。中文「曾经」只交代过去，不交代「现在不这样」；used to 把两层意思压在一起。"
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "definition_en": "to be familiar with something because you do it often, so that it no longer feels strange",
+      "definition_zh": "习惯于（be used to doing，已适应）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["be used to + doing/名词", "get used to + doing", "be used to the noise"]
+      },
+      "examples": [
+        {
+          "en": "I'm used to getting up at five.",
+          "zh": "我习惯了五点起床。",
+          "context": "作息"
+        },
+        {
+          "en": "It took her a while to get used to the cold.",
+          "zh": "她花了一阵子才适应寒冷。",
+          "context": "搬家"
+        }
+      ],
+      "chunks": ["be used to doing", "get used to sth", "be used to the noise", "not used to"],
+      "translation_type": "近义词",
+      "note": "关键在 be / get 后面接 used to，used 是形容词，to 是介词，所以后面必须接名词或 doing。这与 s1 只差一个 be，但结构完全换掉：be used to getting up 不能写成 *be used to get up*。中文「习惯」与「曾经」也完全不同，靠有没有 be 区分。"
+    },
+    {
+      "id": "s3",
+      "pos": "phrase",
+      "definition_en": "to be employed or utilised for a particular purpose",
+      "definition_zh": "被用来（做某事，被动用途）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["be used to + 动词原形（被用来做）", "be used to make", "be used for"]
+      },
+      "examples": [
+        {
+          "en": "This wood is used to make paper.",
+          "zh": "这种木材被用来造纸。",
+          "context": "材料说明"
+        },
+        {
+          "en": "The room is used to store old files.",
+          "zh": "这个房间用来存放旧档案。",
+          "context": "办公"
+        }
+      ],
+      "chunks": ["be used to make", "be used to store", "be used for", "be used as"],
+      "translation_type": "近义词",
+      "note": "这一义项是 use 的被动式加目的不定式：be used + to do。因为 used 是过去分词，后面接 to do（目的），不是 doing。三种形式只差一个词，意思三样：used to do（过去常做）、be used to doing（习惯于）、be used to do（被用来做）。"
+    }
+  ],
+  "memory": {
+    "core_image": "三个并排的盒子：曾经、习惯、被用来。",
+    "mnemonic": {
+      "text": "看 used 前面有没有 be、后面接什么：光杆 used to + 原形 = 过去常做；be used to + doing = 习惯；be used + to do = 被用来。三个盒子按「有 be 没 be、to 后是 doing 还是原形」两刀切开。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["formerly", "be accustomed to", "be employed to"],
+      "antonyms": ["no longer", "be unused to"],
+      "hyponyms": [],
+      "derivatives": ["usage", "usable", "user"],
+      "root_affix": "use 的过去分词 used + to；be used to doing 中 used 已形容词化"
+    },
+    "contrast": [
+      {
+        "with": "would",
+        "sense_id": "s1",
+        "distinction": "used to 可用于动作也可用于状态（used to live / used to know），would 只能用于反复的动作（would visit），不能用于状态（*would live in Shanghai* 表「过去住」不成立）。所以讲过去的住处、拥有的东西只能用 used to。",
+        "l1_interference": "*I would live in Shanghai when I was a child.* → I used to live in Shanghai when I was a child."
+      },
+      {
+        "with": "be used to",
+        "sense_id": "s2",
+        "distinction": "used to do 是「过去常做」，be used to doing 是「现在习惯了」。差别只在有没有 be 与 to 后接什么：I used to get up at five 是过去五点起，I'm used to getting up at five 是现在习惯五点起（可能一直如此）。",
+        "l1_interference": "*I am used to get up at five.* → I am used to getting up at five."
+      },
+      {
+        "with": "be used to",
+        "sense_id": "s3",
+        "distinction": "be used to do（被用来做，to 是不定式）与 be used to doing（习惯于，to 是介词）结构相似、意思无关。判断法：主语是物、句子能加 in order to，就是「被用来」；主语是人、能换成 accustomed to，就是「习惯」。",
+        "l1_interference": "*This wood is used to making paper.* → This wood is used to make paper."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 5,
+      "semantic_transparency": 1,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.72,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(2+3+5+1+5+4)/6=3.33 → D0=1+0.9×3.33=4.00；三形式只差一词且语义不透明，S0 取 1.72d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "headword": "would",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/wʊd/",
+    "amE": "/wʊd/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "cognition and memory",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "used to describe a repeated action in the past, especially one that was a habit",
+      "definition_zh": "过去常常（反复做的动作，现已不再）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["would + 动词原形", "would often do", "would always do"]
+      },
+      "examples": [
+        {
+          "en": "When we were kids, we would walk to school together every morning.",
+          "zh": "我们小时候每天早上一起走路去上学。",
+          "context": "回忆童年"
+        },
+        {
+          "en": "He would always bring sweets for the children.",
+          "zh": "他总会给孩子们带糖。",
+          "context": "回忆长辈"
+        }
+      ],
+      "chunks": ["would often do", "would always do", "every morning we would", "back then we would"],
+      "translation_type": "近义词",
+      "note": "这一义项只用于**动作**，且必须能反复发生：walk / visit / bring。不能用于状态：*I would have a bike* 表「过去有辆自行车」不成立，得用 used to have。所以 would 说的是「一次次地做」，不再是「一直处在某状态」。中文「常常」两者都能译，这就是最大的坑。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "definition_en": "used to talk about an imagined or hypothetical situation",
+      "definition_zh": "（假设）会、就会",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["would + 动词原形", "if I were you, I would...", "I would rather"]
+      },
+      "examples": [
+        {
+          "en": "If I had more time, I would learn another language.",
+          "zh": "如果我有更多时间，我会再学一门语言。",
+          "context": "谈愿望"
+        },
+        {
+          "en": "I wouldn't say that to my boss.",
+          "zh": "我不会对老板那样说。",
+          "context": "职场"
+        }
+      ],
+      "chunks": ["if I were you, I would", "would rather", "would love to", "I would say"],
+      "translation_type": "近义词",
+      "note": "假设义的 would 与 if 从句配对，构成第二、第三条件句：if + 过去式，would + 原形。中文「会」既表将来也表假设（我会去 / 我会去的），英文靠 would 与 will 分开：will 是真会发生，would 是想像中的。"
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "definition_en": "used in polite requests and offers",
+      "definition_zh": "（委婉）愿意、请（礼貌请求）",
+      "register": ["中性", "口语"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["Would you...?", "Would you like...?", "Would you mind doing...?"]
+      },
+      "examples": [
+        {
+          "en": "Would you mind closing the window?",
+          "zh": "你介意把窗关上吗？",
+          "context": "办公室"
+        },
+        {
+          "en": "Would you like some coffee?",
+          "zh": "要来点咖啡吗？",
+          "context": "待客"
+        }
+      ],
+      "chunks": ["Would you mind doing", "Would you like to", "Would you please", "I would appreciate it if"],
+      "translation_type": "近义词",
+      "note": "礼貌义的 would 把请求推远一层，比 will / can 客气。固定搭配 Would you mind + doing（不是 to do），回答 No 才是同意。中文「你能……吗」直接译成 Can you 会偏硬，正式场合用 Would you。"
+    }
+  ],
+  "memory": {
+    "core_image": "老照片两叠：一叠是反复走过的路，一叠是没走的岔路。",
+    "mnemonic": {
+      "text": "would 是 will 的「退一步」：will 表真实将来，would 退到过去（过去常做）或退到假设（想像中的会）或退到礼貌（把请求说远一点）。记住「退一步」这一个动作，三个义项都通。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["used to", "was in the habit of"],
+      "antonyms": ["will", "wouldn't"],
+      "hyponyms": [],
+      "derivatives": ["would-be", "wouldn't"],
+      "root_affix": "古英语 wolde，willan「to wish」的过去式"
+    },
+    "contrast": [
+      {
+        "with": "used to",
+        "sense_id": "s1",
+        "distinction": "would 只接反复发生的动作（would walk, would visit），不能接状态；used to 两者都能（used to walk / used to live / used to have）。所以讲过去的住处、拥有的东西、认识的人，一律用 used to。另外 would 不能用于句首叙述事实，通常要有时间状语铺垫（When we were kids, we would...）。",
+        "l1_interference": "*I would have a red bike when I was ten.* → I used to have a red bike when I was ten."
+      },
+      {
+        "with": "will",
+        "sense_id": "s2",
+        "distinction": "will 表真会发生（It will rain tomorrow），would 表想像中的会（If it rained, I would stay home）。中文「会」一个字覆盖两者，所以中文母语者常在条件句里错用 will：*If I had time, I will learn* 应为 would learn。",
+        "l1_interference": "*If I had more time, I will learn another language.* → If I had more time, I would learn another language."
+      },
+      {
+        "with": "will",
+        "sense_id": "s3",
+        "distinction": "Will you close the window? 是直接请求，甚至有点命令味；Would you close the window? 客气。对上级、客户、陌生人用 Would，对熟人用 Can / Could 即可。中文「你能……吗」不带敬语标记，直译 Will you 容易显得生硬。",
+        "l1_interference": "*Will you mind closing the window?* → Would you mind closing the window?"
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.85,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+3+3+2+5+3)/6=2.83 → D0=1+0.9×2.83=3.55；三义项且 s1 与 used to 边界细，S0 取 1.85d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

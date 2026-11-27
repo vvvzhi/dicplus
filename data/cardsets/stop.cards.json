@@ -1,0 +1,108 @@
+{
+  "headword": "stop",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "他三年前把烟戒了，此后再没抽过。这个「停止（正在做的事）」的动词是？",
+      "answer": "stop",
+      "distractors": [
+        { "word": "quit", "why_wrong": "quit 偏「彻底不干了」，多用于辞职、戒除，stop 更中性" },
+        { "word": "pause", "why_wrong": "pause 是「暂停」，暗示之后还会继续" },
+        { "word": "cease", "why_wrong": "cease 书面且多用于自然现象（cease to exist），日常戒烟用 stop" }
+      ],
+      "grading": ["是否给出 stop", "是否知道 doing 是被停的对象", "与 pause（暂停）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "He stopped ____ three years ago.",
+      "answer": "smoking",
+      "distractors": [
+        { "word": "to smoke", "why_wrong": "stop to smoke 是「停下来去抽烟」，与「三年前戒了」完全相反" },
+        { "word": "smoke", "why_wrong": "stop 后不能直接接动词原形，须 doing 或 to do" },
+        { "word": "to smoking", "why_wrong": "stop 后不接 to doing 这种形式" }
+      ],
+      "grading": ["stop + doing 表停止某动作", "与 stop to do（停下来去做）区分", "smoke 变 smoking 去 e"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说机器毫无征兆地停了。用 stop 写一句英文。",
+      "answer": "The machine stopped working without any warning.",
+      "distractors": [],
+      "grading": ["stop doing 表停止运作", "without any warning 固定搭配", "stopped 双写 p"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "路上把车刹住，下来吃了个午饭再走。这个「停下来去做另一件事」的动词是？",
+      "answer": "stop",
+      "distractors": [
+        { "word": "stop doing", "why_wrong": "stop doing 是把某动作停掉，不是「停下来去做另一件」" },
+        { "word": "pause", "why_wrong": "pause 只表暂停，不表示随后去做别的事" },
+        { "word": "rest", "why_wrong": "rest 只是「休息」，不含「为了做某事而中断行程」" }
+      ],
+      "grading": ["是否知道 stop to do 表目的", "与 stop doing 意思相反", "to do 作目的状语"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We stopped ____ lunch on the way.",
+      "answer": "to have",
+      "distractors": [
+        { "word": "having", "why_wrong": "stopped having lunch 是「不再吃午饭」，与「路上吃了午饭」矛盾" },
+        { "word": "have", "why_wrong": "stop 后不能直接接动词原形" },
+        { "word": "for have", "why_wrong": "for 后接动名词，不能接原形；且此处固定用 to do" }
+      ],
+      "grading": ["stop + to do 表停下来去做", "与 stop doing（停掉）区分", "on the way 表途中"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说他停下来想了想才回答。用 stop 写一句英文。",
+      "answer": "He stopped to think before answering.",
+      "distractors": [],
+      "grading": ["stop to think 表停下来去想", "before + doing 作时间状语", "两处 -ing/-ed 拼写正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "什么也拦不住他要去，谁劝都没用。这个「阻止」的动词是？",
+      "answer": "stop",
+      "distractors": [
+        { "word": "prevent", "why_wrong": "prevent 意思接近但更书面、偏「防患于未然」，口语拦人用 stop" },
+        { "word": "forbid", "why_wrong": "forbid 是「下令禁止」，靠权威而非物理阻拦" },
+        { "word": "avoid", "why_wrong": "avoid 是「自己避开」，主语是被避免的事，不是拦人" }
+      ],
+      "grading": ["是否给出 stop", "是否知道 stop sb from doing 结构", "与 forbid（下令禁止）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Nothing could stop him ____ going.",
+      "answer": "from",
+      "distractors": [
+        { "word": "to", "why_wrong": "stop sb to do 不是英语结构，阻止某人做要用 from doing" },
+        { "word": "of", "why_wrong": "stop sb of doing 不成立，of 不表示「阻止」的方向" },
+        { "word": "for", "why_wrong": "stop sb for doing 是「因某事拦住某人」，与「阻止他去做」不同" }
+      ],
+      "grading": ["stop sb from doing 这一固定结构", "from 可省但加了更清楚", "与 stop sb for doing 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说新法旨在阻止企业污染这条河。用 stop 写一句英文。",
+      "answer": "The new law aims to stop companies polluting the river.",
+      "distractors": [],
+      "grading": ["stop sb doing（from 可省）", "aim to do 表目的", "polluting 作宾语补足"],
+      "conceal_until_answer": true
+    }
+  ]
+}
