@@ -1,0 +1,64 @@
+{
+  "headword": "must",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "说话人自己认定非做不可：「你一定得看看这个」。这个情态动词是？",
+      "answer": "must",
+      "distractors": [
+        { "word": "have to", "why_wrong": "have to 的必要来自外部规定或客观情况，这里强调说话人自己的判断" },
+        { "word": "should", "why_wrong": "should 是建议，听不听由对方，没有这种「非做不可」的力度" },
+        { "word": "may", "why_wrong": "may 表可能性或许可，完全不表必要" }
+      ],
+      "grading": ["是否给出 must", "是否知道必要来自说话人判断，而非外部规定", "是否与 should 的强度差一档区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "You ____ try this cake—it's the best thing on the menu.",
+      "answer": "must",
+      "distractors": [
+        { "word": "have to", "why_wrong": "have to 暗示有规定或客观条件逼着做，夸一道菜用不上" },
+        { "word": "might", "why_wrong": "might 是「也许」，把热情推荐说成没把握的猜测" },
+        { "word": "ought to", "why_wrong": "ought to 是道义上的「按理该」，形容蛋糕好不好吃过于严肃" }
+      ],
+      "grading": ["must + 动词原形", "是否读出这是说话人的强烈推荐，不是规定", "是否避免 have to 的外部必要含义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：医生对病人说「你必须戒烟」，这是医生自己的判断，不是引用某条规定。用 must 写一句。",
+      "answer": "You must give up smoking.",
+      "distractors": [],
+      "grading": ["must + 动词原形，不带 to", "没有写成 *must to give up*", "语气是说话人下的判断，不是转述规定"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "门口有他的鞋、屋里灯还亮着——你断定他在家。表「几乎肯定」的情态动词是？",
+      "answer": "must",
+      "distractors": [
+        { "word": "may", "why_wrong": "may 只说「有可能」，把有证据的推断说成没底气的猜测" },
+        { "word": "might", "why_wrong": "might 把握最低，与「鞋和灯都在」的证据不匹配" },
+        { "word": "should", "why_wrong": "should 表「按理该」，依据是规律或计划，不是眼前这些具体证据" }
+      ],
+      "grading": ["是否给出 must", "是否知道推测义必须基于证据", "是否与 may/might 的把握等级区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The lights are on and her coat is gone—she ____ have left already.",
+      "answer": "must",
+      "distractors": [
+        { "word": "should", "why_wrong": "should have left 是「本该走却没走」，与「已经走了」的推断相反" },
+        { "word": "might", "why_wrong": "might have left 是「也许走了」，证据已经很强，不需要留退路" },
+        { "word": "would", "why_wrong": "would have left 需要虚拟条件（if ...），此处没有条件句" }
+      ],
+      "grading": ["must have done = 对过去的确定推断", "是否知道 should have done 是「本该」而非推断", "没有写成 *must has left*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

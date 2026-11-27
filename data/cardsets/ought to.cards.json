@@ -1,0 +1,38 @@
+{
+  "headword": "ought to",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "书面语里说「我们按理该给邻居道个歉」，比 should 更强调道义。这个带 to 的说法是？",
+      "answer": "ought to",
+      "distractors": [
+        { "word": "should", "why_wrong": "should 更常用也更轻，不突出「道义上该」这一层" },
+        { "word": "must", "why_wrong": "must 是硬性必要，没有留给道德评判的余地" },
+        { "word": "have to", "why_wrong": "have to 的必要来自外部规定，道歉这件事没有这种规定" }
+      ],
+      "grading": ["是否给出 ought to", "是否知道它比 should 更正式、更强调道义", "是否与 must 的强制力区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "You ____ tell her the truth—she'll find out anyway.",
+      "answer": "ought to",
+      "distractors": [
+        { "word": "ought", "why_wrong": "ought 后面必须带 to，单独用不成立" },
+        { "word": "should to", "why_wrong": "should 后直接跟动词原形，不能加 to" },
+        { "word": "must to", "why_wrong": "must 后同样不能加 to" }
+      ],
+      "grading": ["ought to + 动词原形", "ought 不能单独使用", "没有把 to 与 should/must 混搭"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写信指出对方公司「按理该提前通知客户涨价」。用 ought to 写一句。",
+      "answer": "You ought to have notified customers before raising the price.",
+      "distractors": [],
+      "grading": ["ought to 完整出现，to 不可省", "时态为「本该做而没做」用 ought to have done", "语气是道义责备，非硬性禁令"],
+      "conceal_until_answer": true
+    }
+  ]
+}

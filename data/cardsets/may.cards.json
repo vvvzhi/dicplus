@@ -1,0 +1,64 @@
+{
+  "headword": "may",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "天气预报说「明天也许下雨」，你只是不肯排除这种可能，不想给概率。这个正式些的情态动词是？",
+      "answer": "may",
+      "distractors": [
+        { "word": "must", "why_wrong": "must 是「几乎肯定」，与「不肯排除」的谨慎语气相反" },
+        { "word": "should", "why_wrong": "should 暗示按规律该发生，天气预报没有这种依据" },
+        { "word": "probably", "why_wrong": "probably 自带七八成的概率刻度，这里只想说不排除" }
+      ],
+      "grading": ["是否给出 may", "是否知道它只表可能、不表概率高低", "是否与 must 的确定性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The road ____ be closed because of the snow, so check before you leave.",
+      "answer": "may",
+      "distractors": [
+        { "word": "must", "why_wrong": "must be closed 是「一定封了」，把不确定的消息说成结论" },
+        { "word": "should", "why_wrong": "should be closed 是「按理该封」，像是知道规定或惯例" },
+        { "word": "would", "why_wrong": "would 表假设或过去习惯，此处是当下的可能性" }
+      ],
+      "grading": ["may + 动词原形", "语义为不确定的可能性", "没有写成 *may to be*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：给客户回信，说「价格可能会调整，但还没定」。用 may 写一句，语气留有余地。",
+      "answer": "Prices may change, but nothing has been decided yet.",
+      "distractors": [],
+      "grading": ["may + 动词原形", "语气留有余地，不是承诺", "没有写成 *may to change*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "正式场合向陌生人开口请求允许：「我可以开窗吗？」句首用哪个情态动词？",
+      "answer": "May",
+      "distractors": [
+        { "word": "Must", "why_wrong": "must 是义务、要求，用在问句里就问对方的义务，不是请求许可" },
+        { "word": "Should", "why_wrong": "should 是问「该不该」，把许可请求变成了征求意见" },
+        { "word": "Will", "why_wrong": "will I 是问将来的事实，不是征得同意" }
+      ],
+      "grading": ["May I ...? 是正式请求许可", "是否知道它比 can 更正式", "语序为 May + I + 动词原形"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Visitors ____ not take photographs inside the gallery.",
+      "answer": "may",
+      "distractors": [
+        { "word": "must", "why_wrong": "must not 也可表禁止，但在规章里 may not 是「不予许可」的原话，mustn't 语气更直接" },
+        { "word": "can", "why_wrong": "can not 在此不是标准写法（应为 cannot），且规章文体用 may not" },
+        { "word": "should", "why_wrong": "should not 是劝阻，规章里管不住人" }
+      ],
+      "grading": ["may not 在规章中表「不许」", "是否知道 can not 应写作 cannot", "与 mustn't 的语体差别"],
+      "conceal_until_answer": true
+    }
+  ]
+}

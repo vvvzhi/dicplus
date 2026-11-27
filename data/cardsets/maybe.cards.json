@@ -1,0 +1,38 @@
+{
+  "headword": "maybe",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "朋友问你去不去，你说「也许吧」——一个副词，常放句首，也可单独成句。这个词是？",
+      "answer": "maybe",
+      "distractors": [
+        { "word": "may be", "why_wrong": "may be 是两个词，作谓语（He may be right），不能单独回答「也许吧」" },
+        { "word": "perhaps", "why_wrong": "perhaps 同义但更正式，口语里单说「也许吧」用 maybe" },
+        { "word": "probably", "why_wrong": "probably 是「很可能」，把握明显高于「也许」" }
+      ],
+      "grading": ["是否给出 maybe（一个词）", "是否与 may be（两个词）区分", "是否知道它比 probably 的把握低"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ we should take the earlier train—the later one is always packed.",
+      "answer": "Maybe",
+      "distractors": [
+        { "word": "May be", "why_wrong": "may be 是谓语结构，不能引导一个完整分句作状语" },
+        { "word": "Perhaps", "why_wrong": "perhaps 语法上可用，但本句是口语提议，maybe 更自然；且 may be 才是要防的错形" },
+        { "word": "Must", "why_wrong": "must 是义务，放句首就成为对主语的强制，语义不通" }
+      ],
+      "grading": ["句首用 Maybe 一个词", "没有写成 *May be we should*", "语气是提议，不是规定"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：回复邀请时留个余地，「也许能去，但还不能确定」。用 maybe 写一句。",
+      "answer": "Maybe I can come, but I'm not sure yet.",
+      "distractors": [],
+      "grading": ["maybe 作副词修饰整句", "没有写成 *may be I can come*", "语义是「不确定」，不是「很可能」"],
+      "conceal_until_answer": true
+    }
+  ]
+}

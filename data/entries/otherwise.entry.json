@@ -1,0 +1,125 @@
+{
+  "headword": "otherwise",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈʌð.ə.waɪz/",
+    "amE": "/ˈʌð.ɚ.waɪz/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "condition and consequence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to say what will happen if the thing just mentioned does not happen; if not",
+      "definition_zh": "否则、不然（等于 if not，引出相反情况的结果）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["祈使句 + or / otherwise + 从句", "..., otherwise ..."]
+      },
+      "examples": [
+        {
+          "en": "Write it down, otherwise you'll forget.",
+          "zh": "记下来，不然你会忘。",
+          "context": "交代事情"
+        },
+        {
+          "en": "We need to leave now—otherwise we'll miss the train.",
+          "zh": "我们得现在走，否则赶不上火车。",
+          "context": "出门前"
+        }
+      ],
+      "chunks": ["..., otherwise ...", "or otherwise", "unless stated otherwise", "think otherwise"],
+      "translation_type": "近义词",
+      "note": "otherwise 等于 if not，「否则」的「否」正是对前一句的否定。硬规则：otherwise 后面不能再加 not，因为否定已经在词里了——*otherwise we won't miss it* 会把意思说反。它连接的是两个独立分句，不能像 if 那样引导条件从句。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "in a different way, or in other respects",
+      "definition_zh": "以别的方式；在其他方面（与前面所说的不同或除此之外）",
+      "register": ["正式"],
+      "grammar": {
+        "colligation": ["think / say otherwise", "otherwise known as", "unless stated otherwise"]
+      },
+      "examples": [
+        {
+          "en": "The rent is reasonable; otherwise the flat is rather noisy.",
+          "zh": "租金还算合理；除此之外，这套房子挺吵。",
+          "context": "看房"
+        },
+        {
+          "en": "Unless stated otherwise, all prices include tax.",
+          "zh": "除另有说明外，所有价格均含税。",
+          "context": "报价单"
+        }
+      ],
+      "chunks": ["unless stated otherwise", "think otherwise", "otherwise known as", "or otherwise"],
+      "translation_type": "近义词",
+      "note": "这个义项里 otherwise 不是「否则」而是「在其他方面 / 以别的方式」：The rent is reasonable; otherwise the flat is noisy 是说「租金可以，别的方面吵」。中文「否则」只覆盖第一义，所以读到时容易把「其他方面」误读成转折。unless stated otherwise 是合同与说明书里的固定说法。"
+    }
+  ],
+  "memory": {
+    "core_image": "一条岔路口，主路走不通就拐到另一条。",
+    "mnemonic": {
+      "text": "other + wise（方式）：以「别的方式」——引申成「不然的话」。因为它本身已含否定，后面不能再挂 not。第二义回到字面：在别的方面。看到分号后面接 otherwise，多半就是这个第二义。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["or else", "if not", "in other respects"],
+      "antonyms": ["likewise", "similarly"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 other + wīse「方式」，即「以别的方式」"
+    },
+    "contrast": [
+      {
+        "with": "if",
+        "sense_id": "s2",
+        "distinction": "这个义项的 otherwise 是「在其他方面」，不是「否则」；换成 if not 句子就不成立。判断方法：分号或逗号后面接的若是「补充一句别的方面的评价」，就是这一义。",
+        "l1_interference": "*The rent is reasonable, if not the flat is noisy.* → The rent is reasonable; otherwise the flat is rather noisy."
+      },
+      {
+        "with": "unless",
+        "sense_id": "s1",
+        "distinction": "unless 引导条件从句，otherwise 连接并列分句。同一层意思两种说法：Write it down, otherwise you'll forget = Unless you write it down, you'll forget。选哪个取决于句子结构，不是意思差别。",
+        "l1_interference": "*Otherwise you write it down, you'll forget.* → Write it down, otherwise you'll forget."
+      },
+      {
+        "with": "if",
+        "sense_id": "s1",
+        "distinction": "otherwise 就是 if not 的连词版，所以它不能与 if 同句叠加：*if you don't hurry, otherwise ...* 结构重复。要改写成 if 结构，就把 otherwise 整段换掉。",
+        "l1_interference": "*If you don't hurry, otherwise we'll be late.* → If you don't hurry, we'll be late. / Hurry, otherwise we'll be late."
+      },
+      {
+        "with": "in case",
+        "sense_id": "s1",
+        "distinction": "otherwise 说的是「不做就会有坏结果」，in case 说的是「为可能发生的事先做准备」。前者是警告，后者是预防；中文「否则」与「以防」分得清，英文也不该混。",
+        "l1_interference": "*Take an umbrella, otherwise it rains.* → Take an umbrella in case it rains."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.32,
+      "initial_difficulty": 4.45,
+      "derivation": "mean=(3+4+4+4+5+3)/6=3.83 → D0=1+0.9×3.83=4.45；S0=2.5×e^(-0.35×(3.83-2))=1.32d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

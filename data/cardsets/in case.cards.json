@@ -1,0 +1,38 @@
+{
+  "headword": "in case",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "出门前把伞塞进包里，「以防」下雨——事情未必发生，但准备先做。这个连词短语是？",
+      "answer": "in case",
+      "distractors": [
+        { "word": "if", "why_wrong": "if 是「下了才带」，先带后下才是这里的逻辑，方向相反" },
+        { "word": "unless", "why_wrong": "unless 是「除非」，表例外条件，不表提前预防" },
+        { "word": "as long as", "why_wrong": "as long as 是持续条件「只要」，与「怕发生」的预防心理无关" }
+      ],
+      "grading": ["是否给出 in case", "是否知道事情未必发生、准备先做", "是否与 if 的条件顺序区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Take an umbrella ____ it rains.",
+      "answer": "in case",
+      "distractors": [
+        { "word": "if", "why_wrong": "if it rains 是「下雨了才带伞」，可伞已经在手里了，逻辑不通" },
+        { "word": "unless", "why_wrong": "unless it rains 是「除非下雨」，与「以防下雨」意思相反" },
+        { "word": "in case of", "why_wrong": "in case of 后只能接名词，不能接 it rains 这样的完整从句" }
+      ],
+      "grading": ["in case + 完整从句", "没有写成 *in case of it rains*", "主句动作先于从句事件，从句不用 will"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：把备用钥匙留给邻居，「以防你把自己锁在外面」。用 in case 写一句。",
+      "answer": "I'll leave a spare key with the neighbour in case you lock yourself out.",
+      "distractors": [],
+      "grading": ["in case + 完整从句", "从句用一般现在时，不用 will", "预防动作在主句、已先做"],
+      "conceal_until_answer": true
+    }
+  ]
+}

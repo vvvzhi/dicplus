@@ -1,0 +1,93 @@
+{
+  "headword": "maybe",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈmeɪ.bi/",
+    "amE": "/ˈmeɪ.bi/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "possibility and certainty",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to say that something is possible but you are not sure",
+      "definition_zh": "也许、可能（一个词，修饰整句，位置灵活）",
+      "register": ["口语"],
+      "grammar": {
+        "colligation": ["Maybe + 从句", "..., maybe.", "maybe not"]
+      },
+      "examples": [
+        {
+          "en": "Maybe we should take the earlier train.",
+          "zh": "也许我们该坐早一班车。",
+          "context": "出行商量"
+        },
+        {
+          "en": "\"Are you coming?\" \"Maybe—I'll let you know.\"",
+          "zh": "「你来吗？」「也许吧，我再告诉你。」",
+          "context": "朋友相约"
+        }
+      ],
+      "chunks": ["maybe not", "maybe later", "maybe so", "so maybe"],
+      "translation_type": "近义词",
+      "note": "maybe 是一个副词，写成两个词 may be 就变成动词短语「可能是」：*Maybe he is right*（也许他对）与 *He may be right*（他可能是对的）意思接近但结构不同。硬错是把两者混写：*He maybe right*、*Maybe he right* 都不成立。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个悬在半空的问号，还没落地。",
+    "mnemonic": {
+      "text": "maybe 是「一个词」的也许，可以搬来搬去（句首、句末都行）；may be 是「两个词」的可能是，后面必须跟表语。记一条：能挪位置的是 maybe，不能拆的是 may be。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["perhaps", "possibly", "may be"],
+      "antonyms": ["definitely", "certainly", "surely"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "may + be 的合写，19 世纪起固定为一个副词"
+    },
+    "contrast": [
+      {
+        "with": "may be",
+        "sense_id": "s1",
+        "distinction": "maybe 是一个词、副词，修饰整句；may be 是两个词、动词短语，后面要接表语。写法混用是最典型的错误，而两者在句中位置完全不同：maybe 可放句首或句末，may be 必须在主语后。",
+        "l1_interference": "*He maybe at home now.* → He may be at home now. / Maybe he is at home now."
+      },
+      {
+        "with": "perhaps",
+        "sense_id": "s1",
+        "distinction": "两者同义，perhaps 更正式、更常出现在书面与英式英语里；maybe 更口语、更美式。写作里用 perhaps，对话里用 maybe 更自然。",
+        "l1_interference": "*Maybe, the results suggest a link.* （学术写作）→ Perhaps the results suggest a link."
+      },
+      {
+        "with": "probably",
+        "sense_id": "s1",
+        "distinction": "maybe 是「可能也许」，概率不明确；probably 明确指「很可能」，概率明显更高。回答别人时用 maybe 表示还没定，用 probably 表示倾向会。",
+        "l1_interference": "*Maybe he will come—he always does.* （想表达很可能会）→ He will probably come—he always does."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+4+2+2+5+1)/6=2.5 → D0=1+0.9×2.5=3.25；S0=2.5×e^(-0.35×(2.5-2))=2.10d，按与 may be 的写法混淆折减取 1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

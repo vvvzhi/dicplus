@@ -1,0 +1,93 @@
+{
+  "headword": "as long as",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/əz ˈlɒŋ əz/",
+    "amE": "/əz ˈlɔːŋ əz/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "condition and consequence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to say that something will continue or be true only if another thing continues",
+      "definition_zh": "只要（条件持续成立，主句就成立）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["as long as + 一般现在时", "as long as you promise", "so long as"]
+      },
+      "examples": [
+        {
+          "en": "You can stay as long as you keep the room tidy.",
+          "zh": "只要你保持房间整洁，就可以住下去。",
+          "context": "合租"
+        },
+        {
+          "en": "As long as the payment clears, we'll ship it today.",
+          "zh": "只要款项到账，我们今天发货。",
+          "context": "客服"
+        }
+      ],
+      "chunks": ["as long as you", "so long as", "as long as it takes", "for as long as"],
+      "translation_type": "近义词",
+      "note": "as long as 的条件是「持续成立」的，而 if 是「这一次成立」：if you promise 是答应一次，as long as you promise 是只要一直答应着。另外它与「一样长」同形——The river is as long as that one 是完全不同的结构，靠后面有没有从句区分。"
+    }
+  ],
+  "memory": {
+    "core_image": "一根绳子一直绷着：绳子不断，条件就成立。",
+    "mnemonic": {
+      "text": "long 在这里不是「长」而是「时间上持续」——条件一直延长下去，主句就一直成立。所以它译「只要」而不是「如果」。看到 as long as 先问：条件是不是持续的？是，就选它。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["so long as", "provided that", "on condition that"],
+      "antonyms": ["unless", "as soon as"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "long 的古英语 lang「长久」，as ... as 比较结构在此转为条件义"
+    },
+    "contrast": [
+      {
+        "with": "if",
+        "sense_id": "s1",
+        "distinction": "if 是一次性条件，as long as 是持续性条件。if you pay 是「付了就行」，as long as you pay 是「只要一直付着」。中文「如果」与「只要」的差别，英文靠不同连词承担。",
+        "l1_interference": "*If you keep paying, the service continues.* （强调持续）→ As long as you keep paying, the service continues."
+      },
+      {
+        "with": "unless",
+        "sense_id": "s1",
+        "distinction": "as long as 从正面给条件（只要……就），unless 从反面给例外（除非……否则）。两者可以互换但要改主句极性：As long as you hurry, we'll make it = Unless you hurry, we won't make it。",
+        "l1_interference": "*As long as you don't hurry, we'll be late.* → Unless you hurry, we'll be late."
+      },
+      {
+        "with": "in case",
+        "sense_id": "s1",
+        "distinction": "as long as 是条件持续成立，in case 是怕某事发生而提前准备。前者的事情一定成立（只要条件在），后者的事情未必发生。",
+        "l1_interference": "*Take a coat as long as it gets cold.* （想表达预防）→ Take a coat in case it gets cold."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.39,
+      "initial_difficulty": 4.30,
+      "derivation": "mean=(3+4+4+4+5+2)/6=3.67 → D0=1+0.9×3.67=4.30；S0=2.5×e^(-0.35×(3.67-2))=1.39d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

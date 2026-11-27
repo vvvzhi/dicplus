@@ -1,0 +1,105 @@
+{
+  "headword": "in case",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪn ˈkeɪs/",
+    "amE": "/ɪn ˈkeɪs/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "condition and consequence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to say that you do something now because something else might happen later",
+      "definition_zh": "以防、万一（先做准备，那件事未必会发生）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["in case + 一般现在时", "take sth in case", "in case of + 名词"]
+      },
+      "examples": [
+        {
+          "en": "Take an umbrella in case it rains.",
+          "zh": "带把伞，以防下雨。",
+          "context": "出门前"
+        },
+        {
+          "en": "I'll write it down in case I forget.",
+          "zh": "我记下来，免得忘了。",
+          "context": "记笔记"
+        }
+      ],
+      "chunks": ["in case it rains", "just in case", "in case of fire", "in case you need it"],
+      "translation_type": "近义词",
+      "note": "in case 后面的事是「可能发生、也可能不发生」，而准备动作是现在做的：Take an umbrella in case it rains（先带伞，不一定下）。这与 if 正好相反——if it rains, take an umbrella 是「下了才带」。中文「如果」和「以防」意思不同，但学习者常用 if 代替 in case，把预防说成条件。另外 in case 从句里不用 will。"
+    }
+  ],
+  "memory": {
+    "core_image": "包里常年放着一把折叠伞，天还没阴。",
+    "mnemonic": {
+      "text": "in case 的字面是「在这个情形里」——先把自己放进那个情形里做准备，而不是等它发生。记一句对照：if 是等它发生，in case 是怕它发生。just in case 就是「以防万一」。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["just in case", "in the event of", "lest"],
+      "antonyms": ["if", "unless"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "case 源自拉丁语 casus「发生的事」，in case 即「在那件事发生的情况下」"
+    },
+    "contrast": [
+      {
+        "with": "if",
+        "sense_id": "s1",
+        "distinction": "if 是条件：满足了才做；in case 是预防：怕它发生，所以先做。语法顺序也不同——in case 从句说「可能的事」，主句的动作发生在它之前。中文「带伞以防下雨」不能译成 if it rains。",
+        "l1_interference": "*Take an umbrella if it rains.* （想表达预防）→ Take an umbrella in case it rains."
+      },
+      {
+        "with": "unless",
+        "sense_id": "s1",
+        "distinction": "in case 是「怕发生所以准备」，unless 是「除非发生，否则不做」。前者的事是可能性，后者的事是例外条件；中文「万一」与「除非」不会混，英文这两个却都可能被译成「如果」。",
+        "l1_interference": "*I'll stay at home in case it doesn't rain.* （想说「除非下雨」）→ I'll stay at home unless it rains."
+      },
+      {
+        "with": "in case of",
+        "sense_id": "s1",
+        "distinction": "in case 是连词，后面接完整从句；in case of 是介词短语，后面只能接名词（in case of fire）。中文「以防火灾」是短语，英文两条路都通，但结构不能混：*in case of it rains* 不成立。",
+        "l1_interference": "*In case of it rains, stay inside.* → In case it rains, stay inside. / In case of rain, stay inside."
+      },
+      {
+        "with": "as long as",
+        "sense_id": "s1",
+        "distinction": "in case 的事只是「可能发生」，准备动作照样先做；as long as 的事是「持续成立的真条件」，条件不在结果就不在。中文「以防」与「只要」分得开，写成英文时却容易把预防说成条件。",
+        "l1_interference": "*Take a coat as long as it gets cold.* （想表达预防）→ Take a coat in case it gets cold."
+      },
+      {
+        "with": "otherwise",
+        "sense_id": "s1",
+        "distinction": "in case 是先做准备，事情未必发生；otherwise 是「不做就出坏结果」，前一句的动作是必须的。前者不判断对错，后者带警告：Write it down, otherwise you'll forget 不能换成 in case you forget。",
+        "l1_interference": "*Write it down in case you forget it.* （想说「不然会忘」，必须记下来）→ Write it down, otherwise you'll forget it."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4.0,
+      "derivation": "mean=(3+4+3+4+5+1)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×(3.33-2))=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

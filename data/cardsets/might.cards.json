@@ -1,0 +1,64 @@
+{
+  "headword": "might",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "朋友问周末来不来，你说「说不定吧，还没定」——比 may 更口语、把握更低的情态动词是？",
+      "answer": "might",
+      "distractors": [
+        { "word": "may", "why_wrong": "may 更正式，且不下调把握；口语里表达「说不定」用 might" },
+        { "word": "must", "why_wrong": "must 是「一定」，与「说不定」正好相反" },
+        { "word": "should", "why_wrong": "should 暗示按计划该来，这里恰恰是没计划" }
+      ],
+      "grading": ["是否给出 might", "是否知道它的把握低于 may", "是否与 must 的两端区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "I ____ have left my keys in the car—let me check.",
+      "answer": "might",
+      "distractors": [
+        { "word": "must", "why_wrong": "must have left 是「一定落在车里了」，可你还没去确认，说不了这么满" },
+        { "word": "should", "why_wrong": "should have left 是「本该落下」，语义跑偏" },
+        { "word": "may", "why_wrong": "may have left 也可用，但口语中此处 might 更自然；而且虚拟推断只用 might" }
+      ],
+      "grading": ["might have done = 对过去的弱推断", "是否知道此处不能用 must（把握过高）", "没有写成 *might has left*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：报告里写「预算削减可能导致项目延期」，语气谨慎，不想下结论。用 might 写一句。",
+      "answer": "The budget cuts might delay the project.",
+      "distractors": [],
+      "grading": ["might + 动词原形", "语气是谨慎的推测，不是断言", "没有写成 *might to delay*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "对上级提意见时你不说「你应该」，而说「你或许可以考虑……」——这个委婉的建议说法是 you ____ want to。",
+      "answer": "might",
+      "distractors": [
+        { "word": "must", "why_wrong": "must want to 不成立，且语气是把决定强加给对方" },
+        { "word": "should", "why_wrong": "should want to 是「应该想」，不是委婉提议的固定说法" },
+        { "word": "may", "why_wrong": "may want to 偶见，但 you might want to 才是口语里的标准委婉句式" }
+      ],
+      "grading": ["you might want to = 委婉建议", "是否知道它把决定权留给对方", "没有用 must 或 should 替代"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "You ____ want to book the tickets now—they go fast.",
+      "answer": "might",
+      "distractors": [
+        { "word": "must", "why_wrong": "must want to 不是提议句式，且语气像在命令对方「必须想」" },
+        { "word": "should", "why_wrong": "should want to 意思是「应该想」，与「建议你去订」不同" },
+        { "word": "need", "why_wrong": "need want to 语法上不成立" }
+      ],
+      "grading": ["might want to 固定搭配", "语义为委婉建议", "动词原形紧跟 to"],
+      "conceal_until_answer": true
+    }
+  ]
+}

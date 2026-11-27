@@ -1,0 +1,38 @@
+{
+  "headword": "probably",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "有依据地估计「十有八九会下雨」，概率七八成但不到一定。这个副词是？",
+      "answer": "probably",
+      "distractors": [
+        { "word": "maybe", "why_wrong": "maybe 只说「不排除」，不带概率刻度，说这句话会显得没依据" },
+        { "word": "perhaps", "why_wrong": "perhaps 与 maybe 同档，都属不确定，撑不起「十有八九」" },
+        { "word": "must", "why_wrong": "must 是情态动词要接动词，且表「几乎肯定」，比 probably 还绝对" }
+      ],
+      "grading": ["是否给出 probably", "是否知道它自带高概率刻度", "是否与 maybe/perhaps 的不确定档区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "It will ____ rain this afternoon—the clouds are already building up.",
+      "answer": "probably",
+      "distractors": [
+        { "word": "maybe", "why_wrong": "maybe 一般不放 will 与动词之间，且不带「有依据」的高概率" },
+        { "word": "must", "why_wrong": "must 不能跟在 will 后面，两个情态动词不能叠用" },
+        { "word": "perhaps", "why_wrong": "perhaps 通常位于句首或句末，不插在 will 与动词之间" }
+      ],
+      "grading": ["probably 位于助动词 will 之后、实义动词之前", "没有写成 *will maybe rain*", "概率判断有一句依据支撑"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：会上做预测，「这个季度销量大概会涨一成」，要有依据但不下死结论。用 probably 写一句。",
+      "answer": "Sales will probably rise by around ten percent this quarter.",
+      "distractors": [],
+      "grading": ["probably 置于 will 与实义动词之间", "有概率判断而非断言", "没有用 maybe 削弱到「不确定」"],
+      "conceal_until_answer": true
+    }
+  ]
+}

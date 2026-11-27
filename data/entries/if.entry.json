@@ -1,0 +1,131 @@
+{
+  "headword": "if",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪf/",
+    "amE": "/ɪf/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "condition and consequence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conj.",
+      "is_prototype": true,
+      "definition_en": "used to say that one thing will happen only when another thing happens",
+      "definition_zh": "如果、假如（引导条件从句）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["if + 一般现在时, 主句用将来时", "if + 一般过去时, 主句用 would", "if + had done, 主句用 would have done"]
+      },
+      "examples": [
+        {
+          "en": "If it rains tomorrow, we'll move the picnic indoors.",
+          "zh": "如果明天下雨，我们就把野餐改到室内。",
+          "context": "周末安排"
+        },
+        {
+          "en": "If I had known you were coming, I would have cooked something.",
+          "zh": "我要是早知道你要来，就会做点吃的。",
+          "context": "客人来访"
+        }
+      ],
+      "chunks": ["if it rains", "if I were you", "if only", "as if"],
+      "translation_type": "近义词",
+      "note": "条件从句里不用 will 表将来，用一般现在时：*if it will rain* 是中文「如果明天会下雨」直译出来的典型错误。主句才用 will。另外中文「如果……的话」的双重标记在英文里没有对应，*if ... then* 的 then 可省，但 will 不能提前。"
+    },
+    {
+      "id": "s2",
+      "pos": "conj.",
+      "is_prototype": false,
+      "definition_en": "used after ask, know, wonder and similar verbs to introduce an indirect question",
+      "definition_zh": "是否（引导间接疑问句，相当于 whether）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["ask if ...", "I don't know if ...", "wonder if ..."]
+      },
+      "examples": [
+        {
+          "en": "She asked if I could stay a bit longer.",
+          "zh": "她问我能不能多待一会儿。",
+          "context": "告别时"
+        },
+        {
+          "en": "I don't know if he has seen the email yet.",
+          "zh": "我不知道他有没有看到那封邮件。",
+          "context": "等回复"
+        }
+      ],
+      "chunks": ["ask if", "I wonder if", "I don't know if", "see if"],
+      "translation_type": "近义词",
+      "note": "这个义项的 if 等于 whether，但两处只能用 whether：句首主语从句（Whether he comes matters）、介词后（about whether）。间接疑问句里语序要还原成陈述语序：*She asked if could I stay* 是错的，要用 if I could stay。"
+    }
+  ],
+  "memory": {
+    "core_image": "一道门槛：跨过去才进得去，跨不过就留在原地。",
+    "mnemonic": {
+      "text": "if 的两条硬规则值得单独记：条件从句里不用 will（用一般现在时），间接疑问里不用疑问语序（用陈述语序）。两条都是中文语序直接搬过来会错的地方。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["whether", "provided that", "on condition that", "in case"],
+      "antonyms": ["unless", "otherwise"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 gif「如果」"
+    },
+    "contrast": [
+      {
+        "with": "unless",
+        "sense_id": "s1",
+        "distinction": "if 是中性条件，正反都可能；unless 等于 if not，只保留「不满足条件」这一种例外。因为 unless 已含否定，从句里不能再加 not，否则意思反了。",
+        "l1_interference": "*I won't go if you don't come with me.* / *I won't go unless you don't come with me.* → I won't go unless you come with me."
+      },
+      {
+        "with": "in case",
+        "sense_id": "s1",
+        "distinction": "if 说「满足了才做」，in case 说「为了万一发生，先做准备」——后者的事情未必发生，动作却先做了。中文「如果」和「以防」分得清，英文这两个连词却常被混用：Take an umbrella in case it rains 不是「如果下雨就带伞」。",
+        "l1_interference": "*Take an umbrella if it rains.* （想表达「以防下雨」）→ Take an umbrella in case it rains."
+      },
+      {
+        "with": "as long as",
+        "sense_id": "s1",
+        "distinction": "if 是单次条件，as long as 是「只要」，条件在整个期间持续成立。if you promise 是这一次答应，as long as you promise 是只要你一直保证。中文「如果」与「只要」的差别，英文用不同连词承担。",
+        "l1_interference": "*If you keep paying, the service continues.* （强调持续条件）→ As long as you keep paying, the service continues."
+      },
+      {
+        "with": "whether",
+        "sense_id": "s2",
+        "distinction": "两者在间接疑问里都可用，但句首主语从句与介词后只能用 whether；另外 whether 可与 or not 直接连用（whether or not），if 不能（*if or not* 不成立）。",
+        "l1_interference": "*If or not he comes is still unclear.* → Whether or not he comes is still unclear."
+      },
+      {
+        "with": "otherwise",
+        "sense_id": "s1",
+        "distinction": "if 引导条件从句，otherwise 连接并列分句；otherwise 本身就等于 if not，所以同一句里两者只能选一个。中文「否则」被逐字译成 if not 是常见错法：*if not you'll forget* 缺少主语与主句结构。",
+        "l1_interference": "*If not you hurry, we'll be late.* → If you don't hurry, we'll be late. / Hurry, otherwise we'll be late."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 1,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.40,
+      "derivation": "mean=(1+4+1+2+5+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×(2.67-2))=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

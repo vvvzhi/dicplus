@@ -1,0 +1,38 @@
+{
+  "headword": "as long as",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "「只要你保持房间整洁，就可以住下去」——条件持续成立、主句就一直成立。这个连词短语是？",
+      "answer": "as long as",
+      "distractors": [
+        { "word": "if", "why_wrong": "if 是一次性条件，说不住「一直保持」这层持续性" },
+        { "word": "in case", "why_wrong": "in case 是预防，事情未必发生，与「只要」的真条件相反" },
+        { "word": "unless", "why_wrong": "unless 是反面例外「除非」，主句极性要跟着改" }
+      ],
+      "grading": ["是否给出 as long as", "是否知道条件需要持续成立", "是否与 if 的一次性条件区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "You can stay ____ you keep the room tidy.",
+      "answer": "as long as",
+      "distractors": [
+        { "word": "if", "why_wrong": "if you keep 只说这一次保持，漏掉「一直」" },
+        { "word": "in case", "why_wrong": "in case 是预防，与这里的交换条件不符" },
+        { "word": "unless", "why_wrong": "unless you keep 是「除非你保持」，主句得改成否定" }
+      ],
+      "grading": ["as long as + 一般现在时", "条件持续成立", "没有写成 *as long as you will keep*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：口头承诺「只要你还在这家公司，我们就一直支持你培训」。用 as long as 写一句。",
+      "answer": "As long as you stay with the company, we'll keep funding your training.",
+      "distractors": [],
+      "grading": ["as long as + 现在时从句", "主句表持续的支持", "没有写成 *as long as you will stay*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

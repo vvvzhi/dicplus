@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12，正式验收用 200 词）
+## 一、抽词集（验收集 50 + 扩展集 12×3 = 86 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -64,6 +64,7 @@ npm run sample                            # 验收集抽检：0 否决
 node tools/sample.js --min-coverage 100   # 覆盖率不足直接失败
 node tools/sample.js --list tools/batch2.json --min-coverage 100   # 扩展集同样卡 100%
 node tools/sample.js --list tools/batch3.json --min-coverage 100   # 第三批同样卡 100%
+node tools/sample.js --list tools/batch4.json --min-coverage 100   # 第四批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -97,6 +98,16 @@ node tools/sample.js --list tools/batch3.json --min-coverage 100   # 第三批�
 | 数量与可数性 | `few` `little` `many` `much` | 先判名词能否数清，再选词；`few`/`a few` 一个冠词改态度；`much` 只修饰比较级 |
 | 程度与量级 | `enough` `too` `quite` `rather` | `big enough` 后置 vs `too big` 前置；`quite` 英式「还行」/ 美式「很好」；`rather` 带不满 |
 | 时体与时间 | `already` `yet` `since` `ago` | 选词由句型决定（肯定 `already` / 否定疑问 `yet`）；`since` 接时间点、`ago` 接时间段，时态相反 |
+
+第四批补的是**情态**与**条件**，前三批里没有一个情态动词、没有一个条件连词。
+这两块中文用词汇手段表达（能/必须/应该/如果），英文用语法手段（情态动词 + 时态 +
+否定式），形态一变意思就反：
+
+| 维度 | 词 | 考察点 |
+|---|---|---|
+| 情态与义务 | `must` `have to` `should` `ought to` | `mustn't` 是禁止、`don't have to` 才是不必；must 的必要来自说话人、have to 来自规定；`ought to` 的 to 不可省 |
+| 推测与确定 | `may` `might` `maybe` `probably` | 推测阶梯 must > should > probably > may > might；`maybe` 是副词，与 `may be` 两回事；`probably` 位置在助动词后、实义动词前 |
+| 条件与后果 | `if` `in case` `as long as` `otherwise` | `if` 主将从现；`in case` 是「怕它发生先做准备」，动作先于从句；`as long as` 的条件须持续成立；`otherwise` 已含否定，后面不能再加 not |
 
 ### 语域必须落到「场合」，不只是标签
 
@@ -139,7 +150,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

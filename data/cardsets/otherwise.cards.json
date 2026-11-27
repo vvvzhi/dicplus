@@ -1,0 +1,64 @@
+{
+  "headword": "otherwise",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "「记下来，不然你会忘」——连接两个分句、本身已含「如果不」的意思，这个词是？",
+      "answer": "otherwise",
+      "distractors": [
+        { "word": "unless", "why_wrong": "unless 引导从句，不能这样连接两个独立分句" },
+        { "word": "in case", "why_wrong": "in case 是「以防」，不表「不做就出坏结果」的警告" },
+        { "word": "if", "why_wrong": "if 引导条件从句，此处需要的是连接并列分句的副词" }
+      ],
+      "grading": ["是否给出 otherwise", "是否知道它等于 if not", "是否知道它连接并列分句"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Write it down, ____ you'll forget.",
+      "answer": "otherwise",
+      "distractors": [
+        { "word": "unless", "why_wrong": "unless you'll forget 结构不成立，unless 后不能用 will，也不连接这种并列关系" },
+        { "word": "in case", "why_wrong": "in case you forget 是「以防你忘」，但那意味着「记下来这件事本身就是预防」，与原句警告语气不同" },
+        { "word": "so", "why_wrong": "so 表结果因果，不表「否则」的转折" }
+      ],
+      "grading": ["otherwise 连接并列分句", "后面不再加 not", "语义为「否则」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：提醒同事「今晚必须提交，否则赶不上这轮评审」。用 otherwise 写一句。",
+      "answer": "Submit it tonight, otherwise it won't make this review round.",
+      "distractors": [],
+      "grading": ["otherwise 连接两个分句", "otherwise 后不再加 not", "语义为「否则」而非「以防」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "合同里写「除另有说明外，价格均含税」——这个固定说法里表达「以别的方式」的词是？",
+      "answer": "otherwise",
+      "distractors": [
+        { "word": "unless", "why_wrong": "unless 是连词「除非」，不表示「以别的方式」这一层" },
+        { "word": "if", "why_wrong": "if 是条件连词，无法表达「另有说明」的替代含义" },
+        { "word": "in case", "why_wrong": "in case 是「以防」，与「在其他方面/以别的方式」无关" }
+      ],
+      "grading": ["是否知道 unless stated otherwise 是固定说法", "是否知道此处 otherwise = 以别的方式", "是否与第一义的「否则」区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ stated otherwise, all prices include tax.",
+      "answer": "Unless",
+      "distractors": [
+        { "word": "If", "why_wrong": "if stated otherwise 结构不完整，缺主语与助动词" },
+        { "word": "Otherwise", "why_wrong": "otherwise 不能引导从句置于句首，此处需要一个连词" },
+        { "word": "In case", "why_wrong": "in case stated otherwise 不成立，in case 后要接完整从句" }
+      ],
+      "grading": ["Unless stated otherwise 是固定表达", "otherwise 在此为「以别的方式」", "语序为 Unless + 过去分词"],
+      "conceal_until_answer": true
+    }
+  ]
+}

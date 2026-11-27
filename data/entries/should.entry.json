@@ -1,0 +1,132 @@
+{
+  "headword": "should",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ʃʊd/",
+    "amE": "/ʃʊd/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "modality and obligation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "used to say what is the right or best thing to do, without making it a rule",
+      "definition_zh": "应该（给建议、说什么是妥当的，不强求）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["should + 动词原形", "shouldn't + 动词原形", "I think you should ..."]
+      },
+      "examples": [
+        {
+          "en": "You should take a break—you've been at it for four hours.",
+          "zh": "你该歇会儿了，已经干了四个钟头。",
+          "context": "办公室"
+        },
+        {
+          "en": "You shouldn't leave the door unlocked at night.",
+          "zh": "晚上不该不锁门。",
+          "context": "家里"
+        }
+      ],
+      "chunks": ["you should", "shouldn't", "I think you should", "why should I"],
+      "translation_type": "近义词",
+      "note": "should 是建议，不做也不会被罚；must 是硬规定，不做有后果。中文「应该」两者通吃，所以对上级或客户说 must 会显得越权，说 should 才自然。另外 should 后接动词原形，不加 to：*should to go* 是硬错。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "used to say that something is expected or probable",
+      "definition_zh": "应该、按理说（表示预期，而非建议）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["should be + 形容词", "should have + 过去分词", "should arrive by ..."]
+      },
+      "examples": [
+        {
+          "en": "The parcel should arrive by Thursday.",
+          "zh": "包裹应该在周四前到。",
+          "context": "查物流"
+        },
+        {
+          "en": "They should have finished by now—the shop closes at six.",
+          "zh": "他们这会儿应该已经收工了，店六点关门。",
+          "context": "等人"
+        }
+      ],
+      "chunks": ["should be there", "should have done", "should arrive by", "should be fine"],
+      "translation_type": "近义词",
+      "note": "这个义项不是「建议」而是「按道理推断」：The parcel should arrive 不是我在建议包裹到达，而是我推算它该到了。should have done 有两个意思——「本该做而没做」（带责备）和「推测已经做完」，靠语境分辨，这是中文「应该」完全没有的一层。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个箭头指向「更妥当的那条路」，旁边没有栏杆。",
+    "mnemonic": {
+      "text": "should 是老式 shall 的过去式，语气本来就软——过去式天然比现在式客气。所以它是建议不是命令。第二个意思「按理该」也一样：不是事实，是推断。记它永远带动词原形，不带 to。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["ought to", "had better", "be supposed to", "probably"],
+      "antonyms": ["mustn't", "shouldn't"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 sceolde，shall 的过去式"
+    },
+    "contrast": [
+      {
+        "with": "must",
+        "sense_id": "s1",
+        "distinction": "should 是建议、留了余地；must 是规定、没有余地。中文「应该」在两句里都成立，英文的强度差一档：对上级、客户、陌生人用 must 会显得在发号施令。",
+        "l1_interference": "*You must send me the file before Friday.* （对同事布置）→ You should send me the file before Friday. / Please send me the file before Friday."
+      },
+      {
+        "with": "have to",
+        "sense_id": "s1",
+        "distinction": "should 的建议来自判断，have to 的必要来自外部规定。前者的反面是「不做只是不太好」，后者的反面是「不做会有后果」。说 have to 时通常能指出是哪条规矩。",
+        "l1_interference": "*I should wear a uniform—it's in my contract.* （有合同约束）→ I have to wear a uniform—it's in my contract."
+      },
+      {
+        "with": "ought to",
+        "sense_id": "s1",
+        "distinction": "两者几乎同义，ought to 更书面、更强调道义，且后面必须带 to；should 更常用、更轻。否定式也不同：shouldn't 是常用形式，oughtn't to 在现代英语里少见。",
+        "l1_interference": "*You ought take more care.* → You ought to take more care. / You should take more care."
+      },
+      {
+        "with": "may",
+        "sense_id": "s2",
+        "distinction": "表推测时 should 的把握高于 may：should arrive 是「按理该到了」，may arrive 是「可能会到」。前者基于规律与计划，后者只是不排除。",
+        "l1_interference": "*The parcel may arrive by Thursday—it was sent on Monday.* （有明确依据）→ The parcel should arrive by Thursday."
+      },
+      {
+        "with": "might",
+        "sense_id": "s2",
+        "distinction": "同是给建议，should 是直接的「你该」，might want to 是「你或许想」，把决定权留给对方。对上级、客户、长辈提意见时，后者不会显得在指挥。",
+        "l1_interference": "*You should talk to your manager about it.* （对上级直接下建议）→ You might want to talk to your manager about it."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.70,
+      "derivation": "mean=(1+4+2+3+5+3)/6=3.0 → D0=1+0.9×3.0=3.70；S0=2.5×e^(-0.35×(3.0-2))=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

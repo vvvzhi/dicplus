@@ -1,0 +1,120 @@
+{
+  "headword": "might",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/maɪt/",
+    "amE": "/maɪt/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "possibility and certainty",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "used to say that something is possible but not likely, or that you are not sure",
+      "definition_zh": "也许、说不定（可能性比 may 更低，语气更不确定）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["might + 动词原形", "might be + 形容词", "might have + 过去分词"]
+      },
+      "examples": [
+        {
+          "en": "I might go to the talk, but I haven't decided.",
+          "zh": "我也许去听讲座，但还没定。",
+          "context": "朋友相约"
+        },
+        {
+          "en": "She might not have seen your message yet.",
+          "zh": "她也许还没看到你的消息。",
+          "context": "等回复"
+        }
+      ],
+      "chunks": ["might be", "might have done", "might not", "I might just"],
+      "translation_type": "近义词",
+      "note": "might 是 may 的过去式，但现代英语里它自己就表示「更没把握的现在或将来」，不表过去。要表「过去可能」，用 might have done。最重要的用法是虚拟条件句的结果句：If you had asked, I might have helped——这里不能用 may。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "used as a polite or hesitant way of making a suggestion or request",
+      "definition_zh": "（委婉建议或请求）或许可以、是不是可以",
+      "register": ["口语"],
+      "grammar": {
+        "colligation": ["you might want to ...", "might I suggest ...", "I might add"]
+      },
+      "examples": [
+        {
+          "en": "You might want to check the figures before we send it.",
+          "zh": "发出去之前你或许该核一下数字。",
+          "context": "同事提醒"
+        },
+        {
+          "en": "Might I suggest we take a short break?",
+          "zh": "我是不是可以建议我们休息一下？",
+          "context": "会议"
+        }
+      ],
+      "chunks": ["you might want to", "might I suggest", "I might add", "you might like to"],
+      "translation_type": "近义词",
+      "note": "这个用法把建议包在「也许」里，正因为不直接才显得客气。与 should 的区别是语气：should 是明确的建议，might want to 留了对方拒绝的空间。对上级提意见时用这一句比 You should 安全得多。"
+    }
+  ],
+  "memory": {
+    "core_image": "雾里看路，走得过去，但看不清是不是那条。",
+    "mnemonic": {
+      "text": "might 比 may 多一个 t，也多一层「不确定」。记两个专属场合：虚拟条件句的结果句只能用 might（If you had asked, I might have helped），以及委婉建议 you might want to——把命令藏进猜测里。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["may", "could", "perhaps", "possibly"],
+      "antonyms": ["must", "certainly", "definitely"],
+      "hyponyms": [],
+      "derivatives": ["mightily", "mighty"],
+      "root_affix": "古英语 meahte，magan 的过去式，与 may 同源"
+    },
+    "contrast": [
+      {
+        "with": "may",
+        "sense_id": "s1",
+        "distinction": "might 把握更低、更口语；may 更正式。语法上有一条硬规则：虚拟条件句的结果句用 might（或 would / could），不用 may。中文「本来可能会」的「会」正是这个 might。",
+        "l1_interference": "*If you had told me, I may have come.* → If you had told me, I might have come."
+      },
+      {
+        "with": "must",
+        "sense_id": "s1",
+        "distinction": "might 是「说不定」，must 是「一定」。两者在推测阶梯的两端。中文「一定」被说成 might，会把确定的事说得像猜的，在工作和考试里都会失分。",
+        "l1_interference": "*He might be the one who called—he said he would.* （有明确依据）→ He must be the one who called."
+      },
+      {
+        "with": "should",
+        "sense_id": "s2",
+        "distinction": "should 给的是明确建议，you might want to 是委婉提示；后者把话说成「你可能想」，给对方留了拒绝余地。对上级、客户提意见用 might want to 更稳。",
+        "l1_interference": "*You should change the wording here.* （对上级）→ You might want to change the wording here."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(1+4+3+3+5+3)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×(3.17-2))=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "headword": "ought to",
+  "pos_forms": [
+    { "form": "ought not to", "tag": "neg" },
+    { "form": "oughtn't to", "tag": "neg" }
+  ],
+  "phonetics": {
+    "brE": "/ˈɔːt tuː/",
+    "amE": "/ˈɔːt tuː/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "modality and obligation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to say what is morally right or what someone is expected to do",
+      "definition_zh": "应该、按理该（侧重道义或期待，语气比 should 正式）",
+      "register": ["正式"],
+      "grammar": {
+        "colligation": ["ought to + 动词原形", "ought not to + 动词原形", "ought to have + 过去分词"]
+      },
+      "examples": [
+        {
+          "en": "We ought to help him—he has done a lot for us.",
+          "zh": "我们应该帮他，他帮过我们很多。",
+          "context": "朋友之间"
+        },
+        {
+          "en": "You ought not to speak to your customers like that.",
+          "zh": "你不该那样跟客户说话。",
+          "context": "主管提醒"
+        }
+      ],
+      "chunks": ["ought to", "ought not to", "ought to have done", "you ought to know"],
+      "translation_type": "近义词",
+      "note": "ought to 后面必须带 to，这是它与 should / must 唯一的形式差别：*you ought go* 是硬错。否定式是 ought not to（或口语 oughtn't to），不能像 should 那样直接 oughtn't go。它比 should 更书卷气，也更强地指向「道义上对不对」。"
+    }
+  ],
+  "memory": {
+    "core_image": "一架老式天平，一头是「该做的」，一头是「想做的」。",
+    "mnemonic": {
+      "text": "ought 后面自带 to——它是唯一一个「必须带 to」的情态。记形式就能记住词：should 轻装上路，ought to 拎着 to。意思上它是 should 的书面加强版，多说「道义上该」。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["should", "be supposed to", "be expected to"],
+      "antonyms": ["ought not to", "shouldn't"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 āhte，āgan「拥有、欠」的过去式——本义「欠着（该还）」"
+    },
+    "contrast": [
+      {
+        "with": "should",
+        "sense_id": "s1",
+        "distinction": "两者基本同义，但 ought to 更正式、道义色彩更浓，且必须带 to；should 更轻、更常用，否定式也更简单。日常给建议用 should，写文章或强调「按理不该」时用 ought to。",
+        "l1_interference": "*You ought take a rest.* → You ought to take a rest."
+      },
+      {
+        "with": "must",
+        "sense_id": "s1",
+        "distinction": "ought to 是道义评判，不照做只是不应该；must 是硬性必要，不照做会有后果。另外 must 不带 to，两者形式差别正在这一个 to 上。",
+        "l1_interference": "*You must to apologize to her.* → You must apologize to her. / You ought to apologize to her."
+      },
+      {
+        "with": "have to",
+        "sense_id": "s1",
+        "distinction": "ought to 的理由是是非对错，have to 的理由是外部约束。说 ought to 时对方可以不同意你的道德判断，说 have to 时理由是可指认的规矩或情况。",
+        "l1_interference": "*We ought to wear helmets—it's the law.* （法律强制）→ We have to wear helmets—it's the law."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.70,
+      "derivation": "mean=(3+4+3+3+4+1)/6=3.0 → D0=1+0.9×3.0=3.70；S0=2.5×e^(-0.35×(3.0-2))=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

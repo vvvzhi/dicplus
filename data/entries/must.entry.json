@@ -1,0 +1,138 @@
+{
+  "headword": "must",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/mʌst/",
+    "amE": "/mʌst/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "modality and obligation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "used to say that something is necessary, required, or very important to do",
+      "definition_zh": "必须（表示义务或强烈必要，说话人认为非做不可）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["must + 动词原形", "must not + 动词原形", "must be + 形容词"]
+      },
+      "examples": [
+        {
+          "en": "Passengers must show their tickets at the gate.",
+          "zh": "乘客在登机口必须出示机票。",
+          "context": "机场广播"
+        },
+        {
+          "en": "You must call me as soon as you land.",
+          "zh": "你一落地就得给我打电话。",
+          "context": "出行前叮嘱"
+        }
+      ],
+      "chunks": ["must not", "you must be joking", "must have done", "if you must"],
+      "translation_type": "近义词",
+      "note": "mustn't 是「不许、禁止」，不是「不必」——后者是 don't have to。中文「不用」两个字既可以是「不必」也可以是「不许」，这一个歧义直接导致最常见的否定式错误。另外 must 没有过去式与将来式，过去的义务要用 had to：*I musted* 不存在。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "used to say that something is very likely or logically certain to be true",
+      "definition_zh": "一定、准是（表示很有把握的推测）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["must be + 形容词/名词", "must have + 过去分词"]
+      },
+      "examples": [
+        {
+          "en": "The lights are on, so she must be home.",
+          "zh": "灯亮着，她一定在家。",
+          "context": "晚上回来"
+        },
+        {
+          "en": "You must have left your keys in the car.",
+          "zh": "你肯定是把钥匙落在车里了。",
+          "context": "找钥匙"
+        }
+      ],
+      "chunks": ["must be", "must have done", "it must be", "you must be tired"],
+      "translation_type": "近义词",
+      "note": "推测的 must 只用于肯定句；否定要用 can't（不可能是），不能用 *mustn't be*——那会变成「不许是」。中文「一定」的否定是「不一定」（may not），英文的否定却是 can't，判断方向正好相反。"
+    }
+  ],
+  "memory": {
+    "core_image": "一扇门被从外面抵住，只能往前，不能退。",
+    "mnemonic": {
+      "text": "must 的两个意思都是「没有余地」：义务上是非做不可，推测上是几乎肯定。记住否定式的翻转——mustn't 是「禁止」，not have to 才是「不必」；must 的推测否定换成 can't。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["have to", "need to", "be required to", "certainly"],
+      "antonyms": ["mustn't", "don't have to", "can't"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 mōtan「被允许、必须」，过去式 mōste 演变为 must"
+    },
+    "contrast": [
+      {
+        "with": "have to",
+        "sense_id": "s1",
+        "distinction": "must 是说话人自己认定的必要（我说你必须），have to 是外部规定造成的必要（公司规定、法律、客观情况）。否定式差别更大：mustn't 是禁止，don't have to 是不必——两者意思几乎相反。",
+        "l1_interference": "*You mustn't come if you're busy.* （想说「不必来」）→ You don't have to come if you're busy."
+      },
+      {
+        "with": "should",
+        "sense_id": "s1",
+        "distinction": "must 没有商量余地，should 是建议、听不听在你。语气强弱差一档：must 用于规定与紧迫提醒，should 用于给意见。对上级用 must 会显得越权。",
+        "l1_interference": "*You must try this restaurant—it's lovely.* （只是推荐）→ You should try this restaurant—it's lovely."
+      },
+      {
+        "with": "ought to",
+        "sense_id": "s1",
+        "distinction": "must 是硬性必要，ought to 是道义上的「按理该」。ought to 后面必须带 to，must 不带；两者都能指向义务，但 must 不给退路，ought to 留了道德评判的余地。",
+        "l1_interference": "*You must to finish it today.* → You must finish it today. / You ought to finish it today."
+      },
+      {
+        "with": "might",
+        "sense_id": "s2",
+        "distinction": "推测的强度：must be 是「一定是」（把握最高），might be 是「也许是」（把握最低）。中文「一定」与「也许」分得很清，但一落到英文的否定式就容易乱：must 的否定换成 can't，might 的否定只是 might not。",
+        "l1_interference": "*He mustn't be at home—the lights are off.* → He can't be at home—the lights are off."
+      },
+      {
+        "with": "may",
+        "sense_id": "s2",
+        "distinction": "must 表「几乎肯定」，may 表「有可能」，两者在推测阶梯上不重叠。看到证据充分用 must，只是不排除用 may。混用会把「一定」说成「也许」，判断力被削弱。",
+        "l1_interference": "*The lights are on, so she may be home.* （想表达确定）→ The lights are on, so she must be home."
+      },
+      {
+        "with": "probably",
+        "sense_id": "s2",
+        "distinction": "两者都能表「多半」，但词性不同：must 是情态动词，后面直接跟动词原形（must be）；probably 是副词，位置在助动词后、实义动词前（is probably / probably left）。中文「十有八九」翻成英文时，最省事的落点是 probably。",
+        "l1_interference": "*He must probably be at home.* （两个推测词叠加）→ He must be at home. / He is probably at home."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+4+1+3+5+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×(2.83-2))=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

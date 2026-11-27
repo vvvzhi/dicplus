@@ -1,0 +1,133 @@
+{
+  "headword": "may",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/meɪ/",
+    "amE": "/meɪ/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "possibility and certainty",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "used to say that something is possible, without saying how likely it is",
+      "definition_zh": "可能（表示可能性，不做强度判断）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["may + 动词原形", "may be + 形容词", "may have + 过去分词"]
+      },
+      "examples": [
+        {
+          "en": "The flight may be delayed because of the storm.",
+          "zh": "航班可能因暴风雨延误。",
+          "context": "机场通知"
+        },
+        {
+          "en": "She may have missed the last bus.",
+          "zh": "她可能错过了末班车。",
+          "context": "等人"
+        }
+      ],
+      "chunks": ["may be", "may have done", "it may well be", "may or may not"],
+      "translation_type": "近义词",
+      "note": "may 只表「有可能」，不表「很可能」，也不表「一定」。中文「可能」的用法比它宽，常被用来代替推测的 must（一定）或 probably（很可能），结果把确定程度说低了一档。否定式 may not 是「可能不」，不是「不可以」——「不可以」那个意思属于许可义，形式不同。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "used to ask for or give permission, especially in formal situations",
+      "definition_zh": "可以（正式请求或给予许可）",
+      "register": ["正式"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["May I ...?", "you may + 动词原形", "may not（禁止）"]
+      },
+      "examples": [
+        {
+          "en": "May I ask a question before we finish?",
+          "zh": "结束前我可以问一个问题吗？",
+          "context": "讲座"
+        },
+        {
+          "en": "Students may not use phones during the exam.",
+          "zh": "考试期间学生不得使用手机。",
+          "context": "考场规则"
+        }
+      ],
+      "chunks": ["May I ...?", "you may", "may not", "if I may"],
+      "translation_type": "近义词",
+      "note": "许可义的否定 may not 是「不许」（正式规定），与推测义的 may not（可能不）形式相同、意思不同，只能靠语境判断。回答 May I ...? 时，允许说 Yes, you may / Sure；拒绝说 No, you may not（正式）或 No, you mustn't（英式常见），但不能用推测的语气去拒绝。另外 may 只用于 I / you 的正式请求，日常口语里 Can I ...? 更常见。"
+    }
+  ],
+  "memory": {
+    "core_image": "门半开着：进得去，但没人请你进。",
+    "mnemonic": {
+      "text": "may 与 might 同源，都是「有可能」这一族。may 比 might 稍实在一点，但都只是「不排除」。记住两组对立：推测的 may 对 can't（不可能是），许可的 may 对 mustn't（不许）。同一个 may not 有两副面孔，看语境。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["might", "could", "possibly", "be allowed to"],
+      "antonyms": ["can't", "mustn't", "certainly"],
+      "hyponyms": [],
+      "derivatives": ["maybe", "might"],
+      "root_affix": "古英语 mæg，magan「有能力、被允许」"
+    },
+    "contrast": [
+      {
+        "with": "might",
+        "sense_id": "s1",
+        "distinction": "might 的把握比 may 更低，也更偏口语与虚拟语气；may 在正式书面里更常见。表示「本来可能但没发生」只能用 might have done，不能用 may have done——后者仍是「可能已经」。",
+        "l1_interference": "*If you had asked, I may have helped.* → If you had asked, I might have helped."
+      },
+      {
+        "with": "must",
+        "sense_id": "s1",
+        "distinction": "must 是「几乎肯定」，may 是「有可能」。看到明确证据用 must，只是不排除用 may。中文「一定」与「可能」分得清，但学习者常把「一定」说成 may，让判断显得没底气。",
+        "l1_interference": "*He may be at home—his car is in the drive.* （证据充分）→ He must be at home."
+      },
+      {
+        "with": "probably",
+        "sense_id": "s1",
+        "distinction": "probably 是副词，明确表示概率高（约七八成）；may 不表概率高低，只说「可能」。要表达「很可能」用 probably 或 may well，单说 may 会把话说得太虚。",
+        "l1_interference": "*It may rain tomorrow, so take an umbrella for sure.* （前后矛盾）→ It will probably rain tomorrow, so take an umbrella."
+      },
+      {
+        "with": "must",
+        "sense_id": "s2",
+        "distinction": "许可义的 may 是「允许」，must 是「要求」；否定时 may not 是「不许」（规定层面），mustn't 也是「不许」，但语气更直接。回答问题 May I ...? 时用 mustn't 表示拒绝，不能用 may not 之外的推测式表达。",
+        "l1_interference": "*\"May I leave early?\" \"No, you mayn't.\"* → \"No, you mustn't.\" / \"No, I'm afraid not.\""
+      },
+      {
+        "with": "should",
+        "sense_id": "s1",
+        "distinction": "推测义的 may 与 should 依据不同：should 是「按规律、按计划该如此」，may 只是「不排除」。时刻表、进度、惯例支持某个判断时用 should；毫无依据地猜才用 may。",
+        "l1_interference": "*The train may be on time—it left right on schedule.* （有明确依据）→ The train should be on time."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+4+1+3+5+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×(2.83-2))=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

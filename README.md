@@ -42,6 +42,7 @@ tools/sample.js              抽检：维度覆盖率 + 一票否决（--list �
 tools/sample50.json          验收集词表（50 词 / 10 维度）
 tools/batch2.json            扩展集词表（12 词 / 3 维度：方向、言说、让步）
 tools/batch3.json            扩展集词表（12 词 / 3 维度：数量、程度、时体）
+tools/batch4.json            扩展集词表（12 词 / 3 维度：情态、推测、条件）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -53,6 +54,7 @@ npm run validate                               # 词条 + 题库：0 error
 npm run sample -- --min-coverage 100           # 验收集 50 词：覆盖率 100% + 0 否决
 node tools/sample.js --list tools/batch2.json --min-coverage 100   # 扩展集 12 词
 node tools/sample.js --list tools/batch3.json --min-coverage 100   # 第三批 12 词
+node tools/sample.js --list tools/batch4.json --min-coverage 100   # 第四批 12 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -64,8 +66,8 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样五条：`npm test`、
-`npm run validate`、验收集抽检、batch2 抽检、batch3 抽检。每份词表各自卡 100%——第一份
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样六条：`npm test`、
+`npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -87,7 +89,7 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样五条：`npm test
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（十一处值得注意的地方）
+## 设计取舍（十二处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -131,6 +133,15 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样五条：`npm test
     并让 `contrast` 给出对应的中文负迁移句。数据侧另加了 12 条
     「数量—程度—时体」的交叉辨析，写这一批时才发现 `enough`/`quite`/`rather`
     之间必须两两回指，否则查哪个词看到的是两套说法。
+12. **情态动词的「否定式反义」是最贵的负迁移，必须由题库正面考。** 第四批 12 个词
+    全在语法层：中文用词汇（能/必须/应该/如果）表达的东西，英文用情态动词 + 时态
+    承担，形态一变意思就反。`mustn't`（禁止）与 `don't have to`（不必）几乎是反义，
+    `may`/`might`/`should`/`must` 在推测阶梯上各占一档，`if` 与 `in case` 的
+    时间顺序相反（一个「发生了才做」，一个「怕发生先做」）。这些不能靠释义说清，
+    所以词条里给 `note` 写判据，题库里给 `don't have to`、`mustn't`、
+    `Unless stated otherwise` 各出一张填空，让错法在复习时被强制产出一次。
+    12 条词条之间两两回指也补齐了，包括回指第二批的 `unless`——否则查 `unless`
+    看不到 `in case`/`otherwise` 的说法。
 
 ## 扩展方向
 

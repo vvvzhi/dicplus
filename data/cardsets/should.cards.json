@@ -1,0 +1,64 @@
+{
+  "headword": "should",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "朋友问你该不该换工作，你给意见：「我觉得你应该先和老板谈谈」。这个给建议、留余地的情态动词是？",
+      "answer": "should",
+      "distractors": [
+        { "word": "must", "why_wrong": "must 没有商量余地，对朋友的生活选择用它会像在下命令" },
+        { "word": "have to", "why_wrong": "have to 表示外部规定造成的必要，换工作这件事没有这种规定" },
+        { "word": "ought to", "why_wrong": "ought to 意思接近但更书面、更强调道义，日常给建议首选 should" }
+      ],
+      "grading": ["是否给出 should", "是否知道建议留有余地", "是否避免 must 的强制口吻"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "You ____ get some rest—you've been up since five.",
+      "answer": "should",
+      "distractors": [
+        { "word": "must", "why_wrong": "must 把关心说成命令，对朋友、同事显得越权" },
+        { "word": "may", "why_wrong": "may 是「可以、许可」，不构成建议" },
+        { "word": "might", "why_wrong": "might 是「也许」，说成可能性就没在给建议了" }
+      ],
+      "grading": ["should + 动词原形", "语气是关心与建议，不是规定", "是否与 must 的强度区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：给刚入职的同事提建议，「你最好把这个记下来，会上经常用到」。用 should 写一句。",
+      "answer": "You should write this down—it comes up in meetings all the time.",
+      "distractors": [],
+      "grading": ["should + 动词原形", "没有写成 *should to*", "语气是建议而非命令"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "包裹周一寄出，按常规三天到——你说「周四前应该能到」。这个表「按理说会」的情态动词是？",
+      "answer": "should",
+      "distractors": [
+        { "word": "may", "why_wrong": "may 只是「不排除」，有明确依据时用它会把话说得太虚" },
+        { "word": "might", "why_wrong": "might 把握最低，与「按常规三天到」的依据不符" },
+        { "word": "must", "why_wrong": "must 是「几乎排除其他可能」，快递延误太常见，用它过头了" }
+      ],
+      "grading": ["是否给出 should", "是否知道预期义依据规律与计划", "是否与 may/might/must 的把握等级区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The train left on time, so it ____ be in Bristol by now.",
+      "answer": "should",
+      "distractors": [
+        { "word": "must", "why_wrong": "must be 是「一定是」，把按时刻表推算说成排除一切其他可能，太绝对" },
+        { "word": "may", "why_wrong": "may be 只是「可能在」，浪费了时刻表这条依据" },
+        { "word": "would", "why_wrong": "would be 需要虚拟或过去将来语境，此处不成立" }
+      ],
+      "grading": ["should be = 按理该在", "依据是时刻表/计划而非亲眼所见", "是否与 must 的绝对推断区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "description": "第四批扩展词表。补「情态」与「条件」两个系统：前三批里没有一个情态动词、没有一个条件连词。这两块的特点是中文用词汇手段（能/必须/应该/如果）表达，英文用语法手段（情态动词 + 时态 + 否定式），形态一变意思就反——mustn't 与 don't have to 是其中最典型的例子。",
+  "version": "1.0.0",
+  "words": [
+    { "word": "must", "dimension": "情态与义务", "note": "mustn't 是禁止、don't have to 才是不必；兼肯定推测" },
+    { "word": "have to", "dimension": "情态与义务", "note": "外部规定；否定式与 must 完全相反" },
+    { "word": "should", "dimension": "情态与义务", "note": "建议 vs 预期；比 must 软一档" },
+    { "word": "ought to", "dimension": "情态与义务", "note": "后接 to，比 should 正式；道义上的应该" },
+
+    { "word": "may", "dimension": "推测与确定", "note": "可能；兼正式许可，回答用 mustn't" },
+    { "word": "might", "dimension": "推测与确定", "note": "把握比 may 更低；不用于肯定推测的最高档" },
+    { "word": "maybe", "dimension": "推测与确定", "note": "副词；与 \u002amay be\u002a 两回事" },
+    { "word": "probably", "dimension": "推测与确定", "note": "概率高；位置在助动词后、实义动词前" },
+
+    { "word": "if", "dimension": "条件与后果", "note": "主将从现；兼「是否」" },
+    { "word": "in case", "dimension": "条件与后果", "note": "「以防」不是「如果」；不接 will" },
+    { "word": "as long as", "dimension": "条件与后果", "note": "「只要」；与「一样长」同形的陷阱" },
+    { "word": "otherwise", "dimension": "条件与后果", "note": "「否则」= if not；兼「在其他方面」" }
+  ]
+}

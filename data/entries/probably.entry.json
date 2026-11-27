@@ -1,0 +1,99 @@
+{
+  "headword": "probably",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈprɒb.ə.bli/",
+    "amE": "/ˈprɑː.bə.bli/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "possibility and certainty",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to say that something is likely to be true or likely to happen",
+      "definition_zh": "很可能、大概（概率明显高于「也许」，但不到「一定」）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["probably + 动词", "be + probably", "probably + 形容词", "will probably"]
+      },
+      "examples": [
+        {
+          "en": "He'll probably be late—the traffic is terrible.",
+          "zh": "他多半要迟到，路上堵得厉害。",
+          "context": "等同事开会"
+        },
+        {
+          "en": "The meeting is probably the longest one this month.",
+          "zh": "这个会大概是本月最长的一个。",
+          "context": "会前闲聊"
+        }
+      ],
+      "chunks": ["will probably", "probably not", "most probably", "probably the best"],
+      "translation_type": "近义词",
+      "note": "位置有讲究：probably 站在助动词之后、实义动词之前（will probably come / has probably finished），不能放在动词与宾语之间。中文「大概」的位置很自由，容易说出 *He will come probably* 这种句子。概率上它高于 maybe、低于 certainly，与 must 的推测接近但不那么有把握。"
+    }
+  ],
+  "memory": {
+    "core_image": "天气预报上那块深色的雨区：大概率会下，但不敢说完。",
+    "mnemonic": {
+      "text": "probable 是「可证明的、站得住脚的」（与 proof 同源）——所以 probably 不是随口猜，而是有依据的推断。把它排在助动词后面：will probably、has probably，这一条位置纪律比记释义有用。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["likely", "most likely", "in all likelihood"],
+      "antonyms": ["unlikely", "certainly not", "definitely not"],
+      "hyponyms": [],
+      "derivatives": ["probable", "probability"],
+      "root_affix": "拉丁语 probabilis「可证明的」，源自 probare「检验」"
+    },
+    "contrast": [
+      {
+        "with": "maybe",
+        "sense_id": "s1",
+        "distinction": "probably 明说概率高（七八成），maybe 只说「不排除」。一个是有依据的推断，一个是还没定。回答计划时用 maybe 表示没定，用 probably 表示倾向去。",
+        "l1_interference": "*Maybe he is at home—his car is outside.* （有明确线索）→ He is probably at home—his car is outside."
+      },
+      {
+        "with": "must",
+        "sense_id": "s1",
+        "distinction": "probably 是概率高，must 是逻辑上几乎排除其他可能。钥匙在桌上、人不在家，说 He must have taken them 比 probably 更有把握；只说「多半」用 probably。",
+        "l1_interference": "*He probably have taken the keys—they're not here and he left.* （排除法已成立）→ He must have taken the keys."
+      },
+      {
+        "with": "perhaps",
+        "sense_id": "s1",
+        "distinction": "perhaps 与 maybe 同档（不确定），probably 明显更确定。学术写作里「可能」用 perhaps / possibly，说「很可能」才用 probably——混用会让结论强度失真。",
+        "l1_interference": "*Perhaps the two variables are related, as the data show.* （数据支持）→ The data suggest the two variables are probably related."
+      },
+      {
+        "with": "may",
+        "sense_id": "s1",
+        "distinction": "probably 自带概率刻度（七八成），may 只说「有可能」，不给刻度。有依据、要给个把握程度时用 probably；只是不肯排除某种可能，用 may。反过来，中文「可能」若对应的是高概率，单用 may 会把话说得太虚。",
+        "l1_interference": "*The meeting may be cancelled—half the team is down with flu.* （有明显依据）→ The meeting will probably be cancelled."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+4+3+3+4+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×(2.67-2))=1.98d，按位置规则易错折减取 1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

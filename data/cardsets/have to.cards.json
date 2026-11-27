@@ -1,0 +1,38 @@
+{
+  "headword": "have to",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "因为公司规定，你每周一都要交周报。这种「外部规定造成的必要」用哪两个词？",
+      "answer": "have to",
+      "distractors": [
+        { "word": "must", "why_wrong": "must 是说话人自己认定的必要，转述规定时用它会显得像是你在发号施令" },
+        { "word": "should", "why_wrong": "should 只是建议，交不交还有余地，与硬性规定不符" },
+        { "word": "ought to", "why_wrong": "ought to 是道义上的「按理该」，不表示制度上的强制" }
+      ],
+      "grading": ["是否给出 have to", "是否知道必要来自外部规定", "是否与 must 的主观必要区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "She ____ work this weekend—the deadline was moved up.",
+      "answer": "has to",
+      "distractors": [
+        { "word": "have to", "why_wrong": "主语 She 是第三人称单数，要用 has to" },
+        { "word": "must to", "why_wrong": "must 后直接跟动词原形，不能加 to" },
+        { "word": "should have", "why_wrong": "should have worked 是「本该工作却没做」，与「得加班」的既成安排相反" }
+      ],
+      "grading": ["第三人称单数用 has to", "has to 后接动词原形", "没有写成 *have to* 或 *must to*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：同事问周六要不要来加班，你说「不用来，不是强制的」。用 have to 的否定式写一句。",
+      "answer": "You don't have to come in on Saturday—it isn't compulsory.",
+      "distractors": [],
+      "grading": ["don't have to = 不必、没有义务", "没有写成 *mustn't*（那是禁止，意思相反）", "否定式借助 do，不是 *haven't to*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "headword": "if",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "「如果明天下雨，我们就改期」——引导条件从句、最中性的连词是？",
+      "answer": "if",
+      "distractors": [
+        { "word": "unless", "why_wrong": "unless 等于 if not，只表示「不满足条件」的例外，此处是正反都可能" },
+        { "word": "in case", "why_wrong": "in case 是「以防」，事情未必发生但准备先做，与此处的条件关系相反" },
+        { "word": "as long as", "why_wrong": "as long as 是「只要」持续条件，单次改期用不上" }
+      ],
+      "grading": ["是否给出 if", "是否知道它是最中性的条件连词", "是否与 unless 的否定含义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ it rains tomorrow, we'll move the picnic indoors.",
+      "answer": "If",
+      "distractors": [
+        { "word": "Unless", "why_wrong": "unless it rains 是「除非下雨」，与「下雨就改期」的主句逻辑相反" },
+        { "word": "In case", "why_wrong": "in case 表示提前预防，主句动作应先于从句发生，此处顺序不对" },
+        { "word": "Whether", "why_wrong": "whether 引导的是「是否」，不构成条件" }
+      ],
+      "grading": ["if + 一般现在时表将来", "主句用 will", "没有写成 *If it will rain*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：说明「要是早知道你要来，我就做饭了」这种与过去事实相反的假设。用 if 写一句。",
+      "answer": "If I had known you were coming, I would have cooked.",
+      "distractors": [],
+      "grading": ["if + had done 表与过去事实相反", "主句用 would have done", "if 从句里不出现 would；与现在事实相反时用 were（If I were you）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她说「问我能不能多待一会儿」——引导这个间接疑问、相当于 whether 的词是？",
+      "answer": "if",
+      "distractors": [
+        { "word": "that", "why_wrong": "that 引导陈述内容的宾语从句，不表「是否」" },
+        { "word": "whether", "why_wrong": "whether 在此可用，但口语中 ask 之后最常用 if；且本题问的是那个更口语的词" },
+        { "word": "when", "why_wrong": "when 问时间，与「能不能」无关" }
+      ],
+      "grading": ["是否给出 if", "是否知道此处 if = whether", "是否知道语序要还原为陈述语序"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She asked ____ I could stay a bit longer.",
+      "answer": "if",
+      "distractors": [
+        { "word": "that", "why_wrong": "asked that 表「要求」，与「问能不能」的疑问内容不符" },
+        { "word": "what", "why_wrong": "what 需要一个缺失的成分，此句结构完整，不缺宾语" },
+        { "word": "unless", "why_wrong": "unless 引导条件，不能引导间接疑问" }
+      ],
+      "grading": ["ask if + 陈述语序", "没有写成 *asked if could I stay*", "if 与 whether 在此可换用"],
+      "conceal_until_answer": true
+    }
+  ]
+}
