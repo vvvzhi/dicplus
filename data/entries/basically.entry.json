@@ -1,0 +1,93 @@
+{
+  "headword": "basically",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈbeɪ.sɪk.li/",
+    "amE": "/ˈbeɪ.sɪk.li/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "discourse markers",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to say that you are describing the main or most important point, leaving out details",
+      "definition_zh": "基本上、说到底（抓住要点，略去细节）",
+      "register": ["口语"],
+      "grammar": {
+        "colligation": ["Basically, 句子", "句子, basically.", "basically + 动词"]
+      },
+      "examples": [
+        {
+          "en": "Basically, the whole system needs rebuilding.",
+          "zh": "基本上，整个系统得重建。",
+          "context": "技术评审"
+        },
+        {
+          "en": "So basically, you're saying no.",
+          "zh": "所以归根到底，你是在说不。",
+          "context": "对话"
+        }
+      ],
+      "chunks": ["Basically, ...", "so basically", "basically the same", "pretty basically"],
+      "translation_type": "近义词",
+      "note": "basically 是「概括要点」，不是「基本地、主要地」那种程度副词——*He is basically healthy* 是「总体上说身体没问题」，不是「基本健康（还有点小病）」。中文「基本上」两义都有，所以容易混。它最典型的用法是开场给结论：Basically, the whole system needs rebuilding，后面可以再展开细节。语域偏口语，正式论文里换成 in essence / at its core 更稳。另注意它常被当填充词滥用（Basically, I was like, basically ...），此时没有信息量。"
+    }
+  ],
+  "memory": {
+    "core_image": "一堆零件下面压着一块写着一句话的板子：只要这一句。",
+    "mnemonic": {
+      "text": "base 是底座——basically 是「把上面的细节都拿掉，只剩底座那一句」。所以它后面跟的往往是**结论或本质**，而不是程度。判断：能不能换成「说到底 / 归根到底」？能，就是它。填满整句话、又没有实际概括的，是没用的填充词。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["in essence", "at bottom", "fundamentally", "essentially"],
+      "antonyms": ["in detail", "specifically"],
+      "hyponyms": [],
+      "derivatives": ["basic", "basis", "base"],
+      "root_affix": "basis（基底）→ basic → basically"
+    },
+    "contrast": [
+      {
+        "with": "essentially",
+        "sense_id": "s1",
+        "distinction": "essentially 强调「本质上」（性质层面），basically 强调「概括地说」（信息层面）。Essentially, it's a data problem 是「它的性质是数据问题」；Basically, it's a data problem 是「一句话概括，是数据问题」。两者很接近，但 essentially 更书面、更适合论文。",
+        "l1_interference": "*Essentially, I was just tired.* （口语概括自己的状态）→ Basically, I was just tired."
+      },
+      {
+        "with": "mostly",
+        "sense_id": "s1",
+        "distinction": "most 是数量比例：mostly 是「大部分」（70% 左右，含「不是全部」的意思）。basically 不表比例，是「抓要点、略细节」。He is basically healthy 是总体没问题；He is mostly healthy 是大部分指标正常（暗示有例外）。中文「基本上」两义都沾，所以必须按「要不要暗示例外」来分。",
+        "l1_interference": "*The work is basically finished, except two small items.* （明确还有例外，是比例义）→ The work is mostly finished, except two small items."
+      },
+      {
+        "with": "generally",
+        "sense_id": "s1",
+        "distinction": "generally 指「通常、一般情况」（频率或惯例），basically 指「概括本质」。Generally, people prefer email 是「通常人们更喜欢邮件」；Basically, people prefer email 是「说到底，人们要的是邮件」。前者可以被反例推翻，后者是说本质。",
+        "l1_interference": "*Generally, the system needs rebuilding.* （想说「说到底要重建」，不是「通常要重建」）→ Basically, the system needs rebuilding."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 5,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(2+5+3+4+4+1)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×(3.17-2))=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

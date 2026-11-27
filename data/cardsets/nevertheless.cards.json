@@ -1,0 +1,38 @@
+{
+  "headword": "nevertheless",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "前面已经承认「这个方案很贵」，后面仍要表态「还是应该采用」——这个正式转折副词是？",
+      "answer": "nevertheless",
+      "distractors": [
+        { "word": "however", "why_wrong": "however 只要求前后相反，不要求前句是让步；这里前句是不利事实，用 nevertheless 更贴（语法上 however 可通，但弱化了「尽管如此」）" },
+        { "word": "therefore", "why_wrong": "therefore 是顺着前提推结论，方向相反：贵→更不该采用" },
+        { "word": "moreover", "why_wrong": "moreover 是同方向递进，贵不是支持「采用」的理由" }
+      ],
+      "grading": ["是否给出 nevertheless", "是否知道前句必须是让步或不利事实", "是否与 however 的前提要求区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The plan is expensive. ____, we should adopt it.",
+      "answer": "nevertheless",
+      "distractors": [
+        { "word": "therefore", "why_wrong": "贵→更应该采用，逻辑不通；therefore 要求因果顺承" },
+        { "word": "moreover", "why_wrong": "moreover 要求同方向，与「贵」和「采用」的张力不符" },
+        { "word": "besides", "why_wrong": "besides 是加一条理由，不是承认不利事实后仍然坚持" }
+      ],
+      "grading": ["句号/分号 + nevertheless + 逗号 + 完整句", "读出「承认不利、结论不变」", "没有写成 *Nevertheless the plan is expensive, we should adopt it*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：学术讨论，先承认证据薄弱，仍主张这个说法值得一听。用 nevertheless 写两句。",
+      "answer": "The evidence is thin; nevertheless, the claim deserves a hearing.",
+      "distractors": [],
+      "grading": ["nevertheless 前用分号或句号，后加逗号", "前句确为让步/不利事实", "没有与 although 叠加成 *Although ..., nevertheless ...*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

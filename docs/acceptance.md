@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×3 = 86 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 = 98 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -35,6 +35,14 @@
 | 程度与量级 | `enough` `too` `quite` `rather` | 语序（`big enough` vs `too big`）、强度与褒贬 |
 | 时体与时间 | `already` `yet` `since` `ago` | 句型决定选词（肯定/否定）、时间点 vs 时间段、时态绑定 |
 
+扩展集（`tools/batch5.json`）补「语篇衔接」，前四批都在处理句内问题，没有一批碰过跨句：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 转折与递进 | `however` `moreover` `besides` `nevertheless` | 副词不是连词（`*However he came*` 错）、`besides` 加 `except` 减 |
+| 因果与推论 | `therefore` `thus` `hence` `consequently` | 副词/连词槽位、`thus` 接分词、`hence` 接名词 |
+| 话语标记 | `actually` `literally` `basically` `obviously` | 语用功能与冒犯人风险、`actually` ≠「目前」 |
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -65,6 +73,7 @@ node tools/sample.js --min-coverage 100   # 覆盖率不足直接失败
 node tools/sample.js --list tools/batch2.json --min-coverage 100   # 扩展集同样卡 100%
 node tools/sample.js --list tools/batch3.json --min-coverage 100   # 第三批同样卡 100%
 node tools/sample.js --list tools/batch4.json --min-coverage 100   # 第四批同样卡 100%
+node tools/sample.js --list tools/batch5.json --min-coverage 100   # 第五批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -109,6 +118,16 @@ node tools/sample.js --list tools/batch4.json --min-coverage 100   # 第四批�
 | 推测与确定 | `may` `might` `maybe` `probably` | 推测阶梯 must > should > probably > may > might；`maybe` 是副词，与 `may be` 两回事；`probably` 位置在助动词后、实义动词前 |
 | 条件与后果 | `if` `in case` `as long as` `otherwise` | `if` 主将从现；`in case` 是「怕它发生先做准备」，动作先于从句；`as long as` 的条件须持续成立；`otherwise` 已含否定，后面不能再加 not |
 
+第五批补的是**语篇衔接**。前四批处理的全是「句内」问题——义项、方向、量、情态，
+而中文写英文时最外显的毛病不在选词，在句子之间：中文一个「所以/而且/其实」覆盖多种
+逻辑关系，英文按语法功能切成不同的词，且位置与标点是硬规则：
+
+| 维度 | 词 | 考察点 |
+|---|---|---|
+| 转折与递进 | `however` `moreover` `besides` `nevertheless` | 这批四个都是**副词不是连词**，不能直接连分句（`*However the plan is cheap, it takes months*`）；`besides` 是「加」、`except` 是「减」，中文「除了」一个词管两边；`nevertheless` 额外要求前句已让步 |
+| 因果与推论 | `therefore` `thus` `hence` `consequently` | 槽位差：`therefore` 接完整句、`thus` 接分词、`hence` 接名词短语；`therefore` 是推论（中性）、`consequently` 是后果（多负面）；`thus far` 是「至今」不是「因此远」 |
+| 话语标记 | `actually` `literally` `basically` `obviously` | 功能而非词义：`actually` 纠正预期（≠「目前」）、`literally` 关掉比喻、`basically` 抓要点（≠比例）、`obviously` 预设对方该同意（对上级用会居高临下） |
+
 ### 语域必须落到「场合」，不只是标签
 
 `register` 的固定集合里有 `俚`、`禁忌`、`古`，但标签本身不告诉学习者**什么时候能用**。
@@ -150,7 +169,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

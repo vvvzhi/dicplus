@@ -1,0 +1,119 @@
+{
+  "headword": "literally",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈlɪt.ər.əl.i/",
+    "amE": "/ˈlɪt̬.ɚ.əl.i/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "discourse markers",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "in the most basic and exact meaning of the words, not as a figure of speech",
+      "definition_zh": "字面意义上、按字面（不是比喻）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["literally + 动词/形容词", "take sth literally", "literally translated"]
+      },
+      "examples": [
+        {
+          "en": "He literally carried the whole team on his back.",
+          "zh": "他真的是把全队背在背上（不是比喻）。",
+          "context": "体育报道"
+        },
+        {
+          "en": "Don't take that literally—it's a joke.",
+          "zh": "别照字面理解，那是玩笑。",
+          "context": "解释"
+        }
+      ],
+      "chunks": ["literally true", "take sth literally", "literally translated", "quite literally"],
+      "translation_type": "近义词",
+      "note": "这个义项的 literally 有实实在在的用途：标记「我说的不是比喻」。中文「字面意义上」对应这个用法。判断标准是——如果去掉 literally 句子仍然成立且意思不变，那你大概用的是下一义（强调），而不是这一义。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used for emphasis when something is surprising, though not meant in the exact sense",
+      "definition_zh": "（强调）简直、真的（并非字面意义，口语加强语气）",
+      "register": ["口语"],
+      "grammar": {
+        "colligation": ["literally + 动词/形容词", "literally + 数量"]
+      },
+      "examples": [
+        {
+          "en": "I literally died laughing.",
+          "zh": "我笑得简直要死了（夸张说法）。",
+          "context": "聊天"
+        },
+        {
+          "en": "There were literally a thousand people in the queue.",
+          "zh": "队里足足有一千人（夸张，不一定准确）。",
+          "context": "吐槽排队"
+        }
+      ],
+      "chunks": ["literally died", "literally a thousand", "I literally can't", "literally the best"],
+      "translation_type": "近义词",
+      "note": "这个用法在英语世界有争议：规范派认为 literally 表示「字面」，滥用成「简直」会毁掉它唯一的功能（I literally died 字面是你死了）。但在实际口语里它已经普遍用作强调词，和中文「真的」几乎等价。写作时避开它：正式文章里用 literally 只有 s1 一个义项，用 s2 的写法会被读者挑错。中文「简直」是安全译法，「真的」容易与 really 混淆。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个字被放大镜架住，只看笔画本身，不管它比喻什么。",
+    "mnemonic": {
+      "text": "literal 来自 letter（字母）——按「字母上的意思」读，就是字面义。所以 literally 的本职是**关掉比喻**：literally carried the team 是真的背在背上。口语里它被拿去当「简直」用（I literally died），口语可以、书面不行。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["word for word", "exactly", "truly"],
+      "antonyms": ["figuratively", "metaphorically"],
+      "hyponyms": [],
+      "derivatives": ["literal", "literacy", "literature"],
+      "root_affix": "littera（字母）→ literal「字母上的」"
+    },
+    "contrast": [
+      {
+        "with": "figuratively",
+        "sense_id": "s1",
+        "distinction": "直接对立：literally 是「按字面」，figuratively 是「按比喻」。He literally exploded = 他真的炸了（不可能）；He figuratively exploded = 他气得像炸了一样。中文没有这个词源上的对立，所以学习者往往漏掉 literally 的这个本职功能，只用它当强调词。",
+        "l1_interference": "*He exploded with anger—literally.* （想说「气得要炸」，是比喻）→ He exploded with anger—figuratively."
+      },
+      {
+        "with": "really",
+        "sense_id": "s2",
+        "distinction": "强调用法里两者接近，但 really 没有「字面」的包袱，任何场合都能用；literally 在正式写作里若被当作强调词，会被视为用词错误。所以强调时优先 really，只有在口语或刻意夸张时才用 literally。",
+        "l1_interference": "*The room was literally very clean.* （正式描述，没有夸张也没有比喻）→ The room was really very clean."
+      },
+      {
+        "with": "actually",
+        "sense_id": "s1",
+        "distinction": "actually 纠正「事实与预期的差」，literally 纠正「字面与比喻的差」。前者管真假，后者管读法。中文「其实」和「字面」分得开，但英文这两个词都常被当强调词滥用，混用后句子会同时失去两种精度。",
+        "l1_interference": "*He actually carried the team on his back.* （想强调不是比喻，而是真的背着）→ He literally carried the team on his back."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 5,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.44,
+      "initial_difficulty": 4.30,
+      "derivation": "mean=(4+5+4+3+5+2)/6=3.83 → D0=1+0.9×3.83=4.45；S0=2.5×e^(-0.35×(3.83-2))=1.32d，取 1.44d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "headword": "consequently",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈkɒn.sɪ.kwənt.li/",
+    "amE": "/ˈkɑːn.sə.kwənt.li/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "discourse cause and inference",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "as a result; because of this",
+      "definition_zh": "结果、因此（强调实际产生的后果，常为负面）",
+      "register": ["正式"],
+      "grammar": {
+        "colligation": ["句子; consequently, 句子", "句子. Consequently, 句子"]
+      },
+      "examples": [
+        {
+          "en": "The server crashed; consequently, we lost a day of work.",
+          "zh": "服务器崩溃了；结果我们损失了一天的工作。",
+          "context": "事故复盘"
+        },
+        {
+          "en": "He ignored the warnings. Consequently, the project failed.",
+          "zh": "他无视了警告。结果项目失败了。",
+          "context": "项目总结"
+        }
+      ],
+      "chunks": ["; consequently, ...", "consequently, ...", "and consequently"],
+      "translation_type": "近义词",
+      "note": "consequently 强调**已经发生的后果**，而且多指不好的结果：项目失败、损失一天的工时、延误。therefore 强调**逻辑上的必然推论**，可以是中性的：样本小，因此结论要谨慎（这不是坏后果，只是推理）。写论文做推论用 therefore，写事故报告讲后果用 consequently。它同样是副词，要分号或句号，不能直接连分句。"
+    }
+  ],
+  "memory": {
+    "core_image": "一枚倒下的多米诺，后一片被前一片压塌。",
+    "mnemonic": {
+      "text": "consequence 是「后果」——consequently 就是把「后果」变成副词。后果这个词本身常带坏消息，所以它多半接坏结果。要中性地「推出结论」，用 therefore；要讲「于是出了事」，用 consequently。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["as a result", "therefore", "thus", "hence"],
+      "antonyms": ["because", "nevertheless"],
+      "hyponyms": [],
+      "derivatives": ["consequence", "consequent"],
+      "root_affix": "con-（一起）+ sequi（跟随）→ consequence「跟着来的事」"
+    },
+    "contrast": [
+      {
+        "with": "therefore",
+        "sense_id": "s1",
+        "distinction": "therefore 是逻辑推论，中性且可逆地讲「前提→结论」；consequently 是实际后果，通常已经发生且多为负面。样本量小、因此结论谨慎 = therefore；服务器崩了、因此损失一天 = consequently。两者都是副词、都要分号。",
+        "l1_interference": "*The sample is small, consequently the results need caution.* （这是推论不是后果）→ The sample is small; therefore, the results need caution."
+      },
+      {
+        "with": "so",
+        "sense_id": "s1",
+        "distinction": "so 是连词，可以直接连分句，口语通用；consequently 是副词，需要分号，且语域正式。闲话说 It rained, so we stayed in；报告写 It rained; consequently, the event was cancelled。用 consequently 讲日常小事会显得小题大做。",
+        "l1_interference": "*The bus was late consequently I missed the film.* → The bus was late, so I missed the film."
+      },
+      {
+        "with": "as a result",
+        "sense_id": "s1",
+        "distinction": "几乎同义，as a result 更口语、位置也灵活（可放句末：We lost a day as a result）；consequently 只能放句首或分号后，且更书面。两者都不要求结果一定是坏事，但 consequently 在实际语料里偏负面。",
+        "l1_interference": "*We lost a day of work, consequently.* （句末位置）→ We lost a day of work as a result."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 5,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.51,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(4+5+4+4+4+1)/6=3.67 → D0=1+0.9×3.67=4.30；S0=2.5×e^(-0.35×(3.67-2))=1.39d，取 1.51d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

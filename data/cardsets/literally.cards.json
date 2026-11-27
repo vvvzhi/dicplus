@@ -1,0 +1,66 @@
+{
+  "headword": "literally",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "强调「我说的不是比喻，是真背着」——标记字面义的副词是？",
+      "answer": "literally",
+      "distractors": [
+        { "word": "figuratively", "why_wrong": "figuratively 是「按比喻」，正好相反" },
+        { "word": "actually", "why_wrong": "actually 管事实与预期的差，不管字面与比喻的差" },
+        { "word": "basically", "why_wrong": "basically 是概括要点，不标记字面义" }
+      ],
+      "grading": ["是否给出 literally", "是否知道它本职是「关掉比喻」", "是否与 figuratively 对立区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Don't take that ____—it's a joke.",
+      "answer": "literally",
+      "distractors": [
+        { "word": "actually", "why_wrong": "take sth actually 不成搭配；这里说的是读法不是真假" },
+        { "word": "basically", "why_wrong": "basically 表概括，与「照字面理解」无关" },
+        { "word": "obviously", "why_wrong": "obviously 表显而易见，与读法无关" }
+      ],
+      "grading": ["take sth literally 固定搭配", "语义是「照字面理解」", "没有写成 *take that literal*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：体育报道，说明他真的是把全队背在背上，不是比喻。用 literally 写一句。",
+      "answer": "He literally carried the whole team on his back.",
+      "distractors": [],
+      "grading": ["literally 紧贴动词或置于动词前", "语境明确是反比喻（有 on his back 佐证）", "没有与 actually 混用"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "口语里夸张地说「我笑得简直要死了」——当强调词用的副词是？",
+      "answer": "literally",
+      "distractors": [
+        { "word": "really", "why_wrong": "really 也能强调，但没有 literally 那种「夸张到不像字面」的味道" },
+        { "word": "actually", "why_wrong": "actually 是纠正预期，不是加强夸张" },
+        { "word": "obviously", "why_wrong": "obviously 表不言自明，与夸张无关" }
+      ],
+      "grading": ["是否给出 literally", "是否知道这是口语强调用法", "是否知道正式写作里应避开"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "There were ____ a thousand people in the queue.",
+      "answer": "literally",
+      "distractors": [
+        { "word": "actually", "why_wrong": "actually 表纠正预期，夸张数量不用它" },
+        { "word": "basically", "why_wrong": "basically 表概括，不加强数量" },
+        { "word": "obviously", "why_wrong": "obviously 表不言自明，与夸张语气不合" }
+      ],
+      "grading": ["literally + 数量短语", "读出夸张语气", "知道这是口语用法、正式文章慎用"],
+      "conceal_until_answer": true
+    }
+  ]
+}

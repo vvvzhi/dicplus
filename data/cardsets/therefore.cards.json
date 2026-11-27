@@ -1,0 +1,38 @@
+{
+  "headword": "therefore",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "样本太小，所以结论要谨慎——由前提出结论的书面副词是？",
+      "answer": "therefore",
+      "distractors": [
+        { "word": "so", "why_wrong": "so 是连词、口语通用；书面要引出结论且用分号时用 therefore" },
+        { "word": "however", "why_wrong": "however 是转折，样本小与结论谨慎是顺承不是相反" },
+        { "word": "nevertheless", "why_wrong": "nevertheless 要求前句让步后结论不变，这里是由前提推出结论" }
+      ],
+      "grading": ["是否给出 therefore", "是否知道它引出结论而非原因", "是否与 so 的语域/词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The sample is too small; ____, the results should be treated with caution.",
+      "answer": "therefore",
+      "distractors": [
+        { "word": "so", "why_wrong": "so 是连词，不能跟在分号后面" },
+        { "word": "because", "why_wrong": "because 后面接原因，这里后面是结论" },
+        { "word": "consequently", "why_wrong": "语法可通，但这里讲的是推理而非实际发生的负面后果" }
+      ],
+      "grading": ["分号 + therefore + 逗号 + 完整句", "方向是前提→结论", "没有写成 *Because the sample is small, therefore ...*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：人事通知，说明他错过了截止日期，因此申请未被考虑。用 therefore 写两句。",
+      "answer": "He missed the deadline. Therefore, his application was not considered.",
+      "distractors": [],
+      "grading": ["therefore 起句或跟在分号后，均带逗号", "前句是前提、后句是结论", "没有用逗号直接连两个分句"],
+      "conceal_until_answer": true
+    }
+  ]
+}

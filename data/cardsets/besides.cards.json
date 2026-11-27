@@ -1,0 +1,75 @@
+{
+  "headword": "besides",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「除了房租，我们还要付停车费」——表示「加进来、另外还有」的介词是？",
+      "answer": "besides",
+      "distractors": [
+        { "word": "except", "why_wrong": "except 是排除，用它就变成「停车费不算」，与「还要付」相反" },
+        { "word": "except for", "why_wrong": "except for 同样是排除，把要付的项目划掉了" },
+        { "word": "apart from", "why_wrong": "apart from 加减两可（既可当 besides 也可当 except），表达开销时会让人读不准" }
+      ],
+      "grading": ["是否给出 besides", "是否知道它是「加」不是「减」", "是否与 except 的排除义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ the rent, we also pay for parking.",
+      "answer": "besides",
+      "distractors": [
+        { "word": "except", "why_wrong": "句子后半有 also，说明房租照付，except 会把房租排除掉" },
+        { "word": "except for", "why_wrong": "同上，排除义与 also 矛盾" },
+        { "word": "but", "why_wrong": "but 作介词是「除……之外（没有）」的排除义，此处是「还有」" }
+      ],
+      "grading": ["besides + 名词", "与句末 also 的方向一致（都是加）", "没有写成 *besides of the rent*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：跟朋友算租房开销，说明除了房租还要付停车费。用 besides 写一句。",
+      "answer": "Besides the rent, we also pay for parking.",
+      "distractors": [],
+      "grading": ["besides 后直接接名词，不加 of", "语义是「另外还有」，不是「除了这个没有」", "没有写成 *Besides of the rent*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "拒绝邀约时补一条次要理由：「再说，还下着雨呢」——句首的这个副词是？",
+      "answer": "besides",
+      "distractors": [
+        { "word": "moreover", "why_wrong": "moreover 是书面论证用语，随口的拒绝理由用它太正式" },
+        { "word": "however", "why_wrong": "however 是转折，而这里是在原结论上再加一条支持理由" },
+        { "word": "therefore", "why_wrong": "therefore 表推论，下雨不是「不想出门」推出来的结论" }
+      ],
+      "grading": ["是否给出 besides", "是否读出这是口语的「况且、再说」", "是否知道它在句首要带逗号"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I don't want to go out. ____, it's raining.",
+      "answer": "besides",
+      "distractors": [
+        { "word": "moreover", "why_wrong": "语法可通，但日常对话用 moreover 像在念报告" },
+        { "word": "however", "why_wrong": "下雨是支持「不出门」的理由，不该转折" },
+        { "word": "therefore", "why_wrong": "下雨不是从「不想出门」推出的结论，而是另一条理由" }
+      ],
+      "grading": ["句号/分号 + besides + 逗号 + 完整句", "读出「况且」的补充语气", "没有写成 *Besides it's raining*（漏逗号）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：朋友劝你现在打电话，你说太晚了，况且她多半已经睡了。用 besides 写两句。",
+      "answer": "It's too late to call her now. Besides, she's probably asleep.",
+      "distractors": [],
+      "grading": ["besides 独立起句并带逗号", "补的是一条次要理由，不是结论", "语域是口语，没有用 moreover"],
+      "conceal_until_answer": true
+    }
+  ]
+}

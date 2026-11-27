@@ -1,0 +1,38 @@
+{
+  "headword": "hence",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "「这工具是用来切的，因此得名」——后面直接接一个名词短语表示结果的书面副词是？",
+      "answer": "hence",
+      "distractors": [
+        { "word": "therefore", "why_wrong": "therefore 后面必须是完整句子，接 the name 不成句" },
+        { "word": "thus", "why_wrong": "thus 更常接 -ing 分词，接名词短语不如 hence 自然" },
+        { "word": "consequently", "why_wrong": "consequently 也只能接完整句子" }
+      ],
+      "grading": ["是否给出 hence", "是否知道 hence 可直接接名词", "是否与 therefore 的完整句要求区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The tool is used for cutting; ____ the name.",
+      "answer": "hence",
+      "distractors": [
+        { "word": "therefore", "why_wrong": "therefore 后面只有一个名词短语，不成句，语法上站不住" },
+        { "word": "thus", "why_wrong": "语法可通但不如 hence 地道；thus the name 在母语语料里极少" },
+        { "word": "so", "why_wrong": "so 是连词，接名词短语会把句子截断" }
+      ],
+      "grading": ["分号 + hence + 名词短语（无动词）", "中文能补成「因此得名」", "没有硬加动词写成 *hence it is the name*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：经营分析，说明需求大幅下降，因此生产延迟。用 hence 写两句，第二句只用一个名词短语。",
+      "answer": "Demand has fallen sharply. Hence the delay in production.",
+      "distractors": [],
+      "grading": ["hence 后只接名词短语，不加动词", "hence 独立起句或跟在分号后", "语义是因果结果，不是推论标记的完整句"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "headword": "basically",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "「说到底，整个系统得重建」——抓要点、略细节的副词是？",
+      "answer": "basically",
+      "distractors": [
+        { "word": "mostly", "why_wrong": "mostly 表比例（大部分），暗示还有例外，不是抓要点" },
+        { "word": "generally", "why_wrong": "generally 表「通常、一般情况下」，可被反例推翻" },
+        { "word": "essentially", "why_wrong": "essentially 强调性质层面，且更书面；口语概括用 basically" }
+      ],
+      "grading": ["是否给出 basically", "是否读出「概括要点」而非「程度」", "是否与 mostly 的比例义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____, the whole system needs rebuilding.",
+      "answer": "Basically",
+      "distractors": [
+        { "word": "Mostly", "why_wrong": "mostly 会暗示「大部分要重建、还有小部分不用」，与本句的概括不符" },
+        { "word": "Generally", "why_wrong": "generally 表「通常」，本句说的是本质判断不是惯例" },
+        { "word": "Obviously", "why_wrong": "obviously 表显而易见，本句没有「你该知道」的意思" }
+      ],
+      "grading": ["句首 Basically + 逗号", "语义是概括要点", "没有用 mostly 暗示例外"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：技术评审开场先给结论，整个系统得重建，细节后面再说。用 basically 写一句。",
+      "answer": "Basically, the whole system needs rebuilding.",
+      "distractors": [],
+      "grading": ["basically 置于句首并带逗号", "后面跟的是结论/要点", "没有把它当程度副词修饰形容词"],
+      "conceal_until_answer": true
+    }
+  ]
+}

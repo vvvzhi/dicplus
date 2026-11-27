@@ -1,0 +1,38 @@
+{
+  "headword": "moreover",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "写论文要补一条同方向的理由，把论证再加一层砝码——这个书面连接副词是？",
+      "answer": "moreover",
+      "distractors": [
+        { "word": "however", "why_wrong": "however 是引出相反情况，方向正好反了" },
+        { "word": "therefore", "why_wrong": "therefore 是从前提推结论，不是再加一条并列的理由" },
+        { "word": "besides", "why_wrong": "besides 也能补理由，但偏口语、带「况且」的随意感，写论文用它会显得不正式" }
+      ],
+      "grading": ["是否给出 moreover", "是否知道它只加同方向的论点", "是否与 however 的方向区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The location is convenient; ____, the rent is well below the market rate.",
+      "answer": "moreover",
+      "distractors": [
+        { "word": "however", "why_wrong": "后半句是有利信息，与「地段方便」同向，不该转折" },
+        { "word": "therefore", "why_wrong": "租金低不是地段方便的结果，两者是并列的两条优点" },
+        { "word": "nevertheless", "why_wrong": "nevertheless 要求前句已承认不利事实，这里前句是优点" }
+      ],
+      "grading": ["分号 + moreover + 逗号 + 完整句", "读出一条并列的支持理由，不是结果", "没有写成 *; moreover the rent*（漏逗号）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：论文评审意见，先指出数据量小，再补一条同方向的缺陷「只覆盖两个城市」。用 moreover 写两句。",
+      "answer": "The data set is small; moreover, it covers only two cities.",
+      "distractors": [],
+      "grading": ["moreover 前用分号或句号，后加逗号", "第二条与前一条同向（都是缺陷）", "没有写成 *Moreover the data set is small, it covers ...*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

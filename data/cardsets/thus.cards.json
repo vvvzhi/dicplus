@@ -1,0 +1,66 @@
+{
+  "headword": "thus",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "论文里要把结果压进同一个句子：「桥封了，司机因此只能绕远路」——能直接接分词表示结果的书面副词是？",
+      "answer": "thus",
+      "distractors": [
+        { "word": "therefore", "why_wrong": "therefore 后面必须接完整句子，不能直接接分词" },
+        { "word": "hence", "why_wrong": "hence 偏好直接接名词短语（hence the delay），接分词不自然" },
+        { "word": "so", "why_wrong": "so 是连词，不能先逗号再直接接 -ing 分词" }
+      ],
+      "grading": ["是否给出 thus", "是否知道 thus 可接分词压缩句子", "是否与 therefore 的句法限制区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The bridge was closed, ____ forcing drivers to take a long detour.",
+      "answer": "thus",
+      "distractors": [
+        { "word": "therefore", "why_wrong": "therefore 不能直接接分词，必须另起一个完整句" },
+        { "word": "hence", "why_wrong": "hence 接分词不自然，它更常接名词短语" },
+        { "word": "consequently", "why_wrong": "consequently 同样只能接完整句" }
+      ],
+      "grading": ["thus + -ing 分词", "逗号位置正确（thus 前有逗号、后无逗号）", "读出的结果是动作而非名词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：实验说明，先加热样品，借此除去水分。用 thus + 分词把两句压成一句（英文）。",
+      "answer": "First heat the sample, thus removing any moisture.",
+      "distractors": [],
+      "grading": ["thus 后接 -ing 分词", "一个句子里同时容纳原因与结果", "没有写成 *thus to remove* 或 *thus remove*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "手工教学里说「这样拿针，把线搭在拇指上」——表示「以这种方式」的书面副词是？",
+      "answer": "thus",
+      "distractors": [
+        { "word": "therefore", "why_wrong": "therefore 只表推论，不能表示「以这种方式」" },
+        { "word": "hence", "why_wrong": "hence 表结果或「从此」，没有「这样做」的方式义" },
+        { "word": "so", "why_wrong": "so 表结果或程度，不表示「照这个做法」" }
+      ],
+      "grading": ["是否给出 thus", "是否读出后面跟的是做法而非结果", "是否知道 thus: 可引出操作步骤"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Hold the needle ____, with the thread over your thumb.",
+      "answer": "thus",
+      "distractors": [
+        { "word": "therefore", "why_wrong": "therefore 表推论，不能修饰「怎么拿」" },
+        { "word": "hence", "why_wrong": "hence 表结果，不表示姿势或方式" },
+        { "word": "consequently", "why_wrong": "consequently 表后果，与姿势说明无关" }
+      ],
+      "grading": ["thus 位于动词短语之后", "语义是方式（这样），不是结果", "没有写成 *like thus* 之类的冗余形式"],
+      "conceal_until_answer": true
+    }
+  ]
+}

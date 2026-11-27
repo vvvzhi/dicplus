@@ -1,0 +1,38 @@
+{
+  "headword": "however",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "报告里要说「方案便宜，但实施要几个月」——引出相反情况、且必须用分号隔开的书面词是？",
+      "answer": "however",
+      "distractors": [
+        { "word": "but", "why_wrong": "but 是连词，直接坐在两分句中间，前面只需逗号，不是分号" },
+        { "word": "moreover", "why_wrong": "moreover 是同方向递进「而且」，与「但要几个月」的转折相反" },
+        { "word": "although", "why_wrong": "although 是连词，要把让步塞进从句，不能这样独立成句" }
+      ],
+      "grading": ["是否给出 however", "是否知道它是副词、需分号或句号", "是否与 but 的词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The plan is cheap; ____, it will take months to implement.",
+      "answer": "however",
+      "distractors": [
+        { "word": "but", "why_wrong": "but 前不能用分号，且 but 不跟逗号后接完整句" },
+        { "word": "moreover", "why_wrong": "moreover 表递进，与「要花几个月」的不利信息方向相反" },
+        { "word": "although", "why_wrong": "although 是连词，放不进这个槽位" }
+      ],
+      "grading": ["分号 + however + 逗号 + 完整句", "语义为转折", "没有写成 *; but, it*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写邮件拒绝一个报价，「价格确实有吸引力，但交期太长」。用 however 写一句，注意标点。",
+      "answer": "The price is attractive; however, the lead time is too long.",
+      "distractors": [],
+      "grading": ["however 前用分号或句号，后加逗号", "没有写成 *However the price ...* 直接连分句", "语义为转折"],
+      "conceal_until_answer": true
+    }
+  ]
+}

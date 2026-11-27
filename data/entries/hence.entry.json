@@ -1,0 +1,93 @@
+{
+  "headword": "hence",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/hens/",
+    "amE": "/hens/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "discourse cause and inference",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "for this reason; as a consequence of what has just been said",
+      "definition_zh": "因此、所以（书面，常直接接名词或短语）",
+      "register": ["正式"],
+      "grammar": {
+        "colligation": ["句子; hence, 句子", "hence + 名词", "hence the + 名词"]
+      },
+      "examples": [
+        {
+          "en": "The tool is used for cutting; hence the name.",
+          "zh": "这工具是用来切的，因此得名。",
+          "context": "词源说明"
+        },
+        {
+          "en": "Demand has fallen sharply. Hence the delay in production.",
+          "zh": "需求大幅下降。因此生产出现了延迟。",
+          "context": "经营分析"
+        }
+      ],
+      "chunks": ["hence the name", "hence the delay", "and hence", "hence why"],
+      "translation_type": "近义词",
+      "note": "hence 最强的标志用法是**直接接名词**：hence the name / hence the delay —— 中间没有动词，中文必须补成「因此得名」「因此出现了延迟」。这是它和 therefore 的分界：therefore 后面必须是完整句子。另注意 hence why 在口语里被广泛使用但常被规范派批评为冗余（hence = for which reason，再加 why 就重复），正式写作改写成 hence the reason 或直接用 hence。"
+    }
+  ],
+  "memory": {
+    "core_image": "一句话说完，后面只挂一个名词就收尾。",
+    "mnemonic": {
+      "text": "hence 常出现在**句号之后紧跟一个名词**的位置：Hence the name. Hence the delay. 看到这种「句号 + hence + 名词短语」就是它。要接完整句子时，therefore 更常见——hence 接长句会显得古旧。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["therefore", "thus", "consequently", "for this reason"],
+      "antonyms": ["because"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "中古英语 hennes「从这里」，与 henceforth 同源"
+    },
+    "contrast": [
+      {
+        "with": "therefore",
+        "sense_id": "s1",
+        "distinction": "therefore 后面必须是完整句子，hence 可以直接接名词短语（hence the name）。这是最实用的区分：写完 therefore 发现后面只有一个名词，就得换成 hence。语域上两者都正式，但 hence 更老派、更常出现在学术与说明文里。",
+        "l1_interference": "*The tool is used for cutting, therefore the name.* → The tool is used for cutting; hence the name."
+      },
+      {
+        "with": "thus",
+        "sense_id": "s1",
+        "distinction": "两者都能压缩句子，但 thus 接分词（thus forcing detours），hence 接名词（hence the delay）。因此：结果是一个动作 → thus + -ing；结果是一个名词性的事 → hence + 名词。",
+        "l1_interference": "*The bridge closed, hence forcing drivers to detour.* → The bridge closed, thus forcing drivers to detour."
+      },
+      {
+        "with": "so",
+        "sense_id": "s1",
+        "distinction": "so 是连词，能把两个完整句子连起来，口语通用；hence 是副词，且偏好接名词短语。日常对话用 hence 会像在念说明书。另外 hence 有「从现在起」的旧用法（henceforth），so 完全没有。",
+        "l1_interference": "*The demand fell, hence we delayed production.* （口语陈述，且后面是完整句）→ The demand fell, so we delayed production."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 5,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4.00,
+      "derivation": "mean=(4+5+2+3+4+1)/6=3.17 → D0=1+0.9×3.17=3.85，取 4.00；S0=2.5×e^(-0.35×(3.17-2))=1.66d，取 1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

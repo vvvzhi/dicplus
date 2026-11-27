@@ -1,0 +1,93 @@
+{
+  "headword": "nevertheless",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌnev.ə.ðəˈles/",
+    "amE": "/ˌnev.ɚ.ðəˈles/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "discourse contrast and addition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "despite what has just been said; in spite of that",
+      "definition_zh": "尽管如此、然而（前面已承认不利情况，后面仍然转折）",
+      "register": ["正式"],
+      "grammar": {
+        "colligation": ["句子; nevertheless, 句子", "句子. Nevertheless, 句子"]
+      },
+      "examples": [
+        {
+          "en": "The plan is expensive. Nevertheless, we should adopt it.",
+          "zh": "这个方案很贵。尽管如此，我们还是应该采用它。",
+          "context": "决策会"
+        },
+        {
+          "en": "The evidence is thin; nevertheless, the claim deserves a hearing.",
+          "zh": "证据薄弱；尽管如此，这个主张仍值得一听。",
+          "context": "学术讨论"
+        }
+      ],
+      "chunks": ["nevertheless, ...", "; nevertheless, ...", "but nevertheless"],
+      "translation_type": "近义词",
+      "note": "nevertheless 的前一句必须先摆出一个**不利或相反的事实**，它的作用是「这些都承认，但结论不变」。如果前句只是中性陈述，用 however 更自然。它与 however 一样是副词，不能直接连分句——*Nevertheless the plan is expensive, we should adopt it* 是错的。中文「尽管如此」正好对应它的前提要求，「然而」则更宽，两种情况都能盖。拼写注意：never + the + less，三个部分连写，中间没有空格或连字符。"
+    }
+  ],
+  "memory": {
+    "core_image": "秤已经压在不利的一侧了，手还是把结论扳回来。",
+    "mnemonic": {
+      "text": "never + the + less：一点也不「更少」——不管前面摆了多少坏消息，我的判断一点没减轻。所以它必须跟在一个让步之后：前句若是中性描述，那就是用错了词。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["nonetheless", "even so", "however", "all the same"],
+      "antonyms": ["therefore", "consequently"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "never + the + less，less 表「减少」"
+    },
+    "contrast": [
+      {
+        "with": "however",
+        "sense_id": "s1",
+        "distinction": "however 只要前后相反就能用；nevertheless 还额外要求前句是让步或不利事实。The flat is cheap; however, it is far from the station 前句不是让步，用 however 对；The flat is expensive. Nevertheless, we should take it 前句是让步，用 nevertheless 更贴。两者都是副词、都要分号。",
+        "l1_interference": "*The flat is cheap. Nevertheless, it is far from the station.* （前句不是让步，只是中性描述）→ The flat is cheap. However, it is far from the station."
+      },
+      {
+        "with": "although",
+        "sense_id": "s1",
+        "distinction": "although 把让步放在从句里、转折在主句，一个句子解决；nevertheless 让让步与转折分属两句，转折更重。同一层意思：Although the plan is expensive, we should adopt it = The plan is expensive. Nevertheless, we should adopt it。中文「虽然……但是……」的叠加在英文里只能留一个。",
+        "l1_interference": "*Although the plan is expensive, nevertheless we should adopt it.* → Although the plan is expensive, we should adopt it. / The plan is expensive. Nevertheless, we should adopt it."
+      },
+      {
+        "with": "therefore",
+        "sense_id": "s1",
+        "distinction": "方向相反：nevertheless 是「前面那样，结论仍然不变」（转折），therefore 是「因为前面那样，所以结论如此」（推论）。中文「因此」与「尽管如此」不会混，但两个词都出现在书面长句里，读快了容易看反，从而把论证方向读反。",
+        "l1_interference": "*The evidence is thin, therefore the claim deserves a hearing.* （证据薄弱却仍值得一听，是转折）→ The evidence is thin; nevertheless, the claim deserves a hearing."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 5,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.62,
+      "initial_difficulty": 4.20,
+      "derivation": "mean=(3+5+4+3+4+1)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×(3.33-2))=1.57d，取 1.62d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

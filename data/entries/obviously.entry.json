@@ -1,0 +1,93 @@
+{
+  "headword": "obviously",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈɒb.vi.əs.li/",
+    "amE": "/ˈɑːb.vi.əs.li/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "discourse markers",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to say that something is easy to see or understand, and that the other person should agree",
+      "definition_zh": "显然、明显地（说话人认为不言自明，期待对方同意）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["Obviously, 句子", "obviously + 动词/形容词"]
+      },
+      "examples": [
+        {
+          "en": "Obviously, we can't finish this by Friday.",
+          "zh": "显然，我们周五前做不完。",
+          "context": "项目会"
+        },
+        {
+          "en": "She was obviously upset about it.",
+          "zh": "她显然为这事不高兴。",
+          "context": "观察"
+        }
+      ],
+      "chunks": ["Obviously, ...", "quite obviously", "obviously not", "as is obviously the case"],
+      "translation_type": "近义词",
+      "note": "obviously 有一个语用陷阱：它把「这很明显」当成双方共识，所以对方若其实不知道、或不同意，就会感到被居高临下地对待。对上级、客户、陌生人说 Obviously 常被理解为「这你都不懂」。安全替代：Clearly（更中性）、Of course（承认对方本来就知道）、或直接删掉。另注意它修饰的是「显而易见」这件事，不是「程度很高」——*obviously very good* 里 obviously 不是说 good 的程度，而是说这件事明显。"
+    }
+  ],
+  "memory": {
+    "core_image": "一样东西摆在房间正中央，谁都绕不过去。",
+    "mnemonic": {
+      "text": "obvious 是「挡在路上的」——in + via（路）→ 挡路 → 显而易见。obviously 就是「这不挡在路中间嘛」。它默认对方也看得见，所以对不熟的人用会显得在教训人。要不冒犯，就换成 clearly，或者干脆不说。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["clearly", "evidently", "of course", "plainly"],
+      "antonyms": ["surprisingly", "arguably"],
+      "hyponyms": [],
+      "derivatives": ["obvious", "obviousness"],
+      "root_affix": "ob-（对着）+ via（路）→ obvious「挡在路上的」"
+    },
+    "contrast": [
+      {
+        "with": "clearly",
+        "sense_id": "s1",
+        "distinction": "两者都表「明显」，但 clearly 只陈述「证据清楚」，不预设对方同意；obviously 预设「你也该同意」。所以对上级、客户改 clearly 立刻少一层冒犯：Clearly, we can't finish by Friday 是说明情况；Obviously, we can't 是「这还用说」。",
+        "l1_interference": "*Obviously, you didn't read the email.* （对同事说，带指责）→ Clearly, the email may not have reached you."
+      },
+      {
+        "with": "of course",
+        "sense_id": "s1",
+        "distinction": "of course 承认「这是理所当然、你本来就知道」，语气更接近「当然啦」，也可以单纯表示同意；obviously 更强调「证据摆在眼前」。争论时 of course 常被当成敷衍（Of course you're right），obviously 常被当成居高临下。两者在正式写作里都该少用。",
+        "l1_interference": "*Of course, the data is wrong.* （其实在强调证据明显，不是在说理所当然）→ Obviously, the data is wrong. / Clearly, the data is wrong."
+      },
+      {
+        "with": "apparently",
+        "sense_id": "s1",
+        "distinction": "apparently 是「据说是、看起来」——说话人**不担保**真实性；obviously 是「明显如此」——说话人**担保**。Apparently he resigned 是「据说他辞职了」；Obviously he resigned 是「他辞职这事明摆着」。中文「显然」对应后者，「听说」对应前者，不能互换。",
+        "l1_interference": "*Obviously he resigned, according to the news.* （消息来源不明，不该担保）→ Apparently he resigned, according to the news."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 5,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(2+5+3+4+4+1)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×(3.17-2))=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

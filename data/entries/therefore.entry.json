@@ -1,0 +1,111 @@
+{
+  "headword": "therefore",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈðeə.fɔːr/",
+    "amE": "/ˈðer.fɔːr/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "discourse cause and inference",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "for that reason; as a result of what has just been said",
+      "definition_zh": "因此、所以（由前面的内容推出结论）",
+      "register": ["正式"],
+      "grammar": {
+        "colligation": ["句子; therefore, 句子", "句子. Therefore, 句子", "and therefore"]
+      },
+      "examples": [
+        {
+          "en": "The sample is too small; therefore, the results should be treated with caution.",
+          "zh": "样本太小；因此，结果需要谨慎看待。",
+          "context": "论文"
+        },
+        {
+          "en": "He missed the deadline. Therefore, his application was not considered.",
+          "zh": "他错过了截止日期。因此，他的申请没有被考虑。",
+          "context": "人事"
+        }
+      ],
+      "chunks": ["; therefore, ...", "therefore, ...", "and therefore", "therefore not"],
+      "translation_type": "近义词",
+      "note": "therefore 是副词，不是连词——和 however 一样，不能直接连两个分句：*The sample is small therefore the results are weak* 是错的，要加分号或断句。它是**推论**标记（从前提出结论），不是单纯的原因标记：表原因用 because（后接原因），therefore 后面接的是结论。中文「所以」在口语里既能连句又能引出结论，英文 so 才承担口语连句，therefore 只适合书面。"
+    }
+  ],
+  "memory": {
+    "core_image": "一条推论链的最后一环，前面推到这里，所以得出。",
+    "mnemonic": {
+      "text": "there + fore（before 的古体）：在「那之前」的东西已经摆好了，所以现在得出这个结论。它永远站在结论前面，前面那句是前提。跟 because 反着记：because 后面是原因，therefore 后面是结果。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["thus", "hence", "consequently", "as a result", "so"],
+      "antonyms": ["because", "however"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "there + fore（古英语「在前」）"
+    },
+    "contrast": [
+      {
+        "with": "so",
+        "sense_id": "s1",
+        "distinction": "so 是连词，可以直接连接两个分句，口语通用；therefore 是副词，需要分号或句号，且只用于书面。日常对话说 It was raining, so we stayed in；写报告才说 It was raining; therefore, we stayed in。用 therefore 讲闲话，语气会突然变得像在念公文。",
+        "l1_interference": "*It was raining therefore we stayed in.* → It was raining, so we stayed in. / It was raining; therefore, we stayed in."
+      },
+      {
+        "with": "because",
+        "sense_id": "s1",
+        "distinction": "方向相反：because 后面接**原因**，therefore 后面接**结果**。中文「因为……所以……」可以同句出现，英文一句里只能选一头：Because the sample was small, the results are weak / The sample was small; therefore, the results are weak。*Because ..., therefore ...* 是典型的中式叠加。",
+        "l1_interference": "*Because the sample was small, therefore the results are weak.* → Because the sample was small, the results are weak. / The sample was small; therefore, the results are weak."
+      },
+      {
+        "with": "consequently",
+        "sense_id": "s1",
+        "distinction": "therefore 是逻辑推论（前提成立则结论成立），consequently 是实际后果（强调「结果出了问题」）。数学证明用 therefore；描述事故链用 consequently。两者语域都偏正式，但 consequently 更常带负面结果。",
+        "l1_interference": "*The server crashed, therefore we lost a day of work.* （强调实际后果）→ The server crashed; consequently, we lost a day of work."
+      },
+      {
+        "with": "thus",
+        "sense_id": "s1",
+        "distinction": "therefore 后面只能接完整句子；thus 可以直接接分词（thus forcing detours），把结果压进同一句。therefore 是纯逻辑推论标记，thus 更常用来压缩句子，且更书面。同一层意思：The bridge closed; therefore, drivers took a detour = The bridge closed, thus forcing drivers to take a detour。",
+        "l1_interference": "*The bridge closed, therefore forcing drivers to detour.* → The bridge closed, thus forcing drivers to detour."
+      },
+      {
+        "with": "hence",
+        "sense_id": "s1",
+        "distinction": "therefore 必须接完整句子，hence 可以直接接名词短语（hence the delay）。写完 therefore 发现后面只有一个名词，就得换成 hence。两者都正式，但 hence 更老派、更常出现在说明文与学术写作里。",
+        "l1_interference": "*The demand fell, therefore the delay.* → The demand fell; hence the delay."
+      },
+      {
+        "with": "nevertheless",
+        "sense_id": "s1",
+        "distinction": "方向相反：therefore 顺着前提推结论，nevertheless 承认前提但结论不变。读论证时这两个词决定整段往哪个方向走——把 nevertheless 读成 therefore，会把「尽管这样，仍然」理解成「因为这样，所以」，结论正好读反。",
+        "l1_interference": "*The evidence is thin, therefore the claim deserves a hearing.* （证据薄弱却仍值得一听，是转折）→ The evidence is thin; nevertheless, the claim deserves a hearing."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 5,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.62,
+      "initial_difficulty": 4.20,
+      "derivation": "mean=(2+5+3+3+5+1)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×(3.17-2))=1.66d，取 1.62d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "headword": "consequently",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "服务器崩了，结果我们损失了一天工时——强调实际后果（多为负面）的书面副词是？",
+      "answer": "consequently",
+      "distractors": [
+        { "word": "therefore", "why_wrong": "therefore 是中性推论（前提→结论），不强调已发生的坏后果" },
+        { "word": "however", "why_wrong": "however 是转折，崩溃与损失是顺承的后果" },
+        { "word": "nevertheless", "why_wrong": "nevertheless 要前句让步后结论不变，这里后果是直接跟着来的" }
+      ],
+      "grading": ["是否给出 consequently", "是否读出「后果」而非「推论」", "是否知道它常接负面结果"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The server crashed; ____, we lost a day of work.",
+      "answer": "consequently",
+      "distractors": [
+        { "word": "so", "why_wrong": "so 是连词，不能跟在分号后面" },
+        { "word": "therefore", "why_wrong": "语法可通，但这里是实际后果而非逻辑推论，therefore 会弱化损失" },
+        { "word": "hence", "why_wrong": "hence 偏好接名词短语，接完整句不如 consequently 常见" }
+      ],
+      "grading": ["分号 + consequently + 逗号 + 完整句", "读出一条因果链的实际后果", "没有写成 *consequently we lost*（漏逗号）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：事故复盘，他无视了警告，结果项目失败。用 consequently 写两句。",
+      "answer": "He ignored the warnings. Consequently, the project failed.",
+      "distractors": [],
+      "grading": ["consequently 起句或跟在分号后并带逗号", "结果是负面且已发生", "没有用逗号直接连两个分句"],
+      "conceal_until_answer": true
+    }
+  ]
+}

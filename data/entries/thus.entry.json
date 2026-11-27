@@ -1,0 +1,125 @@
+{
+  "headword": "thus",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ðʌs/",
+    "amE": "/ðʌs/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "discourse cause and inference",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "as a result of what has just been said or mentioned",
+      "definition_zh": "因此、从而（引出结果或结论，书面）",
+      "register": ["正式"],
+      "grammar": {
+        "colligation": ["句子; thus, 句子", "thus + 分词/形容词", "thus far"]
+      },
+      "examples": [
+        {
+          "en": "The two variables are correlated; thus, one may predict the other.",
+          "zh": "这两个变量相关；因此可以据一个预测另一个。",
+          "context": "论文"
+        },
+        {
+          "en": "The bridge was closed, thus forcing drivers to take a long detour.",
+          "zh": "桥封了，司机因此只能绕远路。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": ["thus, ...", "thus + -ing", "thus far", "and thus"],
+      "translation_type": "近义词",
+      "note": "thus 有个 therefore 没有的本事：可以直接接分词（thus forcing drivers to detour），把结果压进同一个句子，这是学术写作里最常用的形态。另有一个固定短语 thus far = 迄今为止，此时 thus 不是「因此」——*Thus far, we have no evidence* 是「至今没有证据」，不是「因此很远」。thus 也比 therefore 更书面，口语里几乎不出现。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "in this way; like this",
+      "definition_zh": "这样、如此（表示方式，常见于 thus 放在句首说明做法）",
+      "register": ["正式"],
+      "grammar": {
+        "colligation": ["thus + 句子", "do sth thus", "thus:"]
+      },
+      "examples": [
+        {
+          "en": "Hold the needle thus, with the thread over your thumb.",
+          "zh": "这样拿针，把线搭在拇指上。",
+          "context": "手工教学"
+        },
+        {
+          "en": "The procedure is as follows: first heat the sample, thus removing any moisture.",
+          "zh": "步骤如下：先加热样品，这样就能除去水分。",
+          "context": "实验说明"
+        }
+      ],
+      "chunks": ["thus:", "do sth thus", "thus described"],
+      "translation_type": "近义词",
+      "note": "这个义项的 thus 是「以这种方式」，不是「因此」——两者在句法上很像（都放句首、后面接内容），区别在于后面说的是**做法**还是**结果**。Thus: heat the sample 是「这样做」，不是「所以加热样品」。中文「这样」正好承担这一层，所以翻译时看到「这样」先想 thus，看到「因此」先想 therefore。"
+    }
+  ],
+  "memory": {
+    "core_image": "一根短箭头，从前句直接指到结果。",
+    "mnemonic": {
+      "text": "thus 很短，所以它能把结果塞进同一个句子：thus forcing ...，这是它比 therefore 灵活的地方。另一种读法「这样」也短——Thus: 后面跟的是操作步骤。判断依据是后面接的是结果还是做法：结果→因此，做法→这样。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["therefore", "hence", "consequently", "in this way"],
+      "antonyms": ["because"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 þus「这样」"
+    },
+    "contrast": [
+      {
+        "with": "therefore",
+        "sense_id": "s1",
+        "distinction": "therefore 只能接完整句子；thus 可以直接接分词或形容词短语（thus forcing / thus making it clear），把结果并进同一句。学术写作里 therefore 偏逻辑推论，thus 更常用来压缩句子。语域上 both 都正式，但 thus 更冷、更像论文。",
+        "l1_interference": "*The bridge was closed, therefore forcing drivers to detour.* → The bridge was closed, thus forcing drivers to detour."
+      },
+      {
+        "with": "hence",
+        "sense_id": "s1",
+        "distinction": "两者都能接省略结构，但 hence 更常直接接名词（hence the name / hence the delay），thus 更常接分词。hence 的时间感更强（「从今往后」也可），thus 没有。书面语里 hence 更老派一些。",
+        "l1_interference": "*The tool is used for cutting, thus the name.* → The tool is used for cutting, hence the name."
+      },
+      {
+        "with": "so",
+        "sense_id": "s1",
+        "distinction": "so 是连词、口语、能直接连分句；thus 是副词、书面、要分号。同一句意思两种说法：The sample was small, so the results are weak / The sample was small; thus, the results are weak。日常说话用 thus 会显得在念实验报告。",
+        "l1_interference": "*The sample was small thus the results are weak.* → The sample was small, so the results are weak."
+      },
+      {
+        "with": "therefore",
+        "sense_id": "s2",
+        "distinction": "「这样」义的 thus 后面接做法，因此义的 therefore 后面接结果。中文「如此」两义都能盖，所以翻译时要看后文：若下文是操作指令（热样品、拿针、接线），是 thus = 这样；若是判断或结论，是 therefore = 因此。",
+        "l1_interference": "*Heat the sample, therefore removing the moisture.* （想说「这样就能除水」，是方式不是推论）→ Heat the sample, thus removing the moisture."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 5,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4.00,
+      "derivation": "mean=(3+5+2+3+4+2)/6=3.17 → D0=1+0.9×3.17=3.85，取 4.00；S0=2.5×e^(-0.35×(3.17-2))=1.66d，取 1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

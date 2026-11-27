@@ -1,0 +1,20 @@
+{
+  "description": "第五批扩展词表。前四批都在处理「词内」问题（义项、方向、量、情态），没有一批碰过「跨句」——中文写英文时最外显的毛病不在选词，而在句子之间的连接。这批补三块：句际连接词、因果推论链、话语标记。共同点是中文常用一个「所以/而且/其实」覆盖多种逻辑关系，英文按语法功能切成不同的词，且位置与标点是硬规则。",
+  "version": "1.0.0",
+  "words": [
+    { "word": "however", "dimension": "转折与递进", "note": "副词不是连词：*However he came* 错，要分号或句号；与 but 的槽位不同" },
+    { "word": "moreover", "dimension": "转折与递进", "note": "递进第二层，书面；与 besides 都译「而且」但 besides 带「况且」的口语味" },
+    { "word": "besides", "dimension": "转折与递进", "note": "两个词性：介词「除了」、副词「而且」；副词位置固定句首" },
+    { "word": "nevertheless", "dimension": "转折与递进", "note": "让步后的转折，比 however 重；与前句必须先有让步内容" },
+
+    { "word": "therefore", "dimension": "因果与推论", "note": "推论结果，书面；与 so 的语域差；不能像 so 那样直接连句" },
+    { "word": "thus", "dimension": "因果与推论", "note": "方式/结果两义；thus far 是「至今」，不是「因此远」" },
+    { "word": "hence", "dimension": "因果与推论", "note": "书面且偏正式；hence the name 这类省略句是标志用法" },
+    { "word": "consequently", "dimension": "因果与推论", "note": "强调后果，常指不好的结果；与 therefore 的「推论」不同" },
+
+    { "word": "actually", "dimension": "话语标记", "note": "纠正预期，不是「目前」；位置不同意思不同（句首=其实，句中=竟然）" },
+    { "word": "literally", "dimension": "话语标记", "note": "字面义 vs 强调用法；被滥用的程度中文「真的」体会不到" },
+    { "word": "basically", "dimension": "话语标记", "note": "概括本质，不是「基本地」；常用来简化复杂说明" },
+    { "word": "obviously", "dimension": "话语标记", "note": "说话人认为不言自明；对上级/客户用会显得居高临下" }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "headword": "obviously",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "「显然，我们周五前做不完」——说话人认为不言自明的副词是？",
+      "answer": "obviously",
+      "distractors": [
+        { "word": "clearly", "why_wrong": "clearly 只陈述证据清楚，不预设对方同意；句子本身两者都可，但本卡要的是「这还用说」那一层" },
+        { "word": "apparently", "why_wrong": "apparently 是「据说、看起来」，说话人不担保真实性" },
+        { "word": "basically", "why_wrong": "basically 是概括要点，与「显而易见」无关" }
+      ],
+      "grading": ["是否给出 obviously", "是否读出「说话人担保且期待对方同意」", "是否与 apparently 的「不担保」区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "She was ____ upset about it—you could hear it in her voice.",
+      "answer": "obviously",
+      "distractors": [
+        { "word": "apparently", "why_wrong": "apparently 是「据说」，与后半句的「亲耳听出来」矛盾" },
+        { "word": "basically", "why_wrong": "basically 表概括，不表示证据明显" },
+        { "word": "literally", "why_wrong": "literally 管字面义，upset 没有比喻可言" }
+      ],
+      "grading": ["obviously 修饰形容词／动词", "与后面的证据（heard it）配合", "没有与 apparently 的传闻义混用"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：团队内部复盘，大家都清楚进度落后，「周五前做不完」是明摆着的事实。用 obviously 写一句。",
+      "answer": "Obviously, we can't finish this by Friday.",
+      "distractors": [],
+      "grading": ["obviously 置于句首并带逗号", "语境是内部共识，不是对客户或上级", "能说出对客户应换成 clearly 以少一层冒犯"],
+      "conceal_until_answer": true
+    }
+  ]
+}

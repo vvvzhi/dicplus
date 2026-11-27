@@ -19,6 +19,7 @@ src/
   queue.js                   到期筛选 + 交错排序
   session.js                 学习会话：出题→作答→评分→更新状态（含题型解锁）
   stats.js                   学习统计：到期预测、保留率、顽固词（纯函数）
+  coverage.js                题库覆盖度报告（义项 × 三题型，只报告不阻断）
   ui.js                      终端交互（先回忆后揭示）
   render.js                  三层折叠渲染（L1 首屏 ≤7 信息块）
   deck.js                    词条/题库/状态三层存储
@@ -43,6 +44,7 @@ tools/sample50.json          验收集词表（50 词 / 10 维度）
 tools/batch2.json            扩展集词表（12 词 / 3 维度：方向、言说、让步）
 tools/batch3.json            扩展集词表（12 词 / 3 维度：数量、程度、时体）
 tools/batch4.json            扩展集词表（12 词 / 3 维度：情态、推测、条件）
+tools/batch5.json            扩展集词表（12 词 / 3 维度：转折递进、因果推论、话语标记）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -55,6 +57,7 @@ npm run sample -- --min-coverage 100           # 验收集 50 词：覆盖率 10
 node tools/sample.js --list tools/batch2.json --min-coverage 100   # 扩展集 12 词
 node tools/sample.js --list tools/batch3.json --min-coverage 100   # 第三批 12 词
 node tools/sample.js --list tools/batch4.json --min-coverage 100   # 第四批 12 词
+node tools/sample.js --list tools/batch5.json --min-coverage 100   # 第五批 12 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -66,8 +69,8 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样六条：`npm test`、
-`npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检。每份词表各自卡 100%——第一份
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样七条：`npm test`、
+`npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -89,7 +92,7 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样六条：`npm test
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（十二处值得注意的地方）
+## 设计取舍（十四处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -142,6 +145,19 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样六条：`npm test
     `Unless stated otherwise` 各出一张填空，让错法在复习时被强制产出一次。
     12 条词条之间两两回指也补齐了，包括回指第二批的 `unless`——否则查 `unless`
     看不到 `in case`/`otherwise` 的说法。
+13. **前四批都在处理句内问题，第五批才碰跨句。** 义项、方向、量、情态都有一个共同点：
+    错在词上。而中文写英文时最外显的毛病在句子之间——中文一个「所以」既能连句也能
+    引结论，英文按词性切开：`so` 是连词、`therefore` 是副词且必须分号。同一批里
+    `however`/`moreover`/`nevertheless` 全是副词，`*However the plan is cheap, it takes months*`
+    是最高频的硬错。更细的是槽位差：`therefore` 接完整句、`thus` 接分词、`hence` 接名词
+    短语，三者不能互换。这批还第一次把**语用风险**写成规则：`obviously` 预设对方该同意，
+    对上级或客户用会被读成「这你都不懂」，所以 `contrast` 里的错误句给的是改写后的
+    `Clearly, the email may not have reached you`。
+14. **缺卡不该做成 warning，否则 `0 warning` 这条门槛失去信息量。** 前两批里有 85 个
+    义项没有搭配卡，若在 `validate` 里报 warning，一次就是 85 条，真正需要看的三两条
+    会被淹没。所以缺口单独成 `coverage` 命令：能排序、能按题型过滤、能看出补齐进度，
+    但不阻断任何流程。`validate` 管「已有的卡对不对」，`coverage` 管「该有的卡有没有」，
+    两件事分开之后各自才有信号。
 
 ## 扩展方向
 

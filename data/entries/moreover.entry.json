@@ -1,0 +1,93 @@
+{
+  "headword": "moreover",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/mɔːrˈəʊ.vər/",
+    "amE": "/mɔːrˈoʊ.vɚ/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "discourse contrast and addition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to add a further point that supports or strengthens what you have just said",
+      "definition_zh": "而且、此外（补充一条同方向的论点，语气书面）",
+      "register": ["正式"],
+      "grammar": {
+        "colligation": ["句子; moreover, 句子", "句子. Moreover, 句子"]
+      },
+      "examples": [
+        {
+          "en": "The location is convenient; moreover, the rent is well below the market rate.",
+          "zh": "地段方便；而且租金远低于市场价。",
+          "context": "看房"
+        },
+        {
+          "en": "The data set is small. Moreover, it covers only two cities.",
+          "zh": "数据量很小。此外，它只覆盖了两个城市。",
+          "context": "论文评审"
+        }
+      ],
+      "chunks": ["; moreover, ...", "moreover, ...", "and moreover"],
+      "translation_type": "近义词",
+      "note": "moreover 加的是**同方向**的第二条理由，作用是把论证推得更重，不能用来引入反面情况。它和 however 一样是副词，要分号或句号隔开，不能直接连分句。语域偏正式：日常对话说而且用 besides / on top of that / plus，用 moreover 会显得像在读报告。中文「而且」可以连接词与词（又便宜而且好用），英文 moreover 只能连接句子——词与词之间用 and。"
+    }
+  ],
+  "memory": {
+    "core_image": "往已经压了砝码的秤上再加一块，同一侧。",
+    "mnemonic": {
+      "text": "more + over：在已有的之上再「多」一层——所以它永远是同方向的加强，不能翻案。看到 moreover 先确认：后面这句和前一句是不是同一立场？是，才用它；不是，那该用 however / nevertheless。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["furthermore", "in addition", "besides", "what is more"],
+      "antonyms": ["however", "nevertheless"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "more + over，over 表「在此之上」"
+    },
+    "contrast": [
+      {
+        "with": "besides",
+        "sense_id": "s1",
+        "distinction": "两者都译「而且」，但 moreover 是书面论证用语，besides 口语且常带「况且、再说」的不耐烦感（Besides, it's too late anyway）。写论文用 moreover，写邮件催人用 besides。另一个区别：besides 还可作介词「除了」（besides the rent），moreover 没有这一用法。",
+        "l1_interference": "*Moreover the rent, we also pay for parking.* → Besides the rent, we also pay for parking."
+      },
+      {
+        "with": "however",
+        "sense_id": "s1",
+        "distinction": "两个都是副词、都要分号，方向相反：moreover 顺着说（再补一条支持），however 反着说（引出相反情况）。中文「而且」与「然而」不会混，但英文这两个词都以 -ever 结尾、都是长词，拼写上容易看错。",
+        "l1_interference": "*The flat is cheap; moreover, it is far from the station.* （后半句是不利信息，应转折）→ The flat is cheap; however, it is far from the station."
+      },
+      {
+        "with": "furthermore",
+        "sense_id": "s1",
+        "distinction": "几乎同义，furthermore 更常用于学术写作，且更强调「论证更进一步」；moreover 在正式书面里出现频率略低。两者可互换，但都不适合口语。",
+        "l1_interference": "*Furthermore, I also think so.* （口语表态用书面连接词）→ Besides, I think so too."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 5,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.62,
+      "initial_difficulty": 4.20,
+      "derivation": "mean=(3+5+3+3+4+1)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×(3.17-2))=1.66d，取 1.62d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

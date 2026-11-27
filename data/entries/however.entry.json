@@ -1,0 +1,99 @@
+{
+  "headword": "however",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/haʊˈev.ər/",
+    "amE": "/haʊˈev.ɚ/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "discourse contrast and addition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to introduce a statement that contrasts with something you have just said",
+      "definition_zh": "然而、但是（引出与前一句相反的陈述）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["句子; however, 句子", "句子. However, 句子", "however + 形容词/副词 + 主语 + 动词"]
+      },
+      "examples": [
+        {
+          "en": "The plan is cheap; however, it will take months to implement.",
+          "zh": "这个方案很便宜；然而，实施起来要花好几个月。",
+          "context": "项目评审"
+        },
+        {
+          "en": "However hard she tried, the door would not open.",
+          "zh": "无论她怎么使劲，门就是打不开。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": ["however, ...", "; however, ...", "however hard", "however much"],
+      "translation_type": "近义词",
+      "note": "however 是**副词**，不是连词——这是中文母语者最常踩的坑。它不能像 but 那样直接连接两个分句：*However the plan is cheap, it will take months* 是错的，要么用分号（The plan is cheap; however, it will take months），要么断成两句。中文「但是」一个词既能连接分句也能另起一句，英文这两件事由不同词性承担。另有一个完全不同的义项「无论多么」（however hard），后面紧跟形容词或副词，不跟逗号。"
+    }
+  ],
+  "memory": {
+    "core_image": "一段直路中间插了块「可是」的路牌，路还得自己接上。",
+    "mnemonic": {
+      "text": "however 拆开是 how + ever：不管「怎么」都——所以它有两副面孔。「无论多么」保留字面（however hard = 多难都）；「然而」是引出一个和前面相反的说法，但它只是副词，粘不住两个句子，得靠分号或句号自己接。记一句：however 前面永远不是逗号直接连分句。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["nevertheless", "nonetheless", "yet", "but"],
+      "antonyms": ["therefore", "similarly"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "how + ever，ever 表「无论」"
+    },
+    "contrast": [
+      {
+        "with": "but",
+        "sense_id": "s1",
+        "distinction": "but 是连词，直接坐在两个分句中间；however 是副词，只能挂在第二句里，靠分号或句号与前句分开。同一层意思两种结构：The plan is cheap, but it takes months（but 前是逗号）/ The plan is cheap; however, it takes months。中文「但是」两种都能干，所以这里必须按词性选结构。",
+        "l1_interference": "*However the plan is cheap, it will take months.* → The plan is cheap; however, it will take months. / The plan is cheap, but it will take months."
+      },
+      {
+        "with": "nevertheless",
+        "sense_id": "s1",
+        "distinction": "两者都是副词、都要分号，区别在前提：nevertheless 要求前句已经承认了不利事实（「虽然如此」），however 只要求前后相反。前句是中性陈述时用 however；前句是让步（The plan is expensive）时 nevertheless 更贴。",
+        "l1_interference": "*The plan is expensive. However, we should adopt it.* （前句已让步，想表达「尽管如此」）→ The plan is expensive. Nevertheless, we should adopt it."
+      },
+      {
+        "with": "although",
+        "sense_id": "s1",
+        "distinction": "although 是连词，把让步塞进同一个句子的从句里；however 是副词，让让步与转折分属两句。中文「虽然……但是……」在英文里只能留一个：要么 Although it is cheap, it takes months，要么 It is cheap; however, it takes months，*Although ... however ...* 是典型的中式叠加。",
+        "l1_interference": "*Although the plan is cheap, however it takes months.* → Although the plan is cheap, it takes months. / The plan is cheap; however, it takes months."
+      },
+      {
+        "with": "moreover",
+        "sense_id": "s1",
+        "distinction": "两个都是副词、都要分号，方向相反：however 引出相反情况（转折），moreover 顺着补一条支持（递进）。中文「然而」与「而且」不会混，但两者拼写相近、都常出现在书面长句里，读快了容易看反，把论证方向读反。",
+        "l1_interference": "*The flat is cheap; moreover, it is far from the station.* （后半句是不利信息，应转折）→ The flat is cheap; however, it is far from the station."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 5,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.62,
+      "initial_difficulty": 4.20,
+      "derivation": "mean=(2+5+3+3+5+2)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×(3.33-2))=1.57d，取 1.62d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

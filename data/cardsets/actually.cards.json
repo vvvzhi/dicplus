@@ -1,0 +1,66 @@
+{
+  "headword": "actually",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「看着贵，其实挺便宜」——纠正对方的预期，表「其实」的副词是？",
+      "answer": "actually",
+      "distractors": [
+        { "word": "currently", "why_wrong": "currently 是「目前、现在」，表时间不表事实落差" },
+        { "word": "literally", "why_wrong": "literally 管字面与比喻，不管事实与预期的差" },
+        { "word": "basically", "why_wrong": "basically 是概括要点，不纠正误解" }
+      ],
+      "grading": ["是否给出 actually", "是否读出「纠正预期」的功能", "是否避开「目前」这个错译"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It looks expensive, but it's ____ quite cheap.",
+      "answer": "actually",
+      "distractors": [
+        { "word": "currently", "why_wrong": "这里说的是实情与外观的落差，不是「现在便宜」" },
+        { "word": "literally", "why_wrong": "cheap 没有比喻，用 literally 属于滥用" },
+        { "word": "obviously", "why_wrong": "obviously 是「显而易见」，与 but 引出的反转矛盾" }
+      ],
+      "grading": ["actually 位于 be 动词后、形容词前", "与 but 的反转配合", "没有写成 *actual quite cheap*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：纠正同事的时间记忆，会议九点开始而不是八点。用 actually 写一句。",
+      "answer": "Actually, the meeting starts at nine, not eight.",
+      "distractors": [],
+      "grading": ["actually 置于句首并带逗号", "句中有明确的预期纠正（not eight）", "没有误译成「目前」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "会上要委婉地提不同意见，先缓冲一下再说「我觉得那个数字得再核一下」——句首用哪个词？",
+      "answer": "actually",
+      "distractors": [
+        { "word": "obviously", "why_wrong": "obviously 预设对方也该同意，对上级用会显得居高临下" },
+        { "word": "really", "why_wrong": "really 更像「说真的」，语气偏冲，缓冲不足" },
+        { "word": "literally", "why_wrong": "literally 是字面义/强调，完全没有缓和异议的功能" }
+      ],
+      "grading": ["是否给出 actually", "是否读出「缓和异议」的语用功能", "是否与 obviously 的冒犯风险区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "\"Is this seat free?\" \"____, it's taken.\"",
+      "answer": "Actually",
+      "distractors": [
+        { "word": "Obviously", "why_wrong": "会变成「这还用问」，对陌生人很不客气" },
+        { "word": "Really", "why_wrong": "语气像质疑对方，缓冲效果差" },
+        { "word": "Basically", "why_wrong": "basically 是概括要点，与「纠正」无关" }
+      ],
+      "grading": ["句首 Actually + 逗号", "语气是委婉纠正而非指责", "首字母大写"],
+      "conceal_until_answer": true
+    }
+  ]
+}
