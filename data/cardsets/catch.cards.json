@@ -28,13 +28,13 @@
     },
     {
       "type": "production",
-      "prompt": "情境：说清你被旁边坐着的孩子传染了感冒。用 catch 写一句英文。",
-      "answer": "I caught a cold from the child I sit next to.",
+      "prompt": "情境：说清她把球扔给你，你单手就接住了。用 catch 写一句英文。",
+      "answer": "She threw the ball to me and I caught it with one hand.",
       "distractors": [],
       "grading": [
-        "catch a cold 这一搭配",
-        "catch sth from sb 表示从谁那儿传染上",
-        "过去式 caught，不加 -ed"
+        "过去式 caught，不加 -ed",
+        "catch 后直接带宾语 it，不加介词",
+        "没有写成 *caught to it*"
       ],
       "conceal_until_answer": true
     },
@@ -52,6 +52,36 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We ran and just ____ the last bus home.",
+      "answer": "caught",
+      "distractors": [
+        { "word": "took", "why_wrong": "took the bus 只说「坐了车」，与 just 配合时读不出「差一点赶不上」的紧张感" },
+        { "word": "boarded", "why_wrong": "boarded 强调登乘动作本身，不表示赶在开走前成功" },
+        { "word": "missed", "why_wrong": "missed 是「错过」，与 just 连用会变成「刚好错过」，意思相反" }
+      ],
+      "grading": [
+        "catch a bus / catch the last bus 这一搭配",
+        "过去式 caught",
+        "just caught 表示差一点赶不上但赶上了"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：说清你起晚了，跑着去才赶上八点那班火车。用 catch 写一句英文。",
+      "answer": "I overslept and had to run to catch the eight o'clock train.",
+      "distractors": [],
+      "grading": [
+        "catch a train 这一搭配",
+        "catch 用原形（to catch，不定式）",
+        "没有写成 *catch up the train*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s3",
       "prompt": "医生说这病只在同一房间待着不会传染上。描述「染上会传染的病」，用哪个动词？",
@@ -62,6 +92,36 @@
         { "word": "suffer", "why_wrong": "suffer 是「受……之苦」，不表示被传染上" }
       ],
       "grading": ["是否给出 catch", "是否与 get（非传染）/ infect（传染给别人）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "I ____ a cold from the child I sit next to.",
+      "answer": "caught",
+      "distractors": [
+        { "word": "got", "why_wrong": "get a cold 语法可通，但「被传染上」这层用 catch 更准，尤其后接 from sb" },
+        { "word": "infected", "why_wrong": "infected 的主语应是病源或病人；「我被传染」不能说 *I infected a cold*" },
+        { "word": "took", "why_wrong": "take a cold 不成立，没有这个搭配" }
+      ],
+      "grading": [
+        "catch a cold 这一搭配",
+        "catch sth from sb 这一句式",
+        "过去式 caught"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清你上个月得了流感，是从同事那儿传染的。用 catch 写一句英文。",
+      "answer": "I caught the flu from a colleague last month.",
+      "distractors": [],
+      "grading": [
+        "catch the flu 这一搭配",
+        "catch sth from sb 结构完整",
+        "过去式 caught，不加 -ed"
+      ],
       "conceal_until_answer": true
     },
     {
@@ -78,6 +138,36 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "The teacher ____ him copying from the student next to him.",
+      "answer": "caught",
+      "distractors": [
+        { "word": "found", "why_wrong": "found him copying 只陈述「发现」，缺「抓个正着」的追究意味" },
+        { "word": "saw", "why_wrong": "saw 只是看见，不暗示要处理" },
+        { "word": "noticed", "why_wrong": "noticed 是「注意到」，语气最轻，与抓现行不符" }
+      ],
+      "grading": [
+        "catch sb doing sth（宾语 + 现在分词）",
+        "不能写成 *catch sb to copy*",
+        "过去式 caught"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "情境：说清你回家时正好撞见弟弟在翻你的抽屉。用 catch 写一句英文。",
+      "answer": "I caught my brother going through my drawer when I got home.",
+      "distractors": [],
+      "grading": [
+        "catch sb doing sth 句式",
+        "going through 用现在分词，不用 to do",
+        "过去式 caught"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s5",
       "prompt": "初次见面，对方说了名字但你没听清，客气地请再说一遍。用 Sorry, I didn't ____ your name，填这个动词。",
@@ -88,6 +178,36 @@
         { "word": "listen", "why_wrong": "listen 是主动倾听这个动作，此处说的是没分辨出内容" }
       ],
       "grading": ["didn't catch 这一礼貌说法", "是否与 understand（没理解）/ hear（生理听见）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s5",
+      "prompt": "Sorry, I didn't quite ____ that—could you say it again?",
+      "answer": "catch",
+      "distractors": [
+        { "word": "hear", "why_wrong": "didn't hear 是「没听见声音」，这里是听见了但没分辨清" },
+        { "word": "understand", "why_wrong": "didn't understand 会让对方以为自己表达有问题" },
+        { "word": "listen", "why_wrong": "didn't listen 变成「我没听你说话」，等于承认自己不专心" }
+      ],
+      "grading": [
+        "didn't catch that 这一礼貌说法",
+        "catch 用原形（助动词 didn't 后）",
+        "知道它指「听清内容」而非「听见声音」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s5",
+      "prompt": "情境：电话信号不好，你没听清对方说的地址，请她重复。用 catch 写一句英文。",
+      "answer": "Sorry, I didn't catch the address—could you repeat it?",
+      "distractors": [],
+      "grading": [
+        "didn't catch + 名词 这一结构",
+        "catch 用原形",
+        "语气礼貌，没有把责任推给对方"
+      ],
       "conceal_until_answer": true
     }
   ]

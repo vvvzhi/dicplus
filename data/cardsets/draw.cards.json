@@ -28,14 +28,13 @@
     },
     {
       "type": "production",
-      "sense_id": "s3",
-      "prompt": "情境：说清这个展览吸引了全国各地的人前来，用了动词 draw 的过去式。写一句英文。",
-      "answer": "The exhibition drew crowds from all over the country.",
+      "prompt": "情境：说清孩子给妈妈画了一幅画，画的是一只猫。用 draw 写一句英文。",
+      "answer": "The child drew a picture of a cat for his mother.",
       "distractors": [],
       "grading": [
-        "draw a crowd 这一搭配",
+        "draw a picture 这一搭配",
         "过去式 drew，不加 -ed",
-        "句子确实用到 draw 的屈折形式"
+        "没有写成 *drawed / *drawn a picture*（后者缺助动词）"
       ],
       "conceal_until_answer": true
     },
@@ -53,6 +52,36 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ the curtains and the room went dark.",
+      "answer": "drew",
+      "distractors": [
+        { "word": "pulled", "why_wrong": "pulled 语法可通，但拉窗帘的固定说法是 draw the curtains" },
+        { "word": "dragged", "why_wrong": "dragged 带「费力拖拽」的阻力感，窗帘是轻快地拉上" },
+        { "word": "closed", "why_wrong": "closed 只说「关上」，丢掉「拉」这个动作方向" }
+      ],
+      "grading": [
+        "draw the curtains 这一固定搭配",
+        "过去式 drew",
+        "没有写成 *drawed the curtains*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：说清她拉上窗帘，然后打开了灯。用 draw 写一句英文。",
+      "answer": "She drew the curtains and then turned on the light.",
+      "distractors": [],
+      "grading": [
+        "draw the curtains 这一搭配",
+        "过去式 drew",
+        "没有用 pull / drag / close 替代"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s3",
       "prompt": "他的言论招来广泛批评。用 His comments ____ widespread criticism，填这个动词（过去式）。",
@@ -63,6 +92,36 @@
         { "word": "received", "why_wrong": "receive criticism 是「接到批评」，方向被动；draw 是「招来」，主动性强" }
       ],
       "grading": ["draw criticism 这一搭配", "是否与 cause（导致）/ receive（接到）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The new policy has ____ a lot of criticism from teachers.",
+      "answer": "drawn",
+      "distractors": [
+        { "word": "caused", "why_wrong": "caused criticism 可以懂，但新闻与评论里固定搭配是 draw criticism" },
+        { "word": "received", "why_wrong": "received 的主语是被批评者本人，政策是「招来」批评而非「接到」" },
+        { "word": "attracted", "why_wrong": "attracted 多用于注意力、投资、顾客；批评用 draw" }
+      ],
+      "grading": [
+        "draw criticism 这一搭配",
+        "现在完成时用过去分词 drawn（has drawn）",
+        "没有用 *has drew*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清这个展览吸引了全国各地的人前来。用 draw 写一句英文。",
+      "answer": "The exhibition drew crowds from all over the country.",
+      "distractors": [],
+      "grading": [
+        "draw a crowd 这一搭配",
+        "过去式 drew，不加 -ed",
+        "句子确实用到 draw 的屈折形式"
+      ],
       "conceal_until_answer": true
     },
     {
@@ -79,6 +138,36 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "The match ____ one all, so both teams took a point.",
+      "answer": "ended in a draw",
+      "distractors": [
+        { "word": "ended in a tie", "why_wrong": "tie 是美式说法；英式报道用 draw" },
+        { "word": "ended in a win", "why_wrong": "win 与「各得一分」矛盾" },
+        { "word": "ended in a loss", "why_wrong": "loss 与「双方各得一分」矛盾" }
+      ],
+      "grading": [
+        "end in a draw 这一搭配",
+        "比分一比一对应平局",
+        "英式用 draw，美式用 tie"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "情境：说清两队零比零战平，各得一分。用 draw 写一句英文（英式说法）。",
+      "answer": "The two teams drew nil-nil and each took a point.",
+      "distractors": [],
+      "grading": [
+        "draw 作动词表示战平",
+        "过去式 drew",
+        "没有用 *tied* 这类美式说法替代"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s5",
       "prompt": "今天早上他从账户里取了二百镑。英式英语里「取钱」用哪个动词？",
@@ -89,6 +178,36 @@
         { "word": "borrow", "why_wrong": "borrow 是借，取自己的钱不是借" }
       ],
       "grading": ["是否给出 draw（draw out / draw money from）", "是否与 withdraw（美式）/ borrow（借）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s5",
+      "prompt": "He ____ two hundred pounds out of his account this morning.",
+      "answer": "drew",
+      "distractors": [
+        { "word": "took", "why_wrong": "took ... out of 只说「拿走」，不特指从账户取款" },
+        { "word": "withdrew", "why_wrong": "withdrew 也可通，但题干是英式日常说法 draw out" },
+        { "word": "borrowed", "why_wrong": "borrowed 是「借入」，取自己的存款不是借" }
+      ],
+      "grading": [
+        "draw sth out of an account 这一搭配",
+        "过去式 drew",
+        "与 withdraw（更正式/美式）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s5",
+      "prompt": "情境：说清你每月十号领工资，通常当天就取一部分现金。用 draw 写一句英文。",
+      "answer": "I draw my salary on the tenth and usually take out some cash the same day.",
+      "distractors": [],
+      "grading": [
+        "draw a salary 表示领取工资",
+        "draw 用一般现在时（习惯）",
+        "没有用 *borrow* 或 *receive* 替代领取工资"
+      ],
       "conceal_until_answer": true
     }
   ]

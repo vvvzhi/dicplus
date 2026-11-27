@@ -51,6 +51,36 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The committee will ____ a meeting next Tuesday.",
+      "answer": "hold",
+      "distractors": [
+        { "word": "open", "why_wrong": "open a meeting 是「宣布会议开始」，不是「召开会议」" },
+        { "word": "make", "why_wrong": "*make a meeting* 不成立，是典型中式搭配" },
+        { "word": "take", "why_wrong": "take a meeting 意为「参加会议」（美式口语），主语不是主办方" }
+      ],
+      "grading": [
+        "hold a meeting 这一搭配",
+        "hold 用原形（助动词 will 后）",
+        "与 open（开幕）/ attend（参加）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：说清学校每年十月举办运动会。用 hold 写一句英文。",
+      "answer": "The school holds a sports day every October.",
+      "distractors": [],
+      "grading": [
+        "hold + 活动名词 这一搭配",
+        "一般现在时表惯例，三单用 holds",
+        "没有写成 *open / make a sports day*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s3",
       "prompt": "新礼堂能装下约五百人。说容量上限用哪个动词？The hall ____ about five hundred people.",
@@ -61,6 +91,36 @@
         { "word": "fits", "why_wrong": "fit 是「合适、装得进」但不这样带宾语说容量；*The hall fits 500 people* 不自然" }
       ],
       "grading": ["是否给出 hold（三单 holds）", "是否与 contain（成分）/ include（包含于其中）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "This tank ____ enough water for the whole week.",
+      "answer": "holds",
+      "distractors": [
+        { "word": "contains", "why_wrong": "contains 描述已装在里面的成分；说「装得下多少」用 hold" },
+        { "word": "keeps", "why_wrong": "keeps water 是「把水留着」，不表示容量" },
+        { "word": "includes", "why_wrong": "includes 是「其中包含」，与容量无关" }
+      ],
+      "grading": [
+        "hold 表示容量上限",
+        "三单形式 holds",
+        "与 contain（内含成分）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清这个会议室最多坐二十人。用 hold 写一句英文。",
+      "answer": "This meeting room holds up to twenty people.",
+      "distractors": [],
+      "grading": [
+        "hold + 人数 表示容量",
+        "三单 holds",
+        "没有写成 *fits up to* 或 *contains twenty people*"
+      ],
       "conceal_until_answer": true
     },
     {
@@ -77,6 +137,36 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "Applicants must ____ a valid driving licence.",
+      "answer": "hold",
+      "distractors": [
+        { "word": "own", "why_wrong": "own a licence 强调所有权，正式条款里说的是「具有这项资格」" },
+        { "word": "carry", "why_wrong": "carry 是「随身携带」，与是否具有资格无关" },
+        { "word": "keep", "why_wrong": "keep 是「保存不丢」，不表示具有资格" }
+      ],
+      "grading": [
+        "hold a licence 这一正式搭配",
+        "hold 用原形（must 后）",
+        "与 own / carry / keep 的语义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "情境：说清她在大学担任教授职位已经十年。用 hold 写一句英文。",
+      "answer": "She has held a professorship at the university for ten years.",
+      "distractors": [],
+      "grading": [
+        "hold a position / hold a professorship 这一搭配",
+        "现在完成时用过去分词 held",
+        "没有写成 *has holded*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s5",
       "prompt": "你说「我找了你一上午」——一直想联系上你。英文用 get ____ of you，填这个名词。",
@@ -87,6 +177,36 @@
         { "word": "grip", "why_wrong": "grip 是握紧的动作或握力，不构成 get grip of sb 这一说法" }
       ],
       "grading": ["是否给出 get hold of sb 这一固定短语", "是否知道此处与「握」无关，指「联系上」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s5",
+      "prompt": "I've been trying to get ____ of you all morning.",
+      "answer": "hold",
+      "distractors": [
+        { "word": "touch", "why_wrong": "get touch of you 不成立；要说 get in touch with you，介词与结构都不同" },
+        { "word": "contact", "why_wrong": "get contact of you 不是英语说法" },
+        { "word": "grip", "why_wrong": "get grip of you 不成立，grip 不用于「联系上」" }
+      ],
+      "grading": [
+        "get hold of sb 这一固定短语",
+        "此处 hold 是名词，前面不加冠词",
+        "与 get in touch with 的结构区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s5",
+      "prompt": "情境：说清这份报告我明天之前一定拿到手。用 get hold of 写一句英文。",
+      "answer": "I'll get hold of that report before tomorrow.",
+      "distractors": [],
+      "grading": [
+        "get hold of sth 这一短语",
+        "hold 前不加冠词（get hold of，不是 *get the hold of*）",
+        "没有误写成 get touch of / get contact of"
+      ],
       "conceal_until_answer": true
     }
   ]

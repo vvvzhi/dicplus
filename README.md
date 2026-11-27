@@ -92,7 +92,7 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样七条：`npm test
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（十四处值得注意的地方）
+## 设计取舍（十五处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -158,6 +158,13 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样七条：`npm test
     会被淹没。所以缺口单独成 `coverage` 命令：能排序、能按题型过滤、能看出补齐进度，
     但不阻断任何流程。`validate` 管「已有的卡对不对」，`coverage` 管「该有的卡有没有」，
     两件事分开之后各自才有信号。
+15. **补齐缺口先按「缺得最多」排，而不是按词表顺序。** `coverage` 的 `worstSenses`
+    按缺失格数降序、同数按词头排序，所以第一批就能看出：六个多义动词
+    （`break` `catch` `draw` `hold` `run` `set`）各 5 个义项，单是它们就占了 48 格。
+    先把这六个补齐，覆盖率从 43% 到 57%，比按字母顺序补十个小词有用得多。
+    补的时候顺手修了一处真实的数据错误：`break` 的 production 卡标着 `s1`，
+    考的实际是 `break down`（`s2`）——`coverage` 只能告诉你「缺」，对不上的归类
+    还得靠人读。
 
 ## 扩展方向
 

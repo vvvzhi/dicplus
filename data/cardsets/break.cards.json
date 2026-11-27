@@ -28,6 +28,7 @@
     },
     {
       "type": "production",
+      "sense_id": "s2",
       "prompt": "情境：说清去海边的路上你的车抛了锚，只好等拖车。用 break 写一句英文。",
       "answer": "My car broke down on the way to the coast, so I had to wait for a tow truck.",
       "distractors": [],
@@ -88,6 +89,125 @@
         { "word": "stop", "why_wrong": "stop 是「停下来、终止」，会议的中场休息用 break" }
       ],
       "grading": ["take a break 这一搭配", "break 可数：a ten-minute break"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：说清你不小心把厨房里的玻璃杯打碎了。用 break 写一句英文。",
+      "answer": "I broke a glass in the kitchen by accident.",
+      "distractors": [],
+      "grading": [
+        "过去式 broke，不是 *broked*",
+        "break a glass 表示把杯子打碎",
+        "句子确实用到 break 的屈折形式"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The washing machine ____ down again, so we had to call a repairman.",
+      "answer": "broke",
+      "distractors": [
+        { "word": "went", "why_wrong": "go down 是「下降、下沉」，设备故障的固定说法是 break down" },
+        { "word": "fell", "why_wrong": "fall down 是「跌倒、倒塌」，不用于机器故障" },
+        { "word": "put", "why_wrong": "put down 是「放下」，与故障无关" }
+      ],
+      "grading": [
+        "break down 这一短语（过去式 broke down）",
+        "主语是机器或车辆",
+        "没有写成 *broke downed* 这类叠过去式"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Let's ____ for coffee—we've been at this for two hours.",
+      "answer": "break",
+      "distractors": [
+        { "word": "rest", "why_wrong": "rest for coffee 不成立；活动暂停去做什么用 break for" },
+        { "word": "pause", "why_wrong": "pause 是「按下暂停」，不含中途离开去喝咖啡" },
+        { "word": "stop", "why_wrong": "stop for coffee 是「顺路停下来买咖啡」，集体活动的中场歇用 break" }
+      ],
+      "grading": [
+        "break for + 名词，表示活动暂停去做什么",
+        "break 在此不及物，不带宾语",
+        "与 stop for（顺路去买）的语义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清培训一点歇一下吃午饭，两点继续。用 break 写一句英文。",
+      "answer": "We'll break for lunch at one and start again at two.",
+      "distractors": [],
+      "grading": [
+        "break for lunch 这一搭配",
+        "break 在此作不及物动词",
+        "没有写成 *break the lunch* 这类及物误用"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "He ____ his promise and never called again.",
+      "answer": "broke",
+      "distractors": [
+        { "word": "violated", "why_wrong": "violate 用于法律、权利、协议条款；「承诺」固定搭配 break a promise" },
+        { "word": "failed", "why_wrong": "fail 的搭配是 fail to do sth，不直接带 promise 作宾语" },
+        { "word": "damaged", "why_wrong": "damage 用于损坏物品，不用于承诺" }
+      ],
+      "grading": [
+        "break a promise 这一搭配",
+        "过去式 broke",
+        "没有误加 down 变成 *broke down his promise*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "情境：说清公司违反了合同条款，对方要起诉。用 break 写一句英文。",
+      "answer": "The company broke the terms of the contract, so the other side is suing.",
+      "distractors": [],
+      "grading": [
+        "break a contract / break the terms 这一搭配",
+        "过去式 broke",
+        "知道违约的固定动词是 break，不是 *destroy* 或 *damage*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s5",
+      "prompt": "We get a fifteen-minute ____ between classes.",
+      "answer": "break",
+      "distractors": [
+        { "word": "rest", "why_wrong": "rest 指休息这个状态；学校的课间时段固定说 break" },
+        { "word": "pause", "why_wrong": "pause 偏「停顿一下」的瞬间，不指固定的课间时段" },
+        { "word": "stop", "why_wrong": "a stop 是停靠站（bus stop），不是歇息时段" }
+      ],
+      "grading": [
+        "break 在此作可数名词",
+        "a fifteen-minute break 这一搭配",
+        "与 rest（休息状态）/ stop（停靠站）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s5",
+      "prompt": "情境：说清开完这个会我们休息十分钟。用 break 写一句英文。",
+      "answer": "Let's take a ten-minute break after this meeting.",
+      "distractors": [],
+      "grading": [
+        "take a break 这一搭配",
+        "break 可数：a ten-minute break",
+        "没有写成 *take a rest* 来替代会议中场休息"
+      ],
       "conceal_until_answer": true
     }
   ]

@@ -51,6 +51,36 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ a small hotel in the village.",
+      "answer": "runs",
+      "distractors": [
+        { "word": "manages", "why_wrong": "manages 语法可通但更书面；日常说经营小店用 run" },
+        { "word": "owns", "why_wrong": "owns 是「拥有所有权」，与「经营」是两回事" },
+        { "word": "operates", "why_wrong": "operates 偏技术、正式，不用于村里的小旅店" }
+      ],
+      "grading": [
+        "run a business / run a hotel 这一搭配",
+        "三单形式 runs",
+        "与 own（所有权）/ manage（书面管理）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：说清她一个人经营着两家小书店。用 run 写一句英文。",
+      "answer": "She runs two small bookshops on her own.",
+      "distractors": [],
+      "grading": [
+        "run + 经营对象 这一搭配",
+        "三单 runs",
+        "没有写成 *manages two bookshops* 来替代口语说法"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s3",
       "prompt": "开发说「开会前我得把这个脚本执行一遍」，用哪个动词？",
@@ -61,6 +91,36 @@
         { "word": "play", "why_wrong": "play 用于播放音视频，不用于执行程序" }
       ],
       "grading": ["是否给出 run（run a script / run a program）", "是否与 execute（技术正式）/ play（播放）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The program ____ smoothly on the new server.",
+      "answer": "runs",
+      "distractors": [
+        { "word": "works", "why_wrong": "works 只说「能工作」，不表示程序在运行中；run smoothly 是固定搭配" },
+        { "word": "plays", "why_wrong": "plays 用于音视频播放，不用于程序" },
+        { "word": "operates", "why_wrong": "operates 的主语通常是人或机器操作者，程序本身用 run" }
+      ],
+      "grading": [
+        "run smoothly 这一搭配",
+        "三单 runs",
+        "主语是程序/系统"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清这个软件在旧手机上跑不起来。用 run 写一句英文。",
+      "answer": "This software won't run on an old phone.",
+      "distractors": [],
+      "grading": [
+        "run on + 平台 表示在某个环境运行",
+        "run 用原形（won't 后）",
+        "没有写成 *can't be run* 这类不必要的被动"
+      ],
       "conceal_until_answer": true
     },
     {
@@ -77,6 +137,36 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "The play ____ for six weeks before it closed.",
+      "answer": "ran",
+      "distractors": [
+        { "word": "lasted", "why_wrong": "lasted 语法可通，但演出排期的固定说法是 run for" },
+        { "word": "continued", "why_wrong": "continued 太泛，不用于说明演出档期" },
+        { "word": "played", "why_wrong": "played for six weeks 不表示「连演六周」" }
+      ],
+      "grading": [
+        "run for + 时间段 表示持续上演多久",
+        "过去式 ran",
+        "与 last（一般持续）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "情境：说清这门课要上十二周。用 run 写一句英文。",
+      "answer": "The course runs for twelve weeks.",
+      "distractors": [],
+      "grading": [
+        "run for + 时间段",
+        "三单 runs",
+        "没有写成 *lasts for twelve weeks* 来替代课程排期说法"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s5",
       "prompt": "英语里说「去跑一圈」是 go for a ____；跑五英里那一趟叫 a five-mile ____。填这个名词。",
@@ -87,6 +177,36 @@
         { "word": "jog", "why_wrong": "jog 是慢跑这个动作，a five-mile jog 也成立，但题干问的是通用名词 run" }
       ],
       "grading": ["名词义可数：a run / a five-mile run", "go for a run 这一固定搭配"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s5",
+      "prompt": "I went for a five-mile ____ this morning.",
+      "answer": "run",
+      "distractors": [
+        { "word": "running", "why_wrong": "a five-mile running 不成立；动名词不能这样计量" },
+        { "word": "race", "why_wrong": "race 是比赛，独自跑一趟不说 race" },
+        { "word": "walk", "why_wrong": "walk 与 five-mile 可搭配，但题干说的是跑" }
+      ],
+      "grading": [
+        "a five-mile run 这一搭配",
+        "run 是可数名词",
+        "量词结构：数词-名词单数 + run"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s5",
+      "prompt": "情境：说清你每天上班前跑三公里。用 run 的名词形式写一句英文。",
+      "answer": "I go for a three-kilometre run before work every day.",
+      "distractors": [],
+      "grading": [
+        "go for a + 距离 + run 这一结构",
+        "run 作可数名词",
+        "没有写成 *go for a running*"
+      ],
       "conceal_until_answer": true
     }
   ]

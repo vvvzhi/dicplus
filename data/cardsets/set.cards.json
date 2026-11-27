@@ -28,13 +28,13 @@
     },
     {
       "type": "production",
-      "prompt": "情境：说清昨晚你把闹钟定在六点，为的是能早点出门。用 set 写一句英文。",
-      "answer": "I set my alarm for six so I could leave early.",
+      "prompt": "情境：说清她把杯子小心地放在桌上，不让它倒。用 set 写一句英文。",
+      "answer": "She set the glass carefully on the table so it wouldn't fall over.",
       "distractors": [],
       "grading": [
-        "set the alarm for + 时间（介词用 for）",
+        "set sth on + 位置 这一搭配",
         "过去式仍是 set，不加 -ed",
-        "句子确实用到 set"
+        "没有写成 *setted*"
       ],
       "conceal_until_answer": true
     },
@@ -52,6 +52,36 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ the oven to 180 degrees before you start.",
+      "answer": "Set",
+      "distractors": [
+        { "word": "Adjust", "why_wrong": "adjust 是「微调」，不含「设定到某个具体数值」" },
+        { "word": "Turn", "why_wrong": "turn the oven to 180 语法可通，但不表示「设定好」，只是转动" },
+        { "word": "Fix", "why_wrong": "fix 是「修理」，与设定温度无关" }
+      ],
+      "grading": [
+        "set sth to + 数值 这一搭配（介词用 to）",
+        "祈使句首字母大写",
+        "没有写成 *set the oven at 180*（虽可通，但题干要求 to）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：说清昨晚你把闹钟定在六点，为的是能早点出门。用 set 写一句英文。",
+      "answer": "I set my alarm for six so I could leave early.",
+      "distractors": [],
+      "grading": [
+        "set the alarm for + 时间（介词用 for）",
+        "过去式仍是 set，不加 -ed",
+        "句子确实用到 set"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s3",
       "prompt": "入职时他给你「一套钥匙」和一张楼里的地图。这个量词名词是？",
@@ -62,6 +92,36 @@
         { "word": "series", "why_wrong": "series 是一系列（有先后顺序），不是配套的一组" }
       ],
       "grading": ["a set of keys 这一搭配", "是否与 pair（成对）/ bunch（成串）/ series（系列）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He gave me a ____ of keys to the flat.",
+      "answer": "set",
+      "distractors": [
+        { "word": "pair", "why_wrong": "pair 只用于成对的物品，一串钥匙通常三把以上" },
+        { "word": "bunch", "why_wrong": "bunch 用于花、香蕉、葡萄这类成串的东西" },
+        { "word": "series", "why_wrong": "series 指有先后顺序的一系列，不是配套的一组" }
+      ],
+      "grading": [
+        "a set of keys 这一搭配",
+        "set 用于配套的一组物品",
+        "与 pair（成对）/ bunch（成串）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清这套工具是父亲留给你的。用 set 写一句英文。",
+      "answer": "This set of tools belonged to my father.",
+      "distractors": [],
+      "grading": [
+        "a set of tools 这一搭配",
+        "set 作可数名词，用单数 this set",
+        "谓语与 set 一致（belonged，不是 *belong*）"
+      ],
       "conceal_until_answer": true
     },
     {
@@ -78,6 +138,36 @@
       "conceal_until_answer": true
     },
     {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "Once winter ____ in, the road becomes impassable.",
+      "answer": "sets",
+      "distractors": [
+        { "word": "comes", "why_wrong": "comes in 偏「进来」，不含「季节性开始并延续」这层" },
+        { "word": "falls", "why_wrong": "falls 与 winter 不搭配，night falls 才成立" },
+        { "word": "begins", "why_wrong": "begins 只说「开始」，不含「开始并持续笼罩」" }
+      ],
+      "grading": [
+        "set in 这一短语动词（三单 sets in）",
+        "主语是季节、坏天气、夜晚这类",
+        "没有写成 *winter sets*（缺 in）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "情境：说清太阳落山后气温降得很快。用 set 写一句英文。",
+      "answer": "Once the sun sets, the temperature drops quickly.",
+      "distractors": [],
+      "grading": [
+        "the sun sets 表示日落",
+        "三单 sets",
+        "没有写成 *the sun goes down* 替代（虽可通，但题干要求 set）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s5",
       "prompt": "餐厅说午餐是「固定套餐、固定价格」，没有可选。修饰 menu 和 price 的这个形容词是？",
@@ -88,6 +178,36 @@
         { "word": "standard", "why_wrong": "standard 是「标准的」，与「不可选」无关" }
       ],
       "grading": ["set menu / set price 这一搭配", "是否与 fixed（物理锁死）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s5",
+      "prompt": "Lunch is a ____ menu at twelve pounds—no choices, I'm afraid.",
+      "answer": "set",
+      "distractors": [
+        { "word": "fixed", "why_wrong": "fixed menu 语法可通，但餐饮业的固定说法是 set menu" },
+        { "word": "regular", "why_wrong": "regular menu 指常规菜单，恰恰是可以选的" },
+        { "word": "standard", "why_wrong": "standard menu 指标准菜单，不表示不可选" }
+      ],
+      "grading": [
+        "set menu 这一搭配",
+        "set 作形容词修饰名词",
+        "与 regular（常规可选）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s5",
+      "prompt": "情境：说清这家餐厅午市只提供固定价格的套餐。用 set 写一句英文。",
+      "answer": "The restaurant only offers a set lunch at a set price.",
+      "distractors": [],
+      "grading": [
+        "set lunch / set price 这一搭配",
+        "set 作形容词，不加 -ed",
+        "没有写成 *fixed lunch* 来替代餐饮固定说法"
+      ],
       "conceal_until_answer": true
     }
   ]
