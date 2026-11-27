@@ -1,0 +1,73 @@
+{
+  "headword": "none",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "五个候选人都面试过了，说「一个都不合适」——不止两个。这个代词是？",
+      "answer": "none",
+      "distractors": [
+        { "word": "neither", "why_wrong": "neither 只用于两个，这里有五个人" },
+        { "word": "no one", "why_wrong": "no one 后面不能接 of，*no one of them* 错" },
+        { "word": "any", "why_wrong": "any 是「任何一个」，与「一个都不」相反" }
+      ],
+      "grading": ["是否给出 none", "是否知道它用于三个以上", "与 neither（两个）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ of the five candidates had the right experience.",
+      "answer": "None",
+      "distractors": [
+        { "word": "Neither", "why_wrong": "neither 只用于两个，这里是五个人" },
+        { "word": "No one", "why_wrong": "no one 后不能接 of" },
+        { "word": "None the", "why_wrong": "none the 后接比较级（none the wiser），不接 of" }
+      ],
+      "grading": ["none of the + 复数", "与 neither（两个）区分", "与 no one（不接 of）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说他想买点面包，可一点都没剩。用 none 写一句英文。",
+      "answer": "I wanted some bread, but there was none left.",
+      "distractors": [],
+      "grading": ["none left 固定表达", "不可数配 was", "but 引出转折"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他解释了两遍，你还是没弄明白，说「一点也不见得更明白」。这个结构是？",
+      "answer": "none the wiser",
+      "distractors": [
+        { "word": "none wiser", "why_wrong": "缺 the，固定结构是 none the + 比较级" },
+        { "word": "not the wiser", "why_wrong": "固定形式是 none the wiser，不用 not" },
+        { "word": "any the wiser", "why_wrong": "肯定陈述里用 none the wiser；any the wiser 只见于疑问与否定" }
+      ],
+      "grading": ["none the wiser 固定结构", "理解为「仍然不明白」", "与 any the wiser 的极性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He explained it twice, but I'm still none the ____.",
+      "answer": "wiser",
+      "distractors": [
+        { "word": "wise", "why_wrong": "none the 后须接比较级 wiser，不接原级" },
+        { "word": "wisest", "why_wrong": "此处是比较结构，不用最高级" },
+        { "word": "wisdom", "why_wrong": "此处需要形容词比较级，wisdom 是名词" }
+      ],
+      "grading": ["none the + 比较级", "wiser 是比较级", "整块理解为「仍然不明白」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说这一耽误并没让我们好过一点。用 none 写一句英文。",
+      "answer": "The delay left us none the better off.",
+      "distractors": [],
+      "grading": ["none the + 比较级结构", "better off 固定搭配", "left us + 宾补"],
+      "conceal_until_answer": true
+    }
+  ]
+}

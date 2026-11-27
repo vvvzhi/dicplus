@@ -1,0 +1,108 @@
+{
+  "headword": "either",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "两条路都能到车站，随便走哪条都行——只有两条。这个限定词是？",
+      "answer": "either",
+      "distractors": [
+        { "word": "any", "why_wrong": "any 用于三个以上，这里只有两条路" },
+        { "word": "both", "why_wrong": "both 是「两个都要」，这里是「任选一个」" },
+        { "word": "neither", "why_wrong": "neither 是「两个都不」，与「都能到」相反" }
+      ],
+      "grading": ["是否给出 either", "是否知道它只用于两个", "与 any（三个以上）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "You can take ____ road—they both lead to the station.",
+      "answer": "either",
+      "distractors": [
+        { "word": "either of", "why_wrong": "either of 后接复数名词（either of the roads）" },
+        { "word": "any", "why_wrong": "只有两条路，any 要求三个以上" },
+        { "word": "both", "why_wrong": "both road 不成立，both 后接复数；且意思变成「两条都要走」" }
+      ],
+      "grading": ["either + 单数名词", "名词不加 -s", "与 either of + 复数区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说两个答案中任一个都可以接受。用 either 写一句英文。",
+      "answer": "Either answer would be acceptable.",
+      "distractors": [],
+      "grading": ["either + 单数名词", "would be 虚拟语气", "acceptable 拼写"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「你要么道歉，要么离开这个队」——二选一。这个结构是？",
+      "answer": "either...or",
+      "distractors": [
+        { "word": "neither nor", "why_wrong": "neither...nor 是「既不…也不」，两个都否定" },
+        { "word": "both and", "why_wrong": "both...and 是两个都要，不是二选一" },
+        { "word": "not but", "why_wrong": "not...but 是「不是…而是」，语气偏纠正而非选择" }
+      ],
+      "grading": ["是否给出 either...or", "是否知道是二选一", "与 neither...nor 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We can meet either on Monday ____ on Tuesday.",
+      "answer": "or",
+      "distractors": [
+        { "word": "nor", "why_wrong": "nor 配 neither，either 只能配 or" },
+        { "word": "and", "why_wrong": "either...and 不成立，两个都要用 both...and" },
+        { "word": "but", "why_wrong": "either...but 不是英语结构" }
+      ],
+      "grading": ["either...or 固定配对", "连接同一种成分（两个介词短语）", "与 neither...nor 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说我们周一周二见面都行（二选一）。用 either 写一句英文。",
+      "answer": "We can meet either on Monday or on Tuesday.",
+      "distractors": [],
+      "grading": ["either A or B 结构平行", "两个介词短语都带 on", "can 后接原形 meet"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「我不喜欢咖啡，我妹妹也不喜欢」——否定句末的「也」。这个词是？",
+      "answer": "either",
+      "distractors": [
+        { "word": "too", "why_wrong": "too 只用于肯定句末，*doesn't like it too* 是硬错" },
+        { "word": "also", "why_wrong": "also 用于句中，且不专门配否定句" },
+        { "word": "neither", "why_wrong": "neither 也可但须倒装（neither does she），句末用 either" }
+      ],
+      "grading": ["是否给出 either", "是否知道它配否定句", "与 too（肯定句）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "I don't like coffee, and my sister doesn't ____.",
+      "answer": "either",
+      "distractors": [
+        { "word": "too", "why_wrong": "too 只用于肯定句末，否定句要用 either" },
+        { "word": "neither", "why_wrong": "neither 需倒装放句首（neither does she），不能放句末" },
+        { "word": "as well", "why_wrong": "as well 同 too，只用于肯定语境" }
+      ],
+      "grading": ["否定句末用 either", "与 too 的极性分工", "neither 的倒装位置"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说他没写完报告，她也没写完。用 either 写一句英文（不用 neither 倒装）。",
+      "answer": "He hasn't finished the report, and she hasn't either.",
+      "distractors": [],
+      "grading": ["否定句末用 either", "现在完成 hasn't finished", "and 连接并列分句"],
+      "conceal_until_answer": true
+    }
+  ]
+}

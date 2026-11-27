@@ -1,0 +1,73 @@
+{
+  "headword": "every",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "校长说全校没有一个孩子缺席。这个「无一例外、整体看」的限定词是？",
+      "answer": "every",
+      "distractors": [
+        { "word": "each", "why_wrong": "each 强调逐个，这里要说的是「一个都没漏」的整体" },
+        { "word": "all", "why_wrong": "all 后接复数（all the children），此处修饰单数 child" },
+        { "word": "both", "why_wrong": "both 只能指两个" }
+      ],
+      "grading": ["是否给出 every", "是否知道它强调整体无例外", "与 each（逐个）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ child in the class passed the exam.",
+      "answer": "Every",
+      "distractors": [
+        { "word": "Every of the", "why_wrong": "every 不能直接接 of，须说 every one of the" },
+        { "word": "All", "why_wrong": "All child 不成立，all 后接复数" },
+        { "word": "Each of", "why_wrong": "Each of 后接复数名词，此处是单数 child" }
+      ],
+      "grading": ["every + 单数名词", "配单数动词 passed 前的单数主语", "不接 of"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说那个书架上每一本书我都读过。用 every 写一句英文。",
+      "answer": "I've read every book on that shelf.",
+      "distractors": [],
+      "grading": ["every + 单数名词", "现在完成时 have read", "on that shelf 介词正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "公交车每二十分钟一班。这个表「每隔」的说法是？",
+      "answer": "every",
+      "distractors": [
+        { "word": "each", "why_wrong": "each 不能用于「每隔一段时间」，*each twenty minutes* 不成立" },
+        { "word": "all", "why_wrong": "all 表整体，不表频率间隔" },
+        { "word": "per", "why_wrong": "per 表「每」但用于比率（per hour），不接具体数字的间隔" }
+      ],
+      "grading": ["是否给出 every", "是否知道 every + 数字表间隔", "与 each 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We have a team meeting every ____ Friday.",
+      "answer": "other",
+      "distractors": [
+        { "word": "each", "why_wrong": "each other Friday 会被读成「彼此」，不是「隔周」" },
+        { "word": "another", "why_wrong": "every another Friday 不成立，固定搭配是 every other" },
+        { "word": "second", "why_wrong": "every second Friday 意思接近但表达「第二个周五」，不如 every other 自然" }
+      ],
+      "grading": ["every other + 单数名词 表隔周", "与 each other（彼此）区分", "Friday 单数"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说这药每隔四小时吃一次。用 every 写一句英文。",
+      "answer": "Take the medicine every four hours.",
+      "distractors": [],
+      "grading": ["every + 数字 + 复数名词", "祈使句用原形 Take", "hours 复数"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "headword": "each",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "老师把试卷一张张发下去，发到谁就点谁的名。这个「逐个看每个」的限定词是？",
+      "answer": "each",
+      "distractors": [
+        { "word": "every", "why_wrong": "every 强调整体无例外、不能接 of，这里说的是一个个点名" },
+        { "word": "all", "why_wrong": "all 把学生打包成一群，与「一个个发」的逐个感不符" },
+        { "word": "both", "why_wrong": "both 只能指两个，班里有三十人" }
+      ],
+      "grading": ["是否给出 each", "是否知道它强调逐个", "与 every（整体）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ student was given a copy of the book.",
+      "answer": "Each",
+      "distractors": [
+        { "word": "Each of", "why_wrong": "Each of 后接复数名词（Each of the students），此处后面是单数 student" },
+        { "word": "Every of", "why_wrong": "every 不能直接接 of，*every of the students* 是硬错" },
+        { "word": "All", "why_wrong": "All student 不成立，all 后接复数或不可数" }
+      ],
+      "grading": ["each + 单数名词", "配单数动词 was", "与 each of + 复数区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说每个房间都有自己的浴室。用 each 写一句英文。",
+      "answer": "Each room has its own bathroom.",
+      "distractors": [],
+      "grading": ["each + 单数名词", "谓语单数 has", "its own 固定搭配"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "面试官把每位候选人单独叫进去谈，说的是「他们中的每一个」。这个说法是？",
+      "answer": "each of",
+      "distractors": [
+        { "word": "every of", "why_wrong": "every 不能直接接 of，须说 every one of" },
+        { "word": "all of", "why_wrong": "all of 配复数动词，这里强调的是单独一位一位" },
+        { "word": "both of", "why_wrong": "both of 只能指两个，候选人有好几位" }
+      ],
+      "grading": ["是否给出 each of", "是否知道后接复数", "谓语仍用单数"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Each of the candidates ____ interviewed separately.",
+      "answer": "was",
+      "distractors": [
+        { "word": "were", "why_wrong": "each of + 复数，谓语仍用单数；「每个都」的「都」会诱导复数" },
+        { "word": "have been", "why_wrong": "主语是单数概念，不能用复数助动词 have" },
+        { "word": "are", "why_wrong": "时态与叙述过去面试不符，且数也不对" }
+      ],
+      "grading": ["each of + 复数配单数谓语", "被动语态 was interviewed", "与 all of 的复数谓语区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说沿途每座城市我们都待了四天。用 each 写一句英文。",
+      "answer": "We spent four days in each of the cities on the route.",
+      "distractors": [],
+      "grading": ["each of the + 复数", "in each of 表范围", "spent 过去式"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "菜市场问价：「鸡蛋五毛一个」，这个放在价钱后面表单价的词是？",
+      "answer": "each",
+      "distractors": [
+        { "word": "every", "why_wrong": "every 不能放在数量后表单价，*fifty pence every* 不成立" },
+        { "word": "all", "why_wrong": "all 表整体，不表每件的单价" },
+        { "word": "apiece", "why_wrong": "apiece 意思接近但更书面，日常问价用 each" }
+      ],
+      "grading": ["是否给出 each", "是否知道它可放数量后", "与 every 的位置限制区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The eggs are fifty pence ____.",
+      "answer": "each",
+      "distractors": [
+        { "word": "every", "why_wrong": "every 不能用于数量后表单价，位置不对" },
+        { "word": "for each", "why_wrong": "多了 for，此处是副词直接放在价钱后" },
+        { "word": "each one", "why_wrong": "each one 是代词，此处需要光杆副词表单价" }
+      ],
+      "grading": ["数量 + each 表单价", "each 作副词", "与 each one 的词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说票每人十英镑。用 each 写一句英文。",
+      "answer": "The tickets are ten pounds each.",
+      "distractors": [],
+      "grading": ["数量 + each 表单价", "each 放句末", "不用 *for each*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

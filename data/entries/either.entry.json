@@ -1,0 +1,163 @@
+{
+  "headword": "either",
+  "phonetics": {
+    "brE": "/ˈaɪ.ðər/",
+    "amE": "/ˈiː.ðər/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "distributive quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "one or the other of two people or things, used when it does not matter which one is chosen",
+      "definition_zh": "两者中的任一个（随便哪个都行）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["either + 单数名词", "either of + 复数", "either one"]
+      },
+      "examples": [
+        {
+          "en": "You can take either road—they both lead to the station.",
+          "zh": "两条路随便走哪条都行，都能到车站。",
+          "context": "指路"
+        },
+        {
+          "en": "Either answer would be acceptable.",
+          "zh": "两个答案中任一个都可以接受。",
+          "context": "考试评分"
+        }
+      ],
+      "chunks": ["either one", "either of them", "either way", "either side"],
+      "translation_type": "近义词",
+      "note": "三个约束：一是只用于两个，三个以上用 any；二是接单数名词（either road），名词不能加 -s；三是作代词时 either of + 复数，谓语仍常用单数：Either of them is fine。中文「哪个都行」听起来像「全都」，学生于是写成 *either roads* 或配复数动词，两处都错。"
+    },
+    {
+      "id": "s2",
+      "pos": "conj.",
+      "is_prototype": false,
+      "definition_en": "used before the first of two alternatives, with 'or' before the second, to say that one of them is true or possible",
+      "definition_zh": "要么……要么（either...or 二选一）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["either A or B", "either + 名词 + or + 名词", "either...or 连接对等成分"]
+      },
+      "examples": [
+        {
+          "en": "Either you apologise or you leave the team.",
+          "zh": "你要么道歉，要么离开这个队。",
+          "context": "冲突处理"
+        },
+        {
+          "en": "We can meet either on Monday or on Tuesday.",
+          "zh": "我们周一或周二见面都行。",
+          "context": "约时间"
+        }
+      ],
+      "chunks": ["either...or", "either today or tomorrow", "either you or I"],
+      "translation_type": "近义词",
+      "note": "either...or 连接的必须是**同一种成分**：either on Monday or on Tuesday（两个介词短语），不能写成 *either on Monday or Tuesday*——那样 mismatched，英文里算结构不平行。另外谓语与最近的那个主语一致：Either you or I am wrong（靠近 I 用 am），这条叫就近原则。中文「要么…要么…」没有这个约束。"
+    },
+    {
+      "id": "s3",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used at the end of a negative sentence to add another negative statement, meaning 'also not'",
+      "definition_zh": "也（不）——否定句末，与 too 的极性问题",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["否定句 + either", "not...either", "me either（口语）"]
+      },
+      "examples": [
+        {
+          "en": "I don't like coffee, and my sister doesn't either.",
+          "zh": "我不喜欢咖啡，我妹妹也不喜欢。",
+          "context": "聊口味"
+        },
+        {
+          "en": "He hasn't finished the report, and neither has she.",
+          "zh": "他没写完报告，她也没写完。",
+          "context": "办公室"
+        }
+      ],
+      "chunks": ["not...either", "doesn't either", "me either", "either"],
+      "translation_type": "近义词",
+      "note": "中文一个「也」通吃肯定与否定，英文按极性切开：肯定句末用 too，否定句末用 either。*I don't like it too* 是最典型的错。这一条与限定词无关，但 either 的多义正好卡在这里，和 too 的 s2 构成一对。"
+    }
+  ],
+  "memory": {
+    "core_image": "两条岔路，站在路口随手一指。",
+    "mnemonic": {
+      "text": "either 里的 ei 像两个并排的 1——只有两个可挑。记住三条：只两个、接单数、否定「也」靠它。三个以上换成 any，肯定「也」换成 too。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["one or the other", "whichever of the two"],
+      "antonyms": ["neither", "both"],
+      "hyponyms": [],
+      "derivatives": ["either...or"],
+      "root_affix": "古英语 ǣghwæðer「两者中的每一个」"
+    },
+    "contrast": [
+      {
+        "with": "any",
+        "sense_id": "s1",
+        "distinction": "either 只用于两个（either of the two roads），any 用于三个以上（any of these roads）。中文「哪个都行」不分数目，所以数目决定选词。",
+        "l1_interference": "*You can take either of these five buses.* → You can take any of these five buses."
+      },
+      {
+        "with": "both",
+        "sense_id": "s1",
+        "distinction": "either 是「两个中的任一个」（只要一个），both 是「两个都要」。Either of them works 挑一个就够，Both of them work 两个都能用。",
+        "l1_interference": "*You can use either of the two keys—I need them both back.* （说不通）→ You can use both keys, but I need them back."
+      },
+      {
+        "with": "neither",
+        "sense_id": "s1",
+        "distinction": "either 是肯定（两个里有一个行），neither 是否定（两个都不行）。一字之差，意思完全反过来。",
+        "l1_interference": "*Neither of the two answers is acceptable—pick either one.* （自相矛盾）"
+      },
+      {
+        "with": "too",
+        "sense_id": "s3",
+        "distinction": "肯定句「也」用 too（放句末），否定句「也」用 either（放句末）。中文一个「也」两用，所以这是最容易漏的一处极性。",
+        "l1_interference": "*I don't have a car too.* → I don't have a car either."
+      },
+      {
+        "with": "both",
+        "sense_id": "s2",
+        "distinction": "either...or 是二选一（只要一个成立），both...and 是两个都要（两个同时成立）。同一组条件：either you or I must go 去一个即可，both you and I must go 两个都得去。",
+        "l1_interference": "*Both you or I can go.* → Either you or I can go. / Both you and I can go."
+      },
+      {
+        "with": "neither",
+        "sense_id": "s3",
+        "distinction": "否定句末可以 either（…doesn't either），也可以 neither 开头倒装（Neither does she）。两者不能同时用：*Neither does she either* 是重复否定。",
+        "l1_interference": "*Neither does she either.* → Neither does she. / She doesn't either."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 5
+    },
+    "srs_seed": {
+      "initial_stability": 1.39,
+      "initial_difficulty": 4.3,
+      "derivation": "mean=(2+3+4+3+5+5)/6=3.67 → D0=1+0.9×3.67=4.30；S0=2.5×e^(-0.35×1.67)=1.39d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

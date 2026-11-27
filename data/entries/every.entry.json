@@ -1,0 +1,119 @@
+{
+  "headword": "every",
+  "phonetics": {
+    "brE": "/ˈev.ri/",
+    "amE": "/ˈev.ri/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "distributive quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "used before a singular countable noun to talk about all the members of a group, with no exceptions",
+      "definition_zh": "每个（无一例外，整体看；三个以上）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["every + 单数可数名词", "every + 单数名词 + 单数动词", "every one of + 复数"]
+      },
+      "examples": [
+        {
+          "en": "Every child in the class passed the exam.",
+          "zh": "班上每个孩子都通过了考试。",
+          "context": "成绩公布"
+        },
+        {
+          "en": "I've read every book on that shelf.",
+          "zh": "那个书架上每一本书我都读过。",
+          "context": "藏书"
+        }
+      ],
+      "chunks": ["every day", "every student", "every single one", "every time"],
+      "translation_type": "近义词",
+      "note": "两个硬约束：一是后面只能接单数名词、配单数动词（*every students are* 错）；二是不能直接接 of，要说 every one of them——*every of them* 是中文母语者最常见的错，因为中文「每一个」后面可以直接加「的」。另外 every 传统上要求三个以上，只有两个时用 each 或 both。"
+    },
+    {
+      "id": "s2",
+      "pos": "det.",
+      "is_prototype": false,
+      "definition_en": "used before a number or before 'other' to say how often something happens",
+      "definition_zh": "每隔、每（+ 数字/other，表频率间隔）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["every + 数字 + 复数名词", "every other + 单数名词", "every few + 复数名词"]
+      },
+      "examples": [
+        {
+          "en": "The bus leaves every twenty minutes.",
+          "zh": "公交车每二十分钟一班。",
+          "context": "看时刻表"
+        },
+        {
+          "en": "We have a team meeting every other Friday.",
+          "zh": "我们隔周的周五开团队会。",
+          "context": "办公室"
+        }
+      ],
+      "chunks": ["every other day", "every two weeks", "every few minutes", "every second week"],
+      "translation_type": "近义词",
+      "note": "every other day 是「隔一天」即每两天一次，不是「每一天中的另一天」；every two weeks 是「每两周」。中文「每隔两天」有歧义（有人理解为隔一天、有人理解为隔两天），英文却精确：every two days 就是每两天一次。写清楚要靠 every + 数字，不要用 each。"
+    }
+  ],
+  "memory": {
+    "core_image": "一张网从头罩到尾，一个都没漏。",
+    "mnemonic": {
+      "text": "every 里藏着 ever（永远、任何时候）：任何时候都这样，就是「无一例外」。each 里有一只眼睛，只能盯住一个；every 是一张网，罩住全部。要「全都」用 every，要「逐个」用 each。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["all", "each", "every single"],
+      "antonyms": ["no", "none"],
+      "hyponyms": [],
+      "derivatives": ["everyone", "everything", "everywhere"],
+      "root_affix": "古英语 ǣfre ǣlc「永远每一个」，ever + each 的合并"
+    },
+    "contrast": [
+      {
+        "with": "each",
+        "sense_id": "s1",
+        "distinction": "every 强调整体无例外、不接 of；each 强调逐个、可接 of。数目上也不同：只有两个时只能用 each 或 both，*every of my two hands* 既不合法也不合逻辑。",
+        "l1_interference": "*Every of the rooms has a balcony.* → Every room has a balcony. / Each of the rooms has a balcony."
+      },
+      {
+        "with": "all",
+        "sense_id": "s1",
+        "distinction": "every 后面接单数、谓语单数（every student is）；all 接复数或不可数、谓语复数（all the students are）。意思几乎一样，形式完全不同——中文「所有学生都」两种译法都通，所以选哪个纯看后面的名词形式。",
+        "l1_interference": "*Every students are here.* → Every student is here. / All the students are here."
+      },
+      {
+        "with": "each",
+        "sense_id": "s2",
+        "distinction": "every other day 是「隔天、每两天一次」，each other 却是「彼此」——两个短语只差一个词，意思毫无关系。表频率间隔只能用 every，写成 *each other day* 会被读成「彼此的一天」。",
+        "l1_interference": "*We meet each other Friday.* → We meet every other Friday."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+3+2+4+5+3)/6=3.00 → D0=1+0.9×3=3.70；S0=2.5×e^(-0.35×1)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

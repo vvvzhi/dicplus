@@ -1,0 +1,125 @@
+{
+  "headword": "both",
+  "phonetics": {
+    "brE": "/bəʊθ/",
+    "amE": "/boʊθ/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "distributive quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "used before a plural noun to talk about two people or things together, the one and also the other",
+      "definition_zh": "两个都（只用于两者，肯定）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["both + 复数名词", "both the + 复数", "both of the + 复数", "both my + 复数"]
+      },
+      "examples": [
+        {
+          "en": "Both my parents are teachers.",
+          "zh": "我父母都是老师。",
+          "context": "介绍家庭"
+        },
+        {
+          "en": "Both the answers were wrong, so she started again.",
+          "zh": "两个答案都错了，她只好重来。",
+          "context": "做题"
+        }
+      ],
+      "chunks": ["both of them", "both my parents", "both sides", "both the answers"],
+      "translation_type": "近义词",
+      "note": "硬约束是数：只能是两个。三个以上必须用 all。位置同 all——在冠词、物主代词之前：both my parents、both the answers，不是 *my both parents*。谓语用复数：Both are correct，不是 *Both is correct*。中文「两个都」的「两个」常被省略成「都」，于是学生在三个人的场合也写 both，这是本词最贵的错。"
+    },
+    {
+      "id": "s2",
+      "pos": "pron.",
+      "is_prototype": false,
+      "definition_en": "the two of them, used on its own or with 'of' without a following noun",
+      "definition_zh": "两个都、两者（作代词，both of them / we both）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["both of + 复数代词/名词", "we both / they both", "both were"]
+      },
+      "examples": [
+        {
+          "en": "Both of them had already left when I arrived.",
+          "zh": "我到的时候他们两个都已经走了。",
+          "context": "聚会"
+        },
+        {
+          "en": "We both thought the film was too long.",
+          "zh": "我们俩都觉得这电影太长了。",
+          "context": "聊电影"
+        }
+      ],
+      "chunks": ["both of them", "both of us", "we both", "they both"],
+      "translation_type": "近义词",
+      "note": "both of + 复数，谓语仍用复数：Both of them were late。we both / they both 里的 both 是同位语，位置在实义动词前、be 动词后：We both agree / We are both tired。"
+    }
+  ],
+  "memory": {
+    "core_image": "两只手各举一样东西，一边一个。",
+    "mnemonic": {
+      "text": "both 长得像「bo-th」，b 像 6 又像两个圈——正好两个。记住它是「一对」的专用词：一对手、一双鞋、一对父母。三个以上一律 all，别硬塞。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["the two", "the pair of"],
+      "antonyms": ["neither", "none"],
+      "hyponyms": [],
+      "derivatives": ["both...and"],
+      "root_affix": "古诺尔斯语 báðir「两个都」"
+    },
+    "contrast": [
+      {
+        "with": "all",
+        "sense_id": "s1",
+        "distinction": "both 只指两个，all 指三个以上或不可数。中文「都」两个都能译，所以要先数清有几个：一对父母用 both，三个同事用 all。",
+        "l1_interference": "*All of my parents came.* → Both of my parents came."
+      },
+      {
+        "with": "each",
+        "sense_id": "s1",
+        "distinction": "both 打包看两个（谓语复数），each 拆开看每一个（谓语单数）。Both of them are ready / Each of them is ready——同一批人，视角不同，动词跟着变。",
+        "l1_interference": "*Both of them is ready.* → Both of them are ready. / Each of them is ready."
+      },
+      {
+        "with": "either",
+        "sense_id": "s2",
+        "distinction": "both 是「两个都」，either 是「两个中的任一个」（只取一个）。肯定句里 both of them work 是两个都能用，either of them works 是随便挑一个都行——差别在「要几个」。",
+        "l1_interference": "*Either of my hands is fine.* （想说我两只手都行）→ Both of my hands are fine."
+      },
+      {
+        "with": "neither",
+        "sense_id": "s2",
+        "distinction": "both 全肯定（两个都是），neither 全否定（两个都不是）。中文「都不」有歧义：既可能是「两个都（是）」，也可能是「两个都不（是）」——英文靠 both / neither 一刀切开。",
+        "l1_interference": "*Both of them aren't right.* （想说两个都不对）→ Neither of them is right."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+4+2+3+5+3)/6=3.00 → D0=1+0.9×3=3.70；S0=2.5×e^(-0.35×1)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

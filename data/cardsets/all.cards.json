@@ -1,0 +1,73 @@
+{
+  "headword": "all",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "到家一看，家里窗户没有一扇是关的。这个「全部」的限定词是？",
+      "answer": "all",
+      "distractors": [
+        { "word": "every", "why_wrong": "every 后接单数名词，windows 是复数" },
+        { "word": "both", "why_wrong": "both 只能指两个，一屋子窗不止两扇" },
+        { "word": "each", "why_wrong": "each 强调逐个、配单数动词，此处说的是整片状态" }
+      ],
+      "grading": ["是否给出 all", "是否知道它接复数或不可数", "与 every（单数）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ the windows were open when I got home.",
+      "answer": "All",
+      "distractors": [
+        { "word": "All of", "why_wrong": "All of the 也可，但此处挖的是限定词槽，All the 更简洁" },
+        { "word": "Every", "why_wrong": "Every the windows 不成立，every 后直接接单数名词" },
+        { "word": "The all", "why_wrong": "all 须在冠词之前——*the all windows* 是位置错" }
+      ],
+      "grading": ["all 在冠词之前（all the）", "接复数名词", "与 *the all* 的位置错区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说她把所有积蓄都花在这趟旅行上了。用 all 写一句英文。",
+      "answer": "She spent all her savings on the trip.",
+      "distractors": [],
+      "grading": ["all 在物主代词之前（all her）", "spent on 搭配", "savings 复数"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "票务窗口挂牌「全部售完」。这个作代词用的「全部」是？",
+      "answer": "all of",
+      "distractors": [
+        { "word": "each of", "why_wrong": "each of 后接单数谓语，此处票是全体的集合" },
+        { "word": "none of", "why_wrong": "none of 是「一个都没有」，与售完矛盾" },
+        { "word": "every of", "why_wrong": "every 不能直接接 of" }
+      ],
+      "grading": ["是否给出 all of", "是否知道配复数谓语", "与 each of（单数谓语）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "All of the tickets ____ been sold.",
+      "answer": "have",
+      "distractors": [
+        { "word": "has", "why_wrong": "all of + 复数，谓语用复数 have" },
+        { "word": "was", "why_wrong": "票是复数，且此处是完成时被动" },
+        { "word": "is", "why_wrong": "数与时态都不对" }
+      ],
+      "grading": ["all of + 复数配复数谓语", "现在完成被动 have been sold", "与 each of 的单数谓语区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说我们都同意这个方案还需打磨。用 all 写一句英文。",
+      "answer": "We all agreed that the plan needed more work.",
+      "distractors": [],
+      "grading": ["we all 同位语位置", "agreed 过去式", "that 从句时态呼应"],
+      "conceal_until_answer": true
+    }
+  ]
+}

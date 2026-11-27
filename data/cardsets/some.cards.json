@@ -1,0 +1,108 @@
+{
+  "headword": "some",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "回家路上顺手买了些苹果，没说几个。这个「一些」的限定词是？",
+      "answer": "some",
+      "distractors": [
+        { "word": "any", "why_wrong": "肯定陈述句里用 some，any 留给否定与疑问" },
+        { "word": "few", "why_wrong": "few 带「少得不够」的否定色彩，这里只是量不确定" },
+        { "word": "many", "why_wrong": "many 强调数量多，与「没说几个」不符" }
+      ],
+      "grading": ["是否给出 some", "是否知道肯定句用它", "与 any（否定疑问）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "I bought ____ apples on the way home.",
+      "answer": "some",
+      "distractors": [
+        { "word": "any", "why_wrong": "肯定句不用 any，除非是「无论哪个」的强调" },
+        { "word": "much", "why_wrong": "much 接不可数，apples 是复数可数" },
+        { "word": "a few of", "why_wrong": "a few of 后需要限定词（a few of the apples）" }
+      ],
+      "grading": ["some + 复数可数", "肯定陈述用 some", "与 much（不可数）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说搬的时候有些设备坏了。用 some 写一句英文。",
+      "answer": "Some of the equipment was damaged in the move.",
+      "distractors": [],
+      "grading": ["some of the + 不可数", "谓语单数 was", "damaged in the move 搭配"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "留言条上写「你出去的时候有个男的打电话找你」，不知道是谁。这个词是？",
+      "answer": "some",
+      "distractors": [
+        { "word": "any", "why_wrong": "any + 单数在肯定句里是「无论哪个」，不是「某个」" },
+        { "word": "certain", "why_wrong": "a certain 也可以但更书面，且常暗示说话人其实知道是谁" },
+        { "word": "a", "why_wrong": "a guy 是「一个男的」，没有「不知道是谁」这层" }
+      ],
+      "grading": ["是否给出 some", "是否知道 some + 单数 = 某个", "与 a certain 的语域区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ guy called you while you were out.",
+      "answer": "Some",
+      "distractors": [
+        { "word": "Any", "why_wrong": "any guy 在肯定句里是「任何一个人」，语义不对" },
+        { "word": "A some", "why_wrong": "some 与 a 不能叠用" },
+        { "word": "Some of", "why_wrong": "some of 后接复数或不可数，guy 是单数" }
+      ],
+      "grading": ["some + 单数可数表「某个」", "不与 a 叠用", "与 some of + 复数区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说她提前走一定有某个原因。用 some 写一句英文。",
+      "answer": "There must be some reason she left early.",
+      "distractors": [],
+      "grading": ["some + 单数名词表「某个」", "there must be 结构", "定语从句省略 that"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "给客人倒茶前问「要来点咖啡吗」——真心想给对方倒。问句里用哪个词？",
+      "answer": "some",
+      "distractors": [
+        { "word": "any", "why_wrong": "any 是问句默认，但这里是提议、期待对方答 yes，用 some" },
+        { "word": "a", "why_wrong": "coffee 不可数，不能用 a" },
+        { "word": "much", "why_wrong": "much 用于问数量多少（How much），不是提议" }
+      ],
+      "grading": ["是否给出 some", "是否知道提议时问句也用 some", "与 any 的语境差别"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Would you like ____ coffee?",
+      "answer": "some",
+      "distractors": [
+        { "word": "any", "why_wrong": "待客提议时用 some，any 听起来像在核实对方喝不喝" },
+        { "word": "many", "why_wrong": "coffee 不可数，不能用 many" },
+        { "word": "a", "why_wrong": "coffee 不可数，不能直接接 a" }
+      ],
+      "grading": ["Would you like some 待客套语", "some 用于期待 yes 的问句", "coffee 不可数"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句在餐厅礼貌地要一点水。用 some 写一句英文。",
+      "answer": "Could I have some water, please?",
+      "distractors": [],
+      "grading": ["Could I have some 请求套语", "some 用于请求", "please 礼貌标记"],
+      "conceal_until_answer": true
+    }
+  ]
+}

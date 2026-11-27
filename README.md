@@ -47,6 +47,7 @@ tools/batch4.json            扩展集词表（12 词 / 3 维度：情态、推�
 tools/batch5.json            扩展集词表（12 词 / 3 维度：转折递进、因果推论、话语标记）
 tools/batch6.json            扩展集词表（9 词 / 3 维度：穿越与路径、位置与范围、方向与端点）
 tools/batch7.json            扩展集词表（9 词 / 2 维度：补语时间线、过去习惯）
+tools/batch8.json            扩展集词表（9 词 / 3 维度：逐一与整体、两者与多者、极性与量）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -62,6 +63,7 @@ node tools/sample.js --list tools/batch4.json --min-coverage 100   # 第四批 1
 node tools/sample.js --list tools/batch5.json --min-coverage 100   # 第五批 12 词
 node tools/sample.js --list tools/batch6.json --min-coverage 100   # 第六批 9 词
 node tools/sample.js --list tools/batch7.json --min-coverage 100   # 第七批 9 词
+node tools/sample.js --list tools/batch8.json --min-coverage 100   # 第八批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -73,9 +75,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样九条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -97,7 +99,7 @@ batch6 抽检、batch7 抽检。每份词表各自卡 100%——第一份
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（二十处值得注意的地方）
+## 设计取舍（二十一处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -218,6 +220,24 @@ batch6 抽检、batch7 抽检。每份词表各自卡 100%——第一份
     逼学习者在两种形式之间判断，而不是在四个不同的词之间猜。
     另外 `be used to doing`（习惯于）/ `be used to do`（被用来）说明补语模式还能
     反过来当**辨义线索**：同一个 `used to`，后面接 doing 还是原形，决定它是哪个义项。
+21. **限定词是「一个中文词对两个英文维度」。** 前七批的难点多在词与词之间，第八批的
+    九个词则卡在中文的盲区上：中文「都」「一些」「没有」既不分数目、也不分极性，
+    而英文的限定词必须同时交代这两件事。
+    第一维是**数目**。`both` 只能两个（所以 `*all of my parents*` 是最常见的中式错），
+    `all` 三个以上，`each` 两个也能用但强调逐个，`every` 强调整体无例外且不能接 `of`
+    （`*every of the students*` 硬错，只能说 `every one of them`）。
+    第二维是**极性**。`some` 站肯定，`any` 站否定疑问，而 `neither` / `none` /
+    `either` 又各自绑定了「两个」或「三个以上」。这三条轴交叉之后，同一个中文句子
+    可能对应四五个英文限定词，选错纯靠语感翻译几乎必错。
+    所以这批不只是写释义，而是给每一组都配一条**判定顺序**：先数对象有几个
+    （两个 / 三个以上），再看句子是肯定还是否定（some / any），最后看说话人要的是
+    「逐个」还是「整体」（each / every）。三问走完，答案唯一。
+    题库的设计也跟着变——干扰项不再取自同义项，而是**同一个判定链上的邻位**：
+    `both` 的卡里放 `all`（数目错），`some` 的卡里放 `any`（极性错），
+    `each of` 的卡里放 `each`（结构错）。学习者在错的时候，错的是一个能命名的那一步，
+    而不是「感觉不太对」。
+    顺带补上两处此前没考过的形态：`each of` 配单数谓语而 `all of` 配复数谓语
+    （中文「都」看不出来），以及 `neither do I` 的否定倒装与 `not...either` 的等价关系。
 
 ## 扩展方向
 

@@ -1,0 +1,17 @@
+{
+  "description": "第八批：限定词的分配与极性。前七批处理了选词、句法、量、情态、语篇、空间、补语，但没有一批碰过限定词（determiner）这一组——而它恰恰是中文一个词包办、英文按两个维度切开的：一是「数量」，each / every / all / both 分别对应个体与整体、两个与多个；二是「极性」，some / any / none / either / neither 按肯定、否定、疑问分工。中文「每个」「都」「一些」「任何」「没有」既不分数目也不分极性，所以 *every of them*、*all of my parents*、*I don't like it too*、*neither of the five* 这类错几乎人人有。每个词都要求 contrast 里写清「同一个中文词为什么在这里不能用它」，这是本批的验收重点。",
+  "version": "1.0.0",
+  "words": [
+    { "word": "each", "dimension": "逐一与整体", "note": "each 逐个看，两个以上都可用，可作代词接 of；作副词表单价" },
+    { "word": "every", "dimension": "逐一与整体", "note": "every 看作整体，只用于三个以上，不能直接接 of；every other day 表间隔" },
+    { "word": "all", "dimension": "逐一与整体", "note": "all 整体打包，接复数或不可数；位置在冠词、物主代词之前" },
+
+    { "word": "both", "dimension": "两者与多者", "note": "both 只指两个，肯定；谓语用复数；位置同 all" },
+    { "word": "either", "dimension": "两者与多者", "note": "either 两者任一个；either...or 二选一；否定句末的「也」也用 either" },
+    { "word": "neither", "dimension": "两者与多者", "note": "neither 两个都不；neither...nor 已含否定；Neither do I 倒装" },
+
+    { "word": "some", "dimension": "极性与量", "note": "some 用于肯定句；some + 单数 = 某个；表请求或期待 yes 时问句也用 some" },
+    { "word": "any", "dimension": "极性与量", "note": "any 用于否定、疑问、条件句；肯定句里是「不论哪个」；any + 比较级 = 稍微" },
+    { "word": "none", "dimension": "极性与量", "note": "none 是代词，三者以上或不可数；不能直接修饰名词，须接 of 或单独用" }
+  ]
+}

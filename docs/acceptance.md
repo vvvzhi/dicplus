@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9 + 9 = 116 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×3 = 125 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -58,6 +58,14 @@
 | 补语时间线 | `remember` `forget` `regret` `stop` `try` `go on` `mean` | 两种补语都合语法、意思却相反：`remember doing`（做过）/ `remember to do`（要做）、`stop doing`（戒掉）/ `stop to do`（停下来去做）、`mean doing`（意味着）/ `mean to do`（打算） |
 | 过去习惯 | `used to` `would` | `used to` 可接状态（used to live），`would` 只能接反复动作（would visit）；`be used to doing`（习惯）与 `be used to do`（被用来）只差一词 |
 
+扩展集（`tools/batch8.json`）补「限定词」，前七批没有一个限定词，而中文的「都」「一些」「没有」既不分数目也不分极性：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 逐一与整体 | `each` `every` `all` | `each` 逐个看、可接 of；`every` 整体无例外、不能接 of（`*every of them*` 错）；`all` 在冠词/物主代词之前（`all my friends` 而非 `*my all friends*`） |
+| 两者与多者 | `both` `either` `neither` | `both`/`either`/`neither` 只指两个（`*all of my parents*`、`*neither of the five*` 都是错）；`both of` 配复数谓语、`each of` 配单数谓语 |
+| 极性与量 | `some` `any` `none` | 肯定用 `some`、否定疑问用 `any`，但提议/请求（期待 yes）问句也用 `some`；`none` 是代词不能修饰名词，`neither do I` 是否定倒装 |
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -91,6 +99,7 @@ node tools/sample.js --list tools/batch4.json --min-coverage 100   # 第四批�
 node tools/sample.js --list tools/batch5.json --min-coverage 100   # 第五批同样卡 100%
 node tools/sample.js --list tools/batch6.json --min-coverage 100   # 第六批同样卡 100%
 node tools/sample.js --list tools/batch7.json --min-coverage 100   # 第七批同样卡 100%
+node tools/sample.js --list tools/batch8.json --min-coverage 100   # 第八批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -164,6 +173,19 @@ node tools/sample.js --list tools/batch7.json --min-coverage 100   # 第七批�
 | 补语时间线 | `remember` `forget` `regret` `stop` `try` `go on` `mean` | 判断法只有一条：动作发生在谓语之前还是之后。之前用 doing（`remember locking` 记得锁过、`regret saying` 后悔说过），之后用 to do（`remember to lock` 记得要锁、`stop to rest` 停下来去歇）。`try doing`（试这个办法）/ `try to do`（使劲做）、`mean doing`（客观后果）/ `mean to do`（主观打算）同理 |
 | 过去习惯 | `used to` `would` | `would` 只能接反复的动作（`would visit`），状态一律用 `used to`（`used to live` / `used to have`）；`be used to doing`（习惯于）与 `be used to do`（被用来）只差一个词，靠主语是人还是物分辨 |
 
+第八批补的是**限定词**。前七批都在处理「选哪个词」，这一批的九个词卡在中文的盲区上——
+中文的「都」「一些」「没有」既不分数目，也不分极性，而英文限定词必须同时交代这两点：
+
+| 维度 | 词 | 考察点 |
+|---|---|---|
+| 逐一与整体 | `each` `every` `all` | 判定分三步：先看数目（两个 / 三个以上），再看视角（逐个 `each` / 整体 `every`），最后看位置与结构（`all` 在冠词之前、`every` 不能接 `of`）。`each of the students **was**` 对 `all of the students **were**`——同一批人，谓语单复数相反 |
+| 两者与多者 | `both` `either` `neither` | 三个词都锁死在「两个」上：`*all of my parents*`、`*neither of the five*`、`*either of these five buses*` 全是数目错。`either...or` 二选一 / `neither...nor` 双否定 / `both...and` 两个都要，三者只差连接词，意思完全不同 |
+| 极性与量 | `some` `any` `none` | 极性决定选词：肯定用 `some`、否定疑问用 `any`，但提议与请求（期待对方答 yes）问句也用 `some`（`Would you like some coffee?`）。`none` 是代词不能修饰名词（`*none students*`），`not...any more` 与 `none the wiser` 各是固定块 |
+
+这一批的题库也跟着换了干扰项来源：不再取自同义项，而是取**同一个判定链上的邻位**——
+`both` 的卡放 `all`（数目错），`some` 的卡放 `any`（极性错），`each of` 的卡放 `each`（结构错）。
+错了就是某一步判错，可以命名，而不是「感觉不太对」。
+
 ### 语域必须落到「场合」，不只是标签
 
 `register` 的固定集合里有 `俚`、`禁忌`、`古`，但标签本身不告诉学习者**什么时候能用**。
@@ -205,7 +227,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

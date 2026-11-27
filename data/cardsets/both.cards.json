@@ -1,0 +1,73 @@
+{
+  "headword": "both",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "介绍家里情况：「我父母都是老师」——正好两个人。这个限定词是？",
+      "answer": "both",
+      "distractors": [
+        { "word": "all", "why_wrong": "all 用于三个以上，*all of my parents* 是高频错" },
+        { "word": "each", "why_wrong": "each 强调逐个、配单数谓语，这里说的是两位一起" },
+        { "word": "either", "why_wrong": "either 是两者中的任一个，不含「两个都是」" }
+      ],
+      "grading": ["是否给出 both", "是否知道它只能指两个", "与 all（三个以上）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ my parents are teachers.",
+      "answer": "Both",
+      "distractors": [
+        { "word": "All", "why_wrong": "父母只有两个人，三个以上才用 all" },
+        { "word": "My both", "why_wrong": "both 须在物主代词之前——*my both parents* 位置错" },
+        { "word": "Both of", "why_wrong": "Both of my parents 也可，但此处挖的是限定词槽" }
+      ],
+      "grading": ["both 在物主代词之前", "配复数谓语 are", "与 *my both* 的位置错区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说两个答案都错了，她只好重来。用 both 写一句英文。",
+      "answer": "Both the answers were wrong, so she started again.",
+      "distractors": [],
+      "grading": ["both the + 复数", "谓语复数 were", "so 引出结果"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我到的时候他们两个都已经走了」。这个作代词的「两个都」是？",
+      "answer": "both of",
+      "distractors": [
+        { "word": "all of", "why_wrong": "all of 用于三个以上，这里只有两个人" },
+        { "word": "each of", "why_wrong": "each of 配单数谓语，此处是两人一起" },
+        { "word": "neither of", "why_wrong": "neither 是「两个都不」，与「都走了」相反" }
+      ],
+      "grading": ["是否给出 both of", "是否知道后接复数", "配复数谓语"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Both of them ____ already left when I arrived.",
+      "answer": "had",
+      "distractors": [
+        { "word": "has", "why_wrong": "both of + 复数，不能用单数 has" },
+        { "word": "was", "why_wrong": "两人是复数，且 was left 语义不通" },
+        { "word": "is", "why_wrong": "数与时态都不对" }
+      ],
+      "grading": ["both of + 复数配复数谓语", "过去完成 had left 表更早", "与 each of 的单数谓语区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说我们俩都觉得这电影太长。用 both 写一句英文。",
+      "answer": "We both thought the film was too long.",
+      "distractors": [],
+      "grading": ["we both 同位语在实义动词前", "thought 过去式", "too long 表「太」"],
+      "conceal_until_answer": true
+    }
+  ]
+}

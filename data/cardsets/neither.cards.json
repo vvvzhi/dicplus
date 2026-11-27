@@ -1,0 +1,108 @@
+{
+  "headword": "neither",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "批改时两个答案都不对，说「两个都不对」。这个限定词是？",
+      "answer": "neither",
+      "distractors": [
+        { "word": "none", "why_wrong": "none 用于三个以上或不可数，这里只有两个答案" },
+        { "word": "both", "why_wrong": "both 是「两个都对」，与批改结论相反" },
+        { "word": "either", "why_wrong": "either 是「其中有一个对」，不是全否" }
+      ],
+      "grading": ["是否给出 neither", "是否知道它只用于两个", "与 none（三个以上）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Neither ____ is correct.",
+      "answer": "answer",
+      "distractors": [
+        { "word": "answers", "why_wrong": "neither 后接单数名词，不能加 -s" },
+        { "word": "of answers", "why_wrong": "neither of 后要接限定词或代词（neither of the answers）" },
+        { "word": "answer of them", "why_wrong": "语序不对，应为 neither of them" }
+      ],
+      "grading": ["neither + 单数名词", "配单数谓语 is", "与 neither of + 复数区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说双胞胎里没有一个人想先去。用 neither 写一句英文。",
+      "answer": "Neither of the twins wanted to go first.",
+      "distractors": [],
+      "grading": ["neither of the + 复数", "谓语单数 wanted", "go first 固定表达"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「经理和员工都不知道这个变动」——两个都否定。这个结构是？",
+      "answer": "neither...nor",
+      "distractors": [
+        { "word": "either or", "why_wrong": "either...or 是二选一，不是两个都否定" },
+        { "word": "both and", "why_wrong": "both...and 是两个都肯定" },
+        { "word": "not only but also", "why_wrong": "not only...but also 是递进，两个都成立" }
+      ],
+      "grading": ["是否给出 neither...nor", "是否知道它含否定", "与 either...or 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She spoke neither English ____ French.",
+      "answer": "nor",
+      "distractors": [
+        { "word": "or", "why_wrong": "neither 必须配 nor；配 or 是 either...or 的搭配" },
+        { "word": "and", "why_wrong": "neither...and 不成立" },
+        { "word": "not", "why_wrong": "neither 已含否定，再加 not 是三重否定" }
+      ],
+      "grading": ["neither...nor 固定配对", "不再加 not", "与 either...or 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说经理和员工都没被告知这个变动。用 neither 写一句英文。",
+      "answer": "Neither the manager nor the staff were told about the change.",
+      "distractors": [],
+      "grading": ["neither A nor B 结构", "谓语就近 the staff 用复数", "were told 被动"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "对方说「我不会游泳」，你答「我也不会」——倒装说法是？",
+      "answer": "Neither can I",
+      "distractors": [
+        { "word": "Neither I can", "why_wrong": "否定词开头须倒装，助动词要提到主语前" },
+        { "word": "So can I", "why_wrong": "so 用于肯定附和，否定要用 neither" },
+        { "word": "Neither I do", "why_wrong": "助动词要跟上句对齐：can't → can" }
+      ],
+      "grading": ["Neither + 助动词 + 主语 倒装", "助动词与上句对齐", "与 So can I（肯定）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "I can't swim. — Neither ____ I.",
+      "answer": "can",
+      "distractors": [
+        { "word": "do", "why_wrong": "上句用的是 can't，助动词要跟着用 can" },
+        { "word": "am", "why_wrong": "上句没有 be 动词，不能换 am" },
+        { "word": "have", "why_wrong": "上句没有完成时，助动词不对齐" }
+      ],
+      "grading": ["助动词与上句一致（can't → can）", "倒装语序", "Neither can I 固定说法"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说他没读那封邮件，他助理也没读（用 neither 倒装）。用 neither 写一句英文。",
+      "answer": "He hasn't read the email, and neither has his assistant.",
+      "distractors": [],
+      "grading": ["neither + has + 主语 倒装", "助动词与 hasn't 对齐", "and 连接并列"],
+      "conceal_until_answer": true
+    }
+  ]
+}

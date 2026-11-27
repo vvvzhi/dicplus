@@ -1,0 +1,108 @@
+{
+  "headword": "any",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "被问到家里有没有兄弟姐妹，回答「我没有兄弟姐妹」。否定句里这个「任何」是？",
+      "answer": "any",
+      "distractors": [
+        { "word": "some", "why_wrong": "否定句要用 any，*don't have some* 是高频错" },
+        { "word": "no", "why_wrong": "no 可表同义但结构不同：I have no brothers，不能放进 don't 后" },
+        { "word": "none", "why_wrong": "none 是代词，不能修饰名词（*none brothers* 错）" }
+      ],
+      "grading": ["是否给出 any", "是否知道否定句用它", "与 some（肯定）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "I don't have ____ brothers or sisters.",
+      "answer": "any",
+      "distractors": [
+        { "word": "some", "why_wrong": "否定句用 any，some 只用于肯定与提议" },
+        { "word": "no", "why_wrong": "don't 已是否定，再加 no 变成双重否定" },
+        { "word": "none", "why_wrong": "none 是代词，不能直接放名词前" }
+      ],
+      "grading": ["否定句用 any", "any + 复数名词", "否定语境用 or 不用 and"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说结束前问大家有没有问题。用 any 写一句英文。",
+      "answer": "Do you have any questions before we finish?",
+      "distractors": [],
+      "grading": ["疑问句用 any", "any + 复数名词", "before 从句用一般现在时"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "社团招新说「任何学生都能加入，不用考试」。肯定句里这个「无论哪个」是？",
+      "answer": "any",
+      "distractors": [
+        { "word": "some", "why_wrong": "some student 是「某个学生」，不含「谁都可以」" },
+        { "word": "each", "why_wrong": "each 强调逐个点名，这里说的是不设门槛" },
+        { "word": "every", "why_wrong": "every 强调无一例外，但语义重心在「全体」而非「任选」" }
+      ],
+      "grading": ["是否给出 any", "是否知道肯定句里表「任选」", "与 some（某个）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ student can join the club—there's no test.",
+      "answer": "Any",
+      "distractors": [
+        { "word": "Any of", "why_wrong": "Any of 后接复数或限定词（any of the students）" },
+        { "word": "Some", "why_wrong": "some student 是「某个学生」，不表「谁都可以」" },
+        { "word": "Each of", "why_wrong": "Each of 后接复数名词，student 是单数" }
+      ],
+      "grading": ["any + 单数可数表「任何」", "配单数谓语 can", "与 any of + 复数区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说随便坐哪个座位都行。用 any 写一句英文。",
+      "answer": "Take any seat you like.",
+      "distractors": [],
+      "grading": ["any + 单数名词", "祈使句用原形", "定语从句省略 that"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "听不清对方说话，请对方「稍微大声一点」。这个「稍微」是？",
+      "answer": "any",
+      "distractors": [
+        { "word": "much", "why_wrong": "much louder 是「大声得多」，幅度比「稍微」大" },
+        { "word": "very", "why_wrong": "very 只修饰原级（very loud），不能修饰比较级" },
+        { "word": "more", "why_wrong": "more louder 是比较级叠用，语法错" }
+      ],
+      "grading": ["是否给出 any", "是否知道 any + 比较级 = 稍微", "与 much + 比较级区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Can you speak ____ louder? I can't hear you.",
+      "answer": "any",
+      "distractors": [
+        { "word": "much", "why_wrong": "much louder 是「大声很多」，与请求「稍微」不符" },
+        { "word": "very", "why_wrong": "very 不能修饰比较级，*very louder* 错" },
+        { "word": "a little more", "why_wrong": "a little more louder 比较级叠用" }
+      ],
+      "grading": ["any + 比较级表稍微", "疑问句里用 any", "与 much + 比较级区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说情况并不比去年好一点。用 any 写一句英文。",
+      "answer": "The situation isn't any better than last year.",
+      "distractors": [],
+      "grading": ["否定句 + any + 比较级", "isn't 单数一致", "than 引出比较对象"],
+      "conceal_until_answer": true
+    }
+  ]
+}

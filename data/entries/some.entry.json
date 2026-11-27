@@ -1,0 +1,152 @@
+{
+  "headword": "some",
+  "phonetics": {
+    "brE": "/sʌm/",
+    "amE": "/sʌm/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "quantifier polarity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "used with plural or uncountable nouns to talk about an amount or number that is not stated exactly",
+      "definition_zh": "一些、某些（接复数或不可数，量不确定）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": ["some + 复数/不可数", "some of the + 名词", "some more"]
+      },
+      "examples": [
+        {
+          "en": "I bought some apples on the way home.",
+          "zh": "回家路上我买了些苹果。",
+          "context": "买菜"
+        },
+        {
+          "en": "Some of the equipment was damaged in the move.",
+          "zh": "搬的时候有些设备坏了。",
+          "context": "搬家"
+        }
+      ],
+      "chunks": ["some of them", "some more", "some time", "some of the"],
+      "translation_type": "近义词",
+      "note": "典型语境是肯定句。some of + 复数，谓语随名词走：Some of the students are / Some of the water is。中文「一些」不分可数不可数，也不分肯定否定，所以两个维度都要另记：可数性决定名词形式，极性决定用 some 还是 any。"
+    },
+    {
+      "id": "s2",
+      "pos": "det.",
+      "is_prototype": false,
+      "definition_en": "used with a singular countable noun to talk about a person or thing that is not known or not named",
+      "definition_zh": "某个（接单数可数名词，不指明是哪一个）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["some + 单数可数名词", "some man", "some reason"]
+      },
+      "examples": [
+        {
+          "en": "Some guy called you while you were out.",
+          "zh": "你出去的时候有个男的打电话找你。",
+          "context": "留言"
+        },
+        {
+          "en": "There must be some reason she left early.",
+          "zh": "她提前走一定有某个原因。",
+          "context": "猜测"
+        }
+      ],
+      "chunks": ["some guy", "some reason", "some place", "some day"],
+      "translation_type": "近义词",
+      "note": "接单数时 some 不再是「一些」，而是「某个、不知是哪个」——some guy、some reason。这一层中文用「某个」表达，与复数义的「一些」完全不同，学生常因为只记住「一些」而看不出 some guy 是什么意思。"
+    },
+    {
+      "id": "s3",
+      "pos": "det.",
+      "is_prototype": false,
+      "definition_en": "used in questions when you expect or hope for a positive answer, or when making an offer or a request",
+      "definition_zh": "一些（问句里表请求/提议，期待对方答 yes）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["Would you like some...?", "Could I have some...?", "Can I offer you some...?"]
+      },
+      "examples": [
+        {
+          "en": "Would you like some coffee?",
+          "zh": "要来点咖啡吗？",
+          "context": "待客"
+        },
+        {
+          "en": "Could I have some water, please?",
+          "zh": "能给我点水吗？",
+          "context": "餐厅"
+        }
+      ],
+      "chunks": ["would you like some", "could I have some", "some help"],
+      "translation_type": "近义词",
+      "note": "问句默认用 any，但如果说话人**期待对方答 yes**（提议、请求、邀请），就用 some。Would you like some coffee? 是真心想给你倒；Would you like any coffee? 听起来像在核实你喝不喝。这条规则中文完全没有对应，只能记「提议用 some」。"
+    }
+  ],
+  "memory": {
+    "core_image": "伸手从袋子里抓一把，没说抓多少。",
+    "mnemonic": {
+      "text": "some 与 any 的分工记一句：肯定用 some、否定疑问用 any，但「想让人答应」时问句也用 some——因为 some 心里已经有「有」这个答案了。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["a few", "a little", "a certain"],
+      "antonyms": ["none", "no"],
+      "hyponyms": [],
+      "derivatives": ["somebody", "something", "sometimes", "somewhat"],
+      "root_affix": "古英语 sum「某个、一些」"
+    },
+    "contrast": [
+      {
+        "with": "any",
+        "sense_id": "s1",
+        "distinction": "肯定陈述用 some，否定与疑问用 any。中文「一些」两个都能译，所以这是极性维度上最容易漏的一处。",
+        "l1_interference": "*I don't have some money with me.* → I don't have any money with me."
+      },
+      {
+        "with": "any",
+        "sense_id": "s3",
+        "distinction": "问句默认 any，但提议与请求用 some，因为心里期待 yes：Would you like some tea?（想给你倒）／Do you have any tea?（真不知道有没有）。",
+        "l1_interference": "*Would you like any coffee?* （待客时听起来像在核实）→ Would you like some coffee?"
+      },
+      {
+        "with": "a few",
+        "sense_id": "s1",
+        "distinction": "some 与 a few 都表不确定的量，但 a few 只接复数可数、且明确是「少量」；some 可数不可数都行、量可大可小。想说「不少」时 some 更中性。",
+        "l1_interference": "*I need some informations about the course.* → I need some information about the course."
+      },
+      {
+        "with": "certain",
+        "sense_id": "s2",
+        "distinction": "some + 单数（some guy）与 a certain + 单数（a certain guy）都表「某个」，但 a certain 更书面、且常暗示说话人其实知道是谁；some 是真不知道或不愿说。",
+        "l1_interference": "*A some man asked for you.* → Some man asked for you."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+3+1+3+5+4)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

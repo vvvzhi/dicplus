@@ -1,0 +1,125 @@
+{
+  "headword": "all",
+  "phonetics": {
+    "brE": "/ɔːl/",
+    "amE": "/ɑːl/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "distributive quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "used before a plural or uncountable noun to mean the whole of a group or amount, with nothing left out",
+      "definition_zh": "所有的、全部的（接复数或不可数，整体打包）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": ["all the + 复数/不可数", "all my + 名词", "all of the + 名词"]
+      },
+      "examples": [
+        {
+          "en": "All the windows were open when I got home.",
+          "zh": "我到家时所有的窗都开着。",
+          "context": "回家"
+        },
+        {
+          "en": "She spent all her savings on the trip.",
+          "zh": "她把所有积蓄都花在这趟旅行上了。",
+          "context": "旅行"
+        }
+      ],
+      "chunks": ["all the time", "all of us", "all my life", "all day"],
+      "translation_type": "近义词",
+      "note": "位置是关键：all 必须在冠词、指示词、物主代词**之前**——all the students、all my friends，不是 *the all students*、*my all friends*。这一点与中文「我所有的朋友」正相反（中文物主代词在前）。另外 all 接复数或不可数，谓语随名词走：all the students are / all the water is。"
+    },
+    {
+      "id": "s2",
+      "pos": "pron.",
+      "is_prototype": false,
+      "definition_en": "the whole of a group or amount, used on its own or with 'of' without a following noun",
+      "definition_zh": "全部、所有人/物（作代词，all of them / all were）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["all of + 复数/不可数", "all of them + 复数动词", "we all / they all"]
+      },
+      "examples": [
+        {
+          "en": "All of the tickets have been sold.",
+          "zh": "所有的票都卖完了。",
+          "context": "票务"
+        },
+        {
+          "en": "We all agreed that the plan needed more work.",
+          "zh": "我们都同意这个方案还需打磨。",
+          "context": "会议"
+        }
+      ],
+      "chunks": ["all of them", "all of us", "we all", "that's all"],
+      "translation_type": "近义词",
+      "note": "all of + 复数，谓语用复数：All of the tickets have been sold。这与 each of 相反（each of 配单数）。we all / they all 里的 all 是同位语，位置在主语后、实义动词前，但要在 be 动词后：We all agree / We are all tired。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个大袋子把桌上东西全扫进去，一粒不剩。",
+    "mnemonic": {
+      "text": "all 三个字母都是矮胖的圆弧，像一只张开的大口——一口全吞。位置记法：all 喜欢站最前面，所以 all the / all my，从不让人插到它前面去。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["every", "the whole of", "entire"],
+      "antonyms": ["none", "no"],
+      "hyponyms": [],
+      "derivatives": ["almost", "already", "also", "always"],
+      "root_affix": "古英语 eall「全部」"
+    },
+    "contrast": [
+      {
+        "with": "every",
+        "sense_id": "s1",
+        "distinction": "all 接复数或不可数（all the students are），every 接单数（every student is）。意思相近，名词形式决定选谁：名词有 -s 就用 all，没有就用 every。",
+        "l1_interference": "*All student must attend.* → All students must attend. / Every student must attend."
+      },
+      {
+        "with": "both",
+        "sense_id": "s1",
+        "distinction": "all 用于三个以上（或不可数），both 只用于两个。中文「都」不分数目，所以 *all of my parents* 是高频错——只有两个人必须用 both。",
+        "l1_interference": "*All of my parents are teachers.* → Both of my parents are teachers."
+      },
+      {
+        "with": "each",
+        "sense_id": "s2",
+        "distinction": "all of 配复数动词（all of them were），each of 配单数动词（each of them was）。同一批人，换一个词谓语就要跟着变，这是中文完全看不出来的。",
+        "l1_interference": "*Each of them were invited.* → Each of them was invited. / All of them were invited."
+      },
+      {
+        "with": "whole",
+        "sense_id": "s1",
+        "distinction": "all the + 名词 与 the whole + 名词 意思接近，但词序相反：all the book / the whole book。另外 whole 只接单数可数名词，不能接不可数——*the whole water* 错，要说 all the water。",
+        "l1_interference": "*I read the all book.* → I read the whole book. / I read all the book."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+4+1+4+5+3)/6=3.00 → D0=1+0.9×3=3.70；S0=2.5×e^(-0.35×1)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

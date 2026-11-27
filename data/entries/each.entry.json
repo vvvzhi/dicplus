@@ -1,0 +1,151 @@
+{
+  "headword": "each",
+  "phonetics": {
+    "brE": "/iːtʃ/",
+    "amE": "/iːtʃ/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "distributive quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "used before a singular noun to talk about the members of a group separately, one by one",
+      "definition_zh": "每个（逐个看，两个或两个以上都可用）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["each + 单数可数名词", "each + 单数名词 + 单数动词", "each student has"]
+      },
+      "examples": [
+        {
+          "en": "Each student was given a copy of the book.",
+          "zh": "每个学生都拿到了一本书。",
+          "context": "课堂分发"
+        },
+        {
+          "en": "Each room has its own bathroom and a small balcony.",
+          "zh": "每个房间都有自己的浴室和一个小阳台。",
+          "context": "订房"
+        }
+      ],
+      "chunks": ["each student", "each day", "each time", "each member"],
+      "translation_type": "近义词",
+      "note": "核心是「逐个看」：说话人心里把成员一个一个点过去。所以后面只能接单数名词、配单数动词——*Each students are* 是双错。中文「每个」没有形态，看不出单复数，这一步必须靠英文的 -s 记忆。数目上 each 两个也能用（each of my two brothers），every 传统上要求三个以上。"
+    },
+    {
+      "id": "s2",
+      "pos": "pron.",
+      "is_prototype": false,
+      "definition_en": "every one of two or more people or things, thought of separately, used with 'of' or on its own",
+      "definition_zh": "每一个（作代词，each of them / each of the students）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["each of + 复数名词/代词", "each of them + 单数动词", "each one of"]
+      },
+      "examples": [
+        {
+          "en": "Each of the candidates was interviewed separately.",
+          "zh": "每位候选人都单独面试了。",
+          "context": "招聘"
+        },
+        {
+          "en": "We spent four days in each of the cities on the route.",
+          "zh": "沿途每座城市我们都待了四天。",
+          "context": "旅行"
+        }
+      ],
+      "chunks": ["each of them", "each of us", "each of the students", "each one of them"],
+      "translation_type": "近义词",
+      "note": "each of + 复数，但谓语仍用单数：Each of the students was late，不是 *were*。这一点与 all of 正好相反（all of the students were）。中文「每一个都」的「都」会诱导学生用复数动词，这是最高频的一处。"
+    },
+    {
+      "id": "s3",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used after a price or an amount to show how much something costs or measures for one item",
+      "definition_zh": "每（个/件）——单价用法，放在数量之后",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["数量 + each", "ten pounds each", "two each"]
+      },
+      "examples": [
+        {
+          "en": "The eggs are fifty pence each.",
+          "zh": "鸡蛋五毛一个。",
+          "context": "买菜"
+        },
+        {
+          "en": "We were each given two tickets for the show.",
+          "zh": "我们每人拿到两张演出票。",
+          "context": "发票"
+        }
+      ],
+      "chunks": ["fifty pence each", "two dollars each", "one each", "two each"],
+      "translation_type": "近义词",
+      "note": "表单价时 each 放在数量后面，光杆副词：ten pounds each。中文「每个十镑」把「每个」放前面，学生直译成 *each ten pounds*，位置就错了。这里也不用 every。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人用手一个个点过去：你、你、你。",
+    "mnemonic": {
+      "text": "each 的 ea 像一只眼睛盯住单独一个人：眼睛一次只能看一个，所以 each 是逐个看。every 的 ev 像一张网从头罩到尾，是一整片。要「逐个」用 each，要「无一例外」用 every。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["every one", "apiece", "respectively"],
+      "antonyms": ["all", "none"],
+      "hyponyms": [],
+      "derivatives": ["each other"],
+      "root_affix": "古英语 ǣlc「每一个」，与古英语 ā「永远」同源"
+    },
+    "contrast": [
+      {
+        "with": "every",
+        "sense_id": "s1",
+        "distinction": "each 强调逐个，两个以上都能用，可作代词接 of（each of them）；every 强调整体无例外，传统上要求三个以上，且不能直接接 of——*every of them* 是硬错，只能说 every one of them。",
+        "l1_interference": "*Every of the students passed.* → Every one of the students passed. / Each of the students passed."
+      },
+      {
+        "with": "all",
+        "sense_id": "s1",
+        "distinction": "each 把成员一个个拆开看，配单数名词单数动词；all 把他们打包成一个整体，配复数名词复数动词。同一个班：each student was…（一个个都）／all the students were…（全体）。",
+        "l1_interference": "*Each students are required to attend.* → Each student is required to attend. / All the students are required to attend."
+      },
+      {
+        "with": "both",
+        "sense_id": "s2",
+        "distinction": "each of 不限数目（两个、五个、一百个都行），both of 只能指两个。中文「两个都」与「每个都」分得清，但一写英文就常在 two 的语境里用 each，把「就两个」的意思丢掉。",
+        "l1_interference": "*Each of my parents came to the concert.* （只有两个人）→ Both of my parents came to the concert."
+      },
+      {
+        "with": "apiece",
+        "sense_id": "s3",
+        "distinction": "each 与 apiece 都表单价、都放数量后：ten pounds each / ten pounds apiece。区别在语域，apiece 更书面、更强调「分给每人」；口语报价单、菜市场一律用 each。",
+        "l1_interference": "*The tickets are ten pounds for each.* → The tickets are ten pounds each."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(1+3+2+4+5+4)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
