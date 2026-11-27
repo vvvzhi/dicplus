@@ -27,6 +27,7 @@ import {
   formatPct,
 } from './stats.js';
 import { openReader, askCard, clearScreen, groupLocked, EOFError } from './ui.js';
+import { coverageReport, worstSenses, CARD_TYPES } from './coverage.js';
 
 const C = {
   red: (s) => `\x1b[31m${s}\x1b[0m`,
@@ -374,6 +375,81 @@ async function cmdStats(args) {
       C.dim(
         `\n  顽固不是练得不够：同一张卡忘到 ${leechThreshold} 次，多半是 mnemonic / core_image 没建立连接。` +
           `\n  用 node src/cli.js show <词条> 重看三层卡，换锚点比多刷几遍有效。`,
+      ),
+    );
+  }
+
+  console.log('');
+  return 0;
+}
+
+/**
+ * 题库覆盖度
+ *   node src/cli.js coverage [--entries 目录] [--cards 目录] [--top 20] [--missing collocation]
+ *
+ * 只报告，不校验、不阻断。缺卡若走 warning，前两批 85 个义项会一起告警，
+ * 「0 warning」这条门槛就失去意义了——所以缺口单独成表，什么时候补由报告说了算。
+ */
+async function cmdCoverage(args) {
+  const flags = new Map();
+  for (let i = 0; i < args.length; i++) {
+    const a = args[i];
+    if (['--entries', '--cards', '--top', '--missing'].includes(a)) flags.set(a, args[++i]);
+    else if (a.startsWith('-')) flags.set(a, true);
+  }
+
+  const entriesDir = flags.get('--entries') ?? 'data/entries';
+  const cardsDir = flags.get('--cards') ?? 'data/cardsets';
+  const top = Math.max(1, Number(flags.get('--top') ?? 15));
+  const only = typeof flags.get('--missing') === 'string' ? flags.get('--missing') : null;
+
+  if (only && !CARD_TYPES.includes(only)) {
+    console.error(C.red(`--missing 只接受 ${CARD_TYPES.join(' / ')}`));
+    return 1;
+  }
+
+  const entries = await loadEntries(entriesDir);
+  const cardSets = await loadCardSets(cardsDir);
+  const report = coverageReport(entries, cardSets);
+
+  console.log(C.bold('\n题库覆盖度'));
+  console.log(
+    C.dim(
+      `  ${entries.length} 个词条 · ${report.totalSenses} 个义项` +
+        ` · 三态齐全 ${report.completeSenses} 个（${formatPct(report.completeSenses / Math.max(1, report.totalSenses), 0)}）`,
+    ),
+  );
+
+  console.log(C.bold('\n按题型'));
+  for (const t of CARD_TYPES) {
+    const { have, total } = report.byType[t];
+    const pct = total === 0 ? 0 : have / total;
+    const bar = '█'.repeat(Math.round(pct * 24));
+    console.log(
+      `  ${padEndW(t, 14)}${padEndW(`${have}/${total}`, 9)}` +
+        C.green(bar) + C.dim('·'.repeat(24 - Math.round(pct * 24))) +
+        `  ${formatPct(pct, 0)}`,
+    );
+  }
+
+  const gaps = worstSenses(report, { limit: Infinity }).filter((r) => !only || r.missing.includes(only));
+  console.log(C.bold(`\n缺口最大的义项${only ? `（缺 ${only}）` : ''}`));
+  if (gaps.length === 0) {
+    console.log(C.green('  没有缺口。'));
+  } else {
+    for (const g of gaps.slice(0, top)) {
+      console.log(
+        `  ${C.bold(padEndW(g.headword, 22))}${padEndW(g.sense, 6)}` +
+          C.yellow(`缺 ${g.missing.join(' / ')}`),
+      );
+    }
+    if (gaps.length > top) {
+      console.log(C.dim(`  ……另有 ${gaps.length - top} 个，加 --top 显示更多。`));
+    }
+    console.log(
+      C.dim(
+        '\n  缺 production 的义项多半是「只学认、不用产出」的旧数据；缺 collocation 的义项' +
+          '\n  是搭配这一层没考过。补齐顺序建议：先补缺两格以上的，再补新批次。',
       ),
     );
   }
@@ -771,6 +847,8 @@ try {
     code = await cmdStudy(rest);
   } else if (cmd === 'stats') {
     code = await cmdStats(rest);
+  } else if (cmd === 'coverage') {
+    code = await cmdCoverage(rest);
   } else {
     console.log(
       'DicPlus CLI\n' +
@@ -780,6 +858,7 @@ try {
         '    plan <file> [--grades 1,2,3,4]           调度预览\n' +
         '    study [--entries d] [--cards d] [--state d] [--max-new n | --all-new] [--dry-run]\n' +
         '    stats [--state d] [--history d] [--days 7] [--leech 4] [--retention 0.9]\n' +
+        '    coverage [--entries d] [--cards d] [--top 15] [--missing 题型]   题库覆盖度（只报告）\n' +
         '    export <entry> [cards] [-o out.apkg] [--deck 名称] [--inspect]\n' +
         '    demo                                     FSRS 演示',
     );

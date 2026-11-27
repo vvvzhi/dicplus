@@ -153,6 +153,47 @@ CLI 的真实路径是带词条的，测试跟它对齐之后才通过——这�
 - 词性错：`cheap 是形容词，这里要名词`
 - 搭配错：`a real discount 语法可通但语义不符`
 
+### 近邻要做到「差一点就选它」
+
+真正有效的干扰项不是「同领域的词」，而是**同一个错误选择的另一条岔路**。第四批全是情态词，
+干扰项一律取自同一套情态系统，所以学生错的时候，错的是一个具体可命名的选择：
+
+```json
+{
+  "type": "collocation",
+  "prompt": "You ____ come—it's optional, but we'd love to see you.",
+  "answer": "don't have to",
+  "distractors": [
+    { "word": "mustn't",   "why_wrong": "mustn't 是禁止，会把「不必来」说成「不许来」，意思完全反了" },
+    { "word": "shouldn't", "why_wrong": "shouldn't 是「不该来」，同样是劝阻而非「没有义务」" },
+    { "word": "haven't to", "why_wrong": "现代英语不用 haven't to 表示「不必」，否定要借助 do" }
+  ]
+}
+```
+
+`mustn't` 与 `don't have to` 几乎是反义，这一对是全批最贵的负迁移点，所以不只在词条的
+`contrast` 里说，还要做成一张填空卡让学生**产出一次**。反过来，如果这里的干扰项写成
+`may`、`perhaps`、`possibly`，即使词性都对，它们也构不成「这个位置该填哪个」的争点。
+
+判断标准可以这么用：**把正确选项删掉，剩下的选项之间还有没有真正的竞争？**
+若三个干扰项都能被同一句话解释为「语义不搭」，说明它们只是背景噪音。
+
+### 搭配卡负责「位置」，不只负责「词义」
+
+`recall` 考的是「想到哪个词」，`collocation` 考的是「这个词放在哪、跟谁搭」。两者不能互相替代，
+第四批里这一点特别明显：
+
+| 词 | recall 考什么 | collocation 考什么 |
+|---|---|---|
+| `probably` | 有依据的高概率该用哪个副词 | 位置：`will probably rain`，不是 `will rain probably` |
+| `ought to` | 道义上的「应该」用哪个说法 | `ought` 后面必须带 `to`；`should` 不能带 |
+| `otherwise` | 「否则」是哪个词 | 已含否定，`otherwise you won't forget` 会把意思说反 |
+| `in case` | 「以防」是哪个连词 | 后接完整从句（`in case it rains`），不是 `in case of it rains` |
+
+所以缺 `collocation` 的义项并非「少一张卡」，而是**这个词的用法位置从来没过过考**。
+用 `node src/cli.js coverage` 可以看到还缺哪些；它只报告不阻断，因为前两批有大量义项
+本就没有搭配卡，若在 `validate` 里报 warning，`0 warning` 这条门槛会立刻失去信息量。
+
 ### 干扰项只写选项本身
 
 干扰项会**原样显示在答案页上**，所以它不能夹带给自己看的笔记：
@@ -212,3 +253,17 @@ CLI 用 `headword` 建索引，并额外用文件名作线索。**文件名与�
 
 `study` 启动时也会校验题库：有结构错误直接中止，因为状态会按错误的 key 落盘，
 事后再补救很麻烦。警告则照常打印但不阻断。
+
+### 校验之外：覆盖度单独看
+
+`validate` 回答「已有的卡对不对」，`coverage` 回答「该有的卡有没有」。两件事分开，是因为
+把缺卡做成 warning 会让告警量爆炸（旧数据里有 85 个义项没有搭配卡），`0 warning` 就不再是信号：
+
+```bash
+node src/cli.js coverage                     # 按题型汇总 + 缺口最大的义项
+node src/cli.js coverage --top 40            # 多看一些
+node src/cli.js coverage --missing collocation   # 只看缺搭配卡的
+```
+
+输出里的三行百分比就是补齐工作的进度条。`recall` 是入口（没有它义项学不到，也没有
+`production` 的解锁前提），所以它必须 100%；`collocation` 与 `production` 是逐批补的存量缺口。
