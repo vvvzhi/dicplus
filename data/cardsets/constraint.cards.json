@@ -62,6 +62,66 @@
       ],
       "grading": ["是否给出 constraint", "是否注意动词搭配是 satisfy / meet，而不是 fulfil / put"],
       "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She talked about her own role without any ____, laughing at her own mistakes.",
+      "answer": "constraint",
+      "distractors": [
+        { "word": "restriction", "why_wrong": "restriction 是外部加上的规定，不是说话时的拘束感" },
+        { "word": "pressure", "why_wrong": "without pressure 是「没有压力」，与「放松、不拘谨」这层不合" },
+        { "word": "limit", "why_wrong": "without limits 是「没有限度」，说的是程度而不是神态" }
+      ],
+      "grading": [
+        "without constraint 这一搭配（不加冠词）",
+        "此处 constraint 不可数",
+        "语义是「拘束、放不开」，不是「限制条件」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：说清他在会上发言很拘束，每句话都像先掂量过。用 constraint 写一句英文。",
+      "answer": "He spoke with obvious constraint, as if weighing every word first.",
+      "distractors": [],
+      "grading": [
+        "with constraint 表示带着拘束感",
+        "constraint 用不可数形式，不加 a",
+        "与 s1「限制条件」区分：这里说的是状态不是条件"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The solver must satisfy every ____ in the model before it returns a result.",
+      "answer": "constraint",
+      "distractors": [
+        { "word": "restriction", "why_wrong": "restriction 是日常的「限制」，不用于求解器里的形式化条件" },
+        { "word": "requirement", "why_wrong": "requirement 是「需求」，不是解必须满足的形式条件" },
+        { "word": "condition", "why_wrong": "condition 意思接近，但编程与数学里的固定术语是 constraint" }
+      ],
+      "grading": [
+        "satisfy a constraint 这一搭配",
+        "constraint 在此是可数的技术术语",
+        "与 s1（预算、时间这类外部限制）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清这个解不满足其中一条硬约束，所以被丢弃。用 constraint 写一句英文。",
+      "answer": "The solution violates one of the hard constraints, so it was discarded.",
+      "distractors": [],
+      "grading": [
+        "hard constraint 这一术语搭配",
+        "constraints 用复数，指多条条件",
+        "语义是技术上的形式条件，不是预算或时间限制"
+      ],
+      "conceal_until_answer": true
     }
   ]
 }

@@ -61,6 +61,66 @@
       ],
       "grading": ["是否给出 on the shelf", "是否混淆 shelve（动词）", "是否知道 on the table 意思相反"],
       "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Oil is found under the continental ____, not far from the coast.",
+      "answer": "shelf",
+      "distractors": [
+        { "word": "shell", "why_wrong": "shell 是「壳」，发音相近但是另一个词" },
+        { "word": "ledge", "why_wrong": "ledge 是岩壁上的突出部，不构成「大陆架」这一地质术语" },
+        { "word": "shelves", "why_wrong": "地质术语 continental shelf 固定用单数" }
+      ],
+      "grading": [
+        "continental shelf 这一地质术语",
+        "shelf 在该术语中用单数",
+        "与 s1（搁板）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：说清这一带海域很浅，因为位于大陆架上。用 shelf 写一句英文。",
+      "answer": "The water is shallow here because it lies on the continental shelf.",
+      "distractors": [],
+      "grading": [
+        "continental shelf 这一术语",
+        "介词用 on",
+        "语义是海底台地，不是家具"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The proposal has been on the ____ for two years, and nobody expects it to move.",
+      "answer": "shelf",
+      "distractors": [
+        { "word": "table", "why_wrong": "on the table 意为「正在讨论中」，与「搁置」正好相反" },
+        { "word": "back burner", "why_wrong": "on the back burner 也可表示暂缓，但题干给的是 on the ____，中间只能填 shelf" },
+        { "word": "shelves", "why_wrong": "该固定说法用单数 the shelf" }
+      ],
+      "grading": [
+        "be on the shelf 这一固定说法（= 被搁置）",
+        "shelf 用单数",
+        "与 on the table（在讨论中）方向相反"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清因为预算削减，这个项目被无限期搁置了。用 shelf 写一句英文。",
+      "answer": "Budget cuts have put the project on the shelf indefinitely.",
+      "distractors": [],
+      "grading": [
+        "put sth on the shelf 这一固定说法",
+        "shelf 用单数",
+        "语义是「搁置不推进」，不是真的放到架子上"
+      ],
+      "conceal_until_answer": true
     }
   ]
 }

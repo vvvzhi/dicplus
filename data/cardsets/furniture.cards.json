@@ -62,6 +62,66 @@
       ],
       "grading": ["是否给出 part of the furniture", "是否注意只用于人且带调侃色彩"],
       "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The council has spent thousands on ____—new benches, lamps, and bins.",
+      "answer": "street furniture",
+      "distractors": [
+        { "word": "furniture", "why_wrong": "单用 furniture 指室内的桌椅床柜，不含街道设施" },
+        { "word": "equipment", "why_wrong": "equipment 指设备器械，长椅路灯这类公共陈设不说 equipment" },
+        { "word": "facilities", "why_wrong": "facilities 指场馆、洗手间这类可供使用的设施，不是街道上的陈设" }
+      ],
+      "grading": [
+        "street furniture 这一固定搭配",
+        "furniture 不可数，不加 -s",
+        "与室内家具义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：说清这个广场的街道设施既实用又好看。用 furniture 写一句英文。",
+      "answer": "The street furniture in the square is both practical and attractive.",
+      "distractors": [],
+      "grading": [
+        "street furniture 这一搭配",
+        "furniture 不可数，谓语用 is 而不是 are",
+        "没有写成 *street furnitures*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "After ten years in the same office, she had become part of the ____.",
+      "answer": "furniture",
+      "distractors": [
+        { "word": "furnishings", "why_wrong": "furnishings 指室内的陈设物，不构成这个固定说法" },
+        { "word": "scenery", "why_wrong": "part of the scenery 语法可通，但「被当成理所当然的存在」固定用 furniture" },
+        { "word": "background", "why_wrong": "part of the background 只说「不显眼」，缺「熟悉到没人注意」这层" }
+      ],
+      "grading": [
+        "be / become part of the furniture 这一固定说法",
+        "furniture 不可数，不加 -s",
+        "语义是「熟到被人忽略」，不是真的家具"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清那位老门卫在这儿待了二十年，大家已经习惯到不注意他了。用 furniture 写一句英文。",
+      "answer": "The old porter has been here twenty years—he's part of the furniture now.",
+      "distractors": [],
+      "grading": [
+        "be part of the furniture 这一固定说法",
+        "furniture 前加 the，不加 -s",
+        "语义是比喻，不是真的家具"
+      ],
+      "conceal_until_answer": true
     }
   ]
 }

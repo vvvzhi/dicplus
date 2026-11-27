@@ -62,6 +62,66 @@
       ],
       "grading": ["是否给出 clinical insight 这一术语用法", "是否与 awareness / understanding 的日常义区分"],
       "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The survey gave us useful ____ into how customers actually use the app.",
+      "answer": "insights",
+      "distractors": [
+        { "word": "insight", "why_wrong": "单数也可通，但「多条具体认识」惯用复数 insights" },
+        { "word": "understandings", "why_wrong": "understanding 通常不可数，且不接 into 表「对某事的认识」" },
+        { "word": "views", "why_wrong": "views into 不成立；view 接 on / about，不接 into" }
+      ],
+      "grading": [
+        "insights into sth 这一搭配（介词用 into）",
+        "指具体一条条的认识，常用复数",
+        "与 s1（洞察力这种能力）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：说清这份报告给了我们三条关于用户行为的明确认识。用 insight 写一句英文。",
+      "answer": "The report gave us three clear insights into user behaviour.",
+      "distractors": [],
+      "grading": [
+        "insights into sth 这一搭配",
+        "可数，复数加 -s，可与数词连用",
+        "不是指「洞察力」这种能力"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The patient shows little ____ into his own condition and refuses treatment.",
+      "answer": "insight",
+      "distractors": [
+        { "word": "understanding", "why_wrong": "understanding 语法可通，但精神科评估的固定说法是 lack / poor insight" },
+        { "word": "awareness", "why_wrong": "awareness of 也可通，但「意识到自己有病」这一临床术语是 insight" },
+        { "word": "judgement", "why_wrong": "judgement 指判断力，不特指对自身病情的认识" }
+      ],
+      "grading": [
+        "lack insight / little insight into one's illness 这一临床搭配",
+        "insight 在此不可数",
+        "语义是「自知力」，不是洞察力"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：病历里记录这位病人对自己的病缺乏自知力，不认为自己需要治疗。用 insight 写一句英文。",
+      "answer": "The patient has poor insight into her illness and does not think she needs treatment.",
+      "distractors": [],
+      "grading": [
+        "poor insight into one's illness 这一临床搭配",
+        "insight 不可数，不加 a",
+        "语义是医学上的「自知力」"
+      ],
+      "conceal_until_answer": true
     }
   ]
 }

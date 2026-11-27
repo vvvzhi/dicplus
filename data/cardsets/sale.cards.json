@@ -62,6 +62,61 @@
       ],
       "grading": ["是否给出复数 sales", "是否误用 revenue 顶替"],
       "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：说清这家店一月打折，很多商品都降价了。用 sale 写一句英文。",
+      "answer": "The shop has a sale in January, when most things are cheaper.",
+      "distractors": [],
+      "grading": [
+        "have a sale 这一搭配（sale 可数，带冠词）",
+        "语义是一段时间的促销活动",
+        "没有与 for sale（待售）混淆"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：说清这栋房子挂了牌要卖，但还没卖出去。用 sale 写一句英文。",
+      "answer": "The house is up for sale, but nobody has bought it yet.",
+      "distractors": [],
+      "grading": [
+        "be up for sale 这一搭配（= 挂牌待售）",
+        "for sale 表示「待售」，不是「促销」",
+        "与 on sale（打折）明确区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "A drop in ____ forced the company to cut jobs.",
+      "answer": "sales",
+      "distractors": [
+        { "word": "sale", "why_wrong": "a drop in sale 不成立；「销量」这一义用复数 sales" },
+        { "word": "selling", "why_wrong": "selling 是动名词，不构成「销量下降」的财报说法" },
+        { "word": "turnover", "why_wrong": "turnover 是营业额，与「销量」不完全等同，且不这样搭配" }
+      ],
+      "grading": [
+        "sales 用复数表示「销量、销售额」",
+        "a drop in sales 这一财报搭配",
+        "与 s1（促销）/ s2（出售行为）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清公司季度销量下滑了百分之十。用 sale 写一句英文。",
+      "answer": "The company's sales fell by ten per cent last quarter.",
+      "distractors": [],
+      "grading": [
+        "sales 用复数表销量",
+        "fall by + 幅度 这一表达",
+        "谓语用复数 fell 配合 sales"
+      ],
+      "conceal_until_answer": true
     }
   ]
 }

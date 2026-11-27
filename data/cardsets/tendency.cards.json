@@ -62,6 +62,66 @@
       ],
       "grading": ["是否给出 tendencies", "是否与 faction（有组织的派系）区分", "是否注意这是复数（几股）"],
       "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Unemployment figures show an upward ____ over the last six months.",
+      "answer": "tendency",
+      "distractors": [
+        { "word": "trend", "why_wrong": "trend 也指趋势，但与 upward 搭配时 tendency 更常用于数据走势" },
+        { "word": "direction", "why_wrong": "an upward direction 语法可通，但不表示「一段时间内的总体走向」" },
+        { "word": "movement", "why_wrong": "movement 指具体的移动或运动，不用于数据走势" }
+      ],
+      "grading": [
+        "an upward tendency 这一搭配",
+        "tendency 可数，带冠词",
+        "与 s1（个人习惯）区分：这里指数据走势"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：说清最近几个月的销售数据呈下降趋势。用 tendency 写一句英文。",
+      "answer": "Sales figures have shown a downward tendency in recent months.",
+      "distractors": [],
+      "grading": [
+        "a downward tendency 这一搭配",
+        "tendency 可数，带冠词",
+        "语义是数据或局势的总体走向"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Several rival ____ within the party opposed the reform.",
+      "answer": "tendencies",
+      "distractors": [
+        { "word": "sections", "why_wrong": "sections 指组织上的部门，不指持有一套主张的派别" },
+        { "word": "wings", "why_wrong": "wings（左右翼）语法可通，但「党内多个思潮派别」常用 tendencies" },
+        { "word": "factions", "why_wrong": "factions 也指派系，但多带「内斗」的负面色彩；题干只描述主张不同" }
+      ],
+      "grading": [
+        "a tendency within the party 这一搭配",
+        "tendencies 用复数指多个派别",
+        "与 s1（个人习惯）/ s2（数据走势）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清党内存在几股互相竞争的思潮。用 tendency 写一句英文。",
+      "answer": "There are several competing tendencies within the party.",
+      "distractors": [],
+      "grading": [
+        "tendencies within the party 这一搭配",
+        "复数形式表多个派别",
+        "语义是政治或社会团体内的思潮派别"
+      ],
+      "conceal_until_answer": true
     }
   ]
 }

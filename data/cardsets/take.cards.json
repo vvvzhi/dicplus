@@ -27,6 +27,18 @@
       "conceal_until_answer": true
     },
     {
+      "type": "production",
+      "prompt": "情境：说清你昨天带妹妹去了医院。用 take 写一句英文，注意方向是「带离」而不是「带来」。",
+      "answer": "I took my sister to the hospital yesterday.",
+      "distractors": [],
+      "grading": [
+        "take sb to + 地点",
+        "过去式 took（不是 *taked*）",
+        "没有用 bring 造成方向错误"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s2",
       "prompt": "「到机场大概要四十分钟」：It ____ about forty minutes to get to the airport.",
@@ -37,6 +49,23 @@
         { "word": "needs", "why_wrong": "need 不构成 it needs + 时间 + to do 这个句型" }
       ],
       "grading": ["it takes + 时间 + to do 句型", "第三人称单数 takes"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "It ____ me two hours to get through all the emails.",
+      "answer": "took",
+      "distractors": [
+        { "word": "spent", "why_wrong": "spend 的主语是人，It spent 不成立" },
+        { "word": "cost", "why_wrong": "cost 用于金钱或代价，时间不用 cost" },
+        { "word": "used", "why_wrong": "it used me two hours 不成立，use 没有这个句型" }
+      ],
+      "grading": [
+        "It took sb + 时间 + to do 句型",
+        "过去式 took",
+        "与 spend（主语是人）/ cost（花钱）区分"
+      ],
       "conceal_until_answer": true
     },
     {
@@ -79,6 +108,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清从这儿坐地铁到市中心要二十分钟，建议对方别打车。用 take 写一句英文。",
+      "answer": "It's better to take the metro into town—it only takes twenty minutes.",
+      "distractors": [],
+      "grading": [
+        "take the metro / take a taxi 这一搭配（搭乘义）",
+        "没有用 ride 或 drive 描述乘客行为",
+        "句子区分了「搭乘」（take the metro）与「耗时」（takes twenty minutes）两个义项"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s4",
       "prompt": "药盒上写「每次饭后用水送服一片」。「服用」这个动词是？",
@@ -89,6 +131,36 @@
         { "word": "use", "why_wrong": "use 太笼统，说明书上的固定说法是 take a tablet" }
       ],
       "grading": ["是否给出 take medicine / take a tablet", "是否避免 eat medicine 这一高频错"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "____ two tablets a day with food.",
+      "answer": "Take",
+      "distractors": [
+        { "word": "Eat", "why_wrong": "eat two tablets 是典型中式直译，药片用 take" },
+        { "word": "Drink", "why_wrong": "drink 只用于液体，药片不能 drink" },
+        { "word": "Use", "why_wrong": "use 太笼统，药品说明书固定说 take" }
+      ],
+      "grading": [
+        "take + 药量 这一搭配",
+        "祈使句首字母大写",
+        "没有写成 *eat medicine*"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "情境：说清医生让你一天吃三次这个药，饭后吃。用 take 写一句英文。",
+      "answer": "The doctor told me to take this medicine three times a day after meals.",
+      "distractors": [],
+      "grading": [
+        "take medicine 这一搭配",
+        "频率与时间状语位置正确",
+        "没有写成 *eat this medicine*"
+      ],
       "conceal_until_answer": true
     }
   ]

@@ -62,6 +62,66 @@
       ],
       "grading": ["是否给出 resilience（supply chain resilience）", "是否与 robustness（防住）/ efficiency 区分", "是否理解该义项不可数"],
       "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Rubber has high ____, which is why it is used in tyres.",
+      "answer": "resilience",
+      "distractors": [
+        { "word": "elasticity", "why_wrong": "elasticity 也指弹性，但材料「受压后弹回」这一性能更常说 resilience" },
+        { "word": "flexibility", "why_wrong": "flexibility 是「能弯不易断」，不强调回弹" },
+        { "word": "strength", "why_wrong": "strength 是强度，与回弹能力无关" }
+      ],
+      "grading": [
+        "high resilience 这一搭配（不可数，不加 a）",
+        "语义是材料的回弹性",
+        "与 elasticity（弹性）的侧重区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：说清这种泡沫材料受压后能弹回原状，所以适合做坐垫。用 resilience 写一句英文。",
+      "answer": "This foam has enough resilience to spring back into shape after being pressed.",
+      "distractors": [],
+      "grading": [
+        "resilience 指材料回弹能力，不可数",
+        "后接不定式或 of 短语说明用途",
+        "与 s1（人的心理复原力）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The report calls for building ____ into the supply chain.",
+      "answer": "resilience",
+      "distractors": [
+        { "word": "strength", "why_wrong": "build strength into 不是这一领域的说法；抗冲击能力用 resilience" },
+        { "word": "stability", "why_wrong": "stability 是「稳定」，不强调受冲击后能恢复" },
+        { "word": "flexibility", "why_wrong": "flexibility 是「灵活可变」，与「抗冲击后恢复」不同" }
+      ],
+      "grading": [
+        "build resilience into sth 这一搭配",
+        "resilience 不可数",
+        "语义是系统的抗冲击与恢复能力"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清这场疫情暴露了城市抗冲击能力的不足。用 resilience 写一句英文。",
+      "answer": "The pandemic exposed the city's lack of resilience.",
+      "distractors": [],
+      "grading": [
+        "lack of resilience 这一搭配",
+        "resilience 不可数",
+        "语义是系统或城市层面的抗冲击能力"
+      ],
+      "conceal_until_answer": true
     }
   ]
 }

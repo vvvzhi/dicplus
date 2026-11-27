@@ -66,6 +66,19 @@
       "conceal_until_answer": true
     },
     {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：说清这个项目花了他大量时间。用 a great deal of 写一句英文，注意后面的名词不可数。",
+      "answer": "The project took up a great deal of his time.",
+      "distractors": [],
+      "grading": [
+        "a great deal of + 不可数名词",
+        "没有写成 *a great deal of people* 这类可数名词搭配",
+        "deal 前面有 a great 修饰，不能单用 a deal of"
+      ],
+      "conceal_until_answer": true
+    },
+    {
       "type": "recall",
       "sense_id": "s3",
       "prompt": "客户投诉一件接一件，经理得一件件去应对。这个「着手处理」用哪个动词短语？",
@@ -75,6 +88,36 @@
         { "word": "deal out", "why_wrong": "deal out 是「分发」，对象是牌或份额，不接 problem / complaint" }
       ],
       "grading": ["是否给出 deal with", "是否混淆 deal in 的经营义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Who is going to ____ these complaints?",
+      "answer": "deal with",
+      "distractors": [
+        { "word": "deal in", "why_wrong": "deal in 是「经营、买卖某类商品」，宾语不能是投诉" },
+        { "word": "deal out", "why_wrong": "deal out 是「分发、分配」，不接 complaints 表示处理" },
+        { "word": "deal", "why_wrong": "单用 deal 不带宾语时无此义；处理问题必须带 with" }
+      ],
+      "grading": [
+        "deal with + 问题类宾语",
+        "with 不可省",
+        "与 deal in（经营）/ deal out（分发）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清这个投诉我们当天就处理掉了。用 deal with 写一句英文，注意时态。",
+      "answer": "We dealt with the complaint the same day.",
+      "distractors": [],
+      "grading": [
+        "deal with 的过去式是 dealt with（不是 *dealed*）",
+        "with 不能省略",
+        "宾语是问题、投诉、局面这类"
+      ],
       "conceal_until_answer": true
     },
     {
@@ -90,6 +133,36 @@
       "grading": [
         "是否给出 deal",
         "是否知道 deal out 也可表示分发"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "It's your turn to ____ the cards.",
+      "answer": "deal",
+      "distractors": [
+        { "word": "distribute", "why_wrong": "distribute the cards 过于正式，日常说发牌用 deal" },
+        { "word": "spread", "why_wrong": "spread 是「摊开」，把牌摊在桌上不是发给各人" },
+        { "word": "share", "why_wrong": "share 是「共用」，不是按人头分完一副牌" }
+      ],
+      "grading": [
+        "deal the cards 这一搭配",
+        "deal 用原形（to 后不定式）",
+        "与 distribute（正式分发）/ spread（摊开）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "情境：说清他把牌发给四个人，每人五张。用 deal 写一句英文。",
+      "answer": "He dealt five cards to each of the four players.",
+      "distractors": [],
+      "grading": [
+        "deal sb sth / deal sth to sb 双宾语结构",
+        "过去式 dealt（不是 *dealed*）",
+        "数量与对象表述清楚"
       ],
       "conceal_until_answer": true
     }

@@ -92,7 +92,7 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样七条：`npm test
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（十五处值得注意的地方）
+## 设计取舍（十六处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -165,6 +165,14 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样七条：`npm test
     补的时候顺手修了一处真实的数据错误：`break` 的 production 卡标着 `s1`，
     考的实际是 `break down`（`s2`）——`coverage` 只能告诉你「缺」，对不上的归类
     还得靠人读。
+16. **三态卡里最容易被跳过的是「次要义项」，而它们恰恰是同形不同义。** 第二轮补的
+    `deal` / `take` 与八个三义项词，缺口全在 s2、s3 上——首批写作时精力都给了原型义，
+    次要义项只留了一张 recall。但次要义项才是「认识这个词却读错句子」的来源：
+    `a great deal of` 的 deal 不是交易、`on the shelf` 的 shelf 不是搁板、
+    `cash receipts` 的 receipt 不是小票。这类卡的干扰项不能选自同义项，必须选
+    **原型义的那个词**，否则学生分不清「同一个词的另一个意思」和「另一个词」。
+    所以 `furniture` 的 s3 卡里，干扰项就是单数的 `furniture`（室内家具义），
+    `receipt` 的 s3 卡里干扰项是单数的 `receipt`（一张小票义）。
 
 ## 扩展方向
 

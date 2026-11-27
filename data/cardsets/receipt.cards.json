@@ -61,6 +61,66 @@
       ],
       "grading": ["是否给出复数 receipts", "是否区分 sales / revenue 与现金口径"],
       "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We will send the goods ____ receipt of your payment.",
+      "answer": "on",
+      "distractors": [
+        { "word": "in", "why_wrong": "in receipt of 是「已收到」的状态，不表示「一收到就」的时间关系" },
+        { "word": "at", "why_wrong": "at receipt of 不是英语说法" },
+        { "word": "upon", "why_wrong": "upon receipt of 也成立且更正式，但商务信函里最常用 on receipt of" }
+      ],
+      "grading": [
+        "on receipt of sth 这一搭配",
+        "on 表示「一……就」的时间关系",
+        "与 in receipt of（已收到的状态）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写商务邮件，说清收到贵方付款后我们即发货。用 receipt 写一句英文。",
+      "answer": "We will dispatch the goods on receipt of your payment.",
+      "distractors": [],
+      "grading": [
+        "on receipt of sth 这一正式搭配",
+        "receipt 在此不可数，不加 a",
+        "语域正式，符合商务信函"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The shop's cash ____ were up twelve per cent on last year.",
+      "answer": "receipts",
+      "distractors": [
+        { "word": "receipt", "why_wrong": "单数 receipt 指一张小票，不指「进账总额」" },
+        { "word": "income", "why_wrong": "income 不接 cash 修饰构成这一财报术语" },
+        { "word": "takings", "why_wrong": "takings 也指营业额，但财报固定说法是 cash receipts" }
+      ],
+      "grading": [
+        "cash receipts 这一财务术语",
+        "receipts 用复数表示多笔进账",
+        "与 s1（一张小票）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：说清这家店本季进账比去年同期高。用 receipt 写一句英文。",
+      "answer": "The shop's receipts this quarter are higher than a year ago.",
+      "distractors": [],
+      "grading": [
+        "receipts 用复数表「进账、收入款项」",
+        "与 s1（小票）明确区分",
+        "谓语用 are 配合复数"
+      ],
+      "conceal_until_answer": true
     }
   ]
 }
