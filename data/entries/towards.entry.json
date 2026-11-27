@@ -1,0 +1,138 @@
+{
+  "headword": "towards",
+  "pos_forms": [{ "form": "toward", "tag": "variant" }],
+  "phonetics": {
+    "brE": "/təˈwɔːdz/",
+    "amE": "/tɔːrdz/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "space and movement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "in the direction of someone or something, without necessarily reaching them",
+      "definition_zh": "朝、向（某个方向，不强调到达）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["walk towards", "towards the door", "head towards", "look towards"]
+      },
+      "examples": [
+        {
+          "en": "She walked towards the door, then stopped.",
+          "zh": "她朝门口走去，然后停住了。",
+          "context": "动作描写"
+        },
+        {
+          "en": "The boat drifted slowly towards the shore.",
+          "zh": "小船慢慢漂向岸边。",
+          "context": "描写水面"
+        }
+      ],
+      "chunks": ["walk towards", "head towards", "towards the door", "drift towards"],
+      "translation_type": "近义词",
+      "note": "核心是「朝那个方向」，不含「到了」的意思。towards the door 可能最后没出门；to the door 通常意味着走到了门口。中文「向」和「到」都常译成 to/towards，所以关键看有没有走完这段路。toward 与 towards 意思完全相同，美式多用 toward。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "definition_en": "in relation to or as a way of treating someone",
+      "definition_zh": "对、对待（某人的态度或行为）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["be friendly towards", "attitude towards", "feel sth towards sb", "be kind towards"]
+      },
+      "examples": [
+        {
+          "en": "He has always been very kind towards my family.",
+          "zh": "他对我们家一直很好。",
+          "context": "评价人品"
+        },
+        {
+          "en": "Her attitude towards work has changed a lot.",
+          "zh": "她对工作的态度变了很多。",
+          "context": "人事评价"
+        }
+      ],
+      "chunks": ["attitude towards", "be friendly towards", "be kind towards", "feelings towards"],
+      "translation_type": "近义词",
+      "note": "态度义的 towards 是空间方向的隐喻：把「朝某人」变成「对某人」。固定搭配 attitude towards / feelings towards / be friendly towards。中文「对」也可译成 to（be kind to sb），两者常可换，但 attitude 后面几乎只用 towards/to，不用 *attitude for*。"
+    },
+    {
+      "id": "s3",
+      "pos": "prep.",
+      "definition_en": "near a particular time or amount",
+      "definition_zh": "接近、将近（某时间或数量）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["towards the end of", "towards evening", "towards the end", "towards 50"]
+      },
+      "examples": [
+        {
+          "en": "It started to rain towards the end of the afternoon.",
+          "zh": "下午快结束时开始下雨了。",
+          "context": "天气"
+        }
+      ],
+      "chunks": ["towards the end of", "towards evening", "towards the end", "towards midnight"],
+      "translation_type": "近义词",
+      "note": "时间义的 towards 表示「快到那个点了」，但还没到：towards evening 是傍晚前后，不是晚上。对应的中文是「将近、临近」，不是「在……期间」（那用 during）。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人转身朝门口走，走到一半停下。",
+    "mnemonic": {
+      "text": "to + wards：-wards 是古英语表方向的词尾（upwards、backwards、homewards 都是它）。所以 towards 天生只表方向，不负责「到达」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["toward", "in the direction of"],
+      "antonyms": ["away from"],
+      "hyponyms": [],
+      "derivatives": ["toward", "upwards", "backwards"],
+      "root_affix": "古英语 tōweard，tō「to」+ -weard「-wards 方向词尾」"
+    },
+    "contrast": [
+      {
+        "with": "to",
+        "sense_id": "s1",
+        "distinction": "to 通常含「到达终点」，towards 只表「朝那个方向」。go to the station 是到了车站，go towards the station 只是朝车站方向走。中文「去车站」用 to，「往车站方向走」用 towards。",
+        "l1_interference": "*She walked to the door, then stopped halfway.* → She walked towards the door, then stopped halfway."
+      },
+      {
+        "with": "to",
+        "sense_id": "s2",
+        "distinction": "态度义里 be kind to sb 与 be kind towards sb 都可，但 attitude / feelings 后面用 towards 更常见；to 也可，for 不行。中文「对……的态度」不要直译成 *attitude for*。",
+        "l1_interference": "*Her attitude for work has changed a lot.* → Her attitude towards work has changed a lot."
+      },
+      {
+        "with": "by",
+        "sense_id": "s3",
+        "distinction": "towards the end 是「快到结尾时」，是一个渐近的时段；by the end 是「到结尾之前（含结尾）」这个截止点。中文「年底前完成」用 by the end of the year，「年底前后」用 towards the end of the year。",
+        "l1_interference": "*Finish it towards the end of the year.* （若要表达截止）→ Finish it by the end of the year."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.78,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(2+3+5+3+4+3)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d，取 1.78d 兼顾拼写规律性"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

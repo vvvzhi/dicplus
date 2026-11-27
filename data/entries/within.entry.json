@@ -1,0 +1,118 @@
+{
+  "headword": "within",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/wɪˈðɪn/",
+    "amE": "/wɪˈðɪn/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "space and movement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "inside the limits of a period of time, and not beyond them",
+      "definition_zh": "在（某段时间）之内（不超过这个时限）",
+      "register": ["中性", "正式"],
+      "grammar": {
+        "colligation": ["within + 时间段", "within three days", "within an hour of sth"]
+      },
+      "examples": [
+        {
+          "en": "You should get a reply within three working days.",
+          "zh": "你会在三个工作日内收到回复。",
+          "context": "客服承诺"
+        },
+        {
+          "en": "The ambulance arrived within minutes of the call.",
+          "zh": "电话打出几分钟内救护车就到了。",
+          "context": "急救"
+        }
+      ],
+      "chunks": ["within three days", "within an hour of", "within the deadline", "within living memory"],
+      "translation_type": "近义词",
+      "note": "核心是「不超过这个边界」。中文「三天内」两种情况都有：说「三天之内给你答复」是承诺上限，用 within；说「这三天里我在出差」是描述其中某时，用 during 或 in。把承诺句写成 *in three days* 会变成「三天后」的意思。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "definition_en": "inside the range or area of something",
+      "definition_zh": "在（某范围、区域）之内",
+      "register": ["中性", "正式"],
+      "grammar": {
+        "colligation": ["within + 范围", "within walking distance", "within the law", "within reach"]
+      },
+      "examples": [
+        {
+          "en": "The station is within walking distance of the hotel.",
+          "zh": "车站离酒店在步行可及的范围内。",
+          "context": "订房说明"
+        },
+        {
+          "en": "Everything they did was within the law.",
+          "zh": "他们所做的一切都在法律允许的范围内。",
+          "context": "法律评论"
+        }
+      ],
+      "chunks": ["within walking distance", "within reach", "within the law", "within the scope of"],
+      "translation_type": "近义词",
+      "note": "范围义的 within 强调「没有越界」，与 in 的差别正在于此：in the law 不成立（应为 in law「在法律上」），而 within the law 是「合法、不越界」。同理 within reach（够得着）对 out of reach。"
+    }
+  ],
+  "memory": {
+    "core_image": "地上画了一个圈，人站在圈里，脚尖没出线。",
+    "mnemonic": {
+      "text": "with + in：把它们拆开读就是「带着……在里面」——东西在界内，没有出去。数轴上一个数的绝对值小于 3，数学写作 |x| < 3，读作 within 3。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["inside", "in"],
+      "antonyms": ["beyond", "outside"],
+      "hyponyms": [],
+      "derivatives": ["within"],
+      "root_affix": "古英语 wiðinnan「from within」，wið「against/with」+ innan「inside」"
+    },
+    "contrast": [
+      {
+        "with": "in",
+        "sense_id": "s1",
+        "distinction": "within three days 是「三天之内、不超过」，是上限承诺；in three days 是「三天之后」（也可表「三天内」，但歧义大）。商务写作里承诺时限一律用 within，避免被读成「三天后才办」。",
+        "l1_interference": "*We will reply to you in three working days.* → We will reply to you within three working days."
+      },
+      {
+        "with": "during",
+        "sense_id": "s1",
+        "distinction": "within 划的是上限（第几天之前），during 划的是一个区间、其中某时刻（during the meeting）。中文「会议期间」用 during，「会期内提交」用 within。",
+        "l1_interference": "*Please submit the form during ten days.* → Please submit the form within ten days."
+      },
+      {
+        "with": "inside",
+        "sense_id": "s2",
+        "distinction": "inside 是物理上的「在里面」（inside the box），within 更多是抽象的「不越界」（within the law / within reach / within budget）。说「在预算内」用 within budget，说「在盒子里」用 inside the box。",
+        "l1_interference": "*The project came in inside budget.* → The project came in within budget."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.5,
+      "derivation": "mean=(2+3+4+2+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

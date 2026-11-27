@@ -1,0 +1,112 @@
+{
+  "headword": "between",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/bɪˈtwiːn/",
+    "amE": "/bɪˈtwiːn/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "space and movement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "in the space or time that separates two things",
+      "definition_zh": "在……之间（两者之间的空间或时间）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["between A and B", "between the two", "sit between sb and sb"]
+      },
+      "examples": [
+        {
+          "en": "The bank is between the post office and the supermarket.",
+          "zh": "银行在邮局和超市之间。",
+          "context": "问路"
+        },
+        {
+          "en": "I have a meeting between two and four.",
+          "zh": "我两点到四点之间有个会。",
+          "context": "日程"
+        }
+      ],
+      "chunks": ["between A and B", "between the two", "in between", "between now and then"],
+      "translation_type": "近义词",
+      "note": "中文「之间」既可用于两者也可用于多者，英文的边界在「是否逐个区分」：两个明确对象一定用 between，三个以上各自独立的也用 between（between the three of us）。只有当对象作为一个不加区分的群体时，才用 among。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "definition_en": "used to show a shared relationship or a difference involving two or more parties",
+      "definition_zh": "在……之间（表关系、差异或分配）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["the difference between A and B", "share sth between", "between you and me"]
+      },
+      "examples": [
+        {
+          "en": "What is the difference between these two plans?",
+          "zh": "这两个方案的区别是什么？",
+          "context": "比较方案"
+        },
+        {
+          "en": "They split the bill between the four of them.",
+          "zh": "他们四个人把账单分摊了。",
+          "context": "聚餐结账"
+        }
+      ],
+      "chunks": ["the difference between", "divide sth between", "between you and me", "a choice between"],
+      "translation_type": "近义词",
+      "note": "分配义里 between 与 among 的分工很硬：给两个对象分用 between，给一个群体分用 among。但如果是「四个各自独立的人」，between the four of them 也地道——关键在于「有没有把对方当作可分辨的个体」。between you and me 是固定说法，不能换成 among。"
+    }
+  ],
+  "memory": {
+    "core_image": "两个人各站一边，中间空出一条缝。",
+    "mnemonic": {
+      "text": "be + tween（古英语「二」）：twin 双胞胎、twice 两次都是这个「二」。between 天生就是「两者之间」，记 twin 就记住了它的边界。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["among", "amid"],
+      "antonyms": ["outside"],
+      "hyponyms": [],
+      "derivatives": ["betweenness"],
+      "root_affix": "古英语 betweonum，be「by」+ tweonum「two each」"
+    },
+    "contrast": [
+      {
+        "with": "among",
+        "sense_id": "s1",
+        "distinction": "between 要求对象可以逐个分辨（A 与 B 之间），among 是把对象当成一个不加区分的群体（在人群之中）。所以「在三座房子之间」用 between，「在一群人之中」用 among。中文都用「之间/之中」，这是主要干扰源。",
+        "l1_interference": "*He was standing between the crowd.* → He was standing among the crowd."
+      },
+      {
+        "with": "among",
+        "sense_id": "s2",
+        "distinction": "分配或差异涉及两个明确对象时只能用 between（the difference between the two versions）；分给一个群体用 among（divide it among the children）。但四个可分辨的人分摊也用 between，因为每个人都被单独算出份额。",
+        "l1_interference": "*Divide the money among the two brothers.* → Divide the money between the two brothers."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.88,
+      "initial_difficulty": 3.5,
+      "derivation": "mean=(1+3+4+2+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

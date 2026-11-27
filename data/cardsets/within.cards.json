@@ -1,0 +1,73 @@
+{
+  "headword": "within",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "客服承诺「三个工作日内回复」，指的是不超过这个时限。这个表「在……之内、不超过」的介词是？",
+      "answer": "within",
+      "distractors": [
+        { "word": "in", "why_wrong": "in three days 容易被读成「三天之后」，承诺时限要用 within 才不会有歧义" },
+        { "word": "during", "why_wrong": "during 指「在某个区间内的某一时刻」，不表示上限" },
+        { "word": "by", "why_wrong": "by 也表截止，但 by 后接时间点（by Friday），不接「三天」这样的时段" }
+      ],
+      "grading": ["是否给出 within", "是否知道它标的是上限", "与 in（三天后）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "You should get a reply ____ three working days.",
+      "answer": "within",
+      "distractors": [
+        { "word": "in", "why_wrong": "in three working days 有「三天后」的读法，承诺句里会造成误解" },
+        { "word": "during", "why_wrong": "during 后面不接 three working days 这种时长度量" },
+        { "word": "after", "why_wrong": "after three working days 是「三天之后才开始」，与承诺相反" }
+      ],
+      "grading": ["within + 时间段 表时限", "未写成 *in three working days*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说救护车在接到电话几分钟内就赶到了。用 within 写一句英文。",
+      "answer": "The ambulance arrived within minutes of the call.",
+      "distractors": [],
+      "grading": ["within minutes of sth 这一搭配", "arrive 用一般过去时", "没有写成 *in minutes of the call*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "车站离酒店很近，走路就能到。表示「在步行可及的范围内」时，那个介词是？",
+      "answer": "within",
+      "distractors": [
+        { "word": "in", "why_wrong": "in walking distance 不是英语说法，范围边界要用 within" },
+        { "word": "inside", "why_wrong": "inside 指物理容器内部，距离不是容器" },
+        { "word": "under", "why_wrong": "under 表低于某标准，与距离范围无关" }
+      ],
+      "grading": ["within walking distance 这一固定搭配", "与 inside（容器内）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Everything they did was ____ the law.",
+      "answer": "within",
+      "distractors": [
+        { "word": "in", "why_wrong": "in the law 会被读成「在法律条文里」，不是「合法」" },
+        { "word": "under", "why_wrong": "under the law 强调「受法律管辖」，不含「没越界」" },
+        { "word": "inside", "why_wrong": "inside the law 不是英语搭配，法律不是容器" }
+      ],
+      "grading": ["within the law 表「合法、不越界」", "与 in / under 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说这个项目最终没有超预算。用 within 写一句英文。",
+      "answer": "The project came in within budget.",
+      "distractors": [],
+      "grading": ["come in within budget 表「没超预算」", "within + 抽象范围", "没有写成 *inside budget*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

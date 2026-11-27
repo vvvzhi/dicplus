@@ -1,0 +1,73 @@
+{
+  "headword": "onto",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "猫一跃落在桌面上，碰倒了一只杯子。这个「移动到表面之上」的介词是？",
+      "answer": "onto",
+      "distractors": [
+        { "word": "on", "why_wrong": "on the table 只表位置「在桌上」，缺跳跃上去的动作" },
+        { "word": "in", "why_wrong": "in 表内部容积，桌面是平的没有里面" },
+        { "word": "into", "why_wrong": "into 是进入内部（跳进水里），落在表面用 onto" }
+      ],
+      "grading": ["是否给出 onto", "是否知道 onto 带位移且落点是表面", "与 on / into 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The cat jumped ____ the table and knocked over a glass.",
+      "answer": "onto",
+      "distractors": [
+        { "word": "on", "why_wrong": "jumped on the table 会被读成「在桌上跳」，不是跳上去" },
+        { "word": "into", "why_wrong": "jumped into the table 把桌子当容器，不成立" },
+        { "word": "above", "why_wrong": "above 表悬在上方，不接触" }
+      ],
+      "grading": ["jump onto + 表面", "与 on / into 的位移差别"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说我们在最后一站上了公交车。用 onto 写一句英文。",
+      "answer": "We got onto the bus at the last stop.",
+      "distractors": [],
+      "grading": ["get onto the bus 表上车", "at the last stop 表地点", "没有写成 *got in the bus*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "警方说他们「摸到了重要线索」，顺着查了下去。表示「发现、追查上」的说法是 be ____ sth。",
+      "answer": "onto",
+      "distractors": [
+        { "word": "on", "why_wrong": "be on sth 是「在做某事、在服用某物」，不表发现线索" },
+        { "word": "into", "why_wrong": "be into sth 是「对某事感兴趣」，不是追查" },
+        { "word": "after", "why_wrong": "be after sth 是「追求、追赶」，不含查案的意思" }
+      ],
+      "grading": ["be onto sth 表发现线索", "与 be on / be into 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I'll get ____ the supplier about the delay.",
+      "answer": "onto",
+      "distractors": [
+        { "word": "on", "why_wrong": "get on 后面不直接接人表示「联系」；get on the supplier 会被读成「爬上供应商」" },
+        { "word": "to", "why_wrong": "get to the supplier 是「到达供应商那里」，是物理到达" },
+        { "word": "in", "why_wrong": "get in the supplier 结构不成立" }
+      ],
+      "grading": ["get onto sb 表联系某人", "与 get to（到达）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说爬的时候抓紧绳子别松手。用 onto 写一句英文。",
+      "answer": "Hold onto the rope and don't let go.",
+      "distractors": [],
+      "grading": ["hold onto sth 表抓紧不放", "祈使句并列结构", "没有写成 *hold on the rope*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

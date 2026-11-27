@@ -1,0 +1,73 @@
+{
+  "headword": "between",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "银行夹在邮局和超市中间，左右各一家。这个「在两者之间」的介词是？",
+      "answer": "between",
+      "distractors": [
+        { "word": "among", "why_wrong": "among 要求对象构成一个不加区分的群体，邮局和超市是两个可分辨的对象" },
+        { "word": "in", "why_wrong": "in 只说「在里面」，表达不出「左右各一家、居中」这层位置关系" },
+        { "word": "middle", "why_wrong": "middle 是名词，要说 in the middle of，不能直接接两个对象" }
+      ],
+      "grading": ["是否给出 between", "是否知道两个明确对象用 between", "与 among（群体中）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The bank is ____ the post office and the supermarket.",
+      "answer": "between",
+      "distractors": [
+        { "word": "among", "why_wrong": "among 后面通常接一个群体名词，不接「A and B」这种两个可分辨的对象" },
+        { "word": "in", "why_wrong": "in the post office and the supermarket 结构不成立" },
+        { "word": "middle", "why_wrong": "middle 不能直接接两个对象，须写 in the middle of" }
+      ],
+      "grading": ["between A and B 这一固定结构", "与 among 的分工"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说我两点到四点之间有个会。用 between 写一句英文。",
+      "answer": "I have a meeting between two and four.",
+      "distractors": [],
+      "grading": ["between + 两个时间点", "数字用基数词 two / four", "没有写成 *between two to four*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "问「这两个方案的区别是什么」。表示「（两者的）区别」时，那个介词是？",
+      "answer": "between",
+      "distractors": [
+        { "word": "among", "why_wrong": "among 用于群体内部，两个方案的差别必须用 between" },
+        { "word": "of", "why_wrong": "the difference of 是「……的差异」，指某一方的差异程度，不能引出比较的两方" },
+        { "word": "from", "why_wrong": "different from 是形容词搭配，difference 后面要用 between" }
+      ],
+      "grading": ["the difference between A and B 这一固定搭配", "与 among 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "What is the difference ____ these two plans?",
+      "answer": "between",
+      "distractors": [
+        { "word": "among", "why_wrong": "these two plans 只有两个，可逐个分辨，用 between" },
+        { "word": "of", "why_wrong": "the difference of these two plans 会被读成「这两个方案本身的差异程度」，不是比较" },
+        { "word": "from", "why_wrong": "difference from 不成立，from 属于 different from 这个形容词搭配" }
+      ],
+      "grading": ["the difference between + 复数或 A and B", "未写成 *difference among these two*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说他们四个人把账单分摊了，每人付自己那份。用 between 写一句英文。",
+      "answer": "They split the bill between the four of them.",
+      "distractors": [],
+      "grading": ["split sth between + 可分辨的几个人", "the four of them 这一表达", "没有写成 *between the four people of them*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

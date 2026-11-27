@@ -1,0 +1,118 @@
+{
+  "headword": "into",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈɪn.tuː/",
+    "amE": "/ˈɪn.tuː/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "space and movement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "towards the inside of a place or container, so that you are in it",
+      "definition_zh": "进入（强调跨过边界、到里面去的结果）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["go into", "walk into the room", "get into the car", "pour sth into"]
+      },
+      "examples": [
+        {
+          "en": "She walked into the room without knocking.",
+          "zh": "她没敲门就走进了房间。",
+          "context": "进房间"
+        },
+        {
+          "en": "He poured the milk into a glass.",
+          "zh": "他把牛奶倒进了杯子里。",
+          "context": "倒饮料"
+        }
+      ],
+      "chunks": ["go into", "get into the car", "walk into", "pour sth into"],
+      "translation_type": "近义词",
+      "note": "into 的核心是「移动 + 跨过边界」，所以必须有个进入的动作。中文「在房间里」是状态，只能用 in；「走进房间」才是 into。这一对 in / into 的分工，对应中文「在」与「到……里」的差别，但中文常常省略动词，所以误用极多。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "definition_en": "used to show a change from one state to another",
+      "definition_zh": "变成、转入（某种状态或形式）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["turn into", "translate into", "change sth into", "develop into"]
+      },
+      "examples": [
+        {
+          "en": "The argument turned into a shouting match.",
+          "zh": "那场争论变成了互相叫嚷。",
+          "context": "争执升级"
+        },
+        {
+          "en": "The novel has been translated into twelve languages.",
+          "zh": "这本小说已被译成十二种语言。",
+          "context": "出版"
+        }
+      ],
+      "chunks": ["turn into", "translate into", "change sth into", "develop into", "grow into"],
+      "translation_type": "近义词",
+      "note": "状态转变的 into 也是「跨过边界」的隐喻：从一种状态进到另一种状态。中文「变成」「译成」的「成」正是这个 into，所以这个义项反而比 s1 好学——只要记住「变成」= turn into，不要写 turn to。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只脚跨过门槛，整个人进了屋。",
+    "mnemonic": {
+      "text": "in + to：to 表示方向，in 表示内部——「朝内部去」就是 into。所以 into 天然带动作，in 只带位置。记成「in 是照片（静止），into 是视频（有动作）」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["inside", "in"],
+      "antonyms": ["out of"],
+      "hyponyms": [],
+      "derivatives": ["into"],
+      "root_affix": "古英语 into，in「in」+ to「to」"
+    },
+    "contrast": [
+      {
+        "with": "in",
+        "sense_id": "s1",
+        "distinction": "in 表位置（已在里面），into 表移动（进到里面）。She is in the room 是状态；She walked into the room 是动作。中文「她在房间里」用 in，「她走进房间」用 into。",
+        "l1_interference": "*She walked in the room and sat down.* → She walked into the room and sat down."
+      },
+      {
+        "with": "to",
+        "sense_id": "s1",
+        "distinction": "to 只表方向、终点可以不到内部（go to the station 到车站外面也算到），into 必须进到里面。get into the car 是钻进车里，get to the car 只是走到车旁。",
+        "l1_interference": "*He got to the car and started the engine.* → He got into the car and started the engine."
+      },
+      {
+        "with": "onto",
+        "sense_id": "s2",
+        "distinction": "状态转变用 into（turn into a frog），移动到表面之上用 onto（jump onto the table）。中文「变成」和「到……上」都带「到」，所以容易混。",
+        "l1_interference": "*The prince turned onto a frog.* → The prince turned into a frog."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+3+2+2+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.23d，取保守 1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

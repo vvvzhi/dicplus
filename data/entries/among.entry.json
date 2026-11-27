@@ -1,0 +1,107 @@
+{
+  "headword": "among",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/əˈmʌŋ/",
+    "amE": "/əˈmʌŋ/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "space and movement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "in the middle of a group of people or things, as one of them",
+      "definition_zh": "在……之中（作为一个群体中的一个）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["among + 复数名词", "among the crowd", "be among friends"]
+      },
+      "examples": [
+        {
+          "en": "She spotted her brother among the crowd at the station.",
+          "zh": "她在车站的人群里认出了她哥哥。",
+          "context": "接人"
+        },
+        {
+          "en": "The house is hidden among the trees.",
+          "zh": "那栋房子隐在树丛中。",
+          "context": "描述环境"
+        }
+      ],
+      "chunks": ["among the crowd", "among the trees", "be among friends", "hidden among"],
+      "translation_type": "近义词",
+      "note": "核心是「混在一个群体内部、是其中之一」。所以后面必须能构成群体：among the crowd、among the trees。中文「在三个人之间」若指三座可分辨的房子要用 between，指「在这群人里面」才用 among。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "definition_en": "used to show that something is shared or divided within a group",
+      "definition_zh": "在……中间（分配或共享，群体内部分）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["divide sth among", "share sth among", "distribute sth among"]
+      },
+      "examples": [
+        {
+          "en": "The teacher divided the sweets among the children.",
+          "zh": "老师把糖分给了孩子们。",
+          "context": "分东西"
+        }
+      ],
+      "chunks": ["divide sth among", "share sth among", "distribute sth among", "among others"],
+      "translation_type": "近义词",
+      "note": "分配义的 among 后面一定是「三人以上或数量不定的群体」；两个对象或四个人各自算份额时用 between。among others 是论文里的固定说法，意思是「以及其他若干」，不能用 between。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人混在人群里，只露出一个脑袋。",
+    "mnemonic": {
+      "text": "a + mong：把 mong 想成「mongrel 杂种狗」——一堆品种混在一起分不清谁是谁。among 就是「混在一群分不清的对象里」。",
+      "strategy": "语义联想",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": ["amid", "amongst", "in the middle of"],
+      "antonyms": ["outside", "apart from"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 on gemang「在一群之中」，mang 意为「人群、混合」"
+    },
+    "contrast": [
+      {
+        "with": "between",
+        "sense_id": "s1",
+        "distinction": "among 把对象当成一个不加区分的群体（混在人群中）；between 要求对象能逐个分辨（A 和 B 之间）。中文「之间」两者都用，所以关键在于问一句：我能不能把里面每一个人单独指出来。",
+        "l1_interference": "*He was standing between the crowd.* → He was standing among the crowd."
+      },
+      {
+        "with": "between",
+        "sense_id": "s2",
+        "distinction": "分给一个群体用 among（among the children），分给两个对象或若干各自独立的份额用 between（between the two brothers / between the four of them）。",
+        "l1_interference": "*Divide the money among the two brothers.* → Divide the money between the two brothers."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.93,
+      "initial_difficulty": 3.5,
+      "derivation": "mean=(2+3+4+2+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d，取 1.93d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

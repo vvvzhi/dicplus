@@ -1,0 +1,108 @@
+{
+  "headword": "over",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "马一跃跳过栅栏，四蹄都不沾地。这个「从上方越过」的介词是？",
+      "answer": "over",
+      "distractors": [
+        { "word": "across", "why_wrong": "across 是贴着平面过去，跳栅栏要有高低落差，用 over" },
+        { "word": "through", "why_wrong": "through 要进入内部，马并没有从栅栏里穿过去" },
+        { "word": "above", "why_wrong": "above 只说明位置更高，不含「越过去、落到另一侧」这层" }
+      ],
+      "grading": ["是否给出 over", "是否与 above（仅位置高）区分", "是否与 across（平面）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The horse jumped ____ the fence without slowing down.",
+      "answer": "over",
+      "distractors": [
+        { "word": "above", "why_wrong": "above the fence 只是「在栅栏上方」，不含跳过去的动作" },
+        { "word": "across", "why_wrong": "across the fence 把栅栏当成平面横穿，与跳跃不符" },
+        { "word": "through", "why_wrong": "through the fence 是「从栅栏中间钻过去」" }
+      ],
+      "grading": ["jump over + 障碍物", "与 above / across / through 的空间关系区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说去米兰的航班飞越了阿尔卑斯山。用 over 写一句英文。",
+      "answer": "We flew over the Alps on the way to Milan.",
+      "distractors": [],
+      "grading": ["fly over + 地貌，表飞越", "没有用 above（那只表位置更高）", "on the way to 表路线"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "孩子睡着了，你把毯子盖在他身上，把他整个盖住。这个「盖上、遮住」的介词是？",
+      "answer": "over",
+      "distractors": [
+        { "word": "on", "why_wrong": "on 只是「接触表面」，没有「盖住、挡住看不见」这层" },
+        { "word": "above", "why_wrong": "above 是悬在空中、不接触，盖毯子必须接触" },
+        { "word": "under", "why_wrong": "under 是「在下面」，方向正好相反" }
+      ],
+      "grading": ["over 表覆盖", "与 on（接触表面）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She put a blanket ____ the sleeping child.",
+      "answer": "over",
+      "distractors": [
+        { "word": "on", "why_wrong": "on the child 语法可通，但只表示「放在孩子身上」，没有盖住、遮挡的意思" },
+        { "word": "above", "why_wrong": "above 表悬空，毯子不可能浮在孩子上方" },
+        { "word": "around", "why_wrong": "around 是「环绕」，毯子裹起来才用，此处是盖上" }
+      ],
+      "grading": ["put sth over sth 表覆盖", "与 on / above 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说牛奶洒了一地，整个地板都是。用 over 写一句英文。",
+      "answer": "The milk went all over the floor.",
+      "distractors": [],
+      "grading": ["all over the floor 这一固定说法", "没有写成 *on all the floor*", "时态用一般过去时"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "来开会的有两百多人，具体数字不确定，只知道超过两百。表示「超过」的介词是？",
+      "answer": "over",
+      "distractors": [
+        { "word": "above", "why_wrong": "above 用于刻度（above zero / above sea level），不用于人数这类普通数量" },
+        { "word": "more", "why_wrong": "more 后面必须接 than，单用 *more 200 people* 不成立" },
+        { "word": "beyond", "why_wrong": "beyond 表「超出限度或范围」，不用于具体数目的「多于」" }
+      ],
+      "grading": ["over + 数量 表超过", "是否知道 above 不用于普通数量"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "____ two hundred people came to the meeting.",
+      "answer": "Over",
+      "distractors": [
+        { "word": "Above", "why_wrong": "above 用于刻度或高度，修饰人数不自然" },
+        { "word": "More", "why_wrong": "more 单独不能修饰数量，必须写 more than" },
+        { "word": "Beyond", "why_wrong": "beyond 表超出限度，不修饰具体人数" }
+      ],
+      "grading": ["over + 数量 作主语修饰语", "未写成 *Above two hundred*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说这个项目花了三年多才完成。用 over 写一句英文。",
+      "answer": "The project took over three years to complete.",
+      "distractors": [],
+      "grading": ["over + 数量 表「多于」", "没有写成 *above three years*", "to complete 作目的状语"],
+      "conceal_until_answer": true
+    }
+  ]
+}

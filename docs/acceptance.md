@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 = 98 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9 = 107 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -43,6 +43,14 @@
 | 因果与推论 | `therefore` `thus` `hence` `consequently` | 副词/连词槽位、`thus` 接分词、`hence` 接名词 |
 | 话语标记 | `actually` `literally` `basically` `obviously` | 语用功能与冒犯人风险、`actually` ≠「目前」 |
 
+扩展集（`tools/batch6.json`）补「空间与方位介词」，前五批一个真介词都没有：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 穿越与路径 | `through` `across` `over` | 内部容积 / 平面 / 上方腾空三种路径，中文「穿过」一个词吃掉三者 |
+| 位置与范围 | `between` `among` `within` | 可分辨个体 vs 不加区分的群体；`within` 是「不越界」而非「在里面」 |
+| 方向与端点 | `into` `onto` `towards` | 静态 `in`/`on` vs 位移 `into`/`onto`；`towards` 不保证到达 |
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -74,6 +82,7 @@ node tools/sample.js --list tools/batch2.json --min-coverage 100   # 扩展集�
 node tools/sample.js --list tools/batch3.json --min-coverage 100   # 第三批同样卡 100%
 node tools/sample.js --list tools/batch4.json --min-coverage 100   # 第四批同样卡 100%
 node tools/sample.js --list tools/batch5.json --min-coverage 100   # 第五批同样卡 100%
+node tools/sample.js --list tools/batch6.json --min-coverage 100   # 第六批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -128,6 +137,17 @@ node tools/sample.js --list tools/batch5.json --min-coverage 100   # 第五批�
 | 因果与推论 | `therefore` `thus` `hence` `consequently` | 槽位差：`therefore` 接完整句、`thus` 接分词、`hence` 接名词短语；`therefore` 是推论（中性）、`consequently` 是后果（多负面）；`thus far` 是「至今」不是「因此远」 |
 | 话语标记 | `actually` `literally` `basically` `obviously` | 功能而非词义：`actually` 纠正预期（≠「目前」）、`literally` 关掉比喻、`basically` 抓要点（≠比例）、`obviously` 预设对方该同意（对上级用会居高临下） |
 
+第六批补的是**空间与方位介词**。前五批一个真介词都没有，而这恰好是中文母语者最薄
+的一环：中文的「穿过」同时对应 `through`（内部容积）、`across`（平面两侧）、
+`over`（上方越过），三者选错不影响语法、只影响画面；「在……之间」也不分对象能不能
+逐个分辨，而英文正是在这一点上切开 `between` / `among`：
+
+| 维度 | 词 | 考察点 |
+|---|---|---|
+| 穿越与路径 | `through` `across` `over` | 路径的几何差别：`through` 进内部再出来、`across` 贴着平面横过、`over` 腾空越过；`over` 的名量义（`over 200`）与 `above` 的分工 |
+| 位置与范围 | `between` `among` `within` | `between` 要求对象可逐个分辨（四个各自独立的人也用它）、`among` 是「混在一团里」；`within` 是「不越界」，`in three days` 会被读成「三天后」而 `within three days` 才是承诺上限 |
+| 方向与端点 | `into` `onto` `towards` | `in`/`on` 是照片（静态）、`into`/`onto` 是视频（位移）；`towards` 只给方向不担保到达，`to` 通常意味着走到了 |
+
 ### 语域必须落到「场合」，不只是标签
 
 `register` 的固定集合里有 `俚`、`禁忌`、`古`，但标签本身不告诉学习者**什么时候能用**。
@@ -169,7 +189,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

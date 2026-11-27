@@ -1,0 +1,144 @@
+{
+  "headword": "through",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/θruː/",
+    "amE": "/θruː/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "space and movement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "from one end or side of something to the other, passing inside it",
+      "definition_zh": "穿过、通过（从一端进去、另一端出来）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["through + 名词", "go through", "through the tunnel", "all through the night"]
+      },
+      "examples": [
+        {
+          "en": "We drove through a long tunnel under the mountain.",
+          "zh": "我们开车穿过山下的长隧道。",
+          "context": "自驾出行"
+        },
+        {
+          "en": "The needle went straight through the cloth.",
+          "zh": "针直接穿透了那块布。",
+          "context": "缝纫"
+        }
+      ],
+      "chunks": ["go through", "through the tunnel", "all through the night", "see through sth"],
+      "translation_type": "近义词",
+      "note": "核心是「进入内部再出来」，所以隧道、人群、森林、门都用 through。中文「穿过马路」不能译成 through the road——马路是表面不是容积，要用 across。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "definition_en": "by means of something; as a result of it",
+      "definition_zh": "通过、借助（某种手段或途径）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["through + 名词（手段）", "through hard work", "through a friend"]
+      },
+      "examples": [
+        {
+          "en": "She got the job through a friend at the company.",
+          "zh": "她通过公司里的一个朋友得到了这份工作。",
+          "context": "求职"
+        },
+        {
+          "en": "He learned the trade through years of practice.",
+          "zh": "他靠多年练习学会了这门手艺。",
+          "context": "学艺"
+        }
+      ],
+      "chunks": ["through a friend", "through hard work", "through experience", "through the post"],
+      "translation_type": "等义词",
+      "note": "手段义的 through 与 by 有分工：by 接动作或交通方式（by train / by hand），through 接人或事物这类「途径」（through a friend / through the post）。*by a friend* 会被理解成「由朋友写的」。"
+    },
+    {
+      "id": "s3",
+      "pos": "prep.",
+      "definition_en": "from the beginning to the end of a period",
+      "definition_zh": "自始至终、贯穿（整段时间）",
+      "register": ["中性", "口语"],
+      "grammar": {
+        "colligation": ["through + 时间段（美式）", "all through + 时间段", "through the summer"]
+      },
+      "examples": [
+        {
+          "en": "The shop stays open through the summer holidays.",
+          "zh": "这家店整个暑假都营业。",
+          "context": "营业时间"
+        }
+      ],
+      "chunks": ["all through the night", "through the summer", "through the whole week"],
+      "translation_type": "近义词",
+      "note": "美式英语里 through 还能表示「直到……为止」（Monday through Friday = 周一到周五），英式对应的是 to 或 until。这个义项在中文里对应「整个」或「一直到」，与 s1 的「穿过」毫无关系。"
+    }
+  ],
+  "memory": {
+    "core_image": "一根线从布的这面扎进去，从那面出来。",
+    "mnemonic": {
+      "text": "th + rough：rough 是「粗糙」——一根粗糙的麻绳从麻袋这头穿到那头，手上能摸到它一路擦过去。through 就是「从内部穿过去」。",
+      "strategy": "构词分析",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": ["via", "by way of"],
+      "antonyms": ["around"],
+      "hyponyms": [],
+      "derivatives": ["throughout", "throughput", "breakthrough"],
+      "root_affix": "古英语 þurh，与德语 durch 同源"
+    },
+    "contrast": [
+      {
+        "with": "across",
+        "sense_id": "s1",
+        "distinction": "through 是穿过一个有容积的东西（隧道、森林、人群），里面被你走过；across 是从一个表面的一侧到另一侧（马路、广场、河面），上面被你走过。中文「穿过马路」的「穿」误导最强。",
+        "l1_interference": "*She walked through the road to the shop.* → She walked across the road to the shop."
+      },
+      {
+        "with": "over",
+        "sense_id": "s1",
+        "distinction": "over 是从上方越过，不进入内部（jump over the wall）；through 必须从内部通过。翻墙用 over，穿墙（不存在的动作）才用 through。",
+        "l1_interference": "*He climbed through the wall.* → He climbed over the wall."
+      },
+      {
+        "with": "by",
+        "sense_id": "s2",
+        "distinction": "by 接动作方式或交通工具（by train / by hand），through 接人或渠道这类途径（through a friend）。中文「通过一个朋友」的「通过」直接对到 by 就错了。",
+        "l1_interference": "*I got the ticket by a friend.* → I got the ticket through a friend."
+      },
+      {
+        "with": "during",
+        "sense_id": "s3",
+        "distinction": "through 强调「从头到尾不中断」，during 只说「在某段时间内发生过」，可以是其中某一点。The shop is open through the summer 是整个夏天都开，during the summer 是夏天期间开过。",
+        "l1_interference": "*The shop is open during the whole summer without a break.* → The shop is open all through the summer."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.93,
+      "initial_difficulty": 3.5,
+      "derivation": "mean=(1+3+3+2+4+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×(2.67-2))=2.11d，取保守 1.93d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

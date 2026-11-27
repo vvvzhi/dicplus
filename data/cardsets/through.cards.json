@@ -1,0 +1,108 @@
+{
+  "headword": "through",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "火车钻山：从隧道这头进去、那头出来。这个「从内部穿过」的介词是？",
+      "answer": "through",
+      "distractors": [
+        { "word": "across", "why_wrong": "across 是从表面一侧到另一侧，隧道是容积不是表面，没法 across 过去" },
+        { "word": "over", "why_wrong": "over 是从上方越过，火车并不从山上飞过去" },
+        { "word": "along", "why_wrong": "along 是沿着一条线走，不含「进去再出来」这层" }
+      ],
+      "grading": ["是否给出 through", "是否知道隧道、森林这类容积用 through", "是否与 across（表面）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "We drove ____ a long tunnel under the mountain.",
+      "answer": "through",
+      "distractors": [
+        { "word": "across", "why_wrong": "across a tunnel 不成立，隧道不能被当作平面横穿" },
+        { "word": "over", "why_wrong": "over a tunnel 是「在隧道上方」，与「从里面开过去」相反" },
+        { "word": "inside", "why_wrong": "inside 只说明在内部，不含「从一端到另一端」的路径" }
+      ],
+      "grading": ["drive through + 隧道这类容积", "与 across / over 的空间关系区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说针从布的这面直接穿到那面。用 through 写一句英文。",
+      "answer": "The needle went straight through the cloth.",
+      "distractors": [],
+      "grading": ["through + 布，表示穿透内部", "用 went through 而非 went across", "straight 修饰方向"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他能进这家公司，是因为公司里有个人帮他引荐。这个「通过（某个人）得到」的介词是？",
+      "answer": "through",
+      "distractors": [
+        { "word": "by", "why_wrong": "by 接动作方式或交通工具，接人时意思变成「由某人做的」，*by a friend* 会被读成「朋友写的」" },
+        { "word": "with", "why_wrong": "with 表「和某人一起」，是共同参与，不是借助这个渠道" },
+        { "word": "from", "why_wrong": "from 只标来源，不含「经由他牵线」这层" }
+      ],
+      "grading": ["through + 人 表示渠道", "是否知道 by 不接人表途径"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She got the job ____ a friend at the company.",
+      "answer": "through",
+      "distractors": [
+        { "word": "by", "why_wrong": "a friend 是提供途径的人，by + 人 会被理解成动作执行者，语义走偏" },
+        { "word": "with", "why_wrong": "with a friend 是「和朋友一起」，成了两人共同求职" },
+        { "word": "from", "why_wrong": "from a friend 只说明信息来源，不含引荐这层" }
+      ],
+      "grading": ["get sth through sb 这一渠道结构", "与 by（方式）分工"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说你靠多年练习学会了这门手艺。用 through 写一句英文。",
+      "answer": "He learned the trade through years of practice.",
+      "distractors": [],
+      "grading": ["through + 名词短语 表示手段", "没有写成 *by years of practice*", "动词与介词搭配自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "这家店整个暑假都不关门，从放假第一天开到开学。表示「贯穿整段时间」的介词是？",
+      "answer": "through",
+      "distractors": [
+        { "word": "during", "why_wrong": "during 只说「期间开过」，可以是其中某几天；这里强调从头到尾不中断" },
+        { "word": "in", "why_wrong": "in the summer 是「夏天里的某个时候」，不含贯穿" },
+        { "word": "for", "why_wrong": "for 接持续时长（for two months），不能直接接 the summer holidays 这类时段名" }
+      ],
+      "grading": ["through + 时段 表示自始至终", "与 during（期间某时）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The shop stays open all ____ the summer holidays.",
+      "answer": "through",
+      "distractors": [
+        { "word": "during", "why_wrong": "all during 不是英语搭配；表示「整个期间」是 all through" },
+        { "word": "over", "why_wrong": "all over the summer 是「夏天到处」，成了地点而不是时间" },
+        { "word": "long", "why_wrong": "all long 不成立，须是 all summer long 这类固定说法" }
+      ],
+      "grading": ["all through + 时段 这一固定说法", "与 all over（到处）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说整夜都在下雨，一直到天亮。用 through 写一句英文。",
+      "answer": "It rained all through the night.",
+      "distractors": [],
+      "grading": ["all through the night 表示整夜不间断", "没有写成 *all during the night*", "时态用一般过去时"],
+      "conceal_until_answer": true
+    }
+  ]
+}

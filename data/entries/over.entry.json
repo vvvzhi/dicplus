@@ -1,0 +1,145 @@
+{
+  "headword": "over",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈəʊ.vər/",
+    "amE": "/ˈoʊ.vɚ/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "space and movement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "above and to the other side of something",
+      "definition_zh": "越过、跨过（从上方翻过去）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["over + 名词", "jump over", "climb over the wall", "over the bridge"]
+      },
+      "examples": [
+        {
+          "en": "The horse jumped over the fence without slowing down.",
+          "zh": "那匹马没减速就跃过了栅栏。",
+          "context": "马术"
+        },
+        {
+          "en": "We flew over the Alps on the way to Milan.",
+          "zh": "去米兰的路上我们飞越了阿尔卑斯山。",
+          "context": "航空"
+        }
+      ],
+      "chunks": ["jump over", "climb over the wall", "fly over", "over the bridge"],
+      "translation_type": "近义词",
+      "note": "核心是「在上方，并有从一头到另一头的意思」，所以翻墙、飞越山脉、越过界线都用 over。只讲位置在上方不涉及跨越时用 above（above the door）。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "definition_en": "covering something completely, so that it cannot be seen",
+      "definition_zh": "覆盖在……上面（盖住）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["over + 名词（覆盖）", "a cloth over the table", "put a hand over your mouth"]
+      },
+      "examples": [
+        {
+          "en": "She put a blanket over the sleeping child.",
+          "zh": "她把毯子盖在睡着的孩子身上。",
+          "context": "照顾小孩"
+        }
+      ],
+      "chunks": ["a blanket over sth", "put your hand over your mouth", "all over the floor"],
+      "translation_type": "近义词",
+      "note": "覆盖义的 over 强调「接触并盖住」，与 on 的分别是：on 只是「在表面」，over 有「盖上去、挡住」的意思。牛奶洒了一地用 all over the floor，不是 *on all the floor*。"
+    },
+    {
+      "id": "s3",
+      "pos": "prep.",
+      "definition_en": "more than a particular number or amount",
+      "definition_zh": "超过、多于（数量）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["over + 数量", "over 200 people", "well over", "just over"]
+      },
+      "examples": [
+        {
+          "en": "Over two hundred people came to the meeting.",
+          "zh": "两百多人来参加了会议。",
+          "context": "会议统计"
+        }
+      ],
+      "chunks": ["over 200", "well over", "just over", "over half"],
+      "translation_type": "等义词",
+      "note": "数量义里 over 与 more than 基本可换，但 over 更简洁、更书面；口语里 above 极少用于数量（*above 200 people* 不自然）。反过来，温度用 above（above zero），不用 over。"
+    }
+  ],
+  "memory": {
+    "core_image": "一匹马腾空越过栅栏，四蹄都不着地。",
+    "mnemonic": {
+      "text": "over 与 above 同源，都有「在上」；区别在 over 多了一个「跨过去」的动作方向。记成「above 停在上方，over 跨过去」，翻墙那一刻就是 over。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["above", "beyond", "more than"],
+      "antonyms": ["under", "below"],
+      "hyponyms": [],
+      "derivatives": ["overall", "overflow", "overcome", "leftover"],
+      "root_affix": "古英语 ofer，与德语 über、拉丁 super 同源"
+    },
+    "contrast": [
+      {
+        "with": "through",
+        "sense_id": "s1",
+        "distinction": "through 必须进入某物内部再出来（隧道、森林、人群），over 从上方越过、不进入内部（翻墙、飞越山脉）。中文「穿过」把两者合并，所以要问一句：是从里面走，还是从上面过去。",
+        "l1_interference": "*He climbed through the wall.* → He climbed over the wall."
+      },
+      {
+        "with": "across",
+        "sense_id": "s1",
+        "distinction": "across 是在平面上一侧到另一侧（沿桥面走过去），over 是从上方越过去（有高低落差）。过桥是 walk across the bridge；翻过桥栏是 climb over the railing。中文「穿过」对两者都可用，所以要看有没有「腾空」这层。",
+        "l1_interference": "*We walked over the bridge to the other bank.* → We walked across the bridge to the other bank."
+      },
+      {
+        "with": "above",
+        "sense_id": "s1",
+        "distinction": "above 只说明位置更高，不涉及跨越（the lamp above the table）；over 含有「从上方越过或覆盖」的意思。飞机在云层上方是 above the clouds（位置），飞越整片云区是 over the clouds。",
+        "l1_interference": "*The plane flew above the mountains to Milan.* → The plane flew over the mountains to Milan."
+      },
+      {
+        "with": "on",
+        "sense_id": "s2",
+        "distinction": "on 是「在表面、接触」，over 是「盖住、挡住」。书放在桌上用 on the table；桌布盖住整张桌子用 over the table。",
+        "l1_interference": "*She put a blanket on the sleeping child.* → She put a blanket over the sleeping child."
+      },
+      {
+        "with": "more than",
+        "sense_id": "s3",
+        "distinction": "数量义两者可换，但 over 更书面简洁；口语强调时常用 more than。above 不用于数量，除非是刻度类（above zero / above sea level）。",
+        "l1_interference": "*Above 200 people came to the meeting.* → Over 200 people came to the meeting."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.83,
+      "initial_difficulty": 3.5,
+      "derivation": "mean=(1+3+2+2+4+4)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d，取 1.83d 反映多义负担"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

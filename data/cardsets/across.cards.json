@@ -1,0 +1,108 @@
+{
+  "headword": "across",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "从斑马线这头走到马路那头。这个「在平面上一侧到另一侧」的介词是？",
+      "answer": "across",
+      "distractors": [
+        { "word": "through", "why_wrong": "through 走的是内部容积（隧道、森林），马路是平面，没有「里面」可穿" },
+        { "word": "over", "why_wrong": "over 是从上方越过，走路过马路没有腾空这层" },
+        { "word": "along", "why_wrong": "along 是沿着马路走，方向是平行的，不是横过去" }
+      ],
+      "grading": ["是否给出 across", "是否知道平面用 across", "是否与 through（容积）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "She walked ____ the road to the shop on the other side.",
+      "answer": "across",
+      "distractors": [
+        { "word": "through", "why_wrong": "through the road 把马路当成容积，英语里不成立" },
+        { "word": "over", "why_wrong": "over the road 是「在马路正上方」，成了悬空" },
+        { "word": "along", "why_wrong": "along the road 是沿着马路走，与「到对面」相反" }
+      ],
+      "grading": ["walk across + 平面", "与 through / along 的方向区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说他不到十分钟就游过了那条河。用 across 写一句英文。",
+      "answer": "He swam across the river in under ten minutes.",
+      "distractors": [],
+      "grading": ["swim across + 河面这类平面", "in under ten minutes 表用时", "没有用 through（河不是隧道）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "面包店就在车站正对面，隔着一条街。表示「在……对面」的说法是 ____ from。",
+      "answer": "across",
+      "distractors": [
+        { "word": "over", "why_wrong": "over from 不是英语搭配，over 表「上方越过」" },
+        { "word": "through", "why_wrong": "through from 不成立，through 表穿过内部" },
+        { "word": "opposite", "why_wrong": "opposite 本身就能作介词，不能说 *opposite from*（英式偶见但非标准）" }
+      ],
+      "grading": ["across from 这一固定短语", "知道它表静态位置而非移动"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The bakery is just ____ from the station.",
+      "answer": "across",
+      "distractors": [
+        { "word": "opposite", "why_wrong": "opposite 是介词，后面直接接 the station，不能再加 from" },
+        { "word": "over", "why_wrong": "over from 不是英语说法" },
+        { "word": "front", "why_wrong": "front from 不成立；in front of 才是「在……前面」" }
+      ],
+      "grading": ["across from + 地点 表「在对面」", "没有写成 *opposite from*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说你坐在他对面吃午饭，中间隔着一张桌子。用 across 写一句英文。",
+      "answer": "I sat across from him at lunch.",
+      "distractors": [],
+      "grading": ["sit across from sb 表「坐在对面」", "用介词 from 引出对方", "没有写成 *sat opposite from*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "这条新规不只管一个省，全国每个地方都适用。表示「遍及整个范围」的介词是？",
+      "answer": "across",
+      "distractors": [
+        { "word": "in", "why_wrong": "in the country 只说「在国内」，没有「铺开到各地」的覆盖感" },
+        { "word": "over", "why_wrong": "over the country 会被读成「在国土上方」，表范围时英语用 across" },
+        { "word": "around", "why_wrong": "around the country 偏「四处走动」，不含「每一处都适用」" }
+      ],
+      "grading": ["across + 范围 表遍及", "与 in（在其中）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The new rule applies ____ the whole industry.",
+      "answer": "across",
+      "distractors": [
+        { "word": "through", "why_wrong": "apply through 是「通过……提交（申请）」，不是「适用于整个范围」" },
+        { "word": "in", "why_wrong": "applies in the industry 语法可通，但缺「覆盖每一处」这层；此处要 across" },
+        { "word": "among", "why_wrong": "among 要求后面是复数群体，the whole industry 是单数整体" }
+      ],
+      "grading": ["apply across + 范围", "与 through（途径）/ in（内部）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说这项调查覆盖了全国两千多家医院。用 across 写一句英文。",
+      "answer": "The survey covered more than two thousand hospitals across the country.",
+      "distractors": [],
+      "grading": ["across the country 表遍及全国", "数字与复数名词一致", "没有写成 *in the country*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

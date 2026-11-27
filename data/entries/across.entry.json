@@ -1,0 +1,139 @@
+{
+  "headword": "across",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/əˈkrɒs/",
+    "amE": "/əˈkrɔːs/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "space and movement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "from one side of a flat area to the other",
+      "definition_zh": "横过、穿过（从平面的一侧到另一侧）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["across + 名词（平面）", "walk across", "across the road", "swim across the river"]
+      },
+      "examples": [
+        {
+          "en": "She walked across the road to the shop on the other side.",
+          "zh": "她穿过马路，走到对面的那家店。",
+          "context": "过街"
+        },
+        {
+          "en": "He swam across the river in under ten minutes.",
+          "zh": "他不到十分钟就游过了那条河。",
+          "context": "游泳"
+        }
+      ],
+      "chunks": ["walk across", "across the road", "swim across the river", "across the country"],
+      "translation_type": "近义词",
+      "note": "核心是「在平面上一侧到另一侧」，所以马路、广场、河面、田地都用 across。中文「穿过」两个字把 across 和 through 合并了，这是选错的主因：马路是平面用 across，隧道是容积用 through。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "definition_en": "on the opposite side of something",
+      "definition_zh": "在……对面（多用于 across from / across the street）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["across from + 名词", "live across the street", "sit across the table"]
+      },
+      "examples": [
+        {
+          "en": "The bakery is just across from the station.",
+          "zh": "那家面包店就在车站对面。",
+          "context": "问路"
+        }
+      ],
+      "chunks": ["across from", "across the street", "sit across from sb"],
+      "translation_type": "近义词",
+      "note": "这个义项不表移动，而是「位于对面」：across from the station 是「在车站对面」，不是「从车站穿过去」。美式常用 across from，英式更常说 opposite。"
+    },
+    {
+      "id": "s3",
+      "pos": "prep.",
+      "definition_en": "in every part of a place or group",
+      "definition_zh": "遍及、在整个……范围内",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["across + 范围", "across the country", "across the world", "across the industry"]
+      },
+      "examples": [
+        {
+          "en": "The new rule applies across the whole industry.",
+          "zh": "这条新规定适用于整个行业。",
+          "context": "政策说明"
+        }
+      ],
+      "chunks": ["across the country", "across the world", "across the board", "across the industry"],
+      "translation_type": "近义词",
+      "note": "范围义的 across 是「散在各地、覆盖整个区域」，不涉及移动。中文「全国各地」译成 across the country 时，那个「各」正是这个 across；用 in the country 只说「在国内」，覆盖感弱得多。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人从马路这边走到斑马线那头。",
+    "mnemonic": {
+      "text": "a + cross：cross 就是「十字、横穿」——在十字路口横过马路那一步，就是 across。把 cross 记牢，across 就是它的介词形态。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["over", "opposite"],
+      "antonyms": ["along"],
+      "hyponyms": [],
+      "derivatives": ["cross", "crossing", "crossroads"],
+      "root_affix": "古法语 a croix「成十字形」，源自拉丁 crux「十字」"
+    },
+    "contrast": [
+      {
+        "with": "through",
+        "sense_id": "s1",
+        "distinction": "across 走的是表面（马路、广场、河面），through 走的是内部容积（隧道、森林、人群）。中文「穿过」对两者都用，所以必须靠「是平面还是容积」来选。",
+        "l1_interference": "*He walked through the road.* → He walked across the road."
+      },
+      {
+        "with": "over",
+        "sense_id": "s1",
+        "distinction": "across 在平面上一侧到另一侧（贴着一个高度），over 从上方越过（有高低落差）。过桥是 across the bridge（沿桥面走），翻过桥栏是 over the railing。",
+        "l1_interference": "*We walked over the bridge to the other bank.* → We walked across the bridge to the other bank."
+      },
+      {
+        "with": "opposite",
+        "sense_id": "s2",
+        "distinction": "两者都表「在对面」，但 across from 是介词短语、需要介词 from；opposite 本身可作介词，直接接名词。英式口语更常用 opposite，美式更常用 across from。",
+        "l1_interference": "*The shop is across the station.* → The shop is across from the station. / The shop is opposite the station."
+      },
+      {
+        "with": "throughout",
+        "sense_id": "s3",
+        "distinction": "across 强调横向铺开、覆盖各处，throughout 强调「整个范围无一例外」。across the country 有「从东到西铺开」的画面，throughout the country 更偏「每个角落都如此」。",
+        "l1_interference": "*The rule applies through the whole industry.* → The rule applies across the whole industry."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.93,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+3+3+2+4+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

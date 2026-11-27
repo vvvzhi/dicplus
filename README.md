@@ -45,6 +45,7 @@ tools/batch2.json            扩展集词表（12 词 / 3 维度：方向、言�
 tools/batch3.json            扩展集词表（12 词 / 3 维度：数量、程度、时体）
 tools/batch4.json            扩展集词表（12 词 / 3 维度：情态、推测、条件）
 tools/batch5.json            扩展集词表（12 词 / 3 维度：转折递进、因果推论、话语标记）
+tools/batch6.json            扩展集词表（9 词 / 3 维度：穿越与路径、位置与范围、方向与端点）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -58,6 +59,7 @@ node tools/sample.js --list tools/batch2.json --min-coverage 100   # 扩展集 1
 node tools/sample.js --list tools/batch3.json --min-coverage 100   # 第三批 12 词
 node tools/sample.js --list tools/batch4.json --min-coverage 100   # 第四批 12 词
 node tools/sample.js --list tools/batch5.json --min-coverage 100   # 第五批 12 词
+node tools/sample.js --list tools/batch6.json --min-coverage 100   # 第六批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -69,8 +71,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样七条：`npm test`、
-`npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检。每份词表各自卡 100%——第一份
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样八条：`npm test`、
+`npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
+batch6 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -92,7 +95,7 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样七条：`npm test
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（十八处值得注意的地方）
+## 设计取舍（十九处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -187,6 +190,18 @@ CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样七条：`npm test
     产出卡负责「自己造出来」（`effect a change` 而不是 `affect`）。缺这两类，
     学生只能认出词，不会用。所以收尾是按词扫一遍 `worstSenses`，
     每个词的每个义项补齐，而不是挑「看起来重要」的词补。
+19. **介词不是「小词」，是中文母语者成本最高的一类。** 前五批 107 个词里没有一个真介词，
+    因为它们不在「生词」的直觉里——学生觉得 `through` 认识、`across` 认识，但一写就
+    全用成中文的「穿过」。第六批九词的分工全部落在**几何形状与边界**上：
+    `through` 要进内部再出来、`across` 贴平面横过、`over` 腾空越过；`between` 要求
+    对象能逐个指出来（所以四个各自独立的人也用 `between`）、`among` 是「混在一团里」；
+    `in`/`on` 是照片、`into`/`onto` 是视频；`towards` 只给方向、`to` 通常意味着走到了。
+    这类词还有一个特点：**选错只改画面、不改语法**，所以传统语法检查一个都抓不到，
+    只能靠 `contrast[].l1_interference` 把中式句子显式写出来对比（`*walked in the room*`、
+    `*between the crowd*`、`*turned onto a frog*`）。
+    另外这批第一次把「同一词的不同义项对应不同对手词」写进题库：`over` 的 s2（覆盖）
+    与 s3（数量）分别向 `on` 与 `more than` 辨析——一个词的两个义项常常对应两个完全
+    不同的干扰源，`contrast` 只写一条就漏掉一半。
 
 ## 扩展方向
 

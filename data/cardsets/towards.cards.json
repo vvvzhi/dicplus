@@ -1,0 +1,108 @@
+{
+  "headword": "towards",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "她朝门口走，走到一半停住了，没出门。表示「朝某个方向（不强调到达）」的介词是？",
+      "answer": "towards",
+      "distractors": [
+        { "word": "to", "why_wrong": "to 通常含「走到了」，与「停下没出门」矛盾" },
+        { "word": "at", "why_wrong": "at 表一个点，不表沿路的行进方向" },
+        { "word": "for", "why_wrong": "for 表目的地（leave for Paris），不与 walk 这样连用表朝向" }
+      ],
+      "grading": ["是否给出 towards", "是否知道它不保证到达", "与 to（到达）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The boat drifted slowly ____ the shore.",
+      "answer": "towards",
+      "distractors": [
+        { "word": "to", "why_wrong": "drifted to the shore 暗示已经靠岸，与 slowly 的渐进感不合" },
+        { "word": "at", "why_wrong": "drifted at the shore 变成「在岸边漂着」，方向没了" },
+        { "word": "for", "why_wrong": "drift for 不表方向，for 是这个搭配以外的介词" }
+      ],
+      "grading": ["drift towards + 方向", "与 to（已到达）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说她朝门口走去，然后停住了，并没有离开。用 towards 写一句英文。",
+      "answer": "She walked towards the door, then stopped.",
+      "distractors": [],
+      "grading": ["walk towards + 方向", "then stopped 与「未到达」呼应", "没有用 to"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她对待工作的态度变了很多」——「对……的态度」用什么介词引出？",
+      "answer": "towards",
+      "distractors": [
+        { "word": "for", "why_wrong": "attitude for 不是英语搭配，中文「对」直译成 for 是典型错误" },
+        { "word": "with", "why_wrong": "attitude with 不成立，with 表伴随" },
+        { "word": "on", "why_wrong": "attitude on 偶见于报刊标题，标准说法是 towards / to" }
+      ],
+      "grading": ["attitude towards 这一搭配", "没有写成 *attitude for*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He has always been very kind ____ my family.",
+      "answer": "towards",
+      "distractors": [
+        { "word": "for", "why_wrong": "kind for my family 会被读成「为了我家而好心」，不是态度对象" },
+        { "word": "with", "why_wrong": "kind with 可通但少见，标准搭配是 kind to / towards" },
+        { "word": "at", "why_wrong": "kind at 不成立，at 不用于态度" }
+      ],
+      "grading": ["be kind towards sb", "与 for（目的）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说她对这件事的感受从来没变过。用 towards 写一句英文。",
+      "answer": "Her feelings towards the whole thing have never changed.",
+      "distractors": [],
+      "grading": ["feelings towards sth", "现在完成时 have never changed", "没有写成 *feelings for*（那偏「爱意」）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "下午快结束时开始下雨了，天还没全黑。表示「临近（某时间）」的介词是？",
+      "answer": "towards",
+      "distractors": [
+        { "word": "by", "why_wrong": "by the end 是截止点「在此之前」，不是渐近的时段" },
+        { "word": "during", "why_wrong": "during 指整个区间之内，不含「快到了」" },
+        { "word": "until", "why_wrong": "until 表持续到某点为止，与「临近」方向相反" }
+      ],
+      "grading": ["towards + 时间 表临近", "与 by（截止）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "It started to rain ____ the end of the afternoon.",
+      "answer": "towards",
+      "distractors": [
+        { "word": "by", "why_wrong": "by the end of the afternoon 是「那个下午结束前」，是截止不是临近" },
+        { "word": "during", "why_wrong": "during the end 搭配不成立，end 是一个点不是区间" },
+        { "word": "at", "why_wrong": "at the end 指正好在结束时，不含前后浮动" }
+      ],
+      "grading": ["towards the end of 表临近末尾", "与 by / at the end 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说快到午夜时电话响了。用 towards 写一句英文。",
+      "answer": "The phone rang towards midnight.",
+      "distractors": [],
+      "grading": ["towards + 时间点 表临近", "rang 用一般过去时", "没有写成 *by midnight*（那表截止）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

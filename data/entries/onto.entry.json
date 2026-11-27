@@ -1,0 +1,118 @@
+{
+  "headword": "onto",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈɒn.tuː/",
+    "amE": "/ˈɑːn.tuː/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "space and movement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "moving to a position on the surface of something",
+      "definition_zh": "到……上面去（强调移动到表面）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["jump onto", "get onto the bus", "climb onto the roof", "pour sth onto"]
+      },
+      "examples": [
+        {
+          "en": "The cat jumped onto the table and knocked over a glass.",
+          "zh": "猫跳上桌子，碰倒了一只杯子。",
+          "context": "家里"
+        },
+        {
+          "en": "We got onto the bus at the last stop.",
+          "zh": "我们在最后一站上了公交车。",
+          "context": "乘车"
+        }
+      ],
+      "chunks": ["jump onto", "get onto the bus", "climb onto", "pour sth onto"],
+      "translation_type": "近义词",
+      "note": "onto 的核心是「移动 + 落到表面」，所以必有动作。中文「在桌上」是状态，用 on；「跳上桌」才是 onto。on 也能勉强表移动（put it on the table），但 onto 把「上去」这个位移讲得更清楚，正式写作里区分得更严。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "definition_en": "used to show that something is discovered, connected, or directed at someone",
+      "definition_zh": "（话题、线索）转到……上；联系上",
+      "register": ["中性", "口语"],
+      "grammar": {
+        "colligation": ["be onto sth", "get onto sb", "hold onto", "log onto"]
+      },
+      "examples": [
+        {
+          "en": "The police are onto something important.",
+          "zh": "警方发现了重要线索。",
+          "context": "侦查"
+        },
+        {
+          "en": "I'll get onto the supplier about the delay.",
+          "zh": "延误的事我去联系供应商。",
+          "context": "工作沟通"
+        }
+      ],
+      "chunks": ["be onto sth", "get onto sb", "hold onto", "log onto"],
+      "translation_type": "近义词",
+      "note": "这一组是空间义向抽象的延伸：抓住某物不放是 hold onto，发现线索是 be onto sth，联系某人是 get onto sb，登录系统是 log onto。中文都不能直译成「在……上」，所以要整块记。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只猫腾空一跃，四爪落在桌面。",
+    "mnemonic": {
+      "text": "on + to：to 表示方向，on 表示表面——「朝表面去」就是 onto。和 into 是同一个模子：in/into 管内部，on/onto 管表面。记成一对「in→into，on→onto」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["on", "upon"],
+      "antonyms": ["off"],
+      "hyponyms": [],
+      "derivatives": ["onto"],
+      "root_affix": "古英语 on + to 的合并形式"
+    },
+    "contrast": [
+      {
+        "with": "on",
+        "sense_id": "s1",
+        "distinction": "on 表位置（已经在表面），onto 表移动（落到表面）。The book is on the table 是状态；She put the book onto the table 是动作。中文「书在桌上」用 on，「把书放到桌上」用 onto。",
+        "l1_interference": "*The cat jumped on the table and knocked over a glass.* → The cat jumped onto the table and knocked over a glass."
+      },
+      {
+        "with": "into",
+        "sense_id": "s1",
+        "distinction": "onto 的落点是表面（跳到桌上），into 的落点是内部容积（跳进水里）。中文「跳上」「跳进」分得清，但「扔到车上」这类要判断是车斗表面（onto the truck）还是车厢里面（into the truck）。",
+        "l1_interference": "*He jumped into the table.* → He jumped onto the table."
+      },
+      {
+        "with": "into",
+        "sense_id": "s2",
+        "distinction": "状态转变用 into（turn into a frog），移到表面用 onto（jump onto the table）。这一条与 into 词条的辨析互为镜像：中文「变成」和「到……上」都带一个「到」字，是主要混淆点。",
+        "l1_interference": "*The prince turned onto a frog.* → The prince turned into a frog."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.5,
+      "derivation": "mean=(2+3+3+2+4+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "headword": "into",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "她没敲门就走进了房间，现在人在屋里。这个「进入内部、跨过边界」的介词是？",
+      "answer": "into",
+      "distractors": [
+        { "word": "in", "why_wrong": "in the room 只表状态「在屋里」，没有走进去的动作" },
+        { "word": "to", "why_wrong": "to 只表方向，到门口也算到，不含「进到里面」" },
+        { "word": "inside", "why_wrong": "inside 是静态的「在里面」，同样缺进入的动作" }
+      ],
+      "grading": ["是否给出 into", "是否知道 into 带位移", "与 in（静态）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "She walked ____ the room without knocking.",
+      "answer": "into",
+      "distractors": [
+        { "word": "in", "why_wrong": "walked in the room 语法可通但意为「在屋里走动」，不是「走进」" },
+        { "word": "to", "why_wrong": "walked to the room 是走到房间那儿，可能停在门口" },
+        { "word": "inside", "why_wrong": "walked inside the room 语序别扭，且 inside 偏静态" }
+      ],
+      "grading": ["walk into + 空间", "与 in / to 的位移差别"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说他把牛奶倒进了杯子里。用 into 写一句英文。",
+      "answer": "He poured the milk into a glass.",
+      "distractors": [],
+      "grading": ["pour sth into + 容器", "冠词 a glass 表泛指", "没有写成 *poured the milk in a glass*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "那场争论吵到最后变成了互相叫嚷，性质整个变了。表示「变成」的介词是？",
+      "answer": "into",
+      "distractors": [
+        { "word": "to", "why_wrong": "turn to 是「转向、求助于」，不表性质变化" },
+        { "word": "onto", "why_wrong": "onto 是移到表面，与状态转变无关" },
+        { "word": "as", "why_wrong": "turn as 不成立，as 不能表状态转变" }
+      ],
+      "grading": ["turn into 表状态转变", "与 turn to（转向）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The novel has been translated ____ twelve languages.",
+      "answer": "into",
+      "distractors": [
+        { "word": "to", "why_wrong": "translate to 在英语里不用于语言转换，应为 translate into" },
+        { "word": "in", "why_wrong": "translated in twelve languages 意为「用十二种语言被翻译过」，不是译成" },
+        { "word": "for", "why_wrong": "translate for 是「为……翻译」，对象是人不是语言" }
+      ],
+      "grading": ["translate sth into + 语言", "用现在完成被动"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说王子被变成了青蛙。用 into 写一句英文。",
+      "answer": "The prince was turned into a frog.",
+      "distractors": [],
+      "grading": ["turn sb into sth 表变成", "被动语态 was turned", "没有写成 *turned onto a frog*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "headword": "among",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "车站人很多，她在人堆里一眼认出了哥哥。表示「在（人群）之中」的介词是？",
+      "answer": "among",
+      "distractors": [
+        { "word": "between", "why_wrong": "between 要求能把对象逐个指出来，人群是一团分不清的人，用 among" },
+        { "word": "in", "why_wrong": "in the crowd 只说「在人群里」，缺少「混在其中、属于其中一员」的意味" },
+        { "word": "inside", "why_wrong": "inside 需要有一个明确的容器边界，人群没有边界" }
+      ],
+      "grading": ["是否给出 among", "是否知道群体用 among", "与 between（可分辨的个体）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "She spotted her brother ____ the crowd at the station.",
+      "answer": "among",
+      "distractors": [
+        { "word": "between", "why_wrong": "the crowd 是一个整体群体，between 要求左右两侧各有一个可分辨的对象" },
+        { "word": "of", "why_wrong": "of the crowd 结构不成立，of 不能表示位置" },
+        { "word": "inside", "why_wrong": "inside the crowd 强调「在人群内部空间」，人群没有明确的内部边界" }
+      ],
+      "grading": ["among + 群体名词", "与 between 的边界"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说那栋房子隐在树丛中，从路上看不见。用 among 写一句英文。",
+      "answer": "The house is hidden among the trees.",
+      "distractors": [],
+      "grading": ["among + 树丛这类群体", "hidden 作过去分词表状态", "没有写成 *between the trees*（那暗示只有两棵树）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "老师把一袋糖分给全班孩子，人人有份。表示「在（群体）中间分配」的介词是？",
+      "answer": "among",
+      "distractors": [
+        { "word": "between", "why_wrong": "between 用于两个对象或各自算份额的少数人；分给一个班用 among" },
+        { "word": "to", "why_wrong": "divide sth to 不成立，to 只表示方向" },
+        { "word": "with", "why_wrong": "divide with sb 是「和某人一起分」，不是「分给他们」" }
+      ],
+      "grading": ["divide / share sth among + 群体", "与 between 的分配分工"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The teacher divided the sweets ____ the children.",
+      "answer": "among",
+      "distractors": [
+        { "word": "between", "why_wrong": "the children 是数量不定的群体，不是两个或少数可分辨的个体" },
+        { "word": "to", "why_wrong": "divide sth to 不是英语搭配" },
+        { "word": "for", "why_wrong": "divide sth for sb 会被读成「为某人把东西分开」，不含分配" }
+      ],
+      "grading": ["divide sth among + 群体", "未写成 *divide between the children*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说这本书被译成了十几种语言，其中就有中文。用 among 写一句英文。",
+      "answer": "The book has been translated into a dozen languages, among them Chinese.",
+      "distractors": [],
+      "grading": ["among them + 名词 这一列举结构", "用现在完成被动 has been translated", "among 后接代词宾格 them"],
+      "conceal_until_answer": true
+    }
+  ]
+}
