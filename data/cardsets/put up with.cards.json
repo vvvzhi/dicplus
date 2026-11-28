@@ -1,0 +1,41 @@
+{
+  "headword": "put up with",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我再也无法忍受楼上的噪音了」——「忍受、容忍」用哪个短语？",
+      "answer": "put up with",
+      "distractors": [
+        { "word": "come up with", "why_wrong": "come up with 是想出点子，不是忍受" },
+        { "word": "set up", "why_wrong": "set up 是建立，语义无关" },
+        { "word": "put off", "why_wrong": "put off 是推迟，不是忍受" }
+      ],
+      "grading": ["是否给出 put up with", "忍受用 put up with", "与 come up with 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I can't put up with ____ for the bus in the rain.",
+      "answer": "waiting",
+      "distractors": [
+        { "word": "wait", "why_wrong": "介词 with 后面不能直接接动词原形" },
+        { "word": "to wait", "why_wrong": "put up with 是介词短语，不接不定式" },
+        { "word": "being waited", "why_wrong": "被动形式在此语义不对" }
+      ],
+      "grading": ["put up with + -ing", "主动承受用动名词", "in the rain 状语"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说第一年她忍受了很多批评，用 put up with。",
+      "answer": "She put up with a lot of criticism during the first year.",
+      "distractors": [],
+      "grading": ["put up with + 名词", "过去式 put", "a lot of criticism 搭配"],
+      "conceal_until_answer": true
+    }
+  ]
+}

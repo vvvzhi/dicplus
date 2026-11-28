@@ -1,0 +1,136 @@
+{
+  "headword": "come across",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我收拾阁楼时偶然翻到一张老照片」——「偶然遇到、偶然发现」用哪个短语？",
+      "answer": "come across",
+      "distractors": [
+        {
+          "word": "come up with",
+          "why_wrong": "come up with 是主动想出或凑出，不是偶然碰到"
+        },
+        {
+          "word": "look into",
+          "why_wrong": "look into 是有目的的调查，不是意外发现"
+        },
+        {
+          "word": "look for",
+          "why_wrong": "look for 是在找，强调过程还没找到"
+        }
+      ],
+      "grading": [
+        "是否给出 come across",
+        "偶然发现用 come across",
+        "与 come up with 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ an old photograph while cleaning the attic.",
+      "answer": "came across",
+      "distractors": [
+        {
+          "word": "came up with",
+          "why_wrong": "come up with 是主动想出，照片不是想出来的"
+        },
+        {
+          "word": "looked for",
+          "why_wrong": "looked for 强调找的过程，此处是已经找到了"
+        },
+        {
+          "word": "brought out",
+          "why_wrong": "brought out 是推出发布，不是偶然翻到"
+        }
+      ],
+      "grading": [
+        "come across + 名词",
+        "过去式 came",
+        "while + -ing 结构"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说第三章里你会碰到几个生词，用 come across。",
+      "answer": "You'll come across several new words in chapter three.",
+      "distractors": [],
+      "grading": [
+        "come across 表偶然遇到",
+        "will + 动词原形",
+        "several new words 搭配"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他给人的印象很自信，其实挺害羞」——表达「给人……印象」的说法是？",
+      "answer": "come across as",
+      "distractors": [
+        {
+          "word": "come up with",
+          "why_wrong": "come up with 是想出，后接名词不接形容词"
+        },
+        {
+          "word": "look up to",
+          "why_wrong": "look up to 是尊敬，不表印象"
+        },
+        {
+          "word": "bring out",
+          "why_wrong": "bring out 是推出，不表印象"
+        }
+      ],
+      "grading": [
+        "是否给出 come across as",
+        "as 后接形容词",
+        "与 come up with 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ confident, but he's actually quite shy.",
+      "answer": "comes across as",
+      "distractors": [
+        {
+          "word": "comes up with",
+          "why_wrong": "come up with 是「想出」，后接名词不接形容词"
+        },
+        {
+          "word": "comes across",
+          "why_wrong": "come across 后接形容词时要加 as"
+        },
+        {
+          "word": "looks like",
+          "why_wrong": "look like 接名词，不接形容词 confident"
+        }
+      ],
+      "grading": [
+        "come across as + 形容词",
+        "第三人称单数 comes",
+        "与 come up with 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说她面试时给人的印象很好，用 come across well。",
+      "answer": "She came across well in the interview.",
+      "distractors": [],
+      "grading": [
+        "come across well 固定说法",
+        "过去式 came",
+        "in the interview 搭配"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

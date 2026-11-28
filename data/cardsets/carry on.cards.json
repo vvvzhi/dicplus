@@ -1,0 +1,76 @@
+{
+  "headword": "carry on",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「尽管很吵，她还是继续工作到半夜」——表示在困难中继续做下去，用哪个短语？",
+      "answer": "carry on",
+      "distractors": [
+        { "word": "carry out", "why_wrong": "carry out 是执行并做完，不强调坚持的过程" },
+        { "word": "give up", "why_wrong": "give up 是放弃，意思相反" },
+        { "word": "put off", "why_wrong": "put off 是推迟，还没开始做" }
+      ],
+      "grading": ["是否给出 carry on", "继续不中断用 carry on", "与 carry out 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Despite the noise, she ____ working until midnight.",
+      "answer": "carried on",
+      "distractors": [
+        { "word": "carried out", "why_wrong": "carry out working 不成立，carry out 接名词任务" },
+        { "word": "gave up", "why_wrong": "gave up working 是「放弃工作」，意思相反" },
+        { "word": "put off", "why_wrong": "put off working 是「推迟开工」" }
+      ],
+      "grading": ["carry on + -ing", "过去式 carried", "与 carry out 的搭配限制"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说经费被砍后团队仍把这个项目做下去，用 carry on with。",
+      "answer": "The team carried on with the project after the funding was cut.",
+      "distractors": [],
+      "grading": ["carry on with + 名词", "过去式 carried", "被动 was cut"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「别在客人面前那样闹腾！」——口语里表示「胡闹、没完没了地说」，用哪个短语？",
+      "answer": "carry on",
+      "distractors": [
+        { "word": "look into", "why_wrong": "look into 是正式调查，不是抱怨闹腾" },
+        { "word": "carry out", "why_wrong": "carry out 是执行任务，没有贬义" },
+        { "word": "give up", "why_wrong": "give up 是放弃，语义无关" }
+      ],
+      "grading": ["是否给出 carry on", "口语贬义「闹腾」", "与 look into（调查）的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Stop ____ on about the ticket prices again!",
+      "answer": "carrying",
+      "distractors": [
+        { "word": "carry", "why_wrong": "Stop 后接 -ing 表示停止正在做的事" },
+        { "word": "carried", "why_wrong": "Stop 后不能接过去式" },
+        { "word": "looking", "why_wrong": "looking into 需要 into，不是 on" }
+      ],
+      "grading": ["carry on about sth", "stop + -ing", "口语贬义"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句口语说「他又在抱怨票价了」，用 carry on about。",
+      "answer": "He's carrying on about the ticket prices again.",
+      "distractors": [],
+      "grading": ["carry on about sth", "现在进行时", "口语贬义语域"],
+      "conceal_until_answer": true
+    }
+  ]
+}

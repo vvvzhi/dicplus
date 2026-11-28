@@ -1,0 +1,133 @@
+{
+  "headword": "be used to",
+  "pos_forms": [
+    { "form": "am used to", "tag": "present" },
+    { "form": "is used to", "tag": "3sg" },
+    { "form": "was used to", "tag": "past" },
+    { "form": "been used to", "tag": "pp" },
+    { "form": "being used to", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/bi ˈjuːst tuː/",
+    "amE": "/bi ˈjuːst tuː/"
+  },
+  "frequency": { "band": "top1000", "cefr": "B1" },
+  "semantic_field": "growth and familiarity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to be familiar with something because you have experienced it many times before",
+      "definition_zh": "习惯于（因为经历多次而不再觉得陌生）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["be used to sth", "be used to doing sth", "get used to sth", "be quite used to"]
+      },
+      "examples": [
+        {
+          "en": "I'm used to getting up early for work now.",
+          "zh": "我现在习惯早起上班了。",
+          "context": "谈作息"
+        },
+        {
+          "en": "He wasn't used to the cold when he first arrived.",
+          "zh": "他刚到的时候还不习惯这里的冷。",
+          "context": "聊天气"
+        }
+      ],
+      "chunks": ["be used to sth", "be used to doing sth", "get used to sth", "be quite used to"],
+      "translation_type": "无对应词",
+      "note": "be used to 的 to 是**介词**，后面接名词或 -ing：be used to getting up early（习惯早起），不是 *be used to get up*。中文「习惯早起」的「起床」是动词，英文必须变成动名词。与 used to do 的分工：used to do 是过去常做、现在不做了（I used to get up at five），be used to doing 是现在已适应。判断法：有 be 是「现在习惯」，没 be 是「过去常常」。"
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "to be employed for a particular purpose",
+      "definition_zh": "被用来（做某事，被动用途）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["be used to do sth", "be used for sth", "be used as sth"]
+      },
+      "examples": [
+        {
+          "en": "This tool is used to cut metal sheets.",
+          "zh": "这个工具是用来切割金属板的。",
+          "context": "看说明书"
+        },
+        {
+          "en": "The room is used for meetings during the week.",
+          "zh": "这个房间工作日被用来开会。",
+          "context": "办公楼"
+        }
+      ],
+      "chunks": ["be used to do sth", "be used for sth", "be used as sth"],
+      "translation_type": "无对应词",
+      "note": "be used to do 里的 to 是**不定式标记**，后面接动词原形，而且主语通常是物（This tool is used to cut metal）。它与 be used to doing（习惯）结构几乎一样，意思却无关。判断法：主语是物、句子能改写成「in order to do」就是被动用途；主语是人、能改写成「familiar with」就是习惯。"
+    }
+  ],
+  "memory": {
+    "core_image": "一件穿了很久的外套，肩膀已经完全贴合。",
+    "mnemonic": {
+      "text": "be used to 的画面是「衣服穿久了完全贴合」——人我们对某种情况已经贴合了，所以不觉得别扭。to 后面接的是「贴合的那个东西」，必须是名词或动名词。如果主语变成一件工具，「被拿去用」就是 be used to do，那个 to 是不定式，后面接原形。看主语是人还是物，就知道该接 -ing 还是原形。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["be accustomed to", "be familiar with"],
+      "antonyms": ["be unused to"],
+      "hyponyms": [],
+      "derivatives": ["used to", "get used to"],
+      "root_affix": "be + used（习惯于的、被使用的）+ to（朝向）"
+    },
+    "contrast": [
+      {
+        "with": "used to",
+        "sense_id": "s1",
+        "distinction": "used to do 是「过去常做、现在不做了」（I used to get up at five），be used to doing 是「现在习惯了」（I'm used to getting up early）。差别只在有没有 be 以及 to 后接什么：有 be + -ing 是习惯，没 be + 原形是过去常常。",
+        "l1_interference": "*I am used to get up at five when I was young.* → I used to get up at five when I was young."
+      },
+      {
+        "with": "used to",
+        "sense_id": "s2",
+        "distinction": "be used to do（被用来做，to 是不定式）与 be used to doing（习惯于，to 是介词）结构相似、意思无关。判断法：主语是物、句子能换成 in order to do 就是被动用途；主语是人、能换成 familiar with 就是习惯。",
+        "l1_interference": "*This machine is used to making holes.*（想说「被用来打孔」）→ This machine is used to make holes."
+      },
+      {
+        "with": "grow up",
+        "sense_id": "s1",
+        "distinction": "grow up doing 是「在成长过程中一直做某事」（I grew up speaking English，说的是过去那段经历），be used to doing 是「现在习惯了某事」（说的是现在的状态）。一个讲过去，一个讲现在。",
+        "l1_interference": "*I am used to speak English since childhood.* → I grew up speaking English."
+      },
+      {
+        "with": "get used to",
+        "sense_id": "s1",
+        "distinction": "be used to 是「已经习惯了」（状态），get used to 是「逐渐习惯」（变化过程）。After two weeks I got used to the noise（两周后我慢慢习惯了），I'm used to the noise（我现在习惯了）。",
+        "l1_interference": "*I'm getting used to the cold.*（想说「已经习惯了」）→ I'm used to the cold."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+2+3+2+5+4)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×9 = 179 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×10 = 188 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -115,6 +115,15 @@
 | 伴随与有无 | `with` `without` | 中文「和」在 `and` 与 `with` 之间必须二选一：`and` 连两个并列成分、把两者都变主语，`with` 只表伴随、不改变主语，`*I with my sister went out` 就是这么来的。工具用 `with`（with a pen）但交通通讯方式用 `by`（by email，不加冠词）。`without` 后面只能接名词或动名词，接不了从句与不定式：`without saying`，不是 `*without say` 或 `*without to say` |
 | 相似与排除 | `like` `except` | `like` 是「像」（不是那个东西），`as` 是「作为」（就是那个东西）：`She works like a nurse` / `She works as a nurse`。举例的 `like` 等于 `such as`，只是更口语。`except` 是减法（把它拿掉，其余都算），`besides` 是加法（除了它还有），中文「除了」一个字管两个方向；接完整从句要写 `except that` |
 
+扩展集（`tools/batch15.json`）补「短语动词缺口层」。前十四批补完了全部基础介词、连词与短语动词的「主干」，整库缺口最集中的一层变成短语动词：`give up` 被 `give in` / `put off` 引用，`carry on` 被 `carry out` / `go on` 引用，`bring out` 被 `bring up` / `carry out` 引用，`be used to` 被 `used to` 两处引用，`put up with` 被 `come up with` 引用，`look up` 被 `look into` 引用，`come across` 被 `come up with` 引用，`grow up` 被 `bring up` 引用，`set up` 被 `set` 引用。九个词全部已有词条在 `contrast` 里指向它们，却一个都没建档——这批补的是辨析链的最后一段：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 放弃与坚持 | `give up` `carry on` | `give up` 是自己不再做（对内放弃，没有对手），`give in` 是被人说服（对外让步，一定有另一方），`put off` 只是推迟、事情还要做。`carry on` 是「继续、不停」，`carry out` 是「执行并做完」，只差一个介词却一个管过程一个管结果；`carry on` 还带一点「虽然难但还是撑着」的意味 |
+| 产出与出现 | `bring out` `come across` | `bring out` 是主动把东西拿出来给人看（推出新品、出版新书、激发特质），`bring up` 是把话题提出来谈；`come across` 是偶然遇到、偶然发现，与主动的 `come up with`（想出、凑出）方向相反。中文「遇到」不区分偶然与刻意，要靠语境判断 |
+| 建立与承受 | `set up` `put up with` | `set` 是把一个参数调到指定值（set the alarm for six），`set up` 是把整套东西装好建起来；`put up with` 是「忍受」，后面接名词或动名词（put up with waiting），不接不定式。两个都有 up，但 `set up` 的宾语是被建的东西，`put up with` 的 with 后面是要忍的事 |
+| 成长与查找 | `grow up` `look up` `be used to` | `grow up` 是不及物、主语是长大的孩子，`bring up` 是及物、主语是养育孩子的父母，中文「我是在北京长大的」用 grow up。中文一个「查」在英文分三种：look for（在找，没找到）、look up（查已有记录，查出结果）、come across（偶然碰到）。`used to do`（过去常做）、`be used to doing`（现在习惯了）、`be used to do`（被用来做）三组同形异义，靠「有没有 be + to 后接原形还是 -ing」两道题全分开 |
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -155,6 +164,7 @@ node tools/sample.js --list tools/batch11.json --min-coverage 100  # 第十一�
 node tools/sample.js --list tools/batch12.json --min-coverage 100  # 第十二批同样卡 100%
 node tools/sample.js --list tools/batch13.json --min-coverage 100  # 第十三批同样卡 100%
 node tools/sample.js --list tools/batch14.json --min-coverage 100  # 第十四批同样卡 100%
+node tools/sample.js --list tools/batch15.json --min-coverage 100  # 第十五批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -305,7 +315,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

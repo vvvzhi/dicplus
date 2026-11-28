@@ -1,0 +1,136 @@
+{
+  "headword": "be used to",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我现在习惯早起上班了」——表示现在已习惯，用哪个结构？",
+      "answer": "be used to",
+      "distractors": [
+        {
+          "word": "used to",
+          "why_wrong": "used to do 是过去常做、现在不做了"
+        },
+        {
+          "word": "get used to",
+          "why_wrong": "get used to 是「逐渐习惯」的过程，不是已经习惯的状态"
+        },
+        {
+          "word": "be used for",
+          "why_wrong": "be used for 表用途，不表习惯"
+        }
+      ],
+      "grading": [
+        "是否给出 be used to",
+        "有 be 表现在习惯",
+        "与 used to（过去常常）的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I'm ____ getting up early for work now.",
+      "answer": "used to",
+      "distractors": [
+        {
+          "word": "use to",
+          "why_wrong": "use to 不是固定结构，正确是 used to"
+        },
+        {
+          "word": "used for",
+          "why_wrong": "used for 后接名词表用途，不接 -ing"
+        },
+        {
+          "word": "using to",
+          "why_wrong": "using to 不成立"
+        }
+      ],
+      "grading": [
+        "be used to + -ing",
+        "to 是介词",
+        "与 used to do 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说他刚到的时候还不习惯这里的冷，用 be used to。",
+      "answer": "He wasn't used to the cold when he first arrived.",
+      "distractors": [],
+      "grading": [
+        "be used to + 名词",
+        "过去式 wasn't",
+        "when 引导时间状语从句"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这个工具是用来切割金属板的」——主语是物，表达被动用途的说法是？",
+      "answer": "be used to do",
+      "distractors": [
+        {
+          "word": "be used to doing",
+          "why_wrong": "be used to doing 是「习惯于」，主语通常是人"
+        },
+        {
+          "word": "be used for",
+          "why_wrong": "be used for 后接名词或 -ing，此处接原形 cut"
+        },
+        {
+          "word": "used to do",
+          "why_wrong": "used to do 是「过去常做」，不表被动用途"
+        }
+      ],
+      "grading": [
+        "是否给出 be used to do",
+        "to 是不定式标记接原形",
+        "与 be used to doing 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "This tool is ____ cut metal sheets.",
+      "answer": "used to",
+      "distractors": [
+        {
+          "word": "used for",
+          "why_wrong": "used for 后接 cutting，不接原形 cut"
+        },
+        {
+          "word": "used as",
+          "why_wrong": "used as 后接名词（a cutter）"
+        },
+        {
+          "word": "using to",
+          "why_wrong": "using to 不成立"
+        }
+      ],
+      "grading": [
+        "be used to + 动词原形",
+        "主语是物",
+        "与 be used to doing 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说这个房间工作日被用来开会，用 be used for。",
+      "answer": "The room is used for meetings during the week.",
+      "distractors": [],
+      "grading": [
+        "be used for + 名词",
+        "被动语态",
+        "during the week 时间状语"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

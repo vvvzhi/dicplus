@@ -1,0 +1,76 @@
+{
+  "headword": "bring out",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「公司明年春天会推出一款更便宜的型号」——「推出、出版」用哪个短语？",
+      "answer": "bring out",
+      "distractors": [
+        { "word": "bring up", "why_wrong": "bring up 是抚养或提出话题，不推出产品" },
+        { "word": "carry out", "why_wrong": "carry out 是执行计划，方向朝外搬" },
+        { "word": "come across", "why_wrong": "come across 是偶然遇到，不是有意的发布" }
+      ],
+      "grading": ["是否给出 bring out", "推出产品用 bring out", "与 bring up 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company will ____ a cheaper model next spring.",
+      "answer": "bring out",
+      "distractors": [
+        { "word": "bring up", "why_wrong": "bring up a model 不表推出产品" },
+        { "word": "carry out", "why_wrong": "carry out a model 不搭配" },
+        { "word": "set up", "why_wrong": "set up a model 是「建立模型」，不是推出产品" }
+      ],
+      "grading": ["bring out + 产品", "will + 动词原形", "与 bring up 的介词区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她的第一本小说由一家小出版社出版了，用被动式 was brought out。",
+      "answer": "Her first novel was brought out by a small publisher.",
+      "distractors": [],
+      "grading": ["bring out 表出版", "被动 was brought out", "by + 施动者"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「好老师能把每个学生最好的一面激发出来」——「激发、衬出」用哪个短语？",
+      "answer": "bring out",
+      "distractors": [
+        { "word": "bring up", "why_wrong": "bring up the best 不成立，bring up 接人或话题" },
+        { "word": "take out", "why_wrong": "take out 是带出去，不表激发特质" },
+        { "word": "set up", "why_wrong": "set up 是建立，不表衬出" }
+      ],
+      "grading": ["是否给出 bring out", "激发特质用 bring out", "与 bring up 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "A good teacher brings ____ the best in every student.",
+      "answer": "out",
+      "distractors": [
+        { "word": "up", "why_wrong": "bring up the best 不成立" },
+        { "word": "about", "why_wrong": "bring about 是「导致」，不接 the best in sb" },
+        { "word": "in", "why_wrong": "bring in 是「引进、赚入」，语义不同" }
+      ],
+      "grading": ["bring out the best in sb", "out 表从内到外", "与 bring up 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说灯光把她眼睛里的蓝色衬得很明显，用 bring out。",
+      "answer": "The lighting really brings out the blue in her eyes.",
+      "distractors": [],
+      "grading": ["bring out 表衬出", "the blue in her eyes 结构", "really 强调位置"],
+      "conceal_until_answer": true
+    }
+  ]
+}

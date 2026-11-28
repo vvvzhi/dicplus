@@ -1,0 +1,136 @@
+{
+  "headword": "give up",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我叔叔抽了三十年烟，最后终于戒了」——「戒掉、不再做」用哪个短语？",
+      "answer": "give up",
+      "distractors": [
+        {
+          "word": "give in",
+          "why_wrong": "give in 是向对方让步，需要有对抗的另一方"
+        },
+        {
+          "word": "put off",
+          "why_wrong": "put off 只是推迟，事情以后还要做"
+        },
+        {
+          "word": "grow up",
+          "why_wrong": "grow up 是长大，与放弃无关"
+        }
+      ],
+      "grading": [
+        "是否给出 give up",
+        "自己主动放弃用 give up",
+        "与 give in（让步）的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "My uncle finally ____ smoking after thirty years.",
+      "answer": "gave up",
+      "distractors": [
+        {
+          "word": "gave in",
+          "why_wrong": "gave in 是让步，不接 smoking 作宾语"
+        },
+        {
+          "word": "put off",
+          "why_wrong": "put off smoking 是「推迟抽烟」，意思相反"
+        },
+        {
+          "word": "grew up",
+          "why_wrong": "grew up 是不及物，不能接宾语"
+        }
+      ],
+      "grading": [
+        "give up + 名词",
+        "give up + -ing",
+        "过去式 gave"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句鼓励朋友别因为第一次失败就放弃，用 give up。",
+      "answer": "Don't give up just because the first attempt failed.",
+      "distractors": [],
+      "grading": [
+        "give up 表放弃",
+        "Don't 祈使否定",
+        "because 引导原因"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「老师们从未对他抱希望」——表示对某人不抱希望的说法是？",
+      "answer": "give up on",
+      "distractors": [
+        {
+          "word": "give in to",
+          "why_wrong": "give in to 是向对方让步，不是不抱希望"
+        },
+        {
+          "word": "put up with",
+          "why_wrong": "put up with 是忍受，方向相反"
+        },
+        {
+          "word": "look up to",
+          "why_wrong": "look up to 是尊敬，不是放弃"
+        }
+      ],
+      "grading": [
+        "是否给出 give up on",
+        "介词 on 表对象",
+        "与 give in to 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The teachers never gave up ____ him even when his grades dropped.",
+      "answer": "on",
+      "distractors": [
+        {
+          "word": "to",
+          "why_wrong": "give up to him 不成立，那是 give in to"
+        },
+        {
+          "word": "at",
+          "why_wrong": "give up at 不成立"
+        },
+        {
+          "word": "for",
+          "why_wrong": "give up for him 是「为他放弃」，方向不同"
+        }
+      ],
+      "grading": [
+        "give up on sb",
+        "与 give in to sb 的介词区分",
+        "even when 引导让步"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说你已经不指望在办公室附近找到车位了，用 give up on。",
+      "answer": "I've given up on finding a parking space near the office.",
+      "distractors": [],
+      "grading": [
+        "give up on + 动名词",
+        "现在完成时",
+        "parking space 搭配"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

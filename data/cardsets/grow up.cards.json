@@ -1,0 +1,136 @@
+{
+  "headword": "grow up",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我在海边的一个小镇长大」——主语是自己长大，用哪个短语？",
+      "answer": "grow up",
+      "distractors": [
+        {
+          "word": "bring up",
+          "why_wrong": "bring up 是及物，主语是养育孩子的父母"
+        },
+        {
+          "word": "set up",
+          "why_wrong": "set up 是人为建立，不是自然长大"
+        },
+        {
+          "word": "give up",
+          "why_wrong": "give up 是放弃，语义无关"
+        }
+      ],
+      "grading": [
+        "是否给出 grow up",
+        "不及物、主语是自己",
+        "与 bring up（及物）的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ in a small town near the coast.",
+      "answer": "grew up",
+      "distractors": [
+        {
+          "word": "was brought up",
+          "why_wrong": "被动强调被人养育，此处说自己在小镇长大用 grew up"
+        },
+        {
+          "word": "was grown up",
+          "why_wrong": "grow up 不及物，没有被动"
+        },
+        {
+          "word": "set up",
+          "why_wrong": "set up 是建立，语义不同"
+        }
+      ],
+      "grading": [
+        "grow up + 地点",
+        "过去式 grew",
+        "不用被动"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她长大后想当医生，用 when she grows up。",
+      "answer": "She wants to be a doctor when she grows up.",
+      "distractors": [],
+      "grading": [
+        "grow up 表长大",
+        "when 引导时间状语从句",
+        "第三人称单数 grows"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「不得不照顾妹妹让他很快就成熟了」——表心理成熟，用哪个短语？",
+      "answer": "grow up",
+      "distractors": [
+        {
+          "word": "look up",
+          "why_wrong": "look up 是查资料或好转，不表成熟"
+        },
+        {
+          "word": "set up",
+          "why_wrong": "set up 是建立，不表成熟"
+        },
+        {
+          "word": "bring out",
+          "why_wrong": "bring out 是推出或衬出，不表成熟"
+        }
+      ],
+      "grading": [
+        "是否给出 grow up",
+        "成熟义用 grow up",
+        "与 look up（好转）的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Looking after his sister made him ____ fast.",
+      "answer": "grow up",
+      "distractors": [
+        {
+          "word": "look up",
+          "why_wrong": "look up fast 不表「迅速成熟」"
+        },
+        {
+          "word": "grow out",
+          "why_wrong": "grow out 需接 of，不单独表成熟"
+        },
+        {
+          "word": "give up",
+          "why_wrong": "give up fast 是「很快放弃」"
+        }
+      ],
+      "grading": [
+        "grow up fast 搭配",
+        "make sb do 结构",
+        "与 look up 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说照顾妹妹让他很快就成熟了，用 grow up fast。",
+      "answer": "Looking after his sister made him grow up fast.",
+      "distractors": [],
+      "grading": [
+        "grow up 表成熟",
+        "make sb do 结构",
+        "grow up fast 搭配"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

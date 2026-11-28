@@ -1,0 +1,136 @@
+{
+  "headword": "set up",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这家慈善机构成立于 2015 年」——「建立、设立」用哪个短语？",
+      "answer": "set up",
+      "distractors": [
+        {
+          "word": "set",
+          "why_wrong": "set 是调一个参数值，不是建整套机构"
+        },
+        {
+          "word": "put up with",
+          "why_wrong": "put up with 是忍受，语义无关"
+        },
+        {
+          "word": "bring out",
+          "why_wrong": "bring out 是推出已有产品，不是从零建立"
+        }
+      ],
+      "grading": [
+        "是否给出 set up",
+        "从零建立用 set up",
+        "与 set（调值）的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The charity was ____ in 2015 to help local schools.",
+      "answer": "set up",
+      "distractors": [
+        {
+          "word": "set",
+          "why_wrong": "was set in 2015 是「设定在 2015 年」，不表成立"
+        },
+        {
+          "word": "brought out",
+          "why_wrong": "brought out 是推出，不是建立机构"
+        },
+        {
+          "word": "put off",
+          "why_wrong": "put off 是推迟，语义相反"
+        }
+      ],
+      "grading": [
+        "被动 was set up",
+        "与 set 的区分",
+        "to help 目的状语"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说讲座前我们花了一小时把投影仪装好，用 set up。",
+      "answer": "It took us an hour to set up the projector before the talk.",
+      "distractors": [],
+      "grading": [
+        "set up 表装好",
+        "It takes sb + 时间 + to do",
+        "before the talk 时间状语"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他坚称自己是被陷害的」——表达「设局陷害」的短语是？",
+      "answer": "set up",
+      "distractors": [
+        {
+          "word": "set off",
+          "why_wrong": "set off 是出发或引爆"
+        },
+        {
+          "word": "set out",
+          "why_wrong": "set out 是出发或着手"
+        },
+        {
+          "word": "give up",
+          "why_wrong": "give up 是放弃，语义不同"
+        }
+      ],
+      "grading": [
+        "是否给出 set up",
+        "set sb up 表陷害",
+        "与 set off 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He insists he was ____ up and knew nothing about the missing money.",
+      "answer": "set",
+      "distractors": [
+        {
+          "word": "put",
+          "why_wrong": "put up 是举起或住宿，不表陷害"
+        },
+        {
+          "word": "brought",
+          "why_wrong": "brought up 是抚养或提出话题"
+        },
+        {
+          "word": "given",
+          "why_wrong": "given up 是放弃，语义不同"
+        }
+      ],
+      "grading": [
+        "被动 was set up",
+        "set sb up 表陷害",
+        "与 was put off（被劝退）的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说警方设了路障来抓那个司机，用 set up a roadblock。",
+      "answer": "The police set up a roadblock to catch the driver.",
+      "distractors": [],
+      "grading": [
+        "set up 表布置圈套/障碍",
+        "to catch 目的状语",
+        "the police 作主语"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

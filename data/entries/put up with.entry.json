@@ -1,0 +1,105 @@
+{
+  "headword": "put up with",
+  "pos_forms": [
+    { "form": "put up with", "tag": "past" },
+    { "form": "put up with", "tag": "pp" },
+    { "form": "putting up with", "tag": "ing" },
+    { "form": "puts up with", "tag": "3sg" }
+  ],
+  "phonetics": {
+    "brE": "/ˌpʊt ˈʌp wɪð/",
+    "amE": "/ˌpʊt ˈʌp wɪð/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "establishment and endurance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to accept an unpleasant situation or behaviour without protesting, especially over a long period",
+      "definition_zh": "忍受、容忍（不抗议地接受讨厌的事）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["put up with sth", "put up with sb", "put up with doing sth", "can't put up with"]
+      },
+      "examples": [
+        {
+          "en": "I can't put up with the noise from the flat upstairs any longer.",
+          "zh": "我再也无法忍受楼上那户人家的噪音了。",
+          "context": "投诉"
+        },
+        {
+          "en": "She put up with a lot of criticism during the first year.",
+          "zh": "第一年她忍受了很多批评。",
+          "context": "讲经历"
+        }
+      ],
+      "chunks": ["put up with the noise", "can't put up with", "put up with sb", "put up with doing sth"],
+      "translation_type": "近义词",
+      "note": "put up with 的核心是**忍**：后面接名词或动名词（put up with waiting），不接不定式（*put up with to wait* 错）。中文「忍」是一个动词，英文却是四词短语，而且 with 不能省——*put up the noise* 变成「把噪音举起」，完全不同。近义词 tolerate / bear 更正式或更简短，put up with 最口语。"
+    }
+  ],
+  "memory": {
+    "core_image": "头顶着一块石头，举着不动，不出声。",
+    "mnemonic": {
+      "text": "put up with 的画面是把一块石头举在头上、不吭声地撑着——这就是「忍」。with 后面接的是「举着的那块石头」，即要忍的事。这个短语与 come up with（想出）只差前面两个词，但一个举着不动，一个是想出新点子。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["tolerate", "bear", "endure"],
+      "antonyms": ["protest", "refuse to accept"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "put up（举起）+ with（承受对象）：举着它、跟它待在一起"
+    },
+    "contrast": [
+      {
+        "with": "come up with",
+        "sense_id": "s1",
+        "distinction": "put up with 是「忍受」（put up with the noise），come up with 是「想出、凑出」（come up with an idea / with the money）。两个短语词形相近，是高频混淆点：对象若是讨厌的事用 put up with，对象若是点子或钱用 come up with。",
+        "l1_interference": "*We need to put up with a better plan.* → We need to come up with a better plan."
+      },
+      {
+        "with": "bear",
+        "sense_id": "s1",
+        "distinction": "put up with 与 bear 都表「忍受」，但 put up with 更口语、强调长期容忍，bear 更正式且常用于否定（can't bear the thought）。书面写作里 put up with 仍可接受，但 bear / tolerate 更简洁。",
+        "l1_interference": "*I cannot put up with the thought of losing him.* → I cannot bear the thought of losing him."
+      },
+      {
+        "with": "set up",
+        "sense_id": "s1",
+        "distinction": "set up 是「建立、搭起」，put up with 是「忍受」。两个都有 up，但 set up 的宾语是被建的东西，put up with 的 with 后面是要忍的事。",
+        "l1_interference": "*I can't set up the noise any longer.* → I can't put up with the noise any longer."
+      },
+      {
+        "with": "put off",
+        "sense_id": "s1",
+        "distinction": "put up with 是「忍受」（接受它），put off 是「推迟」（把它挪到以后）。中文「忍一忍，明天再说」里两个动作连着出现，英文要分别用两个短语。",
+        "l1_interference": "*We put off the noise for years.*（想说「忍了多年」）→ We put up with the noise for years."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+2+4+2+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

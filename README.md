@@ -54,6 +54,7 @@ tools/batch11.json           扩展集词表（9 词 / 3 维度：强度与搭�
 tools/batch12.json           扩展集词表（9 词 / 3 维度：建议与消息、装备与证据、集体成员）
 tools/batch13.json           扩展集词表（9 词 / 3 维度：并列与转折、因果与承接、时间与比较）
 tools/batch14.json           扩展集词表（9 词 / 4 维度：地点基点、方向与两端、伴随与有无、相似与排除）
+tools/batch15.json           扩展集词表（9 词 / 4 维度：放弃与坚持、产出与出现、建立与承受、成长与查找）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -76,6 +77,7 @@ node tools/sample.js --list tools/batch11.json --min-coverage 100  # 第十一�
 node tools/sample.js --list tools/batch12.json --min-coverage 100  # 第十二批 9 词
 node tools/sample.js --list tools/batch13.json --min-coverage 100  # 第十三批 9 词
 node tools/sample.js --list tools/batch14.json --min-coverage 100  # 第十四批 9 词
+node tools/sample.js --list tools/batch15.json --min-coverage 100  # 第十五批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -87,9 +89,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十六条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十七条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -111,7 +113,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（二十七处值得注意的地方）
+## 设计取舍（二十八处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -385,6 +387,30 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     释义中出现词头判为 warning。写这批词条时三次撞上这条线，最后都换成
     「used before / used to show」这类不重复词头的句式——这本身就是一条经验：
     **功能词的释义要描述它在句子里的位置与作用，而不是用同义词去替换它**。
+
+28. **小品词才是短语动词真正的语法** 第十五批补的是整库最后一层缺口——短语动词：
+    `give up` / `carry on` / `bring out` / `come across` / `set up` / `put up with` /
+    `grow up` / `look up` / `be used to`。九个词全部已有词条在 `contrast` 里指向它们，
+    却一个都没建档——辨析里写着「对比 give up」「对比 look up」，被比的短语本身查不到。
+    第一条结论是**同一个动词换一个小品词就是另一个词**。`carry on`（接着做）与
+    `carry out`（做完）、`bring out`（拿出来发布）与 `bring up`（提话题）、
+    `look up`（查已知答案）与 `look into`（查未解疑点）、`grow up`（自己长大）与
+    `bring up`（把孩子养大）——动词一样，介词/副词一换，方向、对象、及物性全变。
+    中文靠语境区分，英文把这些区分全部压缩进那个小品词里。
+    第二条是**「忍」和「想出」只差两个词**：`put up with`（忍受）与 `come up with`
+    （想出、凑出）词形相近，考试里成对出现。判断靠对象——讨厌的事用 put up with，
+    点子或钱用 come up with。
+    第三条是**介词后面接什么形式，比介词本身更重要**。`be used to doing`（习惯了）
+    与 `be used to do`（被用来做）结构只差 -ing，`used to do`（过去常做）又只差一个 be。
+    三组同形异义，靠「有没有 be + to 后面接原形还是 -ing」两道题就能全分开。
+    第四条是**中文的一个「查」在英文里分三种**：look for（在找，没找到）、
+    look up（查已有记录，查出结果）、come across（偶然碰到，事先没找）。
+    三种都翻成「查/找」，但过程与结果完全不同。
+    第五条是**题库侧的一个新约束**：当答案是单个小品词（`on` / `as` / `up`）时，
+    `answerMentionsHeadword` 只认词头里的实词，会把答案判成「没出现词头」。
+    这批有五张卡撞上这条线，最后都改成让答案带上完整短语（`give up on`、
+    `come across as`、`be used to do`），而不是去改校验器——
+    **答案里带出词头，卡片才真的属于这个词**。
 
 ## 扩展方向
 

@@ -1,0 +1,76 @@
+{
+  "headword": "look up",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「会前我在字典里查了这个词」——「查资料、查单词」用哪个短语？",
+      "answer": "look up",
+      "distractors": [
+        { "word": "look into", "why_wrong": "look into 是调查疑点，不查字典" },
+        { "word": "look for", "why_wrong": "look for 是在找东西，强调过程" },
+        { "word": "come across", "why_wrong": "come across 是偶然碰到，不是有目的地查" }
+      ],
+      "grading": ["是否给出 look up", "查记录用 look up", "与 look into 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ the word ____ in the dictionary before the meeting.",
+      "answer": "looked up",
+      "distractors": [
+        { "word": "looked into", "why_wrong": "look into the word 不表查单词" },
+        { "word": "looked for", "why_wrong": "look for the word up 不成立" },
+        { "word": "came across", "why_wrong": "come across 是偶然遇到，不是主动查" }
+      ],
+      "grading": ["look sth up 代词放中间", "过去式 looked", "与 look into 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说你能帮我查一下火车时刻吗，用 look up the train times。",
+      "answer": "Could you look up the train times for me?",
+      "distractors": [],
+      "grading": ["look up + 记录", "Could you 礼貌请求", "for me 受益者"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「糟糕的第一季度之后，情况终于开始好转」——表「好转、回升」用哪个短语？",
+      "answer": "look up",
+      "distractors": [
+        { "word": "grow up", "why_wrong": "grow up 是长大，主语通常是人" },
+        { "word": "set up", "why_wrong": "set up 是建立，不表情况好转" },
+        { "word": "bring out", "why_wrong": "bring out 是推出，不表回升" }
+      ],
+      "grading": ["是否给出 look up", "好转义用 look up", "主语是抽象事物"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Things are finally ____ after a terrible first quarter.",
+      "answer": "looking up",
+      "distractors": [
+        { "word": "growing up", "why_wrong": "Things are growing up 不成立，things 不会长大" },
+        { "word": "looking into", "why_wrong": "look into 需接宾语，不表好转" },
+        { "word": "setting up", "why_wrong": "setting up 是建立，语义不通" }
+      ],
+      "grading": ["Things are looking up 固定说法", "现在进行时", "与 grow up 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说这个月销售额在回升，用 Sales are looking up。",
+      "answer": "Sales are looking up this month.",
+      "distractors": [],
+      "grading": ["look up 表回升", "现在进行时", "Sales 复数主语"],
+      "conceal_until_answer": true
+    }
+  ]
+}
