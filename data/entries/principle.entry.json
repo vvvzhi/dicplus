@@ -1,0 +1,114 @@
+{
+  "headword": "principle",
+  "pos_forms": [
+    {
+      "form": "principles",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈprɪnsəpl/",
+    "amE": "/ˈprɪnsəpl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "rules and principles",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a basic rule or belief that guides how someone behaves or how something works",
+      "definition_zh": "原则、原理（指导行为或解释机制的基本规则）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a principle",
+          "in principle",
+          "the principle of",
+          "on principle"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We treat everyone equally as a matter of principle.",
+          "zh": "我们本着原则平等对待每一个人。",
+          "context": "谈价值观"
+        },
+        {
+          "en": "The machine works on the principle of gravity.",
+          "zh": "这台机器根据重力原理运转。",
+          "context": "科学解释"
+        }
+      ],
+      "chunks": [
+        "in principle",
+        "on principle",
+        "the principle of",
+        "a matter of principle"
+      ],
+      "translation_type": "近义词",
+      "note": "principle 结尾是 -ple，只有名词一个词性，意思是「原则、原理」；principal 结尾是 -pal，是「主要的」或「校长、本金」。记忆法：principal 里的 pal 是「伙伴」——校长是你的伙伴；principle 完全不指钱，金融与法律文本里写错会被视为不专业。"
+    }
+  ],
+  "memory": {
+    "core_image": "一根定盘的准绳，所有决定都照着它量。",
+    "mnemonic": {
+      "text": "principle（-ple）与 principal（-pal）是英语最经典的拼写陷阱之一。principal 里面藏着 pal（伙伴），所以是「校长、本金、主要的」——校长是你的伙伴；principle 结尾的 -ple 像「原理」的开头，只作名词，永远不指钱。审合同的人看到 *repay the principle* 会直接要求重写，因为 principle 完全不指钱。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "rule",
+        "doctrine",
+        "fundamental"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "principled"
+      ],
+      "root_affix": "principle（原则）+ -ple（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "principal",
+        "sense_id": "s1",
+        "distinction": "principle 是「原则、原理」（-ple，名词，只有这一个词性）；principal 是「主要的」或「校长、本金」（-pal）。记忆法：principal 里的 pal 是「伙伴」——校长是你的伙伴；principle 结尾 -ple 像「原理」。",
+        "l1_interference": "*The school principle announced the new rules.* → The school principal announced the new rules."
+      },
+      {
+        "with": "rule",
+        "sense_id": "s1",
+        "distinction": "principle 是根本性的「原则、原理」，抽象而持久；rule 是具体的「规则、规定」，可以随情况修改。原则指导规则，规则落实原则。",
+        "l1_interference": "*We must follow the principle that visitors must sign in.*（具体规定）→ We must follow the rule that visitors must sign in."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+3+3+3+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

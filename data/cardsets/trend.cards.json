@@ -1,0 +1,71 @@
+{
+  "headword": "trend",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「今年销售额呈下降趋势」——群体数据已成形的走向，用哪个词？",
+      "answer": "trend",
+      "distractors": [
+        {
+          "word": "tendency",
+          "why_wrong": "tendency 可用于个人习惯或尚未成定局的苗头"
+        },
+        {
+          "word": "pattern",
+          "why_wrong": "pattern 是重复出现的规律，不一定有方向"
+        },
+        {
+          "word": "direction",
+          "why_wrong": "direction 是泛指方向，不指数据走势"
+        }
+      ],
+      "grading": [
+        "是否给出 trend",
+        "群体数据的成形走向",
+        "与 tendency 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There is a downward ____ in sales this year.",
+      "answer": "trend",
+      "distractors": [
+        {
+          "word": "tendency",
+          "why_wrong": "downward tendency 不用于描述销售数据走势"
+        },
+        {
+          "word": "pattern",
+          "why_wrong": "pattern 强调重复模式，不与 downward 搭配"
+        },
+        {
+          "word": "trends",
+          "why_wrong": "前有不定冠词 a，要用单数"
+        }
+      ],
+      "grading": [
+        "a downward trend",
+        "单数形式",
+        "与 tendency 的搭配区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说社交媒体潮流变化很快，用 trend。",
+      "answer": "Social media trends change very quickly.",
+      "distractors": [],
+      "grading": [
+        "trends 复数",
+        "主谓一致",
+        "群体潮流含义"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

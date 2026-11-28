@@ -1,0 +1,136 @@
+{
+  "headword": "impact",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「新政策对小企业产生了很大影响」——强烈的冲击式影响，用哪个名词？",
+      "answer": "impact",
+      "distractors": [
+        {
+          "word": "effect",
+          "why_wrong": "effect 中性、范围宽，语气不如 impact 重"
+        },
+        {
+          "word": "affect",
+          "why_wrong": "affect 是动词，不是名词"
+        },
+        {
+          "word": "influence",
+          "why_wrong": "influence 是潜移默化的影响，不是冲击式"
+        }
+      ],
+      "grading": [
+        "是否给出 impact",
+        "冲击式影响",
+        "名词用法"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The new policy had a big ____ on small businesses.",
+      "answer": "impact",
+      "distractors": [
+        {
+          "word": "affect",
+          "why_wrong": "affect 是动词，不能放在 a big 后"
+        },
+        {
+          "word": "effect",
+          "why_wrong": "effect 语气中性，此处强调强烈冲击"
+        },
+        {
+          "word": "impactful",
+          "why_wrong": "impactful 是形容词，不能作名词"
+        }
+      ],
+      "grading": [
+        "have an impact on",
+        "名词用法",
+        "与 affect 的词性区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说这份报告评估了项目的环境影响，用 impact。",
+      "answer": "The report assesses the environmental impact of the project.",
+      "distractors": [],
+      "grading": [
+        "environmental impact",
+        "名词搭配",
+        "the impact of 结构"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这些变化将影响每个部门」——作动词、直接接宾语的「影响」，用哪个词？",
+      "answer": "impact",
+      "distractors": [
+        {
+          "word": "affect",
+          "why_wrong": "affect 是中性通用的「影响」，不带冲击意味"
+        },
+        {
+          "word": "effect",
+          "why_wrong": "effect 作动词是「实现、造成」，意思不同"
+        },
+        {
+          "word": "influence",
+          "why_wrong": "influence 是潜移默化地影响"
+        }
+      ],
+      "grading": [
+        "是否给出 impact",
+        "及物动词直接接宾语",
+        "不加介词 on"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The changes will ____ every department.",
+      "answer": "impact",
+      "distractors": [
+        {
+          "word": "impact on",
+          "why_wrong": "impact 作动词是及物的，不加 on"
+        },
+        {
+          "word": "effect",
+          "why_wrong": "effect 作动词意思是「实现」，不接部门"
+        },
+        {
+          "word": "affect on",
+          "why_wrong": "affect 是及物动词，不加 on"
+        }
+      ],
+      "grading": [
+        "impact + 宾语",
+        "不加介词",
+        "与名词搭配区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说销售受到罢工的严重影响，用 be impacted by。",
+      "answer": "Sales were badly impacted by the strike.",
+      "distractors": [],
+      "grading": [
+        "be impacted by",
+        "被动语态",
+        "badly 修饰程度"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

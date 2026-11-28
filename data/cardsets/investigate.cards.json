@@ -1,0 +1,71 @@
+{
+  "headword": "investigate",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「警方正在调查这起事故」——正式地查清已发生的事，用哪个词？",
+      "answer": "investigate",
+      "distractors": [
+        {
+          "word": "research",
+          "why_wrong": "research 是为获得新知识而系统研究，不是查案"
+        },
+        {
+          "word": "look into",
+          "why_wrong": "look into 语气轻，是口语的「查一下」"
+        },
+        {
+          "word": "explore",
+          "why_wrong": "explore 是探索未知领域，不用于事故调查"
+        }
+      ],
+      "grading": [
+        "是否给出 investigate",
+        "正式调查已发生的事",
+        "与 research/look into 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The police are ____ the accident.",
+      "answer": "investigating",
+      "distractors": [
+        {
+          "word": "researching",
+          "why_wrong": "research 不用于警方查事故"
+        },
+        {
+          "word": "looking into",
+          "why_wrong": "语气太轻，不适合正式警方调查"
+        },
+        {
+          "word": "investigating into",
+          "why_wrong": "investigate 是及物动词，不加 into"
+        }
+      ],
+      "grading": [
+        "investigate + 宾语",
+        "现在进行时",
+        "不加介词 into"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我们会查明付款失败的原因，用 investigate。",
+      "answer": "We will investigate why the payment failed.",
+      "distractors": [],
+      "grading": [
+        "investigate + why 从句",
+        "及物动词不加介词",
+        "正式语气"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

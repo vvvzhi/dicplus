@@ -1,0 +1,136 @@
+{
+  "headword": "broken",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「窗户被足球打碎了」——break 的过去分词作形容词「坏了的」，用哪个词？",
+      "answer": "broken",
+      "distractors": [
+        {
+          "word": "broke",
+          "why_wrong": "broke 只表示没钱，不能修饰名词"
+        },
+        {
+          "word": "break",
+          "why_wrong": "break 是动词原形，不能作表语形容词"
+        },
+        {
+          "word": "breaking",
+          "why_wrong": "breaking 是现在分词，表示正在打破的动作"
+        }
+      ],
+      "grading": [
+        "是否给出 broken",
+        "过去分词作形容词",
+        "与 broke（没钱）的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The window was ____ by a football.",
+      "answer": "broken",
+      "distractors": [
+        {
+          "word": "broke",
+          "why_wrong": "broke 不能修饰名词或作表语形容词"
+        },
+        {
+          "word": "break",
+          "why_wrong": "被动语态要用过去分词，不是动词原形"
+        },
+        {
+          "word": "breakage",
+          "why_wrong": "breakage 是名词「破损」，不能作表语"
+        }
+      ],
+      "grading": [
+        "be + 过去分词",
+        "broken 作形容词",
+        "与 break 原形区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我手机坏了、没法给你打电话，用 broken。",
+      "answer": "My phone is broken, so I can't call you.",
+      "distractors": [],
+      "grading": [
+        "broken 表坏了",
+        "be + broken 结构",
+        "so 引导结果"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「生意失败后他整个人都垮了」——形容人身心崩溃用哪个词？",
+      "answer": "broken",
+      "distractors": [
+        {
+          "word": "broke",
+          "why_wrong": "broke 只指没钱，不指精神状态"
+        },
+        {
+          "word": "breaking",
+          "why_wrong": "breaking 表示正在打破，不形容人"
+        },
+        {
+          "word": "breakable",
+          "why_wrong": "breakable 是「易碎的」，形容物品"
+        }
+      ],
+      "grading": [
+        "是否给出 broken",
+        "形容人身心垮掉",
+        "与 broke（没钱）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He was a ____ man after losing his business.",
+      "answer": "broken",
+      "distractors": [
+        {
+          "word": "broke",
+          "why_wrong": "broke 不能修饰名词 man"
+        },
+        {
+          "word": "break",
+          "why_wrong": "break 是动词，不能作定语"
+        },
+        {
+          "word": "brokenly",
+          "why_wrong": "brokenly 是副词，不能修饰名词"
+        }
+      ],
+      "grading": [
+        "broken + 名词",
+        "形容人的状态",
+        "与 broke 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说久病之后她觉得自己垮掉了，用 broken。",
+      "answer": "She felt broken after the long illness.",
+      "distractors": [],
+      "grading": [
+        "feel + broken",
+        "形容身心状态",
+        "after 引导时间"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

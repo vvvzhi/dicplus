@@ -1,0 +1,71 @@
+{
+  "headword": "principle",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我们本着原则平等对待每一个人」——表示根本原则、结尾是 -ple 的词是哪个？",
+      "answer": "principle",
+      "distractors": [
+        {
+          "word": "principal",
+          "why_wrong": "principal 是「主要的/校长/本金」，结尾 -pal"
+        },
+        {
+          "word": "rule",
+          "why_wrong": "rule 是具体规则，不是根本原则"
+        },
+        {
+          "word": "doctrine",
+          "why_wrong": "doctrine 是教条、主义，语气和范围不同"
+        }
+      ],
+      "grading": [
+        "是否给出 principle",
+        "拼写 -ple",
+        "与 principal 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We treat everyone equally as a matter of ____.",
+      "answer": "principle",
+      "distractors": [
+        {
+          "word": "principal",
+          "why_wrong": "principal 不指「原则」，拼写是 -pal"
+        },
+        {
+          "word": "rule",
+          "why_wrong": "a matter of rule 不是固定搭配"
+        },
+        {
+          "word": "reason",
+          "why_wrong": "a matter of reason 意思不通"
+        }
+      ],
+      "grading": [
+        "as a matter of principle",
+        "固定搭配",
+        "拼写 -ple"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说这台机器根据重力原理运转，用 principle。",
+      "answer": "The machine works on the principle of gravity.",
+      "distractors": [],
+      "grading": [
+        "the principle of",
+        "科学原理含义",
+        "拼写 -ple"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

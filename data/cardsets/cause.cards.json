@@ -1,0 +1,136 @@
+{
+  "headword": "cause",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「大雨导致了洪水」——直接造成结果、后面直接接宾语，用哪个词？",
+      "answer": "cause",
+      "distractors": [
+        {
+          "word": "lead",
+          "why_wrong": "lead 要与 to 连用，表示间接的引向"
+        },
+        {
+          "word": "bring",
+          "why_wrong": "bring 语气更口语、可褒可贬"
+        },
+        {
+          "word": "result",
+          "why_wrong": "result 作动词要与 from/in 连用"
+        }
+      ],
+      "grading": [
+        "是否给出 cause",
+        "直接因果",
+        "与 lead to 的间接区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The heavy rain ____ the flood.",
+      "answer": "caused",
+      "distractors": [
+        {
+          "word": "led",
+          "why_wrong": "lead 作「导致」必须接 to"
+        },
+        {
+          "word": "caused to",
+          "why_wrong": "cause 是及物动词，不加介词"
+        },
+        {
+          "word": "resulted",
+          "why_wrong": "result 作动词需接 in/from，不直接接宾语"
+        }
+      ],
+      "grading": [
+        "cause + 宾语",
+        "过去式 caused",
+        "不加介词"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说延误给每个人都造成了麻烦，用 cause。",
+      "answer": "The delay caused problems for everyone.",
+      "distractors": [],
+      "grading": [
+        "cause + 结果宾语",
+        "过去式 caused",
+        "for 引出对象"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「没人知道火灾的起因」——表示造成结果的客观原因，用哪个词？",
+      "answer": "cause",
+      "distractors": [
+        {
+          "word": "reason",
+          "why_wrong": "reason 是解释行为动机的理由"
+        },
+        {
+          "word": "result",
+          "why_wrong": "result 是结果，不是起因"
+        },
+        {
+          "word": "effect",
+          "why_wrong": "effect 是影响、效果，方向相反"
+        }
+      ],
+      "grading": [
+        "是否给出 cause",
+        "the cause of 搭配",
+        "与 reason 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Nobody knows the ____ of the fire.",
+      "answer": "cause",
+      "distractors": [
+        {
+          "word": "reason",
+          "why_wrong": "reason 搭配 for，不搭配 of 表起火起因"
+        },
+        {
+          "word": "result",
+          "why_wrong": "result of 是「……的结果」，语义相反"
+        },
+        {
+          "word": "effect",
+          "why_wrong": "effect of 是「……的影响」，语义相反"
+        }
+      ],
+      "grading": [
+        "the cause of",
+        "客观起因",
+        "与 reason for 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说没有理由惊慌，用 cause for。",
+      "answer": "There is no cause for alarm.",
+      "distractors": [],
+      "grading": [
+        "cause for + 名词",
+        "there is 句型",
+        "与 reason for 的语感差异"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

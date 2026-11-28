@@ -1,0 +1,136 @@
+{
+  "headword": "find",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我在沙发底下找到了钥匙」——强调找到的结果，用哪个词？",
+      "answer": "find",
+      "distractors": [
+        {
+          "word": "look for",
+          "why_wrong": "look for 强调找的过程，不保证找到"
+        },
+        {
+          "word": "catch",
+          "why_wrong": "catch 是抓住，强调逮住的动作"
+        },
+        {
+          "word": "seek",
+          "why_wrong": "seek 是寻求的过程，语气正式"
+        }
+      ],
+      "grading": [
+        "是否给出 find",
+        "强调找到的结果",
+        "与 look for 的过程区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ my keys under the sofa yesterday.",
+      "answer": "found",
+      "distractors": [
+        {
+          "word": "looked for",
+          "why_wrong": "looked for 只表示找过，没说找到"
+        },
+        {
+          "word": "caught",
+          "why_wrong": "catch 不用于找钥匙"
+        },
+        {
+          "word": "finding",
+          "why_wrong": "需要使用过去式，不能用现在分词"
+        }
+      ],
+      "grading": [
+        "find 的过去式 found",
+        "强调结果",
+        "与 look for 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我发现他在图书馆看书，用 find sb doing。",
+      "answer": "I found him reading in the library.",
+      "distractors": [],
+      "grading": [
+        "find + 宾语 + doing",
+        "过去式 found",
+        "与 catch sb doing 的抓现行区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我觉得这本书很有用」——表示体验后的判断，用哪个词？",
+      "answer": "find",
+      "distractors": [
+        {
+          "word": "think",
+          "why_wrong": "think 是一般的认为，不强调亲身体验"
+        },
+        {
+          "word": "consider",
+          "why_wrong": "consider 是正式权衡，语气不同"
+        },
+        {
+          "word": "believe",
+          "why_wrong": "believe 是相信，不接宾语 + 形容词"
+        }
+      ],
+      "grading": [
+        "是否给出 find",
+        "find + 宾语 + 形容词",
+        "与 think 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I ____ the book very useful after reading it.",
+      "answer": "found",
+      "distractors": [
+        {
+          "word": "thought",
+          "why_wrong": "think 不接「宾语 + 形容词」这种结构"
+        },
+        {
+          "word": "considered",
+          "why_wrong": "consider 接宾语 + 形容词较正式，但此处强调体验后的发现"
+        },
+        {
+          "word": "felt",
+          "why_wrong": "feel 接形容词但不接「宾语 + 形容词」"
+        }
+      ],
+      "grading": [
+        "find + 宾语 + 形容词",
+        "过去式 found",
+        "与 think 的结构区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说她觉得很难相信他的说法，用 find it hard to。",
+      "answer": "She found it hard to believe his story.",
+      "distractors": [],
+      "grading": [
+        "find it + 形容词 + to do",
+        "形式宾语 it",
+        "过去式 found"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

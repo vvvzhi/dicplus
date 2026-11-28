@@ -1,0 +1,157 @@
+{
+  "headword": "broken",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈbrəʊkən/",
+    "amE": "/ˈbroʊkən/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "state and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "damaged or in pieces, no longer working properly",
+      "definition_zh": "坏了的、破碎的（物品损坏，不能正常使用）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "be broken",
+          "a broken window",
+          "a broken leg",
+          "get broken"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The window was broken by a football.",
+          "zh": "窗户被足球打碎了。",
+          "context": "描述损坏"
+        },
+        {
+          "en": "My phone is broken, so I can't call you.",
+          "zh": "我手机坏了，没法给你打电话。",
+          "context": "日常对话"
+        }
+      ],
+      "chunks": [
+        "a broken window",
+        "a broken leg",
+        "be broken",
+        "get broken"
+      ],
+      "translation_type": "近义词",
+      "note": "broken 是 break 的过去分词作形容词（a broken window），可直接修饰名词。不能用动词原形作形容词：*The window is break* 错。同类错误：*I have break it* → I have broken it（现在完成时要用过去分词）。"
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "emotionally destroyed or exhausted, especially after a difficult experience",
+      "definition_zh": "身心垮掉的、被击垮的（形容人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "be broken",
+          "a broken man",
+          "feel broken"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He was a broken man after losing his business.",
+          "zh": "生意失败后他整个人都垮了。",
+          "context": "描述人"
+        },
+        {
+          "en": "She felt broken after the long illness.",
+          "zh": "久病之后她觉得自己垮掉了。",
+          "context": "谈健康"
+        }
+      ],
+      "chunks": [
+        "a broken man",
+        "feel broken",
+        "be broken inside"
+      ],
+      "translation_type": "无对应词",
+      "note": "broken 形容人时是「身心垮了」，仍来自 break 的「破碎」意象；中文「心碎了」在英文是 feel broken / a broken heart。这个义项和「没钱」的 broke 完全不同：broke 只能跟在 be/go 后面，不能修饰名词。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个完整的东西裂成碎片，再拼不回去。",
+    "mnemonic": {
+      "text": "break（打破）的过去分词 broken 变成形容词，描述「已经被打破的状态」：窗户破了、腿断了、人垮了。中文「坏了」和「没钱了」都跟「破」有关，英文却分得很开——broke 只是口语里「没钱」的借用法，只能放在 be/go 后面；要修饰名词、要表破碎必须用 broken。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "damaged",
+        "smashed",
+        "shattered"
+      ],
+      "antonyms": [
+        "intact",
+        "whole"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "break",
+        "broke",
+        "breakage"
+      ],
+      "root_affix": "break（打破）+ -en（过去分词后缀，形容词化）"
+    },
+    "contrast": [
+      {
+        "with": "broke",
+        "sense_id": "s1",
+        "distinction": "broken 是「坏了的、破碎的」（a broken window），可修饰名词；broke 只表示「没钱」，只能跟在 be/go 后（I'm broke）。两者同源于 break，但 broke 是过去式被借来当形容词。",
+        "l1_interference": "*The broke window needs fixing.*（想说「坏了的窗户」）→ The broken window needs fixing."
+      },
+      {
+        "with": "break",
+        "sense_id": "s1",
+        "distinction": "break 是动词原形「打破」，broken 是过去分词作形容词「坏了的」。描述状态用 broken（The window is broken），描述动作用 break（He broke the window）。",
+        "l1_interference": "*The window is break.* → The window is broken."
+      },
+      {
+        "with": "broke",
+        "sense_id": "s2",
+        "distinction": "broken 形容人「身心垮了」，broke 只指「没钱」。中文「他垮了」和「他破产了」是两回事，英文一个 broken 一个 broke。",
+        "l1_interference": "*He was broke after the lawsuit.*（想说「整个人垮了」）→ He was broken after the lawsuit."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+3+3+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

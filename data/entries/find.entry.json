@@ -1,0 +1,175 @@
+{
+  "headword": "find",
+  "pos_forms": [
+    {
+      "form": "found",
+      "tag": "past"
+    },
+    {
+      "form": "found",
+      "tag": "pp"
+    },
+    {
+      "form": "finding",
+      "tag": "ing"
+    },
+    {
+      "form": "finds",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/faɪnd/",
+    "amE": "/faɪnd/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "search and discovery",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to discover someone or something, especially after looking for them",
+      "definition_zh": "找到、发现（强调找的结果）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "find sth",
+          "find sb doing sth",
+          "find + that 从句",
+          "find + 宾语 + 形容词"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I found my keys under the sofa.",
+          "zh": "我在沙发底下找到了钥匙。",
+          "context": "找东西"
+        },
+        {
+          "en": "I found him reading in the library.",
+          "zh": "我发现他在图书馆看书。",
+          "context": "发现某人"
+        }
+      ],
+      "chunks": [
+        "find my keys",
+        "find sb doing",
+        "find out",
+        "find a job"
+      ],
+      "translation_type": "近义词",
+      "note": "find 强调「找到的结果」（I found my keys 找到了），look for 强调「找的过程」（I'm looking for my keys 还在找）。中文「找」一个字兼指两者，英文必须分开。find sb doing 是中性的「发现某人在做某事」，不带抓现行的意味。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to become aware of a fact or situation, often unexpectedly",
+      "definition_zh": "发觉、觉得（发现某个事实或形成某种看法）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "find + 宾语 + 形容词",
+          "find + that 从句",
+          "find it + adj. + to do"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I found the book very useful.",
+          "zh": "我觉得这本书很有用。",
+          "context": "谈评价"
+        },
+        {
+          "en": "She found it hard to believe his story.",
+          "zh": "她觉得很难相信他的说法。",
+          "context": "谈感受"
+        }
+      ],
+      "chunks": [
+        "find sth useful",
+        "find it hard to",
+        "find that"
+      ],
+      "translation_type": "近义词",
+      "note": "find 还可表示「发觉、觉得」，结构是 find + 宾语 + 形容词（I found the book useful）或 find it + 形容词 + to do（I found it hard to believe）。中文「觉得」在英文这里不用 think，用 find 更强调亲身体验后的判断。"
+    }
+  ],
+  "memory": {
+    "core_image": "眼睛一亮，东西找到了。",
+    "mnemonic": {
+      "text": "look for 是黑灯瞎火地翻找，find 是啪一下找到了——一个过程，一个结果。中文「我找了半天才找到」一句话里两个字，英文要拆成 I looked for a long time and finally found it。find 再往前一步是「发觉」：found the book useful（觉得书有用），是体验后的判断。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "discover",
+        "locate",
+        "detect"
+      ],
+      "antonyms": [
+        "lose",
+        "look for"
+      ],
+      "hyponyms": [
+        "find out"
+      ],
+      "derivatives": [
+        "finding",
+        "found"
+      ],
+      "root_affix": "find（找到）"
+    },
+    "contrast": [
+      {
+        "with": "look for",
+        "sense_id": "s1",
+        "distinction": "find 是找到的结果（I found my keys 找到了），look for 是找的过程（I'm looking for my keys 还在找）。中文「找」兼指两者，英文必须分开。",
+        "l1_interference": "*I'm finding my keys, can you help?* → I'm looking for my keys, can you help?"
+      },
+      {
+        "with": "catch",
+        "sense_id": "s1",
+        "distinction": "find sb doing 是中性的「发现某人在做某事」，catch sb doing 强调「当场抓个正着」，且多指在做不该做的事。想表达「逮住」的意味只能用 catch。",
+        "l1_interference": "*I found him stealing the cookies and told the teacher.*（想说「逮住」）→ I caught him stealing the cookies and told the teacher."
+      },
+      {
+        "with": "think",
+        "sense_id": "s2",
+        "distinction": "find + 宾语 + 形容词（I found the book useful）强调亲身体验后的判断；think 是一般的「认为」。中文「我觉得这本书有用」若是读完后的评价，用 find 更准确。",
+        "l1_interference": "*I think the book very useful after reading it.* → I found the book very useful after reading it."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+3+2+3+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

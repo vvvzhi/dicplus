@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×11 = 197 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×12 = 206 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -133,6 +133,16 @@
 | 说话与传达 | `speak` | 中文「说」覆盖三种情况：speak 管动作和能力（speak English），say 管内容、必须接宾语（say something），tell 管传达对象、接双宾语（tell me a story）。speak 在正式场合又是「发言、演讲」（speak at the conference） |
 | 程度与推测 | `barely` `just` `perhaps` | `barely` / `hardly` 自带否定「几乎不」，不能再加 not；`almost` 是肯定的「几乎」，方向相反。`just` 同时管「刚刚」（与 already 区分）和「仅仅」（等于 only，与 barely enough「勉强够」区分）。`perhaps` / `maybe` / `probably` 排成把握程度递增的一条线，语体从正式到口语 |
 
+扩展集（`tools/batch17.json`）补「抽象名词与因果辨析缺口层」。前十六批按「缺得最多优先」补完了基础实词、功能词、短语动词与高频辨析词，整库剩余缺口最集中的一层是抽象名词与因果动词：`broken`（3 处）、`find` / `investigate` / `approach` / `theory` / `cause` / `impact` / `principle` / `trend`（各 2 处）。九个词全部已被现有词条在 `contrast` 里引用却查不到：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 状态与结果 | `broken` `find` | `broken` 是 break 的过去分词作形容词「坏了的」，可修饰名词；`broke` 只表示没钱、只能跟在 be/go 后。`find` 是找到的结果，`look for` 是找的过程；find sb doing 是中性「发现」，catch sb doing 强调当场抓个正着 |
+| 方式与研究 | `investigate` `approach` `theory` | investigate 正式追查已发生的事（案件、事故），research 系统研究未知领域，look into 是口语的「查一下」；investigate 及物、不加 into。approach 是「着手方式」，语气轻于 methodology、paradigm。hypothesis → theory → paradigm 排成分量阶梯：theory 是证据支持的解释体系，paradigm 是共同体共识 |
+| 因果与影响 | `cause` `impact` | cause 直接接结果（cause an accident），lead to 是一步步引到；cause 不能写 *cause to an accident*。impact 作名词是冲击式影响、语气重，作动词直接接宾语且是商业套话，正式写作用 affect；「一点影响」用 a slight effect、「巨大冲击」才用 a big impact |
+| 规则与走向 | `principle` `trend` | principle（-ple）只有名词「原则、原理」，principal（-pal）才是「主要的/校长/本金」；金融文本写错会被要求重写。trend 用于群体数据已成形的走向，tendency 用于个人习惯或未成定局的苗头；*my trend to interrupt* 不成立 |
+
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -175,6 +185,7 @@ node tools/sample.js --list tools/batch13.json --min-coverage 100  # 第十三�
 node tools/sample.js --list tools/batch14.json --min-coverage 100  # 第十四批同样卡 100%
 node tools/sample.js --list tools/batch15.json --min-coverage 100  # 第十五批同样卡 100%
 node tools/sample.js --list tools/batch16.json --min-coverage 100  # 第十六批同样卡 100%
+node tools/sample.js --list tools/batch17.json --min-coverage 100  # 第十七批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -325,7 +336,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

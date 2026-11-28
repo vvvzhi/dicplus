@@ -1,0 +1,117 @@
+{
+  "headword": "theory",
+  "pos_forms": [
+    {
+      "form": "theories",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈθɪəri/",
+    "amE": "/ˈθiːəri/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "methods and frameworks",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a set of ideas that explains a particular subject or group of facts, supported by evidence",
+      "definition_zh": "理论（被大量证据支持的解释体系）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a theory",
+          "in theory",
+          "the theory of",
+          "theory and practice"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Darwin's theory of evolution changed biology.",
+          "zh": "达尔文的进化论改变了生物学。",
+          "context": "科学"
+        },
+        {
+          "en": "This works in theory, but not in practice.",
+          "zh": "这在理论上行得通，实际上不行。",
+          "context": "讨论可行性"
+        }
+      ],
+      "chunks": [
+        "in theory",
+        "the theory of",
+        "a scientific theory",
+        "theory and practice"
+      ],
+      "translation_type": "近义词",
+      "note": "theory 是被大量证据支持的解释体系（evolutionary theory），科学地位高于 hypothesis（假说）。中文日常说「理论上」的猜测义，英文对应的是 in theory，不是 a theory：把 hypothesis 译成 theory 会抬高它的地位，把 theory 译成「假说」会贬低它。"
+    }
+  ],
+  "memory": {
+    "core_image": "用许多证据搭起来的一座解释之桥。",
+    "mnemonic": {
+      "text": "把 hypothesis / theory / paradigm 排成一条「证据分量」的阶梯：hypothesis 是待验证的假说，theory 是已被大量证据支持的解释体系，paradigm 是更底层的共同体共识—— theory 可以被单个实验推翻，paradigm 换了则是整个提问方式换掉。中文「理论上」随口一猜，英文只能说 in theory，不能说 a theory。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "hypothesis",
+        "model",
+        "framework"
+      ],
+      "antonyms": [
+        "practice"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "theoretical",
+        "theoretically"
+      ],
+      "root_affix": "theory（理论）+ -y（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "hypothesis",
+        "sense_id": "s1",
+        "distinction": "theory 是已被大量证据支持的解释体系（evolutionary theory），科学地位高于 hypothesis（假说）；日常中文「理论上」的猜测义对应 in theory，不是 a theory。把 hypothesis 译成「理论」会抬高它，把 theory 译成「假说」会贬低它。",
+        "l1_interference": "*This is just a theory, we haven't tested it.*（想说「假说」）→ This is just a hypothesis, we haven't tested it."
+      },
+      {
+        "with": "paradigm",
+        "sense_id": "s1",
+        "distinction": "theory 是对某类现象的解释，可以被单个实验推翻；paradigm 是更底层的共识，包含「什么算好问题、什么算证据」。范式转换不是「理论被推翻」，而是「提问方式整体换掉」。",
+        "l1_interference": "*The new data overturned the paradigm.*（只是推翻一个解释）→ The new data overturned the theory."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+3+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "headword": "investigate",
+  "pos_forms": [
+    {
+      "form": "investigated",
+      "tag": "past"
+    },
+    {
+      "form": "investigating",
+      "tag": "ing"
+    },
+    {
+      "form": "investigates",
+      "tag": "3sg"
+    },
+    {
+      "form": "investigation",
+      "tag": "noun"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪnˈvestɪɡeɪt/",
+    "amE": "/ɪnˈvestɪɡeɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "inquiry and investigation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to officially and carefully examine a crime, accident, complaint or problem in order to find out the truth",
+      "definition_zh": "调查、查明（正式地查清一件已发生的事）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "investigate sth",
+          "investigate a crime",
+          "investigate why/how",
+          "investigation into sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The police are investigating the accident.",
+          "zh": "警方正在调查这起事故。",
+          "context": "警方办案"
+        },
+        {
+          "en": "We will investigate why the payment failed.",
+          "zh": "我们会查明付款失败的原因。",
+          "context": "工作场景"
+        }
+      ],
+      "chunks": [
+        "investigate a crime",
+        "investigate a complaint",
+        "investigate the cause",
+        "investigation into"
+      ],
+      "translation_type": "近义词",
+      "note": "investigate 是及物动词，直接接宾语（investigate the accident），不能拆开加介词（*investigate into the accident* 错，名词才是 investigation into）。多用于警方、记者、研究者对已发生事件的正式调查，带追责与查证色彩。"
+    }
+  ],
+  "memory": {
+    "core_image": "拿着放大镜沿着线索往回追，要查清真相。",
+    "mnemonic": {
+      "text": "同样是「查」，三个词各管一层：investigate 是正式追查已发生的事（案件、事故、投诉），带追责；research 是为获得新知识而系统研究（市场、现象），对象是未知领域；look into 是口语的「我会查一下」，轻得多，且代词要夹中间（look into it）。警方 investigate，学者 research，日常承诺 look into。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "examine",
+        "look into",
+        "probe"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "investigation",
+        "investigator"
+      ],
+      "root_affix": "in-（向内）+ vest（追踪脚印）+ -igate（动词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "look into",
+        "sense_id": "s1",
+        "distinction": "investigate 更正式，多用于警方、记者、研究者的系统调查，且不能拆开；look into 轻得多，一句「我会查一下」就能用，代词宾语要夹中间（look into it）。",
+        "l1_interference": "*We will investigate into it.*（动词后多加介词）→ We will investigate it. / We will look into it."
+      },
+      {
+        "with": "research",
+        "sense_id": "s1",
+        "distinction": "investigate 是查清一件已发生的事（案件、事故、投诉），带追责与查证色彩；research 是为获得新知识而系统研究，对象可以是市场、现象、题目。警方 investigate，学者 research。",
+        "l1_interference": "*The police researched the accident.* → The police investigated the accident."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+3+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

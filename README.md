@@ -56,6 +56,7 @@ tools/batch13.json           扩展集词表（9 词 / 3 维度：并列与转�
 tools/batch14.json           扩展集词表（9 词 / 4 维度：地点基点、方向与两端、伴随与有无、相似与排除）
 tools/batch15.json           扩展集词表（9 词 / 4 维度：放弃与坚持、产出与出现、建立与承受、成长与查找）
 tools/batch16.json           扩展集词表（9 词 / 4 维度：数量表达、看与找、说话与传达、程度与推测）
+tools/batch17.json           扩展集词表（9 词 / 4 维度：状态与结果、方式与研究、因果与影响、规则与走向）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -80,6 +81,7 @@ node tools/sample.js --list tools/batch13.json --min-coverage 100  # 第十三�
 node tools/sample.js --list tools/batch14.json --min-coverage 100  # 第十四批 9 词
 node tools/sample.js --list tools/batch15.json --min-coverage 100  # 第十五批 9 词
 node tools/sample.js --list tools/batch16.json --min-coverage 100  # 第十六批 9 词
+node tools/sample.js --list tools/batch17.json --min-coverage 100  # 第十七批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -91,9 +93,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十八条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十九条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -115,7 +117,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（二十九处值得注意的地方）
+## 设计取舍（三十处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -431,6 +433,26 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     一条线，语体从正式到口语。这批卡按 `pos` 收紧后的 schema 写：
     词性必须是 `det.` / `v.` / `adv.` 这类带点缩写，写 `determiner` / `verb`
     直接 error；`frequency.band` 也没有 `top2000` 这一档。
+
+
+30. **同形异义与近义词的差别在「地位」和「搭配」** 第十七批按缺得最多优先补了
+    九个抽象名词与因果词：`broken`（3 处）、`find` / `investigate` / `approach`
+    / `theory` / `cause` / `impact` / `principle` / `trend`（各 2 处）。
+    第一条结论是**同一个来源词，词性一换就分家**：`broken` 是 break 的过去分词
+    作形容词「坏了的」，可修饰名词；`broke` 只是过去式被借来当「没钱」，
+    只能跟在 be/go 后。中文「坏了」和「没钱了」都跟「破」有关，英文不能混。
+    第二条是**「查」按对象分三层**：investigate 正式追查已发生的事（案件、事故），
+    research 系统研究未知领域，look into 是口语的「查一下」；investigate 是及物动词，
+    不能写 *investigate into*（名词才是 investigation into）。
+    第三条是**抽象名词有一条「分量阶梯」**：hypothesis（假说）→ theory（证据支持的
+    解释体系）→ paradigm（整个共同体的共识）。中文「理论上」随口一猜只能说 in theory，
+    不能说 a theory；团队改流程是 approach，说 paradigm shift 会被笑话。
+    第四条是**因果有直接与间接之分**：cause 直接接结果（cause an accident），
+    lead to 是一步步引到；impact 作名词是冲击式影响、语气重，作动词直接接宾语且
+    被写作指南视为商业套话，正式写作用 affect 更稳。中文「影响」不分级，英文
+    「一点影响」用 a slight effect，「巨大冲击」才用 a big impact。
+    第五条是**拼写差异就是词性差异**：principle（-ple）只有名词「原则、原理」，
+    principal（-pal）才是「主要的/校长/本金」；金融文本里写错会被要求重写。
 
 ## 扩展方向
 

@@ -1,0 +1,71 @@
+{
+  "headword": "theory",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「达尔文的进化论」——被大量证据支持的解释体系，用哪个词？",
+      "answer": "theory",
+      "distractors": [
+        {
+          "word": "hypothesis",
+          "why_wrong": "hypothesis 是待验证的假说，地位低于 theory"
+        },
+        {
+          "word": "paradigm",
+          "why_wrong": "paradigm 是更底层的共同体共识"
+        },
+        {
+          "word": "assumption",
+          "why_wrong": "assumption 是未经证明的假设"
+        }
+      ],
+      "grading": [
+        "是否给出 theory",
+        "证据支持的解释体系",
+        "与 hypothesis 的地位区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This works in ____, but not in practice.",
+      "answer": "theory",
+      "distractors": [
+        {
+          "word": "hypothesis",
+          "why_wrong": "固定说法是 in theory，不是 in hypothesis"
+        },
+        {
+          "word": "principle",
+          "why_wrong": "in principle 是「原则上」，与 in practice 不对应"
+        },
+        {
+          "word": "paradigm",
+          "why_wrong": "in paradigm 不是固定搭配"
+        }
+      ],
+      "grading": [
+        "in theory 固定搭配",
+        "与 in practice 对照",
+        "不用冠词"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说这在理论上行得通、实际上不行，用 in theory。",
+      "answer": "This works in theory, but not in practice.",
+      "distractors": [],
+      "grading": [
+        "in theory",
+        "but 转折",
+        "in practice 对照"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

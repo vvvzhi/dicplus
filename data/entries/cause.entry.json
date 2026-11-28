@@ -1,0 +1,168 @@
+{
+  "headword": "cause",
+  "pos_forms": [
+    {
+      "form": "caused",
+      "tag": "past"
+    },
+    {
+      "form": "causing",
+      "tag": "ing"
+    },
+    {
+      "form": "causes",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kɔːz/",
+    "amE": "/kɔːz/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "causation and effect",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to make something happen, especially something bad or unpleasant",
+      "definition_zh": "导致、引起（直接造成某个结果，多为负面）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "cause sth",
+          "cause sb sth",
+          "cause + 名词 + to do",
+          "cause damage/problems"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The heavy rain caused the flood.",
+          "zh": "大雨导致了洪水。",
+          "context": "谈因果"
+        },
+        {
+          "en": "The delay caused problems for everyone.",
+          "zh": "延误给每个人都造成了麻烦。",
+          "context": "工作场景"
+        }
+      ],
+      "chunks": [
+        "cause damage",
+        "cause problems",
+        "cause an accident",
+        "cause sth to happen"
+      ],
+      "translation_type": "近义词",
+      "note": "cause 直接接结果宾语（cause an accident），不能写 *cause to an accident*；要表达「导致某人做某事」是 cause sb to do sth。语气偏正式、偏中性偏负面（cause damage / cause problems），不用来表示好事。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person, event or condition that makes something happen",
+      "definition_zh": "原因、起因（造成某事的因素）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "the cause of sth",
+          "cause and effect",
+          "a cause for concern"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Nobody knows the cause of the fire.",
+          "zh": "没人知道火灾的起因。",
+          "context": "调查"
+        },
+        {
+          "en": "There is no cause for alarm.",
+          "zh": "没有理由惊慌。",
+          "context": "安抚"
+        }
+      ],
+      "chunks": [
+        "the cause of",
+        "cause and effect",
+        "cause for concern"
+      ],
+      "translation_type": "近义词",
+      "note": "cause 作名词是「原因」，搭配 the cause of（……的原因）；cause for concern 是「值得担忧的理由」。名词 cause 与动词 cause 同形，中文「原因」和「导致」在英文是同一个词。"
+    }
+  ],
+  "memory": {
+    "core_image": "一张倒下的多米诺骨牌，第一张直接撞倒第二张。",
+    "mnemonic": {
+      "text": "cause 是直接的因果链：A caused B，中间没有绕弯（heavy rain caused the flood）。lead to 是「一步步引到」，带过程感与间接性；bring about 更书面。cause 后直接接结果，不能加 to；中文「导致」在英文要根据直接还是间接，选 cause / lead to / bring about。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "bring about",
+        "lead to",
+        "produce"
+      ],
+      "antonyms": [
+        "prevent"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "causation",
+        "causal"
+      ],
+      "root_affix": "cause（原因、造成）"
+    },
+    "contrast": [
+      {
+        "with": "lead",
+        "sense_id": "s1",
+        "distinction": "cause 是直接、确定的因果（cause an accident），后面直接接宾语、不加 to；lead to 是「一步步引到」，常带间接与过程感。cause 不能写 *cause to an accident*，lead 不能少了 to。",
+        "l1_interference": "*The mistake caused to the accident.* → The mistake caused the accident. / The mistake led to the accident."
+      },
+      {
+        "with": "bring",
+        "sense_id": "s1",
+        "distinction": "cause 直接接结果，语气偏正式、偏中性偏负面（cause damage / cause problems）；bring 更宽，可褒可贬（bring joy / bring trouble），且更口语。说「带来欢乐」用 bring joy，不用 cause joy。",
+        "l1_interference": "*The news caused great joy.*（偏褒义）→ The news brought great joy."
+      },
+      {
+        "with": "reason",
+        "sense_id": "s2",
+        "distinction": "cause 是造成结果的客观「起因」（the cause of the fire），reason 是解释行为动机的「理由」（the reason for leaving）。问「为什么着火」用 cause，问「为什么离开」用 reason。",
+        "l1_interference": "*What was the reason of the fire?* → What was the cause of the fire?"
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+2+2+2+3+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

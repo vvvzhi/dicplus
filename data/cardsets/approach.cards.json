@@ -1,0 +1,136 @@
+{
+  "headword": "approach",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「教阅读的新方法」——语气最轻、日常也能用的「着手方式」，用哪个词？",
+      "answer": "approach",
+      "distractors": [
+        {
+          "word": "methodology",
+          "why_wrong": "methodology 是学术研究方法的体系术语"
+        },
+        {
+          "word": "paradigm",
+          "why_wrong": "paradigm 是整个共同体的共识，用在小事上夸张"
+        },
+        {
+          "word": "method",
+          "why_wrong": "method 是具体操作步骤，不如 approach 侧重整体思路"
+        }
+      ],
+      "grading": [
+        "是否给出 approach",
+        "着手方式的含义",
+        "与 methodology/paradigm 的语气区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The school has a new ____ to teaching reading.",
+      "answer": "approach",
+      "distractors": [
+        {
+          "word": "methodology",
+          "why_wrong": "日常语境用 methodology 太学术"
+        },
+        {
+          "word": "paradigm",
+          "why_wrong": "paradigm 用在教学方法上夸张"
+        },
+        {
+          "word": "method",
+          "why_wrong": "method 通常搭配 of/for，不与 to 搭配"
+        }
+      ],
+      "grading": [
+        "an approach to + 名词",
+        "介词 to",
+        "语气轻重"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我们需要用不同的思路处理这个问题，用 approach。",
+      "answer": "We need a different approach to this problem.",
+      "distractors": [],
+      "grading": [
+        "a different approach to",
+        "介词 to",
+        "整体思路而非具体步骤"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「一个陌生人朝我走来」——及物动词「接近」，用哪个词？",
+      "answer": "approach",
+      "distractors": [
+        {
+          "word": "reach",
+          "why_wrong": "reach 强调到达终点，不是靠近的过程"
+        },
+        {
+          "word": "come",
+          "why_wrong": "come 是不及物动词，接地点要加 to"
+        },
+        {
+          "word": "near",
+          "why_wrong": "near 作动词较书面，且语义是接近但语气不同"
+        }
+      ],
+      "grading": [
+        "是否给出 approach",
+        "及物动词直接接宾语",
+        "靠近的过程"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The train is ____ the station.",
+      "answer": "approaching",
+      "distractors": [
+        {
+          "word": "reaching",
+          "why_wrong": "reach 表到达，与 is 进行时不搭配"
+        },
+        {
+          "word": "approaching to",
+          "why_wrong": "approach 是及物动词，不加 to"
+        },
+        {
+          "word": "arriving",
+          "why_wrong": "arrive 是不及物动词，接车站要加 at"
+        }
+      ],
+      "grading": [
+        "approach + 宾语",
+        "现在进行时",
+        "不加介词"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说火车快到站了，用 approach。",
+      "answer": "The train is approaching the station.",
+      "distractors": [],
+      "grading": [
+        "be approaching + 宾语",
+        "及物直接接宾语",
+        "现在进行时"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
