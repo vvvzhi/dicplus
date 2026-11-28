@@ -1,0 +1,76 @@
+{
+  "headword": "staff",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "一家机构的全体工作人员，合起来用什么词表示（不可数、不指单个人）？",
+      "answer": "staff",
+      "distractors": [
+        { "word": "employee", "why_wrong": "employee 可数，指一个具体的人" },
+        { "word": "staffs", "why_wrong": "标准英语里不用 staffs 表示多名员工" },
+        { "word": "personnel", "why_wrong": "personnel 偏人事管理口径，更正式，日常用 staff" }
+      ],
+      "grading": ["是否给出 staff", "是否知道不指单个人", "与 employee（可数）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She has been a member of ____ here for twelve years.",
+      "answer": "staff",
+      "distractors": [
+        { "word": "the staff", "why_wrong": "a member of staff 不加 the，这是固定短语" },
+        { "word": "staffs", "why_wrong": "不存在这个复数形式" },
+        { "word": "employees", "why_wrong": "a member of employees 不成立，employees 本身就是复数" }
+      ],
+      "grading": ["a member of staff 无冠词", "staff 不加 -s", "与 employees 结构区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说员工对新排班制度不满意，用 the staff 作主语。",
+      "answer": "The staff are not happy about the new shift pattern.",
+      "distractors": [],
+      "grading": ["the staff 作主语", "英式可用复数谓语 are", "be happy about 搭配"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "医院要为病房配齐值班人员。表示「为……配备人员」的及物动词是？",
+      "answer": "staff",
+      "distractors": [
+        { "word": "employ", "why_wrong": "employ 是「雇用」，不表为一个场所配齐人员" },
+        { "word": "equip", "why_wrong": "equip 是配设备，不是配人" },
+        { "word": "manage", "why_wrong": "manage 是「管理」，不表配人" }
+      ],
+      "grading": ["是否给出 staff", "及物动词用法", "与 equip（配设备）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The clinic is ____ by volunteers at weekends.",
+      "answer": "staffed",
+      "distractors": [
+        { "word": "staff", "why_wrong": "被动结构需要过去分词 staffed" },
+        { "word": "staffing", "why_wrong": "is staffing 表主动进行，与 by volunteers 不搭" },
+        { "word": "equipped", "why_wrong": "equipped by volunteers 表配设备，不是配人" }
+      ],
+      "grading": ["be staffed by 被动结构", "过去分词形式", "与 equipped 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说这家热线二十四小时都有人值班，用 be staffed。",
+      "answer": "The helpline is staffed twenty-four hours a day.",
+      "distractors": [],
+      "grading": ["be staffed 被动", "twenty-four hours a day 时长表达", "staffed 双写 f"],
+      "conceal_until_answer": true
+    }
+  ]
+}

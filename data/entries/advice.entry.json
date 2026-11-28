@@ -1,0 +1,106 @@
+{
+  "headword": "advice",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ədˈvaɪs/",
+    "amE": "/ədˈvaɪs/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "mass nouns and countability",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "an opinion you give someone about what they should do",
+      "definition_zh": "建议、忠告（给别人的意见）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["a piece of advice", "give sb advice", "take my advice", "advice about/on sth"]
+      },
+      "examples": [
+        {
+          "en": "She gave me some advice about which courses to take.",
+          "zh": "她给我提了些选课的建议。",
+          "context": "选课咨询"
+        },
+        {
+          "en": "My advice is to wait until the prices come down.",
+          "zh": "我的建议是等价格降下来再说。",
+          "context": "给朋友出主意"
+        }
+      ],
+      "chunks": ["a piece of advice", "give sb advice", "take my advice", "legal advice", "a word of advice"],
+      "translation_type": "近义词",
+      "note": "不可数：没有 *advices*，也不能说 *an advice*。「一条建议」= a piece of advice / a word of advice。另一处容易混的是词性——advice 是名词，advise 才是动词，*Can you advice me?* 是把名词当动词用了。中文「建议」既是名词也是动词，两个词性共用一个字形，所以这一层在中文里根本不存在，只能靠死记。"
+    }
+  ],
+  "memory": {
+    "core_image": "朋友把纸条塞进你手里：别去。",
+    "mnemonic": {
+      "text": "ad-（向）+ vis（看，同 visible / vision）→ 替别人往前看一眼，把看到的结果告诉他，就是 advice。同族的 advise 是动词，只差一个字母：-ce 是名词，-se 是动词。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["guidance", "counsel", "recommendation"],
+      "antonyms": [],
+      "hyponyms": ["legal advice", "medical advice", "career advice"],
+      "derivatives": ["advise", "adviser", "advisable"],
+      "root_affix": "拉丁 ad-（向）+ videre（看）→ vis"
+    },
+    "contrast": [
+      {
+        "with": "advise",
+        "sense_id": "s1",
+        "distinction": "advice 是名词（不可数），advise 是动词（及物，后可接 sb to do）。词尾一对 -ce / -se 决定词性，读音也不同：advice 的 c 读 /s/，advise 的 s 读 /z/。",
+        "l1_interference": "*Can you advice me on this?* → Can you advise me on this? / Can you give me some advice?"
+      },
+      {
+        "with": "advices",
+        "sense_id": "s1",
+        "distinction": "不存在这个形式。不可数名词加 -s 是最常见的过度概括；要数条数用 pieces of advice。",
+        "l1_interference": "*He gave me three advices.* → He gave me three pieces of advice."
+      },
+      {
+        "with": "suggestion",
+        "sense_id": "s1",
+        "distinction": "suggestion 可数（a suggestion / several suggestions），通常是一件具体、可执行的事；advice 不可数，是一整套「该怎么办」的判断，往往还带责任与信任。所以正式场合说 give advice，提一个点子说 make a suggestion。",
+        "l1_interference": "*She made a good advice.* → She gave me a good piece of advice. / She made a good suggestion."
+      },
+      {
+        "with": "information",
+        "sense_id": "s1",
+        "distinction": "两个都不可数，但内容不同：information 是「事实」（发生了什么、几点开），advice 是「判断」（你该怎么做）。问路问时间要 information，问要不要去才要 advice。",
+        "l1_interference": "*Thanks for the advice about the train times.*（其实想问时刻）→ Thanks for the information about the train times."
+      },
+      {
+        "with": "news",
+        "sense_id": "s1",
+        "distinction": "两个都不可数，但 news 讲「刚发生了什么」，advice 讲「你接下来该怎么办」。所以别人告诉你结果用 news，告诉你该怎么应对才用 advice；把它们当成同一类会写出 *Thanks for the news — I'll take it. 这种句子。",
+        "l1_interference": "*I need some advice about the accident.*（其实只是想知道发生了什么）→ I need some news about the accident."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+3+2+2+5+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

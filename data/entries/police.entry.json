@@ -1,0 +1,163 @@
+{
+  "headword": "police",
+  "pos_forms": [
+    { "form": "policed", "tag": "pp" },
+    { "form": "policing", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/pəˈliːs/",
+    "amE": "/pəˈliːs/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "groups and collectives",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the official group whose job is to catch criminals and keep order",
+      "definition_zh": "警察（作为机构的全体警力）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "the police are",
+          "call the police",
+          "a police officer",
+          "police station"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The police are looking into the break-in.",
+          "zh": "警方正在调查这起入室案。",
+          "context": "新闻报道"
+        },
+        {
+          "en": "Someone should call the police.",
+          "zh": "得有人报警。",
+          "context": "街上出事"
+        }
+      ],
+      "chunks": [
+        "call the police",
+        "the police are",
+        "police officer",
+        "police station",
+        "police investigation"
+      ],
+      "translation_type": "近义词",
+      "note": "两条硬规则。一是**谓语一律用复数**：The police **are** investigating，*The police is* 直接错。二是**不能加 -s，也不能指一个人**：*a police* 与 *three polices* 都不成立，「一个警察」= a police officer / a policeman，「三个警察」= three police officers。中文「警察」是可数个体名词，所以这两条都会被迁错。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to keep order in an area and make people follow the rules",
+      "definition_zh": "维持治安、监管（在某地执行规章）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "countability": "n/a",
+        "colligation": [
+          "police an area",
+          "policed by",
+          "well policed"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The new rules will be policed by local officers.",
+          "zh": "新规定将由当地警官监督执行。",
+          "context": "市政公告"
+        }
+      ],
+      "chunks": [
+        "police an area",
+        "be policed by",
+        "well policed"
+      ],
+      "translation_type": "无对应词",
+      "note": "动词义在中文里没有单个对应词，最接近的是「监管、维持治安」，多用于政策与学术文本（policed by the state）。日常说「警察在管这条街」用 The police patrol this street，不用 *police this street* 的主动式。"
+    }
+  ],
+  "memory": {
+    "core_image": "一排穿同样制服的人并肩站着，像一道墙。",
+    "mnemonic": {
+      "text": "police 与 policy（政策）同源，都来自希腊 polis（城邦）：管城邦秩序的那批人。它天生是「一支队伍」，所以当成复数的一群人看待——谓语用 are。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "the force",
+        "law enforcement"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "riot police",
+        "traffic police",
+        "police officer"
+      ],
+      "derivatives": [
+        "policing",
+        "policed",
+        "police officer"
+      ],
+      "root_affix": "希腊 polis（城邦）→ 法语 police（治理）"
+    },
+    "contrast": [
+      {
+        "with": "police officer",
+        "sense_id": "s1",
+        "distinction": "police 是整支队伍（不可数、配复数谓语），police officer 是可数的单个人。想说「一个警察」只能用后者，「两名警察」是 two police officers。",
+        "l1_interference": "*A police stopped me on the way home.* → A police officer stopped me on the way home."
+      },
+      {
+        "with": "staff",
+        "sense_id": "s1",
+        "distinction": "两个都是集合名词、都不指单个成员；但 staff 的谓语英式美式有分歧（are / is 都见），police 一律用复数。可以写 The staff is small（美式），但不能写 *The police is small*，要说 The police force is small。",
+        "l1_interference": "*The police is investigating the case.* → The police are investigating the case."
+      },
+      {
+        "with": "people",
+        "sense_id": "s1",
+        "distinction": "people 泛指「人们」，配复数谓语；police 是特定的那支队伍，前面几乎总带 the。说「街上人很多」用 There were a lot of people，不是 *a lot of police*（那会变成「很多警察」）。",
+        "l1_interference": "*There were many polices on the street.* → There were many police officers on the street."
+      },
+      {
+        "with": "enforce",
+        "sense_id": "s2",
+        "distinction": "enforce 的宾语是「规则本身」（enforce the law / enforce a ban），police 的宾语是「区域或活动」（police the area / police the border）。所以「执行规定」用 enforce，「在某地盯住规定有没有被遵守」才用 police。",
+        "l1_interference": "*Officers police the new rules.* → Officers enforce the new rules. / Officers police the area where the new rules apply."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+3+2+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

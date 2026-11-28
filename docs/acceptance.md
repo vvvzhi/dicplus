@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×6 = 152 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×7 = 161 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -90,6 +90,14 @@
 | 接近与差一点 | `almost` `nearly` `hardly` | `almost` / `nearly` 朝上（快到），`hardly` 朝下（几乎不到）；`hardly` 自带否定，不能再配 `not`（`*can't hardly hear*`），后面也只跟 `any` / `ever` / `anything`；只属于一边的两条：`almost` 能修饰 `no` / `none` / `nothing`（`almost no one`），`not nearly` 是 `nearly` 独有的「远不够」 |
 | 焦点与位置 | `only` `even` `still` | `only` 管的是紧跟其后的成分：`I only met her`（只见一面）与 `I met only her`（只见她一人）不是一回事，而中文「只」固定在动词前、几乎不会被挪；`only` 与 `even` 方向相反（往里缩 / 往外扩）；`still` 兼「仍然」（肯定句）、「尽管如此」（句首）、「静止的」（形容词）三职 |
 
+扩展集（`tools/batch12.json`）补「不可数名词与集体名词」。前十批只零散处理过 `furniture` / `luggage` 两个不可数名词，把「哪些词不可数、不可数怎么数、集体名词谓语用单数还是复数」当成一层来做的，这是第一次：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 建议与消息 | `advice` `information` `news` | 三个都不可数、都加不了 -s：`*advices*` / `*informations*` 是国内最高频的两处过度概括；`news` 以 -s 结尾却作**单数**（The news is），且 `*a news*` 不成立；「一条消息」= a piece of news。名词与动词还共用一条线：advice/advise、information/inform |
+| 装备与证据 | `equipment` `evidence` `research` | 同样不可数、谓语用单数（The equipment is / The research shows）；要数件数一律换量词 a piece of。`evidence` 与可数的 `proof` 分工：前者是「指向结论的材料」，后者是「足以定论的证明」；`research` 与可数的 `study` 同理 |
+| 集体成员 | `staff` `police` `people` | 谓语的三种情况：`staff` 英式可复数、美式多单数（有分歧），`police` 一律复数，`people` 自带复数；三者都不能指单个人（`*a staff*` / `*a police*`），个人说法是 a member of staff / a police officer。`people` 反过来还能加 -s 变成 `peoples`「民族」，与「人们」方向相反 |
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -127,6 +135,7 @@ node tools/sample.js --list tools/batch8.json --min-coverage 100   # 第八批�
 node tools/sample.js --list tools/batch9.json --min-coverage 100   # 第九批同样卡 100%
 node tools/sample.js --list tools/batch10.json --min-coverage 100  # 第十批同样卡 100%
 node tools/sample.js --list tools/batch11.json --min-coverage 100  # 第十一批同样卡 100%
+node tools/sample.js --list tools/batch12.json --min-coverage 100  # 第十二批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -277,7 +286,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

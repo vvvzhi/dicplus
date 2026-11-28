@@ -1,0 +1,76 @@
+{
+  "headword": "information",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "网站上列着课程的时间、地点和费用。表示这些「资料、信息」的不可数名词是？",
+      "answer": "information",
+      "distractors": [
+        { "word": "inform", "why_wrong": "inform 是动词，名词形式要带 -ation" },
+        { "word": "data", "why_wrong": "data 指原始数据，多为测量值，此处是给人看的介绍" },
+        { "word": "news", "why_wrong": "news 是「刚发生的事」，不是长期有效的资料" }
+      ],
+      "grading": ["是否给出 information", "是否知道不可数", "与 inform（动词）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "If you need further ____, please call the number below.",
+      "answer": "information",
+      "distractors": [
+        { "word": "informations", "why_wrong": "不存在这个复数，不可数名词不加 -s" },
+        { "word": "inform", "why_wrong": "inform 是动词，further 后面要接名词" },
+        { "word": "informative", "why_wrong": "informative 是形容词，不能作名词用" }
+      ],
+      "grading": ["information 不加 -s", "further information 固定搭配", "与动词 inform 的词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我们还在等关于晚点的进一步消息，用 more information about。",
+      "answer": "We are still waiting for more information about the delay.",
+      "distractors": [],
+      "grading": ["more information 不加 -s", "wait for 搭配", "information about sth"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "车站里人们打听车次的那个柜台，英文是一个两词说法，前半部分是表示「信息」的那个名词。这个说法是？",
+      "answer": "information desk",
+      "distractors": [
+        { "word": "information office", "why_wrong": "office 指办公的房间或机构，不是一个当面答复的柜台" },
+        { "word": "information center", "why_wrong": "center 偏美式且多指机构，日常柜台用 desk" },
+        { "word": "information point", "why_wrong": "point 多指地图上的询问点，没有柜台这层意思" }
+      ],
+      "grading": ["information + desk", "两词都不可数不加 -s", "指现场问询柜台"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Ask at the ____ desk on the ground floor.",
+      "answer": "information",
+      "distractors": [
+        { "word": "inform", "why_wrong": "inform 是动词，不能作定语修饰 desk" },
+        { "word": "informative", "why_wrong": "informative 是形容词，*informative desk* 不成词" },
+        { "word": "informations", "why_wrong": "不存在这个复数形式" }
+      ],
+      "grading": ["information desk 固定搭配", "用名词不用动词", "不加 -s"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说到了大厅先去问询处，那里能告诉你该去哪个站台，用 information desk。",
+      "answer": "Go to the information desk first; they can tell you which platform to use.",
+      "distractors": [],
+      "grading": ["the information desk", "which platform to use 结构", "分号连接两个分句"],
+      "conceal_until_answer": true
+    }
+  ]
+}

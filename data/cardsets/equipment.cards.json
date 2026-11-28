@@ -1,0 +1,41 @@
+{
+  "headword": "equipment",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "实验室里做这个实验所需的仪器和工具，合起来叫什么？",
+      "answer": "equipment",
+      "distractors": [
+        { "word": "equip", "why_wrong": "equip 是动词，*the equip in the lab* 不成话" },
+        { "word": "equipments", "why_wrong": "不存在这个复数，equipment 不可数" },
+        { "word": "furniture", "why_wrong": "furniture 指桌椅柜床这类陈设，不含仪器" }
+      ],
+      "grading": ["是否给出 equipment", "是否知道不可数", "与 furniture（陈设）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The lab has all the ____ you need for the experiment.",
+      "answer": "equipment",
+      "distractors": [
+        { "word": "equipments", "why_wrong": "不可数名词不加 -s，all the 后面也不需要复数" },
+        { "word": "equip", "why_wrong": "equip 是动词，不能作名词中心词" },
+        { "word": "devices", "why_wrong": "devices 可数，单件装置，不能概括整套设备" }
+      ],
+      "grading": ["equipment 不加 -s", "all the + 不可数名词", "与可数的 device 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说登山前所有装备都检查过了，注意 equipment 作主语的谓语形式。",
+      "answer": "All the equipment was checked before the climb.",
+      "distractors": [],
+      "grading": ["equipment 作单数主语配 was", "不加 -s", "before the climb 时间状语"],
+      "conceal_until_answer": true
+    }
+  ]
+}

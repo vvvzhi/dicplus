@@ -1,0 +1,76 @@
+{
+  "headword": "evidence",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "警方没找到他在那所房子里的任何痕迹。表示「能证明某事为真的材料」的不可数名词是？",
+      "answer": "evidence",
+      "distractors": [
+        { "word": "proof", "why_wrong": "proof 是已经足以定论的证明，可数，且强度更高" },
+        { "word": "evident", "why_wrong": "evident 是形容词，*no evident* 不成话" },
+        { "word": "witness", "why_wrong": "witness 是「证人」，指人不是指材料" }
+      ],
+      "grading": ["是否给出 evidence", "是否知道不可数", "与 proof（可数、更强）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There is growing ____ of a link between the two.",
+      "answer": "evidence",
+      "distractors": [
+        { "word": "evidences", "why_wrong": "不存在这个复数，evidence 不可数" },
+        { "word": "evident", "why_wrong": "evident 是形容词，不能作 of 前的名词" },
+        { "word": "proofs", "why_wrong": "proofs 可数，此处与 growing ... of a link 的渐进语义不合" }
+      ],
+      "grading": ["evidence 不加 -s", "evidence of sth 搭配", "与形容词 evident 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说目前还没有证据表明他撒了谎，用 there is no evidence that。",
+      "answer": "There is no evidence that he lied.",
+      "distractors": [],
+      "grading": ["no evidence that + 从句", "evidence 不加 -s", "lied 过去式"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "证人被传唤到庭上陈述自己看到的事，这个动宾说法是 give ____。这里填哪个名词？",
+      "answer": "evidence",
+      "distractors": [
+        { "word": "proof", "why_wrong": "庭上作证说 give evidence，不说 give proof" },
+        { "word": "witness", "why_wrong": "give witness 不是英语说法，witness 是「证人」本人" },
+        { "word": "testimony", "why_wrong": "testimony 意思相近但更书面，固定搭配仍是 give evidence" }
+      ],
+      "grading": ["give evidence 固定搭配", "与 give proof 区分", "法庭语境"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She was called to give ____ at the trial.",
+      "answer": "evidence",
+      "distractors": [
+        { "word": "evidences", "why_wrong": "不存在这个复数形式" },
+        { "word": "an evidence", "why_wrong": "evidence 不可数，不能加不定冠词" },
+        { "word": "witness", "why_wrong": "give witness 不成立，应为 give evidence 或 act as a witness" }
+      ],
+      "grading": ["give evidence 不可拆分", "不加冠词不加 -s", "法庭语域"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说她拒绝在庭审中作证，用 refuse to give evidence。",
+      "answer": "She refused to give evidence at the trial.",
+      "distractors": [],
+      "grading": ["refuse to + 动词原形", "give evidence 搭配", "at the trial"],
+      "conceal_until_answer": true
+    }
+  ]
+}

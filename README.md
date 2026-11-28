@@ -51,6 +51,7 @@ tools/batch8.json            扩展集词表（9 词 / 3 维度：逐一与整�
 tools/batch9.json            扩展集词表（9 词 / 3 维度：因果与来源、组成与包含、依赖与坚持）
 tools/batch10.json           扩展集词表（9 词 / 3 维度：边界与时长、段内与贯穿、顺序与即时）
 tools/batch11.json           扩展集词表（9 词 / 3 维度：强度与搭配、接近与差一点、焦点与位置）
+tools/batch12.json           扩展集词表（9 词 / 3 维度：建议与消息、装备与证据、集体成员）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -70,6 +71,7 @@ node tools/sample.js --list tools/batch8.json --min-coverage 100   # 第八批 9
 node tools/sample.js --list tools/batch9.json --min-coverage 100   # 第九批 9 词
 node tools/sample.js --list tools/batch10.json --min-coverage 100  # 第十批 9 词
 node tools/sample.js --list tools/batch11.json --min-coverage 100  # 第十一批 9 词
+node tools/sample.js --list tools/batch12.json --min-coverage 100  # 第十二批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -81,9 +83,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十三条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十四条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -105,7 +107,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（二十四处值得注意的地方）
+## 设计取舍（二十五处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -310,6 +312,25 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     `only` 与 `even` 方向相反：一个把范围往里缩（只有这些），一个往外扩（连这个都不例外）。
     `still` 一个人兼三职——「到此刻仍然」（肯定句）、「尽管如此」（句首）、「静止的」（形容词），
     中文分别说成「还」「不过」「不动」，三个词在英文里是同一个词，只能靠位置分。
+
+25. **不可数不是「不能数」，是「不按个算」。** 前十一批处理过数量限定词（`few` / `little` /
+    `many` / `much`），也处理过 `furniture` / `luggage` 这两个不可数名词，
+    但那都是零散的两三个点。第十二批把这一整层补齐，第一条结论是：
+    **加 -s 不是拼写错误，是把「一整套」当成了「一个个」。**
+    `advice` / `information` / `news` / `equipment` / `evidence` / `research` 都表示一个集合，
+    所以既不数个数（`*three equipments*`），也不配复数谓语（`The news is`，不是 `*The news are*`）。
+    要数就换量词：a piece of / an item of / a bit of。这不是什么例外，而是量词的位置换了人。
+    第二条是**形式骗人**。`news` 以 -s 结尾却是单数不可数，`people` 不以 -s 结尾却是复数——
+    两个词的「长相」与「数」正好相反，靠词形判断必然翻车。`people` 已经是 person 的复数，
+    再加 -s 的 `peoples` 是另一个义项「民族」；`news` 看上去像复数，其实 a news 都不成立。
+    这一类只能整词记，不能按规则推。
+    第三条是**集体名词的谓语分歧**。`staff` 英式可配复数、美式多配单数（The staff are / is），
+    同一句话跨过大西洋就换了动词；而 `police` 没有分歧，一律配复数（The police are）。
+    两者还共享同一条禁令：都不能指单个人。`*a staff`、`*a police` 都不成立，
+    要说 a member of staff、a police officer。中文「员工」「警察」都是可数个体名词，
+    所以「一名员工」「一个警察」会直接迁成 `*a staff` 与 `*a police`。
+    这三条合起来说明一件事：**英语的数不是「几个」的问题，而是「按什么单位算」的问题**——
+    单位可以是件（piece）、班（staff）、队（police），一旦定了单位，-s 与谓语就都跟着它走。
 
 ## 扩展方向
 

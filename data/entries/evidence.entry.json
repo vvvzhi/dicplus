@@ -1,0 +1,167 @@
+{
+  "headword": "evidence",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈev.ɪ.dəns/",
+    "amE": "/ˈev.ə.dəns/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "mass nouns and countability",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "facts or objects that show something is true",
+      "definition_zh": "证据（说明某事为真的事实或物件）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "a piece of evidence",
+          "evidence of/for sth",
+          "evidence that ...",
+          "there is evidence that ..."
+        ]
+      },
+      "examples": [
+        {
+          "en": "The police found no evidence that he had been in the house.",
+          "zh": "警方没有找到他在那所房子里的任何证据。",
+          "context": "案件通报"
+        },
+        {
+          "en": "There is growing evidence of a link between the two.",
+          "zh": "越来越多的证据显示两者之间存在联系。",
+          "context": "研究报告"
+        }
+      ],
+      "chunks": [
+        "a piece of evidence",
+        "evidence of sth",
+        "evidence that ...",
+        "hard evidence",
+        "give evidence"
+      ],
+      "translation_type": "近义词",
+      "note": "不可数：*evidences* 错，*an evidence* 也错，谓语用单数（The evidence is clear）。「一条证据」= a piece of evidence。学术写作里另一处坑是介词：evidence **of** 某事存在、evidence **for** 某个主张，两者都常见但不能互换着记，最稳的是记 evidence that + 从句。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the statements that a witness gives in a court of law",
+      "definition_zh": "证词（法庭上证人所说的话）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "give evidence",
+          "in evidence",
+          "swear evidence",
+          "the evidence of a witness"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She was called to give evidence at the trial.",
+          "zh": "她被传唤在庭审中作证。",
+          "context": "法庭"
+        }
+      ],
+      "chunks": [
+        "give evidence",
+        "appear in evidence",
+        "the evidence of a witness"
+      ],
+      "translation_type": "无对应词",
+      "note": "这一义项的动作是 give evidence（作证），不是 *give an evidence*；中文「作证」是一个动词，英文是一个动宾短语，所以学习者常漏掉 give。庭上说的那句「我作证」是 I give evidence，不是 I evidence。"
+    }
+  ],
+  "memory": {
+    "core_image": "桌上摊开一只鞋和一张收据，指着它们说：就是它。",
+    "mnemonic": {
+      "text": "e-（向外）+ vid（看，同 video / visible）+ -ence（名词后缀）→ 摆出来让人看的东西。能拿出来给人看，才叫证据；所以它是一堆物件与事实的集合，不可数。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "proof",
+        "sign",
+        "indication"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "hard evidence",
+        "circumstantial evidence",
+        "scientific evidence"
+      ],
+      "derivatives": [
+        "evident",
+        "evidently",
+        "evidential"
+      ],
+      "root_affix": "拉丁 ex-（向外）+ videre（看）→ evidentia（明显）"
+    },
+    "contrast": [
+      {
+        "with": "evidences",
+        "sense_id": "s1",
+        "distinction": "不存在这个形式。不可数名词不加 -s；要数条数用 pieces of evidence。",
+        "l1_interference": "*There are many evidences to support this view.* → There is a lot of evidence to support this view."
+      },
+      {
+        "with": "proof",
+        "sense_id": "s1",
+        "distinction": "evidence 是「指向结论的材料」，可强可弱、可累积，本身不保证结论成立；proof 是「已经足以定论的证明」，是终点。法庭收集 evidence，数学家给 proof。proof 可数（a proof / two proofs），evidence 不可数。",
+        "l1_interference": "*We have evidences but no proof yet.* → We have evidence but no proof yet."
+      },
+      {
+        "with": "evident",
+        "sense_id": "s1",
+        "distinction": "evidence 是名词，evident 是形容词（it is evident that ...）。中文「明显」与「证据」字形差得远，所以这一层反而不常错；真正的坑是拼写——把 -ence 写成 -ance 或 -ense。",
+        "l1_interference": "*It is evidence that he was lying.*（想表达「很明显」）→ It is evident that he was lying."
+      },
+      {
+        "with": "empirical",
+        "sense_id": "s1",
+        "distinction": "empirical evidence 是固定搭配：靠观察与实验得来的证据，对立面是理论推导。empirical 是形容词，只能修饰 evidence / research / data，不能单独当名词指「证据」。",
+        "l1_interference": "*The empiricals support the theory.* → The empirical evidence supports the theory."
+      },
+      {
+        "with": "testimony",
+        "sense_id": "s2",
+        "distinction": "testimony 是证人当庭说出的那番话本身，偏书面与法律文书；give evidence 是「出庭作证」这个动作，日常新闻与口语都用它。两者不能互换：*give a testimony* 不如 give evidence 常见，而 the testimony of the witness 又比 the evidence of the witness 更精确。",
+        "l1_interference": "*He was asked to give a testimony in court.* → He was asked to give evidence in court."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+3+4+2+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

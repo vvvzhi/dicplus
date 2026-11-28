@@ -1,0 +1,124 @@
+{
+  "headword": "people",
+  "pos_forms": [
+    { "form": "peoples", "tag": "pl" }
+  ],
+  "phonetics": {
+    "brE": "/ˈpiː.pl̩/",
+    "amE": "/ˈpiː.pl̩/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "groups and collectives",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "more than one person; human beings in general",
+      "definition_zh": "人们、人（person 的复数，泛指一群人）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["many people", "people are", "young people", "a lot of people"]
+      },
+      "examples": [
+        {
+          "en": "A lot of people were waiting outside the ticket office.",
+          "zh": "售票处外面等着很多人。",
+          "context": "排队"
+        },
+        {
+          "en": "People say the food there is worth the queue.",
+          "zh": "人们说那家的饭菜值得排队。",
+          "context": "闲聊"
+        }
+      ],
+      "chunks": ["many people", "young people", "a lot of people", "people say", "local people"],
+      "translation_type": "等义词",
+      "note": "本身已是复数：*peoples* 在「人们」这一义项下是错的，*a people* 也不成立。谓语用复数（People are ...）。中文「人」不分单复数，「一个人」与「很多人」共用一个字，所以 *three peoples*、*a people* 是这一条最直接的两处迁错。要说一个人用 person，两个人往上用 people。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "all the groups that share a country, culture, or language",
+      "definition_zh": "民族、人民（共享国家、文化或语言的一群人）",
+      "register": ["正式"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["a people", "the peoples of Europe", "a proud people"]
+      },
+      "examples": [
+        {
+          "en": "The peoples of the region share a long history of trade.",
+          "zh": "这个地区的各民族有着悠久的贸易史。",
+          "context": "历史书"
+        }
+      ],
+      "chunks": ["a people", "the peoples of the world", "an ancient people"],
+      "translation_type": "近义词",
+      "note": "只有在「民族」这一义项上，people 才可数：a people（一个民族）、peoples（多个民族）。这与 s1 正好相反，是同一个词的两个极端。判断办法是看能不能换成「民族」——能，就可数；只能换成「人们」，就不可数、不能加 -s。"
+    }
+  ],
+  "memory": {
+    "core_image": "广场上密密麻麻的人头，谁也不特别。",
+    "mnemonic": {
+      "text": "people 来自拉丁 populus（民众），与 popular、population 同源：它本来指的就是「一大群人」这个整体，所以自带复数，不用再加 -s。只有把「一群人」看成一个单位（一个民族）时，才重新变成可数的 a people。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["persons", "folk", "public"],
+      "antonyms": [],
+      "hyponyms": ["young people", "local people", "old people"],
+      "derivatives": ["popular", "population", "populous"],
+      "root_affix": "拉丁 populus（民众）→ 古法语 people"
+    },
+    "contrast": [
+      {
+        "with": "person",
+        "sense_id": "s1",
+        "distinction": "person 是可数的单数（a person / two persons 只用于法律文书），日常复数就是 people。所以「一个人」是 a person，「三个人」是 three people，不是 *three persons*（除公文外）。",
+        "l1_interference": "*There were five persons in the room.* → There were five people in the room."
+      },
+      {
+        "with": "peoples",
+        "sense_id": "s2",
+        "distinction": "peoples 只在「多个民族」这一义项上成立（the peoples of Africa）。想说「很多人」时加 -s 是错的，直接说 many people。同一个拼写，两个义项，方向完全相反。",
+        "l1_interference": "*There are many peoples in the park today.* → There are many people in the park today."
+      },
+      {
+        "with": "police",
+        "sense_id": "s1",
+        "distinction": "people 泛指人，可以是任何一群人；police 专指那支队伍，前面几乎总带 the，且不能加 -s 指人。所以「街上有很多人」用 people，「街上有很多警察」是 a lot of police officers。",
+        "l1_interference": "*There are a lot of polices on the street.* → There are a lot of police officers on the street."
+      },
+      {
+        "with": "staff",
+        "sense_id": "s1",
+        "distinction": "两个都指一群人，但 people 是开放集合（谁都可以算），staff 是封闭集合（只算这个机构的雇员）。所以「公司里的人」可以说 the people in the company，但说 the staff 就特指「在职员工」。",
+        "l1_interference": "*The peoples in our company are very friendly.* → The people in our company are very friendly. / Our staff are very friendly."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 1,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+3+1+4+3)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

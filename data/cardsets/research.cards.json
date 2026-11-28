@@ -1,0 +1,76 @@
+{
+  "headword": "research",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她在系统调查儿童怎样学会阅读。表示这件事本身（不可数）的名词是？",
+      "answer": "research",
+      "distractors": [
+        { "word": "search", "why_wrong": "search 是找具体的东西，search for the keys" },
+        { "word": "study", "why_wrong": "study 可数，指一项具体的调查，不能泛指这一领域" },
+        { "word": "researches", "why_wrong": "不存在这个复数，research 不可数" }
+      ],
+      "grading": ["是否给出 research", "是否知道不可数", "与 search（找东西）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She is doing ____ into how children learn to read.",
+      "answer": "research",
+      "distractors": [
+        { "word": "researches", "why_wrong": "不可数名词不加 -es" },
+        { "word": "a research", "why_wrong": "research 不可数，不能加不定冠词" },
+        { "word": "search", "why_wrong": "search 是找具体事物，不与 into how ... 搭配表科研" }
+      ],
+      "grading": ["do research 固定搭配", "research into sth", "不加冠词不加 -es"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说这项研究显示睡眠会影响记忆，注意 research 作主语的谓语形式。",
+      "answer": "The research suggests that sleep affects memory.",
+      "distractors": [],
+      "grading": ["research 作单数主语配 suggests", "that 从句", "affects 第三人称单数"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词位置，表示「系统地查证某个问题」，比如花两个月摸清本地市场，用哪个词？",
+      "answer": "research",
+      "distractors": [
+        { "word": "search", "why_wrong": "search 要接 for 才表找东西，不表系统查证" },
+        { "word": "study", "why_wrong": "study 偏「学习、研读」，市场调查习惯用 research" },
+        { "word": "researches", "why_wrong": "第三人称单数形式在这句里时态不对，且原形才是考点" }
+      ],
+      "grading": ["是否给出 research", "作及物动词", "与 search for 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We spent two months ____ the local market.",
+      "answer": "researching",
+      "distractors": [
+        { "word": "research", "why_wrong": "spend time doing 要求 -ing 形式" },
+        { "word": "searching", "why_wrong": "search the market 是「搜身式搜查」，不表调研" },
+        { "word": "studying", "why_wrong": "study 偏研读文献，此处指实地调研" }
+      ],
+      "grading": ["spend time doing 结构", "research 及物带宾语", "与 search 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说这家公司正在研究把产品卖到海外的可能性，用 research the possibility。",
+      "answer": "The company is researching the possibility of selling abroad.",
+      "distractors": [],
+      "grading": ["research 及物带宾语", "the possibility of doing", "现在进行时表正在"],
+      "conceal_until_answer": true
+    }
+  ]
+}

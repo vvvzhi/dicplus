@@ -1,0 +1,76 @@
+{
+  "headword": "police",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "负责抓罪犯、维持秩序的那支队伍，作为一个机构称为什么？",
+      "answer": "police",
+      "distractors": [
+        { "word": "policeman", "why_wrong": "policeman 指一个具体的人，不是整支队伍" },
+        { "word": "polices", "why_wrong": "不存在这个复数，police 不能加 -s" },
+        { "word": "security", "why_wrong": "security 是「安保」，可以是私人公司，不是警方" }
+      ],
+      "grading": ["是否给出 police", "是否知道配复数谓语", "与 policeman（个人）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ are looking into the break-in.",
+      "answer": "police",
+      "distractors": [
+        { "word": "polices", "why_wrong": "police 不加 -s，本身已是集合名词" },
+        { "word": "policeman", "why_wrong": "policeman 是单数，与 are 不一致" },
+        { "word": "policy", "why_wrong": "policy 是「政策」，与警方同音不同义" }
+      ],
+      "grading": ["the police 作主语", "配复数谓语 are", "与 policy（政策）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说有人应该报警，用 call the police。",
+      "answer": "Someone should call the police.",
+      "distractors": [],
+      "grading": ["call the police 搭配", "should + 动词原形", "the police 不加 -s"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "新规定由地方警官监督执行。表示「监管、维持治安」的动词是？",
+      "answer": "police",
+      "distractors": [
+        { "word": "control", "why_wrong": "control 表「控制」，不带「执行规章」这一层" },
+        { "word": "manage", "why_wrong": "manage 是管理事务，不表维持治安" },
+        { "word": "patrol", "why_wrong": "patrol 是巡逻这个动作，不表执行规则" }
+      ],
+      "grading": ["是否给出 police", "及物动词表监管", "与 patrol（巡逻）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The new rules will be ____ by local officers.",
+      "answer": "policed",
+      "distractors": [
+        { "word": "police", "why_wrong": "被动结构需要过去分词 policed" },
+        { "word": "policing", "why_wrong": "will be policing 表将来进行，与 by local officers 不搭" },
+        { "word": "patrolled", "why_wrong": "patrol 是巡逻，不表执行规定" }
+      ],
+      "grading": ["be policed by 被动", "过去分词形式", "与 patrol 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说这个区域由州警负责监管，用 be policed by。",
+      "answer": "The area is policed by state officers.",
+      "distractors": [],
+      "grading": ["be policed by 被动", "policed 拼写", "state officers 搭配"],
+      "conceal_until_answer": true
+    }
+  ]
+}

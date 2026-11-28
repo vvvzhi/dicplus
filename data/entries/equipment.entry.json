@@ -1,0 +1,100 @@
+{
+  "headword": "equipment",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪˈkwɪp.mənt/",
+    "amE": "/ɪˈkwɪp.mənt/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "mass nouns and countability",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the tools and machines needed for a particular activity",
+      "definition_zh": "设备、器材（某项活动所需的工具与机器）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["a piece of equipment", "a set of equipment", "equipment for sth", "office equipment"]
+      },
+      "examples": [
+        {
+          "en": "The lab has all the equipment you need for the experiment.",
+          "zh": "实验室有做这个实验所需的全部设备。",
+          "context": "实验课"
+        },
+        {
+          "en": "All the equipment was checked before the climb.",
+          "zh": "登山前所有装备都检查过了。",
+          "context": "出发前"
+        }
+      ],
+      "chunks": ["a piece of equipment", "office equipment", "safety equipment", "kitchen equipment", "equipment for sth"],
+      "translation_type": "近义词",
+      "note": "不可数：没有 *equipments*，也不能说 *an equipment*，谓语用单数（The equipment is new）。「一件设备」= a piece of equipment。「设备」在中文里既能说「一台设备」也能说「这些设备」，量词与复数都能数，所以加 -s 几乎是无意识的。"
+    }
+  ],
+  "memory": {
+    "core_image": "一整套工具摊在地上，每件都在自己的格子里。",
+    "mnemonic": {
+      "text": "equip（配备）+ -ment（名词后缀）→ 配备起来的那一整套东西。同类还有 furniture、luggage：-ment / -ure / -age 这类集合后缀造出来的词，天生表示「一整套」，所以不可数。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["gear", "apparatus", "kit"],
+      "antonyms": [],
+      "hyponyms": ["office equipment", "safety equipment", "medical equipment"],
+      "derivatives": ["equip", "equipped", "equipping"],
+      "root_affix": "古法语 esquiper（为船配备船员）→ equip + -ment"
+    },
+    "contrast": [
+      {
+        "with": "equipments",
+        "sense_id": "s1",
+        "distinction": "不存在这个形式。不可数名词不加 -s；要数件数用 pieces of equipment。",
+        "l1_interference": "*All the equipments in the lab are new.* → All the equipment in the lab is new."
+      },
+      {
+        "with": "equip",
+        "sense_id": "s1",
+        "distinction": "equipment 是名词，equip 是动词（equip sb/sth with sth）。中文「装备」名词动词同形，学习者会把 -ment 省掉当动词，或反过来把 equipment 当动词。",
+        "l1_interference": "*The school equipmented every classroom with a projector.* → The school equipped every classroom with a projector."
+      },
+      {
+        "with": "furniture",
+        "sense_id": "s1",
+        "distinction": "同样是不可数集合名词，界限在用途：equipment 是「为某项活动配备的用具」（工具、机器、仪器），furniture 是「为居住和办公配备的陈设」（桌椅、床、柜）。同一个办公室里，电脑是 equipment，桌子是 furniture。",
+        "l1_interference": "*The office furnitures and equipments are all new.* → The office furniture and equipment are all new."
+      },
+      {
+        "with": "device",
+        "sense_id": "s1",
+        "distinction": "device 可数，指单个装置（a device）；equipment 不可数，是设备的总体。所以「三个装置」是 three devices，「一批设备」是 a lot of equipment。",
+        "l1_interference": "*We bought three new equipments for the lab.* → We bought three new devices for the lab. / We bought a lot of new equipment."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+4+2+5+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

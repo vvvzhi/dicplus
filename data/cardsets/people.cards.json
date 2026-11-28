@@ -1,0 +1,76 @@
+{
+  "headword": "people",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "售票处外面等着好几个人。表示「多个人、人们」的那个词是？",
+      "answer": "people",
+      "distractors": [
+        { "word": "person", "why_wrong": "person 是单数，好几个人要用复数形式" },
+        { "word": "peoples", "why_wrong": "peoples 指多个民族，不表「很多人」" },
+        { "word": "public", "why_wrong": "public 表「公众」，是一个整体概念，不指数人头" }
+      ],
+      "grading": ["是否给出 people", "是否知道自带复数", "与 peoples（民族）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There were five ____ in the room when I walked in.",
+      "answer": "people",
+      "distractors": [
+        { "word": "persons", "why_wrong": "persons 只用于法律文书，日常复数是 people" },
+        { "word": "peoples", "why_wrong": "peoples 指多个民族，不是五个人" },
+        { "word": "person", "why_wrong": "five 后面必须接复数形式" }
+      ],
+      "grading": ["five people 搭配", "people 不再加 -s", "与法律用语 persons 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说人们说那家店的饭菜值得排队，用 People say ...",
+      "answer": "People say the food there is worth the queue.",
+      "distractors": [],
+      "grading": ["People say 不加 -s", "be worth + 名词", "there 后置定语"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "非洲有许多共享不同语言与文化的族群，英文用 people 的复数形式指这些「民族」。这个形式是？",
+      "answer": "peoples",
+      "distractors": [
+        { "word": "people", "why_wrong": "people 表「人们」，不能指多个民族" },
+        { "word": "persons", "why_wrong": "persons 只指个体的人，不带文化共同体这层" },
+        { "word": "nations", "why_wrong": "nations 偏「国家」，与共享文化的族群不完全等同" }
+      ],
+      "grading": ["peoples 表多个民族", "与 people（人们）区分", "可数用法"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ____ of the region share a long history of trade.",
+      "answer": "peoples",
+      "distractors": [
+        { "word": "people", "why_wrong": "此处指多个民族，需要复数 peoples" },
+        { "word": "people's", "why_wrong": "所有格不合此处结构，且仍不表多个民族" },
+        { "word": "persons", "why_wrong": "persons 指个体，不表共享文化的族群" }
+      ],
+      "grading": ["the peoples of 表各民族", "复数 -s", "与 people（人们）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说这个国家由许多不同民族组成，用 a country of many peoples。",
+      "answer": "It is a country of many different peoples.",
+      "distractors": [],
+      "grading": ["many different peoples 复数", "a country of 结构", "不同义项区分清楚"],
+      "conceal_until_answer": true
+    }
+  ]
+}

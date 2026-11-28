@@ -1,0 +1,76 @@
+{
+  "headword": "news",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "同事说工厂要关门的消息让你很震惊。表示「消息、新闻」的词是？",
+      "answer": "news",
+      "distractors": [
+        { "word": "new", "why_wrong": "new 是形容词，*a new about the factory* 不成句" },
+        { "word": "information", "why_wrong": "information 是任何事实资料，不含「刚发生、值得说」这一层" },
+        { "word": "advice", "why_wrong": "advice 是「你该怎么办」，不是「发生了什么」" }
+      ],
+      "grading": ["是否给出 news", "是否知道配单数谓语", "与新（形容词）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ about the factory closing came as a shock.",
+      "answer": "news",
+      "distractors": [
+        { "word": "new", "why_wrong": "new 是形容词，不能作主语" },
+        { "word": "newses", "why_wrong": "不存在这个形式，news 不可数、也不加 -es" },
+        { "word": "information", "why_wrong": "information 也可通，但「让人震惊的、刚发生的事」英语习惯用 news" }
+      ],
+      "grading": ["news 作单数主语", "the news about sth", "与 information 的语境差"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说员工听到这个消息很高兴，注意 news 的谓语单复数。",
+      "answer": "The staff were delighted by the news.",
+      "distractors": [],
+      "grading": ["news 前面加 the", "news 不用复数谓语", "be delighted by 搭配"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "晚上七点打开电视看的那档节目，英文是 watch the ____。这里填哪个词？",
+      "answer": "news",
+      "distractors": [
+        { "word": "new", "why_wrong": "new 是形容词，watch the new 不成话" },
+        { "word": "newspaper", "why_wrong": "newspaper 是报纸，不能 watch" },
+        { "word": "information", "why_wrong": "watch the information 不是固定说法" }
+      ],
+      "grading": ["watch the news 固定搭配", "带 the", "与 newspaper 的媒介区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "They showed the flooded street on the evening ____.",
+      "answer": "news",
+      "distractors": [
+        { "word": "new", "why_wrong": "new 是形容词，不能作名词宾语" },
+        { "word": "newspaper", "why_wrong": "on the newspaper 不成立，报纸用 in the newspaper" },
+        { "word": "information", "why_wrong": "the evening information 不成词" }
+      ],
+      "grading": ["on the news 表在新闻节目里", "evening news 固定搭配", "与 in the newspaper 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说我一般一边做饭一边看新闻，用 watch the news。",
+      "answer": "I usually watch the news while I make dinner.",
+      "distractors": [],
+      "grading": ["watch the news", "while 引导时间从句", "usually 位置在实义动词前"],
+      "conceal_until_answer": true
+    }
+  ]
+}

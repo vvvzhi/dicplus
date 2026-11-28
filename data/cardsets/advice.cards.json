@@ -1,0 +1,41 @@
+{
+  "headword": "advice",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "朋友问你要不要换工作，你给出自己的看法。表示「建议、忠告」的不可数名词是？",
+      "answer": "advice",
+      "distractors": [
+        { "word": "advise", "why_wrong": "advise 是动词，*Can you advise me* 才对，名词要用 advice" },
+        { "word": "suggestion", "why_wrong": "suggestion 可数，指一件具体的点子，不能表「一整套判断」" },
+        { "word": "information", "why_wrong": "information 是「事实」，不含「你该怎么做」的判断" }
+      ],
+      "grading": ["是否给出 advice", "是否知道不可数", "与 advise（动词）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She gave me some ____ about which courses to take.",
+      "answer": "advice",
+      "distractors": [
+        { "word": "advices", "why_wrong": "不存在这个复数，不可数名词不加 -s" },
+        { "word": "advise", "why_wrong": "advise 是动词，some 后面要接名词" },
+        { "word": "suggestion", "why_wrong": "suggestion 可数，some suggestion 应为 some suggestions，且语义偏「点子」" }
+      ],
+      "grading": ["some + 不可数名词", "advice 不加 -s", "与 advise 的词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说你的建议是等价格降下来再说，用 My advice is to ...",
+      "answer": "My advice is to wait until the prices come down.",
+      "distractors": [],
+      "grading": ["My advice is to + 动词原形", "wait until 时间从句", "come down 降价"],
+      "conceal_until_answer": true
+    }
+  ]
+}
