@@ -1,0 +1,118 @@
+{
+  "headword": "while",
+  "phonetics": {
+    "brE": "/waɪl/",
+    "amE": "/waɪl/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "time duration",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conj.",
+      "is_prototype": true,
+      "definition_en": "during the time that something else is happening, especially when the two things happen at the same time",
+      "definition_zh": "当……的时候、在……期间（引导从句，两件事同时）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["while + 从句", "while doing", "while sb is doing"]
+      },
+      "examples": [
+        {
+          "en": "He called while I was cooking dinner.",
+          "zh": "我做饭的时候他打来了电话。",
+          "context": "日常"
+        },
+        {
+          "en": "While waiting for the bus, she read the whole article.",
+          "zh": "等公交车的时候她把整篇文章读完了。",
+          "context": "通勤"
+        }
+      ],
+      "chunks": ["while I was", "while waiting", "for a while", "once in a while"],
+      "translation_type": "近义词",
+      "note": "while 是**连词**，后面必须是一个完整的从句（有主语有谓语）；要接名词或动名词得用 during。while 从句可以省略与主句相同的主语 + be：while (she was) waiting。中文「……的时候」既能接名词也能接句子，所以 *while the meeting* 这种把连词当介词用的错非常常见。"
+    },
+    {
+      "id": "s2",
+      "pos": "conj.",
+      "is_prototype": false,
+      "definition_en": "used to contrast two facts, showing that they are different in an important way",
+      "definition_zh": "而、然而（对比两件事）",
+      "register": ["中性", "正式"],
+      "grammar": {
+        "colligation": ["while + 从句（对比）", "A ..., while B ...", "whereas 同义"]
+      },
+      "examples": [
+        {
+          "en": "Some students prefer group work, while others learn better alone.",
+          "zh": "有些学生喜欢小组作业，而另一些独自学得更好。",
+          "context": "教学讨论"
+        },
+        {
+          "en": "The north is dry, while the south gets heavy rain.",
+          "zh": "北方干燥，而南方雨水很多。",
+          "context": "地理"
+        }
+      ],
+      "chunks": ["while others", "while some", "while in fact", "whereas"],
+      "translation_type": "近义词",
+      "note": "这一义项与 s1 的「同时」没有时间关系，只表对比，等于 whereas，但更口语、也更常见于书面。判别的办法是看两件事能不能同时发生：能同时（做饭与来电）就是 s1，各自独立、并列对照（北方干、南方湿）就是 s2。中文「而」正好对应这一层，而「当……时」只有 s1。"
+    }
+  ],
+  "memory": {
+    "core_image": "两条时间线并排铺开，中间有一小段重叠。",
+    "mnemonic": {
+      "text": "while 与 during 同源，都是「一段时间」。区别在形状：during 是个方块（后面放名词），while 是一整条**从句**（后面放句子）。把方块塞进 while，句子就断了。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["during", "as", "whereas", "although"],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": ["whilst", "meanwhile", "worthwhile"],
+      "root_affix": "古英语 hwīl「一段时间」，与 whilst 同源"
+    },
+    "contrast": [
+      {
+        "with": "during",
+        "sense_id": "s1",
+        "distinction": "while 是连词、后面接从句，during 是介词、后面接名词。两词可以互换，前提是同时换结构：while I was out = during my absence。写成 *during I was out* 或 *while my absence*，都把两者的优点丢掉了。",
+        "l1_interference": "*He called during I was out.* → He called while I was out."
+      },
+      {
+        "with": "whereas",
+        "sense_id": "s2",
+        "distinction": "表对比时两者几乎同义，但 whereas 更正式、几乎只出现在书面与法律文本里；while 在口语里也能这么用。合同、学术写作优先 whereas，日常讨论用 while 更自然。",
+        "l1_interference": "*Whereas I was cooking, he called.*（误用为「当时」）→ While I was cooking, he called."
+      },
+      {
+        "with": "when",
+        "sense_id": "s1",
+        "distinction": "when 指「在那一刻」，可以是瞬间也可以是时段；while 强调「在那段持续的时间里」。While I was cooking（做饭的整个过程）比 When I was cooking 更强调持续性；瞬间事件（The phone rang when I opened the door）不能用 while。",
+        "l1_interference": "*While the phone rang, I opened the door.* → When the phone rang, I opened the door."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.70,
+      "derivation": "mean=(1+3+2+3+5+4)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

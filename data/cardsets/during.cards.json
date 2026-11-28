@@ -1,0 +1,71 @@
+{
+  "headword": "during",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "面试期间我的电话响了两次。说「在某场活动期间」，这个介词是？",
+      "answer": "during",
+      "distractors": [
+        {
+          "word": "while",
+          "why_wrong": "while 是连词，后面必须接完整句子，不能只接名词"
+        },
+        {
+          "word": "for",
+          "why_wrong": "for 后接时长，不接事件名词"
+        },
+        {
+          "word": "throughout",
+          "why_wrong": "throughout 强调「整场都在」，此处只响两次"
+        }
+      ],
+      "grading": [
+        "是否给出 during",
+        "是否知道后接名词",
+        "与 while（连词）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "My phone rang twice ____ the interview.",
+      "answer": "during",
+      "distractors": [
+        {
+          "word": "while",
+          "why_wrong": "while 后接从句，the interview 是名词短语"
+        },
+        {
+          "word": "for",
+          "why_wrong": "for the interview 会被读成「为了这次面试」"
+        },
+        {
+          "word": "within",
+          "why_wrong": "within 表期限「之内」，不表期间"
+        }
+      ],
+      "grading": [
+        "during + 名词",
+        "不接从句",
+        "与 for（时长）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说冬天很多店铺早早关门，用 during。",
+      "answer": "Many shops close early during the winter.",
+      "distractors": [],
+      "grading": [
+        "during + 时段名词",
+        "close early 搭配",
+        "一般现在时表规律"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "as soon as",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "我一拿到结果就给你打电话，中间不耽搁。说「一……就」，这个连词是？",
+      "answer": "as soon as",
+      "distractors": [
+        {
+          "word": "until",
+          "why_wrong": "until 表「等到那时才」，方向正好相反"
+        },
+        {
+          "word": "after",
+          "why_wrong": "after 只表先后，可以隔很久"
+        },
+        {
+          "word": "while",
+          "why_wrong": "while 表「同时进行」，不表紧接"
+        }
+      ],
+      "grading": [
+        "是否给出 as soon as",
+        "是否知道带紧接意味",
+        "与 until 的方向区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "I'll call you as soon as I ____ the results.",
+      "answer": "get",
+      "distractors": [
+        {
+          "word": "will get",
+          "why_wrong": "时间状语从句用一般现在时表将来，不用 will"
+        },
+        {
+          "word": "got",
+          "why_wrong": "主句是将来时，从句不用过去式"
+        },
+        {
+          "word": "am getting",
+          "why_wrong": "进行时不表「一拿到」的瞬间"
+        }
+      ],
+      "grading": [
+        "主将从现",
+        "as soon as 从句用一般现在时",
+        "不写 will get"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说门一开人群就涌了进来，用 as soon as 置于句首。",
+      "answer": "As soon as the door opened, the crowd rushed in.",
+      "distractors": [],
+      "grading": [
+        "As soon as + 从句",
+        "主句过去式",
+        "逗号分开从句"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "邮件末尾请对方尽早回复，用「尽快」的固定三词表达，最后一词是？",
+      "answer": "as soon as possible",
+      "distractors": [
+        {
+          "word": "soon as possible",
+          "why_wrong": "缺第一个 as，短语不完整"
+        },
+        {
+          "word": "as soon possible",
+          "why_wrong": "缺第二个 as"
+        },
+        {
+          "word": "as soon as you possible",
+          "why_wrong": "多了一个 you，破坏固定结构"
+        }
+      ],
+      "grading": [
+        "是否给出完整的 as soon as possible",
+        "两个 as 都不能省",
+        "不塞入多余词"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Please reply ____ so we can book the room.",
+      "answer": "as soon as possible",
+      "distractors": [
+        {
+          "word": "as soon as you possible",
+          "why_wrong": "固定短语里没有 you"
+        },
+        {
+          "word": "so soon as possible",
+          "why_wrong": "第一个 as 不能换成 so"
+        },
+        {
+          "word": "as soon as possibly",
+          "why_wrong": "固定是 possible，不用 possibly"
+        }
+      ],
+      "grading": [
+        "as soon as possible 完整",
+        "副词形式不加 -ly",
+        "两个 as 都在"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说签好的表格请尽早寄回，用 as soon as you can。",
+      "answer": "Send the signed form back as soon as you can.",
+      "distractors": [],
+      "grading": [
+        "as soon as you can",
+        "send back 搭配",
+        "signed 过去分词作定语"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    }
+  ]
+}

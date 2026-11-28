@@ -49,6 +49,7 @@ tools/batch6.json            扩展集词表（9 词 / 3 维度：穿越与路�
 tools/batch7.json            扩展集词表（9 词 / 2 维度：补语时间线、过去习惯）
 tools/batch8.json            扩展集词表（9 词 / 3 维度：逐一与整体、两者与多者、极性与量）
 tools/batch9.json            扩展集词表（9 词 / 3 维度：因果与来源、组成与包含、依赖与坚持）
+tools/batch10.json           扩展集词表（9 词 / 3 维度：边界与时长、段内与贯穿、顺序与即时）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -66,6 +67,7 @@ node tools/sample.js --list tools/batch6.json --min-coverage 100   # 第六批 9
 node tools/sample.js --list tools/batch7.json --min-coverage 100   # 第七批 9 词
 node tools/sample.js --list tools/batch8.json --min-coverage 100   # 第八批 9 词
 node tools/sample.js --list tools/batch9.json --min-coverage 100   # 第九批 9 词
+node tools/sample.js --list tools/batch10.json --min-coverage 100  # 第十批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -77,9 +79,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十一条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十二条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -101,7 +103,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检。每份词表各�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（二十二处值得注意的地方）
+## 设计取舍（二十三处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -259,6 +261,29 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检。每份词表各�
     另有一条只管形状不管意思的坑：`arise` 是 `rise` 的亲戚，所以同样**不及物、无被动**，
     「提出问题」得换 `raise`——`arise / rise / raise` 三个词共用一套词根，
     语态却分成两组，这是本批唯一需要背形式的点。
+23. **时间不是一条线，是三种不同的形状。** 前九批处理过时体副词（`already` / `yet`）、
+    过去习惯（`used to` / `would`），但从没有一批系统考过「时间介词本身」——
+    而整库里当时已有十个词条在 `contrast` 里引用 `until` / `by` / `during` /
+    `throughout` / `before` / `as soon as`，这些词却一个都没有建档，引用全成了单向。
+    第十批补齐的正是这一块，它把时间切成三种形状：
+    第一是**点与线**。中文一个「到」既表持续（「等到九点」）也表截止（「九点前交」），
+    英文分成 `until`（一条线，必须配延续动词）与 `by`（一个点，死线，不要求持续）。
+    写成 `*finish it until Friday*` 的根因就是没分清形状，因为 finish 是瞬间动作，
+    撑不起一条线。
+    第二是**段内与贯穿**。`during` 只保证「在那段时间里发生过某事」，可以只是其中一小会儿；
+    `throughout` 是「自始至终、一个角落都不漏」。`it rained twice during the night`
+    （两次）与 `it rained throughout the night`（一整夜）在中文里都能说成「夜里下雨」，
+    英文却必须交代覆盖程度。空间上也一样：`across` 是横跨的一条路径，
+    `throughout` 是铺满的每个部分。
+    第三是**顺序与即时**。`before` / `after` 只排先后，中间可以隔很久；
+    `as soon as` 额外加一层「就在那一刻、不耽搁」。这一组还带一条时态硬规则：
+    时间状语从句用一般现在时表将来（`I'll call you as soon as I **get** it`），
+    `before` / `after` / `until` / `as soon as` 四个词共用这一条，
+    而中文「等我拿到」没有任何标记，所以 `*as soon as I will get*` 是最高频的一处时态错。
+    另外两处纯靠形状而非意义的坑：`during` 是介词、后面只能接名词，`while` 是连词、
+    后面必须接句子，写成 `*during I was out*` 是把两者的优点都丢了；
+    `before` 的参照点可以任意移动（`two years before` 以过去某刻为界），
+    `ago` 只以现在为参照且必须跟在时长后面——转述时用错，时间轴就整体偏移。
 
 ## 扩展方向
 

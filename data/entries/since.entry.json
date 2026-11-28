@@ -5,7 +5,10 @@
     "brE": "/sɪns/",
     "amE": "/sɪns/"
   },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "time and aspect",
   "senses": [
     {
@@ -14,9 +17,16 @@
       "is_prototype": true,
       "definition_en": "from a point in the past until now, used with the present perfect",
       "definition_zh": "自从（某时间点）以来，与现在完成时连用",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["since + 时间点", "since 2019", "since Monday", "ever since"]
+        "colligation": [
+          "since + 时间点",
+          "since 2019",
+          "since Monday",
+          "ever since"
+        ]
       },
       "examples": [
         {
@@ -30,7 +40,12 @@
           "context": "朋友聊天"
         }
       ],
-      "chunks": ["since 2019", "since Monday", "ever since", "since then"],
+      "chunks": [
+        "since 2019",
+        "since Monday",
+        "ever since",
+        "since then"
+      ],
       "translation_type": "近义词",
       "note": "since 后面必须跟**时间点**（2019 / Monday / the wedding），不能跟时间段：*since three years* 是错的，那是 for three years。中文「三年以来」把时间段和时间点混在一起说，所以这是最稳定的一类错。另外主句必须用现在完成时，不能用一般现在时：*I work here since 2019* 不成立。"
     },
@@ -40,9 +55,15 @@
       "is_prototype": false,
       "definition_en": "because; used to give a reason that the listener may already know",
       "definition_zh": "既然、因为（引出对方已知的原因）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["Since + 从句, 主句", "since you ask", "since it's raining"]
+        "colligation": [
+          "Since + 从句, 主句",
+          "since you ask",
+          "since it's raining"
+        ]
       },
       "examples": [
         {
@@ -56,7 +77,12 @@
           "context": "购物"
         }
       ],
-      "chunks": ["since you ask", "since it's raining", "since we're here", "since that's the case"],
+      "chunks": [
+        "since you ask",
+        "since it's raining",
+        "since we're here",
+        "since that's the case"
+      ],
       "translation_type": "近义词",
       "note": "表原因时 since 强调「对方已经知道或显而易见」，比 because 轻。回答「为什么」这种直接提问只能用 because：*Why did you leave? Since I was tired.* 不自然。中文「既然」正好对应这一层「已知前提」，而「因为」对应 because——两个中文词的分工比英文更清楚，可以反过来借用。"
     }
@@ -69,8 +95,17 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["from", "ever since", "because", "as"],
-      "antonyms": ["until", "before", "for"],
+      "synonyms": [
+        "from",
+        "ever since",
+        "because",
+        "as"
+      ],
+      "antonyms": [
+        "until",
+        "before",
+        "for"
+      ],
       "hyponyms": [],
       "derivatives": [],
       "root_affix": "中古英语 sithens「此后」，源自古英语 sīþþan「在那之后」"
@@ -99,6 +134,12 @@
         "sense_id": "s1",
         "distinction": "since 从过去某点算到现在，配现在完成时；ago 从现在的视角往回推一段时间，配一般过去时。两者方向相反，时态也相反，混用是最常见的一类错。",
         "l1_interference": "*I have met him three years ago.* → I met him three years ago. / I have known him since three years ago."
+      },
+      {
+        "with": "after",
+        "sense_id": "s1",
+        "distinction": "since 必须配完成体、且一直延续到现在（Since 2019 I have worked here）；after 只说先后顺序，不牵扯现在（After 2019 I worked here）。中文「2019 年以后」两解都有，英文靠时态与词分开。",
+        "l1_interference": "*Since the war he moved to Paris.* → Since the war he has lived in Paris. / After the war he moved to Paris."
       }
     ],
     "difficulty": {

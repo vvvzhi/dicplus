@@ -4,7 +4,10 @@
     "brE": "/ɔːl/",
     "amE": "/ɑːl/"
   },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "distributive quantity",
   "senses": [
     {
@@ -13,10 +16,16 @@
       "is_prototype": true,
       "definition_en": "used before a plural or uncountable noun to mean the whole of a group or amount, with nothing left out",
       "definition_zh": "所有的、全部的（接复数或不可数，整体打包）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "countability": "可数/不可数",
-        "colligation": ["all the + 复数/不可数", "all my + 名词", "all of the + 名词"]
+        "colligation": [
+          "all the + 复数/不可数",
+          "all my + 名词",
+          "all of the + 名词"
+        ]
       },
       "examples": [
         {
@@ -30,7 +39,12 @@
           "context": "旅行"
         }
       ],
-      "chunks": ["all the time", "all of us", "all my life", "all day"],
+      "chunks": [
+        "all the time",
+        "all of us",
+        "all my life",
+        "all day"
+      ],
       "translation_type": "近义词",
       "note": "位置是关键：all 必须在冠词、指示词、物主代词**之前**——all the students、all my friends，不是 *the all students*、*my all friends*。这一点与中文「我所有的朋友」正相反（中文物主代词在前）。另外 all 接复数或不可数，谓语随名词走：all the students are / all the water is。"
     },
@@ -40,9 +54,15 @@
       "is_prototype": false,
       "definition_en": "the whole of a group or amount, used on its own or with 'of' without a following noun",
       "definition_zh": "全部、所有人/物（作代词，all of them / all were）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["all of + 复数/不可数", "all of them + 复数动词", "we all / they all"]
+        "colligation": [
+          "all of + 复数/不可数",
+          "all of them + 复数动词",
+          "we all / they all"
+        ]
       },
       "examples": [
         {
@@ -56,7 +76,12 @@
           "context": "会议"
         }
       ],
-      "chunks": ["all of them", "all of us", "we all", "that's all"],
+      "chunks": [
+        "all of them",
+        "all of us",
+        "we all",
+        "that's all"
+      ],
       "translation_type": "近义词",
       "note": "all of + 复数，谓语用复数：All of the tickets have been sold。这与 each of 相反（each of 配单数）。we all / they all 里的 all 是同位语，位置在主语后、实义动词前，但要在 be 动词后：We all agree / We are all tired。"
     }
@@ -69,10 +94,22 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["every", "the whole of", "entire"],
-      "antonyms": ["none", "no"],
+      "synonyms": [
+        "every",
+        "the whole of",
+        "entire"
+      ],
+      "antonyms": [
+        "none",
+        "no"
+      ],
       "hyponyms": [],
-      "derivatives": ["almost", "already", "also", "always"],
+      "derivatives": [
+        "almost",
+        "already",
+        "also",
+        "always"
+      ],
       "root_affix": "古英语 eall「全部」"
     },
     "contrast": [
@@ -99,6 +136,12 @@
         "sense_id": "s1",
         "distinction": "all the + 名词 与 the whole + 名词 意思接近，但词序相反：all the book / the whole book。另外 whole 只接单数可数名词，不能接不可数——*the whole water* 错，要说 all the water。",
         "l1_interference": "*I read the all book.* → I read the whole book. / I read all the book."
+      },
+      {
+        "with": "throughout",
+        "sense_id": "s1",
+        "distinction": "all 是限定词，直接修饰裸名词（all night、all day）；throughout 是介词，必须带限定词（throughout the night）。两条公式不能混：*all the night*（美式少见）与 *throughout night* 都错。",
+        "l1_interference": "*It rained throughout night.* → It rained throughout the night. / It rained all night."
       }
     ],
     "difficulty": {

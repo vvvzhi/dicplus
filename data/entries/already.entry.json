@@ -5,7 +5,10 @@
     "brE": "/ɔːlˈred.i/",
     "amE": "/ɑːlˈred.i/"
   },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "time and aspect",
   "senses": [
     {
@@ -14,9 +17,15 @@
       "is_prototype": true,
       "definition_en": "before now or before the expected time, used mainly in positive sentences",
       "definition_zh": "已经（比预期早，多用于肯定句）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["have already done", "already + 一般过去时", "already at + 时间点"]
+        "colligation": [
+          "have already done",
+          "already + 一般过去时",
+          "already at + 时间点"
+        ]
       },
       "examples": [
         {
@@ -30,7 +39,12 @@
           "context": "上班"
         }
       ],
-      "chunks": ["have already done", "already finished", "already know", "not already"],
+      "chunks": [
+        "have already done",
+        "already finished",
+        "already know",
+        "not already"
+      ],
       "translation_type": "近义词",
       "note": "already 的核心不是「完成」，而是「比预期早」——所以它常带一点意外或催促的语气。中文「已经」只标完成，不带这层比较，因此说 *I have already eaten* 时语气比中文重。另外 already 基本不出现在否定句和疑问句里，那两处换 yet。"
     },
@@ -40,9 +54,15 @@
       "is_prototype": false,
       "definition_en": "used in questions and exclamations to show surprise that something happened so early",
       "definition_zh": "（用于疑问句、感叹句）竟然已经……（表惊讶）",
-      "register": ["口语"],
+      "register": [
+        "口语"
+      ],
       "grammar": {
-        "colligation": ["Have you already ...?", "Already finished?", "Not ... already?"]
+        "colligation": [
+          "Have you already ...?",
+          "Already finished?",
+          "Not ... already?"
+        ]
       },
       "examples": [
         {
@@ -56,7 +76,12 @@
           "context": "聚会"
         }
       ],
-      "chunks": ["already?", "leaving already", "finished already", "so soon already"],
+      "chunks": [
+        "already?",
+        "leaving already",
+        "finished already",
+        "so soon already"
+      ],
       "translation_type": "近义词",
       "note": "疑问句里的 already 不是错误，而是「惊讶于太早」。这与 yet 正好对照：Have you finished yet? 是中性询问「完了吗」；Have you finished already? 是「竟然已经完了」。中文「已经……？」两个都能译，但语气差别很大。"
     }
@@ -69,8 +94,16 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["by now", "so soon", "previously"],
-      "antonyms": ["yet", "not yet", "still"],
+      "synonyms": [
+        "by now",
+        "so soon",
+        "previously"
+      ],
+      "antonyms": [
+        "yet",
+        "not yet",
+        "still"
+      ],
       "hyponyms": [],
       "derivatives": [],
       "root_affix": "中古英语 al + redy「完全准备好的」"
@@ -99,6 +132,12 @@
         "sense_id": "s2",
         "distinction": "疑问句里的 already 表惊讶（竟然已经），yet 表中性询问（到现在为止了吗）。问 Have you finished already? 时对方会听出「你怎么这么快」的意思。",
         "l1_interference": "*Have you finished yet?* （想表达惊讶）→ Have you finished already?"
+      },
+      {
+        "with": "before",
+        "sense_id": "s1",
+        "distinction": "already 是「比预期更早完成了」（讲进度），before 作副词是「以前有过这段经历」（讲经历）。两者常被叠用成 *already ... before*，重复又不通。",
+        "l1_interference": "*I have already read this book before.* → I have already read this book. / I have read this book before."
       }
     ],
     "difficulty": {

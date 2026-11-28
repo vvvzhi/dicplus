@@ -1,0 +1,161 @@
+{
+  "headword": "by",
+  "phonetics": {
+    "brE": "/baɪ/",
+    "amE": "/baɪ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "time boundaries",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "used to say that something will happen at or before a particular time, not later than that time",
+      "definition_zh": "不迟于、到……之前（截止点）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "by + 时间点",
+          "by the time + 从句",
+          "by then",
+          "by the end of + 时间段"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please send your application by 31 March.",
+          "zh": "申请请于三月三十一日前寄出。",
+          "context": "招聘公告"
+        },
+        {
+          "en": "By the time we arrived, the meeting had already ended.",
+          "zh": "等我们到时，会议早就结束了。",
+          "context": "迟到"
+        }
+      ],
+      "chunks": [
+        "by Friday",
+        "by the end of the year",
+        "by the time",
+        "by then"
+      ],
+      "translation_type": "近义词",
+      "note": "by 的核心是 deadline：在那一刻或之前，任何时间完成都行，所以它既能配瞬间动词（finish by nine），也常配完成体。与 until 的关键区别是「是否持续」：by 不要求动作一直在做，until 必须有持续动作撑着。by the time 引导从句时，从句用一般现在时表将来（By the time you **get** there），主句常用完成体——中文「等……时」没有这个时态配合。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "used to show who did something, or what method or means was used to do it",
+      "definition_zh": "被、由（施动者）；靠、通过（手段）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "be done by sb",
+          "by + 交通工具（by train）",
+          "by + 动名词（by asking）",
+          "by hand"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The window was broken by a falling branch.",
+          "zh": "窗户是被一根掉下来的树枝砸破的。",
+          "context": "保险勘察"
+        },
+        {
+          "en": "You can reach the island only by boat.",
+          "zh": "只有坐船才能到那个岛。",
+          "context": "旅行建议"
+        }
+      ],
+      "chunks": [
+        "by train",
+        "by hand",
+        "by mistake",
+        "by chance"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项不带时间含义，但同一个 by 兼两职，学生容易把「靠手段」的 by 和「截止」的 by 混着读。两条形式约束：交通工具用 by + 裸名词（by train，不加冠词，*by a train* 错），手段用 by + 动名词（by asking，不写 *by ask*）。中文「通过一个朋友」里的「通过」更像 through（经由渠道），写成 *by a friend* 会被理解成「被朋友做」。"
+    }
+  ],
+  "memory": {
+    "core_image": "日历上某个日期被红圈圈住，圈前的一切都算数。",
+    "mnemonic": {
+      "text": "by 的本义是「在旁边、贴近」：贴到那条线旁边就停，过了线就迟了。所以它是**截止**不是**持续**——线前任何时刻完成都算数。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "before",
+        "no later than",
+        "through (means)"
+      ],
+      "antonyms": [
+        "after",
+        "since"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "bypass",
+        "bygone"
+      ],
+      "root_affix": "古英语 bī「在旁边、靠近」"
+    },
+    "contrast": [
+      {
+        "with": "until",
+        "sense_id": "s1",
+        "distinction": "by 是截止点（不迟于），until 是持续到（一直做到那时）。Finish it by Friday（周五前交，哪天都行）对 Stay here until Friday（一直待到周五）。中文「到周五」两种都能说，选哪个要看动词能不能延续。",
+        "l1_interference": "*I waited by nine o'clock.* → I waited until nine o'clock."
+      },
+      {
+        "with": "within",
+        "sense_id": "s1",
+        "distinction": "by + 时间点是一个截止时刻（by Friday）；within + 时长是一段窗口之内（within three days = 三天之内，从说话时算）。by three days 不成立，within Friday 也不成立——一个要时刻、一个要长度。",
+        "l1_interference": "*Please reply by three days.* → Please reply within three days. / Please reply by Friday."
+      },
+      {
+        "with": "through",
+        "sense_id": "s2",
+        "distinction": "by 表手段时接交通工具或抽象方式（by train / by hand），through 表经由渠道或人（through a friend）。中文「通过」两种情况都用，所以 *by a friend* 是最典型的错——人被中介，不是被使用。",
+        "l1_interference": "*I got the ticket by a friend.* → I got the ticket through a friend."
+      },
+      {
+        "with": "towards",
+        "sense_id": "s1",
+        "distinction": "by the end 是「到结尾之前（含结尾）」这个截止点，towards the end 是「快到结尾那阵子」这个渐近的时段。要截止用 by，要模糊的「前后」用 towards。",
+        "l1_interference": "*Finish it towards the end of the year.*（若要表达截止）→ Finish it by the end of the year."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+3+2+3+5+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

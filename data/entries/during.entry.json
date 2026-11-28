@@ -1,0 +1,131 @@
+{
+  "headword": "during",
+  "phonetics": {
+    "brE": "/ˈdjʊə.rɪŋ/",
+    "amE": "/ˈdʊr.ɪŋ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "time duration",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "used to say that something happens at some point inside a period of time or inside an event",
+      "definition_zh": "在……期间（某个时段或某场活动之内）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "during + 名词（时段/事件）",
+          "during the meeting",
+          "during the war",
+          "during the summer"
+        ]
+      },
+      "examples": [
+        {
+          "en": "My phone rang twice during the interview.",
+          "zh": "面试期间我的电话响了两次。",
+          "context": "求职"
+        },
+        {
+          "en": "Many shops close early during the winter.",
+          "zh": "冬天很多店铺早早关门。",
+          "context": "街区观察"
+        }
+      ],
+      "chunks": [
+        "during the meeting",
+        "during the holidays",
+        "during the war",
+        "at some point during"
+      ],
+      "translation_type": "近义词",
+      "note": "during 后面必须是**名词**（the meeting / the war / the summer），不能接从句：*during I was away* 是高频错，要接句子得换成 while。另一个常见误用是拿它当「多久」：during 说的是「在这个时段里面某时」，不回答持续多久，回答长度要用 for。中文「在……期间」两个都能覆盖，所以这两处最容易混。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个大方块代表那段时间，一个小点落在方块内部。",
+    "mnemonic": {
+      "text": "dur-（持续，同 endure「忍耐、持久」）：duration 是「时长」，during 就是「在这段时长里面」。既然是个方块，里面放的是**名词**，不是句子。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "in the course of",
+        "throughout",
+        "while"
+      ],
+      "antonyms": [
+        "outside",
+        "before",
+        "after"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "duration",
+        "durable",
+        "endure"
+      ],
+      "root_affix": "拉丁 durare「持续」，与 durable / endure 同根"
+    },
+    "contrast": [
+      {
+        "with": "while",
+        "sense_id": "s1",
+        "distinction": "during 是介词，后面只能接名词；while 是连词，后面必须接完整句子。during the meeting = while we were meeting。写成 *during we were talking* 是把自己两个词的好处都丢了。",
+        "l1_interference": "*He called during I was out.* → He called while I was out. / He called during my absence."
+      },
+      {
+        "with": "for",
+        "sense_id": "s1",
+        "distinction": "during 回答「什么时候（在那段时间里）」，for 回答「多久」。I slept during the film（看电影时睡着了）对 I slept for two hours（睡了两小时）。*for the film* 会被理解成「为了这部电影」。",
+        "l1_interference": "*I fell asleep for the lecture.* → I fell asleep during the lecture."
+      },
+      {
+        "with": "throughout",
+        "sense_id": "s1",
+        "distinction": "during 只保证「在某处发生」，可以只是其中一小会儿；throughout 是「自始至终、全程」。It rained twice during the night（夜里下了两次）对 It rained throughout the night（下了一整夜）。",
+        "l1_interference": "*It rained during the whole night.* → It rained throughout the night."
+      },
+      {
+        "with": "within",
+        "sense_id": "s1",
+        "distinction": "during the week 是「这一周里（某时或某段）」，within the week 是「一周之内（不超出这一周）」。前者说时间落在哪，后者说期限。",
+        "l1_interference": "*Please answer within the meeting.* → Please answer during the meeting."
+      },
+      {
+        "with": "through",
+        "sense_id": "s1",
+        "distinction": "during 只标「在这段时间里发生过」，through 是「从头贯穿到尾」。It rained twice during the night（两次）对 It rained through the night（一整夜）。",
+        "l1_interference": "*He slept during the whole film.*（可通，但强调「整场」用 through）→ He slept through the film."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+3+2+3+4+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

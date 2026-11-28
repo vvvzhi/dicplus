@@ -1,0 +1,201 @@
+{
+  "headword": "after",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "晚饭后我们去散了会儿步。说「在……之后」的介词是？",
+      "answer": "after",
+      "distractors": [
+        {
+          "word": "before",
+          "why_wrong": "before 表之前，方向相反"
+        },
+        {
+          "word": "since",
+          "why_wrong": "since 表从那时起延续到现在，需配完成体"
+        },
+        {
+          "word": "behind",
+          "why_wrong": "behind 表空间后方，不表时间"
+        }
+      ],
+      "grading": [
+        "是否给出 after",
+        "是否知道表时间先后",
+        "与 before 的方向区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ finishing the report, she sent it straight to the client.",
+      "answer": "After",
+      "distractors": [
+        {
+          "word": "Before",
+          "why_wrong": "before finishing 会变成「写完之前就发」，与语意不符"
+        },
+        {
+          "word": "Since",
+          "why_wrong": "since 后接时间点或从句，不接动名词表先后"
+        },
+        {
+          "word": "During",
+          "why_wrong": "during 后接名词性时段，finishing 是动作"
+        }
+      ],
+      "grading": [
+        "After + 动名词",
+        "不接 to do",
+        "与 before 方向区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说晚饭后我们去散了会儿步，用 after。",
+      "answer": "We went for a walk after dinner.",
+      "distractors": [],
+      "grading": [
+        "after + 名词",
+        "went for a walk 搭配",
+        "过去式"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "客人走后我们收拾了桌子。这里引导从句表「在……之后」，这个词是？",
+      "answer": "after",
+      "distractors": [
+        {
+          "word": "afterwards",
+          "why_wrong": "afterwards 是副词，后面不能再接从句"
+        },
+        {
+          "word": "later",
+          "why_wrong": "later 是副词，不能引导从句"
+        },
+        {
+          "word": "since",
+          "why_wrong": "since 表从那时起延续至今"
+        }
+      ],
+      "grading": [
+        "是否给出 after",
+        "是否知道可作连词",
+        "与 afterwards（副词）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ the guests had left, we cleared the table.",
+      "answer": "After",
+      "distractors": [
+        {
+          "word": "Afterwards",
+          "why_wrong": "afterwards 是副词，后面不能接从句"
+        },
+        {
+          "word": "During",
+          "why_wrong": "during 不能引导从句"
+        },
+        {
+          "word": "Since",
+          "why_wrong": "since 强调延续到现在，此处只讲先后"
+        }
+      ],
+      "grading": [
+        "After + 从句",
+        "用过去完成时表更早发生",
+        "与 afterwards 区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说他搬到利兹不久就找到了新工作，用 shortly after。",
+      "answer": "He found a new job shortly after he moved to Leeds.",
+      "distractors": [],
+      "grading": [
+        "shortly after + 从句",
+        "从句用一般过去时",
+        "moved to 介词"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "狗追着球跑过去。这里「追」用 run 加一个介词，这个介词是？",
+      "answer": "after",
+      "distractors": [
+        {
+          "word": "to",
+          "why_wrong": "run to 是「跑向」，不含追赶"
+        },
+        {
+          "word": "for",
+          "why_wrong": "run for 不表追赶，run for 后常接职位"
+        },
+        {
+          "word": "behind",
+          "why_wrong": "run behind 是「跑在后面」，不是追"
+        }
+      ],
+      "grading": [
+        "是否给出 after",
+        "run after 表追赶",
+        "与 run to（跑向）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "She looks ____ her grandmother at weekends.",
+      "answer": "after",
+      "distractors": [
+        {
+          "word": "for",
+          "why_wrong": "look for 是「寻找」，不是照顾"
+        },
+        {
+          "word": "at",
+          "why_wrong": "look at 是「看」，不是照顾"
+        },
+        {
+          "word": "into",
+          "why_wrong": "look into 是「调查」"
+        }
+      ],
+      "grading": [
+        "look after 表照顾",
+        "固定搭配不按字面理解",
+        "at weekends 英式表达"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s3"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说狗追着球跑过去又把它叼了回来，用 run after。",
+      "answer": "The dog ran after the ball and brought it back.",
+      "distractors": [],
+      "grading": [
+        "ran after 表追赶",
+        "brought it back 代词夹中间",
+        "并列谓语时态一致"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s3"
+    }
+  ]
+}

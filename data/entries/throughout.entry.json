@@ -1,0 +1,118 @@
+{
+  "headword": "throughout",
+  "phonetics": {
+    "brE": "/θruːˈaʊt/",
+    "amE": "/θruːˈaʊt/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "time duration",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "during the whole of a period of time, from the beginning to the end, without stopping or leaving anything out",
+      "definition_zh": "贯穿（整段时间）、自始至终",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["throughout + 时段", "throughout the night", "throughout history", "throughout one's life"]
+      },
+      "examples": [
+        {
+          "en": "It rained throughout the night and the roads were flooded by morning.",
+          "zh": "雨下了一整夜，到早上路都淹了。",
+          "context": "天气"
+        },
+        {
+          "en": "She remained calm throughout the interview.",
+          "zh": "整个面试过程中她一直很镇定。",
+          "context": "面试"
+        }
+      ],
+      "chunks": ["throughout the night", "throughout history", "throughout the year", "throughout one's life"],
+      "translation_type": "近义词",
+      "note": "throughout = through + out，那个 out 就是「彻底、到头」：不只是「在里面待过」，而是**整段都覆盖**。所以它天然带强调，不能说 *almost throughout* 这种打折扣的修饰；要表达「大部分时间」得改用 for most of。中文「整晚」「全程」正好对应，而「夜里下了两次」只能 during。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "in every part of a place or thing, from one end to the other",
+      "definition_zh": "遍及（整个空间）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["throughout + 地点/范围", "throughout the country", "throughout the building"]
+      },
+      "examples": [
+        {
+          "en": "The new rules will apply throughout the country from January.",
+          "zh": "新规将从一月起在全国范围内适用。",
+          "context": "政策发布"
+        },
+        {
+          "en": "There were notices posted throughout the building.",
+          "zh": "楼里到处都贴了通知。",
+          "context": "办公楼"
+        }
+      ],
+      "chunks": ["throughout the country", "throughout the world", "throughout the building", "throughout the region"],
+      "translation_type": "近义词",
+      "note": "时间上的「全程」投射到空间上就是「遍及」。这一义项与 across 有交集：across the country 强调「横跨、从一边到另一边」的路径感，throughout 强调「每个角落都有」的覆盖感。中文都用「全国」，所以只能靠脑子里那幅图分辨：一条线 vs 一片铺满。"
+    }
+  ],
+  "memory": {
+    "core_image": "一层涂料从墙的一头刷到另一头，一个角落都没漏。",
+    "mnemonic": {
+      "text": "through（穿过）+ out（彻底、到头）：一路穿到底，还不漏掉边角。时间上是「整段」，空间上是「遍地」——都是同一个「全覆盖」的图。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["all through", "right through", "the whole of"],
+      "antonyms": ["at times", "occasionally", "in parts of"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "through（穿过）+ out（彻底），仿 throughout 的中古英语结构"
+    },
+    "contrast": [
+      {
+        "with": "during",
+        "sense_id": "s1",
+        "distinction": "during 只表示「在这段时间里发生过」，可以是其中一小会儿；throughout 表示「整段时间都在」。下了一整夜用 throughout，夜里下了两次用 during。中文「夜里下过雨」与「下了一整夜」差别明显，英文靠这两个词分。",
+        "l1_interference": "*It rained during the whole night.* → It rained throughout the night."
+      },
+      {
+        "with": "across",
+        "sense_id": "s2",
+        "distinction": "across 强调横跨的路径（a bridge across the river / across the country 从东到西），throughout 强调每个部分都有（notices throughout the building）。一条线对一整片，前者回答「怎么过去」，后者回答「覆盖到哪」。",
+        "l1_interference": "*Shops across the country were closed that day.*（可以，但偏「各地」的泛指）→ Shops throughout the country were closed that day."
+      },
+      {
+        "with": "all",
+        "sense_id": "s1",
+        "distinction": "all night 与 throughout the night 意思接近，但 all 是限定词、直接修饰名词（all night 不带冠词），throughout 是介词、必须带限定词（throughout **the** night）。写成 *throughout night* 或 *all the night*（英式可通但美式少见）都不合各自公式。",
+        "l1_interference": "*It rained throughout night.* → It rained throughout the night."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(4+3+4+2+5+3)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

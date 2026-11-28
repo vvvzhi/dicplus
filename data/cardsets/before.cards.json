@@ -1,0 +1,136 @@
+{
+  "headword": "before",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "演出开始前请关掉手机。说「在……之前」的介词是？",
+      "answer": "before",
+      "distractors": [
+        {
+          "word": "until",
+          "why_wrong": "until 表「一直持续到」，switch off 是瞬间动作"
+        },
+        {
+          "word": "by",
+          "why_wrong": "by 是「不迟于」的死线，此处只是「在那之前」"
+        },
+        {
+          "word": "in front of",
+          "why_wrong": "in front of 表空间位置，不表时间"
+        }
+      ],
+      "grading": [
+        "是否给出 before",
+        "是否知道表时间先后",
+        "与 until（持续）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "Wash your hands ____ eating.",
+      "answer": "before",
+      "distractors": [
+        {
+          "word": "after",
+          "why_wrong": "after eating 是「吃完之后」，与卫生常识相反"
+        },
+        {
+          "word": "until",
+          "why_wrong": "until eating 不成立，Wash 是瞬间动作"
+        },
+        {
+          "word": "since",
+          "why_wrong": "since 表起点且配完成体，此处不通"
+        }
+      ],
+      "grading": [
+        "before + 动名词",
+        "不接 to do",
+        "与 after 的方向区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说演出开始前请关掉手机，用 before。",
+      "answer": "Please switch off your phone before the performance.",
+      "distractors": [],
+      "grading": [
+        "before + 名词",
+        "switch off 搭配",
+        "祈使句"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这电影我以前看过。句末表示「以前」的副词是？",
+      "answer": "before",
+      "distractors": [
+        {
+          "word": "ago",
+          "why_wrong": "ago 必须跟在时长后（two years ago），不能单独放句末"
+        },
+        {
+          "word": "since",
+          "why_wrong": "since 表起点，需要具体时间"
+        },
+        {
+          "word": "already",
+          "why_wrong": "already 表「比预期更早完成」，不是「以前有过」"
+        }
+      ],
+      "grading": [
+        "是否给出 before",
+        "是否知道可作副词",
+        "与 ago（需时长）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "I've seen this film ____, but I'd happily watch it again.",
+      "answer": "before",
+      "distractors": [
+        {
+          "word": "ago",
+          "why_wrong": "ago 前面必须有具体时长"
+        },
+        {
+          "word": "already",
+          "why_wrong": "already 放句中（have already seen），不放句末表经历"
+        },
+        {
+          "word": "yet",
+          "why_wrong": "yet 用于否定与疑问，肯定句末不用"
+        }
+      ],
+      "grading": [
+        "before 作副词放句末",
+        "现在完成时 have seen",
+        "与 ago/already 区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说你以前去过京都吗（疑问句），用 before 作副词。",
+      "answer": "Have you ever been to Kyoto before?",
+      "distractors": [],
+      "grading": [
+        "Have you ever been 结构",
+        "before 放句末",
+        "to Kyoto 介词"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    }
+  ]
+}

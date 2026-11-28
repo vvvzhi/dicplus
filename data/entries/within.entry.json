@@ -5,7 +5,10 @@
     "brE": "/wɪˈðɪn/",
     "amE": "/wɪˈðɪn/"
   },
-  "frequency": { "band": "top3000", "cefr": "B2" },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
   "semantic_field": "space and movement",
   "senses": [
     {
@@ -14,9 +17,16 @@
       "is_prototype": true,
       "definition_en": "inside the limits of a period of time, and not beyond them",
       "definition_zh": "在（某段时间）之内（不超过这个时限）",
-      "register": ["中性", "正式"],
+      "register": [
+        "中性",
+        "正式"
+      ],
       "grammar": {
-        "colligation": ["within + 时间段", "within three days", "within an hour of sth"]
+        "colligation": [
+          "within + 时间段",
+          "within three days",
+          "within an hour of sth"
+        ]
       },
       "examples": [
         {
@@ -30,7 +40,12 @@
           "context": "急救"
         }
       ],
-      "chunks": ["within three days", "within an hour of", "within the deadline", "within living memory"],
+      "chunks": [
+        "within three days",
+        "within an hour of",
+        "within the deadline",
+        "within living memory"
+      ],
       "translation_type": "近义词",
       "note": "核心是「不超过这个边界」。中文「三天内」两种情况都有：说「三天之内给你答复」是承诺上限，用 within；说「这三天里我在出差」是描述其中某时，用 during 或 in。把承诺句写成 *in three days* 会变成「三天后」的意思。"
     },
@@ -39,9 +54,17 @@
       "pos": "prep.",
       "definition_en": "inside the range or area of something",
       "definition_zh": "在（某范围、区域）之内",
-      "register": ["中性", "正式"],
+      "register": [
+        "中性",
+        "正式"
+      ],
       "grammar": {
-        "colligation": ["within + 范围", "within walking distance", "within the law", "within reach"]
+        "colligation": [
+          "within + 范围",
+          "within walking distance",
+          "within the law",
+          "within reach"
+        ]
       },
       "examples": [
         {
@@ -55,7 +78,12 @@
           "context": "法律评论"
         }
       ],
-      "chunks": ["within walking distance", "within reach", "within the law", "within the scope of"],
+      "chunks": [
+        "within walking distance",
+        "within reach",
+        "within the law",
+        "within the scope of"
+      ],
       "translation_type": "近义词",
       "note": "范围义的 within 强调「没有越界」，与 in 的差别正在于此：in the law 不成立（应为 in law「在法律上」），而 within the law 是「合法、不越界」。同理 within reach（够得着）对 out of reach。"
     }
@@ -68,10 +96,18 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["inside", "in"],
-      "antonyms": ["beyond", "outside"],
+      "synonyms": [
+        "inside",
+        "in"
+      ],
+      "antonyms": [
+        "beyond",
+        "outside"
+      ],
       "hyponyms": [],
-      "derivatives": ["within"],
+      "derivatives": [
+        "within"
+      ],
       "root_affix": "古英语 wiðinnan「from within」，wið「against/with」+ innan「inside」"
     },
     "contrast": [
@@ -92,6 +128,12 @@
         "sense_id": "s2",
         "distinction": "inside 是物理上的「在里面」（inside the box），within 更多是抽象的「不越界」（within the law / within reach / within budget）。说「在预算内」用 within budget，说「在盒子里」用 inside the box。",
         "l1_interference": "*The project came in inside budget.* → The project came in within budget."
+      },
+      {
+        "with": "by",
+        "sense_id": "s1",
+        "distinction": "by 后面接一个时刻（by Friday），within 后面接一段长度（within three days）。*by three days* 与 *within Friday* 都不成立——一个要终点、一个要窗口。",
+        "l1_interference": "*Reply to me by three days.* → Reply to me within three days."
       }
     ],
     "difficulty": {

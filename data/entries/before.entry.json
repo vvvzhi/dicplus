@@ -1,0 +1,161 @@
+{
+  "headword": "before",
+  "phonetics": {
+    "brE": "/bɪˈfɔːr/",
+    "amE": "/bɪˈfɔːr/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "time sequence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "earlier than a particular time, event, or point in a process",
+      "definition_zh": "在……之前（以某个参照点为界）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "before + 名词",
+          "before + 时间点",
+          "before doing sth",
+          "before + 从句"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please switch off your phone before the performance.",
+          "zh": "演出开始前请关掉手机。",
+          "context": "剧场提示"
+        },
+        {
+          "en": "Wash your hands before eating.",
+          "zh": "吃饭前先洗手。",
+          "context": "日常提醒"
+        }
+      ],
+      "chunks": [
+        "before long",
+        "before doing sth",
+        "the day before",
+        "before you know it"
+      ],
+      "translation_type": "近义词",
+      "note": "before 总要有个**参照点**：在某个时刻、某件事之前。这个参照点可以是现在（before now）、过去某刻（before the war），也可以是隐含的（before eating = 吃饭之前）。与 ago 的分别正在这里：ago 只以「现在」为参照、而且必须放在时长之后（three years ago），before 的参照点可以任意移动。中文「以前」覆盖两种情况，所以转述过去时常把 ago 用错。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "at an earlier time, especially at some point in the past that is not exactly stated",
+      "definition_zh": "以前、从前（作副词，单独用）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "have done sth before",
+          "before + 过去时间点的句子",
+          "not before"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I've seen this film before, but I'd happily watch it again.",
+          "zh": "这电影我看过，不过再看一遍也行。",
+          "context": "选片"
+        },
+        {
+          "en": "Have you ever been to Kyoto before?",
+          "zh": "你以前去过京都吗？",
+          "context": "旅行聊天"
+        }
+      ],
+      "chunks": [
+        "have been here before",
+        "as I said before",
+        "never before",
+        "once before"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项不带宾语，是纯副词，常与现在完成时连用（I have seen it before）——中文「以前看过」的「过」正是这个完成标记。别与 s1 混：before the film（介词，要宾语）与 I've seen it before（副词，句末独立）。写成 *I have seen it before the film* 就变成「在那部电影之前看过」，不是「以前看过」。"
+    }
+  ],
+  "memory": {
+    "core_image": "一条时间轴，一个箭头指向某个刻度左边。",
+    "mnemonic": {
+      "text": "be-（在）+ fore（前，同 forward）：站在某件事的**前面**，就是之前。里头那个 fore 与 first、forward 同根，凡是带 fore 的都指「前」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "earlier than",
+        "prior to",
+        "previously"
+      ],
+      "antonyms": [
+        "after",
+        "later"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "beforehand",
+        "fore-",
+        "foreword"
+      ],
+      "root_affix": "古英语 beforan，be-（在）+ foran（前面）"
+    },
+    "contrast": [
+      {
+        "with": "ago",
+        "sense_id": "s1",
+        "distinction": "ago 只以「现在」为参照，且必须紧跟在时长后面（two years ago）；before 的参照点可以落在过去任何时刻（two years before = 在那之前两年）。有过去时主句作背景时，转述要用 before。",
+        "l1_interference": "*He told me he had left the job two years ago.*（转述的参照点在过去）→ He told me he had left the job two years before."
+      },
+      {
+        "with": "until",
+        "sense_id": "s1",
+        "distinction": "before 是「在那之前（不包含那之后）」，until 是「一直持续到那」。Finish it before Friday（周五前做完，周五之前任意时刻）对 Wait until Friday（一直等到周五）。一个是界外的点，一个是持续的终点。",
+        "l1_interference": "*Please call me before you will leave.* → Please call me before you leave."
+      },
+      {
+        "with": "in front of",
+        "sense_id": "s1",
+        "distinction": "before 表时间，in front of 表空间位置（站在房子前面）。两者的中文都是「在……前」，所以 *He stood before the house* 与 *He arrived in front of noon* 是同一类混淆的两个方向。时间用 before，位置用 in front of。",
+        "l1_interference": "*The car is parked before the shop.* → The car is parked in front of the shop."
+      },
+      {
+        "with": "already",
+        "sense_id": "s2",
+        "distinction": "before 作副词是「以前有过这件事」（I have seen it before），already 是「比预期更早完成了」（I have already seen it）。前者讲经历，后者讲进度，中文「已经看过」两种都能说。",
+        "l1_interference": "*I have already seen this film before.* （两个标记重复）→ I have already seen this film. / I have seen this film before."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+3+2+3+5+4)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

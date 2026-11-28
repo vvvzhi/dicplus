@@ -1,0 +1,159 @@
+{
+  "headword": "until",
+  "phonetics": {
+    "brE": "/ənˈtɪl/",
+    "amE": "/ənˈtɪl/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "time boundaries",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "used to say that an action or state continues up to a particular point in time and then stops",
+      "definition_zh": "直到……为止（动作一直持续到那个点）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "until + 时间点",
+          "until + 从句",
+          "from ... until ...",
+          "not ... until"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The shop stays open until nine every evening.",
+          "zh": "这家店每晚开到九点。",
+          "context": "看营业时间"
+        },
+        {
+          "en": "We waited until the rain stopped, and then set off.",
+          "zh": "我们一直等到雨停才出发。",
+          "context": "出行"
+        }
+      ],
+      "chunks": [
+        "until now",
+        "until then",
+        "not until",
+        "from morning until night"
+      ],
+      "translation_type": "近义词",
+      "note": "until 的核心是**持续**：前面那个动作从某个时刻开始，一直维持到 until 这个点才停。所以它配合的是能延续的动词（wait / stay / keep / sleep），不能说 *I found it until yesterday*——find 是一瞬间的动作，没法持续。中文「到」既能表持续也能表截止，这一层英文用 until 与 by 两个词切开，是本词第一号考点。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "used with a negative verb to say that something does not happen before a particular time",
+      "definition_zh": "直到……才（not until，强调动作晚于预期）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "not ... until + 时间点",
+          "Not until + 时间 + 倒装",
+          "It was not until ... that ..."
+        ]
+      },
+      "examples": [
+        {
+          "en": "He didn't get home until midnight.",
+          "zh": "他直到半夜才到家。",
+          "context": "家人等门"
+        },
+        {
+          "en": "It was not until the next morning that we found the letter.",
+          "zh": "直到第二天早上我们才发现那封信。",
+          "context": "回忆"
+        }
+      ],
+      "chunks": [
+        "not until midnight",
+        "not until then",
+        "Not until ... did ...",
+        "It was not until ... that ..."
+      ],
+      "translation_type": "近义词",
+      "note": "中文「直到……才」正好对应 not ... until，而且中文的「才」是必需的标记，英文的 not 也是必需的——少一个意思就反了：*He got home until midnight* 不成立。两个进阶结构要一起记：Not until 提到句首时主句**倒装**（Not until midnight did he get home），强调句是 It was not until ... that ...，两种都不改变「到那时才发生」的意思。"
+    }
+  ],
+  "memory": {
+    "core_image": "一条线一直画到某个刻度的位置，笔才停住。",
+    "mnemonic": {
+      "text": "un-（到）+ till（直到，与 till 同义）：一条线拉过去，拉到 till 那个点为止。既然是一条**线**，前面就得有个能延续的动作——瞬间动词配 until 就断了。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "till",
+        "up to",
+        "as late as"
+      ],
+      "antonyms": [
+        "from",
+        "since"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "till"
+      ],
+      "root_affix": "古诺尔斯语 und「直到」+ till「到」，till 是更早的形式"
+    },
+    "contrast": [
+      {
+        "with": "by",
+        "sense_id": "s1",
+        "distinction": "until 是「一直持续到」，by 是「不迟于」这个截止点，前面不一定是持续动作。Stay until nine（九点前一直在）与 Finish it by nine（九点前任意时刻完成）不是一回事。中文「到九点」两种都通，英文动词能不能延续决定选哪个。",
+        "l1_interference": "*Please finish the report until Friday.* → Please finish the report by Friday."
+      },
+      {
+        "with": "unless",
+        "sense_id": "s1",
+        "distinction": "unless 讲条件（除非发生某事），until 讲时间（到什么时候为止）。两词拼写相近、都带 un-，看错就会把「等到我回来」写成「除非我回来」，意思正好相反。",
+        "l1_interference": "*Wait here unless I come back.* → Wait here until I come back."
+      },
+      {
+        "with": "as soon as",
+        "sense_id": "s2",
+        "distinction": "not ... until 是「到某时才发生」（晚），as soon as 是「一……就」（早），两者在时间轴上方向相反。He didn't leave until ten（十点才走）对 He left as soon as he heard（一听说就走）。",
+        "l1_interference": "*He left until he heard the news.* → He didn't leave until he heard the news. / He left as soon as he heard the news."
+      },
+      {
+        "with": "before",
+        "sense_id": "s1",
+        "distinction": "until 是「一直持续到那个点」，前面必须有能延续的动作；before 是「在那个点之前」，不要求持续。Stay until Friday（一直待到周五）对 Finish it before Friday（周五前做完）。",
+        "l1_interference": "*Finish it until Friday.* → Finish it before Friday. / Stay here until Friday."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+3+2+3+5+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

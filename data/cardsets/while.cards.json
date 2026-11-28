@@ -1,0 +1,136 @@
+{
+  "headword": "while",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "我做饭的时候他打来了电话。说「当……的时候」，后面要接完整句子，这个词是？",
+      "answer": "while",
+      "distractors": [
+        {
+          "word": "during",
+          "why_wrong": "during 是介词，后面只能接名词，不能接从句"
+        },
+        {
+          "word": "when",
+          "why_wrong": "when 也可以，但强调「在持续那段时间里」用 while 更准"
+        },
+        {
+          "word": "as",
+          "why_wrong": "as 表「随着」，侧重同步变化，不侧重持续"
+        }
+      ],
+      "grading": [
+        "是否给出 while",
+        "是否知道后接从句",
+        "与 during（介词）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "He called ____ I was cooking dinner.",
+      "answer": "while",
+      "distractors": [
+        {
+          "word": "during",
+          "why_wrong": "during 后面不能接 I was cooking 这样的从句"
+        },
+        {
+          "word": "for",
+          "why_wrong": "for 后接时长，不接从句"
+        },
+        {
+          "word": "until",
+          "why_wrong": "until 表持续到某点，此处是「在做某事的期间」"
+        }
+      ],
+      "grading": [
+        "while + 从句",
+        "进行时 was cooking",
+        "与 during 的结构区别"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说等公交车的时候她把整篇文章读完了，用 while + doing 的省略形式。",
+      "answer": "While waiting for the bus, she read the whole article.",
+      "distractors": [],
+      "grading": [
+        "While + doing 省略主语",
+        "主句过去式 read",
+        "for the bus 介词正确"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "有些学生喜欢小组作业，而另一些独自学得更好。这里表「对比」，这个连词是？",
+      "answer": "while",
+      "distractors": [
+        {
+          "word": "when",
+          "why_wrong": "when 只表时间，不能表对比"
+        },
+        {
+          "word": "during",
+          "why_wrong": "during 是介词，且只表时间"
+        },
+        {
+          "word": "because",
+          "why_wrong": "because 表原因，不是对比"
+        }
+      ],
+      "grading": [
+        "是否给出 while",
+        "是否知道可表对比",
+        "与 when（时间）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Some students prefer group work, ____ others learn better alone.",
+      "answer": "while",
+      "distractors": [
+        {
+          "word": "when",
+          "why_wrong": "when 只表时间，两句之间是并列对照"
+        },
+        {
+          "word": "during",
+          "why_wrong": "during 不能引导从句"
+        },
+        {
+          "word": "so",
+          "why_wrong": "so 表结果，此处两句并非因果"
+        }
+      ],
+      "grading": [
+        "while 表对比",
+        "前后两句结构对等",
+        "与 when/so 区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说北方干燥而南方雨水很多，用 while 表对比。",
+      "answer": "The north is dry, while the south gets heavy rain.",
+      "distractors": [],
+      "grading": [
+        "while 表对比",
+        "前后谓语时态一致",
+        "heavy rain 搭配"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    }
+  ]
+}

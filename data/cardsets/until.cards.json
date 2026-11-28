@@ -1,0 +1,136 @@
+{
+  "headword": "until",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "这家店每晚开到九点，中间一直营业。说「一直持续到某个时间点」，这个介词是？",
+      "answer": "until",
+      "distractors": [
+        {
+          "word": "by",
+          "why_wrong": "by 是「不迟于」的截止点，不表示一直持续"
+        },
+        {
+          "word": "since",
+          "why_wrong": "since 表起点、从那时到现在，方向相反"
+        },
+        {
+          "word": "for",
+          "why_wrong": "for 后面接时长（for two hours），不接时间点"
+        }
+      ],
+      "grading": [
+        "是否给出 until",
+        "是否知道它表持续到某点",
+        "与 by（截止点）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "We waited ____ the rain stopped, and then set off.",
+      "answer": "until",
+      "distractors": [
+        {
+          "word": "by",
+          "why_wrong": "by 不能接从句表持续，且 wait 是延续动作"
+        },
+        {
+          "word": "unless",
+          "why_wrong": "unless 表条件「除非」，此处是时间"
+        },
+        {
+          "word": "during",
+          "why_wrong": "during 后面只能接名词，不能接句子"
+        }
+      ],
+      "grading": [
+        "until + 从句",
+        "wait 是延续动词",
+        "与 unless 的拼写区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说我们在雨里一直站到雨停才离开，用 until。",
+      "answer": "We stood in the rain until it stopped.",
+      "distractors": [],
+      "grading": [
+        "until + 从句",
+        "stood 是延续动词",
+        "it stopped 一般过去时"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他直到半夜才到家。说「直到……才」，需要否定词配一个介词，这个介词是？",
+      "answer": "until",
+      "distractors": [
+        {
+          "word": "before",
+          "why_wrong": "before 是「在……之前」，与「直到才」的晚于预期方向相反"
+        },
+        {
+          "word": "by",
+          "why_wrong": "by 表截止，不表「到那时才发生」"
+        },
+        {
+          "word": "after",
+          "why_wrong": "after 只表先后，没有「直到才」的强调"
+        }
+      ],
+      "grading": [
+        "是否给出 until",
+        "是否知道配 not",
+        "与 before 的方向区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "He didn't get home ____ midnight.",
+      "answer": "until",
+      "distractors": [
+        {
+          "word": "by",
+          "why_wrong": "not ... by 不表「到那时才」"
+        },
+        {
+          "word": "before",
+          "why_wrong": "before 与 didn't 搭配会被读成「半夜前没到家」，语义含糊"
+        },
+        {
+          "word": "to",
+          "why_wrong": "get home to midnight 不成立"
+        }
+      ],
+      "grading": [
+        "not ... until 结构",
+        "midnight 是时间点",
+        "否定必须保留"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说直到第二天早上我们才发现那封信，用 Not until 开头并倒装。",
+      "answer": "Not until the next morning did we find the letter.",
+      "distractors": [],
+      "grading": [
+        "Not until 置于句首",
+        "主句倒装 did we find",
+        "the next morning 时间状语"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    }
+  ]
+}

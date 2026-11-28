@@ -1,0 +1,205 @@
+{
+  "headword": "after",
+  "phonetics": {
+    "brE": "/ˈɑːf.tər/",
+    "amE": "/ˈæf.tər/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "time sequence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "later than a particular time, event, or point in a process",
+      "definition_zh": "在……之后（以某个参照点之后）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "after + 名词",
+          "after + 时间点",
+          "after doing sth",
+          "after + 从句"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We went for a walk after dinner.",
+          "zh": "晚饭后我们去散了会儿步。",
+          "context": "日常"
+        },
+        {
+          "en": "After finishing the report, she sent it straight to the client.",
+          "zh": "报告一写完她就直接发给了客户。",
+          "context": "办公室"
+        }
+      ],
+      "chunks": [
+        "after dinner",
+        "after all",
+        "after doing sth",
+        "the day after tomorrow"
+      ],
+      "translation_type": "近义词",
+      "note": "after 后面接动名词（after finishing），不能接不定式：*after to finish* 错。这一条与 before 完全对称，中文「做完之后」都是动词，所以两个词都容易写出 to do。另一处要留意：after 可以作介词、连词、副词三个词性，句子里的 after 是哪一个，要看后面接的是名词、句子还是什么都没有。"
+    },
+    {
+      "id": "s2",
+      "pos": "conj.",
+      "is_prototype": false,
+      "definition_en": "used to introduce an event that happens later than another one, in the same sentence",
+      "definition_zh": "在……之后（引导从句，先后发生）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "after + 从句",
+          "after + 从句, 主句",
+          "shortly after"
+        ]
+      },
+      "examples": [
+        {
+          "en": "After the guests had left, we cleared the table.",
+          "zh": "客人走后我们收拾了桌子。",
+          "context": "家务"
+        },
+        {
+          "en": "He found a new job shortly after he moved to Leeds.",
+          "zh": "他搬到利兹不久就找到了新工作。",
+          "context": "生活变化"
+        }
+      ],
+      "chunks": [
+        "after he left",
+        "shortly after",
+        "soon after",
+        "after that"
+      ],
+      "translation_type": "近义词",
+      "note": "after 从句表将来时用一般现在时（After you **finish**, call me），不用 will——这一点与 before、as soon as、until 完全一致，是时间状语从句的通用规则。中文「你做完之后」不带时态标记，所以 *After you will finish* 是最高频的一处时态错。"
+    },
+    {
+      "id": "s3",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "used to say that someone is following or trying to catch another person or thing",
+      "definition_zh": "追赶、追求（run after / look after）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "run after sb",
+          "look after sb",
+          "be after sth",
+          "go after"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The dog ran after the ball and brought it back.",
+          "zh": "狗追着球跑过去，又把它叼了回来。",
+          "context": "公园"
+        },
+        {
+          "en": "She looks after her grandmother at weekends.",
+          "zh": "她周末照顾奶奶。",
+          "context": "家庭"
+        }
+      ],
+      "chunks": [
+        "run after",
+        "look after",
+        "be after",
+        "go after"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项里的 after 不表时间，而是「在后面追」这个空间关系：after 的本义就是「在……后面」。look after 是固定搭配，意思是「照顾」，不能按字面理解成「往后看」；这两个短语是中考级高频点，靠中文「照看」很难推出 after。"
+    }
+  ],
+  "memory": {
+    "core_image": "时间轴上一个箭头指向刻度右边。",
+    "mnemonic": {
+      "text": "after 与 before 是一对：before 站在这件事前面，after 跟在它后面。正因为本义是「在后面」，它才既能表时间上的「之后」，也能表空间上的「追在后面」。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "following",
+        "later than",
+        "subsequent to"
+      ],
+      "antonyms": [
+        "before",
+        "prior to"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "afterwards",
+        "aftermath",
+        "afternoon"
+      ],
+      "root_affix": "古英语 æfter「在后、跟着」"
+    },
+    "contrast": [
+      {
+        "with": "afterwards",
+        "sense_id": "s2",
+        "distinction": "after 可以接宾语（after dinner），afterwards 是纯副词、后面什么都不接（We had dinner and went out afterwards）。中文「之后」两种情况都用，所以 *afterwards dinner* 这种把副词当介词用的错很常见。",
+        "l1_interference": "*Afterwards dinner we went out.* → After dinner we went out. / We had dinner and went out afterwards."
+      },
+      {
+        "with": "later",
+        "sense_id": "s2",
+        "distinction": "after 后面要跟参照事件（after he left），later 是单独的时间副词、以说话时刻为参照（He left later = 他后来才走）。*After he left later* 两个都用就成了重复。",
+        "l1_interference": "*He found a job after two months later.* → He found a job two months later. / He found a job after two months."
+      },
+      {
+        "with": "since",
+        "sense_id": "s1",
+        "distinction": "after 只说「在那之后」这个顺序，不牵扯到现在；since 是「从那时起一直到现在」，必须配完成体。After the war he moved to Paris（战后搬去，只讲顺序）对 Since the war he has lived in Paris（战后一直住到如今）。",
+        "l1_interference": "*After 2019 I have worked here.* → Since 2019 I have worked here. / After 2019 I worked here."
+      },
+      {
+        "with": "chase",
+        "sense_id": "s3",
+        "distinction": "chase 是及物动词，直接接追赶对象（chase the dog）；run after / go after 是「朝后追」的短语，after 引出目标。chase 更强调追上并抓住，run after 可以只是跟着跑。",
+        "l1_interference": "*He chased after the thief.* → He chased the thief. / He ran after the thief."
+      },
+      {
+        "with": "as soon as",
+        "sense_id": "s2",
+        "distinction": "after 从句只表先后，可以隔很久；as soon as 带「立刻、不耽搁」。After you finish, call me（做完再打，晚点也行）对 As soon as you finish, call me（一做完就打）。",
+        "l1_interference": "*Call me after you finish, immediately.* → Call me as soon as you finish."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+3+2+3+4+4)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

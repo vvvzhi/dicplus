@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×4 = 134 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×5 = 143 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -74,6 +74,14 @@
 | 组成与包含 | `consist` `comprise` `include` | 三条公式语态互补：`consist of` 必须主动、`comprise` 及物不带 of、`be composed of` 必须被动——`*comprises of*` 与 `*is consisted of*` 是最高频的两个错；`include` 只列部分，不能说成穷尽清单 |
 | 依赖与坚持 | `depend` `rely` `insist` | `depend on` / `rely on` 只配 on，depend 是「离不了」、rely 是「信得过」；`insist on doing`（要求）与 `insist that + 真实时态`（坚称事实）一个是虚拟、一个是陈述 |
 
+扩展集（`tools/batch10.json`）补「时间介词与时间连词」，此前整库已有十个词条在 `contrast` 里引用这些词，却没有一个建档：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 边界与时长 | `until` `by` `for` | 中文一个「到」分成线与点：`until` 是持续到（须配延续动词），`by` 是死线（不要求持续）；`for` 报长度（for six years），`since` 报起点（since 2019）——`*since five years*` 与 `*for 2019*` 都不成立 |
+| 段内与贯穿 | `during` `throughout` `while` | `during` 只保证「期间发生过」（可以一小会儿），`throughout` 是「自始至终无遗漏」；`during` 是介词接名词，`while` 是连词接从句——`*during I was out*` 是两者优点都丢掉 |
+| 顺序与即时 | `before` `after` `as soon as` | `before`/`after` 只排先后、可以隔很久，`as soon as` 带「就在那一刻」；四个时间连词共用「主将从现」，`*as soon as I will get*` 是最高频时态错；`before` 的参照点可移动（two years before），`ago` 只以现在为参照且须跟时长后 |
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -109,6 +117,7 @@ node tools/sample.js --list tools/batch6.json --min-coverage 100   # 第六批�
 node tools/sample.js --list tools/batch7.json --min-coverage 100   # 第七批同样卡 100%
 node tools/sample.js --list tools/batch8.json --min-coverage 100   # 第八批同样卡 100%
 node tools/sample.js --list tools/batch9.json --min-coverage 100   # 第九批同样卡 100%
+node tools/sample.js --list tools/batch10.json --min-coverage 100  # 第十批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -208,6 +217,16 @@ node tools/sample.js --list tools/batch9.json --min-coverage 100   # 第九批�
 这一批的干扰项只按**结构**造：`result in` 的卡放 `result from`，`comprise` 的卡放
 `comprises of`，`insist on` 的卡放 `insist to`。错的时候错的是一整条搭配，不是一个词的语感。
 
+第十批补的是**时间的形状**。此前整库已有十个词条在 `contrast` 里引用
+`until` / `by` / `during` / `throughout` / `before` / `as soon as`，这些词却一个都没建档，
+引用全是单向的——这批补齐，并把时间切成三种形状：
+
+| 维度 | 词 | 考察点 |
+|---|---|---|
+| 边界与时长 | `until` `by` `for` | 中文一个「到」分成线与点：`until` 是一条持续到某点的线，必须配延续动词（`waited until`），`by` 是一个死线、不要求持续（`finish it by Friday`）；写成 `*finish it until Friday*` 的根因就是 finish 撑不起一条线。`for` 报长度、`since` 报起点，`*since five years*` 与 `*for 2019*` 两个方向都错 |
+| 段内与贯穿 | `during` `throughout` `while` | `during` 只保证「期间发生过某事」，可以只是其中一小会儿；`throughout` 是「自始至终、一个角落都不漏」——`it rained twice during the night` 对 `it rained throughout the night`。空间同理：`across` 是横跨的路径，`throughout` 是铺满的每个部分。`during` 是介词接名词、`while` 是连词接从句，`*during I was out*` 把两者优点都丢了 |
+| 顺序与即时 | `before` `after` `as soon as` | `before`/`after` 只排先后、中间可以隔很久，`as soon as` 额外带「就在那一刻、不耽搁」。四个时间连词共用「主将从现」：`I'll call you as soon as I **get** it`，`*as soon as I will get*` 是最高频的时态错。`before` 的参照点可任意移动（`two years before` 以过去某刻为界），`ago` 只以现在为参照且必须跟在时长后 |
+
 ### 语域必须落到「场合」，不只是标签
 
 `register` 的固定集合里有 `俚`、`禁忌`、`古`，但标签本身不告诉学习者**什么时候能用**。
@@ -249,7 +268,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

@@ -1,0 +1,136 @@
+{
+  "headword": "throughout",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "雨下了一整夜，从头到尾没停。说「自始至终贯穿整段」的介词是？",
+      "answer": "throughout",
+      "distractors": [
+        {
+          "word": "during",
+          "why_wrong": "during 只说「期间发生过」，可以只是其中一小会儿"
+        },
+        {
+          "word": "for",
+          "why_wrong": "for the night 表时长，不带「无遗漏」的强调"
+        },
+        {
+          "word": "through",
+          "why_wrong": "through 也可表贯穿，但更口语，且不能修饰 the night 这类时段名词时缺 the"
+        }
+      ],
+      "grading": [
+        "是否给出 throughout",
+        "是否知道强调整段无遗漏",
+        "与 during（某时）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "It rained ____ the night and the roads were flooded by morning.",
+      "answer": "throughout",
+      "distractors": [
+        {
+          "word": "during",
+          "why_wrong": "during 弱化「整夜不停」，此处强调全程"
+        },
+        {
+          "word": "for",
+          "why_wrong": "for the night 可通但不强调无遗漏"
+        },
+        {
+          "word": "over",
+          "why_wrong": "over the night 不表贯穿，over 表覆盖或跨越"
+        }
+      ],
+      "grading": [
+        "throughout + the + 时段",
+        "the 不可省",
+        "强调全程"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说整个面试过程中她一直很镇定，用 throughout。",
+      "answer": "She remained calm throughout the interview.",
+      "distractors": [],
+      "grading": [
+        "throughout + the + 名词",
+        "remained calm 系表结构",
+        "过去式"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "新规将从一月起在全国范围内适用。说「遍及整个空间」，这个介词是？",
+      "answer": "throughout",
+      "distractors": [
+        {
+          "word": "across",
+          "why_wrong": "across 强调横跨的路径，throughout 强调每个部分都覆盖"
+        },
+        {
+          "word": "all",
+          "why_wrong": "all 是限定词，直接修饰名词（all the country 不成立）"
+        },
+        {
+          "word": "within",
+          "why_wrong": "within 是「不越界」，不表遍及"
+        }
+      ],
+      "grading": [
+        "是否给出 throughout",
+        "空间上的全覆盖",
+        "与 across（横跨）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "There were notices posted ____ the building.",
+      "answer": "throughout",
+      "distractors": [
+        {
+          "word": "across",
+          "why_wrong": "across 强调横穿路径，此处是「每个角落都有」"
+        },
+        {
+          "word": "along",
+          "why_wrong": "along 沿一条线，楼里是立体空间"
+        },
+        {
+          "word": "among",
+          "why_wrong": "among 用于可分辨的多个个体，不用于整体空间"
+        }
+      ],
+      "grading": [
+        "throughout + 地点",
+        "表遍及",
+        "与 across（横跨）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说新规明年起在全国适用，用 throughout 表范围。",
+      "answer": "The new rules will apply throughout the country from January.",
+      "distractors": [],
+      "grading": [
+        "throughout the country",
+        "will apply 将来时",
+        "from January 起点"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    }
+  ]
+}

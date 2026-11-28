@@ -1,0 +1,136 @@
+{
+  "headword": "by",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "申请要在三月三十一日前寄出，晚一天就晚了。说「不迟于某个时间」的介词是？",
+      "answer": "by",
+      "distractors": [
+        {
+          "word": "until",
+          "why_wrong": "until 要求前面是持续动作，send 是瞬间动作"
+        },
+        {
+          "word": "before",
+          "why_wrong": "before 不含「含当天」的截止意味，by 才是死线"
+        },
+        {
+          "word": "within",
+          "why_wrong": "within 后面接时长（within a week），不接具体日期"
+        }
+      ],
+      "grading": [
+        "是否给出 by",
+        "是否知道是截止点",
+        "与 until（持续）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "Please send your application ____ 31 March.",
+      "answer": "by",
+      "distractors": [
+        {
+          "word": "until",
+          "why_wrong": "send 是瞬间动作，不能持续到 31 日"
+        },
+        {
+          "word": "within",
+          "why_wrong": "within 后接一段长度，不接具体日期"
+        },
+        {
+          "word": "in",
+          "why_wrong": "in 31 March 会被读成「三月之内」，不含死线意味"
+        }
+      ],
+      "grading": [
+        "by + 时间点",
+        "send 是瞬间动作",
+        "与 within（时长）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说等我们到时会议早就结束了，用 by the time。",
+      "answer": "By the time we arrived, the meeting had already ended.",
+      "distractors": [],
+      "grading": [
+        "By the time + 从句用一般过去时",
+        "主句用过去完成时",
+        "逗号分开从句"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "窗户是被一根掉下来的树枝砸破的。引出「施动者」的介词是？",
+      "answer": "by",
+      "distractors": [
+        {
+          "word": "with",
+          "why_wrong": "with 引出工具（with a stone），施动者用 by"
+        },
+        {
+          "word": "from",
+          "why_wrong": "from 表来源，不引出被动句的施动者"
+        },
+        {
+          "word": "through",
+          "why_wrong": "through 表经由渠道，不用于被动施动者"
+        }
+      ],
+      "grading": [
+        "是否给出 by",
+        "是否知道引出施动者",
+        "与 with（工具）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "You can reach the island only ____ boat.",
+      "answer": "by",
+      "distractors": [
+        {
+          "word": "with",
+          "why_wrong": "with + 冠词 + 工具（with a boat），交通工具用 by"
+        },
+        {
+          "word": "on",
+          "why_wrong": "on a boat 也通但表「在船上」，此处是「乘船这种方式」"
+        },
+        {
+          "word": "through",
+          "why_wrong": "through 表经由通道，不表交通方式"
+        }
+      ],
+      "grading": [
+        "by + 裸名词表交通方式",
+        "不加冠词",
+        "与 with/on 区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说我通过一个朋友拿到了票，用 by 或 through 的正确选择。",
+      "answer": "I got the ticket through a friend.",
+      "distractors": [],
+      "grading": [
+        "人被中介用 through",
+        "by a friend 会被读成施动者",
+        "got the ticket 时态"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    }
+  ]
+}

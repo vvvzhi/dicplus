@@ -1,0 +1,201 @@
+{
+  "headword": "for",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "她在里斯本住了六年。说「持续多久」，需要介词加时长，这个介词是？",
+      "answer": "for",
+      "distractors": [
+        {
+          "word": "since",
+          "why_wrong": "since 后面接起点（since 2019），不接长度"
+        },
+        {
+          "word": "during",
+          "why_wrong": "during 后接时段名词（during the war），不接时长"
+        },
+        {
+          "word": "in",
+          "why_wrong": "in six years 会被读成「六年之后」"
+        }
+      ],
+      "grading": [
+        "是否给出 for",
+        "是否知道后接时长",
+        "与 since（起点）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "She has lived in Lisbon ____ six years.",
+      "answer": "for",
+      "distractors": [
+        {
+          "word": "since",
+          "why_wrong": "since 后接起点，six years 是长度"
+        },
+        {
+          "word": "during",
+          "why_wrong": "during 后接名词性时段，不接数字长度"
+        },
+        {
+          "word": "in",
+          "why_wrong": "in six years 表「六年内/六年后」，与现在完成时不搭"
+        }
+      ],
+      "grading": [
+        "for + 时长",
+        "现在完成时 has lived",
+        "与 since 的分工"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说我们在雨里站了将近一个小时，用 for。",
+      "answer": "We stood in the rain for nearly an hour.",
+      "distractors": [],
+      "grading": [
+        "for + 时长",
+        "nearly 修饰 an hour",
+        "stood 过去式"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我给我妹妹买了这本词典。引出「给谁」的介词是？",
+      "answer": "for",
+      "distractors": [
+        {
+          "word": "to",
+          "why_wrong": "buy sth to sb 不成立，给某人买东西用 for"
+        },
+        {
+          "word": "with",
+          "why_wrong": "with 表伴随或用具，不表受益者"
+        },
+        {
+          "word": "by",
+          "why_wrong": "by 表施动者或手段，不引出受益对象"
+        }
+      ],
+      "grading": [
+        "是否给出 for",
+        "buy sth for sb 结构",
+        "与 to（give sth to sb）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "We stopped ____ a coffee on the way home.",
+      "answer": "for",
+      "distractors": [
+        {
+          "word": "to",
+          "why_wrong": "to a coffee 不成立，to 后须接动词原形"
+        },
+        {
+          "word": "at",
+          "why_wrong": "at a coffee 不成立，coffee 不是地点"
+        },
+        {
+          "word": "in",
+          "why_wrong": "in a coffee 不成立"
+        }
+      ],
+      "grading": [
+        "for + 名词表目的",
+        "stop for a coffee 固定搭配",
+        "与 stop to buy 区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说这本词典是给我妹妹买的，用 buy sth for sb。",
+      "answer": "I bought this dictionary for my sister.",
+      "distractors": [],
+      "grading": [
+        "buy sth for sb",
+        "bought 过去式",
+        "for 后接受益者"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "我把那辆自行车卖了八十镑。引出「以什么价钱」的介词是？",
+      "answer": "for",
+      "distractors": [
+        {
+          "word": "at",
+          "why_wrong": "at 表价格点时多用于 at a low price，卖多少钱用 for"
+        },
+        {
+          "word": "with",
+          "why_wrong": "with 表伴随或用具，不引出成交价"
+        },
+        {
+          "word": "in",
+          "why_wrong": "in 表货币单位（in pounds），不引出金额"
+        }
+      ],
+      "grading": [
+        "是否给出 for",
+        "sell sth for + 价格",
+        "与 in（货币单位）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "You can get a decent meal here ____ under ten euros.",
+      "answer": "for",
+      "distractors": [
+        {
+          "word": "with",
+          "why_wrong": "with under ten euros 不表价钱"
+        },
+        {
+          "word": "by",
+          "why_wrong": "by 不引出成交价"
+        },
+        {
+          "word": "at",
+          "why_wrong": "at 需配 price，不能直接接金额"
+        }
+      ],
+      "grading": [
+        "for + 金额表交换",
+        "under 修饰金额",
+        "与 at a price 区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s3"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说这辆车我花了两千镑买下，用 pay 的正确公式。",
+      "answer": "I paid two thousand pounds for the car.",
+      "distractors": [],
+      "grading": [
+        "pay + 钱 + for + 物",
+        "不写 pay for two thousand",
+        "过去式 paid"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s3"
+    }
+  ]
+}
