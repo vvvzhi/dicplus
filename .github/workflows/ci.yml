@@ -69,3 +69,6 @@ jobs:
 
       - name: 扩展集抽检（batch15，覆盖率 100%，0 否决）
         run: node tools/sample.js --list tools/batch15.json --min-coverage 100
+
+      - name: 扩展集抽检（batch16，覆盖率 100%，0 否决）
+        run: node tools/sample.js --list tools/batch16.json --min-coverage 100

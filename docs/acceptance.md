@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×10 = 188 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×11 = 197 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -124,6 +124,15 @@
 | 建立与承受 | `set up` `put up with` | `set` 是把一个参数调到指定值（set the alarm for six），`set up` 是把整套东西装好建起来；`put up with` 是「忍受」，后面接名词或动名词（put up with waiting），不接不定式。两个都有 up，但 `set up` 的宾语是被建的东西，`put up with` 的 with 后面是要忍的事 |
 | 成长与查找 | `grow up` `look up` `be used to` | `grow up` 是不及物、主语是长大的孩子，`bring up` 是及物、主语是养育孩子的父母，中文「我是在北京长大的」用 grow up。中文一个「查」在英文分三种：look for（在找，没找到）、look up（查已有记录，查出结果）、come across（偶然碰到）。`used to do`（过去常做）、`be used to doing`（现在习惯了）、`be used to do`（被用来做）三组同形异义，靠「有没有 be + to 后接原形还是 -ing」两道题全分开 |
 
+扩展集（`tools/batch16.json`）补「高频辨析缺口层」。前十五批补完了实词主干、功能词与短语动词，按 `coverage` 的「缺得最多优先」排序，整库仍有一批高频基础词被 `contrast` 反复引用却查不到：`a little`（3 处）、`a lot of`（3 处）、`look for`（3 处）、`a few`（2 处）、`look`（2 处）、`speak`（2 处）、`barely`（2 处）、`just`（2 处）、`perhaps`（2 处）。九个词全部是 2-3 处缺口的节点，且各自带一整族易混词：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 数量表达 | `a little` `a lot of` `a few` | `a little`（有一点，不可数）与 `little`（几乎没有）只差一个冠词；`a few`（有几个，可数复数）与 `few`（几乎没有）同理。中文「一点/几乎没有」靠语气，英文靠冠词；`a lot of` 可数不可数通吃，`many` 只管可数复数、`much` 只管不可数且多用于否定疑问 |
+| 看与找 | `look for` `look` | 中文一个「找」在英文分四种：look for（在找，没找到）、look up（查已知答案的记录）、look into（调查未解疑点）、come across（偶然碰到）。`look` 是不及物地把目光投向（看画用 look at），`see` 是及物看见结果，`watch` 是盯住会动的东西（看电视用 watch）；look 作系动词又表示「看起来」（look tired） |
+| 说话与传达 | `speak` | 中文「说」覆盖三种情况：speak 管动作和能力（speak English），say 管内容、必须接宾语（say something），tell 管传达对象、接双宾语（tell me a story）。speak 在正式场合又是「发言、演讲」（speak at the conference） |
+| 程度与推测 | `barely` `just` `perhaps` | `barely` / `hardly` 自带否定「几乎不」，不能再加 not；`almost` 是肯定的「几乎」，方向相反。`just` 同时管「刚刚」（与 already 区分）和「仅仅」（等于 only，与 barely enough「勉强够」区分）。`perhaps` / `maybe` / `probably` 排成把握程度递增的一条线，语体从正式到口语 |
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -165,6 +174,7 @@ node tools/sample.js --list tools/batch12.json --min-coverage 100  # 第十二�
 node tools/sample.js --list tools/batch13.json --min-coverage 100  # 第十三批同样卡 100%
 node tools/sample.js --list tools/batch14.json --min-coverage 100  # 第十四批同样卡 100%
 node tools/sample.js --list tools/batch15.json --min-coverage 100  # 第十五批同样卡 100%
+node tools/sample.js --list tools/batch16.json --min-coverage 100  # 第十六批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -315,7 +325,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

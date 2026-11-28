@@ -1,0 +1,71 @@
+{
+  "headword": "look for",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我在找钥匙」——强调找的过程、不保证找到，用哪个短语？",
+      "answer": "look for",
+      "distractors": [
+        {
+          "word": "find",
+          "why_wrong": "find 强调找到的结果，不是过程"
+        },
+        {
+          "word": "look up",
+          "why_wrong": "look up 是查已知答案的记录（查单词）"
+        },
+        {
+          "word": "come across",
+          "why_wrong": "come across 是偶然碰到，事先没找"
+        }
+      ],
+      "grading": [
+        "是否给出 look for",
+        "强调过程而非结果",
+        "与 find 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I'm ____ my keys, have you seen them?",
+      "answer": "looking for",
+      "distractors": [
+        {
+          "word": "finding",
+          "why_wrong": "finding 表结果，与 have you seen them（还在找）矛盾"
+        },
+        {
+          "word": "looking up",
+          "why_wrong": "looking up 是查记录，不是找丢失的东西"
+        },
+        {
+          "word": "looking into",
+          "why_wrong": "looking into 是调查疑点，不接 keys"
+        }
+      ],
+      "grading": [
+        "look for + 宾语",
+        "进行时表示过程",
+        "与 find 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她在找一份新工作，用 look for。",
+      "answer": "She is looking for a new job.",
+      "distractors": [],
+      "grading": [
+        "look for + a new job",
+        "进行时",
+        "与 find 的结果区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

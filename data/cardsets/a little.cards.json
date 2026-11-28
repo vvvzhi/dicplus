@@ -1,0 +1,71 @@
+{
+  "headword": "a little",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「冰箱里还剩一点牛奶」——肯定含义「有一点」修饰不可数名词，用哪个短语？",
+      "answer": "a little",
+      "distractors": [
+        {
+          "word": "little",
+          "why_wrong": "little 不带冠词是否定含义「几乎没有」"
+        },
+        {
+          "word": "a few",
+          "why_wrong": "a few 修饰可数名词复数，不修饰 milk"
+        },
+        {
+          "word": "a lot of",
+          "why_wrong": "a lot of 是「大量」，与「一点」量级相反"
+        }
+      ],
+      "grading": [
+        "是否给出 a little",
+        "肯定含义要带冠词 a",
+        "修饰不可数名词"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There's ____ milk left in the fridge, so we can make tea.",
+      "answer": "a little",
+      "distractors": [
+        {
+          "word": "little",
+          "why_wrong": "little 表「几乎没有」，与 so we can make tea 矛盾"
+        },
+        {
+          "word": "a few",
+          "why_wrong": "a few 不能修饰不可数名词 milk"
+        },
+        {
+          "word": "many",
+          "why_wrong": "many 只修饰可数名词复数"
+        }
+      ],
+      "grading": [
+        "a little + 不可数名词",
+        "肯定含义与后文语义一致",
+        "冠词不能丢"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说你旅行后有点累，用 a little。",
+      "answer": "I'm a little tired after the trip.",
+      "distractors": [],
+      "grading": [
+        "a little 修饰形容词",
+        "后接形容词原形 tired",
+        "等于 a bit"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

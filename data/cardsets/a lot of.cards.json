@@ -1,0 +1,71 @@
+{
+  "headword": "a lot of",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她在学校有很多朋友」——口语里可数不可数都能修饰的「许多」，用哪个短语？",
+      "answer": "a lot of",
+      "distractors": [
+        {
+          "word": "many",
+          "why_wrong": "many 只修饰可数名词复数，不修饰不可数名词"
+        },
+        {
+          "word": "much",
+          "why_wrong": "much 只修饰不可数名词，肯定句很少用"
+        },
+        {
+          "word": "a little",
+          "why_wrong": "a little 是「一点」，量级相反"
+        }
+      ],
+      "grading": [
+        "是否给出 a lot of",
+        "可数不可数都能接",
+        "与 many/much 的适用面区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We drank ____ water after the game.",
+      "answer": "a lot of",
+      "distractors": [
+        {
+          "word": "many",
+          "why_wrong": "many 不能修饰不可数名词 water"
+        },
+        {
+          "word": "a few",
+          "why_wrong": "a few 修饰可数名词复数"
+        },
+        {
+          "word": "few",
+          "why_wrong": "few 修饰可数名词复数且是否定含义"
+        }
+      ],
+      "grading": [
+        "a lot of + 不可数名词",
+        "与 many 的可数限制区分",
+        "肯定句自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说你今天有很多时间，用 a lot of。",
+      "answer": "I have a lot of time today.",
+      "distractors": [],
+      "grading": [
+        "a lot of + 不可数名词 time",
+        "肯定句不用 much",
+        "语序自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

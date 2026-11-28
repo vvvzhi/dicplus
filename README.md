@@ -55,6 +55,7 @@ tools/batch12.json           扩展集词表（9 词 / 3 维度：建议与消�
 tools/batch13.json           扩展集词表（9 词 / 3 维度：并列与转折、因果与承接、时间与比较）
 tools/batch14.json           扩展集词表（9 词 / 4 维度：地点基点、方向与两端、伴随与有无、相似与排除）
 tools/batch15.json           扩展集词表（9 词 / 4 维度：放弃与坚持、产出与出现、建立与承受、成长与查找）
+tools/batch16.json           扩展集词表（9 词 / 4 维度：数量表达、看与找、说话与传达、程度与推测）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -78,6 +79,7 @@ node tools/sample.js --list tools/batch12.json --min-coverage 100  # 第十二�
 node tools/sample.js --list tools/batch13.json --min-coverage 100  # 第十三批 9 词
 node tools/sample.js --list tools/batch14.json --min-coverage 100  # 第十四批 9 词
 node tools/sample.js --list tools/batch15.json --min-coverage 100  # 第十五批 9 词
+node tools/sample.js --list tools/batch16.json --min-coverage 100  # 第十六批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -89,9 +91,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十七条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十八条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -113,7 +115,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（二十八处值得注意的地方）
+## 设计取舍（二十九处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -411,6 +413,24 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     这批有五张卡撞上这条线，最后都改成让答案带上完整短语（`give up on`、
     `come across as`、`be used to do`），而不是去改校验器——
     **答案里带出词头，卡片才真的属于这个词**。
+
+29. **冠词和否定词是语法，不是修饰语** 第十六批按「缺得最多优先」补了九个
+    高频基础词：`a little` / `a lot of` / `a few`（各被 3 处引用）、`look for`
+    （3 处）、`look` / `speak` / `barely` / `just` / `perhaps`（各 2 处）。
+    第一批结论来自数量表达：**一个 `a` 把否定翻成肯定**。`a little`（有一点）
+    与 `little`（几乎没有）、`a few`（有几个）与 `few`（几乎没有）只差一个冠词，
+    中文「一点水」要靠语气判断，英文把肯定/否定编进了冠词；而 `a little` 管不可数、
+    `a few` 管可数，`a lot of` 则不分可数不可数通吃。第二个结论来自「看」：
+    **中文一个动词在英文按「动作/结果/对象」劈开**。look 是不及物地把目光投过去
+    （看画用 look at），see 是及物地看见结果，watch 是盯住会动的东西（看电视用 watch）；
+    「找」又分 look for（在找，没找到）、look up（查记录）、look into（查疑点）、
+    come across（偶然碰到）。第三个结论来自程度词：**否定可以藏在词里**。`barely`
+    和 `hardly` 自带否定，不能再加 not；`almost` 是肯定的「几乎」，方向相反。
+    `just` 则同时管「刚刚」和「仅仅」两条线——前者与 already（比预想早）对，
+    后者与 barely（勉强够）对。`perhaps` / `maybe` / `probably` 排成把握程度递增的
+    一条线，语体从正式到口语。这批卡按 `pos` 收紧后的 schema 写：
+    词性必须是 `det.` / `v.` / `adv.` 这类带点缩写，写 `determiner` / `verb`
+    直接 error；`frequency.band` 也没有 `top2000` 这一档。
 
 ## 扩展方向
 

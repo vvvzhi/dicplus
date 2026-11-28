@@ -1,0 +1,71 @@
+{
+  "headword": "barely",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「噪音太大，我几乎听不见」——本身带否定含义的「几乎不」，用哪个词？",
+      "answer": "barely",
+      "distractors": [
+        {
+          "word": "almost",
+          "why_wrong": "almost 是肯定的「几乎」，方向相反"
+        },
+        {
+          "word": "fully",
+          "why_wrong": "fully 是「完全地」，与「几乎不」方向相反"
+        },
+        {
+          "word": "just",
+          "why_wrong": "just 是「刚刚/仅仅」，不含否定"
+        }
+      ],
+      "grading": [
+        "是否给出 barely",
+        "本身带否定含义",
+        "不能再加 not"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I could ____ hear him over the noise.",
+      "answer": "barely",
+      "distractors": [
+        {
+          "word": "almost",
+          "why_wrong": "almost hear 是「几乎听见」，与 noise 矛盾"
+        },
+        {
+          "word": "not",
+          "why_wrong": "barely 自带否定，不能写成 could not barely"
+        },
+        {
+          "word": "just",
+          "why_wrong": "just hear 意思不通"
+        }
+      ],
+      "grading": [
+        "barely + 动词原形",
+        "否定含义已包含",
+        "与 almost 的方向区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说他勉强通过了考试，用 barely。",
+      "answer": "He barely passed the exam.",
+      "distractors": [],
+      "grading": [
+        "barely + 动词",
+        "「勉强」含义",
+        "不加 not"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

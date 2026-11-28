@@ -1,0 +1,115 @@
+{
+  "headword": "perhaps",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/pəˈhæps/",
+    "amE": "/pərˈhæps/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "degree and probability",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to show that something is possible but not certain",
+      "definition_zh": "也许、或许（把握不大，正式语体）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "Perhaps + 句子",
+          "perhaps not",
+          "perhaps the best"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Perhaps he forgot about the meeting.",
+          "zh": "也许他忘了开会这件事。",
+          "context": "推测"
+        },
+        {
+          "en": "It's perhaps the best answer we have.",
+          "zh": "这或许是我们最好的答案。",
+          "context": "评价"
+        }
+      ],
+      "chunks": [
+        "perhaps not",
+        "perhaps the best",
+        "perhaps because",
+        "perhaps so"
+      ],
+      "translation_type": "近义词",
+      "note": "perhaps 是「也许」，比 maybe 正式，常放句首（Perhaps he forgot）。maybe 更口语，也常放句首。probably 是「很可能」，把握程度比 perhaps 大得多。三个词都表达不确定，但把握程度和语体不同。"
+    }
+  ],
+  "memory": {
+    "core_image": "手指在几个可能性上犹豫地点了一下。",
+    "mnemonic": {
+      "text": "三个「可能」排成一条把握程度的线：perhaps（也许，把握小、正式）→ maybe（也许，把握小、口语）→ probably（很可能，把握大）。perhaps 源自「by happen」这样的偶然意味，语气文雅；maybe 是口语的「maybe」。中文「也许/大概」不区分语体，英文要按场合选。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "maybe",
+        "possibly",
+        "perhaps"
+      ],
+      "antonyms": [
+        "certainly",
+        "definitely"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "per（通过）+ hap（偶然、机会）+ -s（副词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "maybe",
+        "sense_id": "s1",
+        "distinction": "perhaps 和 maybe 都是「也许」，把握程度相近，但 perhaps 更正式、书面，maybe 更口语。正式文章用 perhaps，日常对话用 maybe。中文「也许」两个都能翻，语体不同。",
+        "l1_interference": "*Maybe the committee will reconsider.*（正式公文语境）→ Perhaps the committee will reconsider."
+      },
+      {
+        "with": "probably",
+        "sense_id": "s1",
+        "distinction": "perhaps 是「也许」（把握小，可能这样也可能不这样），probably 是「很可能」（把握大，大概率是这样）。中文「也许」和「大概」语气不同，英文不能混。",
+        "l1_interference": "*Perhaps he's at home, his car is outside.*（把握很大）→ He's probably at home, his car is outside."
+      },
+      {
+        "with": "maybe",
+        "sense_id": "s1",
+        "distinction": "maybe 可以单独成句回答（Maybe.），perhaps 一般不这么用。日常口语里单独回一句「也许吧」用 maybe，不用 perhaps。",
+        "l1_interference": "*— Are you coming? — Perhaps.* → — Are you coming? — Maybe."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(2+3+2+2+2+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

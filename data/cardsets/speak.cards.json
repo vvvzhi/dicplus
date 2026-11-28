@@ -1,0 +1,136 @@
+{
+  "headword": "speak",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她能说三种语言」——强调语言能力的动词，用哪个词？",
+      "answer": "speak",
+      "distractors": [
+        {
+          "word": "say",
+          "why_wrong": "say 强调说的内容，必须接宾语"
+        },
+        {
+          "word": "tell",
+          "why_wrong": "tell 强调告诉某人，接双宾语"
+        },
+        {
+          "word": "talk",
+          "why_wrong": "talk 是闲聊，不用来表达能力"
+        }
+      ],
+      "grading": [
+        "是否给出 speak",
+        "接语言名称",
+        "与 say/tell 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ three languages fluently.",
+      "answer": "speaks",
+      "distractors": [
+        {
+          "word": "says",
+          "why_wrong": "say 后接说的内容，不接语言名称"
+        },
+        {
+          "word": "tells",
+          "why_wrong": "tell 需要双宾语，不接语言名称"
+        },
+        {
+          "word": "talks",
+          "why_wrong": "talk 表达能力要用 speak"
+        }
+      ],
+      "grading": [
+        "speak + 语言",
+        "第三人称单数 speaks",
+        "fluently 搭配"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句请求别人说慢一点，用 speak。",
+      "answer": "Could you speak more slowly, please?",
+      "distractors": [],
+      "grading": [
+        "speak 表说话的动作",
+        "more slowly 比较级",
+        "礼貌请求句式"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「市长在开幕式上发了言」——正式场合讲话，用哪个词？",
+      "answer": "speak",
+      "distractors": [
+        {
+          "word": "say",
+          "why_wrong": "say 指随口说内容，不指正式发言"
+        },
+        {
+          "word": "tell",
+          "why_wrong": "tell 是告诉某人，不用于台上发言"
+        },
+        {
+          "word": "talk",
+          "why_wrong": "talk 是随意交谈，不用于正式演讲"
+        }
+      ],
+      "grading": [
+        "是否给出 speak",
+        "正式发言语境",
+        "与 say 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The mayor ____ at the opening ceremony.",
+      "answer": "spoke",
+      "distractors": [
+        {
+          "word": "said",
+          "why_wrong": "say 是及物动词，不接 at 表场合"
+        },
+        {
+          "word": "told",
+          "why_wrong": "tell 需要宾语，不能直接接 at"
+        },
+        {
+          "word": "talked",
+          "why_wrong": "talk 随意交谈，不用在正式发言场合"
+        }
+      ],
+      "grading": [
+        "speak at + 场合",
+        "过去式 spoke",
+        "正式语体"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说她讲了教育的重要性，用 speak about。",
+      "answer": "She spoke about the importance of education.",
+      "distractors": [],
+      "grading": [
+        "speak about + 话题",
+        "过去式 spoke",
+        "the importance of 搭配"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

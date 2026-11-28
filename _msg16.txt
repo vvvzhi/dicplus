@@ -1,0 +1,32 @@
+第十六批：高频辨析缺口层（9 词 / 12 义项 / 36 卡）
+
+按 coverage 的「缺得最多优先」排序，补九个被 contrast 反复引用却无词条的
+高频基础词：a little / a lot of / look for（各 3 处），a few / look / speak /
+barely / just / perhaps（各 2 处）。
+
+四个维度：
+- 数量表达（a little / a lot of / a few）：a little 与 little、a few 与 few
+  只差一个冠词，肯定/否定靠冠词；a little 管不可数、a few 管可数复数、
+  a lot of 通吃。
+- 看与找（look for / look）：中文一个「找」在英文分 look for（在找）、
+  look up（查记录）、look into（查疑点）、come across（偶然碰到）；
+  look（不及物动作）/ see（及物结果）/ watch（盯住会动的东西）。
+- 说话与传达（speak）：speak 管动作能力、say 管内容接宾语、tell 管对象接双宾语。
+- 程度与推测（barely / just / perhaps）：barely 自带否定、almost 肯定方向相反；
+  just 同时管「刚刚」和「仅仅」；perhaps/maybe/probably 把握程度递增。
+
+跨文件补齐三处辨析回指：a little 补 a lot of、a lot of 补 deal、
+look for 补 look，checkContrastSymmetry 归零。
+
+踩到的 schema 约束：pos 必须是带点缩写（det./v./adv.），写 determiner/verb
+直接 error；frequency.band 没有 top2000 档，perhaps 改 top3000；
+look for 的 definition_zh「强调找的过程」触发空转释义 warning，改成可操作表述。
+
+整库：197 词条 / 436 义项 / 1308 卡。
+validate 394 文件 0 error 0 warning；node --test 312 pass（Node 24 与 22.13
+各一次）；coverage 三态各 436/436 = 100%、worstSenses 为空；
+sample batch16 9/9；export --all 1308 卡 / 654.8 KB 且 verify_apkg.py 全过。
+
+CI 加第十八步 batch16 抽检；README 加目录树/快速开始/十八条/设计取舍第 29
+条「冠词和否定词是语法，不是修饰语」；docs/acceptance.md 口径 188→197、
+补第十六批四维度表与门槛与回归清单。

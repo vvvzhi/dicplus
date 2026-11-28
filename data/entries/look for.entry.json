@@ -1,0 +1,141 @@
+{
+  "headword": "look for",
+  "pos_forms": [
+    {
+      "form": "looked for",
+      "tag": "past"
+    },
+    {
+      "form": "looking for",
+      "tag": "ing"
+    },
+    {
+      "form": "looks for",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌlʊk ˈfɔː/",
+    "amE": "/ˌlʊk ˈfɔːr/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "search and discovery",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to try to find someone or something, without knowing where they are",
+      "definition_zh": "寻找（花时间去找丢失的东西或机会，不保证找到）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "look for sb/sth",
+          "be looking for sth",
+          "look for a job"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I'm looking for my keys, have you seen them?",
+          "zh": "我在找钥匙，你看见了吗？",
+          "context": "找东西"
+        },
+        {
+          "en": "She is looking for a new job.",
+          "zh": "她在找一份新工作。",
+          "context": "谈求职"
+        }
+      ],
+      "chunks": [
+        "look for keys",
+        "look for a job",
+        "look for a place",
+        "be looking for"
+      ],
+      "translation_type": "近义词",
+      "note": "look for 强调「找的过程」，不保证找到（I'm looking for my keys 还在找）。find 强调「找到的结果」（I found my keys 找到了）。中文「找」一个字既指过程又指结果，英文要靠 look for 与 find 分开。"
+    }
+  ],
+  "memory": {
+    "core_image": "低着头翻遍口袋，眼睛在四处搜。",
+    "mnemonic": {
+      "text": "中文一个「查/找」在英文分四种：look for（在找，还没找到）、look up（查已知答案的记录，比如查单词）、look into（调查还没答案的疑点）、come across（偶然碰到，事先没找）。for 是朝着可能存在的东西去找，up 是朝上翻记录，into 是往里钻，across 是正好撞上。介词就是方向。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "search for",
+        "seek"
+      ],
+      "antonyms": [
+        "find"
+      ],
+      "hyponyms": [
+        "look into",
+        "look up"
+      ],
+      "derivatives": [],
+      "root_affix": "look（看）+ for（朝着、为了）"
+    },
+    "contrast": [
+      {
+        "with": "find",
+        "sense_id": "s1",
+        "distinction": "look for 是找的过程，不保证有结果（I'm looking for my keys 还在找）；find 是找到的结果（I found my keys 找到了）。中文「找」兼指两者，英文必须分开。",
+        "l1_interference": "*I'm finding my keys, can you help?* → I'm looking for my keys, can you help?"
+      },
+      {
+        "with": "look up",
+        "sense_id": "s1",
+        "distinction": "look for 找的是丢失的东西或机会，不知道答案；look up 查的是已知答案的记录（查单词、查电话），答案在记录里。翻字典是 look up，翻口袋找钥匙是 look for。",
+        "l1_interference": "*I looked for the word in the dictionary.* → I looked the word up in the dictionary."
+      },
+      {
+        "with": "look into",
+        "sense_id": "s1",
+        "distinction": "look for 找的是具体的东西或人；look into 调查的是事件、投诉、疑点，抽象得多。找钥匙用 look for，查投诉用 look into。",
+        "l1_interference": "*We are looking for the complaint seriously.* → We are looking into the complaint seriously."
+      },
+      {
+        "with": "come across",
+        "sense_id": "s1",
+        "distinction": "look for 是刻意地找、事先有目标；come across 是偶然碰到、事先没找。找钥匙是 look for，翻旧箱子翻到合同是 come across。",
+        "l1_interference": "*I came across my keys all morning and still can't find them.*（想说「找了一上午」）→ I looked for my keys all morning and still can't find them."
+      },
+      {
+        "with": "look",
+        "sense_id": "s1",
+        "distinction": "look 单独是「把目光投过去」（look at the picture），look for 是「寻找」（look for my keys）。中文「看」和「找」是两个字，英文靠介词 for 连接。",
+        "l1_interference": "*I'm looking my keys.* → I'm looking for my keys."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

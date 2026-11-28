@@ -1,0 +1,71 @@
+{
+  "headword": "perhaps",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「也许他忘了开会」——正式语体的「也许」，用哪个词？",
+      "answer": "perhaps",
+      "distractors": [
+        {
+          "word": "possibly",
+          "why_wrong": "possibly 语气更弱，强调客观可能性而非委婉推测"
+        },
+        {
+          "word": "probably",
+          "why_wrong": "probably 是「很可能」，把握大得多"
+        },
+        {
+          "word": "certainly",
+          "why_wrong": "certainly 是「当然」，表示确定"
+        }
+      ],
+      "grading": [
+        "是否给出 perhaps",
+        "把握不大",
+        "正式语体"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ he forgot about the meeting.",
+      "answer": "Perhaps",
+      "distractors": [
+        {
+          "word": "Probably",
+          "why_wrong": "probably 把握大，与「忘了」的推测语气不符"
+        },
+        {
+          "word": "Certainly",
+          "why_wrong": "certainly 表确定，与推测矛盾"
+        },
+        {
+          "word": "Hardly",
+          "why_wrong": "hardly 是「几乎不」，不用于推测句首"
+        }
+      ],
+      "grading": [
+        "perhaps 放句首",
+        "句首大写",
+        "后接完整句子"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说这或许是我们最好的答案，用 perhaps。",
+      "answer": "It's perhaps the best answer we have.",
+      "distractors": [],
+      "grading": [
+        "perhaps 表也许",
+        "插入句中位置",
+        "the best answer 搭配"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

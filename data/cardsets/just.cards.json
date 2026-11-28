@@ -1,0 +1,136 @@
+{
+  "headword": "just",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我刚在走廊看见他」——表示时间很近的「刚刚」，用哪个词？",
+      "answer": "just",
+      "distractors": [
+        {
+          "word": "already",
+          "why_wrong": "already 是「已经」，强调比预期早"
+        },
+        {
+          "word": "only",
+          "why_wrong": "only 是「仅仅」，限定数量而非时间"
+        },
+        {
+          "word": "barely",
+          "why_wrong": "barely 是「几乎不」，含否定"
+        }
+      ],
+      "grading": [
+        "是否给出 just",
+        "表时间很近",
+        "与 already 的语气区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She has ____ finished her homework.",
+      "answer": "just",
+      "distractors": [
+        {
+          "word": "already",
+          "why_wrong": "already 强调「比预想早」，此处只是说刚做完"
+        },
+        {
+          "word": "only",
+          "why_wrong": "only finished 语义不通"
+        },
+        {
+          "word": "barely",
+          "why_wrong": "barely finished 是「差点没做完」，与句意不符"
+        }
+      ],
+      "grading": [
+        "have just done 结构",
+        "现在完成时",
+        "与 already 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说你刚看见他，用 just。",
+      "answer": "I just saw him in the corridor.",
+      "distractors": [],
+      "grading": [
+        "just 表刚刚",
+        "一般过去时 saw",
+        "与 already 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他只是个孩子」——表示「仅仅」的口语说法，用哪个词？",
+      "answer": "just",
+      "distractors": [
+        {
+          "word": "already",
+          "why_wrong": "already 是「已经」，不表限定"
+        },
+        {
+          "word": "barely",
+          "why_wrong": "barely 是「几乎不」，含否定"
+        },
+        {
+          "word": "almost",
+          "why_wrong": "almost 是「几乎」，不表「仅仅」"
+        }
+      ],
+      "grading": [
+        "是否给出 just",
+        "等于 only",
+        "口语色彩"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He's ____ a kid, don't be too hard on him.",
+      "answer": "just",
+      "distractors": [
+        {
+          "word": "already",
+          "why_wrong": "already a kid 语义不通"
+        },
+        {
+          "word": "barely",
+          "why_wrong": "barely a kid 是「几乎不算孩子」，与句意相反"
+        },
+        {
+          "word": "almost",
+          "why_wrong": "almost a kid 是「几乎是个孩子」，与「只是个孩子」不同"
+        }
+      ],
+      "grading": [
+        "just + 名词短语",
+        "等于 only",
+        "口语语气"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说只需要几分钟，用 just。",
+      "answer": "It will take just a few minutes.",
+      "distractors": [],
+      "grading": [
+        "just 表仅仅",
+        "a few + 可数名词复数",
+        "与 barely enough 的区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

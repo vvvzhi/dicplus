@@ -1,0 +1,136 @@
+{
+  "headword": "look",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「看墙上的那幅画」——不及物地把目光投向，接宾语要加 at，用哪个词？",
+      "answer": "look",
+      "distractors": [
+        {
+          "word": "see",
+          "why_wrong": "see 是及物动词，强调看见的结果"
+        },
+        {
+          "word": "watch",
+          "why_wrong": "watch 是持续观看会动的东西"
+        },
+        {
+          "word": "look for",
+          "why_wrong": "look for 是寻找，不是单纯地看"
+        }
+      ],
+      "grading": [
+        "是否给出 look",
+        "不及物动词接宾语要加 at",
+        "与 see 的动作/结果区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ at the picture on the wall.",
+      "answer": "Look",
+      "distractors": [
+        {
+          "word": "See",
+          "why_wrong": "see 是及物动词，不接 at"
+        },
+        {
+          "word": "Watch",
+          "why_wrong": "watch 是及物动词，不接 at"
+        },
+        {
+          "word": "Look for",
+          "why_wrong": "look for 是寻找，与 at the picture 不搭"
+        }
+      ],
+      "grading": [
+        "look at + 宾语",
+        "祈使句动词原形开头",
+        "句首大写"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句提醒别人看墙上那幅画，用 look at。",
+      "answer": "Look at the picture on the wall.",
+      "distractors": [],
+      "grading": [
+        "look at + 宾语",
+        "祈使句",
+        "与 see 的结果区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「你看起来很累」——表示给人什么印象的系动词，用哪个词？",
+      "answer": "look",
+      "distractors": [
+        {
+          "word": "seem",
+          "why_wrong": "seem 是更通用的「似乎」，不强调肉眼所见"
+        },
+        {
+          "word": "see",
+          "why_wrong": "see 是看见结果的及物动词，不是系动词"
+        },
+        {
+          "word": "watch",
+          "why_wrong": "watch 是观看，不能接形容词"
+        }
+      ],
+      "grading": [
+        "是否给出 look",
+        "系动词后接形容词",
+        "与 seem 的语感区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "You ____ tired, did you sleep well?",
+      "answer": "look",
+      "distractors": [
+        {
+          "word": "see",
+          "why_wrong": "see 不能作系动词接形容词 tired"
+        },
+        {
+          "word": "watch",
+          "why_wrong": "watch 是及物动词，不接形容词"
+        },
+        {
+          "word": "look like",
+          "why_wrong": "look like 后接名词，不接形容词"
+        }
+      ],
+      "grading": [
+        "look + 形容词",
+        "系动词用法",
+        "与 look like + 名词的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说那栋房子看起来像座城堡，用 look like。",
+      "answer": "That house looks like a castle.",
+      "distractors": [],
+      "grading": [
+        "look like + 名词",
+        "第三人称单数 looks",
+        "与 look + 形容词的区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

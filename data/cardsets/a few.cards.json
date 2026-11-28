@@ -1,0 +1,71 @@
+{
+  "headword": "a few",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我包里有几个苹果」——肯定含义「有几个」修饰可数名词复数，用哪个短语？",
+      "answer": "a few",
+      "distractors": [
+        {
+          "word": "few",
+          "why_wrong": "few 不带冠词是否定含义「几乎没有」"
+        },
+        {
+          "word": "a little",
+          "why_wrong": "a little 修饰不可数名词，不修饰 apples"
+        },
+        {
+          "word": "a lot of",
+          "why_wrong": "a lot of 是「大量」，与「几个」量级不同"
+        }
+      ],
+      "grading": [
+        "是否给出 a few",
+        "肯定含义要带冠词 a",
+        "修饰可数名词复数"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I have ____ apples in my bag.",
+      "answer": "a few",
+      "distractors": [
+        {
+          "word": "few",
+          "why_wrong": "few 表「几乎没有」，与句意「有几个」不符"
+        },
+        {
+          "word": "a little",
+          "why_wrong": "a little 不能修饰可数名词复数 apples"
+        },
+        {
+          "word": "much",
+          "why_wrong": "much 只修饰不可数名词"
+        }
+      ],
+      "grading": [
+        "a few + 可数名词复数",
+        "肯定含义与句意一致",
+        "冠词不能丢"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说课后有几个学生留下来问问题，用 a few。",
+      "answer": "A few students stayed after class to ask questions.",
+      "distractors": [],
+      "grading": [
+        "a few + 可数名词复数 students",
+        "肯定含义",
+        "句首大写"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

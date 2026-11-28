@@ -1,0 +1,117 @@
+{
+  "headword": "barely",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈbeəli/",
+    "amE": "/ˈberli/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "degree and probability",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "only just; almost not at all",
+      "definition_zh": "几乎不、勉强（本身带否定含义）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "barely + 动词",
+          "barely ... when ...",
+          "can barely"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I could barely hear him over the noise.",
+          "zh": "噪音太大，我几乎听不见他说话。",
+          "context": "嘈杂环境"
+        },
+        {
+          "en": "He barely passed the exam.",
+          "zh": "他勉强通过了考试。",
+          "context": "谈成绩"
+        }
+      ],
+      "chunks": [
+        "barely hear",
+        "barely see",
+        "barely pass",
+        "can barely"
+      ],
+      "translation_type": "近义词",
+      "note": "barely 是「几乎不」，本身已经带否定含义，不能再加 not（*I can't barely hear* 错）。hardly 是同义的「几乎不」，但 almost 是「几乎」（肯定），方向完全相反。中文「几乎不」和「几乎」只差一个「不」字，英文是两个词。"
+    }
+  ],
+  "memory": {
+    "core_image": "差一点点就够不着，勉强够到。",
+    "mnemonic": {
+      "text": "barely 和 hardly 都是「几乎不」，自带否定；almost 是「几乎」，是肯定。bare 是「光秃秃、勉强够」，加上 -ly 变成「勉强地」。中文「我几乎没听见」的「不」已经藏在 barely 里，英文说 I could barely hear，不能再加 not。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "hardly",
+        "scarcely",
+        "just"
+      ],
+      "antonyms": [
+        "almost",
+        "fully"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "bare"
+      ],
+      "root_affix": "bare（赤裸、勉强）+ -ly（副词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "hardly",
+        "sense_id": "s1",
+        "distinction": "barely 和 hardly 都表示「几乎不」，意思几乎一样，常可互换（I could barely/hardly hear）。hardly 还常和 ever 搭配（hardly ever 几乎从不）。中文「几乎不」两个词都能翻。",
+        "l1_interference": "*I could hardly barely hear him.*（语义重复）→ I could barely hear him."
+      },
+      {
+        "with": "almost",
+        "sense_id": "s1",
+        "distinction": "barely 是否定「几乎不」（barely passed 勉强及格，差点没及格），almost 是肯定「几乎」（almost passed 差一点就及格了，但可能没及格）。中文「几乎」和「几乎不」一字之差，英文方向相反。",
+        "l1_interference": "*He almost didn't pass the exam.*（想说「勉强通过」）→ He barely passed the exam."
+      },
+      {
+        "with": "just",
+        "sense_id": "s1",
+        "distinction": "just 作「仅仅、刚好」是中性或肯定（just a kid 只是个孩子），barely 是「勉强、几乎不够」。「刚好够」用 just enough，「勉强够」用 barely enough。",
+        "l1_interference": "*We have barely enough time, so let's start.*（想说「时间刚好够」）→ We have just enough time, so let's start."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+3+3+3+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
