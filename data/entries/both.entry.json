@@ -4,7 +4,10 @@
     "brE": "/bəʊθ/",
     "amE": "/boʊθ/"
   },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "distributive quantity",
   "senses": [
     {
@@ -13,10 +16,17 @@
       "is_prototype": true,
       "definition_en": "used before a plural noun to talk about two people or things together, the one and also the other",
       "definition_zh": "两个都（只用于两者，肯定）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "countability": "可数",
-        "colligation": ["both + 复数名词", "both the + 复数", "both of the + 复数", "both my + 复数"]
+        "colligation": [
+          "both + 复数名词",
+          "both the + 复数",
+          "both of the + 复数",
+          "both my + 复数"
+        ]
       },
       "examples": [
         {
@@ -30,7 +40,12 @@
           "context": "做题"
         }
       ],
-      "chunks": ["both of them", "both my parents", "both sides", "both the answers"],
+      "chunks": [
+        "both of them",
+        "both my parents",
+        "both sides",
+        "both the answers"
+      ],
       "translation_type": "近义词",
       "note": "硬约束是数：只能是两个。三个以上必须用 all。位置同 all——在冠词、物主代词之前：both my parents、both the answers，不是 *my both parents*。谓语用复数：Both are correct，不是 *Both is correct*。中文「两个都」的「两个」常被省略成「都」，于是学生在三个人的场合也写 both，这是本词最贵的错。"
     },
@@ -40,9 +55,15 @@
       "is_prototype": false,
       "definition_en": "the two of them, used on its own or with 'of' without a following noun",
       "definition_zh": "两个都、两者（作代词，both of them / we both）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["both of + 复数代词/名词", "we both / they both", "both were"]
+        "colligation": [
+          "both of + 复数代词/名词",
+          "we both / they both",
+          "both were"
+        ]
       },
       "examples": [
         {
@@ -56,7 +77,12 @@
           "context": "聊电影"
         }
       ],
-      "chunks": ["both of them", "both of us", "we both", "they both"],
+      "chunks": [
+        "both of them",
+        "both of us",
+        "we both",
+        "they both"
+      ],
       "translation_type": "近义词",
       "note": "both of + 复数，谓语仍用复数：Both of them were late。we both / they both 里的 both 是同位语，位置在实义动词前、be 动词后：We both agree / We are both tired。"
     }
@@ -69,10 +95,18 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["the two", "the pair of"],
-      "antonyms": ["neither", "none"],
+      "synonyms": [
+        "the two",
+        "the pair of"
+      ],
+      "antonyms": [
+        "neither",
+        "none"
+      ],
       "hyponyms": [],
-      "derivatives": ["both...and"],
+      "derivatives": [
+        "both...and"
+      ],
       "root_affix": "古诺尔斯语 báðir「两个都」"
     },
     "contrast": [
@@ -99,6 +133,12 @@
         "sense_id": "s2",
         "distinction": "both 全肯定（两个都是），neither 全否定（两个都不是）。中文「都不」有歧义：既可能是「两个都（是）」，也可能是「两个都不（是）」——英文靠 both / neither 一刀切开。",
         "l1_interference": "*Both of them aren't right.* （想说两个都不对）→ Neither of them is right."
+      },
+      {
+        "with": "and",
+        "sense_id": "s1",
+        "distinction": "both ... and ... 是 and 的强调版，管且只管两项；三项以上不能用 both，要用 and 或 all。反过来单用 and 只表并列，不强调「两个都」。",
+        "l1_interference": "*Both Tom, Jack and Mary came.* → Both Tom and Jack came. / Tom, Jack, and Mary all came."
       }
     ],
     "difficulty": {

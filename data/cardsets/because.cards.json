@@ -1,0 +1,41 @@
+{
+  "headword": "because",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「因为下雨，我们待在家里」里引出原因的连词是？",
+      "answer": "because",
+      "distractors": [
+        { "word": "so", "why_wrong": "so 引出结果，方向相反" },
+        { "word": "and", "why_wrong": "and 只表并列，不含因果" },
+        { "word": "then", "why_wrong": "then 表时间顺序或推论，不是原因" }
+      ],
+      "grading": ["是否给出 because", "是否知道引出原因", "与 so 的方向区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We stayed at home ____ it was raining.",
+      "answer": "because",
+      "distractors": [
+        { "word": "because of", "why_wrong": "because of 只能接名词，后面是完整从句" },
+        { "word": "so", "why_wrong": "so 引出结果，此处后半句是原因" },
+        { "word": "for", "why_wrong": "for 表原因时极书面且只能放句中，此处考的是默认选择" }
+      ],
+      "grading": ["because + 完整从句", "because of 后接名词", "与 so 的方向区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她得到这份工作是因为经历对口，只用一个连接词，不要用 so。",
+      "answer": "She got the job because she had the right experience.",
+      "distractors": [],
+      "grading": ["because 引导原因从句", "不能同时出现 so", "had 过去式"],
+      "conceal_until_answer": true
+    }
+  ]
+}

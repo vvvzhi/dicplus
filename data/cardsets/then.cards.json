@@ -1,0 +1,111 @@
+{
+  "headword": "then",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她喝完咖啡，接着拎起包」里表示「接着、下一步」的时间副词是？",
+      "answer": "then",
+      "distractors": [
+        { "word": "than", "why_wrong": "than 表比较，只跟在比较级后，且拼写只差一个字母" },
+        { "word": "and", "why_wrong": "and 只表并列，不说明先后" },
+        { "word": "so", "why_wrong": "so 表结果，喝咖啡不是拎包的原因" }
+      ],
+      "grading": ["是否给出 then", "是否知道表时间顺序", "与 than 的拼写区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She finished her coffee, ____ picked up her bag.",
+      "answer": "then",
+      "distractors": [
+        { "word": "than", "why_wrong": "than 表比较，此处没有比较级" },
+        { "word": "so", "why_wrong": "so 表因果，喝咖啡不是拎包的原因" },
+        { "word": "but", "why_wrong": "but 表转折，两个动作方向一致" }
+      ],
+      "grading": ["then 表先后", "逗号位置", "与 than 的拼写区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我们吃了晚饭，然后看了部电影，用 and then。",
+      "answer": "We had dinner and then watched a film.",
+      "distractors": [],
+      "grading": ["and then 连用", "两个过去式谓语", "不能写成 and than"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「你要是不饿，那我们就晚点吃」里承接前提、表示「那么」的词是？",
+      "answer": "then",
+      "distractors": [
+        { "word": "so", "why_wrong": "so 引出事实导致的结果，此处是前提推出的结论" },
+        { "word": "thus", "why_wrong": "thus 极书面，多与分词连用，不用于日常口语推论" },
+        { "word": "than", "why_wrong": "than 表比较，与推论无关" }
+      ],
+      "grading": ["是否给出 then", "是否知道表推论", "与 so 的因果区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "If you're not hungry, ____ we'll eat later.",
+      "answer": "then",
+      "distractors": [
+        { "word": "so", "why_wrong": "so 表事实结果，if 从句是假设前提" },
+        { "word": "than", "why_wrong": "than 表比较，此处没有比较级" },
+        { "word": "and", "why_wrong": "and 只表并列，推不出「那么」" }
+      ],
+      "grading": ["if ... then ... 结构", "then 表推论", "与 than 的拼写区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：朋友说他明天要早起，你回应「那你早点睡」，用 then 开头说一句。",
+      "answer": "Then you'd better go to bed early.",
+      "distractors": [],
+      "grading": ["then 置于句首", "you'd better + 动词原形", "推论语气"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「我那时还在上大学」里指过去某一段时间、意为「那时」的副词是？",
+      "answer": "then",
+      "distractors": [
+        { "word": "now", "why_wrong": "now 指说话的这一刻，句子是过去时" },
+        { "word": "than", "why_wrong": "than 表比较，不指时间" },
+        { "word": "ago", "why_wrong": "ago 要与时间量连用（three years ago），不能单用" }
+      ],
+      "grading": ["是否给出 then", "是否知道指过去某时", "与 now 的时态区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "I was still at university ____.",
+      "answer": "then",
+      "distractors": [
+        { "word": "now", "why_wrong": "now 与过去时 was 冲突" },
+        { "word": "ago", "why_wrong": "ago 必须跟在时间量之后" },
+        { "word": "than", "why_wrong": "than 表比较，此处没有比较级" }
+      ],
+      "grading": ["then 置于句末", "过去时 was", "与 now / ago 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说到那时候我们就知道结果了，用 by then。",
+      "answer": "We'll know the result by then.",
+      "distractors": [],
+      "grading": ["by then 固定说法", "将来时 will know", "then 指前文提到的时间"],
+      "conceal_until_answer": true
+    }
+  ]
+}

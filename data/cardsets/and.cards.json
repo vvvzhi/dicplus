@@ -1,0 +1,76 @@
+{
+  "headword": "and",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她推开门走了进去」英文要把两个动作连起来。填在 door 与 walked 之间的连词是？",
+      "answer": "and",
+      "distractors": [
+        { "word": "but", "why_wrong": "but 表转折，两个动作方向一致时不能用" },
+        { "word": "or", "why_wrong": "or 表选择，两个动作是先后发生的，不是二选一" },
+        { "word": "so", "why_wrong": "so 表因果，开门不是走进去的原因" }
+      ],
+      "grading": ["是否给出 and", "and 可连接两个谓语", "与 but/or 的方向区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She opened the door ____ walked in.",
+      "answer": "and",
+      "distractors": [
+        { "word": "but", "why_wrong": "but 暗示对比，开门与走进去不构成对比" },
+        { "word": "or", "why_wrong": "or 表二选一，做不到两个动作接连发生" },
+        { "word": "then", "why_wrong": "then 也能用，但要加逗号，且此处考的是连词 and" }
+      ],
+      "grading": ["and 连接两个过去式谓语", "不加逗号", "与 then 的标点差别"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我们要买面包、牛奶和两瓶水，用 and 连接最后一个并列项。",
+      "answer": "We need bread, milk, and two bottles of water.",
+      "distractors": [],
+      "grading": ["并列项之间用逗号", "最后一项前用 and", "two bottles of water 量词结构"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "招呼别人过来看看，go / come 后面接动词原形时中间要用一个连词。这个连词是？",
+      "answer": "and",
+      "distractors": [
+        { "word": "to", "why_wrong": "come to see 语法也对，但 go/come + and 才是口语固定说法" },
+        { "word": "but", "why_wrong": "but 表转折，这里没有对比" },
+        { "word": "for", "why_wrong": "for 表目的要接名词或 -ing，不接动词原形" }
+      ],
+      "grading": ["是否给出 and", "come and see 固定说法", "与 to 的语域差"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ and have a look at this.",
+      "answer": "Come",
+      "distractors": [
+        { "word": "Go", "why_wrong": "go and look 表去别处看，招呼人过来用 come" },
+        { "word": "Bring", "why_wrong": "bring 是「带来」，此处没有宾语" },
+        { "word": "Take", "why_wrong": "take 是「拿走」，方向相反" }
+      ],
+      "grading": ["come and do 结构", "与 go 的方向区分", "祈使句用原形"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说我们再等等看，用 wait and see。",
+      "answer": "Let's wait and see what happens.",
+      "distractors": [],
+      "grading": ["wait and see 固定说法", "Let's + 动词原形", "what 引导宾语从句"],
+      "conceal_until_answer": true
+    }
+  ]
+}

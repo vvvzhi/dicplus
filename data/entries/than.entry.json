@@ -1,0 +1,126 @@
+{
+  "headword": "than",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ðæn/",
+    "amE": "/ðæn/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "comparison and degree",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conj.",
+      "is_prototype": true,
+      "definition_en": "used after a comparative adjective or adverb to introduce the second thing being compared",
+      "definition_zh": "比（跟在比较级后，引出被比较的对象）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["比较级 + than", "more ... than ...", "rather than", "no sooner ... than ..."]
+      },
+      "examples": [
+        {
+          "en": "The new system is faster than the old one.",
+          "zh": "新系统比旧系统快。",
+          "context": "比较方案"
+        },
+        {
+          "en": "She speaks Japanese better than I do.",
+          "zh": "她日语说得比我好。",
+          "context": "夸人"
+        }
+      ],
+      "chunks": ["more ... than ...", "rather than", "no sooner ... than ...", "no more than", "better than"],
+      "translation_type": "近义词",
+      "note": "三条。一是**than 前必须是比较级**：*more better*（双重比较级）与 *very better* 都不成立，应为 much better。二是**than 后的代词用主格**（正式）或宾格（口语）：taller than I / taller than me，考试写主格更稳。三是别与 then 混：than 有 a，管比较。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "used to say that one thing is not the same as another in a particular way",
+      "definition_zh": "（than 后接名词或短语，省略动词）比……",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["比较级 + than + 名词", "more than + 数字", "other than", "none other than"]
+      },
+      "examples": [
+        {
+          "en": "It took more than three hours to get there.",
+          "zh": "到那儿花了三个多小时。",
+          "context": "讲路况"
+        }
+      ],
+      "chunks": ["more than + 数字", "other than", "less than", "none other than"],
+      "translation_type": "近义词",
+      "note": "than 后面直接接名词时，被比较的动词通常省略：It took more than three hours (it took)。more than + 数字是「超过」，less than 是「少于」，这两个组合里的 than 不能换成 then。other than 是「除了」，是另一个固定说法。"
+    }
+  ],
+  "memory": {
+    "core_image": "天平一端翘起，另一端压下去。",
+    "mnemonic": {
+      "text": "than 里藏着 compar- 那个 a：比较（comparison）用 a，时间（then）用 e。写的时候想一遍「这句在比大小吗」，字母就不会错。而它前面的形容词必须已经是比较级——than 只是那个「比」的落点。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["compared with", "rather than"],
+      "antonyms": ["as"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 thonne（那时，与 then 同源，后分化出比较义）"
+    },
+    "contrast": [
+      {
+        "with": "then",
+        "sense_id": "s1",
+        "distinction": "than 表比较（比），then 表时间（然后、那时）。只差一个字母，读音也接近，是拼写错误最高发的一对：*taller then me* 错，*and than we left* 也错。",
+        "l1_interference": "*She is two years older then me.* → She is two years older than me."
+      },
+      {
+        "with": "as",
+        "sense_id": "s1",
+        "distinction": "as ... as 表相等（同级比较），than 表不等，且前面必须是比较级。两套结构不能混：*as tall than* 与 *more tall as* 都是把两条公式焊在一起。",
+        "l1_interference": "*He is as tall than his father.* → He is as tall as his father. / He is taller than his father."
+      },
+      {
+        "with": "more",
+        "sense_id": "s1",
+        "distinction": "more 本身就是比较级标记，后面再加 -er 就成了双重比较级：*more better*、*more easier* 都不成立。规则是短词加 -er（faster），长词用 more（more expensive），二者只能选一个。",
+        "l1_interference": "*This one is more cheaper.* → This one is cheaper. / This one is much cheaper."
+      },
+      {
+        "with": "most",
+        "sense_id": "s1",
+        "distinction": "most 是最高级标记（the most expensive），than 只用于两者比较。三者以上比出第一用 the most，两者之间用 -er than。*He is the most tall than his brother* 是把两套结构混在一起。",
+        "l1_interference": "*He is the most tall of the two.* → He is the taller of the two."
+      },
+      {
+        "with": "other than",
+        "sense_id": "s2",
+        "distinction": "other than 是「除了」（= except），与比较无关；*more than* 才是「超过」。中文「除了」与「比」在句子里位置不同，但英文两个短语都以 than 结尾，容易混。",
+        "l1_interference": "*There is nobody more than him here.*（想说「除了他」）→ There is nobody other than him here."
+      }
+    ],
+    "difficulty": {
+      "frequency": 0,
+      "concreteness": 5,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(0+5+3+3+5+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

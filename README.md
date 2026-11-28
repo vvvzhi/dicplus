@@ -52,6 +52,7 @@ tools/batch9.json            扩展集词表（9 词 / 3 维度：因果与来�
 tools/batch10.json           扩展集词表（9 词 / 3 维度：边界与时长、段内与贯穿、顺序与即时）
 tools/batch11.json           扩展集词表（9 词 / 3 维度：强度与搭配、接近与差一点、焦点与位置）
 tools/batch12.json           扩展集词表（9 词 / 3 维度：建议与消息、装备与证据、集体成员）
+tools/batch13.json           扩展集词表（9 词 / 3 维度：并列与转折、因果与承接、时间与比较）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -72,6 +73,7 @@ node tools/sample.js --list tools/batch9.json --min-coverage 100   # 第九批 9
 node tools/sample.js --list tools/batch10.json --min-coverage 100  # 第十批 9 词
 node tools/sample.js --list tools/batch11.json --min-coverage 100  # 第十一批 9 词
 node tools/sample.js --list tools/batch12.json --min-coverage 100  # 第十二批 9 词
+node tools/sample.js --list tools/batch13.json --min-coverage 100  # 第十三批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -83,9 +85,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十四条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十五条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -107,7 +109,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（二十五处值得注意的地方）
+## 设计取舍（二十六处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -331,6 +333,30 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     所以「一名员工」「一个警察」会直接迁成 `*a staff` 与 `*a police`。
     这三条合起来说明一件事：**英语的数不是「几个」的问题，而是「按什么单位算」的问题**——
     单位可以是件（piece）、班（staff）、队（police），一旦定了单位，-s 与谓语就都跟着它走。
+
+26. **最基础的词最容易被跳过** 第十三批做的是整库最后一块地基：`and` / `but` / `or` /
+    `because` / `so` / `then` / `when` / `as` / `than`。之前的十二批一直绕开它们，
+    但整库已有 12 个词条在 `contrast` 里引用 `but` / `so` / `because` / `when`，
+    一个都没建档——辨析里写着「对比 but」，被比的那个词却查不到，这是最讽刺的一处缺口。
+    第一条结论是**中文的连词成对出现，英文的连词只能留一个**。
+    「虽然……但是……」「因为……所以……」在中文里是一套锁配一套钥匙，缺一个就顺不下来；
+    英文里 `Although ..., but ...`、`Because ..., so ...` 都是硬错。这不是语体问题，是语法问题，
+    而且几乎每一个学习者都在这一处翻过车。
+    第二条是**中文的「和」比英文的 and 窄得多**。中文「和」只能连名词短语，
+    「他打开门和走了进去」是病句；英文的 `and` 能连名词、形容词、短语、整个分句，
+    该用的时候必须用，否则就成了逗号粘连。学习者两种错都犯——该加的地方漏掉，不该加的地方堆砌。
+    第三条是**否定句里并列要换 or**。`I don't like tea or coffee`，不是 `*and*`；
+    中文两种都写「和」，这一处直译会改变句意（`*I don't like tea and coffee` 变成「不能同时喜欢」）。
+    同时 `or` 还有第二个义项「否则」，方向与 `so` 正好相反——
+    `Write it down, or you'll forget` 与 `It was late, so we left` 是两条反向的推理。
+    第四条是**拼写只差一个字母的一对**：`then` 与 `than`。读音接近、只差 e 与 a，
+    一个管时间一个管比较，是学习者写作里最高频的拼写错误。
+    schema 管不了它，只能靠词条里写清楚「e 来自 time，a 来自 comparison」这样的钩子，
+    再在题库里用填空与改错各考一次。
+    第五条是**`as` 一个人兼四种对齐**：同一时刻（当……时）、同一原因（因为）、
+    同一身份（作为）、同一程度（和……一样）。四种都源于「和参照物对齐」这一个动作，
+    所以常被学习者当成四个不相干的词分别去背；而中文「随着」在英文里必须是 `as` 不能是 `with`，
+    这又是中式英语写作里最显眼的一处。
 
 ## 扩展方向
 

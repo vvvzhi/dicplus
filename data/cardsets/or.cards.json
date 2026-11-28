@@ -1,0 +1,76 @@
+{
+  "headword": "or",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「你要茶还是咖啡？」两个选项中挑一个，中间用哪个连词？",
+      "answer": "or",
+      "distractors": [
+        { "word": "and", "why_wrong": "and 表两样都要，与「挑一个」矛盾" },
+        { "word": "but", "why_wrong": "but 表转折，不是选择" },
+        { "word": "so", "why_wrong": "so 表因果，两个选项之间没有因果" }
+      ],
+      "grading": ["是否给出 or", "是否知道表二选一", "与 and 的语义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Would you like tea ____ coffee?",
+      "answer": "or",
+      "distractors": [
+        { "word": "and", "why_wrong": "and 会让问句变成「两样都想要吗」，不是选择问句" },
+        { "word": "either", "why_wrong": "either 需与 or 配对使用，不能单独填空" },
+        { "word": "nor", "why_wrong": "nor 只用于否定并列，此处是肯定问句" }
+      ],
+      "grading": ["选择疑问句用 or", "与 and 的差别", "回答不能用 yes/no"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我们周二或周三见，哪天都行，用 or 连接两个日子。",
+      "answer": "We can meet on Tuesday or Wednesday, whichever suits you.",
+      "distractors": [],
+      "grading": ["or 连接两个名词", "on + 星期", "whichever 引导让步从句"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「记下来，不然你会忘的」里表示「不然」的连词是？",
+      "answer": "or",
+      "distractors": [
+        { "word": "so", "why_wrong": "so 引出「因此」的肯定结果，方向相反" },
+        { "word": "and", "why_wrong": "and 顺着加，不表「否则」" },
+        { "word": "because", "why_wrong": "because 表原因，不是后果" }
+      ],
+      "grading": ["是否给出 or", "是否知道表「否则」", "与 so 的方向区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Write it down, ____ you'll forget it.",
+      "answer": "or",
+      "distractors": [
+        { "word": "so", "why_wrong": "so 会变成「所以你才会忘」，因果反了" },
+        { "word": "and", "why_wrong": "and 会变成「然后你会忘」，不是警告" },
+        { "word": "unless", "why_wrong": "unless 后面接条件从句，结构不符" }
+      ],
+      "grading": ["祈使句 + or + 后果", "与 so 的方向区分", "逗号位置"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说快点，不然我们赶不上火车，用 or。",
+      "answer": "Hurry up, or we'll miss the train.",
+      "distractors": [],
+      "grading": ["祈使句用原形", "or 连接后果", "miss the train 搭配"],
+      "conceal_until_answer": true
+    }
+  ]
+}

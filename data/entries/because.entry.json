@@ -1,0 +1,135 @@
+{
+  "headword": "because",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/bɪˈkɒz/",
+    "amE": "/bɪˈkɔːz/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "cause and reason",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conj.",
+      "is_prototype": true,
+      "definition_en": "used to give the reason why something happens",
+      "definition_zh": "因为（连接从句，说明原因）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "because + 从句",
+          "because of + 名词",
+          "just because",
+          "not because ... but because ..."
+        ]
+      },
+      "examples": [
+        {
+          "en": "We stayed at home because it was raining.",
+          "zh": "因为下雨，我们待在家里。",
+          "context": "解释安排"
+        },
+        {
+          "en": "She got the job because she had the right experience.",
+          "zh": "她得到这份工作是因为经历对口。",
+          "context": "聊工作"
+        }
+      ],
+      "chunks": [
+        "because of",
+        "just because",
+        "because I said so",
+        "not because ... but because ..."
+      ],
+      "translation_type": "近义词",
+      "note": "两条硬规则。一是**because 后面必须接从句**，接名词要用 because of：*because the rain* 错，应为 because of the rain。二是**不能与 so 同时出现**：中文「因为……所以……」两个都留，英文只能留一个——Because it was raining, we stayed home. 或 It was raining, so we stayed home.，*Because it was raining, so we stayed home* 是最典型的一处连词堆叠。"
+    }
+  ],
+  "memory": {
+    "core_image": "一条因果链的起点那一端被拎起来给人看。",
+    "mnemonic": {
+      "text": "because 是 by（由）+ cause（原因）的老式合成：由这个原因。记住中间那个 cause，就不会把 because 与 because of 的分工搞混——它天生要一个「原因」，而原因可以是名词（because of + 名词）也可以是一整句（because + 从句）。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "since",
+        "as",
+        "for"
+      ],
+      "antonyms": [
+        "so",
+        "therefore"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "because of"
+      ],
+      "root_affix": "中古英语 bi cause（由……的原因）"
+    },
+    "contrast": [
+      {
+        "with": "so",
+        "sense_id": "s1",
+        "distinction": "because 引出原因（往回看），so 引出结果（往前推），方向相反，**只能用一个**。中文「因为……所以……」两个都保留，英文里这是硬错；想强调原因就把 because 从句放前面，想强调结果就把 so 分句放后面。",
+        "l1_interference": "*Because it was raining, so we stayed at home.* → Because it was raining, we stayed at home. / It was raining, so we stayed at home."
+      },
+      {
+        "with": "because of",
+        "sense_id": "s1",
+        "distinction": "because 后面接完整从句（主语 + 谓语），because of 后面只接名词或名词短语。中文「因为下雨」一个短语，英文要看后面有没有主谓：有主谓用 because，没有就用 because of。",
+        "l1_interference": "*We stayed at home because the rain.* → We stayed at home because of the rain. / ... because it was raining."
+      },
+      {
+        "with": "since",
+        "sense_id": "s1",
+        "distinction": "since 表原因时语气更弱、更书面，且暗示「这一点对方已经知道」；because 才是正面回答「为什么」。回答 Why 的问题一律用 because，别用 since。",
+        "l1_interference": "*Why did you leave? — Since I was tired.* → Why did you leave? — Because I was tired."
+      },
+      {
+        "with": "for",
+        "sense_id": "s1",
+        "distinction": "for 作连词表原因时极书面、只能放句中，且不能回答 why 的提问，多用于补充说明（He must be ill, for he looks pale）。日常与考试写作一律用 because。",
+        "l1_interference": "*For I was tired, I went to bed early.* → Because I was tired, I went to bed early."
+      },
+      {
+        "with": "therefore",
+        "sense_id": "s1",
+        "distinction": "therefore 是副词，引出「由此推出」的结论，语气正式，且要另起分句加逗号；because 从句说明原因，位置灵活。therefore 与 because 同样方向相反，不能同句堆叠。",
+        "l1_interference": "*Because the sample was small, therefore the results are unreliable.* → Because the sample was small, the results are unreliable."
+      },
+      {
+        "with": "as",
+        "sense_id": "s1",
+        "distinction": "as 表原因时要放句首、语气轻、暗示「你也看得出来」，不能回答 why 的提问；because 位置灵活、语气最重，是回答 why 的唯一选择。",
+        "l1_interference": "*Why did you leave? — As I was tired.* → Why did you leave? — Because I was tired."
+      }
+    ],
+    "difficulty": {
+      "frequency": 0,
+      "concreteness": 5,
+      "spelling": 1,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(0+5+1+2+4+3)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

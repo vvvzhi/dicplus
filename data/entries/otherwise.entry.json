@@ -5,7 +5,10 @@
     "brE": "/ˈʌð.ə.waɪz/",
     "amE": "/ˈʌð.ɚ.waɪz/"
   },
-  "frequency": { "band": "top3000", "cefr": "B1" },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
   "semantic_field": "condition and consequence",
   "senses": [
     {
@@ -14,9 +17,14 @@
       "is_prototype": true,
       "definition_en": "used to say what will happen if the thing just mentioned does not happen; if not",
       "definition_zh": "否则、不然（等于 if not，引出相反情况的结果）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["祈使句 + or / otherwise + 从句", "..., otherwise ..."]
+        "colligation": [
+          "祈使句 + or / otherwise + 从句",
+          "..., otherwise ..."
+        ]
       },
       "examples": [
         {
@@ -30,7 +38,12 @@
           "context": "出门前"
         }
       ],
-      "chunks": ["..., otherwise ...", "or otherwise", "unless stated otherwise", "think otherwise"],
+      "chunks": [
+        "..., otherwise ...",
+        "or otherwise",
+        "unless stated otherwise",
+        "think otherwise"
+      ],
       "translation_type": "近义词",
       "note": "otherwise 等于 if not，「否则」的「否」正是对前一句的否定。硬规则：otherwise 后面不能再加 not，因为否定已经在词里了——*otherwise we won't miss it* 会把意思说反。它连接的是两个独立分句，不能像 if 那样引导条件从句。"
     },
@@ -40,9 +53,15 @@
       "is_prototype": false,
       "definition_en": "in a different way, or in other respects",
       "definition_zh": "以别的方式；在其他方面（与前面所说的不同或除此之外）",
-      "register": ["正式"],
+      "register": [
+        "正式"
+      ],
       "grammar": {
-        "colligation": ["think / say otherwise", "otherwise known as", "unless stated otherwise"]
+        "colligation": [
+          "think / say otherwise",
+          "otherwise known as",
+          "unless stated otherwise"
+        ]
       },
       "examples": [
         {
@@ -56,7 +75,12 @@
           "context": "报价单"
         }
       ],
-      "chunks": ["unless stated otherwise", "think otherwise", "otherwise known as", "or otherwise"],
+      "chunks": [
+        "unless stated otherwise",
+        "think otherwise",
+        "otherwise known as",
+        "or otherwise"
+      ],
       "translation_type": "近义词",
       "note": "这个义项里 otherwise 不是「否则」而是「在其他方面 / 以别的方式」：The rent is reasonable; otherwise the flat is noisy 是说「租金可以，别的方面吵」。中文「否则」只覆盖第一义，所以读到时容易把「其他方面」误读成转折。unless stated otherwise 是合同与说明书里的固定说法。"
     }
@@ -69,8 +93,15 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["or else", "if not", "in other respects"],
-      "antonyms": ["likewise", "similarly"],
+      "synonyms": [
+        "or else",
+        "if not",
+        "in other respects"
+      ],
+      "antonyms": [
+        "likewise",
+        "similarly"
+      ],
       "hyponyms": [],
       "derivatives": [],
       "root_affix": "古英语 other + wīse「方式」，即「以别的方式」"
@@ -99,6 +130,12 @@
         "sense_id": "s1",
         "distinction": "otherwise 说的是「不做就会有坏结果」，in case 说的是「为可能发生的事先做准备」。前者是警告，后者是预防；中文「否则」与「以防」分得清，英文也不该混。",
         "l1_interference": "*Take an umbrella, otherwise it rains.* → Take an umbrella in case it rains."
+      },
+      {
+        "with": "or",
+        "sense_id": "s1",
+        "distinction": "otherwise 是副词，要另起一句或加逗号，更书面；or 可以紧接在祈使句后用逗号连接。日常提醒用 or，正式文本用 otherwise。",
+        "l1_interference": "*Leave now otherwise you will miss it.* → Leave now, or you will miss it. / Leave now. Otherwise, you will miss it."
       }
     ],
     "difficulty": {

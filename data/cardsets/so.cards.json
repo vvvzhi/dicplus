@@ -1,0 +1,111 @@
+{
+  "headword": "so",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「当时在下雨，所以我们待在家里」里引出结果的连词是？",
+      "answer": "so",
+      "distractors": [
+        { "word": "because", "why_wrong": "because 引出原因，方向相反" },
+        { "word": "or", "why_wrong": "or 引出「否则」的否定后果，不是结果" },
+        { "word": "then", "why_wrong": "then 表时间顺序或前提推论，不是因果" }
+      ],
+      "grading": ["是否给出 so", "是否知道引出结果", "与 because 的方向区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It was raining, ____ we stayed at home.",
+      "answer": "so",
+      "distractors": [
+        { "word": "because", "why_wrong": "because 后面该接原因，此处后半句是结果" },
+        { "word": "although", "why_wrong": "although 引导让步从句，前后不是让步关系" },
+        { "word": "therefore", "why_wrong": "therefore 是副词，需要分号或另起一句，不能这样加逗号直连" }
+      ],
+      "grading": ["so 连接两个分句", "逗号在 so 之前", "与 therefore 的标点区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说那家店关门了，我们就去了隔壁那家，只用一个连接词，不要用 because。",
+      "answer": "The shop was closed, so we went to the one next door.",
+      "distractors": [],
+      "grading": ["不能同时出现 because", "so 前加逗号", "went 过去式"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「汤太烫了，我喝不下去」里的「这么、太」，修饰形容词 hot 的词是？",
+      "answer": "so",
+      "distractors": [
+        { "word": "such", "why_wrong": "such 修饰名词短语，hot 是形容词" },
+        { "word": "very", "why_wrong": "very 只表程度高，不能引出 that 结果从句" },
+        { "word": "too", "why_wrong": "too 表「过分」，与后面的 that 结果从句搭配要以 so 为主" }
+      ],
+      "grading": ["是否给出 so", "so 修饰形容词", "与 such 的词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The soup was ____ hot that I couldn't drink it.",
+      "answer": "so",
+      "distractors": [
+        { "word": "such", "why_wrong": "such 后面要接名词，hot 是形容词" },
+        { "word": "very", "why_wrong": "very 不能与 that 结果从句搭配" },
+        { "word": "much", "why_wrong": "much 修饰比较级或不可数名词，不修饰原级形容词" }
+      ],
+      "grading": ["so + 形容词 + that", "such 需接名词", "very 不接 that"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说天气太热了，我们只好待在屋里，用 so ... that 结构。",
+      "answer": "The weather was so hot that we stayed inside.",
+      "distractors": [],
+      "grading": ["so + 形容词 + that", "that 从句完整", "stayed 过去式"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「她喜欢爵士乐，我也是」里表示「也一样」并引起倒装的词是？",
+      "answer": "so",
+      "distractors": [
+        { "word": "neither", "why_wrong": "neither 用于否定句之后，此处是肯定句" },
+        { "word": "either", "why_wrong": "either 用于否定句句末，不能引起倒装" },
+        { "word": "too", "why_wrong": "too 表「也」但放在句末，不引起倒装" }
+      ],
+      "grading": ["so + 助动词 + 主语", "用于肯定句", "与 neither 的肯定否定之分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "She likes jazz, and ____ do I.",
+      "answer": "so",
+      "distractors": [
+        { "word": "neither", "why_wrong": "前句是肯定句，neither 只用于否定句之后" },
+        { "word": "either", "why_wrong": "either 不引起倒装，且用于否定句" },
+        { "word": "also", "why_wrong": "also 不引起倒装" }
+      ],
+      "grading": ["so do I 倒装", "与 neither 的区分", "and 连接"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：对方问明天会不会下雨，写一句说你希望会，用 I hope so。",
+      "answer": "I hope so.",
+      "distractors": [],
+      "grading": ["hope so 固定说法", "so 指回上文内容", "不用 that 从句重述"],
+      "conceal_until_answer": true
+    }
+  ]
+}

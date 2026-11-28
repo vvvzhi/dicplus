@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×7 = 161 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×8 = 170 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -98,6 +98,14 @@
 | 装备与证据 | `equipment` `evidence` `research` | 同样不可数、谓语用单数（The equipment is / The research shows）；要数件数一律换量词 a piece of。`evidence` 与可数的 `proof` 分工：前者是「指向结论的材料」，后者是「足以定论的证明」；`research` 与可数的 `study` 同理 |
 | 集体成员 | `staff` `police` `people` | 谓语的三种情况：`staff` 英式可复数、美式多单数（有分歧），`police` 一律复数，`people` 自带复数；三者都不能指单个人（`*a staff*` / `*a police*`），个人说法是 a member of staff / a police officer。`people` 反过来还能加 -s 变成 `peoples`「民族」，与「人们」方向相反 |
 
+扩展集（`tools/batch13.json`）补「高频连接与比较小词」。这一批补的是全库最后一块地基：前十二批一直绕开最基础的那几个词，而整库已有 12 个词条在 `contrast` 里引用 `but` / `so` / `because` / `when`（其中 `but` 被 `although`、`however`、`whereas`、`yet` 四个词条引用），却一个都没建档——辨析里写着「对比 but」，被比的那个词本身查不到：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 并列与转折 | `and` `but` `or` | 中文的「和」只能连名词短语，「他打开门和走了进去」是病句，英文却必须用 `and` 连两个谓语；反过来 `and` 能连句子、连短语、连形容词，学习者两头都错（该加的地方漏掉、不该加的地方堆砌）。**否定句里并列要换 `or`**：`I don't like tea or coffee`，中文两种都写「和」。`but` 与 `although` 只能留一个，`*Although it was late, but we stayed*` 是最典型的一处连词堆叠 |
+| 因果与承接 | `because` `so` `then` | `because` 引原因、`so` 引结果，方向相反且**只能用一个**——中文「因为……所以……」两个都保留，英文里是硬错；`because` 后接从句、`because of` 后接名词。`then` 一个人的三张脸：时间顺序「然后」（与 `and` 只表并列相对）、前提推论「那么」（与 `so` 的事实因果相对）、过去某时「那时」（与 `now` 相对）。`then` 与 `than` 只差一个字母，是最高频的拼写错误 |
+| 时间与比较 | `when` `as` `than` | `when` 可指时间点也可指时段，`while` 只能指时段且强调同时进行；还有不含时间的「既然」用法（`Why buy a new one when the old one works?`）。`as` 一个人兼四种对齐：同时、因为、作为、同级比较；中文「随着」在英文里必须是 `as` 不能是 `with`（`with` 是介词，接不了从句）。`than` 前必须是比较级（`*more better*` 是双重比较级），`as ... as` 表相等、`than` 表不等，两套结构不能焊在一起 |
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -136,6 +144,7 @@ node tools/sample.js --list tools/batch9.json --min-coverage 100   # 第九批�
 node tools/sample.js --list tools/batch10.json --min-coverage 100  # 第十批同样卡 100%
 node tools/sample.js --list tools/batch11.json --min-coverage 100  # 第十一批同样卡 100%
 node tools/sample.js --list tools/batch12.json --min-coverage 100  # 第十二批同样卡 100%
+node tools/sample.js --list tools/batch13.json --min-coverage 100  # 第十三批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -286,7 +295,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

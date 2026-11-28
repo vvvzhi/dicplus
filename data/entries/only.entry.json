@@ -5,7 +5,10 @@
     "brE": "/ˈəʊn.li/",
     "amE": "/ˈoʊn.li/"
   },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "degree and intensity",
   "senses": [
     {
@@ -14,9 +17,16 @@
       "is_prototype": true,
       "definition_en": "used to say that a particular person or thing is the single one involved, and no others",
       "definition_zh": "只、仅（焦点落在它紧邻的那个成分上）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["only + 名词", "only + 动词", "只有 + 状语 + 倒装", "the only + 名词"]
+        "colligation": [
+          "only + 名词",
+          "only + 动词",
+          "只有 + 状语 + 倒装",
+          "the only + 名词"
+        ]
       },
       "examples": [
         {
@@ -30,7 +40,12 @@
           "context": "回忆"
         }
       ],
-      "chunks": ["only two", "only once", "not only ... but also", "the only one"],
+      "chunks": [
+        "only two",
+        "only once",
+        "not only ... but also",
+        "the only one"
+      ],
       "translation_type": "等义词",
       "note": "only 是**焦点词**，它管的是紧跟在后面的那个成分，位置一动意思就变。I only met her（只见了一面）与 I met only her（只见了她一个人）不是一回事。中文「只」固定放在动词前，所以学习者几乎不会挪它，英文里这恰恰是考点。另有一条：only 位于句首修饰状语时主句要倒装（Only then did I realize ...）。"
     },
@@ -40,9 +55,16 @@
       "is_prototype": false,
       "definition_en": "used before a noun to say that there is no other one of that kind, especially a child with no brothers or sisters",
       "definition_zh": "唯一的（the only child 独生子女）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["the only + 名词", "an only child", "the only way", "the only person"]
+        "colligation": [
+          "the only + 名词",
+          "an only child",
+          "the only way",
+          "the only person"
+        ]
       },
       "examples": [
         {
@@ -56,7 +78,12 @@
           "context": "旅行"
         }
       ],
-      "chunks": ["an only child", "the only way", "the only thing", "the only person"],
+      "chunks": [
+        "an only child",
+        "the only way",
+        "the only thing",
+        "the only person"
+      ],
       "translation_type": "等义词",
       "note": "作形容词时前面通常要有限定词（the only way / an only child），这与 s1 的副词用法不同：副词 only 可以单独放在动词或名词前，形容词 only 不能裸用，*Only way is by boat* 缺 the。中文「唯一」本身就是形容词，所以这一层反而直观。"
     }
@@ -69,10 +96,23 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["just", "merely", "solely", "single"],
-      "antonyms": ["all", "also", "both"],
+      "synonyms": [
+        "just",
+        "merely",
+        "solely",
+        "single"
+      ],
+      "antonyms": [
+        "all",
+        "also",
+        "both"
+      ],
       "hyponyms": [],
-      "derivatives": ["one", "once", "oneness"],
+      "derivatives": [
+        "one",
+        "once",
+        "oneness"
+      ],
       "root_affix": "古英语 ānlic，ān（一）+ -lic（像……的）"
     },
     "contrast": [
@@ -93,6 +133,12 @@
         "sense_id": "s2",
         "distinction": "the only child 是「独生子女」这个身份；alone 是「单独一个人」的状态，与有没有兄弟姐妹无关。an only child 可以很热闹，live alone 是独居。",
         "l1_interference": "*She is an alone child.* → She is an only child."
+      },
+      {
+        "with": "but",
+        "sense_id": "s2",
+        "distinction": "only 与 but 在「仅仅」这一层上并不通用：only 能自由修饰任何成分（only two / only I），but 只在 cannot but / can but hope 这类固定说法里等于 only。日常一律用 only。",
+        "l1_interference": "*I but want a cup of coffee.* → I only want a cup of coffee."
       }
     ],
     "difficulty": {

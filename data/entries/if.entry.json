@@ -5,7 +5,10 @@
     "brE": "/ɪf/",
     "amE": "/ɪf/"
   },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "condition and consequence",
   "senses": [
     {
@@ -14,9 +17,15 @@
       "is_prototype": true,
       "definition_en": "used to say that one thing will happen only when another thing happens",
       "definition_zh": "如果、假如（引导条件从句）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["if + 一般现在时, 主句用将来时", "if + 一般过去时, 主句用 would", "if + had done, 主句用 would have done"]
+        "colligation": [
+          "if + 一般现在时, 主句用将来时",
+          "if + 一般过去时, 主句用 would",
+          "if + had done, 主句用 would have done"
+        ]
       },
       "examples": [
         {
@@ -30,7 +39,12 @@
           "context": "客人来访"
         }
       ],
-      "chunks": ["if it rains", "if I were you", "if only", "as if"],
+      "chunks": [
+        "if it rains",
+        "if I were you",
+        "if only",
+        "as if"
+      ],
       "translation_type": "近义词",
       "note": "条件从句里不用 will 表将来，用一般现在时：*if it will rain* 是中文「如果明天会下雨」直译出来的典型错误。主句才用 will。另外中文「如果……的话」的双重标记在英文里没有对应，*if ... then* 的 then 可省，但 will 不能提前。"
     },
@@ -40,9 +54,15 @@
       "is_prototype": false,
       "definition_en": "used after ask, know, wonder and similar verbs to introduce an indirect question",
       "definition_zh": "是否（引导间接疑问句，相当于 whether）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["ask if ...", "I don't know if ...", "wonder if ..."]
+        "colligation": [
+          "ask if ...",
+          "I don't know if ...",
+          "wonder if ..."
+        ]
       },
       "examples": [
         {
@@ -56,7 +76,12 @@
           "context": "等回复"
         }
       ],
-      "chunks": ["ask if", "I wonder if", "I don't know if", "see if"],
+      "chunks": [
+        "ask if",
+        "I wonder if",
+        "I don't know if",
+        "see if"
+      ],
       "translation_type": "近义词",
       "note": "这个义项的 if 等于 whether，但两处只能用 whether：句首主语从句（Whether he comes matters）、介词后（about whether）。间接疑问句里语序要还原成陈述语序：*She asked if could I stay* 是错的，要用 if I could stay。"
     }
@@ -69,8 +94,16 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["whether", "provided that", "on condition that", "in case"],
-      "antonyms": ["unless", "otherwise"],
+      "synonyms": [
+        "whether",
+        "provided that",
+        "on condition that",
+        "in case"
+      ],
+      "antonyms": [
+        "unless",
+        "otherwise"
+      ],
       "hyponyms": [],
       "derivatives": [],
       "root_affix": "古英语 gif「如果」"
@@ -105,6 +138,12 @@
         "sense_id": "s1",
         "distinction": "if 引导条件从句，otherwise 连接并列分句；otherwise 本身就等于 if not，所以同一句里两者只能选一个。中文「否则」被逐字译成 if not 是常见错法：*if not you'll forget* 缺少主语与主句结构。",
         "l1_interference": "*If not you hurry, we'll be late.* → If you don't hurry, we'll be late. / Hurry, otherwise we'll be late."
+      },
+      {
+        "with": "when",
+        "sense_id": "s1",
+        "distinction": "when 的从句是「一定会发生」的时间，if 的从句是「可能发生」的条件。When you heat ice, it melts（每次都会）/ If it rains, we'll stay in（可能不下）。",
+        "l1_interference": "*If you heat ice, it melts.*（说的是规律）→ When you heat ice, it melts."
       }
     ],
     "difficulty": {
@@ -117,7 +156,7 @@
     },
     "srs_seed": {
       "initial_stability": 1.98,
-      "initial_difficulty": 3.40,
+      "initial_difficulty": 3.4,
       "derivation": "mean=(1+4+1+2+5+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×(2.67-2))=1.98d"
     }
   },

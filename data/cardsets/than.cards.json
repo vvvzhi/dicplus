@@ -1,0 +1,76 @@
+{
+  "headword": "than",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「新系统比旧系统快」里跟在比较级之后、引出被比较对象的词是？",
+      "answer": "than",
+      "distractors": [
+        { "word": "then", "why_wrong": "then 表时间，只差一个字母，拼写常被混" },
+        { "word": "as", "why_wrong": "as ... as 表相等，不表「更」" },
+        { "word": "that", "why_wrong": "that 不引出比较对象" }
+      ],
+      "grading": ["是否给出 than", "than 跟在比较级后", "与 then 的拼写区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The new system is faster ____ the old one.",
+      "answer": "than",
+      "distractors": [
+        { "word": "then", "why_wrong": "then 表时间，此处是比较" },
+        { "word": "as", "why_wrong": "as 需要成对出现且被比较项之间是相等关系" },
+        { "word": "that", "why_wrong": "that 不引出比较对象" }
+      ],
+      "grading": ["比较级 faster + than", "与 then 的拼写区分", "与 as ... as 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她日语说得比我好，比较级后接 than，than 后接主格代词。",
+      "answer": "She speaks Japanese better than I do.",
+      "distractors": [],
+      "grading": ["better + than", "than I do 主格 + 助动词", "不用 more better"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「到那儿花了三个多小时」里的「超过」，跟在 more 之后的是哪个词？",
+      "answer": "than",
+      "distractors": [
+        { "word": "then", "why_wrong": "then 表时间，more then 不成立" },
+        { "word": "as", "why_wrong": "more as 结构不成立" },
+        { "word": "of", "why_wrong": "more of 表「更多的」，不表数量超过" }
+      ],
+      "grading": ["more than + 数字", "与 then 的拼写区分", "与 more of 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "It took more ____ three hours to get there.",
+      "answer": "than",
+      "distractors": [
+        { "word": "then", "why_wrong": "then 表时间，more then 不成立" },
+        { "word": "as", "why_wrong": "more as 结构不成立" },
+        { "word": "that", "why_wrong": "more that 不表数量超过" }
+      ],
+      "grading": ["more than + 数字", "省略被比较的动词", "与 then 的拼写区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说除了他这儿没有别人，用 other than。",
+      "answer": "There is nobody other than him here.",
+      "distractors": [],
+      "grading": ["other than = 除了", "nobody 否定", "不用 more than"],
+      "conceal_until_answer": true
+    }
+  ]
+}

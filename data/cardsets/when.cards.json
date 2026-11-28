@@ -1,0 +1,111 @@
+{
+  "headword": "when",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我到家的时候，孩子们已经睡着了」里引导时间从句的词是？",
+      "answer": "when",
+      "distractors": [
+        { "word": "while", "why_wrong": "while 只能指时段，到家是单点事件" },
+        { "word": "as", "why_wrong": "as 强调同步进行，此处只是标一个时间点" },
+        { "word": "then", "why_wrong": "then 是副词，不能引导从句" }
+      ],
+      "grading": ["是否给出 when", "when 可指时间点", "与 while 的时段限制"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ I got home, the children were already asleep.",
+      "answer": "When",
+      "distractors": [
+        { "word": "While", "why_wrong": "while 需要持续时段，got home 是瞬时动作" },
+        { "word": "Then", "why_wrong": "then 是副词，不能引导从句" },
+        { "word": "During", "why_wrong": "during 是介词，后面只能接名词" }
+      ],
+      "grading": ["when 引导时间从句", "while 需持续动作", "during 后接名词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说你到了就给我打电话，时间从句里用现在时表将来。",
+      "answer": "Call me when you arrive.",
+      "distractors": [],
+      "grading": ["主将从现：arrive 不用 will arrive", "祈使句主句", "when 引导从句"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「下一班火车什么时候开？」用来提问时间的疑问词是？",
+      "answer": "when",
+      "distractors": [
+        { "word": "what time", "why_wrong": "what time 只问钟点，问整点时用 when 更宽" },
+        { "word": "how long", "why_wrong": "how long 问持续多久，不问出发时刻" },
+        { "word": "how often", "why_wrong": "how often 问频率" }
+      ],
+      "grading": ["是否给出 when", "疑问词置于句首", "与 how long 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ does the next train leave?",
+      "answer": "When",
+      "distractors": [
+        { "word": "What time", "why_wrong": "what time 也可，但本词条考 when 的疑问用法" },
+        { "word": "How long", "why_wrong": "how long 问时长，不搭配 leave 的出发时刻" },
+        { "word": "How often", "why_wrong": "how often 问频率，答语要是 twice a day" }
+      ],
+      "grading": ["when 引导特殊疑问句", "助动词 does 前置", "与 how long 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句问对方的生日是什么时候，注意疑问语序。",
+      "answer": "When is your birthday?",
+      "distractors": [],
+      "grading": ["When 置于句首", "be 动词 is 提到主语前", "不用 what time"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「旧的还能用，为什么要买新的？」里不含时间、相当于「既然」的词是？",
+      "answer": "when",
+      "distractors": [
+        { "word": "if", "why_wrong": "if 表条件，此处是「既然已经如此」的反问" },
+        { "word": "because", "why_wrong": "because 表原因，此处 when 表「在这种情况下」" },
+        { "word": "while", "why_wrong": "while 表对比时要两边都成句，此处结构不符" }
+      ],
+      "grading": ["是否给出 when", "识别非时间用法", "与 if 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Why buy a new one ____ the old one still works?",
+      "answer": "when",
+      "distractors": [
+        { "word": "if", "why_wrong": "if 表可能条件，此处 old one still works 是已知事实" },
+        { "word": "because", "why_wrong": "because 也可通，但此处考 when = 既然" },
+        { "word": "unless", "why_wrong": "unless 表「除非」，逻辑相反" }
+      ],
+      "grading": ["when = 既然/considering that", "Why ... when ... 句式", "与 if 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说「你既然早知道，为什么不说？」用 when 表「既然」。",
+      "answer": "Why didn't you say anything when you knew all along?",
+      "distractors": [],
+      "grading": ["Why ... when ... 结构", "when 从句用过去时", "all along 搭配"],
+      "conceal_until_answer": true
+    }
+  ]
+}

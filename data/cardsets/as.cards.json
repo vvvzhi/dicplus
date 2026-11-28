@@ -1,0 +1,146 @@
+{
+  "headword": "as",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「随着年龄增长，她变得更有耐心」里表示「随着」、后面接从句的词是？",
+      "answer": "as",
+      "distractors": [
+        { "word": "with", "why_wrong": "with 是介词，后面只能接名词短语，不能接从句" },
+        { "word": "when", "why_wrong": "when 只标时间点，不强调同步变化" },
+        { "word": "for", "why_wrong": "for 表原因或目的，不含「随着」" }
+      ],
+      "grading": ["是否给出 as", "as 可接从句表同步", "with 只能接名词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ she got older, she became more patient.",
+      "answer": "As",
+      "distractors": [
+        { "word": "With", "why_wrong": "with 后面不能接 she got older 这样的完整从句" },
+        { "word": "During", "why_wrong": "during 是介词，后面只能接名词" },
+        { "word": "While", "why_wrong": "while 强调两件事同时进行，此处强调同步变化" }
+      ],
+      "grading": ["as + 从句", "with/during 后接名词", "与 while 的语义差"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说随着价格上涨，需求下降，用 as 引导从句。",
+      "answer": "As the price rises, demand falls.",
+      "distractors": [],
+      "grading": ["as 引导从句", "不用 with + 从句", "两句都用一般现在时"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「天渐渐黑了，我们决定往回走」里放句首、语气比 because 轻的原因连词是？",
+      "answer": "as",
+      "distractors": [
+        { "word": "because", "why_wrong": "because 语气最重，用于正面回答 why" },
+        { "word": "since", "why_wrong": "since 也可表原因，但此处考 as 的书面附带说明用法" },
+        { "word": "for", "why_wrong": "for 表原因时只能放句中，不能放句首" }
+      ],
+      "grading": ["是否给出 as", "as 表原因须置句首", "与 because 的语气差"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ it was getting dark, we decided to head back.",
+      "answer": "As",
+      "distractors": [
+        { "word": "For", "why_wrong": "for 表原因时不能放句首" },
+        { "word": "So", "why_wrong": "so 引出结果，此处后半句才是结果" },
+        { "word": "Than", "why_wrong": "than 表比较，与原因无关" }
+      ],
+      "grading": ["as 置句首表原因", "for 不能置句首", "与 so 的方向区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说由于你之前没来过，我带你去看看，用 as 表原因放句首。",
+      "answer": "As you haven't been here before, let me show you around.",
+      "distractors": [],
+      "grading": ["as 置句首", "现在完成时 haven't been", "let me 祈使结构"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「她在一家小出版社做翻译」里表示身份、意为「作为」的介词是？",
+      "answer": "as",
+      "distractors": [
+        { "word": "like", "why_wrong": "like 表「像」，暗示不是那个身份" },
+        { "word": "for", "why_wrong": "for 表「为某人工作」，不表身份" },
+        { "word": "to", "why_wrong": "as 后面不能再加 to" }
+      ],
+      "grading": ["是否给出 as", "as 表真实身份", "与 like（像）的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "She works ____ a translator for a small publisher.",
+      "answer": "as",
+      "distractors": [
+        { "word": "like", "why_wrong": "like a translator 意思是「像翻译一样」，暗示不是翻译" },
+        { "word": "for", "why_wrong": "for a translator 结构不成立" },
+        { "word": "to", "why_wrong": "work as 后不加 to" }
+      ],
+      "grading": ["work as + 职位", "与 like 的身份区分", "不加 to"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说你可以把这个箱子当桌子用，用 use ... as。",
+      "answer": "You can use this box as a table.",
+      "distractors": [],
+      "grading": ["use sth as sth", "as 后接名词", "不加 to"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "「他现在和他父亲一样高了」里表「和……一样」的比较结构，第一个空填什么？",
+      "answer": "as",
+      "distractors": [
+        { "word": "than", "why_wrong": "than 表不等，且前面要用比较级" },
+        { "word": "so", "why_wrong": "so ... as 只用于否定式，肯定句用 as ... as" },
+        { "word": "like", "why_wrong": "like 表相似，不构成同级比较结构" }
+      ],
+      "grading": ["as ... as 两个 as 都不能省", "肯定句用 as ... as", "与 than 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "He is ____ tall as his father now.",
+      "answer": "as",
+      "distractors": [
+        { "word": "so", "why_wrong": "so tall as 只用于否定句或疑问句" },
+        { "word": "more", "why_wrong": "more tall as 把两套结构焊在一起" },
+        { "word": "too", "why_wrong": "too tall as 结构不成立" }
+      ],
+      "grading": ["as + 形容词 + as", "so ... as 限否定", "第一个 as 不能省"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "情境：写一句说这部电影没有书好看，用 not as ... as。",
+      "answer": "The film wasn't as good as the book.",
+      "distractors": [],
+      "grading": ["not as ... as 结构", "不用 than", "wasn't 过去式"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "description": "第十三批：高频连接与比较小词。前十二批一直绕开了最基础的那几个词——整库已有 12 个词条在 contrast 里引用 but / so / because / when（其中 but 被 although、however、whereas、yet 四个词条引用，so 被 consequently、hence、therefore、thus 四个引用），却一个都没建档；and / or / then / as / than 更是从未出现。这批补的正是这一层：中文「虽然……但是……」「因为……所以……」成对使用，英文只能留一个，这是全库最高频的一处母语迁移。本批三组：并列与转折（and / but / or）、因果与承接（because / so / then）、时间与比较（when / as / than）。",
+  "version": "1.0.0",
+  "words": [
+    { "word": "and", "dimension": "并列与转折", "note": "and 能连名词、短语、句子；中文「和」只能连名词，*他打开门和走了进去* 是最高频的错；否定句里 and 要换 or" },
+    { "word": "but", "dimension": "并列与转折", "note": "but 与 although 不能同时出现（*Although it was late, but we stayed*）；but 另有介词义「除了」" },
+    { "word": "or", "dimension": "并列与转折", "note": "or 表选择，也表「否则」；否定句中连接并列成分用 or 不用 and" },
+
+    { "word": "because", "dimension": "因果与承接", "note": "because 接从句，because of 接名词；because 与 so 只能留一个，中文「因为…所以…」两个都留是错的" },
+    { "word": "so", "dimension": "因果与承接", "note": "so 表结果（与 because 方向相反）；so + 形容词表程度；so do I 表「也一样」需倒装" },
+    { "word": "then", "dimension": "因果与承接", "note": "then 表时间顺序「然后」，也表推论「那么」；与 than 只差一个字母" },
+
+    { "word": "when", "dimension": "时间与比较", "note": "when 可指时间点也可指时段，while 只能指时段；主将从现" },
+    { "word": "as", "dimension": "时间与比较", "note": "as 四义：当…时（同时）、因为、作为、as...as 比较；中文一个「随着」在英文里是 as 不是 with" },
+    { "word": "than", "dimension": "时间与比较", "note": "than 只跟在比较级后，*more better* 是双重比较级；than 后接主格代词，与 then 拼写易混" }
+  ]
+}

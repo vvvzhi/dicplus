@@ -1,0 +1,111 @@
+{
+  "headword": "but",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这套公寓很小，不过采光很好。连接两个相反评价的连词是？",
+      "answer": "but",
+      "distractors": [
+        { "word": "and", "why_wrong": "and 顺着往下加，小与亮是反差不是递加" },
+        { "word": "so", "why_wrong": "so 表因果，面积小不是采光好的原因" },
+        { "word": "or", "why_wrong": "or 表二选一，这两句不是选项" }
+      ],
+      "grading": ["是否给出 but", "是否知道表转折", "与 and 的方向区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The flat is small ____ very bright.",
+      "answer": "but",
+      "distractors": [
+        { "word": "and", "why_wrong": "and 表递加，小与亮之间是反差" },
+        { "word": "although", "why_wrong": "although 引导从句，此处只有形容词短语" },
+        { "word": "however", "why_wrong": "however 是副词，不能这样直接连接两个形容词" }
+      ],
+      "grading": ["but 连接两个形容词", "although 需要从句", "与 however 的词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「天晚了，但我们还是留下了」，只用一个连接词，不要用 although。",
+      "answer": "It was late, but we stayed.",
+      "distractors": [],
+      "grading": ["只用一个转折连词", "but 前加逗号", "两个分句都是独立句"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「除了汤姆，别人都已经走了」里的「除了」，跟在 everyone 之后用的介词是？",
+      "answer": "but",
+      "distractors": [
+        { "word": "except", "why_wrong": "except 也正确，但 everyone but 是本词条的固定结构" },
+        { "word": "besides", "why_wrong": "besides 是「除……之外还有」，方向相反" },
+        { "word": "than", "why_wrong": "than 只跟在比较级后，不表排除" }
+      ],
+      "grading": ["everyone but 结构", "与 except 同义", "与 besides（还有）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Everyone ____ Tom had already left.",
+      "answer": "but",
+      "distractors": [
+        { "word": "besides", "why_wrong": "besides 表「除了他还有别人也走了」，意思相反" },
+        { "word": "than", "why_wrong": "than 只跟在比较级后" },
+        { "word": "and", "why_wrong": "and 表并列，不表排除" }
+      ],
+      "grading": ["everyone but = 除他之外", "与 besides 的方向区分", "与 than 的词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说她一晚上除了抱怨什么也没干，用 nothing but。",
+      "answer": "She did nothing but complain all evening.",
+      "distractors": [],
+      "grading": ["nothing but + 动词原形", "did 过去式", "all evening 时间状语"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「我们只能盼着天气好转」里，书面语表示「只能」的那个词与 cannot 连用，它是？",
+      "answer": "but",
+      "distractors": [
+        { "word": "only", "why_wrong": "only 也表「只」，但 cannot but 是固定书面说法" },
+        { "word": "just", "why_wrong": "just 表「刚刚」或「正好」，不构成 cannot just do" },
+        { "word": "except", "why_wrong": "except 表排除，不表「只能」" }
+      ],
+      "grading": ["cannot but do 结构", "书面语域", "与 only 的语域差"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "We can ____ hope that the weather improves.",
+      "answer": "but",
+      "distractors": [
+        { "word": "only", "why_wrong": "can only hope 也对，但 can but hope 是本词条的书面固定说法" },
+        { "word": "just", "why_wrong": "can just hope 口语可通，语域不符" },
+        { "word": "except", "why_wrong": "except 不受 can 这样支配" }
+      ],
+      "grading": ["can but hope 固定说法", "书面语域", "but 等于 only"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说我们别无选择，只能等着，用 cannot but。",
+      "answer": "We cannot but wait and see.",
+      "distractors": [],
+      "grading": ["cannot but + 动词原形", "wait and see 搭配", "书面语域"],
+      "conceal_until_answer": true
+    }
+  ]
+}

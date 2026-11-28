@@ -1,0 +1,201 @@
+{
+  "headword": "when",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/wen/",
+    "amE": "/wen/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "time clauses",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conj.",
+      "is_prototype": true,
+      "definition_en": "at or during the time that something happens",
+      "definition_zh": "当……的时候（引导时间从句，可指时间点也可指时段）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "when + 从句",
+          "when doing",
+          "主句 + when + 从句",
+          "when + 从句 + 主句"
+        ]
+      },
+      "examples": [
+        {
+          "en": "When I got home, the children were already asleep.",
+          "zh": "我到家的时候，孩子们已经睡着了。",
+          "context": "下班回家"
+        },
+        {
+          "en": "She was walking to work when she saw the accident.",
+          "zh": "她正走着去上班，就看到了那场事故。",
+          "context": "目击"
+        }
+      ],
+      "chunks": [
+        "when I was young",
+        "when it comes to",
+        "when in doubt",
+        "say when"
+      ],
+      "translation_type": "近义词",
+      "note": "两条硬规则。一是**主将从现**：时间从句里用现在时表将来——*When I will arrive, I'll call you* 错，应为 When I arrive。二是 when 既指时间点（when I got home）也指时段（when I was young），而 while 只能指时段且强调「同时进行」，两者不能随意互换。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used in questions to ask about the time something happens",
+      "definition_zh": "什么时候、何时（疑问副词）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "When ...?",
+          "since when",
+          "when to do sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "When does the next train leave?",
+          "zh": "下一班火车什么时候开？",
+          "context": "车站"
+        }
+      ],
+      "chunks": [
+        "since when",
+        "when to do sth",
+        "when and where"
+      ],
+      "translation_type": "等义词",
+      "note": "疑问用法里 when 引导特殊疑问句，后面的助动词要前置（When does the train leave?），这是中国学习者最容易漏的一步——中文「火车什么时候开」没有语序变化，英文必须把 does 提到主语前。"
+    },
+    {
+      "id": "s3",
+      "pos": "conj.",
+      "is_prototype": false,
+      "definition_en": "used to introduce the situation in which something is true, rather than a point in time",
+      "definition_zh": "（引导条件或对比）在……情况下、而（此时不表时间）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "colligation": [
+          "when + 从句（条件）",
+          "why ... when ...",
+          "when in fact"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Why buy a new one when the old one still works?",
+          "zh": "旧的还能用，为什么要买新的？",
+          "context": "劝人省钱"
+        }
+      ],
+      "chunks": [
+        "why ... when ...",
+        "when in fact",
+        "how can ... when ..."
+      ],
+      "translation_type": "无对应词",
+      "note": "这一义项的 when 根本不含时间，等于 considering that / if。中文「旧的还能用，为什么要买新的」里没有对应的连词，所以学习者读这类句子时常常译不出 when 的作用。"
+    }
+  ],
+  "memory": {
+    "core_image": "钟摆停在某一刻，指针一指：就是这时候。",
+    "mnemonic": {
+      "text": "when 与 what / where / who 同属疑问词家族（wh- 开头），天生就是「问时间」的那个。它后面接的从句就是「那一刻发生的事」——把从句当成一张时间标签贴上，主句讲标签上那一刻在做什么。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "while",
+        "as",
+        "whenever"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "whenever",
+        "whence"
+      ],
+      "root_affix": "古英语 hwænne（何时），与 hwæt（what）同族"
+    },
+    "contrast": [
+      {
+        "with": "while",
+        "sense_id": "s1",
+        "distinction": "when 可指时间点也可指时段，while 只能指**时段**且强调两个动作同时进行（While I was cooking, she was reading）。单点事件不能用 while：*While I got home, the phone rang* 错，应为 When I got home。另外 while 还能表对比（而），when 不能。",
+        "l1_interference": "*While I got home, the phone rang.* → When I got home, the phone rang."
+      },
+      {
+        "with": "as soon as",
+        "sense_id": "s1",
+        "distinction": "when 只排时间，前后可以隔一会儿；as soon as 强调「一……就」，两件事紧挨着没有间隔。When he arrived, we started 可以是等了一会儿才开；As soon as he arrived, we started 是一到就开。",
+        "l1_interference": "*When he arrived, we started at once.* → As soon as he arrived, we started."
+      },
+      {
+        "with": "if",
+        "sense_id": "s3",
+        "distinction": "when 的从句是「一定会发生」的时间，if 的从句是「可能发生」的条件。When it rains, the streets flood（每次下雨都会）/ If it rains, we'll stay in（可能下可能不下）。中文「如果」与「当」在口语里常混用，英文这一对分得很清。",
+        "l1_interference": "*If you heat ice, it melts.*（规律性事实）→ When you heat ice, it melts."
+      },
+      {
+        "with": "that",
+        "sense_id": "s1",
+        "distinction": "when 只能引导时间（或条件）从句，不能当关系代词替换 that / which。*the day when I will never forget* 是重复引导：要么 the day that I will never forget，要么 the day when we met。",
+        "l1_interference": "*This is the day when I will never forget.* → This is the day that I will never forget. / This is the day when we first met."
+      },
+      {
+        "with": "then",
+        "sense_id": "s1",
+        "distinction": "when 是从属连词，引导从句；then 是副词，只在主句里指时间。中文「当……然后……」容易堆成 *When I got home, then I called you*——主句不需要 then，因为 when 已经交代了时间。",
+        "l1_interference": "*When I got home, then I called you.* → When I got home, I called you."
+      },
+      {
+        "with": "what time",
+        "sense_id": "s2",
+        "distinction": "疑问句里 when 问「哪一天/哪一年」这种宽泛的时间，what time 问钟点（几点几分）。中文「什么时候」两个都能顶，所以学习者会用 when 问几点，或用 what time 问年份",
+        "l1_interference": "*What time is your birthday?* → When is your birthday?"
+      },
+      {
+        "with": "as",
+        "sense_id": "s1",
+        "distinction": "as 强调两件事同步推进（as she got older 一边变老一边变耐心），when 只标时间点或时段，不暗示同步。讲趋势与变化用 as，讲某一刻发生什么用 when。",
+        "l1_interference": "*When she got older, she became more patient.*（强调同步）→ As she got older, she became more patient."
+      }
+    ],
+    "difficulty": {
+      "frequency": 0,
+      "concreteness": 5,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(0+5+2+3+4+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
