@@ -1,0 +1,111 @@
+{
+  "headword": "still",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "都一个小时了，他还在外面等着。表示「本该结束却一直持续到现在」的副词是？",
+      "answer": "still",
+      "distractors": [
+        { "word": "yet", "why_wrong": "yet 用于否定与疑问句末（hasn't come yet）" },
+        { "word": "already", "why_wrong": "already 表「提前完成」，方向相反" },
+        { "word": "just", "why_wrong": "just 表「刚刚」，不表持续" }
+      ],
+      "grading": ["是否给出 still", "是否知道用于肯定句", "与 yet（否定句）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He is ____ waiting outside, although it's been an hour.",
+      "answer": "still",
+      "distractors": [
+        { "word": "yet", "why_wrong": "yet 不用于肯定句的这个位置" },
+        { "word": "already", "why_wrong": "already waiting 表「已经在等」，不含「居然还没走」" },
+        { "word": "even", "why_wrong": "even waiting 表「连等都在做」，不表持续" }
+      ],
+      "grading": ["still + doing", "位置在 be 之后", "与 yet 的句式分工"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我还是不明白她为什么走得那么早，用 still 与否定。",
+      "answer": "I still don't understand why she left so early.",
+      "distractors": [],
+      "grading": ["still 置于否定助动词前", "why 引导宾语从句", "left 过去式"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "工资不算高，不过工作离家近。句首表示「尽管如此」的副词是？",
+      "answer": "still",
+      "distractors": [
+        { "word": "yet", "why_wrong": "yet 作连词是「然而」，但句首单用 still 更口语" },
+        { "word": "however", "why_wrong": "however 更正式，且需要更强的停顿" },
+        { "word": "although", "why_wrong": "although 是连词，必须接从句" }
+      ],
+      "grading": ["是否给出 still", "是否知道可作话语标记", "与 although（连词）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The pay isn't great, but ____, the job is close to home.",
+      "answer": "still",
+      "distractors": [
+        { "word": "although", "why_wrong": "although 是连词，不能这样单独插入" },
+        { "word": "yet", "why_wrong": "but yet 重复，且语气更书面" },
+        { "word": "already", "why_wrong": "already 表时间，不表让步" }
+      ],
+      "grading": ["but still 表让步", "插入语加逗号", "与 although 的词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说开了很久，不过我们天没黑就到了，用 Still 置于句首。",
+      "answer": "It was a long drive. Still, we got there before dark.",
+      "distractors": [],
+      "grading": ["Still 句首加逗号", "got 过去式", "before dark 时间状语"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "给孩子系鞋带时说「别动」。表示「静止不动」的形容词是？",
+      "answer": "still",
+      "distractors": [
+        { "word": "stationary", "why_wrong": "stationary 太正式，是技术描述用词" },
+        { "word": "quiet", "why_wrong": "quiet 表「安静」，不表身体不动" },
+        { "word": "steady", "why_wrong": "steady 表「稳定」，不表完全静止" }
+      ],
+      "grading": ["是否给出 still", "keep still 搭配", "与 stationary 的语域差"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Keep ____ while I tie your shoelace.",
+      "answer": "still",
+      "distractors": [
+        { "word": "stationary", "why_wrong": "keep stationary 过于正式，对孩子说不用" },
+        { "word": "quiet", "why_wrong": "keep quiet 是「别出声」，不是别动" },
+        { "word": "steady", "why_wrong": "keep steady 表「保持稳定」，不表静止" }
+      ],
+      "grading": ["keep still 固定搭配", "口语语域", "与 quiet 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说水面静得能看见整座山的倒影，用 still 作形容词。",
+      "answer": "The water was so still that we could see the whole mountain in it.",
+      "distractors": [],
+      "grading": ["so ... that 结构", "still 作表语", "whole mountain 限定词顺序"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "headword": "only",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈəʊn.li/",
+    "amE": "/ˈoʊn.li/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "degree and intensity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to say that a particular person or thing is the single one involved, and no others",
+      "definition_zh": "只、仅（焦点落在它紧邻的那个成分上）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["only + 名词", "only + 动词", "只有 + 状语 + 倒装", "the only + 名词"]
+      },
+      "examples": [
+        {
+          "en": "Only two of the ten students finished the whole book.",
+          "zh": "十个学生里只有两个读完了整本书。",
+          "context": "课堂"
+        },
+        {
+          "en": "I only met her once, at a conference in Vienna.",
+          "zh": "我只见过她一次，在维也纳的一个会议上。",
+          "context": "回忆"
+        }
+      ],
+      "chunks": ["only two", "only once", "not only ... but also", "the only one"],
+      "translation_type": "等义词",
+      "note": "only 是**焦点词**，它管的是紧跟在后面的那个成分，位置一动意思就变。I only met her（只见了一面）与 I met only her（只见了她一个人）不是一回事。中文「只」固定放在动词前，所以学习者几乎不会挪它，英文里这恰恰是考点。另有一条：only 位于句首修饰状语时主句要倒装（Only then did I realize ...）。"
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "used before a noun to say that there is no other one of that kind, especially a child with no brothers or sisters",
+      "definition_zh": "唯一的（the only child 独生子女）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["the only + 名词", "an only child", "the only way", "the only person"]
+      },
+      "examples": [
+        {
+          "en": "She was an only child and spent a lot of time reading.",
+          "zh": "她是独生女，大部分时间都在读书。",
+          "context": "自我介绍"
+        },
+        {
+          "en": "The only way to get there is by boat.",
+          "zh": "去那儿唯一的办法是坐船。",
+          "context": "旅行"
+        }
+      ],
+      "chunks": ["an only child", "the only way", "the only thing", "the only person"],
+      "translation_type": "等义词",
+      "note": "作形容词时前面通常要有限定词（the only way / an only child），这与 s1 的副词用法不同：副词 only 可以单独放在动词或名词前，形容词 only 不能裸用，*Only way is by boat* 缺 the。中文「唯一」本身就是形容词，所以这一层反而直观。"
+    }
+  ],
+  "memory": {
+    "core_image": "聚光灯打在一个点上，光圈之外全是黑的。",
+    "mnemonic": {
+      "text": "one（一）+ -ly：只剩一个。光打在哪，就只有那一个被看见——所以它的位置决定照到谁，挪一格，被照到的就换人。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["just", "merely", "solely", "single"],
+      "antonyms": ["all", "also", "both"],
+      "hyponyms": [],
+      "derivatives": ["one", "once", "oneness"],
+      "root_affix": "古英语 ānlic，ān（一）+ -lic（像……的）"
+    },
+    "contrast": [
+      {
+        "with": "just",
+        "sense_id": "s1",
+        "distinction": "just 也能表「仅仅」（just two minutes），但 just 另有「刚刚」（I just left）与「正好」（just right）两个高频意思，容易歧义。需要明确「只有这一个」时用 only。",
+        "l1_interference": "*Just I have one question.* → I only have one question. / I just have one question."
+      },
+      {
+        "with": "even",
+        "sense_id": "s1",
+        "distinction": "only 把范围往里缩（只有这些），even 把范围往外扩（连这个都）。Only John came（只约翰来了）对 Even John came（连约翰都来了）。两个词方向相反，中文「只」与「连……都」倒是分得很清。",
+        "l1_interference": "*Only he knows the answer, which is surprising.*（想表达「连他都知道」）→ Even he knows the answer."
+      },
+      {
+        "with": "alone",
+        "sense_id": "s2",
+        "distinction": "the only child 是「独生子女」这个身份；alone 是「单独一个人」的状态，与有没有兄弟姐妹无关。an only child 可以很热闹，live alone 是独居。",
+        "l1_interference": "*She is an alone child.* → She is an only child."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+3+2+3+5+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

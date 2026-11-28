@@ -1,0 +1,136 @@
+{
+  "headword": "even",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他累得连外套都没脱。表示「连……都」、带意外与递进的副词是？",
+      "answer": "even",
+      "distractors": [
+        {
+          "word": "only",
+          "why_wrong": "only 把范围往里缩（只有这些），方向相反"
+        },
+        {
+          "word": "also",
+          "why_wrong": "also 只表「另外还有」，不带意外"
+        },
+        {
+          "word": "still",
+          "why_wrong": "still 表「仍然」，不表递进到极端"
+        }
+      ],
+      "grading": [
+        "是否给出 even",
+        "是否知道带意外",
+        "与 only（往里缩）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He was so tired that he didn't ____ take off his coat.",
+      "answer": "even",
+      "distractors": [
+        {
+          "word": "only",
+          "why_wrong": "didn't only 表「不仅」，结构不同"
+        },
+        {
+          "word": "still",
+          "why_wrong": "didn't still 不成立"
+        },
+        {
+          "word": "also",
+          "why_wrong": "didn't also 表「也没有另外」，不带递进意外"
+        }
+      ],
+      "grading": [
+        "not even 结构",
+        "even 在否定句中表递进",
+        "与 also 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说连最便宜的房间一晚也要一百多欧，用 even 置于句首。",
+      "answer": "Even the cheapest room costs over a hundred euros a night.",
+      "distractors": [],
+      "grading": [
+        "Even + 名词短语",
+        "最高级 the cheapest",
+        "costs 第三人称单数"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "二、四、六这类能被二整除的数，英文里那个形容词是？",
+      "answer": "even",
+      "distractors": [
+        {
+          "word": "level numbers",
+          "why_wrong": "level 表「水平」，数学里没有这个说法"
+        },
+        {
+          "word": "flat numbers",
+          "why_wrong": "flat 表「平的表面」，不用于数"
+        },
+        {
+          "word": "equal numbers",
+          "why_wrong": "equal numbers 表「相等的数量」，不是偶数"
+        }
+      ],
+      "grading": [
+        "是否给出 even",
+        "是否知道与 odd 相对",
+        "是否知道可修饰 number"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Make sure the shelf is ____ before you put anything on it.",
+      "answer": "even",
+      "distractors": [
+        {
+          "word": "level",
+          "why_wrong": "level 也能表水平，但此处「架面平整」用 even 更常见"
+        },
+        {
+          "word": "flat",
+          "why_wrong": "flat 在英式里还指「公寓」，且多用于地面"
+        },
+        {
+          "word": "equal",
+          "why_wrong": "equal 表数量相等，不表表面平整"
+        }
+      ],
+      "grading": [
+        "even 表平整",
+        "shelf 单数",
+        "与 equal（数量）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说二、四、六是偶数，一、三、五是奇数，用 even 与 odd。",
+      "answer": "Two, four and six are even numbers; one, three and five are odd.",
+      "distractors": [],
+      "grading": [
+        "even numbers",
+        "odd 与 even 相对",
+        "并列主语用 are"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

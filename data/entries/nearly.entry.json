@@ -1,0 +1,119 @@
+{
+  "headword": "nearly",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈnɪə.li/",
+    "amE": "/ˈnɪr.li/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "degree and intensity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used before a number or amount to say that it is slightly less than the stated figure",
+      "definition_zh": "将近、差不多（多与数字、数量连用）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["nearly + 数字", "nearly + all/every", "nearly finished", "not nearly"]
+      },
+      "examples": [
+        {
+          "en": "Nearly two hundred people signed up for the course.",
+          "zh": "将近两百人报名了这门课。",
+          "context": "教务统计"
+        },
+        {
+          "en": "It's nearly finished; I just need to check the last page.",
+          "zh": "快做完了，就剩最后一页要核对。",
+          "context": "交稿前"
+        }
+      ],
+      "chunks": ["nearly two hundred", "nearly finished", "nearly always", "not nearly enough"],
+      "translation_type": "等义词",
+      "note": "nearly 与 almost 在「接近某数」时几乎可换，但 **nearly 更爱数字**（nearly 200 / nearly half），且能被 not 修饰成一个独立意思：not nearly = 「远不够」（not nearly enough）。这个 not nearly 是 almost 没有的。中文「将近」偏数字、「几乎」偏状态，正好对应 nearly 与 almost 的偏好。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used with not to mean far from a particular amount or standard, much less than needed",
+      "definition_zh": "（not nearly）远不够、差得远",
+      "register": ["中性", "口语"],
+      "grammar": {
+        "colligation": ["not nearly enough", "not nearly as ... as", "not nearly ready"]
+      },
+      "examples": [
+        {
+          "en": "We have not nearly enough chairs for forty guests.",
+          "zh": "四十位客人，我们的椅子远远不够。",
+          "context": "办聚会"
+        },
+        {
+          "en": "The flat is not nearly as big as the photos suggested.",
+          "zh": "这房子远没有照片上看着那么大。",
+          "context": "看房"
+        }
+      ],
+      "chunks": ["not nearly enough", "not nearly as big as", "not nearly ready", "not nearly so"],
+      "translation_type": "无对应词",
+      "note": "not nearly 是一个整体，不能拆成「不 + 将近」：not nearly enough 是「差得远、远不够」，不是「不接近足够」。中文没有等价结构，最接近的是「远远不够」。写成 *nearly not enough* 就散了，意思也变成「差点不够」。"
+    }
+  ],
+  "memory": {
+    "core_image": "刻度尺上指针停在最后一格前面一点点。",
+    "mnemonic": {
+      "text": "near（近）+ -ly：离那个刻度很近，但没到。既然「近」是相对一个刻度说的，它天然爱数字；前面加个 not，就是「离得远着呢」——not nearly 正是「远远不够」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["almost", "about", "practically"],
+      "antonyms": ["exactly", "fully", "completely"],
+      "hyponyms": [],
+      "derivatives": ["near", "nearby", "nearness"],
+      "root_affix": "near（近）+ -ly，near 源自古英语 nēar「更近」"
+    },
+    "contrast": [
+      {
+        "with": "almost",
+        "sense_id": "s1",
+        "distinction": "公共部分互换无碍，分歧在否定词：almost 能修饰 no / none / nothing，nearly 不能；反过来 not nearly 是 nearly 独有的「远不够」。数字前 nearly 更常见。",
+        "l1_interference": "*Nearly nothing was left in the fridge.* → Almost nothing was left in the fridge."
+      },
+      {
+        "with": "hardly",
+        "sense_id": "s2",
+        "distinction": "not nearly enough 是「数量差得远」，hardly enough 是「勉强够、几乎不够」，前者比后者还少。We have not nearly enough chairs（差很多）对 We have hardly enough chairs（刚好不够分）。",
+        "l1_interference": "*We have hardly enough chairs, so we need to borrow twenty more.*（差很多）→ We have not nearly enough chairs."
+      },
+      {
+        "with": "about",
+        "sense_id": "s1",
+        "distinction": "about + 数字是「大约」，可以多也可以少（about 200 = 一百九或二百一）；nearly + 数字只表示「略少于」（nearly 200 = 一百九十多，不到两百）。要模糊就说 about，要「差一点到」才用 nearly。",
+        "l1_interference": "*Nearly 200 people came, maybe 210.* → About 200 people came."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+3+3+3+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

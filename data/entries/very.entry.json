@@ -1,0 +1,182 @@
+{
+  "headword": "very",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈver.i/",
+    "amE": "/ˈver.i/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "degree and intensity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used before an adjective or another adverb to show that a quality is present to a high degree",
+      "definition_zh": "很、非常（修饰形容词或副词）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "very + 形容词",
+          "very + 副词",
+          "very much + 动词",
+          "not very + 形容词"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The soup is very hot, so let it cool for a minute.",
+          "zh": "汤很烫，晾一分钟再喝。",
+          "context": "餐桌上"
+        },
+        {
+          "en": "She speaks very quietly, and I could hardly hear her.",
+          "zh": "她说话声音很轻，我几乎听不见。",
+          "context": "开会"
+        }
+      ],
+      "chunks": [
+        "very good",
+        "very much",
+        "very well",
+        "not very"
+      ],
+      "translation_type": "等义词",
+      "note": "两条硬约束。一是**不能修饰动词**：*I very like it* 错，要么 I like it very much，要么 I really like it。二是**不能修饰比较级**：*very better* 错，比较级前用 much / far / even（much better）。中文「我很喜欢」把「很」直接放在动词前，这条母语习惯正是错源。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used before a noun with the or this to emphasize that it is exactly the one mentioned, or the best of its kind",
+      "definition_zh": "正是、最（the very same / the very best，限定用法）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "the very + 名词",
+          "this/that very + 名词",
+          "the very best",
+          "the very first"
+        ]
+      },
+      "examples": [
+        {
+          "en": "This is the very book I was looking for yesterday.",
+          "zh": "这正是我昨天找的那本书。",
+          "context": "书店"
+        },
+        {
+          "en": "We met at the very end of the street.",
+          "zh": "我们是在街道最尽头碰的面。",
+          "context": "约见"
+        }
+      ],
+      "chunks": [
+        "the very same",
+        "the very best",
+        "the very first",
+        "at the very end"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是**限定词用法**，前面必须有 the / this / that / my 这类限定词：the very man、that very day。它不能再像 s1 那样随便挂在形容词前，也不能单独修饰动词。中文「正是那个人」的「正是」与「很好」的「很」共用一个字，英文分属两种用法。"
+    }
+  ],
+  "memory": {
+    "core_image": "箭头直指最近的那一格，不再往远处看。",
+    "mnemonic": {
+      "text": "very 来自拉丁 verus「真的」：真到不能再真就是「很」（very hot），真到就是这一个就是「正是」（the very man）。同一层「真」，一个往程度上推，一个往指认上推。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "extremely",
+        "highly",
+        "the very same"
+      ],
+      "antonyms": [
+        "slightly",
+        "hardly",
+        "not very"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "verify",
+        "verdict",
+        "veritable"
+      ],
+      "root_affix": "拉丁 verus「真的」，与 verify / verdict 同源"
+    },
+    "contrast": [
+      {
+        "with": "quite",
+        "sense_id": "s1",
+        "distinction": "very 只标程度高、客观陈述；quite 在英式里常是「还行」的委婉说法，被夸时听到 quite good 未必是称赞。要明确夸就用 very good。",
+        "l1_interference": "*\"How was the meal?\" \"Quite good.\"*（想表达「非常好」）→ \"Very good, thanks.\""
+      },
+      {
+        "with": "too",
+        "sense_id": "s1",
+        "distinction": "very 是「程度高」，too 一定带「过分、不合适」的评价。中文「太好了」是 very good，*too good* 反而成了「好得不正常」。夸人一律用 very。",
+        "l1_interference": "*Your English is too good!*（想夸人）→ Your English is very good!"
+      },
+      {
+        "with": "enough",
+        "sense_id": "s1",
+        "distinction": "very 只说程度高，不判断够不够；enough 是相对于需求的判断。very good 是「很好」，good enough 是「够用了、不必更好」，后者常带一点勉强。",
+        "l1_interference": "*The coffee is very hot enough.* → The coffee is hot enough. / The coffee is very hot."
+      },
+      {
+        "with": "much",
+        "sense_id": "s1",
+        "distinction": "much 修饰比较级（much better），very 修饰原级（very good）。*much good* 直接错，*very better* 也错。修饰动词时反过来用 very much：I like it very much。",
+        "l1_interference": "*This one is much good.* → This one is very good. / This one is much better."
+      },
+      {
+        "with": "same",
+        "sense_id": "s2",
+        "distinction": "the same 只表「同一个」，the very same 再加一层强调「正是那一个、没换过」。同样 the best 表「最好」，the very best 是「最好的里面最好的」。限定词 the 都不能省。",
+        "l1_interference": "*This is very same book.* → This is the very same book."
+      },
+      {
+        "with": "fairly",
+        "sense_id": "s1",
+        "distinction": "very 是程度高，fairly 是「中等偏上但不到 very」。fairly good 与 very good 差一档，前者还留着「不算完美」的余地，后者是明确称赞。",
+        "l1_interference": "*The food was very good, not great.*（自相矛盾）→ The food was fairly good."
+      },
+      {
+        "with": "really",
+        "sense_id": "s1",
+        "distinction": "very 不能修饰动词，really 可以。中文「我很喜欢」把「很」挂在动词前，写成 *I very like it*；正确是 I really like it 或 I like it very much。",
+        "l1_interference": "*I very like this song.* → I really like this song. / I like this song very much."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+3+1+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

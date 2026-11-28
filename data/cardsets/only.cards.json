@@ -1,0 +1,136 @@
+{
+  "headword": "only",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "十个学生里只有两个读完了整本书。表示「只、仅」的焦点副词是？",
+      "answer": "only",
+      "distractors": [
+        {
+          "word": "just",
+          "why_wrong": "just 另有「刚刚」「正好」两个高频义，此处会歧义"
+        },
+        {
+          "word": "even",
+          "why_wrong": "even 表「连……都」，方向是往外扩"
+        },
+        {
+          "word": "alone",
+          "why_wrong": "alone 表「单独地」，不表「仅仅」"
+        }
+      ],
+      "grading": [
+        "是否给出 only",
+        "是否知道是焦点词",
+        "与 even 的方向区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ two of the ten students finished the whole book.",
+      "answer": "Only",
+      "distractors": [
+        {
+          "word": "Even",
+          "why_wrong": "even two 表「连两个都」，暗示意外，与统计语气不符"
+        },
+        {
+          "word": "Alone",
+          "why_wrong": "alone 不能放在名词短语前表「仅仅」"
+        },
+        {
+          "word": "Just",
+          "why_wrong": "just two 可通，但 just 有歧义，此处 only 更明确"
+        }
+      ],
+      "grading": [
+        "only + 数量",
+        "焦点的位置",
+        "与 even 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我只见了她一次，在维也纳的一个会议上，用 only 修饰次数。",
+      "answer": "I only met her once, at a conference in Vienna.",
+      "distractors": [],
+      "grading": [
+        "only + once",
+        "met 过去式",
+        "at a conference 介词"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「独生子女」这个说法里，表示「唯一」的那个形容词是？",
+      "answer": "only",
+      "distractors": [
+        {
+          "word": "alone child",
+          "why_wrong": "alone 表「单独」，不表「唯一的孩子」"
+        },
+        {
+          "word": "single child",
+          "why_wrong": "single child 不是固定说法，英语用 only child"
+        },
+        {
+          "word": "lonely child",
+          "why_wrong": "lonely 表「孤独的」，是情绪不是身份"
+        }
+      ],
+      "grading": [
+        "是否给出 only",
+        "an only child 固定说法",
+        "与 lonely（孤独）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She was an ____ child and spent a lot of time reading.",
+      "answer": "only",
+      "distractors": [
+        {
+          "word": "alone",
+          "why_wrong": "an alone child 不成立，alone 不作定语"
+        },
+        {
+          "word": "lonely",
+          "why_wrong": "lonely child 表「孤独的孩子」，不是独生子女"
+        },
+        {
+          "word": "single",
+          "why_wrong": "single child 不是固定说法"
+        }
+      ],
+      "grading": [
+        "an only child 固定说法",
+        "冠词 an",
+        "与 lonely 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说去那儿唯一的办法是坐船，用 the only way。",
+      "answer": "The only way to get there is by boat.",
+      "distractors": [],
+      "grading": [
+        "the only way to do",
+        "by boat 交通方式",
+        "系动词 is"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

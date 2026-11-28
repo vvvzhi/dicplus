@@ -1,0 +1,76 @@
+{
+  "headword": "nearly",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "将近两百人报名了这门课。与数字连用、表示「略少于」的副词是？",
+      "answer": "nearly",
+      "distractors": [
+        { "word": "about", "why_wrong": "about 200 可以是二百一，不限于「略少于」" },
+        { "word": "almost", "why_wrong": "almost 也可，但数字前 nearly 更常见" },
+        { "word": "hardly", "why_wrong": "hardly 200 表「几乎不到两百」，语气被压到几乎为零" }
+      ],
+      "grading": ["是否给出 nearly", "是否知道略少于", "与 about（可多可少）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ two hundred people signed up for the course.",
+      "answer": "Nearly",
+      "distractors": [
+        { "word": "Almost", "why_wrong": "almost 也可，但数字前 nearly 更自然" },
+        { "word": "Hardly", "why_wrong": "hardly two hundred 表「连两百都不到」，语气不对" },
+        { "word": "Only", "why_wrong": "only two hundred 表「只有两百」，不含「将近」" }
+      ],
+      "grading": ["nearly + 数字", "略少于两百", "与 only 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说快做完了，就剩最后一页要核对，用 nearly 修饰 finished。",
+      "answer": "It's nearly finished; I just need to check the last page.",
+      "distractors": [],
+      "grading": ["nearly + 过去分词", "just need to 搭配", "分号连接两个分句"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "四十位客人，我们的椅子远远不够。表示「远不够」的三词结构是？",
+      "answer": "not nearly",
+      "distractors": [
+        { "word": "nearly not", "why_wrong": "词序反了，nearly not 表「差点没有」，不是「远不够」" },
+        { "word": "hardly any", "why_wrong": "hardly any 表「几乎没有」，不能与 enough 搭配成这个意思" },
+        { "word": "not almost", "why_wrong": "not almost 不成立，almost 不能被 not 这样否定" }
+      ],
+      "grading": ["是否给出 not nearly", "是否知道整体是「远不够」", "词序不能反"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We have ____ enough chairs for forty guests.",
+      "answer": "not nearly",
+      "distractors": [
+        { "word": "nearly not", "why_wrong": "词序反了，意思变成「差点没有」" },
+        { "word": "hardly", "why_wrong": "hardly enough 表「勉强够」，程度比「远不够」轻" },
+        { "word": "not almost", "why_wrong": "almost 不能被 not 这样否定" }
+      ],
+      "grading": ["not nearly enough", "整体不可拆分", "与 hardly enough 的程度差"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说这房子远没有照片上看着那么大，用 not nearly as ... as。",
+      "answer": "The flat is not nearly as big as the photos suggested.",
+      "distractors": [],
+      "grading": ["not nearly as + 形容词 + as", "suggested 过去式", "比较结构完整"],
+      "conceal_until_answer": true
+    }
+  ]
+}

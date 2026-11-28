@@ -1,0 +1,119 @@
+{
+  "headword": "really",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈrɪə.li/",
+    "amE": "/ˈriː.ə.li/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "degree and intensity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to show that a statement is true to a high degree, or that the speaker strongly means what they say",
+      "definition_zh": "确实、非常（可修饰动词，也可修饰形容词）",
+      "register": ["中性", "口语"],
+      "grammar": {
+        "colligation": ["really + 动词", "really + 形容词/副词", "really + 比较级", "not really"]
+      },
+      "examples": [
+        {
+          "en": "I really like the way this flat is laid out.",
+          "zh": "我真的很喜欢这套房子的格局。",
+          "context": "看房"
+        },
+        {
+          "en": "The film was really good, much better than I expected.",
+          "zh": "电影真的不错，比我预期的好得多。",
+          "context": "看完电影"
+        }
+      ],
+      "chunks": ["really like", "really good", "not really", "really well"],
+      "translation_type": "近义词",
+      "note": "与 very 的关键分工：**really 能修饰动词，very 不能**。中文「我很喜欢」里的「很」是程度副词、直接挂在动词前，于是写成 *I very like it*；正确说法是 I really like it 或 I like it very much。really 还能修饰比较级（really better 口语可接受），very 不能。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used alone or at the start of a sentence to show surprise or doubt about what was just said",
+      "definition_zh": "真的吗（单独用或置于句首，表惊讶或怀疑）",
+      "register": ["口语"],
+      "grammar": {
+        "colligation": ["Really?", "Really, ...?", "Not really."]
+      },
+      "examples": [
+        {
+          "en": "\"She's moving to Berlin next month.\" \"Really? I thought she'd just bought a flat here.\"",
+          "zh": "「她下个月要搬去柏林。」「真的？我以为她刚在这儿买了房。」",
+          "context": "闲聊"
+        },
+        {
+          "en": "Really, you should have told me about this earlier.",
+          "zh": "说真的，这事你该早点告诉我。",
+          "context": "抱怨"
+        }
+      ],
+      "chunks": ["Really?", "Oh really?", "Not really", "Really, ..."],
+      "translation_type": "近义词",
+      "note": "这一义项是**回应语**，不表程度。Really? 是「真的吗」，Really, ... 是「说真的」。别与 s1 混：It's really good（程度高）对 Really? It's good?（怀疑）。中文「真的」两种都能覆盖，英文靠有没有被修饰的词来分辨。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只手按在桌上，掌心压住整句话。",
+    "mnemonic": {
+      "text": "real（真的）+ -ly：把「真」贴到哪，就是在给哪一句盖章。贴在形容词上是「真的很」，贴在动词上——very 进不去的地方，它进得去；单独一句 Really? 就是「真的吗」的问号。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["truly", "genuinely", "very"],
+      "antonyms": ["hardly", "not really", "barely"],
+      "hyponyms": [],
+      "derivatives": ["real", "reality", "realize"],
+      "root_affix": "real（真实的）+ -ly，real 源自拉丁 res「事物」"
+    },
+    "contrast": [
+      {
+        "with": "very",
+        "sense_id": "s1",
+        "distinction": "very 只修饰形容词与副词，真的不能修饰动词；really 两处都能进。I really like it 对 *I very like it*。修饰动词、想加 very 时，正确形状是 I like it very much（very much 在动词后）。",
+        "l1_interference": "*I very like this song.* → I really like this song. / I like this song very much."
+      },
+      {
+        "with": "actually",
+        "sense_id": "s2",
+        "distinction": "缓和异议时 actually 更中性、像陈述事实，really 更强调说话人的态度，甚至可能带不耐烦。Really, we should check 更像「说真的，我们得核一下」，对上级用 actually 更稳。",
+        "l1_interference": "*Really, you are wrong about the figure.* → Actually, I think that figure may need checking."
+      },
+      {
+        "with": "literally",
+        "sense_id": "s1",
+        "distinction": "强调用法里两者接近，但 really 没有「字面」的包袱，任何场合都能用；literally 在正式写作里被当作强调词会算用词错误。强调时优先 really。",
+        "l1_interference": "*The room was literally very clean.* → The room was really very clean."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.40,
+      "derivation": "mean=(2+3+2+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

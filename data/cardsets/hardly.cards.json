@@ -1,0 +1,136 @@
+{
+  "headword": "hardly",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "车流噪音太大，我几乎听不见他说话。表示「几乎不」、本身已含否定的副词是？",
+      "answer": "hardly",
+      "distractors": [
+        {
+          "word": "hard",
+          "why_wrong": "hard 是「努力地」，work hard 才是努力，不带否定"
+        },
+        {
+          "word": "almost",
+          "why_wrong": "almost 朝上表「快到了」，不含否定"
+        },
+        {
+          "word": "nearly",
+          "why_wrong": "nearly 表「将近」，方向与「几乎不」相反"
+        }
+      ],
+      "grading": [
+        "是否给出 hardly",
+        "是否知道含否定",
+        "与 hard（努力）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I could ____ hear him over the noise of the traffic.",
+      "answer": "hardly",
+      "distractors": [
+        {
+          "word": "hard",
+          "why_wrong": "could hard hear 不成立，hard 不是副词这样用"
+        },
+        {
+          "word": "hardly not",
+          "why_wrong": "双重否定，hardly 已含否定"
+        },
+        {
+          "word": "almost",
+          "why_wrong": "almost hear 表「差点听见」，意思不同"
+        }
+      ],
+      "grading": [
+        "hardly + 动词",
+        "不再加 not",
+        "与 hard 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我们到的时候几乎没剩什么吃的了，用 hardly any。",
+      "answer": "There was hardly any food left when we got there.",
+      "distractors": [],
+      "grading": [
+        "hardly any + 不可数名词",
+        "不再加 not",
+        "when 从句过去时"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「刚一……就」的倒装句式里，提到句首的那个否定副词是？",
+      "answer": "hardly",
+      "distractors": [
+        {
+          "word": "scarcely",
+          "why_wrong": "scarcely 也能这样用，但本词条考的是它自己的拼写"
+        },
+        {
+          "word": "never",
+          "why_wrong": "never 表「从不」，不表「刚一」"
+        },
+        {
+          "word": "rarely",
+          "why_wrong": "rarely 表频率低，不构成「刚一……就」"
+        }
+      ],
+      "grading": [
+        "是否给出 hardly",
+        "是否知道倒装需 had",
+        "与 never/rarely 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Hardly had we sat down ____ the phone rang.",
+      "answer": "when",
+      "distractors": [
+        {
+          "word": "than",
+          "why_wrong": "than 属于 no sooner ... than，与 hardly 不搭"
+        },
+        {
+          "word": "then",
+          "why_wrong": "then 是副词，不能连接从句"
+        },
+        {
+          "word": "that",
+          "why_wrong": "hardly ... that 不是固定句式"
+        }
+      ],
+      "grading": [
+        "Hardly had ... when",
+        "主句用过去完成时",
+        "than 只配 no sooner"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说她话音刚落观众就开始鼓掌，用 hardly ... when 并倒装。",
+      "answer": "Hardly had she finished speaking when the audience started clapping.",
+      "distractors": [],
+      "grading": [
+        "Hardly had + 主语 + 过去分词",
+        "when 引导从句",
+        "started 过去式"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

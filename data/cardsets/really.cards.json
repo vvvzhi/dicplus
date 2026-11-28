@@ -1,0 +1,76 @@
+{
+  "headword": "really",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我真的很喜欢这套房子的格局。要修饰动词「喜欢」、表示程度高，用哪个副词？",
+      "answer": "really",
+      "distractors": [
+        { "word": "very", "why_wrong": "very 不能直接修饰动词，*very like* 不成立" },
+        { "word": "much", "why_wrong": "much 修饰比较级或用于否定疑问，不单独修饰动词在此位置" },
+        { "word": "fairly", "why_wrong": "fairly 是「还算」，程度不够，且不修饰动词" }
+      ],
+      "grading": ["是否给出 really", "是否知道它能修饰动词", "与 very（不能修饰动词）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ like the way this flat is laid out.",
+      "answer": "really",
+      "distractors": [
+        { "word": "very", "why_wrong": "very 不能修饰动词 like" },
+        { "word": "very much", "why_wrong": "very much 通常放句末（like it very much），不放动词前" },
+        { "word": "much", "why_wrong": "much like 表「很像」，意思完全不同" }
+      ],
+      "grading": ["really + 动词", "very 不能修饰动词", "very much 的位置"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说电影真的不错，比我预期的好得多，用 really 与 much 各一次。",
+      "answer": "The film was really good, much better than I expected.",
+      "distractors": [],
+      "grading": ["really + 形容词", "much + 比较级", "than 引导比较对象"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "朋友说她下个月要搬去柏林，你表示惊讶地反问「真的？」。这个单词是？",
+      "answer": "really",
+      "distractors": [
+        { "word": "very", "why_wrong": "very 不能单独成句表惊讶" },
+        { "word": "actually", "why_wrong": "actually 用于纠正或补充，不用于反问表惊讶" },
+        { "word": "sure", "why_wrong": "sure 表「当然」，不是怀疑" }
+      ],
+      "grading": ["是否给出 really", "是否知道可单独成句", "与 actually（纠正）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "\"She's moving to Berlin.\" \"____? I thought she'd just bought a flat here.\"",
+      "answer": "Really",
+      "distractors": [
+        { "word": "Very", "why_wrong": "very 不能单独成句表惊讶" },
+        { "word": "Truly", "why_wrong": "truly 不用于这种反问，且过于正式" },
+        { "word": "Indeed", "why_wrong": "indeed 表确认「确实如此」，方向相反" }
+      ],
+      "grading": ["Really? 单独成句", "表怀疑而非确认", "与 indeed 的方向区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「说真的，这事你该早点告诉我」，用 Really 置于句首。",
+      "answer": "Really, you should have told me about this earlier.",
+      "distractors": [],
+      "grading": ["Really 置于句首加逗号", "should have told 虚拟", "earlier 比较级"],
+      "conceal_until_answer": true
+    }
+  ]
+}

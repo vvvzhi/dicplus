@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×5 = 143 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×6 = 152 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -82,6 +82,14 @@
 | 段内与贯穿 | `during` `throughout` `while` | `during` 只保证「期间发生过」（可以一小会儿），`throughout` 是「自始至终无遗漏」；`during` 是介词接名词，`while` 是连词接从句——`*during I was out*` 是两者优点都丢掉 |
 | 顺序与即时 | `before` `after` `as soon as` | `before`/`after` 只排先后、可以隔很久，`as soon as` 带「就在那一刻」；四个时间连词共用「主将从现」，`*as soon as I will get*` 是最高频时态错；`before` 的参照点可移动（two years before），`ago` 只以现在为参照且须跟时长后 |
 
+扩展集（`tools/batch11.json`）补「程度副词与焦点副词」。此前 `very` 被四个词条在 `contrast` 里引用过，`still` / `really` / `just` / `almost` 也各有引用，却都还没建档：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 强度与搭配 | `very` `really` `fairly` | `very` 只修饰形容词与副词、不修饰动词，`really` 两处都能进——中文「我很喜欢」的「很」直接挂在动词前，`*I very like it*` 是最常见的一处错；`very` 也不能修饰比较级（`*very better*`），比较级前用 `much` / `far` / `even`；`fairly` 是「还算」，语气比 `quite` 更克制、几乎不带评价 |
+| 接近与差一点 | `almost` `nearly` `hardly` | `almost` / `nearly` 朝上（快到），`hardly` 朝下（几乎不到）；`hardly` 自带否定，不能再配 `not`（`*can't hardly hear*`），后面也只跟 `any` / `ever` / `anything`；只属于一边的两条：`almost` 能修饰 `no` / `none` / `nothing`（`almost no one`），`not nearly` 是 `nearly` 独有的「远不够」 |
+| 焦点与位置 | `only` `even` `still` | `only` 管的是紧跟其后的成分：`I only met her`（只见一面）与 `I met only her`（只见她一人）不是一回事，而中文「只」固定在动词前、几乎不会被挪；`only` 与 `even` 方向相反（往里缩 / 往外扩）；`still` 兼「仍然」（肯定句）、「尽管如此」（句首）、「静止的」（形容词）三职 |
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -118,6 +126,7 @@ node tools/sample.js --list tools/batch7.json --min-coverage 100   # 第七批�
 node tools/sample.js --list tools/batch8.json --min-coverage 100   # 第八批同样卡 100%
 node tools/sample.js --list tools/batch9.json --min-coverage 100   # 第九批同样卡 100%
 node tools/sample.js --list tools/batch10.json --min-coverage 100  # 第十批同样卡 100%
+node tools/sample.js --list tools/batch11.json --min-coverage 100  # 第十一批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -268,7 +277,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

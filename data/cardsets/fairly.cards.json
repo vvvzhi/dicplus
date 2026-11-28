@@ -1,0 +1,76 @@
+{
+  "headword": "fairly",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "考试还算容易，我们大多提前做完。表示「中等偏上、语气克制」的程度副词是？",
+      "answer": "fairly",
+      "distractors": [
+        { "word": "very", "why_wrong": "very 是程度高，与「还算、留余地」的语气不符" },
+        { "word": "rather", "why_wrong": "rather 常带不满或意外，不是克制的评价" },
+        { "word": "enough", "why_wrong": "enough 表「足够」，不修饰形容词表程度" }
+      ],
+      "grading": ["是否给出 fairly", "是否知道语气克制", "与 very/rather 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The exam was ____ easy, so most of us finished early.",
+      "answer": "fairly",
+      "distractors": [
+        { "word": "fair", "why_wrong": "fair 是形容词，不能修饰 easy" },
+        { "word": "quite", "why_wrong": "quite easy 程度更高，与后半句「大多提前做完」的程度也不冲突，但此处考克制语气" },
+        { "word": "enough", "why_wrong": "enough 修饰形容词时要后置（easy enough）" }
+      ],
+      "grading": ["fairly + 形容词", "fairly 是副词不是 fair", "enough 后置"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说这城市我还算熟，但河边一带还是会走丢，用 fairly 修饰 well。",
+      "answer": "I know the city fairly well, but I still get lost near the river.",
+      "distractors": [],
+      "grading": ["fairly + well", "but 连接转折", "get lost 固定搭配"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "公司称所有申请人都得到了公平对待。表示「公平地、不偏袒」的副词是？",
+      "answer": "fairly",
+      "distractors": [
+        { "word": "equally", "why_wrong": "equally 表「同等份量」，不表按规则不偏袒" },
+        { "word": "justly", "why_wrong": "justly 偏「罪有应得」的正当性，语气过重" },
+        { "word": "evenly", "why_wrong": "evenly 表「均匀分布」，不表程序公正" }
+      ],
+      "grading": ["是否给出 fairly", "是否知道表公平", "与 equally（等量）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The company says all applicants were treated ____.",
+      "answer": "fairly",
+      "distractors": [
+        { "word": "fair", "why_wrong": "treated fair 口语可见，书面要用副词 fairly" },
+        { "word": "equally", "why_wrong": "equally 表「一视同仁地等量」，不表程序公正" },
+        { "word": "evenly", "why_wrong": "evenly 表均匀，不能修饰 treat" }
+      ],
+      "grading": ["treat sb fairly", "副词形式", "与 equally 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说想让这局继续下去，你就得按规矩玩，用 play fairly。",
+      "answer": "If you want to keep the game going, you have to play fairly.",
+      "distractors": [],
+      "grading": ["play fairly 固定搭配", "keep sth going", "if 条件句主将从现"],
+      "conceal_until_answer": true
+    }
+  ]
+}

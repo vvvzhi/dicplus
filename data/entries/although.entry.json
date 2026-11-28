@@ -5,7 +5,10 @@
     "brE": "/ɔːlˈðəʊ/",
     "amE": "/ɔːlˈðoʊ/"
   },
-  "frequency": { "band": "top1000", "cefr": "B1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
   "semantic_field": "concession and contrast",
   "senses": [
     {
@@ -14,9 +17,14 @@
       "is_prototype": true,
       "definition_en": "used to introduce a statement that makes the main statement seem surprising",
       "definition_zh": "虽然、尽管（引导从句，与主句的让步关系）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["although + 从句", "although + 形容词（省略形式）"]
+        "colligation": [
+          "although + 从句",
+          "although + 形容词（省略形式）"
+        ]
       },
       "examples": [
         {
@@ -30,7 +38,11 @@
           "context": "学业"
         }
       ],
-      "chunks": ["although it was late", "although + 主语 + 谓语", "although the weather was bad"],
+      "chunks": [
+        "although it was late",
+        "although + 主语 + 谓语",
+        "although the weather was bad"
+      ],
       "translation_type": "近义词",
       "note": "中文「虽然……但是……」是固定搭配，英文 although 与 but 不能同现：一句话里只能留一个连词。这是中国学习者最难改的错之一，因为中文的双连词结构已经成了语感。想保留 but 就得去掉 although 的从句结构，改用 however / but 另开一句。"
     }
@@ -43,8 +55,15 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["though", "even though", "while"],
-      "antonyms": ["because", "since"],
+      "synonyms": [
+        "though",
+        "even though",
+        "while"
+      ],
+      "antonyms": [
+        "because",
+        "since"
+      ],
       "hyponyms": [],
       "derivatives": [],
       "root_affix": "中古英语 al thogh「尽管所有」"
@@ -86,6 +105,18 @@
         "sense_id": "s1",
         "distinction": "although 是句内让步，nevertheless 是句间转折且额外要求前句已承认不利事实。Although it is expensive, we should adopt it 与 It is expensive. Nevertheless, we should adopt it 意思相同，区别在于句法层级与语气轻重：分两句、用 nevertheless，转折更重、更像正式表态。",
         "l1_interference": "*Although it is expensive, nevertheless we should adopt it.* → Although it is expensive, we should adopt it. / It is expensive. Nevertheless, we should adopt it."
+      },
+      {
+        "with": "even",
+        "sense_id": "s1",
+        "distinction": "although 引导让步从句（Although it rained, ...），even 是主句里或句首的副词（Even the cheapest room costs ...）。even though 是两者合起来的连词，写成 *even although* 是把两条公式叠在一起。",
+        "l1_interference": "*Even although it rained, we went out.* → Even though it rained, we went out."
+      },
+      {
+        "with": "still",
+        "sense_id": "s1",
+        "distinction": "although 引导让步从句，still 是主句里的副词：Although it rained, we still went out。两者可以同时出现，但不能互相替代——*Still it rained, we went out* 不成句。",
+        "l1_interference": "*Still it rained, we went out.* → Although it rained, we still went out."
       }
     ],
     "difficulty": {

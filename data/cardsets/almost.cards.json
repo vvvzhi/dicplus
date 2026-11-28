@@ -1,0 +1,76 @@
+{
+  "headword": "almost",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "快六点了，我们该走了。表示「接近但未达到某数」的副词是？",
+      "answer": "almost",
+      "distractors": [
+        { "word": "about", "why_wrong": "about 表「大约」，可以多也可以少，不强调「差一点到」" },
+        { "word": "hardly", "why_wrong": "hardly 是「几乎不」，方向朝下" },
+        { "word": "only", "why_wrong": "only 表「只有」，不表接近" }
+      ],
+      "grading": ["是否给出 almost", "是否知道朝上接近", "与 about（可多可少）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ everyone in the room had read the report.",
+      "answer": "Almost",
+      "distractors": [
+        { "word": "Nearly", "why_wrong": "nearly everyone 虽可通，但修饰 every 的固定搭配是 almost" },
+        { "word": "Most", "why_wrong": "most 后直接接名词，不接 every" },
+        { "word": "Hardly", "why_wrong": "hardly everyone 表「几乎没有人」，意思相反" }
+      ],
+      "grading": ["almost + every", "almost 配 every/all", "与 hardly 的极性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说房间里几乎每个人都读过那份报告，用 almost 修饰 every。",
+      "answer": "Almost everyone in the room had read the report.",
+      "distractors": [],
+      "grading": ["Almost everyone", "过去完成时 had read", "in the room 介词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "因为堵车，我们差点没赶上火车。表示「差一点发生而没发生」的副词是？",
+      "answer": "almost",
+      "distractors": [
+        { "word": "hardly", "why_wrong": "hardly 是「几乎不」，句意会变成「几乎赶不上」" },
+        { "word": "nearly", "why_wrong": "nearly 也可，但与 missed 连用时 almost 更常见" },
+        { "word": "barely", "why_wrong": "barely missed 是「勉强没赶上」，但 barely 更强调「刚好够」" }
+      ],
+      "grading": ["是否给出 almost", "是否知道修饰动词表险些", "不额外加否定"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I ____ forgot to bring the keys this morning.",
+      "answer": "almost",
+      "distractors": [
+        { "word": "hardly", "why_wrong": "hardly forgot 表「几乎没忘」，意思反了" },
+        { "word": "barely", "why_wrong": "barely forgot 不自然，barely 多配「勉强做到」" },
+        { "word": "nearly", "why_wrong": "nearly forgot 可通，但此处考 almost 配动词的高频用法" }
+      ],
+      "grading": ["almost + 动词过去式", "不写 almost not", "与 hardly 的极性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说我们差点没赶上火车，用 almost 与 miss。",
+      "answer": "We almost missed the train because of the traffic.",
+      "distractors": [],
+      "grading": ["almost missed", "missed 过去式", "because of + 名词"],
+      "conceal_until_answer": true
+    }
+  ]
+}

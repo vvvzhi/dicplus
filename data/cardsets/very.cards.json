@@ -1,0 +1,76 @@
+{
+  "headword": "very",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "汤很烫，晾一分钟。修饰形容词、表示「程度高」的这个词是？",
+      "answer": "very",
+      "distractors": [
+        { "word": "much", "why_wrong": "much 只修饰比较级（much hotter），不能修饰原级" },
+        { "word": "too", "why_wrong": "too 带「过分、不合适」的评价，此处只是陈述温度高" },
+        { "word": "fairly", "why_wrong": "fairly 是「还算」，程度比这里低一档" }
+      ],
+      "grading": ["是否给出 very", "是否知道它修饰形容词原级", "与 much（比较级）区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The soup is ____ hot, so let it cool for a minute.",
+      "answer": "very",
+      "distractors": [
+        { "word": "much", "why_wrong": "much hot 不成立，much 只修饰比较级" },
+        { "word": "very much", "why_wrong": "very much 修饰动词，不能放在形容词前" },
+        { "word": "too much", "why_wrong": "too much 后接不可数名词，不修饰形容词" }
+      ],
+      "grading": ["very + 形容词原级", "much 只配比较级", "very much 的位置"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她说话声音很轻，我几乎听不见，用 very 修饰副词。",
+      "answer": "She speaks very quietly, and I could hardly hear her.",
+      "distractors": [],
+      "grading": ["very + 副词 quietly", "hardly 本身含否定", "并列句时态一致"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「正是我昨天找的那本书」——强调「就是这一个」的限定词是？",
+      "answer": "very",
+      "distractors": [
+        { "word": "same", "why_wrong": "the same 只表「同一个」，加不上「正是、没换过」的强调" },
+        { "word": "only", "why_wrong": "only 表「只有这一个」，不表「正是这一个」" },
+        { "word": "just", "why_wrong": "just 表「仅仅」或「刚刚」，不能放在 the 与名词之间" }
+      ],
+      "grading": ["是否给出 very", "是否知道是限定词用法", "the 不可省"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She was the ____ first person to arrive that morning.",
+      "answer": "very",
+      "distractors": [
+        { "word": "most", "why_wrong": "the most first 不成立，first 已是最高级" },
+        { "word": "much", "why_wrong": "much 不能放在 the 与序数词之间" },
+        { "word": "only", "why_wrong": "the only first 结构不成立" }
+      ],
+      "grading": ["the very + 序数词", "very 限定词用法", "the 不可省"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说这正是我上周丢的那本书，用 the very same。",
+      "answer": "This is the very same book I lost last week.",
+      "distractors": [],
+      "grading": ["the very same + 名词", "定语从句省略 that", "lost 过去式"],
+      "conceal_until_answer": true
+    }
+  ]
+}
