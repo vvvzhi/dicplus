@@ -1,0 +1,71 @@
+{
+  "headword": "comprise",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "课程由十二次讲座和六次研讨会组成，用最正式的那个动词，注意它后面不加 of。这个词是？",
+      "answer": "comprise",
+      "distractors": [
+        {
+          "word": "consist",
+          "why_wrong": "consist 必须带 of，与本句「不加 of」的要求相反"
+        },
+        {
+          "word": "include",
+          "why_wrong": "include 只列部分，不表示「全部就是这些」"
+        },
+        {
+          "word": "constitute",
+          "why_wrong": "constitute 的主语是「部分」、宾语是「整体」，主语方向反了"
+        }
+      ],
+      "grading": [
+        "是否给出 comprise",
+        "是否知道不带 of",
+        "与 consist of 的结构区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "The course ____ twelve lectures and six workshops.",
+      "answer": "comprises",
+      "distractors": [
+        {
+          "word": "comprises of",
+          "why_wrong": "comprise 直接接宾语，不加 of——最高频的中式错"
+        },
+        {
+          "word": "is comprised",
+          "why_wrong": "缺 of，is comprised of 才完整"
+        },
+        {
+          "word": "consists",
+          "why_wrong": "consist 必须带 of，单独 consists 不完整"
+        }
+      ],
+      "grading": [
+        "comprises + 复数名词",
+        "不加 of",
+        "与 consist of 互为两种公式"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说女性占了这里劳动力的近一半，用 comprise 表「占多少比例」。",
+      "answer": "Women comprise nearly half of the workforce here.",
+      "distractors": [],
+      "grading": [
+        "comprise + 比例",
+        "不加 of",
+        "nearly half of the workforce 结构"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "headword": "arise",
+  "pos_forms": [
+    { "form": "arose", "tag": "past" },
+    { "form": "arisen", "tag": "pp" },
+    { "form": "arising", "tag": "ing" },
+    { "form": "arises", "tag": "3sg" }
+  ],
+  "phonetics": {
+    "brE": "/əˈraɪz/",
+    "amE": "/əˈraɪz/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "cause and effect",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to happen or start to exist, especially as a problem or difficult situation that people must deal with",
+      "definition_zh": "出现、产生（问题、情况自己冒出来）",
+      "register": ["正式"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["a problem arises", "questions arise", "the situation that arises", "arise from + 名词"]
+      },
+      "examples": [
+        {
+          "en": "A serious problem arose during the final stage of testing.",
+          "zh": "测试的最后阶段出现了一个严重问题。",
+          "context": "项目汇报"
+        },
+        {
+          "en": "If any difficulties arise, please contact the office immediately.",
+          "zh": "如有任何困难，请立即联系办公室。",
+          "context": "通知"
+        }
+      ],
+      "chunks": ["a problem arises", "issues arise", "arise from", "should the need arise"],
+      "translation_type": "近义词",
+      "note": "arise 是**不及物**的：主语自己冒出来，所以没有被动语态，也不能带宾语。*A problem was arisen* 与 *arise a problem* 都错——要用及物说法就换 raise（raise a problem）。主语几乎总是抽象的：problem / question / issue / difficulty / need；具体的东西不用 arise。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to be the result of a particular situation or to come from a particular source",
+      "definition_zh": "由……引起、源自（arise from + 原因）",
+      "register": ["正式"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["arise from + 名词", "arise out of + 名词"]
+      },
+      "examples": [
+        {
+          "en": "Most of the complaints arise from a simple misunderstanding of the rules.",
+          "zh": "这些投诉大多源于对规则的简单误解。",
+          "context": "客服总结"
+        },
+        {
+          "en": "The whole dispute arose out of a single email.",
+          "zh": "整场争执源自一封邮件。",
+          "context": "办公室"
+        }
+      ],
+      "chunks": ["arise from", "arise out of", "problems arising from", "difficulties arising from"],
+      "translation_type": "近义词",
+      "note": "arise from 与 arise out of 意思相同，都比 result from 更书面。常见搭配是分词短语作后置定语：problems arising from the change（由此变更引起的问题）——这里用 arising 而不是 arisen，因为问题是「持续在产生」。中文「由此引起」没有形态标记，所以分词形式的选用只能靠「是否还在发生」判断。"
+    }
+  ],
+  "memory": {
+    "core_image": "水面下冒出一个气泡，越升越大。",
+    "mnemonic": {
+      "text": "a-（向上）+ rise（升起）：事情从底下「升起来」，就是出现。注意它是 rise 的亲戚，所以同样不及物——只能自己升，不能把别人升起来；要「使……产生」得换 raise。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["occur", "come up", "emerge", "result"],
+      "antonyms": ["disappear", "vanish"],
+      "hyponyms": [],
+      "derivatives": ["arising"],
+      "root_affix": "古英语 ārīsan，a-（起）+ rīsan（升），与 rise 同源"
+    },
+    "contrast": [
+      {
+        "with": "rise",
+        "sense_id": "s1",
+        "distinction": "rise 是物理上的上升（the sun rises、prices rise），可以有具体的主语；arise 只用于抽象事物的出现。两者都不及物，但 *a question rose* 不成立，*the sun arose* 也不是正常说法。",
+        "l1_interference": "*A new question rose after the meeting.* → A new question arose after the meeting."
+      },
+      {
+        "with": "raise",
+        "sense_id": "s1",
+        "distinction": "arise 不及物，raise 及物且规则变化（raised / raised）。「提出问题」是 raise a question，不是 *arise a question*；反过来「问题出现」是 a question arises，不能用被动。这对是本词的第一个坑：一个自动、一个他动。",
+        "l1_interference": "*The manager arose a question about the budget.* → The manager raised a question about the budget."
+      },
+      {
+        "with": "result",
+        "sense_id": "s2",
+        "distinction": "arise from 的主语多是问题、争议、困难，只说明「源头在哪」；result from 的主语可以是一次事故、一项延迟，强调「它是被造成的」。写事故原因报告时用 result from，写风险清单时用 arise from。",
+        "l1_interference": "*Delays arise from the storm, so we lost the contract.* → The delays resulted from the storm, so we lost the contract."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.70,
+      "derivation": "mean=(2+3+4+2+5+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

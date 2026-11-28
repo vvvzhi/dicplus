@@ -1,0 +1,136 @@
+{
+  "headword": "consist",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "委员会由七人组成，说「由……组成」，并且只能用于主动语态。这个动词是？",
+      "answer": "consist",
+      "distractors": [
+        {
+          "word": "comprise",
+          "why_wrong": "comprise 不能带 of，接在 of 前就错了"
+        },
+        {
+          "word": "include",
+          "why_wrong": "include 只列其中几项，不表示「全部由这些组成」"
+        },
+        {
+          "word": "contain",
+          "why_wrong": "contain 是容器装着，不用于「机构由人组成」"
+        }
+      ],
+      "grading": [
+        "是否给出 consist",
+        "是否知道必须带 of",
+        "与 comprise（不带 of）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "The committee ____ seven members, three of whom are students.",
+      "answer": "consists of",
+      "distractors": [
+        {
+          "word": "consists",
+          "why_wrong": "缺 of，consist 表组成时 of 不可省"
+        },
+        {
+          "word": "is consisted of",
+          "why_wrong": "consist 不及物，没有被动语态"
+        },
+        {
+          "word": "comprises of",
+          "why_wrong": "comprise 后不能带 of"
+        }
+      ],
+      "grading": [
+        "consists of + 复数名词",
+        "consist 无被动",
+        "of 不可省"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说她的饮食主要由米饭、蔬菜和鱼构成，用 consist。",
+      "answer": "Her diet consists mainly of rice, vegetables and fish.",
+      "distractors": [],
+      "grading": [
+        "consists of",
+        "mainly 位置在 of 之前",
+        "三项并列用逗号与 and"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "真正的幸福「不在于」拥有更多钱——说本质所在。这个动词是？",
+      "answer": "consist in",
+      "distractors": [
+        {
+          "word": "consist of",
+          "why_wrong": "of 列举组成部分，这里说的是本质所在"
+        },
+        {
+          "word": "lie on",
+          "why_wrong": "lie on 表「取决于、压在」，与「在于」语义不同"
+        },
+        {
+          "word": "depend on",
+          "why_wrong": "depend on 是「取决于」条件，不是「本质在于」"
+        }
+      ],
+      "grading": [
+        "是否给出 consist in",
+        "是否知道接抽象名词",
+        "与 consist of（组成部分）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "True happiness does not ____ having more money.",
+      "answer": "consist in",
+      "distractors": [
+        {
+          "word": "consist of",
+          "why_wrong": "of 后应接具体成分，此处 having more money 是抽象本质"
+        },
+        {
+          "word": "consist with",
+          "why_wrong": "consist with 是「与……一致」，不表「在于」"
+        },
+        {
+          "word": "consist on",
+          "why_wrong": "consist 不配 on"
+        }
+      ],
+      "grading": [
+        "consist in + 动名词",
+        "in 引出本质所在",
+        "与 consist of 区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说这门课的价值在于练习而不是阅读，用 consist in。",
+      "answer": "The value of the course consists in the practice, not the reading.",
+      "distractors": [],
+      "grading": [
+        "consists in + 名词",
+        "not 引出对比",
+        "of the course 所有格正确"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    }
+  ]
+}

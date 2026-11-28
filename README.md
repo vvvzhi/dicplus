@@ -48,6 +48,7 @@ tools/batch5.json            扩展集词表（12 词 / 3 维度：转折递进�
 tools/batch6.json            扩展集词表（9 词 / 3 维度：穿越与路径、位置与范围、方向与端点）
 tools/batch7.json            扩展集词表（9 词 / 2 维度：补语时间线、过去习惯）
 tools/batch8.json            扩展集词表（9 词 / 3 维度：逐一与整体、两者与多者、极性与量）
+tools/batch9.json            扩展集词表（9 词 / 3 维度：因果与来源、组成与包含、依赖与坚持）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -64,6 +65,7 @@ node tools/sample.js --list tools/batch5.json --min-coverage 100   # 第五批 1
 node tools/sample.js --list tools/batch6.json --min-coverage 100   # 第六批 9 词
 node tools/sample.js --list tools/batch7.json --min-coverage 100   # 第七批 9 词
 node tools/sample.js --list tools/batch8.json --min-coverage 100   # 第八批 9 词
+node tools/sample.js --list tools/batch9.json --min-coverage 100   # 第九批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -75,9 +77,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十一条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -99,7 +101,7 @@ batch6 抽检、batch7 抽检、batch8 抽检。每份词表各自卡 100%——
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（二十一处值得注意的地方）
+## 设计取舍（二十二处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -238,6 +240,25 @@ batch6 抽检、batch7 抽检、batch8 抽检。每份词表各自卡 100%——
     而不是「感觉不太对」。
     顺带补上两处此前没考过的形态：`each of` 配单数谓语而 `all of` 配复数谓语
     （中文「都」看不出来），以及 `neither do I` 的否定倒装与 `not...either` 的等价关系。
+22. **动词自带介词，介词也能改写意义。** 第八批结束时的整库有大量动词，但没有一个
+    考过「这个动词该跟哪个介词」。中文的介词要么没有（「由三部分构成」「包括三项」
+    都不带介词），要么一个「对/于/由」包办十几种关系；英文里介词是**动词的固定部分**，
+    记错就是语法错，记混就是意思错：
+    `consist of`（必须主动、必须带 of）／`comprise`（及物、绝不能带 of）／
+    `be composed of`（必须被动）——三条公式的语态正好互补，学生把它们焊成
+    `*comprises of*`、`*is consisted of*` 两个高频错。
+    更狠的是**同一个动词换介词，方向翻转**：`result in`（导致）/ `result from`（源自）
+    的主宾正好互换；`consist of`（由……组成）/ `consist in`（本质在于）一个报清单、
+    一个说精髓；`insist on doing`（要求做）/ `insist that + 真实时态`（坚称事实）
+    同一个 insist 后面一个是虚拟语气、一个是陈述语气。中文「坚持」两个字完全看不出
+    这个分岔，靠翻译永远选不对。
+    所以这批每一条 `contrast` 都不写「A 比 B 更正式」这种程度差别，只写**方向与结构**：
+    谁接谁、谁带 of、谁用被动、后面接 doing 还是陈述句。题库的干扰项也照着这一条造——
+    `result in` 的卡里放 `result from`，`comprise` 的卡里放 `comprises of`，
+    `insist on` 的卡里放 `insist to`。错的时候错的是一整条结构，不是一个词的语感。
+    另有一条只管形状不管意思的坑：`arise` 是 `rise` 的亲戚，所以同样**不及物、无被动**，
+    「提出问题」得换 `raise`——`arise / rise / raise` 三个词共用一套词根，
+    语态却分成两组，这是本批唯一需要背形式的点。
 
 ## 扩展方向
 

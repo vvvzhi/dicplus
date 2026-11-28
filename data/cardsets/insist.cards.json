@@ -1,0 +1,136 @@
+{
+  "headword": "insist",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "她「坚持自己付」这顿饭钱——表示要求做某事。这个动词是？",
+      "answer": "insist",
+      "distractors": [
+        {
+          "word": "persist",
+          "why_wrong": "persist 是自己不放弃，且配 in 不配 on"
+        },
+        {
+          "word": "demand",
+          "why_wrong": "demand 不能带 on doing，只能说 demand to do"
+        },
+        {
+          "word": "hold",
+          "why_wrong": "hold 不表「坚持要求」"
+        }
+      ],
+      "grading": [
+        "是否给出 insist",
+        "是否知道配 on doing",
+        "与 persist（配 in）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "She insisted ____ paying for the meal herself.",
+      "answer": "on",
+      "distractors": [
+        {
+          "word": "to",
+          "why_wrong": "insist 后接 to do 是中式高频错，必须 on + doing"
+        },
+        {
+          "word": "in",
+          "why_wrong": "in 是 persist 的搭配，insist 用 on"
+        },
+        {
+          "word": "for",
+          "why_wrong": "insist 不配 for"
+        }
+      ],
+      "grading": [
+        "insist on + 动名词",
+        "in 是 persist 的搭配",
+        "paying 用 -ing 形式"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说经理坚持要我们把每个数字核对两遍，用 insist that 的虚拟语气。",
+      "answer": "The manager insisted that we check every figure twice.",
+      "distractors": [],
+      "grading": [
+        "insist that + 主语 + 动词原形",
+        "不用 checked",
+        "every figure 单数"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他「坚称」整晚都在家，别人不信。说「一口咬定某件事实」，这个动词是？",
+      "answer": "insist",
+      "distractors": [
+        {
+          "word": "claim",
+          "why_wrong": "claim 是中性声称，缺「顶着怀疑反复说」的意味"
+        },
+        {
+          "word": "demand",
+          "why_wrong": "demand 是提出要求，不能接陈述事实的从句"
+        },
+        {
+          "word": "persist",
+          "why_wrong": "persist 是自己不放弃做某事，不用于陈述事实"
+        }
+      ],
+      "grading": [
+        "是否给出 insist",
+        "是否知道 that 从句用真实时态",
+        "与 claim（中性声称）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "He insists ____ he was at home all evening.",
+      "answer": "that",
+      "distractors": [
+        {
+          "word": "on",
+          "why_wrong": "on 后接名词或动名词，不能引导陈述事实的从句"
+        },
+        {
+          "word": "what",
+          "why_wrong": "此处从句成分完整，不需要 what"
+        },
+        {
+          "word": "which",
+          "why_wrong": "which 需要先行词，此处不是定语从句"
+        }
+      ],
+      "grading": [
+        "insist that + 陈述句",
+        "从句用真实时态 was",
+        "与 insist on doing 区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说这么多年过去她仍坚称自己清白，用 insist on + 名词。",
+      "answer": "She still insists on her innocence after all these years.",
+      "distractors": [],
+      "grading": [
+        "insists on + 名词",
+        "innocence 拼写",
+        "after all these years 时间状语"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    }
+  ]
+}

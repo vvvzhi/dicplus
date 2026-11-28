@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×3 = 125 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×4 = 134 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -66,6 +66,14 @@
 | 两者与多者 | `both` `either` `neither` | `both`/`either`/`neither` 只指两个（`*all of my parents*`、`*neither of the five*` 都是错）；`both of` 配复数谓语、`each of` 配单数谓语 |
 | 极性与量 | `some` `any` `none` | 肯定用 `some`、否定疑问用 `any`，但提议/请求（期待 yes）问句也用 `some`；`none` 是代词不能修饰名词，`neither do I` 是否定倒装 |
 
+扩展集（`tools/batch9.json`）补「动词的固定介词」，前八批没有一个词考过「这个动词跟哪个介词」：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 因果与来源 | `result` `lead` `arise` | `result in`（导致）与 `result from`（源自）主宾互换、方向相反；`lead to` 的 to 是介词、不能省；`arise` 不及物无被动，「提出问题」得换及物且规则变化的 `raise` |
+| 组成与包含 | `consist` `comprise` `include` | 三条公式语态互补：`consist of` 必须主动、`comprise` 及物不带 of、`be composed of` 必须被动——`*comprises of*` 与 `*is consisted of*` 是最高频的两个错；`include` 只列部分，不能说成穷尽清单 |
+| 依赖与坚持 | `depend` `rely` `insist` | `depend on` / `rely on` 只配 on，depend 是「离不了」、rely 是「信得过」；`insist on doing`（要求）与 `insist that + 真实时态`（坚称事实）一个是虚拟、一个是陈述 |
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -100,6 +108,7 @@ node tools/sample.js --list tools/batch5.json --min-coverage 100   # 第五批�
 node tools/sample.js --list tools/batch6.json --min-coverage 100   # 第六批同样卡 100%
 node tools/sample.js --list tools/batch7.json --min-coverage 100   # 第七批同样卡 100%
 node tools/sample.js --list tools/batch8.json --min-coverage 100   # 第八批同样卡 100%
+node tools/sample.js --list tools/batch9.json --min-coverage 100   # 第九批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -186,6 +195,19 @@ node tools/sample.js --list tools/batch8.json --min-coverage 100   # 第八批�
 `both` 的卡放 `all`（数目错），`some` 的卡放 `any`（极性错），`each of` 的卡放 `each`（结构错）。
 错了就是某一步判错，可以命名，而不是「感觉不太对」。
 
+第九批补的是**动词的固定介词**。前八批没有一个词考过「这个动词该跟哪个介词」——
+中文的介词要么根本不存在（「由三部分构成」），要么一个「对/于/由」包办十几种关系，
+而英文里介词是动词的一部分，记错是语法错、记混是意思错：
+
+| 维度 | 词 | 考察点 |
+|---|---|---|
+| 因果与来源 | `result` `lead` `arise` | `result in`（导致）与 `result from`（源自）主宾正好互换；`lead to` 的 to 是介词，`lead to increasing costs` 不能写成 `*lead to increase costs*`；`arise` 是 `rise` 的亲戚，同样不及物无被动，「提出问题」必须换及物、规则变化的 `raise` |
+| 组成与包含 | `consist` `comprise` `include` | 三条公式的语态正好互补：`consist of` 必须主动、`comprise` 及物不带 of、`be composed of` 必须被动。`*comprises of*` 与 `*is consisted of*` 是把两条公式焊在一起的结果，也是本组最高频的两个错。`include` 只列部分，写 `comprise` 就不能再暗示还有别的 |
+| 依赖与坚持 | `depend` `rely` `insist` | `depend on` / `rely on` 只配 on（`*depend of*` 是母语干扰），差别在「离不了」与「信得过」；`insist on doing`（要求做，不能 `*insist to do*`）与 `insist that + 真实时态`（坚称事实）一个是虚拟语气、一个是陈述语气，中文「坚持」两个字看不出区别 |
+
+这一批的干扰项只按**结构**造：`result in` 的卡放 `result from`，`comprise` 的卡放
+`comprises of`，`insist on` 的卡放 `insist to`。错的时候错的是一整条搭配，不是一个词的语感。
+
 ### 语域必须落到「场合」，不只是标签
 
 `register` 的固定集合里有 `俚`、`禁忌`、`古`，但标签本身不告诉学习者**什么时候能用**。
@@ -227,7 +249,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

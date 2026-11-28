@@ -1,0 +1,136 @@
+{
+  "headword": "include",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "房价「含」早餐和无线网络，但可能还有别的项目。说「包括其中几项」，这个动词是？",
+      "answer": "include",
+      "distractors": [
+        {
+          "word": "consist of",
+          "why_wrong": "consist of 是穷尽列举，不能暗示「还有别的」"
+        },
+        {
+          "word": "comprise",
+          "why_wrong": "comprise 也是全包括，与「可能还有别的」冲突"
+        },
+        {
+          "word": "contain",
+          "why_wrong": "contain 是容器里装着物品，不用于价格所含项目"
+        }
+      ],
+      "grading": [
+        "是否给出 include",
+        "是否知道只列部分",
+        "与 consist of / comprise 区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "The price ____ breakfast and free Wi-Fi.",
+      "answer": "includes",
+      "distractors": [
+        {
+          "word": "consists of",
+          "why_wrong": "of 后接穷尽清单，此处只说「含」这两项"
+        },
+        {
+          "word": "comprises of",
+          "why_wrong": "comprise 不能带 of"
+        },
+        {
+          "word": "contains",
+          "why_wrong": "contain 指容器装物品，价格不是容器"
+        }
+      ],
+      "grading": [
+        "includes + 名词",
+        "三单形式",
+        "与 contain（容器）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说队里有两名前全国冠军，用 include。",
+      "answer": "The team includes two former national champions.",
+      "distractors": [],
+      "grading": [
+        "includes + 复数名词",
+        "三单形式",
+        "two former national champions 语序"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "下一轮面试「把我算进去」。说「把某人纳入某事」，这个动词和介词是？",
+      "answer": "include in",
+      "distractors": [
+        {
+          "word": "include on",
+          "why_wrong": "on 只用于名单（on the list），纳入活动用 in"
+        },
+        {
+          "word": "consist of",
+          "why_wrong": "consist of 描述已有构成，不能表示「把某人加进来」"
+        },
+        {
+          "word": "contain",
+          "why_wrong": "contain 是装在里面，不用于「把人纳入安排」"
+        }
+      ],
+      "grading": [
+        "是否给出 include in",
+        "in 引出范围",
+        "与 consist of 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Please include me ____ the next round of interviews.",
+      "answer": "in",
+      "distractors": [
+        {
+          "word": "on",
+          "why_wrong": "on 用于名单，这里指「纳入一轮面试」"
+        },
+        {
+          "word": "into",
+          "why_wrong": "include into 不是固定搭配"
+        },
+        {
+          "word": "to",
+          "why_wrong": "include 不配 to"
+        }
+      ],
+      "grading": [
+        "include sb in sth",
+        "me 用宾格",
+        "与 on the list 的用法区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句公司通知，说全体员工都被纳入新的培训计划，用 be included in。",
+      "answer": "All staff are included in the new training programme.",
+      "distractors": [],
+      "grading": [
+        "be included in 被动式",
+        "All staff 视为复数用 are",
+        "programme 拼写"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

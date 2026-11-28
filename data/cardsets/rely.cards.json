@@ -1,0 +1,71 @@
+{
+  "headword": "rely",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "说「你可以指望他按时交报告」，含「信得过、判断过靠得住」的意味。这个动词是？",
+      "answer": "rely",
+      "distractors": [
+        {
+          "word": "depend",
+          "why_wrong": "depend on 只强调「离不了」，评价人靠得住时不用它"
+        },
+        {
+          "word": "trust",
+          "why_wrong": "trust 直接接宾语，本句需要带 on 的动词"
+        },
+        {
+          "word": "believe",
+          "why_wrong": "believe 是「相信话为真」，不表「在事上依靠」"
+        }
+      ],
+      "grading": [
+        "是否给出 rely",
+        "是否知道必须带 on",
+        "与 depend on（客观依赖）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "You can rely ____ him to deliver the report on time.",
+      "answer": "on",
+      "distractors": [
+        {
+          "word": "to",
+          "why_wrong": "on 是介词不能省，to 已有不定式功能"
+        },
+        {
+          "word": "of",
+          "why_wrong": "rely 不配 of"
+        },
+        {
+          "word": "in",
+          "why_wrong": "rely in 不成立，只有 rely on"
+        }
+      ],
+      "grading": [
+        "rely on sb to do sth",
+        "on 不可省",
+        "to deliver 是不定式"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说这家公司严重依赖单一供应商，用 rely 加程度副词。",
+      "answer": "The company relies heavily on a single supplier.",
+      "distractors": [],
+      "grading": [
+        "relies heavily on",
+        "副词插在 rely 与 on 之间",
+        "三单 relies"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    }
+  ]
+}

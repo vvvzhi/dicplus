@@ -1,0 +1,93 @@
+{
+  "headword": "comprise",
+  "phonetics": {
+    "brE": "/kəmˈpraɪz/",
+    "amE": "/kəmˈpraɪz/"
+  },
+  "frequency": { "band": "top10000", "cefr": "C1" },
+  "semantic_field": "composition and parts",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to consist of particular parts or members, or to form a particular whole",
+      "definition_zh": "由……组成、包括（及物，直接接成分表）",
+      "register": ["正式"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["comprise + 复数名词", "be comprised of + 复数名词", "comprise 30% of the total"]
+      },
+      "examples": [
+        {
+          "en": "The course comprises twelve lectures and six workshops.",
+          "zh": "这门课由十二次讲座和六次研讨会组成。",
+          "context": "课程大纲"
+        },
+        {
+          "en": "Women comprise nearly half of the workforce here.",
+          "zh": "女性占了这里劳动力的近一半。",
+          "context": "人力报告"
+        }
+      ],
+      "chunks": ["comprise", "be comprised of", "comprise the majority of", "comprise about 30% of"],
+      "translation_type": "近义词",
+      "note": "本词最大的坑是 of：comprise **直接接宾语**，不加 of——*comprises of* 是国内最典型的中式错，因为同义的 consist 必须带 of，学生把两条公式焊在了一起。另一条路是 be comprised of（被动 + of），也合法但多为较正式的写法；写作时最稳的是主动、不带 of。另外主宾可互换：The team comprises five people / Five people comprise the team。"
+    }
+  ],
+  "memory": {
+    "core_image": "一双手把散落的零件拢成一个整包。",
+    "mnemonic": {
+      "text": "com-（一起）+ pris（抓住，同 prison「抓人的地方」）：一把「抓住」所有零件，就是全部包括。既然是抓，就直接抓宾语——不隔一个 of。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["consist of", "be made up of", "be composed of", "constitute"],
+      "antonyms": ["exclude"],
+      "hyponyms": [],
+      "derivatives": ["comprised"],
+      "root_affix": "法语 comprendre「包含」，源自拉丁 comprehendere「抓住」"
+    },
+    "contrast": [
+      {
+        "with": "consist",
+        "sense_id": "s1",
+        "distinction": "consist **必须带 of**，comprise **绝不能带 of**。两条公式背反了就会出现 *comprises of* 与 *consists five members* 两个错，而这两个错在国内写作里出现频率极高。",
+        "l1_interference": "*The committee comprises of seven members.* → The committee comprises seven members. / The committee consists of seven members."
+      },
+      {
+        "with": "include",
+        "sense_id": "s1",
+        "distinction": "comprise 是穷尽式的「全包括」——把清单列完；include 只是「其中也有」。十二次讲座就是全部内容用 comprise，十二次里还有一次考试用 include。",
+        "l1_interference": "*The course comprises twelve lectures, and there may be more.*（自相矛盾）→ The course includes twelve lectures, and there may be more."
+      },
+      {
+        "with": "constitute",
+        "sense_id": "s1",
+        "distinction": "comprise 从「整体」出发报成分（The course comprises twelve lectures）；constitute 从「部分」出发说明它们组成了什么（Twelve lectures constitute the course）。主语和宾语的位置正好相反，两者常被互换而主语搞错。",
+        "l1_interference": "*Twelve lectures comprise the whole course.*（可以，但更常见）→ Twelve lectures constitute the whole course."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4.00,
+      "derivation": "mean=(3+4+3+2+5+3)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

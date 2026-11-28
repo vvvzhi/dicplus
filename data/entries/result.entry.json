@@ -1,0 +1,147 @@
+{
+  "headword": "result",
+  "phonetics": {
+    "brE": "/rɪˈzʌlt/",
+    "amE": "/rɪˈzʌlt/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "cause and effect",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to cause something to happen, so that it is the final outcome of an action or event",
+      "definition_zh": "导致、造成（result in + 结果）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["result in + 名词", "result in sth being done", "result in the loss of..."]
+      },
+      "examples": [
+        {
+          "en": "The heavy rain resulted in the cancellation of the match.",
+          "zh": "大雨导致比赛取消。",
+          "context": "体育新闻"
+        },
+        {
+          "en": "One careless remark resulted in a week of silence between them.",
+          "zh": "一句不小心的话让他们冷战了一周。",
+          "context": "朋友矛盾"
+        }
+      ],
+      "chunks": ["result in", "result in a delay", "result in serious injury", "result in the loss of"],
+      "translation_type": "近义词",
+      "note": "in 后面接的是**结果**，不是原因：The rain resulted in the cancellation（雨导致了取消）。中文「导致」后面也直接跟结果，这一层是一致的；容易错的是把 in 和 from 用反——*The rain resulted from the cancellation* 变成了「雨是由取消引起的」。同一个动词配两个介词，方向相反，这是本义最容易翻车的地方。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to be caused by something; to happen because of an earlier action or event",
+      "definition_zh": "由……造成、源自（result from + 原因）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["result from + 名词", "result from years of neglect"]
+      },
+      "examples": [
+        {
+          "en": "Most of these accidents result from simple carelessness.",
+          "zh": "这些事故大多由粗心造成。",
+          "context": "安全培训"
+        },
+        {
+          "en": "The delay resulted from a fault in the booking system.",
+          "zh": "延误源于订票系统的一个故障。",
+          "context": "客服回复"
+        }
+      ],
+      "chunks": ["result from", "result from a mistake", "result from years of neglect"],
+      "translation_type": "近义词",
+      "note": "from 后面接的是**原因**——from 本身就有「从……来」的意思，所以后面一定是源头。result in（导致）与 result from（源自）的主语正好互换：粗心 → 事故（in），事故 → 粗心（from）。中文「导致」和「由……造成」是两个词，学生靠中文不会混，一进英文就只剩一个 result 可用。"
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "something that is caused by an earlier action, event, or process",
+      "definition_zh": "结果、成绩（名词）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["as a result", "as a result of + 名词", "the results of + 名词", "end result"]
+      },
+      "examples": [
+        {
+          "en": "The survey results were published last week.",
+          "zh": "调查结果上周公布了。",
+          "context": "研究报告"
+        },
+        {
+          "en": "As a result of the strike, all flights were cancelled.",
+          "zh": "由于罢工，所有航班都取消了。",
+          "context": "机场广播"
+        }
+      ],
+      "chunks": ["as a result", "as a result of", "the result of the survey", "end result"],
+      "translation_type": "近义词",
+      "note": "as a result（因此）单独用，as a result of（由于）后面必须接名词——一对只差一个 of 的短语，方向却相反：前者引出后果，后者引出原因。中文「结果」既能当名词也能当连接词，所以 *As a result of, he left* 这种断头句很常见，of 后面空了。"
+    }
+  ],
+  "memory": {
+    "core_image": "一串骨牌倒下，最后一张跟着倒。",
+    "mnemonic": {
+      "text": "re-（回）+ sult（跳，拉丁 saltare）：原因推一把，结果「跳」回来。in 朝结果去，from 从原因来——一个往前指、一个往后指，方向就是全部。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["cause", "bring about", "lead to", "outcome"],
+      "antonyms": ["cause (as a noun: trigger)"],
+      "hyponyms": [],
+      "derivatives": ["resulting", "resultant"],
+      "root_affix": "拉丁 resultare「弹回」，re- + saltare「跳」"
+    },
+    "contrast": [
+      {
+        "with": "lead",
+        "sense_id": "s1",
+        "distinction": "lead to 的主语可以是人、道路、线索（这条路通向车站、这条线索把我们引向结论），result in 的主语只能是事件或条件，并且更强调「最终落到的结果」。两者都表因果，但 lead to 可以只表示方向上的「通往」。",
+        "l1_interference": "*The delay resulted to a higher cost.* → The delay resulted in a higher cost. / The delay led to a higher cost."
+      },
+      {
+        "with": "arise",
+        "sense_id": "s2",
+        "distinction": "result from 与 arise from 都表「源自」，但 arise 的主语几乎总是抽象的问题、争议、情况（problems arise），不含「最终结果」的意味；result from 的主语可以是一次事故、一个数据、一项延迟，重点是「它是被造成的」。",
+        "l1_interference": "*The accident arose from the fog, so the road was closed for hours.*（更自然）→ The accident resulted from the fog, so the road was closed for hours."
+      },
+      {
+        "with": "effect",
+        "sense_id": "s3",
+        "distinction": "result 是「结果」——事情结束时留下的状态；effect 是「影响、效果」——A 对 B 产生的作用。the result of the election（选举结果：谁赢了）≠ the effect of the election（选举带来的影响：市场怎么变）。",
+        "l1_interference": "*The effect of the vote was that he won.* → The result of the vote was that he won."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+3+2+3+4+4)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

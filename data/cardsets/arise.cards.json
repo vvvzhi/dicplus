@@ -1,0 +1,136 @@
+{
+  "headword": "arise",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "测试最后阶段冒出一个严重问题。说「问题自己出现」（不及物），这个动词是？",
+      "answer": "arise",
+      "distractors": [
+        {
+          "word": "raise",
+          "why_wrong": "raise 是及物，「提出问题」才用它，问题自己出现不能用"
+        },
+        {
+          "word": "rise",
+          "why_wrong": "rise 多指物理上升（太阳、价格），抽象问题的出现用 arise"
+        },
+        {
+          "word": "happen",
+          "why_wrong": "happen 是普通「发生」，不含「从情况里冒出来」的书面意味"
+        }
+      ],
+      "grading": [
+        "是否给出 arise",
+        "是否知道它不及物、无被动",
+        "与 raise（及物）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "A serious problem ____ during the final stage of testing.",
+      "answer": "arose",
+      "distractors": [
+        {
+          "word": "was arisen",
+          "why_wrong": "arise 不及物，没有被动语态"
+        },
+        {
+          "word": "raised",
+          "why_wrong": "raise 是及物，后面缺宾语"
+        },
+        {
+          "word": "arised",
+          "why_wrong": "过去式是不规则的 arose，不是 arised"
+        }
+      ],
+      "grading": [
+        "不规则过去式 arose",
+        "arise 不及物、不用被动",
+        "与 raise/raised 区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句通知，说如有任何困难请立即联系办公室，用 arise 的条件状语。",
+      "answer": "If any difficulties arise, please contact the office immediately.",
+      "distractors": [],
+      "grading": [
+        "difficulties arise 主谓一致",
+        "if 条件从句用一般现在时",
+        "祈使句主句"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "投诉大多「源于」对规则的误解——说源头在哪里。这个动词是？",
+      "answer": "arise from",
+      "distractors": [
+        {
+          "word": "arise of",
+          "why_wrong": "arise 只配 from 或 out of，不配 of"
+        },
+        {
+          "word": "result in",
+          "why_wrong": "in 引出后果，这里误解是源头"
+        },
+        {
+          "word": "come from",
+          "why_wrong": "语法可通，但书面语中「投诉源于误解」更常用 arise from"
+        }
+      ],
+      "grading": [
+        "是否给出 arise from",
+        "from 后接源头",
+        "与 arise of 的错误结构区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Most of the complaints arise ____ a simple misunderstanding of the rules.",
+      "answer": "from",
+      "distractors": [
+        {
+          "word": "of",
+          "why_wrong": "arise 不配 of"
+        },
+        {
+          "word": "in",
+          "why_wrong": "arise in 不成立，源头用 from 引出"
+        },
+        {
+          "word": "to",
+          "why_wrong": "arise 不配 to"
+        }
+      ],
+      "grading": [
+        "arise from + 源头",
+        "不配 of 或 to",
+        "与 result from 意思接近"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说整场争执源自一封邮件，用 arise out of。",
+      "answer": "The whole dispute arose out of a single email.",
+      "distractors": [],
+      "grading": [
+        "arose out of + 源头",
+        "不规则过去式 arose",
+        "out of 与 from 等价"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    }
+  ]
+}

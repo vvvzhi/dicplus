@@ -1,0 +1,120 @@
+{
+  "headword": "depend",
+  "phonetics": {
+    "brE": "/dɪˈpend/",
+    "amE": "/dɪˈpend/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "reliance and insistence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to be decided or affected by something else, so that the result is not fixed in advance",
+      "definition_zh": "取决于（depend on + 条件）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["depend on + 名词", "depend on whether...", "it depends on how..."]
+      },
+      "examples": [
+        {
+          "en": "Whether we go ahead depends on the results of the survey.",
+          "zh": "我们是否继续取决于调查结果。",
+          "context": "项目会议"
+        },
+        {
+          "en": "The final price depends on how much you order.",
+          "zh": "最终价格要看你们订多少。",
+          "context": "报价"
+        }
+      ],
+      "chunks": ["depend on", "it depends on", "depend entirely on", "depending on"],
+      "translation_type": "近义词",
+      "note": "介词只能是 on，不能是 to、of 或 from（*depend of* 是典型的母语干扰）。on 后面接从句时用 whether / how / who，不用 that：*depends on that you come* 错。单独一句 It depends. 就是「看情况」，不需要 on，后面也不接东西——这个独立用法最容易漏掉。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to need someone or something in order to survive, work properly, or succeed",
+      "definition_zh": "依靠、依赖（depend on sb/sth 提供支持）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["depend on sb for sth", "depend on sb to do sth", "be depended on"]
+      },
+      "examples": [
+        {
+          "en": "The village depends on the river for its water.",
+          "zh": "这个村子的用水靠这条河。",
+          "context": "地理描述"
+        },
+        {
+          "en": "You can depend on her to keep the schedule.",
+          "zh": "你可以指望她守住进度。",
+          "context": "团队分工"
+        }
+      ],
+      "chunks": ["depend on sb for sth", "depend on sb to do sth", "you can depend on it"],
+      "translation_type": "近义词",
+      "note": "depend on sb for sth（靠某人提供某物）与 depend on sb to do sth（指望某人做某事）两个句型，for 后接名词、to 后接动词，不能互换。与 rely on 的差别在「信任」的浓度：depend on 是中性的「靠它运转」，rely on 更偏「信得过、可以托付」。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人靠在一根柱子上，柱子一晃他就站不稳。",
+    "mnemonic": {
+      "text": "de-（向下）+ pend（悬挂，同 pendulum「钟摆」）：整个人「挂」在别人身上，所以只能是 on——挂靠点只有一个，不能挂 of 也不能挂 to。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["rely on", "count on", "hinge on", "be determined by"],
+      "antonyms": ["be independent of"],
+      "hyponyms": [],
+      "derivatives": ["dependent", "dependence", "dependable", "independent"],
+      "root_affix": "拉丁 dependere「悬挂于」，de- + pendere「悬挂」"
+    },
+    "contrast": [
+      {
+        "with": "rely",
+        "sense_id": "s2",
+        "distinction": "depend on 是「离了它不行」——客观的依赖；rely on 是「信得过、能托付」——带信任判断。The plant depends on sunlight（离不开阳光，无信任可言）；You can rely on him（他人靠得住）。反过来 *The plant relies on sunlight* 也能说，但语感奇怪。",
+        "l1_interference": "*I can depend on his words.* → I can rely on his words."
+      },
+      {
+        "with": "count",
+        "sense_id": "s2",
+        "distinction": "count on 与 rely on 接近，都含「指望」，但 count on 更口语、更强调「算在计划里」；depend on 更中性、更常出现在书面描述里。合同、说明书写 depend on，日常对话说 count on。",
+        "l1_interference": "*We are counting on your support in the report.*（偏口语）→ The project depends on your support."
+      },
+      {
+        "with": "depend on",
+        "sense_id": "s1",
+        "distinction": "s1 是「取决于」（条件决定结果），s2 是「依靠」（需要支持才能运转）。同一个 depend on，主语是「结果」时是取决于（The price depends on the order），主语是「需要支持的一方」时是依靠（The village depends on the river）。",
+        "l1_interference": "*The village depends on how much rain falls.*（混淆）→ The village's water supply depends on how much rain falls."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.70,
+      "derivation": "mean=(1+3+2+3+5+4)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

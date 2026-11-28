@@ -1,0 +1,201 @@
+{
+  "headword": "lead",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "规划不当造成人手短缺。要表达「一步步引到短缺这个结果」，这个动词是？",
+      "answer": "lead",
+      "distractors": [
+        {
+          "word": "result",
+          "why_wrong": "result 后面必须自己挑 in 或 from，单给 result 不完整"
+        },
+        {
+          "word": "arise",
+          "why_wrong": "arise 是问题自己出现，不能带「引到某个结果」"
+        },
+        {
+          "word": "cause",
+          "why_wrong": "cause 直接接宾语、不加介词，与句中的 to 冲突"
+        }
+      ],
+      "grading": [
+        "是否给出 lead",
+        "是否知道 lead to 表因果",
+        "与 cause（不加 to）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "Poor planning ____ a serious shortage of staff.",
+      "answer": "led to",
+      "distractors": [
+        {
+          "word": "led",
+          "why_wrong": "缺 to，lead 表「导致」时必须带 to"
+        },
+        {
+          "word": "led for",
+          "why_wrong": "lead 不配 for，固定搭配是 lead to"
+        },
+        {
+          "word": "led in",
+          "why_wrong": "lead in 是「引入、开场」，不表因果"
+        }
+      ],
+      "grading": [
+        "led to + 名词",
+        "lead 的不规则过去式 led",
+        "to 是介词不可省"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说证据让陪审团得出了唯一的结论，用 lead sb to do 结构。",
+      "answer": "The evidence led the jury to a single conclusion.",
+      "distractors": [],
+      "grading": [
+        "led sb to + 名词",
+        "不规则过去式 led",
+        "the jury 作宾语"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "导游带我们穿过窄道来到院子。说「带路」，这个动词是？",
+      "answer": "lead",
+      "distractors": [
+        {
+          "word": "guide",
+          "why_wrong": "guide 强调沿途讲解照看，单纯带路用 lead 更准"
+        },
+        {
+          "word": "bring",
+          "why_wrong": "bring 是「带来」，方向朝说话人，不含「走在最前」"
+        },
+        {
+          "word": "take",
+          "why_wrong": "take 只表「带过去」，不含领队意味"
+        }
+      ],
+      "grading": [
+        "是否给出 lead",
+        "是否知道带路不带介词",
+        "与 guide（讲解式）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "They were ____ by two goals with ten minutes left.",
+      "answer": "leading",
+      "distractors": [
+        {
+          "word": "leading by",
+          "why_wrong": "by 已在空后，重复"
+        },
+        {
+          "word": "winning",
+          "why_wrong": "win 不与 by two goals 搭配表比分领先"
+        },
+        {
+          "word": "ahead",
+          "why_wrong": "ahead 是副词，须说 ahead by，不能直接跟 by 作谓语"
+        }
+      ],
+      "grading": [
+        "lead by + 差距",
+        "进行时 were leading",
+        "比分差距用 by 引出"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说还剩十分钟时他们领先两球，用 lead 的进行时。",
+      "answer": "They were leading by two goals with ten minutes left.",
+      "distractors": [],
+      "grading": [
+        "were leading by + 数量",
+        "with + 名词 + 过去分词",
+        "比分差距用 by"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "比赛里说「取得领先」，需要 the 加名词，这个词是？",
+      "answer": "lead",
+      "distractors": [
+        {
+          "word": "advantage",
+          "why_wrong": "advantage 是条件优势，说不出具体分差"
+        },
+        {
+          "word": "ahead",
+          "why_wrong": "ahead 是副词，不能作 take 的宾语"
+        },
+        {
+          "word": "front",
+          "why_wrong": "in front 表位置靠前，不表比分领先"
+        }
+      ],
+      "grading": [
+        "是否给出 lead",
+        "take the lead 固定搭配",
+        "与 advantage（条件优势）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "She took the ____ in the final lap and never gave it up.",
+      "answer": "lead",
+      "distractors": [
+        {
+          "word": "leads",
+          "why_wrong": "take the lead 是固定单数形式"
+        },
+        {
+          "word": "leading",
+          "why_wrong": "此处需要名词作宾语，leading 是形容词/动名词"
+        },
+        {
+          "word": "leader",
+          "why_wrong": "leader 指人，不能与 take the 搭配表领先"
+        }
+      ],
+      "grading": [
+        "take the lead 固定搭配",
+        "此处 lead 是名词",
+        "与 leader（人）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s3"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说这家公司在这项技术上领先近十年，用 lead 的名词形式。",
+      "answer": "The company has a lead of nearly ten years in this technology.",
+      "distractors": [],
+      "grading": [
+        "a lead of + 数量",
+        "in this technology 介词正确",
+        "现在完成时"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s3"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "headword": "rely",
+  "phonetics": {
+    "brE": "/rɪˈlaɪ/",
+    "amE": "/rɪˈlaɪ/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "reliance and insistence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to trust someone or something to do what is needed, and to need them for that reason",
+      "definition_zh": "依靠、信赖（rely on，带「信得过」的色彩）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["rely on + 名词", "rely on sb to do sth", "rely on sth for sth", "be relied on"]
+      },
+      "examples": [
+        {
+          "en": "You can rely on him to deliver the report on time.",
+          "zh": "你可以指望他按时交报告。",
+          "context": "团队分工"
+        },
+        {
+          "en": "The company relies heavily on a single supplier.",
+          "zh": "这家公司严重依赖单一供应商。",
+          "context": "供应链分析"
+        }
+      ],
+      "chunks": ["rely on", "rely on sb to do sth", "rely heavily on", "can be relied on"],
+      "translation_type": "近义词",
+      "note": "on 是必须的，而且不能换成 to：*rely to sb* 错。rely on sb to do sth（指望某人做某事）里的 to 属于不定式，与介词 on 无关。与 depend on 的差别在信任：rely 隐含「判断过、认为靠得住」，所以可以说 You can rely on me，却很少说 You can depend on me（后者的重点变成「我离了你就转不下去」）。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人把全部体重压在手杖上，手杖纹丝不动。",
+    "mnemonic": {
+      "text": "re-（回、紧紧）+ ly（绑，同 ally「结盟」）：把自己「绑」在别人身上，就是依靠。绑得紧的前提是信得过——所以 rely 比 depend 多一层「我判断过，这人靠得住」。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["depend on", "count on", "trust", "lean on"],
+      "antonyms": ["distrust", "be independent of"],
+      "hyponyms": [],
+      "derivatives": ["reliable", "reliability", "reliance", "unreliable"],
+      "root_affix": "古法语 relier「绑回」，re- + lier「绑」，与 ally 同源"
+    },
+    "contrast": [
+      {
+        "with": "depend",
+        "sense_id": "s1",
+        "distinction": "rely on 含「信得过」，depend on 只强调「离不了」。所以评价人、托付事用 rely（You can rely on her），描述系统与条件用 depend（The system depends on power）。写成 *You can depend on her* 语法没错，但语感像是「她离不开你」，方向反了。",
+        "l1_interference": "*You can depend on her to keep a secret.* → You can rely on her to keep a secret."
+      },
+      {
+        "with": "count on",
+        "sense_id": "s1",
+        "distinction": "count on 更口语，强调「把它算进计划」（I'm counting on you）；rely on 更书面，强调「信得过」。正式文档写 rely on，随口讲话用 count on。两者都不能省 on。",
+        "l1_interference": "*I rely your support.* → I rely on your support."
+      },
+      {
+        "with": "trust",
+        "sense_id": "s1",
+        "distinction": "trust 直接接宾语（trust him），是「信任某人」的心理状态；rely on 是「在具体事上依靠」，必须带 on。*I rely him* 不成立，正如 *I trust on him* 不成立——一个不带介词、一个必带。",
+        "l1_interference": "*I rely him completely.* → I rely on him completely. / I trust him completely."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.70,
+      "derivation": "mean=(2+3+2+3+5+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

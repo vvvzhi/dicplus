@@ -1,0 +1,201 @@
+{
+  "headword": "result",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "暴雨下了三天，比赛取消。说「暴雨导致了取消」——这个动词配哪个介词？",
+      "answer": "result in",
+      "distractors": [
+        {
+          "word": "result from",
+          "why_wrong": "from 后面接原因，这里暴雨是原因、取消是后果，方向反了"
+        },
+        {
+          "word": "lead",
+          "why_wrong": "lead 本身不含介词，且 lead to 的主语多为路径或线索"
+        },
+        {
+          "word": "arise",
+          "why_wrong": "arise 是「问题自己出现」，不能表示「造成某个后果」"
+        }
+      ],
+      "grading": [
+        "是否给出 result in",
+        "是否知道 in 后接结果",
+        "与 result from 的方向区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "The heavy rain ____ the cancellation of the match.",
+      "answer": "resulted in",
+      "distractors": [
+        {
+          "word": "resulted from",
+          "why_wrong": "from 引出原因，此处 the cancellation 是后果"
+        },
+        {
+          "word": "resulted to",
+          "why_wrong": "result 不配 to，只有 in 与 from 两种"
+        },
+        {
+          "word": "resulted",
+          "why_wrong": "缺介词，result 是不及物动词，必须带 in 或 from"
+        }
+      ],
+      "grading": [
+        "resulted in + 名词",
+        "谓语用过去式",
+        "后面接的是结果"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说一句不小心的话让两人冷战了一周，用 result 的动词形式。",
+      "answer": "One careless remark resulted in a week of silence between them.",
+      "distractors": [],
+      "grading": [
+        "resulted in + 名词",
+        "主语是原因、宾语是后果",
+        "between them 位置正确"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "事故大多「由粗心造成」——说原因是粗心。这个动词配哪个介词？",
+      "answer": "result from",
+      "distractors": [
+        {
+          "word": "result in",
+          "why_wrong": "in 后接结果，这里粗心是原因、事故是结果"
+        },
+        {
+          "word": "arise from",
+          "why_wrong": "arise from 的主语多为问题与争议，不用于事故死伤这类具体后果"
+        },
+        {
+          "word": "result of",
+          "why_wrong": "of 是名词短语 as a result of 的搭配，动词后只能用 from"
+        }
+      ],
+      "grading": [
+        "是否给出 result from",
+        "是否知道 from 后接原因",
+        "与 result in 的方向区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "Most of these accidents ____ simple carelessness.",
+      "answer": "result from",
+      "distractors": [
+        {
+          "word": "result in",
+          "why_wrong": "此处 simple carelessness 是源头，不是后果"
+        },
+        {
+          "word": "result of",
+          "why_wrong": "result of 只能出现在名词结构 as a result of 中"
+        },
+        {
+          "word": "result to",
+          "why_wrong": "result 后面不接 to"
+        }
+      ],
+      "grading": [
+        "result from + 原因",
+        "谓语与主语复数一致",
+        "与 as a result of 的名词用法区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说延误源于订票系统的一个故障，用 result 的动词形式。",
+      "answer": "The delay resulted from a fault in the booking system.",
+      "distractors": [],
+      "grading": [
+        "resulted from + 原因",
+        "a fault in 介词正确",
+        "过去式"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "调查报告做完了，问「调查的结论数据出来了没有」。这个名词是？",
+      "answer": "result",
+      "distractors": [
+        {
+          "word": "effect",
+          "why_wrong": "effect 是「影响、效果」，不是「结论性的数据」"
+        },
+        {
+          "word": "consequence",
+          "why_wrong": "consequence 多指坏后果，且不如 result 常用于调查、考试"
+        },
+        {
+          "word": "outcome",
+          "why_wrong": "outcome 只指最终结局，不用于「调查数据」"
+        }
+      ],
+      "grading": [
+        "是否给出 result",
+        "是否知道可作可数名词",
+        "与 effect（影响）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "____ a result of the strike, all flights were cancelled.",
+      "answer": "As",
+      "distractors": [
+        {
+          "word": "For",
+          "why_wrong": "固定短语是 as a result of，for 不成立"
+        },
+        {
+          "word": "In",
+          "why_wrong": "in a result of 不成立，表原因用 as a result of"
+        },
+        {
+          "word": "Because",
+          "why_wrong": "because of 才表原因，且不能与 a result of 叠加"
+        }
+      ],
+      "grading": [
+        "as a result of + 名词",
+        "of 后必须有名词语",
+        "与 as a result（单独用）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s3"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说由于罢工所有航班取消，开头用 as a result of。",
+      "answer": "As a result of the strike, all flights were cancelled.",
+      "distractors": [],
+      "grading": [
+        "As a result of + 名词",
+        "逗号分开状语",
+        "被动语态 were cancelled"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s3"
+    }
+  ]
+}

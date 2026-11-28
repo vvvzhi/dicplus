@@ -1,0 +1,136 @@
+{
+  "headword": "depend",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "prompt": "我们是否继续「取决于」调查结果。说「取决于」，这个动词和它唯一的介词是？",
+      "answer": "depend on",
+      "distractors": [
+        {
+          "word": "depend of",
+          "why_wrong": "depend 只配 on，不配 of"
+        },
+        {
+          "word": "depend to",
+          "why_wrong": "depend 不配 to"
+        },
+        {
+          "word": "rely on",
+          "why_wrong": "rely on 含「信得过」，此处只表条件决定结果"
+        }
+      ],
+      "grading": [
+        "是否给出 depend on",
+        "是否知道只配 on",
+        "与 rely on（信任）区分"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "collocation",
+      "prompt": "Whether we go ahead depends ____ the results of the survey.",
+      "answer": "on",
+      "distractors": [
+        {
+          "word": "of",
+          "why_wrong": "depend 不配 of——最典型的中式错"
+        },
+        {
+          "word": "to",
+          "why_wrong": "depend 不配 to"
+        },
+        {
+          "word": "from",
+          "why_wrong": "depend from 不成立，源头才用 from"
+        }
+      ],
+      "grading": [
+        "depend on + 名词",
+        "三单 depends",
+        "whether 从句作主语"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说最终价格要看你们订多少，用 depend on + 从句。",
+      "answer": "The final price depends on how much you order.",
+      "distractors": [],
+      "grading": [
+        "depends on + how 从句",
+        "不用 that 从句",
+        "三单 depends"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s1"
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这个村子的用水「靠」这条河。说客观的依赖，这个动词和介词是？",
+      "answer": "depend on",
+      "distractors": [
+        {
+          "word": "rely on",
+          "why_wrong": "rely on 含「信得过」，村子与河的客观依赖不用它"
+        },
+        {
+          "word": "depend for",
+          "why_wrong": "for 只在 depend on sb for sth 中出现，不能替代 on"
+        },
+        {
+          "word": "count on",
+          "why_wrong": "count on 是口语「算进计划」，不用于自然条件的依赖"
+        }
+      ],
+      "grading": [
+        "是否给出 depend on",
+        "是否知道含「离不了」",
+        "与 rely on（信任）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "prompt": "The village depends ____ the river for its water.",
+      "answer": "on",
+      "distractors": [
+        {
+          "word": "of",
+          "why_wrong": "depend 不配 of"
+        },
+        {
+          "word": "in",
+          "why_wrong": "depend in 不成立"
+        },
+        {
+          "word": "to",
+          "why_wrong": "depend 不配 to"
+        }
+      ],
+      "grading": [
+        "depend on sb/sth for sth",
+        "on 不可省",
+        "for 引出索取的东西"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    },
+    {
+      "type": "production",
+      "prompt": "情境：写一句说你可以指望她守住进度，用 depend on sb to do。",
+      "answer": "You can depend on her to keep the schedule.",
+      "distractors": [],
+      "grading": [
+        "depend on sb to do sth",
+        "her 用宾格",
+        "can 后接动词原形 depend"
+      ],
+      "conceal_until_answer": true,
+      "sense_id": "s2"
+    }
+  ]
+}

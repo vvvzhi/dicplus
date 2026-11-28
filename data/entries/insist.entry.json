@@ -1,0 +1,126 @@
+{
+  "headword": "insist",
+  "phonetics": {
+    "brE": "/ɪnˈsɪst/",
+    "amE": "/ɪnˈsɪst/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "reliance and insistence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to say firmly that something must happen or that you will not change your mind about it",
+      "definition_zh": "坚持要求、坚决主张（insist on doing / insist that sb do）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": ["insist on + 动名词", "insist that sb (should) do", "insist on sth"]
+      },
+      "examples": [
+        {
+          "en": "She insisted on paying for the meal herself.",
+          "zh": "她坚持自己付这顿饭钱。",
+          "context": "朋友聚餐"
+        },
+        {
+          "en": "The manager insisted that we check every figure twice.",
+          "zh": "经理坚持要我们把每个数字核对两遍。",
+          "context": "办公室"
+        }
+      ],
+      "chunks": ["insist on doing sth", "insist that sb do sth", "insist on sth", "if you insist"],
+      "translation_type": "近义词",
+      "note": "两个硬结构：insist **on + doing**（不能接 to do，*insist to go* 错），以及 insist **that + 主语 + 动词原形**（虚拟语气，*insists that he goes* 在正式书面里不合规范，应为 he go / he should go）。中文「坚持要做」里的「做」是动词，所以学生自然写成 *insist to do*，这是本词第一号错误。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to state firmly and repeatedly that something is true, especially when other people doubt it",
+      "definition_zh": "坚称、一口咬定（陈述事实，别人不信）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": ["insist that + 陈述句（用真实时态）", "insist on one's innocence"]
+      },
+      "examples": [
+        {
+          "en": "He insists that he was at home all evening.",
+          "zh": "他坚称整晚都在家。",
+          "context": "调查询问"
+        },
+        {
+          "en": "She still insists on her innocence after all these years.",
+          "zh": "这么多年过去，她仍坚称自己清白。",
+          "context": "旧案回顾"
+        }
+      ],
+      "chunks": ["insist that it was", "insist on one's innocence", "still insists", "insist it is true"],
+      "translation_type": "近义词",
+      "note": "这一义项与 s1 的关键区别在 that 从句用什么时态：说「要求某人做某事」（s1）用动词原形（insisted that he **leave**）；说「坚称某件事实」（s2）用陈述语气（insisted that he **was** at home）。同一个 insist that，后面一个是虚拟、一个是陈述，中文「坚持」两个字完全看不出区别——这是本词最难的一处。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人双脚钉在地上，两手一摊，说什么都不动。",
+    "mnemonic": {
+      "text": "in-（在上）+ sist（站）：踩在上面「站定」不动，就是坚持。站稳之后只有两种姿势：要求别人做（on doing / that sb do），或坚称事实（that + 真实时态）。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["demand", "maintain", "press for", "hold firm"],
+      "antonyms": ["give in", "concede", "yield"],
+      "hyponyms": [],
+      "derivatives": ["insistence", "insistent", "insistently"],
+      "root_affix": "拉丁 insistere「站上去」，in- + sistere「站立」"
+    },
+    "contrast": [
+      {
+        "with": "persist",
+        "sense_id": "s1",
+        "distinction": "insist 是对别人施加意志（insist on doing / that sb do），persist 是自己不放弃（persist in doing，常含固执）。insist 必有争议对象，persist 可以只是「一直做下去」。两者介词也不同：insist on、persist in。",
+        "l1_interference": "*She persisted on paying.* → She insisted on paying."
+      },
+      {
+        "with": "demand",
+        "sense_id": "s1",
+        "distinction": "demand 语气强硬、常用名词或 that 从句（demand an answer / demand that he leave），不带 on；insist 可以用 on doing，语气上也更像「固守立场」而不只是「提出要求」。*demand on doing* 不成立。",
+        "l1_interference": "*He demanded on seeing the manager.* → He insisted on seeing the manager. / He demanded to see the manager."
+      },
+      {
+        "with": "give in",
+        "sense_id": "s1",
+        "distinction": "insist 是「不松口」，give in 是「松口让步」，正好是一对反义。中文「他坚持，我让步」里两个动作方向相反，英文这两个词也互为反义，但学生常把「坚持」写成 give in 的否定形式，反而绕远了。",
+        "l1_interference": "*He didn't give in to insist.* → He insisted, and I gave in."
+      },
+      {
+        "with": "claim",
+        "sense_id": "s2",
+        "distinction": "insist 是「顶着怀疑重复说」，带情绪与重复；claim 是「声称」，中性陈述一个可能被质疑的事实，不带「别人不信我还是要说」的意味。He claims he was at home（声称）与 He insists he was at home（一口咬定）语气不同。",
+        "l1_interference": "*He claimed again and again that he was innocent.* → He insisted that he was innocent."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(2+3+2+3+5+4)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

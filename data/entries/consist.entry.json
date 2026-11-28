@@ -1,0 +1,120 @@
+{
+  "headword": "consist",
+  "phonetics": {
+    "brE": "/kənˈsɪst/",
+    "amE": "/kənˈsɪst/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "composition and parts",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to be made up of particular parts or things, so that together they form the whole",
+      "definition_zh": "由……组成（consist of / be composed of）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["consist of + 名词", "consist mainly of + 名词", "the group consists of five people"]
+      },
+      "examples": [
+        {
+          "en": "The committee consists of seven members, three of whom are students.",
+          "zh": "委员会由七人组成，其中三名是学生。",
+          "context": "组织介绍"
+        },
+        {
+          "en": "Her diet consists mainly of rice, vegetables and fish.",
+          "zh": "她的饮食主要由米饭、蔬菜和鱼构成。",
+          "context": "饮食习惯"
+        }
+      ],
+      "chunks": ["consist of", "consist mainly of", "consist entirely of", "be made up of"],
+      "translation_type": "近义词",
+      "note": "consist of 只能用于**主动语态**，并且 of 不能省：*The team consists five people* 与 *The team is consisted of five people* 都错，后者是把 consist 当成了及物动词去变被动。同类还有 be composed of 与 be made up of——那两个必须用被动，consist 必须不用被动，三条公式的语态正好互补。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to have something as the most important or essential feature",
+      "definition_zh": "在于、主要是（consist in + 抽象名词）",
+      "register": ["正式"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["consist in + 动名词/名词", "happiness consists in..."]
+      },
+      "examples": [
+        {
+          "en": "True happiness does not consist in having more money.",
+          "zh": "真正的幸福不在于拥有更多钱。",
+          "context": "人生感悟"
+        },
+        {
+          "en": "The value of the course consists in the practice, not the reading.",
+          "zh": "这门课的价值在于练习，而不在于阅读。",
+          "context": "课程介绍"
+        }
+      ],
+      "chunks": ["consist in", "consist in doing sth", "the beauty consists in"],
+      "translation_type": "近义词",
+      "note": "consist in 是「在于」，后面接抽象的东西（价值、幸福、难点），不是部分的清单。consist of 回答「由哪些部分组成」，consist in 回答「本质在哪」，同一动词两个介词，用法完全不同。中文「在于」与「由……组成」差得远，靠中文不会混，但英文里两个都是 consist，学生常把 in 与 of 互换。"
+    }
+  ],
+  "memory": {
+    "core_image": "一堆零件摆在桌上，拼成一台完整的机器。",
+    "mnemonic": {
+      "text": "con-（一起）+ sist（站，拉丁 sistere）：零件「站在一起」就是组成。of 后面报零件清单，in 后面说「精髓站在哪儿」——站在形式上就是由……组成，站在内容上就是在于。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["be made up of", "be composed of", "comprise"],
+      "antonyms": ["exclude"],
+      "hyponyms": [],
+      "derivatives": ["consistent", "consistency", "consistently"],
+      "root_affix": "拉丁 consistere「站在一起」，con- + sistere「站立」"
+    },
+    "contrast": [
+      {
+        "with": "comprise",
+        "sense_id": "s1",
+        "distinction": "两者意思几乎一样，但结构不同：consist **必须带 of**，comprise **绝不能带 of**。The team comprises five people = The team consists of five people。学生常把两条公式混成 *comprises of*，这是本组最高频的错误。",
+        "l1_interference": "*The team comprises of five people.* → The team comprises five people. / The team consists of five people."
+      },
+      {
+        "with": "include",
+        "sense_id": "s1",
+        "distinction": "consist of 是穷尽列举——不多不少就是这些；include 只挑其中几项，允许还有别的。The price consists of the ticket and the meal（票价只含这两项）≠ The price includes the ticket and the meal（还可能含别的）。",
+        "l1_interference": "*The price consists of the ticket, the meal and possibly a drink.*（自相矛盾）→ The price includes the ticket, the meal and possibly a drink."
+      },
+      {
+        "with": "consist of",
+        "sense_id": "s2",
+        "distinction": "consist in 用于抽象本质（value / happiness / difficulty consists in...），consist of 用于具体构成。写成 *Happiness consists of helping others* 会被读成「幸福由帮助他人拼成」，语义走偏。",
+        "l1_interference": "*The charm of the town consists of its narrow streets.* → The charm of the town consists in its narrow streets."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+3+2+3+4+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
