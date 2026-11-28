@@ -1,0 +1,136 @@
+{
+  "headword": "raise",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「公司把价格提高了百分之十」——及物动词「提高」，用哪个词？",
+      "answer": "raise",
+      "distractors": [
+        {
+          "word": "arise",
+          "why_wrong": "arise 是不及物动词，不能接宾语 prices"
+        },
+        {
+          "word": "rise",
+          "why_wrong": "rise 也是不及物，价格自己上升"
+        },
+        {
+          "word": "lift",
+          "why_wrong": "lift 是物理举起，不用于价格"
+        }
+      ],
+      "grading": [
+        "是否给出 raise",
+        "及物动词接宾语",
+        "与 arise/rise 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company ____ prices by ten percent.",
+      "answer": "raised",
+      "distractors": [
+        {
+          "word": "arose",
+          "why_wrong": "arise 不及物，不能接宾语 prices"
+        },
+        {
+          "word": "rose",
+          "why_wrong": "rise 不及物，不能直接接宾语"
+        },
+        {
+          "word": "lifted",
+          "why_wrong": "lift 是物理举起，不用于提高价格"
+        }
+      ],
+      "grading": [
+        "raise + 宾语",
+        "过去式 raised",
+        "与 arise 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说经理提出了一个新问题，用 raise a question。",
+      "answer": "The manager raised a new question.",
+      "distractors": [],
+      "grading": [
+        "raise a question",
+        "及物动词",
+        "过去式 raised"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他们在小镇上养大了三个孩子」——美式常用的「养育」，用哪个词？",
+      "answer": "raise",
+      "distractors": [
+        {
+          "word": "bring up",
+          "why_wrong": "bring up 是英式说法，代词要夹中间"
+        },
+        {
+          "word": "arise",
+          "why_wrong": "arise 是出现，与养育无关"
+        },
+        {
+          "word": "grow",
+          "why_wrong": "grow 作及物不用于养孩子"
+        }
+      ],
+      "grading": [
+        "是否给出 raise",
+        "养育含义",
+        "与 bring up 的语体区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "They ____ three children in a small town.",
+      "answer": "raised",
+      "distractors": [
+        {
+          "word": "brought",
+          "why_wrong": "bring 要带 up 才是养育，单独 brought 不完整"
+        },
+        {
+          "word": "arose",
+          "why_wrong": "arise 与养育无关"
+        },
+        {
+          "word": "grew",
+          "why_wrong": "grow 作及物不用于养孩子"
+        }
+      ],
+      "grading": [
+        "raise + 宾语",
+        "过去式 raised",
+        "与 bring up 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说她是由祖父母养大的，用 be raised by。",
+      "answer": "She was raised by her grandparents.",
+      "distractors": [],
+      "grading": [
+        "be raised by",
+        "被动语态",
+        "与 bring up 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

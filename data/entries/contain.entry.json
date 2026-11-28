@@ -1,0 +1,124 @@
+{
+  "headword": "contain",
+  "pos_forms": [
+    {
+      "form": "contained",
+      "tag": "past"
+    },
+    {
+      "form": "containing",
+      "tag": "ing"
+    },
+    {
+      "form": "contains",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kənˈteɪn/",
+    "amE": "/kənˈteɪn/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "inclusion and exclusion",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to have something inside; to consist of particular parts or substances",
+      "definition_zh": "包含、装有（内部装着什么成分）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "contain sth",
+          "be contained in",
+          "a bottle containing water"
+        ]
+      },
+      "examples": [
+        {
+          "en": "This bottle contains two litres of water.",
+          "zh": "这个瓶子装两升水。",
+          "context": "描述容器"
+        },
+        {
+          "en": "The mixture contains alcohol.",
+          "zh": "这种混合物含有酒精。",
+          "context": "谈成分"
+        }
+      ],
+      "chunks": [
+        "contain water",
+        "contain alcohol",
+        "be contained in",
+        "a container containing"
+      ],
+      "translation_type": "近义词",
+      "note": "contain 说容器内部装着什么成分，宾语是内容物（a bottle contains water）；include 是「算在整体里」的条目（the list includes water）。瓶子不能说 includes water 表「装」，清单也不能说 contains water 表「列」。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个封闭的盒子，打开来数里面的东西。",
+    "mnemonic": {
+      "text": "contain 的画面是「关在里面」——盒子/瓶子把内容物包住（contains water）。include 是「算进名单」，对象是一条条可列的成员（the list includes water）；hold 是「装得下多少」，说的是上限（the hall holds 500 people）。中文「包含/包括/容纳」常混，英文看你说的是内容物、条目还是容量。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "hold",
+        "include",
+        "comprise"
+      ],
+      "antonyms": [
+        "exclude"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "container",
+        "containment"
+      ],
+      "root_affix": "con-（一起）+ tain（握住、容纳）"
+    },
+    "contrast": [
+      {
+        "with": "include",
+        "sense_id": "s1",
+        "distinction": "contain 是「装在容器里」，宾语是内容物（a bottle contains water）；include 是「算在整体里」，宾语是成员或条目（the list includes water）。容器不能说 includes water 而带「装」的意思，清单也不能说 contains water。",
+        "l1_interference": "*The list contains water as an item.*（想说「列入」）→ The list includes water as an item."
+      },
+      {
+        "with": "hold",
+        "sense_id": "s1",
+        "distinction": "contain 说内部装着什么成分（人为切开能数出来）；hold 说装得下的上限。礼堂容纳五百人用 holds 500 people，不用 *contains 500 people*。",
+        "l1_interference": "*The hall contains 500 people.*（想说「容纳」）→ The hall holds 500 people."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+2+2+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

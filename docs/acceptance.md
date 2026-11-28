@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×12 = 206 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×13 = 215 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -143,6 +143,16 @@
 | 规则与走向 | `principle` `trend` | principle（-ple）只有名词「原则、原理」，principal（-pal）才是「主要的/校长/本金」；金融文本写错会被要求重写。trend 用于群体数据已成形的走向，tendency 用于个人习惯或未成定局的苗头；*my trend to interrupt* 不成立 |
 
 
+扩展集（`tools/batch18.json`）补「范围、方式与制度缺口层」。前十七批按缺得最多优先补完了实词主干、功能词、短语动词、高频辨析词与抽象名词，整库剩余最高缺口降到 2（共 11 个词）。本批选其中九个成体系的词：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 范围与容纳 | `about` `apart from` `contain` | about + 数字可多可少（about 200），nearly 只表略少于；about 与 on 都表「关于」，学术标题用 on。apart from 横跨 except（减）与 besides（加）两义，想说清楚就换 besides / except。contain 是容器装内容物，include 是清单列条目，hold 是容量上限 |
+| 方式与模式 | `method` `pattern` | method 是可数可列举的具体步骤，approach 是抽象思路，methodology 是设计原则体系；论文 methods 列做法、methodology 论证合理性。pattern 是重复规律（不一定有方向），trend 是有方向的变化，paradigm 是带评价的标准样板 |
+| 情感与传达 | `be sorry` | be sorry about sth 可为别人的遭遇难过（I'm sorry to hear that），regret doing 只指后悔自己做过的事；be sorry to hear 是收到坏消息的反应，regret to inform 是主动递出坏消息，位置正好相反 |
+| 社会与制度 | `advertising` `education` `raise` | advertising 付费卖商品，advocacy 靠道义改观念，propaganda 灌输信仰不卖货。education 是求学年限，literacy 是读写能力——long education 仍可能 low literacy。raise 及物（raise a question / raise children），arise 不及物；养育义美式 raise them 不拆、英式 bring them up 夹代词 |
+
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -186,6 +196,7 @@ node tools/sample.js --list tools/batch14.json --min-coverage 100  # 第十四�
 node tools/sample.js --list tools/batch15.json --min-coverage 100  # 第十五批同样卡 100%
 node tools/sample.js --list tools/batch16.json --min-coverage 100  # 第十六批同样卡 100%
 node tools/sample.js --list tools/batch17.json --min-coverage 100  # 第十七批同样卡 100%
+node tools/sample.js --list tools/batch18.json --min-coverage 100  # 第十八批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -336,7 +347,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

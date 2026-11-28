@@ -1,0 +1,71 @@
+{
+  "headword": "contain",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这个瓶子装两升水」——表示容器内部装着什么，用哪个词？",
+      "answer": "contain",
+      "distractors": [
+        {
+          "word": "include",
+          "why_wrong": "include 是把条目算进整体，不是容器装东西"
+        },
+        {
+          "word": "hold",
+          "why_wrong": "hold 说装得下的上限，不是内容物"
+        },
+        {
+          "word": "comprise",
+          "why_wrong": "comprise 是「由……构成」，主语是整体"
+        }
+      ],
+      "grading": [
+        "是否给出 contain",
+        "内容物含义",
+        "与 include/hold 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This bottle ____ two litres of water.",
+      "answer": "contains",
+      "distractors": [
+        {
+          "word": "includes",
+          "why_wrong": "include 用于清单条目，不用于瓶子装水"
+        },
+        {
+          "word": "holds",
+          "why_wrong": "holds 强调容量上限，此处说实际装着的内容"
+        },
+        {
+          "word": "covers",
+          "why_wrong": "cover 是覆盖，不表示容器装着内容物"
+        }
+      ],
+      "grading": [
+        "contain + 内容物",
+        "第三人称单数 contains",
+        "与 include 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说这种混合物含有酒精，用 contain。",
+      "answer": "The mixture contains alcohol.",
+      "distractors": [],
+      "grading": [
+        "contain + 成分",
+        "第三人称单数",
+        "与 include 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "apart from",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「除了汤姆，大家都来了」——表示排除某人的「除了」，用哪个短语？",
+      "answer": "apart from",
+      "distractors": [
+        {
+          "word": "besides",
+          "why_wrong": "besides 是追加（加），不是排除"
+        },
+        {
+          "word": "including",
+          "why_wrong": "including 是包括进来，方向相反"
+        },
+        {
+          "word": "except for",
+          "why_wrong": "except for 才是明确的排除义，apart from 有歧义"
+        }
+      ],
+      "grading": [
+        "是否给出 apart from",
+        "排除含义",
+        "与 besides 的加/减区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ Tom, everyone came to the party.",
+      "answer": "Apart from",
+      "distractors": [
+        {
+          "word": "Besides",
+          "why_wrong": "besides 表示「除……还」，语气是加"
+        },
+        {
+          "word": "Including",
+          "why_wrong": "including 表包括，与 everyone came 叠加矛盾"
+        },
+        {
+          "word": "Along with",
+          "why_wrong": "along with 是「和……一起」，不是排除"
+        }
+      ],
+      "grading": [
+        "句首 use Apart from",
+        "排除含义",
+        "与 besides 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说除了价格，这车哪儿都好，用 apart from。",
+      "answer": "Apart from the price, the car is perfect.",
+      "distractors": [],
+      "grading": [
+        "Apart from + 名词",
+        "排除含义",
+        "句首大写"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「除了房租，我们还付停车费」——表示追加的「除了还」，用哪个短语？",
+      "answer": "apart from",
+      "distractors": [
+        {
+          "word": "except",
+          "why_wrong": "except 是排除（减），不是追加"
+        },
+        {
+          "word": "in addition to",
+          "why_wrong": "in addition to 才是明确的追加义，apart from 有歧义"
+        },
+        {
+          "word": "without",
+          "why_wrong": "without 是「没有」，语义不同"
+        }
+      ],
+      "grading": [
+        "是否给出 apart from",
+        "追加含义",
+        "与 except 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ the rent, we pay for parking.",
+      "answer": "Apart from",
+      "distractors": [
+        {
+          "word": "Except",
+          "why_wrong": "except 表排除，与 pay for parking 的追加矛盾"
+        },
+        {
+          "word": "Without",
+          "why_wrong": "without the rent 意思不通"
+        },
+        {
+          "word": "Despite",
+          "why_wrong": "despite 表让步，不是追加"
+        }
+      ],
+      "grading": [
+        "Apart from + 名词",
+        "追加含义",
+        "与 except 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说除了价格贵，它的刹车也不好，用 apart from。",
+      "answer": "Apart from the price, it also has bad brakes.",
+      "distractors": [],
+      "grading": [
+        "Apart from + 名词",
+        "also 表追加",
+        "与排除义区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

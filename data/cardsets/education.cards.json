@@ -1,0 +1,71 @@
+{
+  "headword": "education",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她上过很多年学」——指受教育的经历与年限，用哪个词？",
+      "answer": "education",
+      "distractors": [
+        {
+          "word": "literacy",
+          "why_wrong": "literacy 是读写能力，不是求学年限"
+        },
+        {
+          "word": "propaganda",
+          "why_wrong": "propaganda 是灌输立场，与求学无关"
+        },
+        {
+          "word": "schooling",
+          "why_wrong": "schooling 偏中小学教育，education 范围更广"
+        }
+      ],
+      "grading": [
+        "是否给出 education",
+        "受教育的经历与年限",
+        "与 literacy 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She had a long ____ but still struggles with writing.",
+      "answer": "education",
+      "distractors": [
+        {
+          "word": "literacy",
+          "why_wrong": "literacy 与 struggles with writing 矛盾"
+        },
+        {
+          "word": "propaganda",
+          "why_wrong": "a long propaganda 搭配不当"
+        },
+        {
+          "word": "educational",
+          "why_wrong": "educational 是形容词，不能放在 a long 后"
+        }
+      ],
+      "grading": [
+        "a long education",
+        "与 literacy 区分",
+        "名词用法"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说这个国家在高等教育上投入很多，用 education。",
+      "answer": "The country spends a lot on higher education.",
+      "distractors": [],
+      "grading": [
+        "higher education",
+        "spend on 搭配",
+        "与 literacy 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

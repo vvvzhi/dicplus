@@ -1,0 +1,71 @@
+{
+  "headword": "pattern",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「下午五点堵车有明显规律」——可观察的重复现象，用哪个词？",
+      "answer": "pattern",
+      "distractors": [
+        {
+          "word": "trend",
+          "why_wrong": "trend 是有方向的持续变化，不是重复"
+        },
+        {
+          "word": "paradigm",
+          "why_wrong": "paradigm 是带评价意味的标准样板"
+        },
+        {
+          "word": "method",
+          "why_wrong": "method 是做事步骤，与规律无关"
+        }
+      ],
+      "grading": [
+        "是否给出 pattern",
+        "重复规律含义",
+        "与 trend 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There is a clear ____ of traffic jams at 5 p.m.",
+      "answer": "pattern",
+      "distractors": [
+        {
+          "word": "trend",
+          "why_wrong": "trend 强调上升下降的方向，不表重复高峰"
+        },
+        {
+          "word": "paradigm",
+          "why_wrong": "paradigm 不用于描述交通现象"
+        },
+        {
+          "word": "rhythm",
+          "why_wrong": "rhythm 是节奏，不用于描述交通高峰的规律"
+        }
+      ],
+      "grading": [
+        "a pattern of",
+        "重复规律含义",
+        "与 trend 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说报告找出了年轻消费者的消费模式，用 pattern。",
+      "answer": "The report identifies spending patterns among young consumers.",
+      "distractors": [],
+      "grading": [
+        "spending patterns 复数",
+        "重复模式含义",
+        "identify 搭配"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

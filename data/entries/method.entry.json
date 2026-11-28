@@ -1,0 +1,114 @@
+{
+  "headword": "method",
+  "pos_forms": [
+    {
+      "form": "methods",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈmeθəd/",
+    "amE": "/ˈmeθəd/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "methods and frameworks",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a particular way of doing something, especially one that is part of an organised system",
+      "definition_zh": "方法、办法（可数的具体步骤）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a method of/for doing",
+          "methods section",
+          "teaching methods",
+          "use a method"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The survey uses three different research methods.",
+          "zh": "这项调查用了三种不同的研究方法。",
+          "context": "谈研究"
+        },
+        {
+          "en": "We need a better method for checking the results.",
+          "zh": "我们需要更好的方法来核对结果。",
+          "context": "工作讨论"
+        }
+      ],
+      "chunks": [
+        "a method of",
+        "research methods",
+        "teaching methods",
+        "methods section"
+      ],
+      "translation_type": "近义词",
+      "note": "method 是具体工具与步骤（问卷、访谈、回归），可数、可列举；approach 是看问题的思路，更抽象；methodology 是选择与搭配工具的原则体系，回答「为什么这样设计」。论文写 methods 章节列做法，写 methodology 论证合理性。"
+    }
+  ],
+  "memory": {
+    "core_image": "一张列好步骤的操作清单，每一步都能勾选。",
+    "mnemonic": {
+      "text": "把 approach / method / methodology 排成一条从抽象到具体的线：approach 是「从哪个角度切入」，method 是「具体分几步做」，methodology 是「为什么选这些步骤的原则体系」。approach to、method of/for、methodology of 三种搭配也不同。中文「方法」一个字通吃，英文要看你在说思路、步骤还是设计原则。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "approach",
+        "way",
+        "technique"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "methodology"
+      ],
+      "derivatives": [],
+      "root_affix": "method（方法）+ -s（复数）"
+    },
+    "contrast": [
+      {
+        "with": "approach",
+        "sense_id": "s1",
+        "distinction": "approach 是看问题的「思路、着手方式」，method 是具体操作的一套步骤。approach 更抽象，method 更可执行；搭配上 approach to、method of/for。",
+        "l1_interference": "*We need a new method to the problem.*（强调整体思路）→ We need a new approach to the problem."
+      },
+      {
+        "with": "methodology",
+        "sense_id": "s1",
+        "distinction": "method 是具体工具与步骤（问卷、访谈、回归），可数、可列举；methodology 是选择与搭配工具的原则体系，回答「为什么这样设计」。论文写 methods 章节列做法，写 methodology 论证合理性。",
+        "l1_interference": "*The paper describes the methodology used: surveys and interviews.*（只是列做法）→ The paper describes the methods used: surveys and interviews."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+3+2+2+3+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

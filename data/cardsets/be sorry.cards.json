@@ -1,0 +1,136 @@
+{
+  "headword": "be sorry",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「听说你丢了工作，我很难过」——对别人的遭遇表示难过，用哪个说法？",
+      "answer": "be sorry",
+      "distractors": [
+        {
+          "word": "regret",
+          "why_wrong": "regret 只指向自己做过的决定，不用于对别人的消息"
+        },
+        {
+          "word": "apologise",
+          "why_wrong": "apologise 是道歉，此处是表示同情"
+        },
+        {
+          "word": "feel bad",
+          "why_wrong": "feel bad 太口语，语气不如 be sorry 得体"
+        }
+      ],
+      "grading": [
+        "是否给出 be sorry",
+        "对别人的遭遇表示难过",
+        "与 regret 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I'm ____ to hear that you lost your job.",
+      "answer": "sorry",
+      "distractors": [
+        {
+          "word": "regretful",
+          "why_wrong": "regretful 是后悔，不用于听到别人的坏消息"
+        },
+        {
+          "word": "apologetic",
+          "why_wrong": "apologetic 是道歉的，此处不是自己道歉"
+        },
+        {
+          "word": "sad",
+          "why_wrong": "I'm sad to hear 语气不如 I'm sorry to hear 固定"
+        }
+      ],
+      "grading": [
+        "be sorry to hear",
+        "对消息的反应",
+        "与 regret 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她为报告里的错误感到抱歉，用 be sorry about。",
+      "answer": "She was sorry about the mistake in the report.",
+      "distractors": [],
+      "grading": [
+        "be sorry about",
+        "过去式 was",
+        "与 regret doing 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「很抱歉，我不能参加会议」——礼貌拒绝或道歉，用哪个说法？",
+      "answer": "be sorry",
+      "distractors": [
+        {
+          "word": "regret",
+          "why_wrong": "regret 用于正式告知坏消息，不是道歉"
+        },
+        {
+          "word": "apologise",
+          "why_wrong": "apologise 是动词，此处需要 be sorry 结构"
+        },
+        {
+          "word": "feel bad",
+          "why_wrong": "feel bad 太口语，不用于礼貌拒绝"
+        }
+      ],
+      "grading": [
+        "是否给出 be sorry",
+        "礼貌道歉",
+        "与 regret 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I'm ____, but I can't attend the meeting.",
+      "answer": "sorry",
+      "distractors": [
+        {
+          "word": "regret",
+          "why_wrong": "I'm regret 不成立，regret 不作表语形容词"
+        },
+        {
+          "word": "apologise",
+          "why_wrong": "I'm apologise 语法错误"
+        },
+        {
+          "word": "regretful",
+          "why_wrong": "regretful 语气正式，不用于日常道歉"
+        }
+      ],
+      "grading": [
+        "I'm sorry, but",
+        "礼貌拒绝句式",
+        "与 regret 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句委婉地说航班取消了，用 be sorry to say。",
+      "answer": "We're sorry to say the flight has been cancelled.",
+      "distractors": [],
+      "grading": [
+        "be sorry to say",
+        "委婉引出坏消息",
+        "与 regret to inform 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

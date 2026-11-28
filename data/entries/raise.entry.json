@@ -1,0 +1,164 @@
+{
+  "headword": "raise",
+  "pos_forms": [
+    {
+      "form": "raised",
+      "tag": "past"
+    },
+    {
+      "form": "raising",
+      "tag": "ing"
+    },
+    {
+      "form": "raises",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/reɪz/",
+    "amE": "/reɪz/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "causing and raising",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to lift something up, or to increase an amount or level",
+      "definition_zh": "举起、提高（把某物抬高，或使数量水平上升）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "raise sth",
+          "raise prices",
+          "raise a question",
+          "raise one's hand"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company raised prices by ten percent.",
+          "zh": "公司把价格提高了百分之十。",
+          "context": "谈商业"
+        },
+        {
+          "en": "She raised her hand to ask a question.",
+          "zh": "她举手提问。",
+          "context": "课堂"
+        }
+      ],
+      "chunks": [
+        "raise prices",
+        "raise a question",
+        "raise one's hand",
+        "raise funds"
+      ],
+      "translation_type": "近义词",
+      "note": "raise 是及物动词、规则变化（raised / raised）；arise 是不及物动词（a question arises 问题出现）。「提出问题」是 raise a question，不能说 *arise a question*；反过来「问题出现」用 arise，不能用被动。一个他动、一个自动，是这对词最大的坑。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to care for a child until they are grown up",
+      "definition_zh": "养育、抚养（把孩子养大）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "raise children",
+          "raise a family",
+          "raise them",
+          "be raised by"
+        ]
+      },
+      "examples": [
+        {
+          "en": "They raised three children in a small town.",
+          "zh": "他们在小镇上养大了三个孩子。",
+          "context": "谈家庭"
+        },
+        {
+          "en": "She was raised by her grandparents.",
+          "zh": "她是由祖父母养大的。",
+          "context": "谈成长"
+        }
+      ],
+      "chunks": [
+        "raise children",
+        "raise a family",
+        "raise them",
+        "be raised by"
+      ],
+      "translation_type": "近义词",
+      "note": "养育义上 raise 在美式英语最常用，且不能拆开宾语（raise them）；bring up 在英式英语更常见，代词必须夹中间（bring them up）。两者基本等义，差别在语体与代词位置。"
+    }
+  ],
+  "memory": {
+    "core_image": "用手把东西托举起来——从地面到高处，从婴儿到成人。",
+    "mnemonic": {
+      "text": "raise 的画面是「用手往上托」：举起手、提高价格、把问题提出来——都是及物的、有个宾语被抬高。arise 是同一个东西自己冒出来（a question arises），不及物。养育孩子也是「往上托」，所以 raise a child；美式说 raise them 不能拆，英式说 bring them up 必须夹。中文「提高/出现/养育」三个意思，英文靠及物性和小品词分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "lift",
+        "increase",
+        "bring up"
+      ],
+      "antonyms": [
+        "lower",
+        "reduce"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "raised"
+      ],
+      "root_affix": "raise（举起、提高）"
+    },
+    "contrast": [
+      {
+        "with": "arise",
+        "sense_id": "s1",
+        "distinction": "arise 不及物，raise 及物且规则变化（raised / raised）。「提出问题」是 raise a question，不是 *arise a question*；「问题出现」是 a question arises，不能用被动。一个自动、一个他动。",
+        "l1_interference": "*A new question arose by the manager.* → The manager raised a new question. / A new question arose."
+      },
+      {
+        "with": "bring up",
+        "sense_id": "s2",
+        "distinction": "raise 在美式最常用，且不能拆开宾语（raise them）；bring up 在英式更常见，代词必须夹中间（bring them up）。两者在「养育」义上基本等义。",
+        "l1_interference": "*They bring up them in a small town.*（想说英式说法）→ They bring them up in a small town. / They raise them in a small town."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+2+2+4+4)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

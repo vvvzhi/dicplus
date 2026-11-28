@@ -1,0 +1,136 @@
+{
+  "headword": "about",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「大约有两百人」——数量可多可少的「大约」，用哪个词？",
+      "answer": "about",
+      "distractors": [
+        {
+          "word": "around",
+          "why_wrong": "around 表大约偏口语，多用于空间附近"
+        },
+        {
+          "word": "approximately",
+          "why_wrong": "approximately 太正式，口语里 about 更常用"
+        },
+        {
+          "word": "nearly",
+          "why_wrong": "nearly 只从下方靠近，不能表示可多可少"
+        }
+      ],
+      "grading": [
+        "是否给出 about",
+        "数量可多可少",
+        "与 nearly 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There were ____ 200 people at the concert, maybe a few more.",
+      "answer": "about",
+      "distractors": [
+        {
+          "word": "nearly",
+          "why_wrong": "nearly 200 是不到两百，与 maybe a few more 矛盾"
+        },
+        {
+          "word": "exact",
+          "why_wrong": "exact 是确切的，与 maybe 矛盾"
+        },
+        {
+          "word": "hardly",
+          "why_wrong": "hardly 是几乎不，不修饰数字表大约"
+        }
+      ],
+      "grading": [
+        "about + 数字",
+        "与 nearly 的方向区分",
+        "可多可少"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说到那里大约要二十分钟，用 about。",
+      "answer": "It takes about twenty minutes to get there.",
+      "distractors": [],
+      "grading": [
+        "about + 数字",
+        "it takes 句型",
+        "与 nearly 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这是一本讲茶的历史的书」——口语里表「关于」的介词，用哪个词？",
+      "answer": "about",
+      "distractors": [
+        {
+          "word": "on",
+          "why_wrong": "on 更正式系统，用于学术专著"
+        },
+        {
+          "word": "regarding",
+          "why_wrong": "regarding 极正式，不用于通俗读物"
+        },
+        {
+          "word": "for",
+          "why_wrong": "for 表对象或目的，不表话题内容"
+        }
+      ],
+      "grading": [
+        "是否给出 about",
+        "关于的含义",
+        "与 on 的语体区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "This is a popular book ____ tea for beginners.",
+      "answer": "about",
+      "distractors": [
+        {
+          "word": "on",
+          "why_wrong": "通俗读物用 about，学术专著才用 on"
+        },
+        {
+          "word": "with",
+          "why_wrong": "a book with tea 意思不通"
+        },
+        {
+          "word": "at",
+          "why_wrong": "at 不表话题内容"
+        }
+      ],
+      "grading": [
+        "a book about",
+        "与 on 的语体区分",
+        "通俗读物语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句问这部电影讲什么，用 about。",
+      "answer": "What's the film about?",
+      "distractors": [],
+      "grading": [
+        "be about 结构",
+        "疑问句语序",
+        "话题含义"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

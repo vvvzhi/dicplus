@@ -57,6 +57,7 @@ tools/batch14.json           扩展集词表（9 词 / 4 维度：地点基点�
 tools/batch15.json           扩展集词表（9 词 / 4 维度：放弃与坚持、产出与出现、建立与承受、成长与查找）
 tools/batch16.json           扩展集词表（9 词 / 4 维度：数量表达、看与找、说话与传达、程度与推测）
 tools/batch17.json           扩展集词表（9 词 / 4 维度：状态与结果、方式与研究、因果与影响、规则与走向）
+tools/batch18.json           扩展集词表（9 词 / 4 维度：范围与容纳、方式与模式、情感与传达、社会与制度）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -82,6 +83,7 @@ node tools/sample.js --list tools/batch14.json --min-coverage 100  # 第十四�
 node tools/sample.js --list tools/batch15.json --min-coverage 100  # 第十五批 9 词
 node tools/sample.js --list tools/batch16.json --min-coverage 100  # 第十六批 9 词
 node tools/sample.js --list tools/batch17.json --min-coverage 100  # 第十七批 9 词
+node tools/sample.js --list tools/batch18.json --min-coverage 100  # 第十八批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -93,9 +95,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十九条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -117,7 +119,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（三十处值得注意的地方）
+## 设计取舍（三十一处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -453,6 +455,26 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     「一点影响」用 a slight effect，「巨大冲击」才用 a big impact。
     第五条是**拼写差异就是词性差异**：principle（-ple）只有名词「原则、原理」，
     principal（-pal）才是「主要的/校长/本金」；金融文本里写错会被要求重写。
+
+
+31. **同一介词横跨「加」与「减」，同一动词横跨「给自己」与「给别人」** 第十八批
+    按缺得最多优先补了九个词，整库最高缺口降到 2：`about` / `apart from` /
+    `contain` / `method` / `pattern` / `be sorry` /
+    `advertising` / `education` / `raise`。
+    第一条结论是**一个介词圈住两种相反操作**：apart from 兼有 except（减）与 besides
+    （加）两义，Apart from Tom, everyone came 是减法，Apart from the rent, we pay for
+    parking 是加法；中文「除了」两义都包，英文想说清楚就换 besides / except。
+    第二条是**「包含」要看对象是什么**：contain 是容器装内容物，include 是清单列条目，
+    hold 是容量上限——中文「包含/包括/容纳」一字之差，英文是三个动词。
+    第三条是**抽象工具按「可数」与「原则」分层**：method 是可列举的具体步骤，
+    approach 是抽象思路，methodology 是论证设计合理性的原则体系；论文 methods 章节列做法，
+    methodology 论证为什么这样做。pattern 是重复规律（不一定有方向），trend 是有方向的
+    变化，paradigm 是带评价的标准样板。
+    第四条是**「遗憾」的方向由消息谁来递决定**：be sorry to hear 是对收到的坏消息起反应，
+    regret to inform 是主动递出坏消息；I regret doing 只指后悔自己做过的事。
+    第五条是**同一动词自动他动要分开**：raise 是及物的（raise a question / raise children），
+    arise 是不及物的（a question arises）；养育义上美式 raise them 不能拆，英式 bring them up
+    必须夹代词。中文「提高/出现/养育」三个义，英文靠及物性与小品词切开。
 
 ## 扩展方向
 

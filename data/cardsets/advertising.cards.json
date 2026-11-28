@@ -1,0 +1,71 @@
+{
+  "headword": "advertising",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「公司在广告上花数百万」——付费投放、促成购买的商业广告，用哪个词？",
+      "answer": "advertising",
+      "distractors": [
+        {
+          "word": "advocacy",
+          "why_wrong": "advocacy 靠道义说服改观念，不付费卖货"
+        },
+        {
+          "word": "propaganda",
+          "why_wrong": "propaganda 传播立场信仰，不卖商品"
+        },
+        {
+          "word": "marketing",
+          "why_wrong": "marketing 是营销整体，范围比广告投放广"
+        }
+      ],
+      "grading": [
+        "是否给出 advertising",
+        "付费商业广告",
+        "与 advocacy/propaganda 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company spends millions on ____ each year.",
+      "answer": "advertising",
+      "distractors": [
+        {
+          "word": "advocacy",
+          "why_wrong": "公司花钱不是做道义倡导"
+        },
+        {
+          "word": "propaganda",
+          "why_wrong": "propaganda 不用于商业投放"
+        },
+        {
+          "word": "advertisement",
+          "why_wrong": "a advertisement 单数，此处泛指广告业用不可数 advertising"
+        }
+      ],
+      "grading": [
+        "spend on + 名词",
+        "advertising 不可数",
+        "与 advocacy 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说那则汽车广告在比赛期间播出，用 advertisement。",
+      "answer": "That car advertisement was shown during the match.",
+      "distractors": [],
+      "grading": [
+        "advertisement 单数可数",
+        "被动语态",
+        "during 搭配"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

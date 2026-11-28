@@ -1,0 +1,71 @@
+{
+  "headword": "method",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这项调查用了三种不同的研究方法」——可数、可列举的具体步骤，用哪个词？",
+      "answer": "method",
+      "distractors": [
+        {
+          "word": "approach",
+          "why_wrong": "approach 是抽象思路，不可逐条列举"
+        },
+        {
+          "word": "methodology",
+          "why_wrong": "methodology 是设计原则体系，不是具体步骤"
+        },
+        {
+          "word": "pattern",
+          "why_wrong": "pattern 是重复规律，与研究步骤无关"
+        }
+      ],
+      "grading": [
+        "是否给出 method",
+        "可数可列举的具体步骤",
+        "与 approach/methodology 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The survey uses three different research ____.",
+      "answer": "methods",
+      "distractors": [
+        {
+          "word": "approaches",
+          "why_wrong": "approaches 是思路，此处强调具体做法"
+        },
+        {
+          "word": "methodology",
+          "why_wrong": "methodology 是不可数的体系，不能与 three 搭配"
+        },
+        {
+          "word": "patterns",
+          "why_wrong": "patterns 是规律，不是研究手段"
+        }
+      ],
+      "grading": [
+        "methods 复数",
+        "与 three 一致",
+        "具体步骤含义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说论文的方法章节列做法，用 methods。",
+      "answer": "The paper describes the methods used in the study.",
+      "distractors": [],
+      "grading": [
+        "methods 复数",
+        "具体做法含义",
+        "与 methodology 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
