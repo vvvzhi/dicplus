@@ -1,0 +1,111 @@
+{
+  "headword": "with",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我要和姐姐一起去市场」——表示伴随同行，用哪个介词？",
+      "answer": "with",
+      "distractors": [
+        { "word": "and", "why_wrong": "and 会把姐姐也变成主语，与 I'm going 冲突" },
+        { "word": "to", "why_wrong": "to 表方向终点，不表同行" },
+        { "word": "as", "why_wrong": "as 表身份（作为），不表同行" }
+      ],
+      "grading": ["是否给出 with", "伴随用 with", "与 and（并列主语）的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I'm going to the market ____ my sister.",
+      "answer": "with",
+      "distractors": [
+        { "word": "and", "why_wrong": "and 需要并列结构，此处 my sister 不是主语" },
+        { "word": "to", "why_wrong": "to my sister 表方向或接收者" },
+        { "word": "besides", "why_wrong": "besides 表「除了还有」，不表同行" }
+      ],
+      "grading": ["with + 伴随对象", "与 and 的主语区别", "going to the market"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句问对方同不同意他说的话，用 agree with sb。",
+      "answer": "Do you agree with what he said?",
+      "distractors": [],
+      "grading": ["agree with sb/sth", "what 引导宾语从句", "Do you 一般疑问句"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她用一把面包刀切面包」——具体器物前面用哪个介词？",
+      "answer": "with",
+      "distractors": [
+        { "word": "by", "why_wrong": "by 接交通通讯方式且不加冠词，不接具体工具" },
+        { "word": "in", "why_wrong": "in 接语言与抽象方式，不接工具" },
+        { "word": "on", "why_wrong": "on 不表工具" }
+      ],
+      "grading": ["是否给出 with", "工具用 with", "与 by（方式）的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She cut the bread ____ a bread knife.",
+      "answer": "with",
+      "distractors": [
+        { "word": "by", "why_wrong": "by a bread knife 不成立，by 后不加冠词且指方式" },
+        { "word": "in", "why_wrong": "in 不接工具" },
+        { "word": "use", "why_wrong": "use 是动词，此处需要介词" }
+      ],
+      "grading": ["with + 具体器物", "by 不加冠词的限制", "cut sth with sth"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句问这里能不能用手机付款，用 pay with。",
+      "answer": "Can I pay with my phone here?",
+      "distractors": [],
+      "grading": ["pay with + 工具", "Can I 礼貌请求", "here 位置"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「她满脸笑容地走了进来」——表示「带着」某个特征，用哪个介词？",
+      "answer": "with",
+      "distractors": [
+        { "word": "in", "why_wrong": "in 表状态（in a hurry），不表携带特征" },
+        { "word": "on", "why_wrong": "on 表表面位置，不表携带" },
+        { "word": "by", "why_wrong": "by 不表携带特征" }
+      ],
+      "grading": ["是否给出 with", "携带特征用 with", "与 in（状态）的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "She came in ____ a big smile on her face.",
+      "answer": "with",
+      "distractors": [
+        { "word": "in", "why_wrong": "in a big smile 不成立" },
+        { "word": "on", "why_wrong": "on a big smile 不成立" },
+        { "word": "having", "why_wrong": "having 是分词，此处需要介词" }
+      ],
+      "grading": ["with + 携带物", "on her face 表位置", "came in 进门"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说我们住在一家能看海的小旅馆，用 a room with a view。",
+      "answer": "We stayed in a small hotel with a view of the sea.",
+      "distractors": [],
+      "grading": ["with a view of 特征", "stayed in + 场所", "a small hotel 冠词"],
+      "conceal_until_answer": true
+    }
+  ]
+}

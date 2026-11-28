@@ -1,0 +1,136 @@
+{
+  "headword": "without",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「他没带钥匙就出门了」——表示「没有」某个东西，用哪个介词？",
+      "answer": "without",
+      "distractors": [
+        {
+          "word": "with",
+          "why_wrong": "with 表带着，方向相反"
+        },
+        {
+          "word": "except",
+          "why_wrong": "except 表「除它以外」，不表完全没有"
+        },
+        {
+          "word": "no",
+          "why_wrong": "no 是限定词，不能直接放在 his keys 前构成介词短语"
+        }
+      ],
+      "grading": [
+        "是否给出 without",
+        "缺少用 without",
+        "与 except 的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He left the house ____ his keys.",
+      "answer": "without",
+      "distractors": [
+        {
+          "word": "with",
+          "why_wrong": "with 表带着，意思正好相反"
+        },
+        {
+          "word": "except",
+          "why_wrong": "except his keys 是「除了钥匙（别的都带了）」"
+        },
+        {
+          "word": "no",
+          "why_wrong": "no 是限定词，不能作介词"
+        }
+      ],
+      "grading": [
+        "without + 名词",
+        "与 with 的反义关系",
+        "left 过去式"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说没有你帮忙我完不成，用 without your help。",
+      "answer": "I can't finish this without your help.",
+      "distractors": [],
+      "grading": [
+        "without + 名词短语",
+        "不能接从句",
+        "can't 情态否定"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她没说再见就走了」——「没说再见」这个短语用否定介词 + 动名词怎么写？",
+      "answer": "without saying",
+      "distractors": [
+        {
+          "word": "without say",
+          "why_wrong": "介词后面不能直接接动词原形"
+        },
+        {
+          "word": "without to say",
+          "why_wrong": "介词后面不接不定式"
+        },
+        {
+          "word": "without said",
+          "why_wrong": "过去分词不表示主动没做"
+        }
+      ],
+      "grading": [
+        "是否给出 without saying",
+        "介词后接 -ing",
+        "与不定式的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She left without ____ goodbye.",
+      "answer": "saying",
+      "distractors": [
+        {
+          "word": "say",
+          "why_wrong": "介词后不能直接接原形"
+        },
+        {
+          "word": "to say",
+          "why_wrong": "介词不接不定式"
+        },
+        {
+          "word": "said",
+          "why_wrong": "-ed 形式在此不表主动"
+        }
+      ],
+      "grading": [
+        "without + -ing",
+        "say goodbye 搭配",
+        "left 过去式"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说别没想清楚就做决定，用 without thinking。",
+      "answer": "Don't make a decision without thinking it through.",
+      "distractors": [],
+      "grading": [
+        "without + -ing",
+        "think sth through 搭配",
+        "Don't 祈使否定"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

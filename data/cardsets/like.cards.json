@@ -1,0 +1,76 @@
+{
+  "headword": "like",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「那朵云看起来像只兔子」——只是相似、并不是兔子，这个「像」用哪个介词？",
+      "answer": "like",
+      "distractors": [
+        { "word": "as", "why_wrong": "as 表身份「作为」，会把云说成兔子" },
+        { "word": "of", "why_wrong": "of 表所属，不表相似" },
+        { "word": "to", "why_wrong": "to 表方向或比较参照，不表相似" }
+      ],
+      "grading": ["是否给出 like", "相似用 like", "与 as（身份）的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "That cloud looks ____ a rabbit.",
+      "answer": "like",
+      "distractors": [
+        { "word": "as", "why_wrong": "look as 不成立，as 表身份" },
+        { "word": "of", "why_wrong": "look of 不成立" },
+        { "word": "to", "why_wrong": "look to 是「指望、求助于」" }
+      ],
+      "grading": ["look like 固定搭配", "与 look as if 的区分", "cloud 单数冠词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她唱起歌来像个专业歌手，用 look / sound 一类的相似结构。",
+      "answer": "She sings like a professional.",
+      "distractors": [],
+      "grading": ["相似用 like", "不用 as（她不是专业歌手）", "sings 一般现在时"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我喜欢芒果、桃子这类水果」——口语里引出例子的那个词是？",
+      "answer": "like",
+      "distractors": [
+        { "word": "as", "why_wrong": "as 不单独引出例子，书面用 such as" },
+        { "word": "for", "why_wrong": "for example 是短语，单个 for 不表举例" },
+        { "word": "such", "why_wrong": "such 必须与 as 连用，不能单独引出例子" }
+      ],
+      "grading": ["是否给出 like", "口语举例用 like", "与 such as 的语域差别"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I love fruit ____ mangoes and peaches.",
+      "answer": "like",
+      "distractors": [
+        { "word": "as", "why_wrong": "单个 as 不引出例子，需要 such as" },
+        { "word": "such", "why_wrong": "such 后必须跟 as" },
+        { "word": "for", "why_wrong": "单个 for 不表举例" }
+      ],
+      "grading": ["like + 例子", "与 such as 的替换关系", "列举不加冒号"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说上海这样的城市夏天很潮，用「城市 + 举例词 + 上海」。",
+      "answer": "Cities like Shanghai get very humid in summer.",
+      "distractors": [],
+      "grading": ["举例用 like", "Cities 复数作主语", "get humid 系表结构"],
+      "conceal_until_answer": true
+    }
+  ]
+}

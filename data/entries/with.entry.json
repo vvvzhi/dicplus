@@ -1,0 +1,157 @@
+{
+  "headword": "with",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/wɪð/",
+    "amE": "/wɪð/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "accompaniment and inclusion",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "used to show that people or things are together in the same place or doing the same thing",
+      "definition_zh": "和……一起、跟（伴随）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["with sb", "come with me", "live with", "agree with sb"]
+      },
+      "examples": [
+        {
+          "en": "I'm going to the market with my sister.",
+          "zh": "我要和姐姐一起去市场。",
+          "context": "说安排"
+        },
+        {
+          "en": "Do you agree with what he said?",
+          "zh": "你同意他说的吗？",
+          "context": "讨论"
+        }
+      ],
+      "chunks": ["with sb", "come with me", "agree with sb", "along with", "be angry with"],
+      "translation_type": "近义词",
+      "note": "with 表**伴随**，后面必须接名词或代词：with my sister（和我姐姐）。中文「和」可以连名词也可以连句子，英文分工明确——连名词用 with，连分句用 and。所以「我和姐姐去了市场」是 My sister and I went to the market（and 连两个主语），不是 *I with my sister went*；而「我要和姐姐一起去」是 I'm going with my sister（with 表伴随）。主语是谁决定了用哪个。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "used to show the tool or means that is used to do something",
+      "definition_zh": "用、以（工具、手段）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["with a pen", "with a knife", "pay with a card", "fill sth with"]
+      },
+      "examples": [
+        {
+          "en": "She cut the bread with a bread knife.",
+          "zh": "她用一把面包刀切面包。",
+          "context": "厨房"
+        },
+        {
+          "en": "Can I pay with my phone here?",
+          "zh": "这里能用手机付款吗？",
+          "context": "结账"
+        }
+      ],
+      "chunks": ["with a pen", "with a knife", "pay with", "fill sth with", "cover sth with"],
+      "translation_type": "近义词",
+      "note": "工具用 with，但**交通与通讯方式用 by**：by car / by email / by phone，而 with a car 是「用一辆车」这种具体工具的说法。中文「用」一个词管两头，学习者会把 *by a pen*、*with email* 都写出来。规则是：后面接**具体的器物**（有冠词或物主代词）用 with，接**抽象的交通/通讯方式**（不带冠词）用 by。"
+    },
+    {
+      "id": "s3",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "used to show that someone or something has a particular feature or is carrying something",
+      "definition_zh": "带有、具有（特征或携带物）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["a man with a beard", "filled with water", "a room with a view"]
+      },
+      "examples": [
+        {
+          "en": "She came in with a big smile on her face.",
+          "zh": "她满脸笑容地走了进来。",
+          "context": "叙述"
+        },
+        {
+          "en": "We stayed in a small hotel with a view of the sea.",
+          "zh": "我们住在一家能看海的小旅馆。",
+          "context": "讲旅行"
+        }
+      ],
+      "chunks": ["with a smile", "a man with", "a room with a view", "be filled with", "be covered with"],
+      "translation_type": "无对应词",
+      "note": "这一义项的 with 表**携带或具有**：a man with a beard（留着胡子的男人）、with a smile（带着笑）。中文常用「的」或动词表达（「留胡子的」「笑着说」），所以这一层最难自觉——学习者不会想到要用 with。写作里「一个戴眼镜的男孩」写成 *a boy wearing glasses* 也对，但更简洁的是 a boy with glasses。"
+    }
+  ],
+  "memory": {
+    "core_image": "两个人并排走，中间被一根绳子系着。",
+    "mnemonic": {
+      "text": "with 的画面是「系在一起」：人和人系在一起（伴随）、手和工具系在一起（用工具）、人和他的特征系在一起（带着）。三种用法都是「A 与 B 之间有连接」，只是连接的东西不同。它的对手是 without——绳子断了。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["along with", "together with", "using"],
+      "antonyms": ["without"],
+      "hyponyms": [],
+      "derivatives": ["within", "without", "withdraw"],
+      "root_affix": "古英语 wið（相对、对着），后演变为「伴随」"
+    },
+    "contrast": [
+      {
+        "with": "and",
+        "sense_id": "s1",
+        "distinction": "连名词做**并列成分**用 and（My sister and I went out），表**伴随**用 with（I went out with my sister）。区别在主语：and 把两者都变主语，with 只让前者当主语。中文「我和姐姐」两种都能说，英文必须先定谁是主语。",
+        "l1_interference": "*I with my sister went to the market.* → My sister and I went to the market. / I went to the market with my sister."
+      },
+      {
+        "with": "by",
+        "sense_id": "s2",
+        "distinction": "具体器物用 with（with a pen / with a knife），抽象的交通通讯方式用 by（by car / by email / by phone），且 by 后不加冠词。*by a pen*、*with email* 是两个方向相反的同一种错。",
+        "l1_interference": "*I wrote it by a pen.* → I wrote it with a pen."
+      },
+      {
+        "with": "in",
+        "sense_id": "s2",
+        "distinction": "语言与抽象方式用 in（in English / in a hurry），具体工具用 with（with a pen）。中文「用英语说」的「用」会把人引向 with，但语言不是工具，是媒介，必须用 in。",
+        "l1_interference": "*Can you explain it with English?* → Can you explain it in English?"
+      },
+      {
+        "with": "as",
+        "sense_id": "s1",
+        "distinction": "with 是「和谁一起」（两个人都在），as 是「以什么身份」（一个人两种角色）。She came with her mother（和妈妈一起来）/ She came as her mother's carer（以照护者的身份来）。",
+        "l1_interference": "*He works with a teacher in this school.*（他是老师）→ He works as a teacher in this school."
+      },
+      {
+        "with": "without",
+        "sense_id": "s3",
+        "distinction": "with 表「带有」，without 表「没有」，是同一根绳子的两端。描述人或物时这一对最常用：a room with a view / a room without windows。中文「有」「没有」动词化，容易被译成 have，而英文更常用介词短语。",
+        "l1_interference": "*I want a coffee which has no sugar.* → I want a coffee without sugar."
+      }
+    ],
+    "difficulty": {
+      "frequency": 0,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(0+4+2+4+5+4)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

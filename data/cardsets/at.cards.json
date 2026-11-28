@@ -1,0 +1,111 @@
+{
+  "headword": "at",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我在公交站等你」——只把地点当一个位置点，这个「在」用哪个介词？",
+      "answer": "at",
+      "distractors": [
+        { "word": "in", "why_wrong": "in 表建筑内部，站牌那儿只是一个位置" },
+        { "word": "on", "why_wrong": "on 表贴在表面，站牌不是一个面" },
+        { "word": "to", "why_wrong": "to 表移动方向，此处是静态等待" }
+      ],
+      "grading": ["是否给出 at", "位置点用 at", "与 in 的焦距差别"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I'll wait for you ____ the bus stop.",
+      "answer": "at",
+      "distractors": [
+        { "word": "in", "why_wrong": "in the bus stop 不自然，站牌是位置点" },
+        { "word": "on", "why_wrong": "on 需贴附表面，站牌不是面" },
+        { "word": "to", "why_wrong": "to 表方向，wait for 已含等待" }
+      ],
+      "grading": ["at the bus stop", "wait for sb", "与 in 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说有人在敲门（门口有人），用 at the door。",
+      "answer": "There's someone at the door.",
+      "distractors": [],
+      "grading": ["at the door 位置点", "there be 结构", "不用 in"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「电影八点开始」——钟点前面用哪个介词？",
+      "answer": "at",
+      "distractors": [
+        { "word": "in", "why_wrong": "in 用于段（in the morning），不用于钟点" },
+        { "word": "on", "why_wrong": "on 用于某一天，不用于钟点" },
+        { "word": "by", "why_wrong": "by eight 是「八点前」，不是开始时刻" }
+      ],
+      "grading": ["是否给出 at", "钟点用 at", "与 on / in 的三级精度"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The film starts ____ eight.",
+      "answer": "at",
+      "distractors": [
+        { "word": "in", "why_wrong": "in eight 不表钟点" },
+        { "word": "on", "why_wrong": "on eight 不成立，on 用于某天" },
+        { "word": "from", "why_wrong": "from eight 表起点，此处是开始时刻" }
+      ],
+      "grading": ["at + 钟点", "starts 一般现在时表安排", "与 on 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说水在一百摄氏度沸腾，温度刻度上用 at。",
+      "answer": "Water boils at 100 degrees Celsius.",
+      "distractors": [],
+      "grading": ["at + 刻度值", "一般现在时表规律", "degrees Celsius 单位"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「她很擅长解释难懂的概念」——表示在某方面擅长，用哪个介词？",
+      "answer": "at",
+      "distractors": [
+        { "word": "in", "why_wrong": "good in English 是中式说法，固定搭配是 good at" },
+        { "word": "on", "why_wrong": "good on 只用于具体事物（good on paper）" },
+        { "word": "for", "why_wrong": "good for 表「对……有益」，不表擅长" }
+      ],
+      "grading": ["是否给出 at", "be good at 固定搭配", "与 good for 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "She's really good ____ explaining difficult ideas.",
+      "answer": "at",
+      "distractors": [
+        { "word": "in", "why_wrong": "good in 是直译出来的错，固定用 at" },
+        { "word": "on", "why_wrong": "good on 只接具体事物" },
+        { "word": "about", "why_wrong": "good about 不表擅长" }
+      ],
+      "grading": ["good at + 动名词", "固定搭配", "与 in 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说这两个国家打了十年仗，用 at war。",
+      "answer": "The two countries have been at war for a decade.",
+      "distractors": [],
+      "grading": ["at war 状态", "现在完成时", "for a decade 时长"],
+      "conceal_until_answer": true
+    }
+  ]
+}

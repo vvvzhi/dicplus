@@ -1,0 +1,18 @@
+{
+  "description": "第十四批：介词基础层。第十三批补完连词之后，全库只剩最后一层没建：最基础的介词。整库已有 14 个词条在 contrast 里引用这些词却没有建档——to 被 5 个引用（and、for、into、towards 两处），in 被 into、within 引用，on 被 onto、over 引用，with 被 as 引用，from 被 since 引用，like 被 as 引用，except 被 besides、but 引用。这批的本质是同一件事：中文一个「在」在英文里分成 in / on / at 三级，一个「和」分成 and / with 两种，学习者按中文一对一直译必然出错。四个维度：地点基点（in / on / at 三级精度）、方向与两端（to / from）、伴随与有无（with / without）、相似与排除（like / except）。",
+  "version": "1.0.0",
+  "words": [
+    { "word": "in", "dimension": "地点基点", "note": "in 是「在一个范围之内」：容器、城市、国家、月份、季节、上下午。中文的「在」把 in / on / at 全包了，所以 *in the table*（应为 on）、*in Monday*（应为 on）、*in six o'clock*（应为 at）都是直译出来的" },
+    { "word": "on", "dimension": "地点基点", "note": "on 是「贴着一条线或一个面」：桌面、墙面、屏幕、公交车上、具体某一天。挂在墙上用 on the wall，不是 in the wall（那是墙里）" },
+    { "word": "at", "dimension": "地点基点", "note": "at 把地点看成一个点：at the door / at the bus stop，不关心内部结构；时钟点、价格水平、状态（at work / at peace）也用 at" },
+
+    { "word": "to", "dimension": "方向与两端", "note": "to 指向终点：方向、接收者、范围终点。home 前面不加 to（*go to home*）；explain / say / suggest 后面要补 to" },
+    { "word": "from", "dimension": "方向与两端", "note": "from 标起点：地点、时间、原因来源。from 与 since 分工——since 只用于时间且配完成时" },
+
+    { "word": "with", "dimension": "伴随与有无", "note": "with 三义：和……一起、用（工具）、带有（特征）。写用 with a pen，不是 *by a pen*；中文「和」在 and 与 with 之间二选一" },
+    { "word": "without", "dimension": "伴随与有无", "note": "without 后面接名词或动名词，不接 to do（*without to say*）；中文「没有」在英文里要看后面是名词还是从句" },
+
+    { "word": "like", "dimension": "相似与排除", "note": "like 表相似（像，不是那个东西），as 表身份（作为，就是那个东西）；举例的 like 等于 such as，更口语" },
+    { "word": "except", "dimension": "相似与排除", "note": "except 是「除了没有」，besides 是「除了还有」，方向相反；接从句要写 except that" }
+  ]
+}

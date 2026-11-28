@@ -1,0 +1,173 @@
+{
+  "headword": "except",
+  "pos_forms": [
+    {
+      "form": "excepting",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪkˈsept/",
+    "amE": "/ɪkˈsept/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "similarity and exception",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "used to introduce the only person or thing that is not included",
+      "definition_zh": "除……之外（不包括它）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "except sb/sth",
+          "except on Sundays",
+          "everyone except",
+          "nothing except"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The shop is open every day except Sunday.",
+          "zh": "这家店除周日外每天都开。",
+          "context": "看营业时间"
+        },
+        {
+          "en": "Everyone except me had already seen the film.",
+          "zh": "除了我，别人都已经看过那部电影了。",
+          "context": "聊天"
+        }
+      ],
+      "chunks": [
+        "except Sunday",
+        "except for",
+        "everyone except",
+        "nothing except",
+        "except on Sundays"
+      ],
+      "translation_type": "近义词",
+      "note": "except 是**排除**：把这一项拿掉，其余都算。这与 besides（除了还有，是加法）方向正相反——考试几乎只考这一对。两处搭配要分清：**except + 名词**（every day except Sunday）与 **except for + 名词**（The film was good except for the ending，先给一个总评再说例外）。中文「除了」两种意思都有，所以要看后面那部分是「不算」还是「也算」。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "used before a clause to say the only thing that is different",
+      "definition_zh": "（except that + 从句）只是、除了……这一点",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "except that + 从句",
+          "except when + 从句",
+          "except if + 从句"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I'd go with you, except that I have to work.",
+          "zh": "我本想跟你去，只是我得上班。",
+          "context": "婉拒"
+        },
+        {
+          "en": "The hotel was fine, except that the lift wasn't working.",
+          "zh": "旅馆还行，就是电梯坏了。",
+          "context": "评价住宿"
+        }
+      ],
+      "chunks": [
+        "except that",
+        "except when",
+        "except if"
+      ],
+      "translation_type": "近义词",
+      "note": "后面接完整句子时，except 必须加 that（或 when / if）：*except I have to work* 在口语里能听到，但书面要写 except that I have to work。这是 except 与 besides 的另一处分歧——besides 直接接名词或 -ing（besides being expensive），不接 that 从句。"
+    }
+  ],
+  "memory": {
+    "core_image": "一队人排队进场，一个人被从队列里拉出去。",
+    "mnemonic": {
+      "text": "except 的 ex- 就是「出去」：把这一项从队伍里**拿出去**，剩下都进。所以它是减法。对手 besides 是加法（除了这些还有）。中文「除了」一个字管加减两个方向，这是全批最需要盯住的一处——先问一句：这一项是**不算**还是**也算**？",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "apart from",
+        "but",
+        "other than"
+      ],
+      "antonyms": [
+        "besides",
+        "including"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "exception",
+        "exceptional",
+        "excepting"
+      ],
+      "root_affix": "拉丁语 excipere（取出），ex-（出）+ capere（拿）"
+    },
+    "contrast": [
+      {
+        "with": "besides",
+        "sense_id": "s1",
+        "distinction": "except 是减法（不算它），besides 是加法（除了它还有）。Everyone came except Tom（汤姆没来）/ Everyone came besides Tom（汤姆来了，别人也来了）。中文「除了汤姆，大家都来了」里的「除了」是减法，必须用 except。",
+        "l1_interference": "*Besides Tom, everyone came.*（想说汤姆没来）→ Except for Tom, everyone came."
+      },
+      {
+        "with": "but",
+        "sense_id": "s1",
+        "distinction": "介词 but 与 except 同义，但 but 只跟在 all / every / no / nothing / nobody / the last 之后（everyone but Tom），except 没有这个限制（except on Sundays）。所以除了这些固定结构，一律用 except。",
+        "l1_interference": "*But Sundays, we open at ten.* → Except on Sundays, we open at ten."
+      },
+      {
+        "with": "apart from",
+        "sense_id": "s1",
+        "distinction": "apart from 兼有 except 与 besides 两义，靠上下文判断：Apart from the price, the car is perfect（价格是个例外＝except）/ Apart from the price, it also has bad brakes（除了价格还有别的＝besides）。想避免歧义就用 except / besides。",
+        "l1_interference": "*Apart from Tom, everyone left.* 有歧义 → Except for Tom, everyone left."
+      },
+      {
+        "with": "except that",
+        "sense_id": "s2",
+        "distinction": "except 接名词，except that 接完整从句。*except I have to work* 口语可通、书面不合规。中文「只是我得上班」是一个句子，所以英文要 that。",
+        "l1_interference": "*I'd come except I have to work.*（书面）→ I'd come except that I have to work."
+      },
+      {
+        "with": "without",
+        "sense_id": "s1",
+        "distinction": "without 是「完全没有它」（We went without him），except 是「除了它其余都有」（Everyone went except him）。中文「除了」与「没有」在口语里常混，英文一个是介词短语一个是排除结构。",
+        "l1_interference": "*Everyone came without Tom.*（想说「除了汤姆都来了」）→ Everyone came except Tom."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(1+4+2+4+5+3)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

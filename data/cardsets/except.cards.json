@@ -1,0 +1,136 @@
+{
+  "headword": "except",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这家店除周日外每天都开」——把周日排除在外，这个「除了」用哪个词？",
+      "answer": "except",
+      "distractors": [
+        {
+          "word": "besides",
+          "why_wrong": "besides 是「除了还有」，方向相反"
+        },
+        {
+          "word": "without",
+          "why_wrong": "without 表完全没有，不表「其余都有」"
+        },
+        {
+          "word": "apart",
+          "why_wrong": "apart 必须与 from 连用，不能单独使用"
+        }
+      ],
+      "grading": [
+        "是否给出 except",
+        "排除用 except",
+        "与 besides（加法）的区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The shop is open every day ____ Sunday.",
+      "answer": "except",
+      "distractors": [
+        {
+          "word": "besides",
+          "why_wrong": "besides Sunday 会变成周日也算在内"
+        },
+        {
+          "word": "without",
+          "why_wrong": "without Sunday 不表达「除它以外」"
+        },
+        {
+          "word": "apart",
+          "why_wrong": "apart 必须带 from"
+        }
+      ],
+      "grading": [
+        "except + 名词",
+        "every day except",
+        "与 besides 的加减方向"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说除了我，别人都已经看过那部电影了，用 except me。",
+      "answer": "Everyone except me had already seen the film.",
+      "distractors": [],
+      "grading": [
+        "except + 代词宾格 me",
+        "过去完成时",
+        "Everyone 作主语"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我本想跟你去，只是我得上班」——表达排除的词后面接完整从句时，整个连词短语写成？",
+      "answer": "except that",
+      "distractors": [
+        {
+          "word": "except for",
+          "why_wrong": "except for 后面接名词短语，不接从句"
+        },
+        {
+          "word": "except when",
+          "why_wrong": "except when 只用于表时间的条件"
+        },
+        {
+          "word": "except if",
+          "why_wrong": "except if 只用于表条件，此处是陈述事实"
+        }
+      ],
+      "grading": [
+        "是否给出 except that",
+        "从句前必须加 that",
+        "与 except for 的词性区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I'd go with you, ____ I have to work.",
+      "answer": "except that",
+      "distractors": [
+        {
+          "word": "except",
+          "why_wrong": "except 直接接从句不合书面规范，要加 that"
+        },
+        {
+          "word": "except for",
+          "why_wrong": "except for 后接名词短语，不接从句"
+        },
+        {
+          "word": "besides that",
+          "why_wrong": "besides that 是「此外还有」，方向相反"
+        }
+      ],
+      "grading": [
+        "except that + 完整从句",
+        "与 except for 的区分",
+        "I'd 虚拟语气"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说旅馆还行，就是电梯坏了，用 except that。",
+      "answer": "The hotel was fine, except that the lift wasn't working.",
+      "distractors": [],
+      "grading": [
+        "except that + 从句",
+        "was fine 总评在前",
+        "过去进行时 wasn't working"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

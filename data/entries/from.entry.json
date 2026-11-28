@@ -1,0 +1,125 @@
+{
+  "headword": "from",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/frɒm/",
+    "amE": "/frʌm/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "direction prepositions",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "used to show the place or point where something starts",
+      "definition_zh": "从、自（地点或范围的起点）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["from London", "from A to B", "from the start", "away from"]
+      },
+      "examples": [
+        {
+          "en": "She drove from London to Edinburgh in one day.",
+          "zh": "她一天之内从伦敦开到了爱丁堡。",
+          "context": "讲旅行"
+        },
+        {
+          "en": "The kitchen is the first door on the left from here.",
+          "zh": "从这儿过去，左手第一扇门就是厨房。",
+          "context": "指路"
+        }
+      ],
+      "chunks": ["from A to B", "from the start", "away from", "far from"],
+      "translation_type": "近义词",
+      "note": "from 是**起点**的专职介词，与 to（终点）成对。中文「从」几乎完全对应，这一义项本身不难，难在两处：一是与 since 分工——from 可以接任何时间点且不必配完成时（from Monday we'll be closed），since 必须接时间点并配完成时（I've been here since Monday）；二是**材料来源**也用 from（made from wood 看不出原料，made of wood 看得出）。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "used to show the cause, source, or origin of something",
+      "definition_zh": "由于、来自（原因、来源、出处）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["suffer from", "from experience", "a letter from", "die from"]
+      },
+      "examples": [
+        {
+          "en": "He's been suffering from headaches for weeks.",
+          "zh": "他头痛了好几周了。",
+          "context": "说病情"
+        },
+        {
+          "en": "I know from experience that this won't work.",
+          "zh": "凭经验我知道这行不通。",
+          "context": "劝人"
+        }
+      ],
+      "chunks": ["suffer from", "from experience", "a letter from", "die from", "from now on"],
+      "translation_type": "近义词",
+      "note": "抽象来源也用 from：suffer from（受……之苦）、die from（死于外因，die of 多指疾病内因）、a letter from（来自某人的信）、from experience（凭经验）。中文这些地方用「因」「从」「凭」等不同词，英文统一成 from，所以反过来说中文时容易译不准。注意 *suffer headaches* 漏掉 from 是中国学习者很常见的一处。"
+    }
+  ],
+  "memory": {
+    "core_image": "一条线从远处延伸过来，起点被画了一个圈。",
+    "mnemonic": {
+      "text": "from 与 to 是一对：from 画起点，to 画终点，合起来就是 from A to B。起点可以是地点（from London）、时间（from Monday），也可以是原因（suffer from headaches）——反正都是「从这里出发的那个东西」。记住这一对，方向题就只剩选哪个头。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["out of", "since"],
+      "antonyms": ["to", "into"],
+      "hyponyms": [],
+      "derivatives": ["from now on"],
+      "root_affix": "古英语 fram（向前、从），与 forth 同源"
+    },
+    "contrast": [
+      {
+        "with": "to",
+        "sense_id": "s1",
+        "distinction": "from 起点，to 终点，成对使用。单独用时容易说反：*The bus goes to here from the station*（语序乱了）应为 The bus goes from the station to here。中文「从……到……」的顺序与英文一致，按顺序填就不会错。",
+        "l1_interference": "*I walked to home from school.* → I walked home from school."
+      },
+      {
+        "with": "since",
+        "sense_id": "s1",
+        "distinction": "from 可以配任何时态（from Monday we close at six），since 必须配完成时且只用于过去的时间点算到现在（I've worked here since 2020）。*Since Monday we will be closed* 不成立，应为 From Monday。",
+        "l1_interference": "*Since next week, the office opens at nine.* → From next week, the office opens at nine."
+      },
+      {
+        "with": "of",
+        "sense_id": "s2",
+        "distinction": "made from 看不出原料（paper is made from wood），made of 看得出原料（the table is made of wood）。die from 多指外因（an accident），die of 多指疾病（cancer）。中文「由……做成」「死于」不区分，英文靠 from / of 分。",
+        "l1_interference": "*The table is made from wood.*（看得出是木头）→ The table is made of wood."
+      },
+      {
+        "with": "out of",
+        "sense_id": "s1",
+        "distinction": "from 只标起点位置，out of 强调「从里面出来」。She came from the office（她从办公室来，可能只是从那边过来）/ She came out of the office（她从办公室里走出来）。中文「从」两种情况都用，英文看是否强调「出来」。",
+        "l1_interference": "*He walked from the room when he heard the news.* → He walked out of the room when he heard the news."
+      }
+    ],
+    "difficulty": {
+      "frequency": 0,
+      "concreteness": 4,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(0+4+1+4+4+4)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

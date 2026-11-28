@@ -1,0 +1,157 @@
+{
+  "headword": "at",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/æt/",
+    "amE": "/æt/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "place prepositions",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "used to show an exact position or the place where something happens",
+      "definition_zh": "在……（把地点看成一个点，不关心内部）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["at the door", "at the bus stop", "at the corner", "at home"]
+      },
+      "examples": [
+        {
+          "en": "I'll wait for you at the bus stop.",
+          "zh": "我在公交站等你。",
+          "context": "约见面"
+        },
+        {
+          "en": "There's someone at the door.",
+          "zh": "有人敲门（门口有人）。",
+          "context": "家里"
+        }
+      ],
+      "chunks": ["at the door", "at the bus stop", "at home", "at work", "at the corner"],
+      "translation_type": "近义词",
+      "note": "at 把地点压成一个**点**：不问里面有什么结构，只说「就在这个位置」。所以 at the bus stop（在站牌那儿等着）、at the door（在门口）、at the corner（在拐角处）。与 in 的分工是焦距不同：in the station 是「在车站建筑内部」，at the station 是「在车站这个地点」。中文只有「在」，所以要看说话人关心的是内部还是位置。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "used before a clock time or a point on a scale",
+      "definition_zh": "在……（钟点、价格、水平等刻度上的点）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["at six o'clock", "at noon", "at midnight", "at 20 degrees"]
+      },
+      "examples": [
+        {
+          "en": "The film starts at eight.",
+          "zh": "电影八点开始。",
+          "context": "看电影"
+        },
+        {
+          "en": "Water boils at 100 degrees Celsius.",
+          "zh": "水在一百摄氏度沸腾。",
+          "context": "常识"
+        }
+      ],
+      "chunks": ["at six o'clock", "at noon", "at midnight", "at night", "at 20 degrees"],
+      "translation_type": "近义词",
+      "note": "时间三级里 at 管**最小的那个点**：钟点、正午、午夜、某个瞬间。所以 at eight / at noon / at midnight 都对，而 *at Monday*（一天是 on）、*at May*（一个月是 in）都错。中文「在八点」照字面还能接受，但 *in eight*、*on eight* 都会让句子崩掉。特例是 at night——night 虽是一个时段，却固定用 at，与 in the morning 相对。"
+    },
+    {
+      "id": "s3",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "used to show the state, activity, or level that someone or something is in",
+      "definition_zh": "处于……状态；在……方面（at work / at peace / good at）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["at work", "at peace", "be good at", "at war", "at a loss"]
+      },
+      "examples": [
+        {
+          "en": "She's really good at explaining difficult ideas.",
+          "zh": "她很擅长解释难懂的概念。",
+          "context": "夸同事"
+        },
+        {
+          "en": "The two countries have been at war for a decade.",
+          "zh": "这两个国家打了十年仗。",
+          "context": "读新闻"
+        }
+      ],
+      "chunks": ["at work", "at peace", "good at", "at war", "at a loss"],
+      "translation_type": "无对应词",
+      "note": "这一义项的 at 不表地点也不表时间，而是「处于某个状态或活动里」：at work（在上班，不是「在工作地点」）、at peace（处于和平）、good at（在……方面擅长）。中文没有对应的介词，只能说「在上班」「擅长」，所以学习者会用 in：*good in English*、*in work*。这类固定搭配只能整块背，不能靠规则推。"
+    }
+  ],
+  "memory": {
+    "core_image": "地图上一个红点，只标位置，不管范围多大。",
+    "mnemonic": {
+      "text": "at 是一支笔在地图上点了一下——只标位置，不画范围。所以它能管的地点最宽（at the door / at the bus stop / at home），管的时间最小（at eight / at noon）。两个看起来矛盾，其实一致：**越是被当成一个点，越用 at**。门是一个点，八点也是一个点。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["in", "on"],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 æt（在、向），与拉丁语 ad 同源"
+    },
+    "contrast": [
+      {
+        "with": "in",
+        "sense_id": "s1",
+        "distinction": "at 只标位置点，in 关心内部空间。at the station（在车站这个地点，可能站在门口）/ in the station（在车站建筑里）。约人碰面用 at，描述内部布局用 in。",
+        "l1_interference": "*Let's meet in the cinema entrance.* → Let's meet at the cinema entrance."
+      },
+      {
+        "with": "on",
+        "sense_id": "s1",
+        "distinction": "at 是位置点，on 是贴着表面。at the corner（在拐角那个位置）/ on the corner（在拐角的台面上）。街角等人用 at the corner，书放在街角的桌上用 on the corner。",
+        "l1_interference": "*I'll wait you on the corner.* → I'll wait for you at the corner."
+      },
+      {
+        "with": "in",
+        "sense_id": "s2",
+        "distinction": "钟点与瞬间用 at（at eight / at noon），较长的段用 in（in the morning / in May）。中文「在早上八点」里「在早上」是 in the morning，「八点」是 at eight，同一句话要换两次介词。",
+        "l1_interference": "*I'll see you in eight o'clock.* → I'll see you at eight o'clock."
+      },
+      {
+        "with": "on",
+        "sense_id": "s2",
+        "distinction": "at 用于钟点这类「点」，on 用于「天」。*at Monday* 与 *on eight o'clock* 是两个方向相反的同一种错：把点当天，或把天当点。",
+        "l1_interference": "*We met at last Monday.* → We met last Monday. / We met on Monday."
+      },
+      {
+        "with": "in",
+        "sense_id": "s3",
+        "distinction": "表「擅长」用 be good at，不是 *good in*；表「在上班」用 at work，不是 *in work*。这一层是纯搭配，没有语义可推，只能整块记。中文「擅长英语」的「英语」是领域，容易被当成 in 的范围。",
+        "l1_interference": "*She is good in English.* → She is good at English."
+      }
+    ],
+    "difficulty": {
+      "frequency": 0,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 5,
+      "interference": 5,
+      "polysemy": 5
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(0+4+2+5+5+5)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

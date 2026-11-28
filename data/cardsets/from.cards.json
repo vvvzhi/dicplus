@@ -1,0 +1,76 @@
+{
+  "headword": "from",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她一天之内从伦敦开到了爱丁堡」——起点的那个介词是？",
+      "answer": "from",
+      "distractors": [
+        { "word": "to", "why_wrong": "to 是终点，方向相反" },
+        { "word": "since", "why_wrong": "since 只用于时间且必须配完成时" },
+        { "word": "of", "why_wrong": "of 表所属，不表起点" }
+      ],
+      "grading": ["是否给出 from", "起点用 from", "与 to 的配对"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She drove ____ London to Edinburgh in one day.",
+      "answer": "from",
+      "distractors": [
+        { "word": "since", "why_wrong": "since 只配完成时且只指时间" },
+        { "word": "of", "why_wrong": "of 不表空间起点" },
+        { "word": "at", "why_wrong": "at 是静态位置点" }
+      ],
+      "grading": ["from A to B", "与 since 的时态限制", "drove 过去式"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说从这儿过去，左手第一扇门就是厨房。",
+      "answer": "The kitchen is the first door on the left from here.",
+      "distractors": [],
+      "grading": ["from here 起点", "on the left 固定说法", "the first door 序数"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他头痛了好几周了」——表示「受……之苦」，suffer 后面接哪个介词？",
+      "answer": "from",
+      "distractors": [
+        { "word": "of", "why_wrong": "suffer of 不成立，固定是 suffer from" },
+        { "word": "with", "why_wrong": "suffer with 不成立" },
+        { "word": "by", "why_wrong": "suffer by 不表患病" }
+      ],
+      "grading": ["是否给出 from", "suffer from 固定搭配", "与 of 的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He's been suffering ____ headaches for weeks.",
+      "answer": "from",
+      "distractors": [
+        { "word": "of", "why_wrong": "suffer of 不成立" },
+        { "word": "with", "why_wrong": "suffer with 不成立" },
+        { "word": "in", "why_wrong": "suffer in 不表患病" }
+      ],
+      "grading": ["suffer from + 病症", "现在完成进行时", "for weeks 时长"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说凭经验你知道这行不通，用 from experience。",
+      "answer": "I know from experience that this won't work.",
+      "distractors": [],
+      "grading": ["from experience 来源", "that 引导宾语从句", "won't work 将来否定"],
+      "conceal_until_answer": true
+    }
+  ]
+}

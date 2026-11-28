@@ -53,6 +53,7 @@ tools/batch10.json           扩展集词表（9 词 / 3 维度：边界与时�
 tools/batch11.json           扩展集词表（9 词 / 3 维度：强度与搭配、接近与差一点、焦点与位置）
 tools/batch12.json           扩展集词表（9 词 / 3 维度：建议与消息、装备与证据、集体成员）
 tools/batch13.json           扩展集词表（9 词 / 3 维度：并列与转折、因果与承接、时间与比较）
+tools/batch14.json           扩展集词表（9 词 / 4 维度：地点基点、方向与两端、伴随与有无、相似与排除）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -74,6 +75,7 @@ node tools/sample.js --list tools/batch10.json --min-coverage 100  # 第十批 9
 node tools/sample.js --list tools/batch11.json --min-coverage 100  # 第十一批 9 词
 node tools/sample.js --list tools/batch12.json --min-coverage 100  # 第十二批 9 词
 node tools/sample.js --list tools/batch13.json --min-coverage 100  # 第十三批 9 词
+node tools/sample.js --list tools/batch14.json --min-coverage 100  # 第十四批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -85,9 +87,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十五条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样十六条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -109,7 +111,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（二十六处值得注意的地方）
+## 设计取舍（二十七处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -357,6 +359,32 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     同一身份（作为）、同一程度（和……一样）。四种都源于「和参照物对齐」这一个动作，
     所以常被学习者当成四个不相干的词分别去背；而中文「随着」在英文里必须是 `as` 不能是 `with`，
     这又是中式英语写作里最显眼的一处。
+
+27. **中文的「在」是一个词，英文的「在」是三级精度** 第十四批收的是一组介词：
+    `in` / `on` / `at` / `to` / `from` / `with` / `without` / `like` / `except`。
+    这批与第十三批是同一个病根的两面——上一批是「中文的连接词成对、英文只能留一个」，
+    这一批是「中文的介词太笼统，英文必须按空间形态分」。
+    第一条结论是**地点与时间是同一把尺子**：`in` 是「在一个范围里面」，`on` 是「贴在一条线或一个面上」，
+    `at` 是「把地点压成一个点」。这三条同时管地点（in the box / on the table / at the door）
+    和时间（in May / on Monday / at six）。学习者以为要背两套规则，其实只有一套：
+    范围用 `in`、接触用 `on`、点状用 `at`。看穿了这一点，`*in Monday` 与 `*in the table`
+    就变成同一个错误的两次出现。
+    第二条是**中文的「和」在 and 与 with 之间必须二选一**。`and` 连两个并列成分、
+    把两者都变主语（My sister and I went out）；`with` 只表伴随、不改变主语
+    （I went out with my sister）。中文「我和姐姐」在两种句子里长得一样，
+    英文却由「谁是主语」决定用哪个，`*I with my sister went out` 就是这么来的。
+    第三条是**方向必须成对**：`to` 标终点、`from` 标起点，单独用一个不难，
+    难的是 `from A to B` 的版式与 home 前不加 `to`。同一层里 `towards` 只表方向不表到达，
+    中文「向」与「到」不分的习惯会让人把 `walked towards the door` 写成 `walked to the door`——
+    句意从「朝门口走」变成「走到了门口」，写作里这一处直接改分数。
+    第四条是**「除了」的加减方向**：`except` 是减法（把它拿掉，其余都算），
+    `besides` 是加法（除了它还有）。中文一个字管两个方向，所以判定靠语义而不是靠词典：
+    先问「这一项算不算」。
+    第五条是**最基础的词最难写好释义**。`to` / `in` / `on` 这种词，任何一本词典的释义里都会
+    出现被释词本身（`in`: inside a container；`to`: towards），而本项目的循环释义检查会把
+    释义中出现词头判为 warning。写这批词条时三次撞上这条线，最后都换成
+    「used before / used to show」这类不重复词头的句式——这本身就是一条经验：
+    **功能词的释义要描述它在句子里的位置与作用，而不是用同义词去替换它**。
 
 ## 扩展方向
 

@@ -1,0 +1,111 @@
+{
+  "headword": "to",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她走到了车站」——移动的终点，用哪个介词？",
+      "answer": "to",
+      "distractors": [
+        { "word": "at", "why_wrong": "at 是静态位置，走路要有方向终点" },
+        { "word": "towards", "why_wrong": "towards 只表朝那个方向，未必到达" },
+        { "word": "for", "why_wrong": "for 表目的或受益，不表空间终点" }
+      ],
+      "grading": ["是否给出 to", "终点用 to", "与 towards（未必到）的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She walked ____ the station without an umbrella.",
+      "answer": "to",
+      "distractors": [
+        { "word": "at", "why_wrong": "walk at 不成立，at 是静态位置" },
+        { "word": "towards", "why_wrong": "towards 表方向，此处是走到了" },
+        { "word": "in", "why_wrong": "walk in the station 是「在站里走」，方向不同" }
+      ],
+      "grading": ["walk to + 地点", "与 towards 的区分", "without 短语"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说请周五前把文件发给我，用 send sth to sb。",
+      "answer": "Could you send the file to me by Friday?",
+      "distractors": [],
+      "grading": ["send sth to sb", "by Friday 不迟于", "Could you 礼貌请求"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这家店九点到六点营业」——时间范围的终点，用哪个介词？",
+      "answer": "to",
+      "distractors": [
+        { "word": "until", "why_wrong": "until 也表到某时为止，但 from ... to ... 是成对结构" },
+        { "word": "at", "why_wrong": "at 是点，不表范围终点" },
+        { "word": "for", "why_wrong": "for 接时长（for nine hours），不接终点" }
+      ],
+      "grading": ["是否给出 to", "from ... to ... 结构", "与 until 的差别"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The shop is open from nine ____ six.",
+      "answer": "to",
+      "distractors": [
+        { "word": "until", "why_wrong": "until 不与 from 配对成开区间，from ... to 才是固定版式" },
+        { "word": "at", "why_wrong": "at 不表终点" },
+        { "word": "till", "why_wrong": "till 也可，但 from ... to 是最标准的书面版式" }
+      ],
+      "grading": ["from ... to ...", "与 until 的配对限制", "open from ... to ..."],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说早上我更爱喝茶而不是咖啡，用 prefer A to B。",
+      "answer": "I prefer tea to coffee in the morning.",
+      "distractors": [],
+      "grading": ["prefer A to B", "不用 than", "in the morning 时间状语"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「我打电话是想问价格」——动词原形前表目的的那个小词是？",
+      "answer": "to",
+      "distractors": [
+        { "word": "for", "why_wrong": "for 表目的要接名词或 -ing，不接动词原形" },
+        { "word": "that", "why_wrong": "that 引导从句，后面不能直接接动词原形" },
+        { "word": "and", "why_wrong": "and 连接两个并列动作，不表目的" }
+      ],
+      "grading": ["是否给出 to", "不定式表目的", "与 for 的词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "I called ____ ask about the price.",
+      "answer": "to",
+      "distractors": [
+        { "word": "for", "why_wrong": "for 后面不能直接接动词原形" },
+        { "word": "and", "why_wrong": "and ask 会变成两个并列动作，逻辑不对" },
+        { "word": "so", "why_wrong": "so 引出结果从句，此处是目的" }
+      ],
+      "grading": ["to + 动词原形表目的", "与 for doing 的对比", "called 过去式"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说她是第一个到的，用 the first to do。",
+      "answer": "She was the first to arrive.",
+      "distractors": [],
+      "grading": ["the first to do 结构", "不定式作定语", "was 过去式"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×8 = 170 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×9 = 179 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -106,6 +106,15 @@
 | 因果与承接 | `because` `so` `then` | `because` 引原因、`so` 引结果，方向相反且**只能用一个**——中文「因为……所以……」两个都保留，英文里是硬错；`because` 后接从句、`because of` 后接名词。`then` 一个人的三张脸：时间顺序「然后」（与 `and` 只表并列相对）、前提推论「那么」（与 `so` 的事实因果相对）、过去某时「那时」（与 `now` 相对）。`then` 与 `than` 只差一个字母，是最高频的拼写错误 |
 | 时间与比较 | `when` `as` `than` | `when` 可指时间点也可指时段，`while` 只能指时段且强调同时进行；还有不含时间的「既然」用法（`Why buy a new one when the old one works?`）。`as` 一个人兼四种对齐：同时、因为、作为、同级比较；中文「随着」在英文里必须是 `as` 不能是 `with`（`with` 是介词，接不了从句）。`than` 前必须是比较级（`*more better*` 是双重比较级），`as ... as` 表相等、`than` 表不等，两套结构不能焊在一起 |
 
+扩展集（`tools/batch14.json`）补「介词基础层」。第十三批补完连词之后，全库只剩最后一层没建：最基础的介词。整库已有 14 个词条在 `contrast` 里引用这些词却没有建档——`to` 被 5 处引用（`and`、`for`、`into`、`towards` 两处），`in` 被 `into` / `within` 引用，`on` 被 `onto` / `over` 引用，`with` 被 `as` 引用，`from` 被 `since` 引用，`like` 被 `as` 引用，`except` 被 `besides` / `but` 引用。这批与第十三批是同一个病根的两面：上一批是「中文的连接词成对、英文只能留一个」，这一批是「中文的介词太笼统，英文必须按空间形态分」：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 地点基点 | `in` `on` `at` | 中文一个「在」把三级精度全包了，英文必须按空间形态分：`in` 是「在一个范围里面」（容器、城市、房间），`on` 是「贴着一条线或一个面」（桌面、墙面、屏幕），`at` 是「把地点压成一个点」（at the door / at the bus stop）。**同一把尺子还管时间**：段用 `in`（in May）、天用 `on`（on Monday）、点用 `at`（at six），所以 `*in Monday` 与 `*in the table` 是同一个错误的两次出现。交通工具也按形态分：`on the bus`（能站起来的面）/ `in the car`（坐进去的空间） |
+| 方向与两端 | `to` `from` | `to` 标终点、`from` 标起点，成对使用 `from A to B`。两处硬规则：**home 前不加 to**（go home），**explain / say / suggest 后面必须补 to**（explain it to me）。`to` 与 `towards` 的分工是「到没到」：`walked towards the door` 可能半路停了，`walked to the door` 是走到了。`from` 与 `since` 的分工是时态：`since` 只配完成时且只指过去到现在 |
+| 伴随与有无 | `with` `without` | 中文「和」在 `and` 与 `with` 之间必须二选一：`and` 连两个并列成分、把两者都变主语，`with` 只表伴随、不改变主语，`*I with my sister went out` 就是这么来的。工具用 `with`（with a pen）但交通通讯方式用 `by`（by email，不加冠词）。`without` 后面只能接名词或动名词，接不了从句与不定式：`without saying`，不是 `*without say` 或 `*without to say` |
+| 相似与排除 | `like` `except` | `like` 是「像」（不是那个东西），`as` 是「作为」（就是那个东西）：`She works like a nurse` / `She works as a nurse`。举例的 `like` 等于 `such as`，只是更口语。`except` 是减法（把它拿掉，其余都算），`besides` 是加法（除了它还有），中文「除了」一个字管两个方向；接完整从句要写 `except that` |
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -145,6 +154,7 @@ node tools/sample.js --list tools/batch10.json --min-coverage 100  # 第十批�
 node tools/sample.js --list tools/batch11.json --min-coverage 100  # 第十一批同样卡 100%
 node tools/sample.js --list tools/batch12.json --min-coverage 100  # 第十二批同样卡 100%
 node tools/sample.js --list tools/batch13.json --min-coverage 100  # 第十三批同样卡 100%
+node tools/sample.js --list tools/batch14.json --min-coverage 100  # 第十四批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -295,7 +305,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

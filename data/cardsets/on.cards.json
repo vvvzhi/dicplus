@@ -1,0 +1,111 @@
+{
+  "headword": "on",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「你的咖啡在窗边那张桌子上」——东西靠桌面托着，这个「在」用哪个介词？",
+      "answer": "on",
+      "distractors": [
+        { "word": "in", "why_wrong": "in 是容器内部，桌面是表面" },
+        { "word": "at", "why_wrong": "at 只标位置点，不表贴着支撑" },
+        { "word": "over", "why_wrong": "over 是悬在上方不接触" }
+      ],
+      "grading": ["是否给出 on", "表面支撑用 on", "与 in（内部）的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Your coffee is ____ the table by the window.",
+      "answer": "on",
+      "distractors": [
+        { "word": "in", "why_wrong": "in 是容器内部，桌子是面" },
+        { "word": "at", "why_wrong": "at 不表贴在表面" },
+        { "word": "under", "why_wrong": "under 是下面，方向相反" }
+      ],
+      "grading": ["on + 表面", "与 in 的区分", "by the window 搭配"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说你身后墙上有一幅地图，用 on the wall。",
+      "answer": "There's a map on the wall behind you.",
+      "distractors": [],
+      "grading": ["on the wall 挂墙", "there be 结构", "behind you 位置"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我们周一上午见」——星期几前面用哪个介词？",
+      "answer": "on",
+      "distractors": [
+        { "word": "in", "why_wrong": "in 用于月份季节这类段，不用于某一天" },
+        { "word": "at", "why_wrong": "at 用于钟点这类点，一天不是点" },
+        { "word": "by", "why_wrong": "by 是「不迟于」，不表所在那天" }
+      ],
+      "grading": ["是否给出 on", "星期用 on", "与 in（段）的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We're meeting ____ Monday morning.",
+      "answer": "on",
+      "distractors": [
+        { "word": "in", "why_wrong": "in the morning 单独用，但具体到某一天要换 on" },
+        { "word": "at", "why_wrong": "at 只用于钟点" },
+        { "word": "for", "why_wrong": "for 接时长，不接具体哪天" }
+      ],
+      "grading": ["on + 某天上下午", "与 in the morning 的升级关系", "meeting 现在进行时表计划"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说她出生在六月三日，日期前用 on。",
+      "answer": "She was born on the third of June.",
+      "distractors": [],
+      "grading": ["on + 具体日期", "序数词 the third", "was born 被动"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「我们在电视上看了那场比赛」——通过电视这个媒介，用哪个介词？",
+      "answer": "on",
+      "distractors": [
+        { "word": "in", "why_wrong": "in 不表媒介，in TV 不成立" },
+        { "word": "at", "why_wrong": "at 不表媒介" },
+        { "word": "by", "why_wrong": "by 接交通通讯方式，电视固定用 on" }
+      ],
+      "grading": ["是否给出 on", "on TV 固定说法", "与 by 的媒介区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "We watched the match ____ TV.",
+      "answer": "on",
+      "distractors": [
+        { "word": "in", "why_wrong": "in TV 不成立" },
+        { "word": "at", "why_wrong": "at TV 不成立" },
+        { "word": "by", "why_wrong": "by TV 不成立，电视固定用 on" }
+      ],
+      "grading": ["on TV 固定搭配", "不用冠词", "与 by phone 类比"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说你在读一本讲茶史的书，用 a book on。",
+      "answer": "I'm reading a book on the history of tea.",
+      "distractors": [],
+      "grading": ["a book on 表专著", "现在进行时", "the history of tea 结构"],
+      "conceal_until_answer": true
+    }
+  ]
+}

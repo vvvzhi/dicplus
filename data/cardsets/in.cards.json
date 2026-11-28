@@ -1,0 +1,111 @@
+{
+  "headword": "in",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「你的钥匙在我大衣口袋里」——东西装在容器内部时，这个「在」用哪个介词？",
+      "answer": "in",
+      "distractors": [
+        { "word": "on", "why_wrong": "on 是贴在表面，口袋是容器内部" },
+        { "word": "at", "why_wrong": "at 只把地点当一个点，不表达「装在里面」" },
+        { "word": "into", "why_wrong": "into 表移动方向，此处是静态位置" }
+      ],
+      "grading": ["是否给出 in", "容器内部用 in", "与 on（表面）的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Your keys are ____ my coat pocket.",
+      "answer": "in",
+      "distractors": [
+        { "word": "on", "why_wrong": "on 是表面，口袋是里面" },
+        { "word": "at", "why_wrong": "at 不表达容器内部" },
+        { "word": "onto", "why_wrong": "onto 表移动到表面，此处是静态" }
+      ],
+      "grading": ["in + 容器", "与 on 的表面义区分", "静态位置"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她在里斯本住了六年，用 in 加城市名。",
+      "answer": "She has lived in Lisbon for six years.",
+      "distractors": [],
+      "grading": ["in + 城市", "现在完成时", "for + 时长"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「课程九月开始」——月份前用哪个介词？",
+      "answer": "in",
+      "distractors": [
+        { "word": "on", "why_wrong": "on 只用于具体某一天，月份是一个段" },
+        { "word": "at", "why_wrong": "at 用于钟点这类点，月份是段" },
+        { "word": "by", "why_wrong": "by 是「不迟于」，不表所在时段" }
+      ],
+      "grading": ["是否给出 in", "月份用 in", "与 on（天）的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The course starts ____ September.",
+      "answer": "in",
+      "distractors": [
+        { "word": "on", "why_wrong": "on 用于具体某一天，September 是整月" },
+        { "word": "at", "why_wrong": "at 用于钟点，不用于月份" },
+        { "word": "from", "why_wrong": "from 表起点，此处说的是时间所在" }
+      ],
+      "grading": ["in + 月份", "与 on / at 的三级精度", "start 后接时间"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说你通常早上去跑步，用 in the morning。",
+      "answer": "I usually go for a run in the morning.",
+      "distractors": [],
+      "grading": ["in the morning 固定说法", "usually 位置在实义动词前", "go for a run 搭配"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「你能用英语再说一遍吗」——表示用某种语言，这个「用」是哪个介词？",
+      "answer": "in",
+      "distractors": [
+        { "word": "with", "why_wrong": "with 接具体工具（with a pen），语言不是工具" },
+        { "word": "by", "why_wrong": "by 接交通通讯方式（by email），不接语言" },
+        { "word": "on", "why_wrong": "on 不表方式或语言" }
+      ],
+      "grading": ["是否给出 in", "语言用 in", "与 with（工具）的区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Could you say that again ____ English?",
+      "answer": "in",
+      "distractors": [
+        { "word": "with", "why_wrong": "with 接工具，语言算媒介" },
+        { "word": "by", "why_wrong": "by 接通讯方式且不加冠词，不接语言名" },
+        { "word": "at", "why_wrong": "at 不表方式" }
+      ],
+      "grading": ["in + 语言", "与 with 的工具义区分", "say sth again 搭配"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说他以前惹过麻烦（跟警察打过交道），用 in trouble。",
+      "answer": "He's been in trouble with the police before.",
+      "distractors": [],
+      "grading": ["in trouble 固定说法", "现在完成时", "with the police 搭配"],
+      "conceal_until_answer": true
+    }
+  ]
+}

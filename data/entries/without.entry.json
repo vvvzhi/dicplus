@@ -1,0 +1,125 @@
+{
+  "headword": "without",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/wɪˈðaʊt/",
+    "amE": "/wɪˈðaʊt/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "accompaniment and inclusion",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "used to show that someone or something is not there, or does not have something",
+      "definition_zh": "没有、不带（缺少某人某物）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["without water", "without a coat", "without me", "go without"]
+      },
+      "examples": [
+        {
+          "en": "He left the house without his keys.",
+          "zh": "他没带钥匙就出门了。",
+          "context": "出门"
+        },
+        {
+          "en": "I can't finish this without your help.",
+          "zh": "没有你帮忙我完不成。",
+          "context": "工作"
+        }
+      ],
+      "chunks": ["without water", "without a coat", "without me", "go without", "do without"],
+      "translation_type": "近义词",
+      "note": "without 是 with 的反面，后面接**名词或动名词**，不接从句也不接 to do。中文「没有」后面可以跟一整个句子（「没有你帮忙，我完不成」），英文必须把那个句子压成名词短语（without your help）或动名词（without asking）。所以 *without you help me* 是中国学习者最典型的一处直译错误。"
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "used before a verb in -ing form to say that something is not done",
+      "definition_zh": "（without doing）没有做某事",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["without saying", "without thinking", "without asking", "without looking"]
+      },
+      "examples": [
+        {
+          "en": "She left without saying goodbye.",
+          "zh": "她没说再见就走了。",
+          "context": "叙述"
+        },
+        {
+          "en": "Don't make a decision without thinking it through.",
+          "zh": "别没想清楚就做决定。",
+          "context": "劝告"
+        }
+      ],
+      "chunks": ["without saying", "without thinking", "without asking", "without looking back"],
+      "translation_type": "近义词",
+      "note": "这一义项的 without 后面接动名词，表「没做某事就……」。中文「没说再见就走了」「没想清楚就决定」两个动词直接排开，英文必须把前一个降级成 -ing。学习者会写 *without say goodbye*（漏 -ing）或 *without to say*（误用不定式），两种都错。注意逻辑主语要与主句一致：She left without saying goodbye 是「她」没说，不是别人。"
+    }
+  ],
+  "memory": {
+    "core_image": "一根断了的绳子，另一头空着。",
+    "mnemonic": {
+      "text": "without = with + out（在外面）：本该系在一起的东西不在，所以是「没有」。既然它后面要放的是「那个不在的东西」，就得是名词（without water）或动名词（without asking）——一个句子塞不进去。中文「没有」能带句子，英文这里不行，这是最需要盯住的一处。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["lacking", "free of"],
+      "antonyms": ["with"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 wiðutan（在外面），with + out 的合成"
+    },
+    "contrast": [
+      {
+        "with": "with",
+        "sense_id": "s1",
+        "distinction": "with 表「带有」，without 表「没有」，一根绳子的两端。描述人或物时这一对最常用：a room with a view / a coffee without sugar。中文「有」「没有」习惯用动词 have，英文更常用介词短语。",
+        "l1_interference": "*I'd like a coffee which doesn't have sugar.* → I'd like a coffee without sugar."
+      },
+      {
+        "with": "no",
+        "sense_id": "s1",
+        "distinction": "without 是介词，后面接名词（without money）；no 是限定词，直接修饰名词（no money）。*I have without money* 不成立，应为 I have no money 或 I'm without money。中文「没有钱」两个都能对应，要看句子里有没有动词。",
+        "l1_interference": "*There is without milk in the fridge.* → There is no milk in the fridge."
+      },
+      {
+        "with": "except",
+        "sense_id": "s1",
+        "distinction": "without 是「完全没有它」，except 是「除了它以外其余都有」。We went without him（他没去）/ Everyone went except him（除了他，别人都去了）。中文「除了」与「没有」有时混用，英文分得很清。",
+        "l1_interference": "*Everyone left without Tom.*（想说「除了汤姆都走了」）→ Everyone left except Tom."
+      },
+      {
+        "with": "instead of",
+        "sense_id": "s2",
+        "distinction": "without doing 是「没做这件事」，instead of doing 是「做了另一件事来替代」。She left without saying goodbye（什么都没说）/ She left instead of saying goodbye（用离开代替了告别）。中文「没」与「而不是」在口语里都轻，英文区分很清楚。",
+        "l1_interference": "*She left instead of saying goodbye.*（其实什么都没说）→ She left without saying goodbye."
+      }
+    ],
+    "difficulty": {
+      "frequency": 0,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(0+4+2+4+4+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
