@@ -1,0 +1,101 @@
+{
+  "headword": "as though",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/əz ðəʊ/",
+    "amE": "/əz ðoʊ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "comparison and manner",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "in the same way as if; used to describe how something appears or seems, often with an unreal situation",
+      "definition_zh": "好像、仿佛（描述看起来的样子，常接不真实的情境；比 as if 略正式）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "act as though",
+          "look as though",
+          "seem as though",
+          "as though ... were"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He acted as though nothing had happened.",
+          "zh": "他表现得好像什么都没发生。",
+          "context": "叙述"
+        },
+        {
+          "en": "She looks as though she has not slept.",
+          "zh": "她看起来好像没睡觉。",
+          "context": "观察"
+        }
+      ],
+      "chunks": [
+        "act as though",
+        "look as though",
+        "seem as though",
+        "as though ... were"
+      ],
+      "translation_type": "近义词",
+      "note": "as if 与 as though 完全同义，as though 略正式、书面更常见；口语里 as if 更常用。这是语体差别，不是语义差别。"
+    }
+  ],
+  "memory": {
+    "core_image": "舞台上假装没事的演员。",
+    "mnemonic": {
+      "text": "as though 的画面是「舞台上假装没事的演员」——描述「看着像」。它和 as if 意思完全一样，只是更书面。中文「好像」一个说法，英文按语体挑：写作爱 as though，说话爱 as if。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "as if",
+        "like",
+        "as though"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "as（如同）+ though（虽然）凝固成短语"
+    },
+    "contrast": [
+      {
+        "with": "as if",
+        "sense_id": "s1",
+        "distinction": "as if 与 as though 完全同义，as though 略正式、书面更常见；口语里 as if 更常用。这是语体差别，不是语义差别。",
+        "l1_interference": "*He acted as though nothing had happened, as if.* → He acted as though nothing had happened."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+1)/6=1.83 → D0=1+0.9×1.83=2.65；S0=2.5×e^(-0.35×(-0.17))=2.65d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

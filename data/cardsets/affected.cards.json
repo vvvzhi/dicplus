@@ -1,0 +1,135 @@
+{
+  "headword": "affected",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「受灾地区重新开放」——主语是地区、表「受影响的」形容词是？",
+      "answer": "affected",
+      "distractors": [
+        {
+          "word": "affecting",
+          "why_wrong": "affecting 是「感人的」，不是「受影响的」"
+        },
+        {
+          "word": "effective",
+          "why_wrong": "effective 是「有效的」，与受影响无关"
+        },
+        {
+          "word": "affect",
+          "why_wrong": "affect 是动词，不能作定语修饰 areas"
+        }
+      ],
+      "grading": [
+        "是否给出 affected",
+        "是否体现受影响",
+        "是否与 affecting 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ areas were reopened yesterday.",
+      "answer": "affected",
+      "distractors": [
+        {
+          "word": "affect",
+          "why_wrong": "affect 是动词，不能修饰名词 areas"
+        },
+        {
+          "word": "affecting",
+          "why_wrong": "affecting 意为「感人的」，不修饰受灾地区"
+        },
+        {
+          "word": "effected",
+          "why_wrong": "effected 是「实现的」，不表受影响"
+        }
+      ],
+      "grading": [
+        "the affected areas 的搭配",
+        "主语是地区用受影响义",
+        "没有写成 affecting"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「许多家庭受到洪灾严重影响」，用 affected。",
+      "answer": "Many families were badly affected by the flood.",
+      "distractors": [],
+      "grading": [
+        "be affected by 的结构",
+        "受影响语义",
+        "没有写成 affecting"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「装出来的口音」——主语是人的举止、表「做作的」贬义形容词是？",
+      "answer": "affected",
+      "distractors": [
+        {
+          "word": "natural",
+          "why_wrong": "natural 是自然的，与 affected 的做作义相反"
+        },
+        {
+          "word": "influenced",
+          "why_wrong": "influenced 是被影响的，不能译作「做作的口音」"
+        },
+        {
+          "word": "pretend",
+          "why_wrong": "pretend 是动词，不能作定语修饰 accent"
+        }
+      ],
+      "grading": [
+        "是否给出 affected",
+        "是否体现做作而非受影响",
+        "是否与 natural 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He spoke with an ____ accent.",
+      "answer": "affected",
+      "distractors": [
+        {
+          "word": "affecting",
+          "why_wrong": "affecting 是「感人的」，与做作的口音无关"
+        },
+        {
+          "word": "influenced",
+          "why_wrong": "influenced accent 不表「装出来的口音」，语义不对"
+        },
+        {
+          "word": "natural",
+          "why_wrong": "natural accent 是自然的口音，与本句贬义相反"
+        }
+      ],
+      "grading": [
+        "an affected accent 的搭配",
+        "做作义",
+        "元音开头用 an"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「他说话带着做作的口音」，用 affected。",
+      "answer": "He spoke with an affected accent.",
+      "distractors": [],
+      "grading": [
+        "an affected accent 的结构",
+        "做作贬义",
+        "没有误解为受影响"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

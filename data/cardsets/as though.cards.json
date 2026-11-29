@@ -1,0 +1,71 @@
+{
+  "headword": "as though",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「舞台上假装没事的演员」——与 as if 同义、略正式的「好像」短语是？",
+      "answer": "as though",
+      "distractors": [
+        {
+          "word": "as if",
+          "why_wrong": "as if 意思相同但更口语；这里要求略正式的书面表达"
+        },
+        {
+          "word": "like",
+          "why_wrong": "like 后接名词或代词，不接从句；as though 后接从句"
+        },
+        {
+          "word": "although",
+          "why_wrong": "although 是让步连词「尽管」，不表「好像」"
+        }
+      ],
+      "grading": [
+        "是否给出 as though",
+        "是否体现同义但更正式",
+        "是否与 although 的让步义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He acted ____ nothing had happened.",
+      "answer": "as though",
+      "distractors": [
+        {
+          "word": "like",
+          "why_wrong": "like 不能接从句（like nothing had happened 不成立）"
+        },
+        {
+          "word": "as if",
+          "why_wrong": "as if 也成立但更口语；这里要求略正式的 as though"
+        },
+        {
+          "word": "even though",
+          "why_wrong": "even though 表「即使」，不表「好像」，语义完全不同"
+        }
+      ],
+      "grading": [
+        "as though + 从句",
+        "书面语域",
+        "没有写成 even though"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他表现得好像什么都没发生」，用 as though。",
+      "answer": "He acted as though nothing had happened.",
+      "distractors": [],
+      "grading": [
+        "as though + 从句",
+        "好像的语义",
+        "没有写成 even though"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

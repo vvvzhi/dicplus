@@ -1,0 +1,71 @@
+{
+  "headword": "bankrupt",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「法院盖章、账本合上」——经法律程序认定无力偿债的形容词是？",
+      "answer": "bankrupt",
+      "distractors": [
+        {
+          "word": "broke",
+          "why_wrong": "broke 是口语的「赔光、没钱」，未必经过法院程序"
+        },
+        {
+          "word": "poor",
+          "why_wrong": "poor 是贫穷，不涉及无力偿债的法律状态"
+        },
+        {
+          "word": "insolvent",
+          "why_wrong": "insolvent 是会计意义上的资不抵债，bankrupt 强调经法院宣告"
+        }
+      ],
+      "grading": [
+        "是否给出 bankrupt",
+        "是否体现法律程序",
+        "是否与 broke 的口语义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The firm was declared ____ by the court.",
+      "answer": "bankrupt",
+      "distractors": [
+        {
+          "word": "broke",
+          "why_wrong": "declared broke by the court 不成立；法院宣告的是 bankrupt"
+        },
+        {
+          "word": "poor",
+          "why_wrong": "poor 不能与 declared by the court 搭配成法律判决"
+        },
+        {
+          "word": "bankruptcy",
+          "why_wrong": "bankruptcy 是名词，declared 后需形容词"
+        }
+      ],
+      "grading": [
+        "declared bankrupt 的结构",
+        "法律语境",
+        "没有写成 broke"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这家公司被法院宣告破产」，用 bankrupt。",
+      "answer": "The firm was declared bankrupt by the court.",
+      "distractors": [],
+      "grading": [
+        "declared bankrupt 的被动结构",
+        "法律程序",
+        "没有写成 broke"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

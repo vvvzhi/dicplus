@@ -1,0 +1,110 @@
+{
+  "headword": "bill",
+  "pos_forms": [
+    {
+      "form": "bills",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/bɪl/",
+    "amE": "/bɪl/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "money and documents",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a written statement of money that you owe, given before you pay",
+      "definition_zh": "账单（付款前给你的「要付多少钱」的单子）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "pay the bill",
+          "get the bill",
+          "a phone bill",
+          "bill for sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Could we have the bill, please?",
+          "zh": "请给我们账单。",
+          "context": "餐厅"
+        },
+        {
+          "en": "The phone bill is higher than usual.",
+          "zh": "电话费比平常高。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "pay the bill",
+        "get the bill",
+        "a phone bill",
+        "bill for sth"
+      ],
+      "translation_type": "近义词",
+      "note": "bill 是「要你付钱」的单子，付款之前给你；receipt 是「证明你付过了」，付款之后给你。方向正好相反。"
+    }
+  ],
+  "memory": {
+    "core_image": "服务员递来一张写着「请付款」的纸。",
+    "mnemonic": {
+      "text": "bill 的画面是「服务员递来一张写着请付款的纸」——钱还没付。receipt 是付完之后给你的凭证。中文「单据」不分前后，英文按付款前后来分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "invoice",
+        "check",
+        "statement"
+      ],
+      "antonyms": [
+        "receipt"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "billing"
+      ],
+      "root_affix": "bill（账单，中古英语 bille）"
+    },
+    "contrast": [
+      {
+        "with": "receipt",
+        "sense_id": "s1",
+        "distinction": "bill 是「要你付钱」的单子，付款之前给你；receipt 是「证明你付过了」，付款之后给你。方向正好相反。",
+        "l1_interference": "*Can I have the bill to prove I paid?* → Can I have a receipt? / Could we have the bill, please?"
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

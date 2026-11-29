@@ -1,0 +1,71 @@
+{
+  "headword": "pay",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「把钱递出去换回一张票」——「付款、支付」用哪个动词？结构是：____ + 钱；____ for + 东西。",
+      "answer": "pay",
+      "distractors": [
+        {
+          "word": "spend",
+          "why_wrong": "spend 的主语是人、结构是 spend money on sth；pay 强调为某物付钱给某人"
+        },
+        {
+          "word": "buy",
+          "why_wrong": "buy 是买进东西（buy the ticket），不表「付出款项」这个动作"
+        },
+        {
+          "word": "cost",
+          "why_wrong": "cost 的主语是东西（It costs ten dollars），不是付款人"
+        }
+      ],
+      "grading": [
+        "是否给出 pay",
+        "是否体现付款动作",
+        "是否与 spend 的结构区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ ten dollars for the ticket.",
+      "answer": "paid",
+      "distractors": [
+        {
+          "word": "paid for",
+          "why_wrong": "paid for ten dollars 是把「十美元」当成商品，语义颠倒"
+        },
+        {
+          "word": "spent",
+          "why_wrong": "spent ten dollars for the ticket 不如 paid ten dollars for 地道"
+        },
+        {
+          "word": "cost",
+          "why_wrong": "cost 的主语必须是物，不能说 I cost ten dollars"
+        }
+      ],
+      "grading": [
+        "pay + 钱 + for + 东西",
+        "过去时 paid",
+        "没有误用 paid for"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我花了十美元买票」，用 pay。",
+      "answer": "I paid ten dollars for the ticket.",
+      "distractors": [],
+      "grading": [
+        "paid + 金额 + for + 商品",
+        "付款语义",
+        "没有写成 paid for ten dollars"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

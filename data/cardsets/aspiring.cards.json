@@ -1,0 +1,71 @@
+{
+  "headword": "aspiring",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「学徒还没当上医生」——只放名词前、表「有志成为……的」形容词是？",
+      "answer": "aspiring",
+      "distractors": [
+        {
+          "word": "ambitious",
+          "why_wrong": "ambitious 描述目标高的性格、能作表语；aspiring 描述尚未达成的身份"
+        },
+        {
+          "word": "promising",
+          "why_wrong": "promising 是「有前途的」，评价潜力而非表达自己想成为某角色"
+        },
+        {
+          "word": "aspired",
+          "why_wrong": "aspired 是动词过去式，不能作前置定语修饰 doctor"
+        }
+      ],
+      "grading": [
+        "是否给出 aspiring",
+        "是否体现身份尚未达成",
+        "是否只作前置定语"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The course is for ____ musicians.",
+      "answer": "aspiring",
+      "distractors": [
+        {
+          "word": "ambitious",
+          "why_wrong": "ambitious musicians 是「野心大的音乐家」；这里指还没成名、有志于此的人"
+        },
+        {
+          "word": "aspire",
+          "why_wrong": "aspire 是动词，不能直接修饰名词"
+        },
+        {
+          "word": "inspiring",
+          "why_wrong": "inspiring 是「鼓舞人心的」，与 aspiring 语义相反方向"
+        }
+      ],
+      "grading": [
+        "aspiring + 名词的结构",
+        "身份尚未达成",
+        "没有写成 inspiring"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她是个有志成为医生的人」，用 aspiring。",
+      "answer": "She is an aspiring doctor.",
+      "distractors": [],
+      "grading": [
+        "an aspiring + 身份名词",
+        "尚未达成",
+        "没有单独作表语"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

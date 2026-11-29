@@ -1,0 +1,109 @@
+{
+  "headword": "bag",
+  "pos_forms": [
+    {
+      "form": "bags",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/bæɡ/",
+    "amE": "/bæɡ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "objects and containers",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a soft container with a handle, used for carrying things; a single piece of luggage",
+      "definition_zh": "包、袋子（可数的单个容器，也可指一件行李）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a bag",
+          "two bags",
+          "a shopping bag",
+          "pack a bag"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I have two bags, not two luggages.",
+          "zh": "我有两个包，不是「两件行李」那样说。",
+          "context": "旅行"
+        },
+        {
+          "en": "She carried a shopping bag.",
+          "zh": "她提着一个购物袋。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a bag",
+        "two bags",
+        "a shopping bag",
+        "pack a bag"
+      ],
+      "translation_type": "近义词",
+      "note": "bag 是可数的单个包，luggage 是这些包的总和（不可数）。「两件行李」可以说 two bags，但不能说 two luggages。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只手提着一只包——数得清。",
+    "mnemonic": {
+      "text": "bag 的画面是「一只手提着一只包」——一个一个数得清，所以能加 -s。luggage 是「所有行李堆在一起」的总称，不可数。中文「行李」既能指一件也能指全部，英文按数得清算分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "suitcase",
+        "case",
+        "luggage"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "handbag",
+        "backpack"
+      ],
+      "derivatives": [],
+      "root_affix": "bag（袋，中古英语 bagge）"
+    },
+    "contrast": [
+      {
+        "with": "luggage",
+        "sense_id": "s1",
+        "distinction": "bag 是可数的单个包，luggage 是这些包的总和（不可数）。「两件行李」可以说 two bags，但不能说 two luggages；要说 two pieces of luggage。",
+        "l1_interference": "*I have two luggages.* → I have two bags. / I have two pieces of luggage."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

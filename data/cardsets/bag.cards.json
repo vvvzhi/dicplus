@@ -1,0 +1,71 @@
+{
+  "headword": "bag",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一只手提着一只包」——可数、能加 -s 的单个包是？",
+      "answer": "bag",
+      "distractors": [
+        {
+          "word": "luggage",
+          "why_wrong": "luggage 是所有行李的总称，不可数，不能说 two luggages"
+        },
+        {
+          "word": "baggage",
+          "why_wrong": "baggage 也是行李总称、不可数，与 luggage 同样不能逐个数"
+        },
+        {
+          "word": "suitcase",
+          "why_wrong": "suitcase 特指拉杆箱，bag 泛指任何手提袋或包"
+        }
+      ],
+      "grading": [
+        "是否给出 bag",
+        "是否体现可数单个",
+        "是否与 luggage 的不可数区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I have two ____, not two luggages.",
+      "answer": "bags",
+      "distractors": [
+        {
+          "word": "luggage",
+          "why_wrong": "luggage 不可数，不能与 two 连用"
+        },
+        {
+          "word": "baggage",
+          "why_wrong": "baggage 同样不可数，two baggage 不成立"
+        },
+        {
+          "word": "bag",
+          "why_wrong": "two 后需要复数形式 bags"
+        }
+      ],
+      "grading": [
+        "two + bags 的复数形式",
+        "可数语义",
+        "没有误用 luggage"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我有两个包」，用 bag。",
+      "answer": "I have two bags.",
+      "distractors": [],
+      "grading": [
+        "two bags 的复数",
+        "可数语义",
+        "没有写成 luggages"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "assertive",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「举手发言但不推别人」——褒义、敢于明确表达立场的形容词是？",
+      "answer": "assertive",
+      "distractors": [
+        {
+          "word": "aggressive",
+          "why_wrong": "aggressive 一定带压过对方的攻击意味；assertive 不含攻击、是褒义"
+        },
+        {
+          "word": "passive",
+          "why_wrong": "passive 是被动、不表达立场，与 assertive 正相反"
+        },
+        {
+          "word": "dominant",
+          "why_wrong": "dominant 是支配性的，强调控制别人，不是自信表达"
+        }
+      ],
+      "grading": [
+        "是否给出 assertive",
+        "是否体现褒义自主表达",
+        "是否与 aggressive 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The training teaches ____ communication.",
+      "answer": "assertive",
+      "distractors": [
+        {
+          "word": "aggressive",
+          "why_wrong": "aggressive communication 带攻击性，不是培训教的自尊表达"
+        },
+        {
+          "word": "asserted",
+          "why_wrong": "asserted 是动词形式，不能修饰名词 communication"
+        },
+        {
+          "word": "passive",
+          "why_wrong": "passive communication 是被动沟通，与培训目标相反"
+        }
+      ],
+      "grading": [
+        "assertive communication 的搭配",
+        "褒义不含攻击",
+        "没有写成 aggressive"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她在会上敢于表达，这是好事」，用 assertive。",
+      "answer": "She is assertive in meetings, which is good.",
+      "distractors": [],
+      "grading": [
+        "be assertive 的结构",
+        "褒义语气",
+        "没有写成 aggressive"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

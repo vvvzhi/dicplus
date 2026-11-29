@@ -1,0 +1,71 @@
+{
+  "headword": "bill",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「服务员递来写着请付款的纸」——付款前给你的单子是？",
+      "answer": "bill",
+      "distractors": [
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是付款后给你的凭证，证明已付；bill 是付款前的索款单"
+        },
+        {
+          "word": "invoice",
+          "why_wrong": "invoice 偏商业发票，餐厅场景的索款单用 bill"
+        },
+        {
+          "word": "check",
+          "why_wrong": "check 在美式可指账单，但这里是通用的付款前单据，用 bill"
+        }
+      ],
+      "grading": [
+        "是否给出 bill",
+        "是否体现付款前",
+        "是否与 receipt 的付款后区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Could we have the ____, please?",
+      "answer": "bill",
+      "distractors": [
+        {
+          "word": "receipt",
+          "why_wrong": "餐厅里要结账是要 bill；receipt 是付完才给的收据"
+        },
+        {
+          "word": "check",
+          "why_wrong": "check 作账单偏美式，通用表达用 bill"
+        },
+        {
+          "word": "invoice",
+          "why_wrong": "invoice 是商业发票，不用于餐厅结账"
+        }
+      ],
+      "grading": [
+        "the bill 的餐厅用法",
+        "付款前语义",
+        "没有写成 receipt"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「请给我们账单」，用 bill。",
+      "answer": "Could we have the bill, please?",
+      "distractors": [],
+      "grading": [
+        "the bill 的结构",
+        "付款前索款单",
+        "礼貌语气"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

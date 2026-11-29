@@ -1,0 +1,118 @@
+{
+  "headword": "pay",
+  "pos_forms": [
+    {
+      "form": "paid",
+      "tag": "past"
+    },
+    {
+      "form": "paying",
+      "tag": "ing"
+    },
+    {
+      "form": "pays",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/peɪ/",
+    "amE": "/peɪ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "money and documents",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to give money in exchange for goods, services, or a debt",
+      "definition_zh": "付款、支付（pay + 钱；pay for + 东西）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "pay ten dollars",
+          "pay for the ticket",
+          "pay the bill",
+          "pay sb back"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I paid ten dollars for the ticket.",
+          "zh": "我花了十美元买票。",
+          "context": "购物"
+        },
+        {
+          "en": "Could you pay the bill, please?",
+          "zh": "请你付账好吗？",
+          "context": "餐厅"
+        }
+      ],
+      "chunks": [
+        "pay ten dollars",
+        "pay for the ticket",
+        "pay the bill",
+        "pay sb back"
+      ],
+      "translation_type": "近义词",
+      "note": "pay 的两条公式：pay + 钱（pay ten dollars）与 pay for + 东西（pay for the ticket）。价格由 for 引出时，动词是 sell / buy（sold it for ten pounds），不是 pay。"
+    }
+  ],
+  "memory": {
+    "core_image": "把钱递出去，换回一张票。",
+    "mnemonic": {
+      "text": "pay 的画面是「把钱递出去换回一张票」——钱是 pay 的直接宾语（pay ten dollars），东西要加 for（pay for the ticket）。中文「花钱买」一个句式，英文按给的是钱还是东西分介词。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "spend",
+        "settle",
+        "remunerate"
+      ],
+      "antonyms": [
+        "earn"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "payment"
+      ],
+      "root_affix": "pay（付款，古法语 paier）"
+    },
+    "contrast": [
+      {
+        "with": "for",
+        "sense_id": "s1",
+        "distinction": "pay + 钱（pay ten dollars）与 pay for + 东西（pay for the ticket）是两条公式。价格由 for 引出时，动词是 sell / buy（sold it for ten pounds），不是 pay。",
+        "l1_interference": "*I paid for ten dollars.* → I paid ten dollars. / I paid for the ticket."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

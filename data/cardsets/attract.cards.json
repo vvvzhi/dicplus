@@ -1,0 +1,71 @@
+{
+  "headword": "attract",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「磁铁把铁屑拉过来」——中性表「吸引」、书面口语都可用的动词是？",
+      "answer": "attract",
+      "distractors": [
+        {
+          "word": "draw",
+          "why_wrong": "draw 更书面，与 attention / criticism 是固定搭配；说「吸引注意」用 draw my attention"
+        },
+        {
+          "word": "repel",
+          "why_wrong": "repel 是排斥，与 attract 正相反"
+        },
+        {
+          "word": "appeal",
+          "why_wrong": "appeal 需接 to（appeal to sb），不能直接接宾语"
+        }
+      ],
+      "grading": [
+        "是否给出 attract",
+        "是否体现中性吸引",
+        "是否与 draw 的搭配区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The city ____ thousands of tourists each year.",
+      "answer": "attracts",
+      "distractors": [
+        {
+          "word": "draws",
+          "why_wrong": "draws 语法成立但偏书面；这句一般叙述用 attracts 更自然"
+        },
+        {
+          "word": "appeals",
+          "why_wrong": "appeals 是不及物，必须加 to，不能直接接 thousands of tourists"
+        },
+        {
+          "word": "attracted",
+          "why_wrong": "each year 表习惯性动作，应用一般现在时 attracts"
+        }
+      ],
+      "grading": [
+        "attract + 宾语的结构",
+        "一般现在时第三人称单数",
+        "没有误用 appeal"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这座城市每年吸引数千名游客」，用 attract。",
+      "answer": "The city attracts thousands of tourists each year.",
+      "distractors": [],
+      "grading": [
+        "attracts + 宾语",
+        "中性吸引语义",
+        "没有写成 appeals"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
