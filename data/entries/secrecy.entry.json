@@ -1,0 +1,107 @@
+{
+  "headword": "secrecy",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈsiːkrəsi/",
+    "amE": "/ˈsiːkrəsi/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "C1"
+  },
+  "semantic_field": "visibility and possession",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the practice of keeping information hidden from people who want or expect to know it",
+      "definition_zh": "保密、刻意隐瞒（有人想知道而不让知道，常带算计）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "in secrecy",
+          "keep sth in secrecy",
+          "an oath of secrecy",
+          "secrecy about"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He kept his illness secret for years.",
+          "zh": "他把病情隐瞒了好几年。",
+          "context": "叙述"
+        },
+        {
+          "en": "The deal was arranged in secrecy.",
+          "zh": "这笔交易是秘密安排的。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "in secrecy",
+        "keep sth in secrecy",
+        "an oath of secrecy",
+        "secrecy about"
+      ],
+      "translation_type": "无对应词",
+      "note": "secrecy 是刻意隐瞒，重点在有人想知道而你不让知道，常带算计；privacy 是本来就该归我管。"
+    }
+  ],
+  "memory": {
+    "core_image": "一封信被封进信封，还按了火漆印。",
+    "mnemonic": {
+      "text": "secrecy 的画面是「信封按上火漆印，不让人拆」——有人想看，你偏不让，带算计。privacy 是「这本来就是我的事，不用谁批准」，不预设有人打听。中文「保密/隐私」都是不让看，英文看有没有对抗意味。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "confidentiality",
+        "concealment",
+        "secrecy"
+      ],
+      "antonyms": [
+        "openness",
+        "transparency"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "secret",
+        "secretive"
+      ],
+      "root_affix": "secret（分开藏起，拉丁语 secernere）+-acy（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "privacy",
+        "sense_id": "s1",
+        "distinction": "secrecy 是刻意隐瞒，重点在有人想知道而你不让知道，常带算计；privacy 是本来就该归我管，不预设有人在打听。公司要求保密是 secrecy，员工要求别公开病历是 privacy。",
+        "l1_interference": "*He kept his illness in privacy for years.* → He kept his illness secret for years. / He kept his illness private."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+1+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

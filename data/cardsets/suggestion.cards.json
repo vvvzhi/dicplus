@@ -1,0 +1,71 @@
+{
+  "headword": "suggestion",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「便签上写着一个点子」——具体、可数、提出来让人考虑的名词是？",
+      "answer": "suggestion",
+      "distractors": [
+        {
+          "word": "advice",
+          "why_wrong": "advice 不可数，是一整套该怎么做的判断"
+        },
+        {
+          "word": "proposal",
+          "why_wrong": "proposal 是正式提案，通常写成书面文件"
+        },
+        {
+          "word": "recommendation",
+          "why_wrong": "recommendation 是推荐，常带权威或评估意味"
+        }
+      ],
+      "grading": [
+        "是否给出 suggestion",
+        "是否体现具体可数",
+        "是否与 advice 的不可数区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She made a useful ____.",
+      "answer": "suggestion",
+      "distractors": [
+        {
+          "word": "advice",
+          "why_wrong": "advice 不可数，不能说 a useful advice"
+        },
+        {
+          "word": "proposal",
+          "why_wrong": "made a proposal 是正式提议；日常提点子说 made a suggestion"
+        },
+        {
+          "word": "suggest",
+          "why_wrong": "suggest 是动词，a useful 后需名词"
+        }
+      ],
+      "grading": [
+        "make a suggestion",
+        "可数名词",
+        "没有误用 a advice"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她提了个有用的建议」，用 suggestion。",
+      "answer": "She made a useful suggestion.",
+      "distractors": [],
+      "grading": [
+        "made a useful suggestion",
+        "具体建议",
+        "没有写成 advice"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

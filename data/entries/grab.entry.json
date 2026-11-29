@@ -1,0 +1,119 @@
+{
+  "headword": "grab",
+  "pos_forms": [
+    {
+      "form": "grabbed",
+      "tag": "past"
+    },
+    {
+      "form": "grabbing",
+      "tag": "ing"
+    },
+    {
+      "form": "grabs",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɡræb/",
+    "amE": "/ɡræb/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "damage and influence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to take and hold something suddenly and firmly with your hand",
+      "definition_zh": "一把抓住（用手突然、用力地抓）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "grab sb's arm",
+          "grab a chance",
+          "grab hold of",
+          "grab a bite"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He grabbed my arm before I fell.",
+          "zh": "我快摔倒时他一把抓住我的胳膊。",
+          "context": "叙述"
+        },
+        {
+          "en": "She grabbed the last ticket.",
+          "zh": "她抢到了最后一张票。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "grab sb's arm",
+        "grab a chance",
+        "grab hold of",
+        "grab a bite"
+      ],
+      "translation_type": "近义词",
+      "note": "get hold of 说的是结果——设法弄到、联系上；grab hold of 说的是动作——用手一把抓住。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只手猛地攥住从桌上滑落的杯子。",
+    "mnemonic": {
+      "text": "grab 的画面是「手猛地攥住滑落的杯子」——是那一把抓住的动作。get hold of 讲的是结果，号码、票、样书终于弄到手。中文「抓到」既说动作也说结果，英文看你说的是手还是结局。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "seize",
+        "snatch",
+        "catch"
+      ],
+      "antonyms": [
+        "release",
+        "drop"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "grabby"
+      ],
+      "root_affix": "grab（抓取，瑞典语 grabba）"
+    },
+    "contrast": [
+      {
+        "with": "hold",
+        "sense_id": "s1",
+        "distinction": "grab hold of 说的是动作——用手一把抓住；get hold of 说的是结果——设法弄到、联系上（号码、票、样书）。",
+        "l1_interference": "*I grabbed hold of his phone number at last.* → I got hold of his phone number at last."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "headword": "ruin",
+  "pos_forms": [
+    {
+      "form": "ruined",
+      "tag": "past"
+    },
+    {
+      "form": "ruining",
+      "tag": "ing"
+    },
+    {
+      "form": "ruins",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈruːɪn/",
+    "amE": "/ˈruːɪn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "damage and influence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to destroy something so completely that it cannot be repaired or recovered",
+      "definition_zh": "彻底毁掉（常不可挽回，如毁掉名誉）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "ruin a reputation",
+          "ruin the chances",
+          "ruin a plan",
+          "be ruined"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The scandal ruined his reputation.",
+          "zh": "丑闻毁掉了他的名誉。",
+          "context": "新闻"
+        },
+        {
+          "en": "The rain ruined our picnic.",
+          "zh": "雨把我们的野餐全毁了。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "ruin a reputation",
+        "ruin the chances",
+        "ruin a plan",
+        "be ruined"
+      ],
+      "translation_type": "近义词",
+      "note": "ruin 是彻底毁掉，常指不可挽回（ruin a reputation）；screw up 通常还能补救，语气更口语。"
+    }
+  ],
+  "memory": {
+    "core_image": "一座房子塌成瓦砾，已经盖不回去。",
+    "mnemonic": {
+      "text": "ruin 的画面是「房子塌成瓦砾，盖不回去」——彻底、不可挽回。screw up 是「把幻灯片顺序弄乱了，一分钟就改回来」，还能补救，口语且带自责。中文「搞砸/毁掉」都叫砸，英文看能不能救。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "destroy",
+        "wreck",
+        "devastate"
+      ],
+      "antonyms": [
+        "restore",
+        "rescue"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "ruinous"
+      ],
+      "root_affix": "ruin（崩塌，拉丁语 ruina）"
+    },
+    "contrast": [
+      {
+        "with": "screw up",
+        "sense_id": "s1",
+        "distinction": "ruin 是彻底毁掉，常不可挽回；screw up 通常还能补救，语气更口语。I ruined the slides 会显得过于严重，改回来就说 I screwed up the slides。",
+        "l1_interference": "*I ruined the slide order, but I fixed it in a minute.* → I screwed up the slide order, but I fixed it in a minute."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+1+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

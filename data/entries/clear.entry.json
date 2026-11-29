@@ -1,0 +1,120 @@
+{
+  "headword": "clear",
+  "pos_forms": [
+    {
+      "form": "clearer",
+      "tag": "comp"
+    },
+    {
+      "form": "clearest",
+      "tag": "sup"
+    },
+    {
+      "form": "clearly",
+      "tag": "adv"
+    }
+  ],
+  "phonetics": {
+    "brE": "/klɪə(r)/",
+    "amE": "/klɪr/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "visibility and possession",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "easy to understand, with no ambiguity in what is said or written",
+      "definition_zh": "清楚的、明白的（表达不含糊，一听就懂）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a clear answer",
+          "make it clear",
+          "clear instructions",
+          "perfectly clear"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She gave a clear answer.",
+          "zh": "她给了个明确的答复。",
+          "context": "对话"
+        },
+        {
+          "en": "The instructions are perfectly clear.",
+          "zh": "说明写得非常清楚。",
+          "context": "说明"
+        }
+      ],
+      "chunks": [
+        "a clear answer",
+        "make it clear",
+        "clear instructions",
+        "perfectly clear"
+      ],
+      "translation_type": "近义词",
+      "note": "clear 指清楚、不含糊，说话写出来一看就懂；apparent 只说外表给人的印象，不保证真实。"
+    }
+  ],
+  "memory": {
+    "core_image": "一张纸上每个字都印得工整，没有涂改。",
+    "mnemonic": {
+      "text": "clear 的画面是「纸上每个字印得工整、没有涂改」——表达明白、不含糊。apparent 是「远看像那么回事」，只是表面印象，不保证真。中文「清楚/看起来」都像，英文看是讲得明白还是看着像。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "obvious",
+        "distinct",
+        "plain"
+      ],
+      "antonyms": [
+        "vague",
+        "unclear"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "clearly",
+        "clarity"
+      ],
+      "root_affix": "clear（明亮，拉丁语 clarus）"
+    },
+    "contrast": [
+      {
+        "with": "apparent",
+        "sense_id": "s1",
+        "distinction": "clear 表达清楚、不含糊，一看就懂；apparent 只说外表给人的印象，不保证真实。a clear answer 是讲得明白，an apparent answer 是看着像答案。",
+        "l1_interference": "*An apparent answer satisfied everyone.*（想说答复明确）→ A clear answer satisfied everyone."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+1+2+3+4+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

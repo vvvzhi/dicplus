@@ -1,0 +1,71 @@
+{
+  "headword": "rack",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「墙上一排挂钩，包一件件挂上去」——带钩子或格、东西挂进去的架子是？",
+      "answer": "rack",
+      "distractors": [
+        {
+          "word": "shelf",
+          "why_wrong": "shelf 是平面托板，东西平放在上面"
+        },
+        {
+          "word": "stand",
+          "why_wrong": "stand 是底座式台架，不强调挂钩"
+        },
+        {
+          "word": "frame",
+          "why_wrong": "frame 是框架结构，不用来挂物"
+        }
+      ],
+      "grading": [
+        "是否给出 rack",
+        "是否体现挂或插",
+        "是否与 shelf 的平放区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He put his suitcase on the luggage ____.",
+      "answer": "rack",
+      "distractors": [
+        {
+          "word": "shelf",
+          "why_wrong": "luggage shelf 不地道；火车上的行李架是 luggage rack"
+        },
+        {
+          "word": "stand",
+          "why_wrong": "luggage stand 指落地行李台，不是车上架子"
+        },
+        {
+          "word": "racks",
+          "why_wrong": "the 后单数指那一个架子，用 rack"
+        }
+      ],
+      "grading": [
+        "luggage rack",
+        "挂放支架",
+        "没有写成 shelf"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他把箱子放到行李架上」，用 rack。",
+      "answer": "He put his suitcase on the luggage rack.",
+      "distractors": [],
+      "grading": [
+        "on the luggage rack",
+        "支架义",
+        "没有写成 shelf"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

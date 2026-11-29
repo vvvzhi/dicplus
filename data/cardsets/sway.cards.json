@@ -1,0 +1,71 @@
+{
+  "headword": "sway",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「听众本来一边倒，听完慢慢倒向另一边」——当场动摇立场的动词是？",
+      "answer": "sway",
+      "distractors": [
+        {
+          "word": "influence",
+          "why_wrong": "influence 更宽泛长期，不强调当场翻边"
+        },
+        {
+          "word": "persuade",
+          "why_wrong": "persuade 是说服接受，不强调立场从一边倒向另一边"
+        },
+        {
+          "word": "convince",
+          "why_wrong": "convince 是使确信，语气理性，不带「摇摆过去」的画面"
+        }
+      ],
+      "grading": [
+        "是否给出 sway",
+        "是否体现立场翻转",
+        "是否与 influence 的长期义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "His argument ____ the listeners.",
+      "answer": "swayed",
+      "distractors": [
+        {
+          "word": "influenced",
+          "why_wrong": "influenced the listeners 偏长期泛泛影响；当场说动用 swayed"
+        },
+        {
+          "word": "convinced",
+          "why_wrong": "convinced 是使确信，不突出立场倒向另一边"
+        },
+        {
+          "word": "sway",
+          "why_wrong": "叙述过去的一次演说，应用过去式 swayed"
+        }
+      ],
+      "grading": [
+        "sway the audience/listeners",
+        "过去式 swayed",
+        "没有写成 influenced"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他的论证说动了听众」，用 sway。",
+      "answer": "His argument swayed the listeners.",
+      "distractors": [],
+      "grading": [
+        "swayed the listeners",
+        "立场动摇",
+        "没有写成 influenced"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "main",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「树最粗的那根主干，其余都是枝」——口语常用、搭配灵活的「主要的」是？",
+      "answer": "main",
+      "distractors": [
+        {
+          "word": "principal",
+          "why_wrong": "principal 更正式，暗示排在第一位"
+        },
+        {
+          "word": "primary",
+          "why_wrong": "primary 强调首要或初期，语域偏正式"
+        },
+        {
+          "word": "chief",
+          "why_wrong": "chief 多修饰人或职位（chief engineer）"
+        }
+      ],
+      "grading": [
+        "是否给出 main",
+        "是否体现口语常用",
+        "是否与 principal 的正式义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ reason is cost.",
+      "answer": "main",
+      "distractors": [
+        {
+          "word": "principal",
+          "why_wrong": "日常对话说 the main reason；principal 偏正式文本"
+        },
+        {
+          "word": "primary",
+          "why_wrong": "primary reason 也通但偏书面；本题考 main 的口语搭配"
+        },
+        {
+          "word": "mainly",
+          "why_wrong": "mainly 是副词，reason 前需形容词"
+        }
+      ],
+      "grading": [
+        "the main reason",
+        "口语语域",
+        "没有写成 principal"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「主要原因是成本」，用 main。",
+      "answer": "The main reason is cost.",
+      "distractors": [],
+      "grading": [
+        "the main reason",
+        "主要义",
+        "没有写成 principal"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

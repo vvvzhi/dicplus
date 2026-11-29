@@ -1,0 +1,106 @@
+{
+  "headword": "rack",
+  "pos_forms": [
+    {
+      "form": "racks",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ræk/",
+    "amE": "/ræk/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "objects and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a frame with hooks or bars for hanging or holding things, such as luggage or clothes",
+      "definition_zh": "架子、支架（带钩或格，东西挂上或插进去）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a luggage rack",
+          "a coat rack",
+          "a drying rack",
+          "on the rack"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He put his suitcase on the luggage rack.",
+          "zh": "他把箱子放到行李架上。",
+          "context": "交通"
+        },
+        {
+          "en": "Hang your coat on the rack.",
+          "zh": "把外套挂在衣架上。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a luggage rack",
+        "a coat rack",
+        "a drying rack",
+        "on the rack"
+      ],
+      "translation_type": "近义词",
+      "note": "rack 是有钩子或格子的支架，物品挂在或插在里面；shelf 是平面托板，物品平放在上面。"
+    }
+  ],
+  "memory": {
+    "core_image": "一排挂钩钉在墙上，包一件件挂上去。",
+    "mnemonic": {
+      "text": "rack 的画面是「墙上一排挂钩，包一件件挂上去」——东西是挂着或插着的。shelf 是「一块平板，东西叠着放」。中文「架子」都叫架，英文看东西是挂还是搁。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "stand",
+        "frame",
+        "holder"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "rack（支架，中古英语 rakke）"
+    },
+    "contrast": [
+      {
+        "with": "shelf",
+        "sense_id": "s1",
+        "distinction": "rack 是有钩子或格子的支架，物品挂在或插在里面；shelf 是平面托板，物品平放在上面。行李架是 luggage rack，书架是 bookshelf。",
+        "l1_interference": "*He put his suitcase on the luggage shelf.* → He put his suitcase on the luggage rack."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+1+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "keep",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「把收据折好塞进钱包夹层，一直没扔」——持续保有、不退不还的动词是？",
+      "answer": "keep",
+      "distractors": [
+        {
+          "word": "hold",
+          "why_wrong": "hold 是此刻攥着，松手就结束"
+        },
+        {
+          "word": "retain",
+          "why_wrong": "retain 偏正式保有权利或职位，日常收据用 keep"
+        },
+        {
+          "word": "save",
+          "why_wrong": "save 强调省下或存起来备用，不突出「一直留着」"
+        }
+      ],
+      "grading": [
+        "是否给出 keep",
+        "是否体现持续保有",
+        "是否与 hold 的此刻握住区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Please ____ the receipt in case you want a refund.",
+      "answer": "keep",
+      "distractors": [
+        {
+          "word": "hold",
+          "why_wrong": "hold the receipt 只是攥着；退货要留着收据是 keep"
+        },
+        {
+          "word": "retain",
+          "why_wrong": "retain the receipt 太正式，购物语境用 keep"
+        },
+        {
+          "word": "keeps",
+          "why_wrong": "Please 后动词用原形 keep"
+        }
+      ],
+      "grading": [
+        "keep the receipt",
+        "持续留存",
+        "没有写成 hold"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「请留着收据，以防你要退货」，用 keep。",
+      "answer": "Please keep the receipt in case you want a refund.",
+      "distractors": [],
+      "grading": [
+        "keep the receipt",
+        "留存义",
+        "没有写成 hold"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

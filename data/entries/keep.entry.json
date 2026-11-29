@@ -1,0 +1,119 @@
+{
+  "headword": "keep",
+  "pos_forms": [
+    {
+      "form": "kept",
+      "tag": "past"
+    },
+    {
+      "form": "keeping",
+      "tag": "ing"
+    },
+    {
+      "form": "keeps",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kiːp/",
+    "amE": "/kiːp/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "visibility and possession",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to continue to have something and not give it back or throw it away",
+      "definition_zh": "保留、留存（持续持有，不退不还）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "keep the receipt",
+          "keep a secret",
+          "keep sth safe",
+          "keep hold of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please keep the receipt in case you want a refund.",
+          "zh": "请留着收据，以防你要退货。",
+          "context": "购物"
+        },
+        {
+          "en": "She kept the letter for years.",
+          "zh": "她把那封信留了好几年。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "keep the receipt",
+        "keep a secret",
+        "keep sth safe",
+        "keep hold of"
+      ],
+      "translation_type": "近义词",
+      "note": "hold 是此刻握着，松手就结束；keep 是持续保有、留着不退不还。"
+    }
+  ],
+  "memory": {
+    "core_image": "把收据折好塞进钱包夹层，一直没扔。",
+    "mnemonic": {
+      "text": "keep 的画面是「把收据折好塞进钱包夹层，一直没扔」——持续保有。hold 是「此刻攥在手里」，松手就完。把收据留着退货是 keep the receipt，攥一下没用。中文「拿着/留着」都叫拿，英文看时时刻刻还是长期。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "retain",
+        "preserve",
+        "hold on to"
+      ],
+      "antonyms": [
+        "discard",
+        "give away"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "keeper"
+      ],
+      "root_affix": "keep（看守，古英语 cepan）"
+    },
+    "contrast": [
+      {
+        "with": "hold",
+        "sense_id": "s1",
+        "distinction": "hold 是此刻握着，松手就结束；keep 是持续保有、留着不退不还。把收据留着以备退货只能是 keep the receipt。",
+        "l1_interference": "*Please hold the receipt in case you want a refund.* → Please keep the receipt in case you want a refund."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+1+2+3+4+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "clear",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「纸上每个字印得工整，没有涂改」——表达不含糊、一看就懂的形容词是？",
+      "answer": "clear",
+      "distractors": [
+        {
+          "word": "apparent",
+          "why_wrong": "apparent 只说外表印象，不保证真实"
+        },
+        {
+          "word": "plain",
+          "why_wrong": "plain 偏朴素无装饰，不强调不含糊"
+        },
+        {
+          "word": "obvious",
+          "why_wrong": "obvious 偏显而易见，强调容易察觉而非表述清楚"
+        }
+      ],
+      "grading": [
+        "是否给出 clear",
+        "是否体现表达清楚",
+        "是否与 apparent 的表面义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She gave a ____ answer.",
+      "answer": "clear",
+      "distractors": [
+        {
+          "word": "apparent",
+          "why_wrong": "an apparent answer 是看着像答案；明确的答复是 a clear answer"
+        },
+        {
+          "word": "plainly",
+          "why_wrong": "plainly 是副词，answer 前需形容词"
+        },
+        {
+          "word": "obvious",
+          "why_wrong": "an obvious answer 指答案显然，不表她讲得明白"
+        }
+      ],
+      "grading": [
+        "a clear answer",
+        "表述明确",
+        "没有写成 apparent"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她给了个明确的答复」，用 clear。",
+      "answer": "She gave a clear answer.",
+      "distractors": [],
+      "grading": [
+        "a clear answer",
+        "表达清楚",
+        "没有写成 apparent"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

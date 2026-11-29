@@ -1,0 +1,71 @@
+{
+  "headword": "ruin",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「房子塌成瓦砾，盖不回去」——彻底毁掉、不可挽回的动词是？",
+      "answer": "ruin",
+      "distractors": [
+        {
+          "word": "screw up",
+          "why_wrong": "screw up 通常还能补救，语气口语"
+        },
+        {
+          "word": "damage",
+          "why_wrong": "damage 只是损坏，未必彻底报废"
+        },
+        {
+          "word": "spoil",
+          "why_wrong": "spoil 是弄糟糕、败兴，程度轻于 ruin"
+        }
+      ],
+      "grading": [
+        "是否给出 ruin",
+        "是否体现不可挽回",
+        "是否与 screw up 的可补救区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The scandal ____ his reputation.",
+      "answer": "ruined",
+      "distractors": [
+        {
+          "word": "screwed up",
+          "why_wrong": "screwed up his reputation 口语且暗示可补救；名誉被毁用 ruined"
+        },
+        {
+          "word": "damaged",
+          "why_wrong": "damaged his reputation 程度太轻；丑闻是毁掉名誉"
+        },
+        {
+          "word": "ruin",
+          "why_wrong": "叙述已发生的丑闻，应用过去式 ruined"
+        }
+      ],
+      "grading": [
+        "ruin a reputation",
+        "过去式 ruined",
+        "没有写成 screwed up"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「丑闻毁掉了他的名誉」，用 ruin。",
+      "answer": "The scandal ruined his reputation.",
+      "distractors": [],
+      "grading": [
+        "ruined his reputation",
+        "不可挽回",
+        "没有写成 damaged"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

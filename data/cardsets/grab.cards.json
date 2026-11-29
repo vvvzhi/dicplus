@@ -1,0 +1,71 @@
+{
+  "headword": "grab",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一只手猛地攥住滑落的杯子」——用手突然用力抓住的动词是？",
+      "answer": "grab",
+      "distractors": [
+        {
+          "word": "hold",
+          "why_wrong": "hold 是持续握住的状态，不是那一把抓的动作"
+        },
+        {
+          "word": "seize",
+          "why_wrong": "seize 偏正式或法律语境的扣押、夺取"
+        },
+        {
+          "word": "catch",
+          "why_wrong": "catch 是接住落下的东西，不强调猛地攥住"
+        }
+      ],
+      "grading": [
+        "是否给出 grab",
+        "是否体现突然抓住的动作",
+        "是否与 hold 的状态义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ my arm before I fell.",
+      "answer": "grabbed",
+      "distractors": [
+        {
+          "word": "held",
+          "why_wrong": "held my arm 是已经握着；摔倒前猛地抓住是 grabbed"
+        },
+        {
+          "word": "caught",
+          "why_wrong": "caught my arm 偏接住，语气不如 grabbed 的猛抓"
+        },
+        {
+          "word": "grab",
+          "why_wrong": "before I fell 叙述过去，应用过去式 grabbed"
+        }
+      ],
+      "grading": [
+        "grab + 身体部位",
+        "过去式 grabbed",
+        "没有写成 held"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我快摔倒时他一把抓住我的胳膊」，用 grab。",
+      "answer": "He grabbed my arm before I fell.",
+      "distractors": [],
+      "grading": [
+        "grabbed my arm",
+        "猛抓动作",
+        "没有写成 held"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

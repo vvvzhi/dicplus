@@ -1,0 +1,118 @@
+{
+  "headword": "sway",
+  "pos_forms": [
+    {
+      "form": "swayed",
+      "tag": "past"
+    },
+    {
+      "form": "swaying",
+      "tag": "ing"
+    },
+    {
+      "form": "sways",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/sweɪ/",
+    "amE": "/sweɪ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "C1"
+  },
+  "semantic_field": "damage and influence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to persuade someone to change sides or shift their opinion, especially in a debate",
+      "definition_zh": "动摇、左右立场（在辩论中把人从一边说动到另一边）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "sway the audience",
+          "sway opinion",
+          "sway voters",
+          "sway sb to"
+        ]
+      },
+      "examples": [
+        {
+          "en": "His argument swayed the listeners.",
+          "zh": "他的论证说动了听众。",
+          "context": "辩论"
+        },
+        {
+          "en": "The ads swayed public opinion.",
+          "zh": "这些广告左右了舆论。",
+          "context": "媒体"
+        }
+      ],
+      "chunks": [
+        "sway the audience",
+        "sway opinion",
+        "sway voters",
+        "sway sb to"
+      ],
+      "translation_type": "近义词",
+      "note": "sway 是动摇、左右立场，让人从一边倒向另一边；influence 更宽泛、更长期。"
+    }
+  ],
+  "memory": {
+    "core_image": "辩论场上听众原本一边倒，听完一边人慢慢倒向另一边。",
+    "mnemonic": {
+      "text": "sway 的画面是「听众本来一边倒，听完慢慢倒向另一边」——当场把立场说动。influence 是「家庭教育多年慢慢塑造一个人」，宽泛、长期。中文「影响」两个都叫，英文看是不是当场翻边。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "persuade",
+        "win over",
+        "influence"
+      ],
+      "antonyms": [
+        "harden"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "swayable"
+      ],
+      "root_affix": "sway（摇晃，古英语 swegan）→ 让立场左右摆"
+    },
+    "contrast": [
+      {
+        "with": "influence",
+        "sense_id": "s1",
+        "distinction": "sway 是动摇、左右立场，让人从一边倒向另一边，常指在辩论中游说；influence 更宽泛、更长期。演说 sway 了听众，家庭教育 influence 了一个人。",
+        "l1_interference": "*His family swayed his character over twenty years.* → His family influenced his character over twenty years."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+1+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

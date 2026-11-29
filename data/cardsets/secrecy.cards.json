@@ -1,0 +1,71 @@
+{
+  "headword": "secrecy",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「信封按上火漆印，不让人拆」——有人想知道却刻意不让知道的名词是？",
+      "answer": "secrecy",
+      "distractors": [
+        {
+          "word": "privacy",
+          "why_wrong": "privacy 是本来就该归我管，不预设有人打听"
+        },
+        {
+          "word": "confidentiality",
+          "why_wrong": "confidentiality 偏职业保密义务，不带算计意味"
+        },
+        {
+          "word": "solitude",
+          "why_wrong": "solitude 是独处状态，不是保密"
+        }
+      ],
+      "grading": [
+        "是否给出 secrecy",
+        "是否体现刻意隐瞒",
+        "是否与 privacy 的应属自己区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The deal was arranged in ____.",
+      "answer": "secrecy",
+      "distractors": [
+        {
+          "word": "privacy",
+          "why_wrong": "in privacy 极少用；秘密安排交易是 in secrecy"
+        },
+        {
+          "word": "confidentiality",
+          "why_wrong": "in confidentiality 不地道；固定表达是 in secrecy"
+        },
+        {
+          "word": "secret",
+          "why_wrong": "secret 是形容词或可数名词，in secret 虽可但本题考 secrecy"
+        }
+      ],
+      "grading": [
+        "in secrecy 的固定搭配",
+        "刻意隐瞒",
+        "没有写成 privacy"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这笔交易是秘密安排的」，用 secrecy。",
+      "answer": "The deal was arranged in secrecy.",
+      "distractors": [],
+      "grading": [
+        "in secrecy",
+        "保密义",
+        "没有写成 privacy"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

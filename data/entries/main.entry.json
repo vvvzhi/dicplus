@@ -1,0 +1,106 @@
+{
+  "headword": "main",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/meɪn/",
+    "amE": "/meɪn/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "objects and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "most important or largest in a group, used in everyday speech and writing",
+      "definition_zh": "主要的（口语常用，搭配灵活，如 the main reason）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "the main reason",
+          "the main point",
+          "main road",
+          "main course"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The main reason is cost.",
+          "zh": "主要原因是成本。",
+          "context": "日常"
+        },
+        {
+          "en": "We turned off the main road.",
+          "zh": "我们驶离了主干道。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "the main reason",
+        "the main point",
+        "main road",
+        "main course"
+      ],
+      "translation_type": "近义词",
+      "note": "main 更口语常用，可说 the main reason；principal 更正式，暗示排在第一位。"
+    }
+  ],
+  "memory": {
+    "core_image": "一棵树最粗的那根主干，其余都是枝。",
+    "mnemonic": {
+      "text": "main 的画面是「树最粗的那根主干」——最主要，口语里随便搭（the main reason）。principal 是「名单上排第一的那位」，正式，合同报告学术写作偏它。中文「主要」一个词，英文看场合正式不正式。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "primary",
+        "chief",
+        "principal"
+      ],
+      "antonyms": [
+        "minor",
+        "secondary"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "mainly"
+      ],
+      "root_affix": "main（主要，拉丁语 magnus 大）"
+    },
+    "contrast": [
+      {
+        "with": "principal",
+        "sense_id": "s1",
+        "distinction": "main 更口语常用，可说 the main reason；principal 更正式，暗示排在第一位、居首。合同、报告、学术写作偏 principal，日常对话用 main 更自然。",
+        "l1_interference": "*The principal reason is cost.*（日常对话）→ The main reason is cost."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+2+4+3)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
