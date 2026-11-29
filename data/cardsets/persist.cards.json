@@ -1,0 +1,71 @@
+{
+  "headword": "persist",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「顶着风一直往前走，别人劝也不回头」——自己不肯停、介词用 in 的动词是？",
+      "answer": "persist",
+      "distractors": [
+        {
+          "word": "insist",
+          "why_wrong": "insist 是把意志压到别人身上，介词用 on"
+        },
+        {
+          "word": "continue",
+          "why_wrong": "continue 只是接着做，不含顶着阻力的执拗"
+        },
+        {
+          "word": "repeat",
+          "why_wrong": "repeat 是重复同一动作，不表持续坚持"
+        }
+      ],
+      "grading": [
+        "是否给出 persist",
+        "是否体现自己不肯停",
+        "是否与 insist 的介词区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ in asking questions.",
+      "answer": "persisted",
+      "distractors": [
+        {
+          "word": "insisted",
+          "why_wrong": "insisted 要接 on，insisted in asking 不成立"
+        },
+        {
+          "word": "persist",
+          "why_wrong": "叙述过去需过去式 persisted"
+        },
+        {
+          "word": "continued",
+          "why_wrong": "continued in asking 不地道，且缺执拗意味"
+        }
+      ],
+      "grading": [
+        "persist in doing 的结构",
+        "过去时 persisted",
+        "没有误用 insisted on"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她执意追问」，用 persist。",
+      "answer": "She persisted in asking questions.",
+      "distractors": [],
+      "grading": [
+        "persisted in doing",
+        "执拗坚持义",
+        "没有写成 insisted on"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

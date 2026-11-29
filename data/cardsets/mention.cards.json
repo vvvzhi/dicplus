@@ -1,0 +1,71 @@
+{
+  "headword": "mention",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「走过桌边随口说一句，脚步没停」——一带而过、不展开的动词是？",
+      "answer": "mention",
+      "distractors": [
+        {
+          "word": "discuss",
+          "why_wrong": "discuss 是展开讨论；mention 只是顺口带过"
+        },
+        {
+          "word": "announce",
+          "why_wrong": "announce 是正式宣布，语气重得多"
+        },
+        {
+          "word": "bring up",
+          "why_wrong": "bring up 是特意摆到桌面上，期待对方接话"
+        }
+      ],
+      "grading": [
+        "是否给出 mention",
+        "是否体现一带而过",
+        "是否与 bring up 的正式提出区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ the problem but did not discuss it.",
+      "answer": "mentioned",
+      "distractors": [
+        {
+          "word": "mentioned up",
+          "why_wrong": "mention 不与 up 搭配；要 up 得用 brought up"
+        },
+        {
+          "word": "discussed",
+          "why_wrong": "与后半 but did not discuss it 自相矛盾"
+        },
+        {
+          "word": "announced",
+          "why_wrong": "announced the problem 语气过重，不符合顺手一提"
+        }
+      ],
+      "grading": [
+        "mention + 宾语",
+        "过去时 mentioned",
+        "没有与 up 叠用"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她提到那个问题，但没有展开谈」，用 mention。",
+      "answer": "She mentioned the problem but did not discuss it.",
+      "distractors": [],
+      "grading": [
+        "mentioned + 宾语",
+        "只是提到不展开",
+        "没有写成 discussed"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "quit",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「工牌往桌上一放，转身出门」——彻底不干了、多用于辞职与戒除的动词是？",
+      "answer": "quit",
+      "distractors": [
+        {
+          "word": "stop",
+          "why_wrong": "stop 只是不再继续，不能用于 stop one's job"
+        },
+        {
+          "word": "pause",
+          "why_wrong": "pause 是暂停，还会继续，与彻底离开相反"
+        },
+        {
+          "word": "retire",
+          "why_wrong": "retire 是到龄退休，不用于辞职或戒烟"
+        }
+      ],
+      "grading": [
+        "是否给出 quit",
+        "是否体现彻底离开",
+        "是否与 stop 的暂停义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ his job last month.",
+      "answer": "quit",
+      "distractors": [
+        {
+          "word": "stopped",
+          "why_wrong": "stopped his job 不成立；辞掉工作要用 quit"
+        },
+        {
+          "word": "quitted",
+          "why_wrong": "quit 的过去式与原形同形，不用 quitted"
+        },
+        {
+          "word": "left",
+          "why_wrong": "left his job 偏「离职那天不在岗」，辞职这个决定用 quit"
+        }
+      ],
+      "grading": [
+        "quit + job 的搭配",
+        "过去式同形 quit",
+        "没有写成 stopped"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他上个月辞了职」，用 quit。",
+      "answer": "He quit his job last month.",
+      "distractors": [],
+      "grading": [
+        "quit his job",
+        "过去式与原形同形",
+        "没有写成 stopped"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

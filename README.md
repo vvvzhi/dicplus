@@ -70,6 +70,7 @@ tools/batch27.json           扩展集词表（9 词 / 3 维度：空间与位�
 tools/batch28.json           扩展集词表（9 词 / 3 维度：频率与概括、言语与关系、行为与应对）
 tools/batch29.json           扩展集词表（9 词 / 3 维度：性格与目标、物品与凭证、表达与感受）
 tools/batch30.json           扩展集词表（9 词 / 3 维度：到达与取得、借还与金融、偏好与情绪）
+tools/batch31.json           扩展集词表（9 词 / 3 维度：知识与判断、转述与假装、坚持与推迟）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -108,6 +109,7 @@ node tools/sample.js --list tools/batch27.json --min-coverage 100  # 第二十�
 node tools/sample.js --list tools/batch28.json --min-coverage 100  # 第二十八批 9 词
 node tools/sample.js --list tools/batch29.json --min-coverage 100  # 第二十九批 9 词
 node tools/sample.js --list tools/batch30.json --min-coverage 100  # 第三十批 9 词
+node tools/sample.js --list tools/batch31.json --min-coverage 100  # 第三十一批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -119,9 +121,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三十二条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三十三条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -143,7 +145,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（四十三处值得注意的地方）
+## 设计取舍（四十四处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -672,6 +674,19 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     `would rather` 才接动词原形并用 than；`pleasure` 是持续的精神享受，`joy` 是爆发式情绪；
     `funny` 一定引发笑声（还能表示「奇怪」），`interesting` 只是吸引注意。中文「更喜欢/快乐/
     有意思」都很宽，英文按句式、强度和是否有笑声分。
+
+44. **「知道」和「会用」是两种东西** 第三十一批补学习词：`knowledge` 是知道多少、可以零散，
+    `literacy` 是够不够用、能不能判断——读过一百篇财经报道不等于能识破高息陷阱；
+    形容词 `literate` 才能修饰人（a literate population），名词 `literacy` 不能；`illiteracy`
+    是群体统计口径，说某个人不识字要用 `illiterate` 或委婉的 can't read or write。
+    中文「知识/识字」不分词性与统计口径，英文分。
+    第二条是**转述的三种力度**：`mention` 顺口提到就过，`bring up` 特意摆上桌等回应，
+    `quote` 逐字照搬并标出处，`borrow` 是把外来成分吸收进来长期用、通常不注出处。
+    中文「提一下/引用/借用」形似，英文按要不要展开、是否逐字、是否注来源分。
+    第三条是**三个容易串介词的动词**：`persist in doing` 是自己不停（执拗），
+    `insist on doing` 是要求别人；`postpone` 正式、宾语整块跟着走（postpone it），
+    `put off` 口语、代词必须夹中间（put it off）；`quit` 是彻底不干了（辞职、戒烟），
+    过去式同形，`stop` 只是不再继续，不能说 stop one's job。
 
 ## 扩展方向
 

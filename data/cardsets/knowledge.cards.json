@@ -1,0 +1,71 @@
+{
+  "headword": "knowledge",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「书架上一排排书落满灰」——知道得多、可以零散不保证会用的名词是？",
+      "answer": "knowledge",
+      "distractors": [
+        {
+          "word": "literacy",
+          "why_wrong": "literacy 是够不够用、能不能判断的能力；knowledge 只是知道多少"
+        },
+        {
+          "word": "information",
+          "why_wrong": "information 是尚未被人掌握的资料，knowledge 是已经学进脑子的"
+        },
+        {
+          "word": "wisdom",
+          "why_wrong": "wisdom 是判断与处世的智慧，比 knowledge 高一层"
+        }
+      ],
+      "grading": [
+        "是否给出 knowledge",
+        "是否体现知道多少",
+        "是否与 literacy 的能力义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She has good ____ of the local market.",
+      "answer": "knowledge",
+      "distractors": [
+        {
+          "word": "literacy",
+          "why_wrong": "literacy of the local market 不成立；literacy 说的是读写能力"
+        },
+        {
+          "word": "information",
+          "why_wrong": "good information of the market 搭配错误；information 用 about"
+        },
+        {
+          "word": "know",
+          "why_wrong": "know 是动词，不能作 has good 后面的名词"
+        }
+      ],
+      "grading": [
+        "knowledge of sth 的搭配",
+        "了解程度语义",
+        "没有误用 literacy"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她对本地市场很了解」，用 knowledge。",
+      "answer": "She has good knowledge of the local market.",
+      "distractors": [],
+      "grading": [
+        "knowledge of sth",
+        "知道而非会用",
+        "没有写成 literacy"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

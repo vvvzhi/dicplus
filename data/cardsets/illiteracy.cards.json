@@ -1,0 +1,71 @@
+{
+  "headword": "illiteracy",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「统计表上标红的那一栏百分比」——按群体统计「不识字」的名词是？",
+      "answer": "illiteracy",
+      "distractors": [
+        {
+          "word": "literacy",
+          "why_wrong": "literacy 是「会读写」，方向相反"
+        },
+        {
+          "word": "illiterate",
+          "why_wrong": "illiterate 是形容词；统计指标要用名词 illiteracy"
+        },
+        {
+          "word": "ignorance",
+          "why_wrong": "ignorance 是无知，不特指不识字"
+        }
+      ],
+      "grading": [
+        "是否给出 illiteracy",
+        "是否体现统计名词",
+        "是否与 illiterate 的形容词区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The government is trying to reduce adult ____.",
+      "answer": "illiteracy",
+      "distractors": [
+        {
+          "word": "illiterate",
+          "why_wrong": "reduce adult illiterate 不成立；reduce 后需名词"
+        },
+        {
+          "word": "literacy",
+          "why_wrong": "reduce adult literacy 意思反了；要降低的是文盲率"
+        },
+        {
+          "word": "ignorance",
+          "why_wrong": "adult ignorance 过于笼统，政策语境指不识字"
+        }
+      ],
+      "grading": [
+        "reduce + illiteracy 的动宾搭配",
+        "名词词性",
+        "没有写成 literacy"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「政府正努力降低成人文盲率」，用 illiteracy。",
+      "answer": "The government is trying to reduce adult illiteracy.",
+      "distractors": [],
+      "grading": [
+        "illiteracy 作名词宾语",
+        "群体统计口径",
+        "没有写成 illiterate"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

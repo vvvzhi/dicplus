@@ -1,0 +1,71 @@
+{
+  "headword": "quote",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一段话被套上引号，后面跟个小括号」——逐字照搬并标出处的动词是？",
+      "answer": "quote",
+      "distractors": [
+        {
+          "word": "borrow",
+          "why_wrong": "borrow 是把外来成分吸收进来长期用，通常不注出处"
+        },
+        {
+          "word": "mention",
+          "why_wrong": "mention 只是提一句，不要求逐字"
+        },
+        {
+          "word": "translate",
+          "why_wrong": "translate 是翻译，不是照搬原文"
+        }
+      ],
+      "grading": [
+        "是否给出 quote",
+        "是否体现逐字引用",
+        "是否与 borrow 的不注出处区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ a line from the report.",
+      "answer": "quoted",
+      "distractors": [
+        {
+          "word": "borrowed",
+          "why_wrong": "borrowed a line 不成立；借语言成分是 borrow 词，引用句子是 quote"
+        },
+        {
+          "word": "mentioned",
+          "why_wrong": "mentioned a line 不突出逐字照搬"
+        },
+        {
+          "word": "cite",
+          "why_wrong": "cite 更偏列出出处，且这里需要过去式 quoted"
+        }
+      ],
+      "grading": [
+        "quote + 具体引文",
+        "过去时 quoted",
+        "没有误用 borrowed"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她引用了报告里的一句话」，用 quote。",
+      "answer": "She quoted a line from the report.",
+      "distractors": [],
+      "grading": [
+        "quoted + 引文",
+        "逐字引用义",
+        "没有写成 borrowed"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

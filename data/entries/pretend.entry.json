@@ -1,0 +1,118 @@
+{
+  "headword": "pretend",
+  "pos_forms": [
+    {
+      "form": "pretended",
+      "tag": "past"
+    },
+    {
+      "form": "pretending",
+      "tag": "ing"
+    },
+    {
+      "form": "pretends",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/prɪˈtend/",
+    "amE": "/prɪˈtend/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "reporting and pretence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to behave as if something is true when it is not, often to deceive or to play",
+      "definition_zh": "假装（日常用语，可接 to do 或 that 从句）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "pretend to be",
+          "pretend that",
+          "pretend not to",
+          "just pretend"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He pretended to be surprised.",
+          "zh": "他假装很惊讶。",
+          "context": "叙述"
+        },
+        {
+          "en": "The children pretended that the box was a boat.",
+          "zh": "孩子们假装那个箱子是条船。",
+          "context": "游戏"
+        }
+      ],
+      "chunks": [
+        "pretend to be",
+        "pretend that",
+        "pretend not to",
+        "just pretend"
+      ],
+      "translation_type": "近义词",
+      "note": "pretend 是日常的「假装」，可接 to do 或 that 从句（pretend to be ill）；affect 是书面贬义，后面直接跟名词（affect an accent），不能接 to do。"
+    }
+  ],
+  "memory": {
+    "core_image": "小孩拿纸盒当船，一本正经地喊「开船了」。",
+    "mnemonic": {
+      "text": "pretend 的画面是「小孩拿纸盒当船一本正经喊开船」——日常的装，可以装给自己玩。affect 是书面的装，贬义，直接接名词（affect an accent），不能说 affect to be。中文「假装」一个词，英文按语域和后面接什么分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "act",
+        "fake",
+        "affect"
+      ],
+      "antonyms": [
+        "admit"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "pretence"
+      ],
+      "root_affix": "pre-（在前）+ tend（伸展）→ 在前面展开一层"
+    },
+    "contrast": [
+      {
+        "with": "affect",
+        "sense_id": "s1",
+        "distinction": "pretend 是日常的「假装」，可接 to do 或 that 从句（pretend to be ill）；affect 是书面贬义，后面直接跟名词（affect an accent），不能接 to do。",
+        "l1_interference": "*He affected to be surprised.* → He pretended to be surprised. / He affected surprise."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

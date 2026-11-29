@@ -1,0 +1,71 @@
+{
+  "headword": "literate",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一个人拿着纸一行行读下去」——修饰人或群体、表「会读写的」形容词是？",
+      "answer": "literate",
+      "distractors": [
+        {
+          "word": "literacy",
+          "why_wrong": "literacy 是名词，不能说 literacy people"
+        },
+        {
+          "word": "illiteracy",
+          "why_wrong": "illiteracy 是「不识字」的名词，且不能修饰人"
+        },
+        {
+          "word": "literature",
+          "why_wrong": "literature 是「文学」，与读写能力无关"
+        }
+      ],
+      "grading": [
+        "是否给出 literate",
+        "是否体现形容词词性",
+        "是否与 literacy 的名词区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The country has a highly ____ population.",
+      "answer": "literate",
+      "distractors": [
+        {
+          "word": "literacy",
+          "why_wrong": "literacy population 不成立；名词不能修饰 population"
+        },
+        {
+          "word": "illiteracy",
+          "why_wrong": "illiteracy population 同样不成立，且语义相反"
+        },
+        {
+          "word": "literature",
+          "why_wrong": "literature population 不成立；literature 是文学"
+        }
+      ],
+      "grading": [
+        "literate 修饰 population",
+        "形容词位置",
+        "没有误用 literacy"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这个国家的人口识字率很高」，用 literate。",
+      "answer": "The country has a highly literate population.",
+      "distractors": [],
+      "grading": [
+        "literate 作定语",
+        "识字能力义",
+        "没有写成 literacy"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

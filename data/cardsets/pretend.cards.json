@@ -1,0 +1,71 @@
+{
+  "headword": "pretend",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「小孩拿纸盒当船，一本正经喊开船」——日常表「假装」、可接 to do 的动词是？",
+      "answer": "pretend",
+      "distractors": [
+        {
+          "word": "affect",
+          "why_wrong": "affect 是书面贬义，后面直接跟名词，不能接 to do"
+        },
+        {
+          "word": "imagine",
+          "why_wrong": "imagine 是在脑中设想，不是对外表现出假象"
+        },
+        {
+          "word": "believe",
+          "why_wrong": "believe 是真的相信，与假装相反"
+        }
+      ],
+      "grading": [
+        "是否给出 pretend",
+        "是否体现日常假装",
+        "是否与 affect 的书面用法区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ to be surprised.",
+      "answer": "pretended",
+      "distractors": [
+        {
+          "word": "affected",
+          "why_wrong": "affected to be surprised 不成立；affect 后直接跟名词"
+        },
+        {
+          "word": "imagined",
+          "why_wrong": "imagined to be surprised 不表对外假装"
+        },
+        {
+          "word": "pretend",
+          "why_wrong": "叙述过去的事需过去式 pretended"
+        }
+      ],
+      "grading": [
+        "pretend to be + 形容词",
+        "过去时 pretended",
+        "没有误用 affected"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他假装很惊讶」，用 pretend。",
+      "answer": "He pretended to be surprised.",
+      "distractors": [],
+      "grading": [
+        "pretended to be 的结构",
+        "假装而非真信",
+        "没有写成 affected"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

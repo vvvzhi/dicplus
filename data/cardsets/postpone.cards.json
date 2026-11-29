@@ -1,0 +1,71 @@
+{
+  "headword": "postpone",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「日程表上一行被划掉，往后挪一格」——正式、宾语不拆开的「推迟」是？",
+      "answer": "postpone",
+      "distractors": [
+        {
+          "word": "put off",
+          "why_wrong": "put off 是口语，代词宾语还必须夹在中间（put it off）"
+        },
+        {
+          "word": "cancel",
+          "why_wrong": "cancel 是取消，不是往后挪"
+        },
+        {
+          "word": "delay",
+          "why_wrong": "delay 多指被动耽搁；有计划的改期用 postpone"
+        }
+      ],
+      "grading": [
+        "是否给出 postpone",
+        "是否体现正式改期",
+        "是否与 put off 的结构区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We ____ the meeting until Friday.",
+      "answer": "postponed",
+      "distractors": [
+        {
+          "word": "postponed off",
+          "why_wrong": "postpone 不与 off 搭配；取消才是 call off"
+        },
+        {
+          "word": "put off",
+          "why_wrong": "put off 也成立但口语；这里正式语境用 postponed"
+        },
+        {
+          "word": "cancelled",
+          "why_wrong": "cancelled until Friday 逻辑不通；取消就没有周五了"
+        }
+      ],
+      "grading": [
+        "postpone + 事件 + until",
+        "过去时 postponed",
+        "没有与 off 叠用"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我们把会议推迟到周五」，用 postpone。",
+      "answer": "We postponed the meeting until Friday.",
+      "distractors": [],
+      "grading": [
+        "postponed + 事件 + until",
+        "改期而非取消",
+        "没有写成 put off"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

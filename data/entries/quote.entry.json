@@ -1,0 +1,119 @@
+{
+  "headword": "quote",
+  "pos_forms": [
+    {
+      "form": "quoted",
+      "tag": "past"
+    },
+    {
+      "form": "quoting",
+      "tag": "ing"
+    },
+    {
+      "form": "quotes",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kwəʊt/",
+    "amE": "/kwoʊt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "reporting and pretence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to repeat someone else's exact words and say where they came from",
+      "definition_zh": "引用、引述（逐字照搬并说明出处）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "quote sb",
+          "quote from sth",
+          "be quoted as saying",
+          "quote a source"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She quoted a line from the report.",
+          "zh": "她引用了报告里的一句话。",
+          "context": "写作"
+        },
+        {
+          "en": "The minister was quoted as saying the plan would fail.",
+          "zh": "报道引述部长的话说这个计划会失败。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "quote sb",
+        "quote from sth",
+        "be quoted as saying",
+        "quote a source"
+      ],
+      "translation_type": "近义词",
+      "note": "borrow 是把外来成分吸收进自己的体系，长期使用、通常不注出处；quote 是逐字引用并标明来源。语言学讨论外来词只用 borrow。"
+    }
+  ],
+  "memory": {
+    "core_image": "一段话被套上引号，后面跟一个小括号。",
+    "mnemonic": {
+      "text": "quote 的画面是「一段话被套上引号，后面跟一个小括号」——逐字照搬还要交代出处。borrow 是「把别人的东西吸收进来长期用」，语言里的外来词就是借来的，不写出处。中文「引用/借用」形似，英文看是否逐字、是否标来源。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "cite",
+        "repeat",
+        "borrow"
+      ],
+      "antonyms": [
+        "paraphrase"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "quotation",
+        "quotation marks"
+      ],
+      "root_affix": "quot（多少、第几）→ 标出第几行"
+    },
+    "contrast": [
+      {
+        "with": "borrow",
+        "sense_id": "s1",
+        "distinction": "borrow 是把外来成分吸收进自己的体系，长期使用、通常不注出处；quote 是逐字引用并标明来源。语言学讨论外来词只用 borrow。",
+        "l1_interference": "*This idiom is quoted from Chinese.* → This idiom is borrowed from Chinese."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+1+3+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

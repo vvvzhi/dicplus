@@ -1,0 +1,117 @@
+{
+  "headword": "quit",
+  "pos_forms": [
+    {
+      "form": "quit",
+      "tag": "past"
+    },
+    {
+      "form": "quitting",
+      "tag": "ing"
+    },
+    {
+      "form": "quits",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kwɪt/",
+    "amE": "/kwɪt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "persistence and delay",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to leave a job or stop a habit completely and for good",
+      "definition_zh": "辞职、彻底戒掉（决绝，多用于工作和习惯；过去式同形）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "quit a job",
+          "quit smoking",
+          "quit doing sth",
+          "quit school"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He quit his job last month.",
+          "zh": "他上个月辞了职。",
+          "context": "职场"
+        },
+        {
+          "en": "She quit smoking three years ago.",
+          "zh": "她三年前戒了烟。",
+          "context": "健康"
+        }
+      ],
+      "chunks": [
+        "quit a job",
+        "quit smoking",
+        "quit doing sth",
+        "quit school"
+      ],
+      "translation_type": "近义词",
+      "note": "quit 是「彻底不干了」，多用于辞职、戒除习惯，语气决绝；stop 只是「不再继续」，可临时可永久。quit one's job 不能是 stop one's job。"
+    }
+  ],
+  "memory": {
+    "core_image": "工牌往桌上一放，转身出门。",
+    "mnemonic": {
+      "text": "quit 的画面是「工牌往桌上一放转身出门」——彻底不干了，辞职、戒烟都用它。stop 是「停下来」，可以只是暂停，也可以只是不再做某动作，但不能说 stop one's job。中文「不干了」和「停」都轻，英文按是不是彻底离开分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "resign",
+        "give up",
+        "stop"
+      ],
+      "antonyms": [
+        "continue",
+        "stay on"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "quit（清偿、了结，古法语 quiter）"
+    },
+    "contrast": [
+      {
+        "with": "stop",
+        "sense_id": "s1",
+        "distinction": "quit 是「彻底不干了」，多用于辞职、戒除习惯，语气决绝；stop 只是「不再继续」，可临时可永久。quit smoking 与 stop smoking 都可，但 quit one's job 不能是 stop one's job。",
+        "l1_interference": "*He stopped his job last month.* → He quit his job last month."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

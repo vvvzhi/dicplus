@@ -1,0 +1,106 @@
+{
+  "headword": "knowledge",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈnɒlɪdʒ/",
+    "amE": "/ˈnɑːlɪdʒ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "learning and judgement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the facts and information that a person has learned, which may be scattered and need not be usable in practice",
+      "definition_zh": "知识、所知（知道多少，可以是零散的信息，不保证会用）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a lot of knowledge",
+          "knowledge of sth",
+          "to my knowledge",
+          "general knowledge"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He has a lot of knowledge about finance but still got cheated.",
+          "zh": "他懂不少金融知识，却还是被骗了。",
+          "context": "评论"
+        },
+        {
+          "en": "She has good knowledge of the local market.",
+          "zh": "她对本地市场很了解。",
+          "context": "商务"
+        }
+      ],
+      "chunks": [
+        "a lot of knowledge",
+        "knowledge of sth",
+        "to my knowledge",
+        "general knowledge"
+      ],
+      "translation_type": "近义词",
+      "note": "knowledge 是知道多少，可以很零散；literacy 是够不够用、能不能判断。读过一百篇财经报道不等于有 financial literacy，能识破一个高息陷阱才算。"
+    }
+  ],
+  "memory": {
+    "core_image": "书架上一排排书，灰尘落满。",
+    "mnemonic": {
+      "text": "knowledge 的画面是「书架上一排排书」——知道的东西多，但不一定拿得出来用。literacy 是「会不会用、能不能判断」的能力。中文「知识/素养」常混，英文按囤了多少还是能不能用来分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "information",
+        "learning",
+        "understanding"
+      ],
+      "antonyms": [
+        "ignorance"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "know",
+        "knowledgeable"
+      ],
+      "root_affix": "know（知道）+ -ledge（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "literacy",
+        "sense_id": "s1",
+        "distinction": "knowledge 是知道多少，可以很零散；literacy 是够不够用、能不能判断。He has a lot of financial knowledge 只是读得多，有 financial literacy 才能识破高息陷阱。",
+        "l1_interference": "*He has a lot of financial knowledge, so he will not be cheated.* → He has enough financial literacy to spot a bad loan."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
