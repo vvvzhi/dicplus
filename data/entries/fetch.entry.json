@@ -1,0 +1,116 @@
+{
+  "headword": "fetch",
+  "pos_forms": [
+    {
+      "form": "fetched",
+      "tag": "past"
+    },
+    {
+      "form": "fetching",
+      "tag": "ing"
+    },
+    {
+      "form": "fetches",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/fetʃ/",
+    "amE": "/fetʃ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "movement and arrival",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to go to a place, get something, and bring it back",
+      "definition_zh": "去取来、拿来（一个来回：去了再带回来）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "fetch sb sth",
+          "fetch sth from",
+          "go and fetch",
+          "fetch a doctor"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Can you fetch my umbrella from the bedroom?",
+          "zh": "你能去卧室把伞拿来吗？",
+          "context": "日常"
+        },
+        {
+          "en": "She went to fetch a doctor.",
+          "zh": "她去请医生了。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "fetch sb sth",
+        "fetch sth from",
+        "go and fetch",
+        "fetch a doctor"
+      ],
+      "translation_type": "近义词",
+      "note": "fetch 是「去取了再回来」，一个来回；bring 只描述朝这边移动这一段。中文「去把伞拿来」是 fetch，不是 bring。"
+    }
+  ],
+  "memory": {
+    "core_image": "出去一趟把伞带回来。",
+    "mnemonic": {
+      "text": "fetch 的画面是「出去一趟，再把东西带回来」——一个完整来回。bring 只是「朝这边带过来」，不要求先出去那一趟。中文「拿来」把两个动作合成一个词，英文按有没有来回分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "bring",
+        "get",
+        "retrieve"
+      ],
+      "antonyms": [
+        "take away"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "fet（去，古英语 fetian）+ -ch"
+    },
+    "contrast": [
+      {
+        "with": "bring",
+        "sense_id": "s1",
+        "distinction": "fetch 是「去取了再回来」，一个来回；bring 只描述朝这边移动这一段。中文「去把伞拿来」是 fetch，不是 bring。",
+        "l1_interference": "*Can you bring my umbrella from the bedroom?*（要对方走一趟）→ Can you fetch my umbrella from the bedroom?"
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(2+1+2+2+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

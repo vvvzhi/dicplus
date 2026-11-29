@@ -1,0 +1,111 @@
+{
+  "headword": "interest",
+  "pos_forms": [
+    {
+      "form": "interests",
+      "tag": "plural"
+    },
+    {
+      "form": "interested",
+      "tag": "adj"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈɪntrəst/",
+    "amE": "/ˈɪntrəst/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "lending and finance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "money paid regularly for the use of borrowed money, in addition to paying it back",
+      "definition_zh": "利息（为借钱而额外付的钱，与本金配套）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "pay interest",
+          "principal and interest",
+          "high interest",
+          "interest rate"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The monthly payment covers the interest but not the principal.",
+          "zh": "每月还款只付了利息，没还本金。",
+          "context": "贷款"
+        },
+        {
+          "en": "The loan carries a high interest rate.",
+          "zh": "这笔贷款利率很高。",
+          "context": "金融"
+        }
+      ],
+      "chunks": [
+        "pay interest",
+        "principal and interest",
+        "interest rate",
+        "high interest"
+      ],
+      "translation_type": "近义词",
+      "note": "principal 是本金，interest 是利息，两者是配套概念（principal and interest）。中文「还本付息」不能笼统译成 repay the loan。"
+    }
+  ],
+  "memory": {
+    "core_image": "账本上本金和利息分两行写。",
+    "mnemonic": {
+      "text": "interest 的画面是「账本上本金和利息分两行」——借的钱是 principal，多付的是 interest。中文「还款」不说是还本金还是利息，英文必须分清。interest 还有「兴趣」义，金融场景靠搭配（interest rate）识别。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "yield",
+        "return"
+      ],
+      "antonyms": [
+        "principal"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "inter-（在……之间）+ est（与「是」相关）→ 在期间产生的收益"
+    },
+    "contrast": [
+      {
+        "with": "principal",
+        "sense_id": "s1",
+        "distinction": "principal 是本金，interest 是利息，两者是配套概念（principal and interest）。说 repay the interest 只还了利息，本金还在。",
+        "l1_interference": "*The monthly payment covers the interest but not the loan.* → The monthly payment covers the interest but not the principal."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+3+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

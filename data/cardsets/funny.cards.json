@@ -1,0 +1,71 @@
+{
+  "headword": "funny",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「有人笑出声」——一定引发笑声的形容词是？",
+      "answer": "funny",
+      "distractors": [
+        {
+          "word": "interesting",
+          "why_wrong": "interesting 只表吸引注意，可能一个笑点都没有"
+        },
+        {
+          "word": "happy",
+          "why_wrong": "happy 描述人的心情，不描述让人发笑的内容"
+        },
+        {
+          "word": "boring",
+          "why_wrong": "boring 是无聊，与发笑相反"
+        }
+      ],
+      "grading": [
+        "是否给出 funny",
+        "是否体现引发笑声",
+        "是否与 interesting 的吸引注意区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He told a ____ story at dinner.",
+      "answer": "funny",
+      "distractors": [
+        {
+          "word": "interesting",
+          "why_wrong": "a interesting story 冠词也错；且这里强调逗笑，用 funny"
+        },
+        {
+          "word": "happy",
+          "why_wrong": "a happy story 是「结局圆满的故事」，不表逗人笑"
+        },
+        {
+          "word": "boring",
+          "why_wrong": "boring story 与 dinner 上的气氛相反"
+        }
+      ],
+      "grading": [
+        "a funny story 的搭配",
+        "逗笑语义",
+        "没有写成 interesting"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他在晚饭上讲了个好笑的故事」，用 funny。",
+      "answer": "He told a funny story at dinner.",
+      "distractors": [],
+      "grading": [
+        "a funny + 名词",
+        "引发笑声",
+        "没有写成 interesting"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

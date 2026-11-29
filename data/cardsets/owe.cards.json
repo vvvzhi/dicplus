@@ -1,0 +1,71 @@
+{
+  "headword": "owe",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「账本上还有一笔没划掉的欠款」——表持续「欠着」的动词是？",
+      "answer": "owe",
+      "distractors": [
+        {
+          "word": "borrow",
+          "why_wrong": "borrow 是「把东西借到手」的动作；欠着不还是 owe 的状态"
+        },
+        {
+          "word": "lend",
+          "why_wrong": "lend 是把钱借出去的动作，方向与「欠」相反"
+        },
+        {
+          "word": "pay",
+          "why_wrong": "pay 是还钱，owe 是还没还"
+        }
+      ],
+      "grading": [
+        "是否给出 owe",
+        "是否体现持续欠款状态",
+        "是否与 borrow 的动作义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "You ____ me 200 yuan.",
+      "answer": "owe",
+      "distractors": [
+        {
+          "word": "borrow",
+          "why_wrong": "borrow me 200 yuan 的方向错了；「你欠我」用 owe"
+        },
+        {
+          "word": "lend",
+          "why_wrong": "lend me 200 yuan 是「借给我」，意思相反"
+        },
+        {
+          "word": "pay",
+          "why_wrong": "pay me 200 yuan 是「付给我」，不表欠款状态"
+        }
+      ],
+      "grading": [
+        "owe sb + 金额的结构",
+        "欠款状态",
+        "没有误用 borrow"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「你欠我两百块」，用 owe。",
+      "answer": "You owe me 200 yuan.",
+      "distractors": [],
+      "grading": [
+        "owe sb money 的结构",
+        "欠款而非借入",
+        "没有写成 borrow"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

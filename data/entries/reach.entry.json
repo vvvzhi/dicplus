@@ -1,0 +1,117 @@
+{
+  "headword": "reach",
+  "pos_forms": [
+    {
+      "form": "reached",
+      "tag": "past"
+    },
+    {
+      "form": "reaching",
+      "tag": "ing"
+    },
+    {
+      "form": "reaches",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/riːtʃ/",
+    "amE": "/riːtʃ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "movement and arrival",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to arrive at a place; to succeed in getting to a destination",
+      "definition_zh": "到达（强调结果：已经到了）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "reach the station",
+          "reach an agreement",
+          "reach a decision",
+          "reach out"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The train has reached the station and stopped.",
+          "zh": "火车已经到站停下了。",
+          "context": "交通"
+        },
+        {
+          "en": "They finally reached an agreement.",
+          "zh": "他们终于达成了协议。",
+          "context": "谈判"
+        }
+      ],
+      "chunks": [
+        "reach the station",
+        "reach an agreement",
+        "reach a decision",
+        "reach out"
+      ],
+      "translation_type": "近义词",
+      "note": "approach 作动词是「接近」的过程，还没到；reach 是「到达」的结果，已经到了。"
+    }
+  ],
+  "memory": {
+    "core_image": "手碰到门把手——到了。",
+    "mnemonic": {
+      "text": "reach 的画面是「手碰到门把手」——已经到了。approach 是「朝门走过去」，还在路上。中文「接近/到达」常混，英文按过程还是结果分；reach 还能搭配 agreement，表「谈成了」。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "arrive at",
+        "get to",
+        "attain"
+      ],
+      "antonyms": [
+        "leave",
+        "depart"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "re-（再）+ ach（到达，古英语 rǣcan）"
+    },
+    "contrast": [
+      {
+        "with": "approach",
+        "sense_id": "s1",
+        "distinction": "approach 作动词是「接近」的过程，还没到；reach 是「到达」的结果，已经到了。火车 nearing the station 是 approaching，进站停下才是 reaching the station。",
+        "l1_interference": "*The train has approached the station and stopped.* → The train has reached the station and stopped."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+2+2+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

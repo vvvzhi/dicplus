@@ -1,0 +1,112 @@
+{
+  "headword": "pleasure",
+  "pos_forms": [
+    {
+      "form": "pleasures",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈpleʒə/",
+    "amE": "/ˈpleʒər/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "preference and emotion",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the feeling of enjoyment or satisfaction from an activity or experience",
+      "definition_zh": "愉快、享受（偏感官或活动的满足）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "the pleasure of",
+          "with pleasure",
+          "my pleasure",
+          "take pleasure in"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It gives me great pleasure to read in the evening.",
+          "zh": "晚上读书给我很大享受。",
+          "context": "描述感受"
+        },
+        {
+          "en": "She smiled with pleasure.",
+          "zh": "她愉快地笑了。",
+          "context": "描写"
+        }
+      ],
+      "chunks": [
+        "the pleasure of",
+        "with pleasure",
+        "my pleasure",
+        "take pleasure in"
+      ],
+      "translation_type": "近义词",
+      "note": "pleasure 指「愉快、享受」，偏感官或活动的满足（the pleasure of reading）；joy 更强烈、更像情绪爆发。"
+    }
+  ],
+  "memory": {
+    "core_image": "靠在椅子上慢慢翻书。",
+    "mnemonic": {
+      "text": "pleasure 的画面是「靠在椅子上慢慢翻书」——安静、持续的享受。joy 是「重逢那一刻跳起来」——强烈、爆发。中文「快乐」两级都管，英文按强度分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "enjoyment",
+        "delight",
+        "joy"
+      ],
+      "antonyms": [
+        "pain",
+        "displeasure"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "pleasant",
+        "pleased"
+      ],
+      "root_affix": "pleas（取悦）+ -ure（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "joy",
+        "sense_id": "s1",
+        "distinction": "pleasure 指「愉快、享受」，偏感官或活动的满足（the pleasure of reading）；joy 更强烈、更像情绪爆发。读书的快乐是 pleasure，重逢那一刻是 joy。",
+        "l1_interference": "*It gives me great joy to read in the evening.*（享受）→ It gives me great pleasure to read in the evening."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

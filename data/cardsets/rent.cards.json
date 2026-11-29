@@ -1,0 +1,71 @@
+{
+  "headword": "rent",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「把钥匙和租金一起递给柜台」——付钱换一段时间使用权的动词是？",
+      "answer": "rent",
+      "distractors": [
+        {
+          "word": "borrow",
+          "why_wrong": "borrow 是免费借、要还本人；付钱给商家用一段时间是 rent"
+        },
+        {
+          "word": "lend",
+          "why_wrong": "lend 是借出，方向相反"
+        },
+        {
+          "word": "hire",
+          "why_wrong": "hire 多用于雇人或短期租设备，英式用法；通用「租房租车」用 rent"
+        }
+      ],
+      "grading": [
+        "是否给出 rent",
+        "是否体现付钱租用",
+        "是否与 borrow 的免费借区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ a car for three days.",
+      "answer": "rented",
+      "distractors": [
+        {
+          "word": "borrowed",
+          "why_wrong": "borrowed a car from the rental company 不地道；向商家付钱用 rented"
+        },
+        {
+          "word": "lent",
+          "why_wrong": "lent a car 是借出，方向相反"
+        },
+        {
+          "word": "rent",
+          "why_wrong": "for three days 指过去的一段时间，应用过去式 rented"
+        }
+      ],
+      "grading": [
+        "rent + 物 + for + 时长",
+        "过去时 rented",
+        "没有误用 borrowed"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我租了辆车三天」，用 rent。",
+      "answer": "I rented a car for three days.",
+      "distractors": [],
+      "grading": [
+        "rented + 物 + for + 时长",
+        "付钱租用",
+        "没有写成 borrowed"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "fetch",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「出去一趟，再把东西带回来」——一个来回的动词是？",
+      "answer": "fetch",
+      "distractors": [
+        {
+          "word": "bring",
+          "why_wrong": "bring 只描述朝这边带过来这一段，不要求先出去一趟"
+        },
+        {
+          "word": "take",
+          "why_wrong": "take 是带走、拿到别处去，方向与「带回来」相反"
+        },
+        {
+          "word": "carry",
+          "why_wrong": "carry 只描述搬运的动作，不含「去了再回来」"
+        }
+      ],
+      "grading": [
+        "是否给出 fetch",
+        "是否体现完整来回",
+        "是否与 bring 的单程区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Can you ____ my umbrella from the bedroom?",
+      "answer": "fetch",
+      "distractors": [
+        {
+          "word": "bring",
+          "why_wrong": "from the bedroom 要求对方走一趟再回来，用 fetch；bring 不突出这一趟"
+        },
+        {
+          "word": "take",
+          "why_wrong": "take 是拿走，方向相反"
+        },
+        {
+          "word": "carry",
+          "why_wrong": "carry 只表搬运动作，不表去取回"
+        }
+      ],
+      "grading": [
+        "fetch sth from + 地点",
+        "一个来回的语义",
+        "没有写成 bring"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「你能去卧室把伞拿来吗」，用 fetch。",
+      "answer": "Can you fetch my umbrella from the bedroom?",
+      "distractors": [],
+      "grading": [
+        "fetch + 东西 + from + 地点",
+        "来回取回",
+        "没有写成 bring"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

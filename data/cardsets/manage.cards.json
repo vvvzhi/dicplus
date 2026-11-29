@@ -1,0 +1,71 @@
+{
+  "headword": "manage",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「坐在办公室看报表做决策」——强调职责与决策、偏书面的「管理」是？",
+      "answer": "manage",
+      "distractors": [
+        {
+          "word": "run",
+          "why_wrong": "run 偏口语、强调实际操持；大型机构的管理层常说 manage"
+        },
+        {
+          "word": "control",
+          "why_wrong": "control 是控制、掌握，不表负责一个组织的运营"
+        },
+        {
+          "word": "lead",
+          "why_wrong": "lead 是带领人，manage 侧重对组织与事务负责"
+        }
+      ],
+      "grading": [
+        "是否给出 manage",
+        "是否体现职责与决策",
+        "是否与 run 的实操义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ a large department.",
+      "answer": "manages",
+      "distractors": [
+        {
+          "word": "runs",
+          "why_wrong": "runs a department 偏口语；正式语境说 manages a department"
+        },
+        {
+          "word": "controls",
+          "why_wrong": "controls a department 意味压制，不是负责其运营"
+        },
+        {
+          "word": "manage",
+          "why_wrong": "主语 She 是第三人称单数，需 manages"
+        }
+      ],
+      "grading": [
+        "manage + 组织名词",
+        "第三人称单数形式",
+        "没有写成 runs"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她管理一个大部门」，用 manage。",
+      "answer": "She manages a large department.",
+      "distractors": [],
+      "grading": [
+        "manages + 部门",
+        "职责与决策语义",
+        "没有写成 runs"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

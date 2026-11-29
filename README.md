@@ -69,6 +69,7 @@ tools/batch26.json           扩展集词表（9 词 / 3 维度：时间参照�
 tools/batch27.json           扩展集词表（9 词 / 3 维度：空间与位置、程度与限定、认知与传达）
 tools/batch28.json           扩展集词表（9 词 / 3 维度：频率与概括、言语与关系、行为与应对）
 tools/batch29.json           扩展集词表（9 词 / 3 维度：性格与目标、物品与凭证、表达与感受）
+tools/batch30.json           扩展集词表（9 词 / 3 维度：到达与取得、借还与金融、偏好与情绪）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -106,6 +107,7 @@ node tools/sample.js --list tools/batch26.json --min-coverage 100  # 第二十�
 node tools/sample.js --list tools/batch27.json --min-coverage 100  # 第二十七批 9 词
 node tools/sample.js --list tools/batch28.json --min-coverage 100  # 第二十八批 9 词
 node tools/sample.js --list tools/batch29.json --min-coverage 100  # 第二十九批 9 词
+node tools/sample.js --list tools/batch30.json --min-coverage 100  # 第三十批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -117,9 +119,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三十一条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三十二条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -141,7 +143,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（四十二处值得注意的地方）
+## 设计取舍（四十三处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -657,6 +659,19 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     第三条是**一个词的两张脸必须在义项层拆开**：`affected` 主语是地区时是「受影响的」，
     主语是人的举止时是「做作的」；`as though` 与 `as if` 同义但更书面；
     `pay` 两条公式 pay + 钱、pay for + 东西，价格由 for 引出时动词是 sell / buy。
+
+43. **「到 / 取 / 管」要先问是过程还是结果、单程还是来回** 第三十批补动作动词：`reach` 是
+    到达的结果（还接 agreement / decision），`approach` 是接近的过程；`fetch` 是出去再回来的
+    一个完整来回，`bring` 只说朝这边带来；`manage` 偏书面、讲职责与决策，`run` 口语、讲实际
+    操持。中文「到/拿/管」都不挑，英文先定终点、路径和语域。
+    第二条是**欠、租、息都要看时间点和方向**：`owe` 是「欠着没还」的状态，`borrow` 是借钱到手
+    那一下的动作；`rent` 付钱给商家租用、还的是同类物，`borrow` 免费借、还的是原件；`interest`
+    与 `principal` 是配套的利息与本金，中文「还贷」不说是哪一笔。中文「借」一个词管两个方向，
+    英文按动作与状态、免费与付费分开。
+    第三条是**偏好与情绪要按结构和强度落地**：`prefer` 用 prefer A to B 与 to do / -ing，
+    `would rather` 才接动词原形并用 than；`pleasure` 是持续的精神享受，`joy` 是爆发式情绪；
+    `funny` 一定引发笑声（还能表示「奇怪」），`interesting` 只是吸引注意。中文「更喜欢/快乐/
+    有意思」都很宽，英文按句式、强度和是否有笑声分。
 
 ## 扩展方向
 

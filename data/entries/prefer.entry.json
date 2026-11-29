@@ -1,0 +1,118 @@
+{
+  "headword": "prefer",
+  "pos_forms": [
+    {
+      "form": "preferred",
+      "tag": "past"
+    },
+    {
+      "form": "preferring",
+      "tag": "ing"
+    },
+    {
+      "form": "prefers",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/prɪˈfɜː/",
+    "amE": "/prɪˈfɜːr/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "preference and emotion",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to like one person or thing more than another",
+      "definition_zh": "更喜欢、宁愿（prefer A to B；prefer to do）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "prefer A to B",
+          "prefer to do",
+          "prefer doing",
+          "would prefer"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I prefer tea to coffee.",
+          "zh": "比起咖啡我更喜欢茶。",
+          "context": "日常"
+        },
+        {
+          "en": "She prefers to stay at home.",
+          "zh": "她宁愿待在家里。",
+          "context": "偏好"
+        }
+      ],
+      "chunks": [
+        "prefer A to B",
+        "prefer to do",
+        "prefer doing",
+        "would prefer"
+      ],
+      "translation_type": "近义词",
+      "note": "would rather 后接动词原形，prefer 后接 to do 或 -ing（prefer A to B）；比较词也不同：would rather ... than ...，prefer ... to ...。"
+    }
+  ],
+  "memory": {
+    "core_image": "两只手各拿一个，把更想要的那个留下。",
+    "mnemonic": {
+      "text": "prefer 的画面是「两手各拿一个，把更想要的留下」——要比较就用 to（prefer A to B），要接动词用 to do 或 -ing。would rather 才接动词原形，比较用 than。中文「宁愿/更喜欢」都轻，英文靠结构分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "would rather",
+        "favour",
+        "like better"
+      ],
+      "antonyms": [
+        "dislike"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "preference"
+      ],
+      "root_affix": "pre-（在前）+ fer（拿、带）"
+    },
+    "contrast": [
+      {
+        "with": "rather",
+        "sense_id": "s1",
+        "distinction": "would rather 后接动词原形，prefer 后接 to do 或 -ing（prefer A to B）；比较词也不同：would rather ... than ...，prefer ... to ...。",
+        "l1_interference": "*I'd rather to stay at home.* → I'd rather stay at home. / I prefer to stay at home."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

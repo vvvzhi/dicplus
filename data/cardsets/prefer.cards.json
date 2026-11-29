@@ -1,0 +1,71 @@
+{
+  "headword": "prefer",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「两手各拿一个，把更想要的留下」——接 to 比较、接 to do 的「更喜欢」是？",
+      "answer": "prefer",
+      "distractors": [
+        {
+          "word": "rather",
+          "why_wrong": "would rather 后接动词原形、比较用 than；prefer 用 to do 与 to"
+        },
+        {
+          "word": "like",
+          "why_wrong": "like 不表示两者比较，要比较得用 like better 或 prefer"
+        },
+        {
+          "word": "enjoy",
+          "why_wrong": "enjoy 后接动名词，且不表两者取一的比较"
+        }
+      ],
+      "grading": [
+        "是否给出 prefer",
+        "是否体现两者比较",
+        "是否与 would rather 的结构区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ tea to coffee.",
+      "answer": "prefer",
+      "distractors": [
+        {
+          "word": "rather",
+          "why_wrong": "rather 不能这样用；要 would rather have tea than coffee"
+        },
+        {
+          "word": "like",
+          "why_wrong": "like tea to coffee 不成立；比较要用 prefer A to B"
+        },
+        {
+          "word": "enjoy",
+          "why_wrong": "enjoy tea to coffee 不成立；enjoy 不接 to 比较"
+        }
+      ],
+      "grading": [
+        "prefer A to B 的结构",
+        "比较语义",
+        "没有误用 rather"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「比起咖啡我更喜欢茶」，用 prefer。",
+      "answer": "I prefer tea to coffee.",
+      "distractors": [],
+      "grading": [
+        "prefer A to B",
+        "比较取一",
+        "没有写成 rather than"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

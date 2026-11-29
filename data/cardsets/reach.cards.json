@@ -1,0 +1,71 @@
+{
+  "headword": "reach",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「手碰到门把手」——强调结果「已经到了」的动词是？",
+      "answer": "reach",
+      "distractors": [
+        {
+          "word": "approach",
+          "why_wrong": "approach 是「朝某处走近」的过程，还在路上；已经到站要用 reach"
+        },
+        {
+          "word": "arrive",
+          "why_wrong": "arrive 必须接 at / in；直接接地点名词的动词是 reach"
+        },
+        {
+          "word": "leave",
+          "why_wrong": "leave 是离开，与到达方向相反"
+        }
+      ],
+      "grading": [
+        "是否给出 reach",
+        "是否体现到达的结果",
+        "是否与 approach 的过程区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The train has ____ the station and stopped.",
+      "answer": "reached",
+      "distractors": [
+        {
+          "word": "arrived",
+          "why_wrong": "arrived 后必须加 at（arrived at the station），不能直接接宾语"
+        },
+        {
+          "word": "approached",
+          "why_wrong": "approached 是接近，与 and stopped 的「已经到站」矛盾"
+        },
+        {
+          "word": "got",
+          "why_wrong": "got the station 不成立；get 要加 to（got to the station）"
+        }
+      ],
+      "grading": [
+        "reach + 地点名词的结构",
+        "现在完成时 has reached",
+        "没有误用 arrive at"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「火车已经到站停下了」，用 reach。",
+      "answer": "The train has reached the station and stopped.",
+      "distractors": [],
+      "grading": [
+        "has reached 的完成时",
+        "到达的完成状态",
+        "没有写成 approached"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

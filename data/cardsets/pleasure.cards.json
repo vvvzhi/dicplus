@@ -1,0 +1,71 @@
+{
+  "headword": "pleasure",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「靠在椅子上慢慢翻书」——安静持续的享受用哪个名词？",
+      "answer": "pleasure",
+      "distractors": [
+        {
+          "word": "joy",
+          "why_wrong": "joy 更强烈、更像情绪爆发；读书这种持续享受用 pleasure"
+        },
+        {
+          "word": "fun",
+          "why_wrong": "fun 偏活动热闹、好玩，不表安静的精神满足"
+        },
+        {
+          "word": "happiness",
+          "why_wrong": "happiness 是整体幸福状态，不指某项活动带来的满足"
+        }
+      ],
+      "grading": [
+        "是否给出 pleasure",
+        "是否体现持续的享受",
+        "是否与 joy 的爆发义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It gives me great ____ to read in the evening.",
+      "answer": "pleasure",
+      "distractors": [
+        {
+          "word": "joy",
+          "why_wrong": "great joy to read 偏强烈情绪；持续的精神享受用 pleasure"
+        },
+        {
+          "word": "fun",
+          "why_wrong": "great fun to read 偏「好玩」，不适合安静读书"
+        },
+        {
+          "word": "pleased",
+          "why_wrong": "pleased 是形容词，不能作 gives me great 后面的名词"
+        }
+      ],
+      "grading": [
+        "give sb great pleasure 的搭配",
+        "持续享受语义",
+        "没有写成 joy"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「晚上读书给我很大享受」，用 pleasure。",
+      "answer": "It gives me great pleasure to read in the evening.",
+      "distractors": [],
+      "grading": [
+        "give sb great pleasure 的结构",
+        "享受而非爆发",
+        "没有写成 joy"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

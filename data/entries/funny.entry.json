@@ -1,0 +1,115 @@
+{
+  "headword": "funny",
+  "pos_forms": [
+    {
+      "form": "funnier",
+      "tag": "comp"
+    },
+    {
+      "form": "funniest",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈfʌni/",
+    "amE": "/ˈfʌni/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "preference and emotion",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "causing laughter or amusement; also, in some contexts, strange or suspicious",
+      "definition_zh": "好笑的、逗人笑的；也可指「奇怪的、不对劲的」",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a funny story",
+          "funny enough",
+          "feel funny",
+          "that's funny"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He told a funny story at dinner.",
+          "zh": "他在晚饭上讲了个好笑的故事。",
+          "context": "日常"
+        },
+        {
+          "en": "I feel funny about the whole situation.",
+          "zh": "我对整件事觉得有点不对劲。",
+          "context": "表达疑虑"
+        }
+      ],
+      "chunks": [
+        "a funny story",
+        "funny enough",
+        "feel funny",
+        "that's funny"
+      ],
+      "translation_type": "近义词",
+      "note": "funny 是「好笑的、逗人笑的」，一定引发笑声；interesting 只是吸引注意，可能是严肃的。另外 funny 还可表示「奇怪的」。"
+    }
+  ],
+  "memory": {
+    "core_image": "有人笑出声——好笑；也有人皱眉——奇怪。",
+    "mnemonic": {
+      "text": "funny 的画面是「有人笑出声」——好笑；还有一张脸是「皱眉觉得奇怪」（feel funny）。interesting 只是「内容吸引人」，可能一个笑点都没有。中文「有意思」两义都通，英文按有没有笑声分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "amusing",
+        "comical",
+        "odd"
+      ],
+      "antonyms": [
+        "serious",
+        "boring"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "fun"
+      ],
+      "root_affix": "fun（乐趣）+ -y（形容词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "interesting",
+        "sense_id": "s1",
+        "distinction": "funny 是「好笑的、逗人笑的」，一定引发笑声；interesting 只是吸引注意，可能是严肃的。讲一个笑话用 funny，聊一个话题用 interesting。",
+        "l1_interference": "*The lecture was very funny and I learned a lot.*（若没有笑点）→ The lecture was very interesting and I learned a lot."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

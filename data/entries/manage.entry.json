@@ -1,0 +1,117 @@
+{
+  "headword": "manage",
+  "pos_forms": [
+    {
+      "form": "managed",
+      "tag": "past"
+    },
+    {
+      "form": "managing",
+      "tag": "ing"
+    },
+    {
+      "form": "manages",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈmænɪdʒ/",
+    "amE": "/ˈmænɪdʒ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B2"
+  },
+  "semantic_field": "organization and control",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to be in charge of an organization or a group of people, making decisions about it",
+      "definition_zh": "管理、负责（偏书面，强调职责与决策）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "manage a company",
+          "manage a team",
+          "manage to do",
+          "manage the budget"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She manages a large department.",
+          "zh": "她管理一个大部门。",
+          "context": "职场"
+        },
+        {
+          "en": "He managed to finish the report on time.",
+          "zh": "他设法按时完成了报告。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "manage a company",
+        "manage a team",
+        "manage to do",
+        "manage the budget"
+      ],
+      "translation_type": "近义词",
+      "note": "manage 是管理（偏书面，强调职责与决策）；run 是实际操持、让它运转起来（偏口语，强调操作）。"
+    }
+  ],
+  "memory": {
+    "core_image": "坐在办公室里看报表做决策。",
+    "mnemonic": {
+      "text": "manage 的画面是「坐在办公室看报表做决策」——强调职责与决策，书面一点。run 是「卷起袖子让店转起来」，口语、重操作。中文「管」一个字，英文按职责还是实操分。manage 还有 manage to do「设法做到」的用法。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "run",
+        "administer",
+        "supervise"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "manager",
+        "management"
+      ],
+      "root_affix": "man（手）+ age（行为）→ 用手掌管"
+    },
+    "contrast": [
+      {
+        "with": "run",
+        "sense_id": "s1",
+        "distinction": "manage 是管理（偏书面，强调职责与决策）；run 是实际操持、让它运转起来（偏口语，强调操作）。可以说 run 一家小店，但大型机构的管理层更常说 manage。",
+        "l1_interference": "*He manages a small noodle shop.*（口语里更自然）→ He runs a small noodle shop."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

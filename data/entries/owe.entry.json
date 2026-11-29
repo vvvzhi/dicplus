@@ -1,0 +1,118 @@
+{
+  "headword": "owe",
+  "pos_forms": [
+    {
+      "form": "owed",
+      "tag": "past"
+    },
+    {
+      "form": "owing",
+      "tag": "ing"
+    },
+    {
+      "form": "owes",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əʊ/",
+    "amE": "/oʊ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "lending and finance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to be in a position where you must pay money or return a favour to someone",
+      "definition_zh": "欠（钱或人情）：钱或人情还没还上，责任一直挂着",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "owe sb money",
+          "owe sb an apology",
+          "owe sth to",
+          "owing to"
+        ]
+      },
+      "examples": [
+        {
+          "en": "You owe me 200 yuan.",
+          "zh": "你欠我两百块。",
+          "context": "日常"
+        },
+        {
+          "en": "He owes his success to hard work.",
+          "zh": "他把成功归功于努力。",
+          "context": "表达归因"
+        }
+      ],
+      "chunks": [
+        "owe sb money",
+        "owe sb an apology",
+        "owe sth to",
+        "owing to"
+      ],
+      "translation_type": "近义词",
+      "note": "borrow 是取得这个动作，owe 是「欠着」这个状态。借到手之后你就 owe 对方，还完才两清。"
+    }
+  ],
+  "memory": {
+    "core_image": "账本上还留着一笔没划掉的欠款。",
+    "mnemonic": {
+      "text": "owe 的画面是「账本上还留着一笔没划掉的欠款」——是一种持续的状态。borrow 是「把东西拿到手」那一下的动作。中文「借你两百」常被直译成 I borrow you 200 yuan，其实那是在说你欠我。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "be in debt",
+        "be indebted",
+        "repay"
+      ],
+      "antonyms": [
+        "pay off"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "owing"
+      ],
+      "root_affix": "owe（欠，古英语 āgan 拥有）"
+    },
+    "contrast": [
+      {
+        "with": "borrow",
+        "sense_id": "s1",
+        "distinction": "borrow 是取得这个动作，owe 是「欠着」这个状态。借到手之后你就 owe 对方，还完才两清。",
+        "l1_interference": "*I borrow you 200 yuan.*（想说你欠我钱）→ You owe me 200 yuan."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "interest",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「账本上本金与它分两行写」——借钱时额外付出的那笔钱是？",
+      "answer": "interest",
+      "distractors": [
+        {
+          "word": "principal",
+          "why_wrong": "principal 是本金，interest 是额外付的利息，两者配套"
+        },
+        {
+          "word": "loan",
+          "why_wrong": "loan 是借来的整笔钱，不指额外费用"
+        },
+        {
+          "word": "deposit",
+          "why_wrong": "deposit 是押金或首付，不是借钱的成本"
+        }
+      ],
+      "grading": [
+        "是否给出 interest",
+        "是否体现额外费用",
+        "是否与 principal 的本金区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The monthly payment covers the ____ but not the principal.",
+      "answer": "interest",
+      "distractors": [
+        {
+          "word": "loan",
+          "why_wrong": "loan 包含本金与利息，不能说 covers the loan but not the principal"
+        },
+        {
+          "word": "deposit",
+          "why_wrong": "deposit 不是月供的组成部分"
+        },
+        {
+          "word": "principal",
+          "why_wrong": "与本句后半 but not the principal 重复冲突"
+        }
+      ],
+      "grading": [
+        "interest 与 principal 对举",
+        "金融语义",
+        "没有写成 loan"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「每月还款只付了利息，没还本金」，用 interest。",
+      "answer": "The monthly payment covers the interest but not the principal.",
+      "distractors": [],
+      "grading": [
+        "interest 与 principal 对举",
+        "利息语义",
+        "没有笼统写成 loan"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
