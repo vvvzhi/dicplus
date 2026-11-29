@@ -1,0 +1,71 @@
+{
+  "headword": "opinion",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「随口一句我觉得」——个人看法、可以不依据的名词是？",
+      "answer": "opinion",
+      "distractors": [
+        {
+          "word": "insight",
+          "why_wrong": "insight 要看到别人没看到的那一层，有深度；随口看法是 opinion"
+        },
+        {
+          "word": "fact",
+          "why_wrong": "fact 是客观事实，与看法的随意性相反"
+        },
+        {
+          "word": "evidence",
+          "why_wrong": "evidence 是支持判断的证据，不是看法本身"
+        }
+      ],
+      "grading": [
+        "是否给出 opinion",
+        "是否体现随意看法",
+        "是否与 insight 的深度区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____, the plan will fail.",
+      "answer": "In my opinion",
+      "distractors": [
+        {
+          "word": "In my insight",
+          "why_wrong": "insight 不用于「依我看」这个固定表达，要用 in my opinion"
+        },
+        {
+          "word": "In my view",
+          "why_wrong": "in my view 也成立但这里要求 opinion 的固定表达"
+        },
+        {
+          "word": "To my opinion",
+          "why_wrong": "固定搭配是 in my opinion，不是 to my opinion"
+        }
+      ],
+      "grading": [
+        "in my opinion 的固定搭配",
+        "句首表达看法",
+        "没有写成 in my insight"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「依我看，这个计划会失败」，用 opinion。",
+      "answer": "In my opinion, the plan will fail.",
+      "distractors": [],
+      "grading": [
+        "in my opinion",
+        "个人看法",
+        "没有写成 insight"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

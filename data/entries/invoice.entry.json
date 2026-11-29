@@ -1,0 +1,109 @@
+{
+  "headword": "invoice",
+  "pos_forms": [
+    {
+      "form": "invoices",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈɪnvɔɪs/",
+    "amE": "/ˈɪnvɔɪs/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "data and documents",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a written list of goods or services with the amount due, sent by a seller before payment is made",
+      "definition_zh": "发票、账单（商家开给客户、通常还等着付款的索款单）",
+      "register": [
+        "正式",
+        "术语"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "send an invoice",
+          "pay the invoice",
+          "an invoice for",
+          "invoice number"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We will pay after we get the invoice.",
+          "zh": "收到发票后我们就付款。",
+          "context": "商务"
+        },
+        {
+          "en": "The supplier sent an invoice for the repairs.",
+          "zh": "供应商寄来了维修费用的发票。",
+          "context": "商务"
+        }
+      ],
+      "chunks": [
+        "send an invoice",
+        "pay the invoice",
+        "an invoice for",
+        "invoice number"
+      ],
+      "translation_type": "近义词",
+      "note": "invoice 是商家开给客户、通常还等着付款的发票；receipt 是钱已到手的凭证。中文「发票」「收据」常混，英文同样要分。"
+    }
+  ],
+  "memory": {
+    "core_image": "一张写着「请付款」和金额的纸，从商家寄出。",
+    "mnemonic": {
+      "text": "invoice 的画面是「一张写着请付款的纸从商家寄出」——要钱，还没收到。receipt 是「付完钱对方递回来的凭证」。中文「发票/收据」都叫单据，英文按付款前后来分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "bill",
+        "statement",
+        "check"
+      ],
+      "antonyms": [
+        "receipt"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "in-（在内）+ voice（声音）→ 列出明细的单子"
+    },
+    "contrast": [
+      {
+        "with": "receipt",
+        "sense_id": "s1",
+        "distinction": "invoice 是商家开给客户、通常还等着付款的发票；receipt 是钱已到手的凭证。中文「发票/收据」常混，英文按付款前后来分。",
+        "l1_interference": "*We will pay after we get the receipt.*（指还没付款）→ We will pay after we get the invoice."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+2+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

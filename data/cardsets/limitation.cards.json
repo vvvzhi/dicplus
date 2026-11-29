@@ -1,0 +1,71 @@
+{
+  "headword": "limitation",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「论文最后一节研究局限的小标题」——承认能力或范围不足的名词是？",
+      "answer": "limitation",
+      "distractors": [
+        {
+          "word": "constraint",
+          "why_wrong": "constraint 是外部条件制约，limitation 是自承不足"
+        },
+        {
+          "word": "restriction",
+          "why_wrong": "restriction 是人为禁令，不是研究不足"
+        },
+        {
+          "word": "boundary",
+          "why_wrong": "boundary 是物理或抽象分界，不表不足"
+        }
+      ],
+      "grading": [
+        "是否给出 limitation",
+        "是否体现不足之处",
+        "是否与 constraint 的外部条件区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "One ____ of this study is the small sample.",
+      "answer": "limitation",
+      "distractors": [
+        {
+          "word": "constraint",
+          "why_wrong": "论文里承认样本小是不足，应用 limitation；constraint 说外部条件"
+        },
+        {
+          "word": "restriction",
+          "why_wrong": "restriction 是禁令，不能说研究的禁令是样本小"
+        },
+        {
+          "word": "limit",
+          "why_wrong": "limit 是动词或具体界限；固定说法是 limitation of this study"
+        }
+      ],
+      "grading": [
+        "limitation of this study 的学术搭配",
+        "自承不足",
+        "没有写成 constraint"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这项研究的一个局限是样本太小」，用 limitation。",
+      "answer": "One limitation of this study is the small sample.",
+      "distractors": [],
+      "grading": [
+        "limitation of this study",
+        "不足之处",
+        "没有写成 constraint"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

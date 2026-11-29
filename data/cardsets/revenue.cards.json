@@ -1,0 +1,71 @@
+{
+  "headword": "revenue",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「财报第一行的营业收入」——会计口径的总收入是？",
+      "answer": "revenue",
+      "distractors": [
+        {
+          "word": "sale",
+          "why_wrong": "sales 是卖出去的金额，财报里恒用复数；单笔交易是 a sale"
+        },
+        {
+          "word": "profit",
+          "why_wrong": "profit 是扣掉成本后的利润，revenue 不扣成本"
+        },
+        {
+          "word": "income",
+          "why_wrong": "income 多用于个人或净收入概念，公司财报科目用 revenue"
+        }
+      ],
+      "grading": [
+        "是否给出 revenue",
+        "是否体现会计口径总收入",
+        "是否与 sales 的销售额区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company reported strong ____ growth.",
+      "answer": "revenue",
+      "distractors": [
+        {
+          "word": "sale",
+          "why_wrong": "sale growth 要写成 sales growth；财报中营收增长用 revenue growth"
+        },
+        {
+          "word": "profit",
+          "why_wrong": "profit growth 是利润增长，与营收不是同一科目"
+        },
+        {
+          "word": "income",
+          "why_wrong": "income growth 偏个人收入增长；公司财报说 revenue growth"
+        }
+      ],
+      "grading": [
+        "revenue growth 的财经搭配",
+        "会计口径",
+        "没有写成 sales"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「在线销售贡献了他们大部分营收」，用 revenue。",
+      "answer": "Online sales generate most of their revenue.",
+      "distractors": [],
+      "grading": [
+        "generate revenue",
+        "营收而非单笔销售",
+        "没有写成 sale"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

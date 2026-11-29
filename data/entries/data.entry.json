@@ -1,0 +1,110 @@
+{
+  "headword": "data",
+  "pos_forms": [
+    {
+      "form": "data",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈdeɪtə/",
+    "amE": "/ˈdeɪtə/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "data and documents",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "facts, numbers, or measurements collected for analysis, before they have been interpreted",
+      "definition_zh": "数据、原始资料（数字与测量值，尚未解释；学术语境常用复数 the data are）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "the data show",
+          "collect data",
+          "raw data",
+          "data analysis"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The data from the survey show a clear trend.",
+          "zh": "调查数据呈现出明显趋势。",
+          "context": "学术"
+        },
+        {
+          "en": "We need more data before deciding.",
+          "zh": "决定之前我们还需要更多数据。",
+          "context": "工作"
+        }
+      ],
+      "chunks": [
+        "the data show",
+        "collect data",
+        "raw data",
+        "data analysis"
+      ],
+      "translation_type": "近义词",
+      "note": "data 是「原始数据」，多为数字、测量值，学术里常作复数（the data are），日常也作不可数（the data is）；information 是经过整理、对人有用的事实。"
+    }
+  ],
+  "memory": {
+    "core_image": "表格里一格格还没画图的原始读数。",
+    "mnemonic": {
+      "text": "data 的画面是「表格里一格格还没画图的原始读数」——还没人解释。information 是「整理好、对人有用的事实」。中文「资料/信息」常混，英文看原始还是加工过；data 没有单数形式 informations。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "figures",
+        "facts",
+        "statistics"
+      ],
+      "antonyms": [
+        "interpretation"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "database"
+      ],
+      "root_affix": "data（给予之物，拉丁语 dare 给）"
+    },
+    "contrast": [
+      {
+        "with": "information",
+        "sense_id": "s1",
+        "distinction": "data 是原始数据，多为数字、测量值，学术里常作复数（the data are）；information 是经过整理、对人有用的事实。原始读数叫 data，解释过的叫 information；informations 不是合法复数。",
+        "l1_interference": "*The informations from the survey show a clear trend.* → The data from the survey show a clear trend."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+3+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

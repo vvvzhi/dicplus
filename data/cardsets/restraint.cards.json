@@ -1,0 +1,71 @@
+{
+  "headword": "restraint",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「话到嘴边又咽回去」——主动忍住、自我克制的名词是？",
+      "answer": "restraint",
+      "distractors": [
+        {
+          "word": "constraint",
+          "why_wrong": "constraint 是被外部条件限制，不是主动忍住"
+        },
+        {
+          "word": "restriction",
+          "why_wrong": "restriction 是人为禁令，不是自我控制"
+        },
+        {
+          "word": "patience",
+          "why_wrong": "patience 是耐心等待，不强调压住自己的冲动"
+        }
+      ],
+      "grading": [
+        "是否给出 restraint",
+        "是否体现主动克制",
+        "是否与 constraint 的外部限制区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He showed great ____ and did not reply.",
+      "answer": "restraint",
+      "distractors": [
+        {
+          "word": "constraint",
+          "why_wrong": "show constraint 不地道；「忍住没回嘴」是 show restraint"
+        },
+        {
+          "word": "restriction",
+          "why_wrong": "restriction 是规定不许做，不能搭配 show 表克制"
+        },
+        {
+          "word": "restrain",
+          "why_wrong": "restrain 是动词，show 后需名词"
+        }
+      ],
+      "grading": [
+        "show restraint 的固定搭配",
+        "主动克制语义",
+        "没有写成 constraint"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他非常克制，没有回嘴」，用 restraint。",
+      "answer": "He showed great restraint and did not reply.",
+      "distractors": [],
+      "grading": [
+        "show great restraint",
+        "主动克制",
+        "没有写成 constraint"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

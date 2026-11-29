@@ -72,6 +72,7 @@ tools/batch29.json           扩展集词表（9 词 / 3 维度：性格与目�
 tools/batch30.json           扩展集词表（9 词 / 3 维度：到达与取得、借还与金融、偏好与情绪）
 tools/batch31.json           扩展集词表（9 词 / 3 维度：知识与判断、转述与假装、坚持与推迟）
 tools/batch32.json           扩展集词表（9 词 / 3 维度：花费与收入、感知与理解、评价与性格）
+tools/batch33.json           扩展集词表（9 词 / 3 维度：约束与边界、数据与凭据、看法与效能）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -112,6 +113,7 @@ node tools/sample.js --list tools/batch29.json --min-coverage 100  # 第二十�
 node tools/sample.js --list tools/batch30.json --min-coverage 100  # 第三十批 9 词
 node tools/sample.js --list tools/batch31.json --min-coverage 100  # 第三十一批 9 词
 node tools/sample.js --list tools/batch32.json --min-coverage 100  # 第三十二批 9 词
+node tools/sample.js --list tools/batch33.json --min-coverage 100  # 第三十三批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -123,9 +125,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三十四条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三十五条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -147,7 +149,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（四十五处值得注意的地方）
+## 设计取舍（四十六处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -702,6 +704,19 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     第三条是**褒贬和词性会改变同一个中文词**：`greedy` 贪财是贬义，`ambitious` 想成事是中性或
     褒义；`optimistic` 讲对结果的判断，`ambitious` 讲目标高低，所以「目标太乐观」要说
     target is too ambitious；`fair` 是形容词，修饰动词必须换成 `fairly`，位置一错整句就废。
+
+46. **三个「约束」说的不是一件事** 第三十三批把它们拆开：`restraint` 是主动克制
+    （show restraint），`restriction` 是人为禁令（put a restriction on smoking），
+    `limitation` 是自承不足（limitations of the study），`constraint` 才是客观条件卡住你。
+    论文里 limitations 与 constraints 各有分工，不能互换。
+    第二条是**单据与数字各有口径**：`data` 是原始读数（informations 这个复数不存在），
+    `revenue` 是会计口径的营业收入（财报里 sales 恒用复数），`invoice` 是付款前寄来的索款单，
+    `receipt` 是付款后给的凭证。中文「资料/营收/发票」都不分口径，英文按是否整理、是否会计科目、
+    付款前后分开。
+    第三条是**「看法」的中性与褒贬**：`opinion` 随便有看法就行（in my opinion），
+    `view` 是中性视角（point of view），`insight` 则预设你看到了别人没看到的那一层，是夸人。
+    `efficient` 说的是投入产出比（省一半电），`effective` 说的是确实达到效果；有效可以费钱，
+    高效也可能达不到目的。中文「有效」两个意思都管，英文分结果和成本。
 
 ## 扩展方向
 

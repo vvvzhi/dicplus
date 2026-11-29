@@ -1,0 +1,71 @@
+{
+  "headword": "data",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「表格里一格格还没画图的原始读数」——尚未解释的原始数据是？",
+      "answer": "data",
+      "distractors": [
+        {
+          "word": "information",
+          "why_wrong": "information 是整理过、对人有用的事实；原始读数是 data"
+        },
+        {
+          "word": "conclusion",
+          "why_wrong": "conclusion 是分析后的结论，与原始数据相反"
+        },
+        {
+          "word": "interpretation",
+          "why_wrong": "interpretation 是对数据的解释，不是数据本身"
+        }
+      ],
+      "grading": [
+        "是否给出 data",
+        "是否体现原始未解释",
+        "是否与 information 的加工义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ from the survey show a clear trend.",
+      "answer": "data",
+      "distractors": [
+        {
+          "word": "informations",
+          "why_wrong": "information 不可数，没有 informations 这个复数"
+        },
+        {
+          "word": "conclusion",
+          "why_wrong": "conclusions show a trend 不地道；趋势是从数据看出来的"
+        },
+        {
+          "word": "evidence",
+          "why_wrong": "evidence 表证据，学术语境的原始测量值用 data"
+        }
+      ],
+      "grading": [
+        "the data show 的主谓一致",
+        "原始数据分析",
+        "没有误用 informations"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「调查数据呈现出明显趋势」，用 data。",
+      "answer": "The data from the survey show a clear trend.",
+      "distractors": [],
+      "grading": [
+        "the data show",
+        "原始数据",
+        "没有写成 informations"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

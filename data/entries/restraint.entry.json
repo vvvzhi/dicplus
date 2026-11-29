@@ -1,0 +1,110 @@
+{
+  "headword": "restraint",
+  "pos_forms": [
+    {
+      "form": "restraints",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈstreɪnt/",
+    "amE": "/rɪˈstreɪnt/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "limits and control",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the act of holding yourself back from saying or doing what you want; self-control",
+      "definition_zh": "克制、忍住（主动压抑自己的冲动，自我约束）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "show restraint",
+          "with restraint",
+          "exercise restraint",
+          "a moment of restraint"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He showed great restraint and did not reply.",
+          "zh": "他非常克制，没有回嘴。",
+          "context": "叙述"
+        },
+        {
+          "en": "The police used restraint in dealing with the crowd.",
+          "zh": "警方处理人群时保持了克制。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "show restraint",
+        "with restraint",
+        "exercise restraint",
+        "a moment of restraint"
+      ],
+      "translation_type": "无对应词",
+      "note": "restraint 是「克制自己」（show restraint），constraint 是「被外部条件限制」。show restraint 是主动忍住，face constraints 是被动受限。"
+    }
+  ],
+  "memory": {
+    "core_image": "想说的话已经到嘴边，又硬生生咽回去。",
+    "mnemonic": {
+      "text": "restraint 的画面是「话到嘴边又咽回去」——这是自己主动忍住。constraint 是「房间太小放不下桌子」，外部条件卡着你。中文「约束」两义都管，英文看是内在克制还是外部限制。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "self-control",
+        "forbearance",
+        "moderation"
+      ],
+      "antonyms": [
+        "impulsiveness"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "restrain"
+      ],
+      "root_affix": "re-（回）+ strain（拉紧）→ 往回拉住自己"
+    },
+    "contrast": [
+      {
+        "with": "constraint",
+        "sense_id": "s1",
+        "distinction": "restraint 是「克制自己」（show restraint），是主动忍住；constraint 是「被外部条件限制」，是被动受限。",
+        "l1_interference": "*He showed great constraint and did not reply.* → He showed great restraint and did not reply."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+1+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

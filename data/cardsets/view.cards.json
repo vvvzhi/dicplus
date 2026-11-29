@@ -1,0 +1,71 @@
+{
+  "headword": "view",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「站在窗口向外看的角度」——中性的「视角、看法」是？",
+      "answer": "view",
+      "distractors": [
+        {
+          "word": "insight",
+          "why_wrong": "insight 有褒义预设，是夸人有洞察力；view 只是中性视角"
+        },
+        {
+          "word": "opinion",
+          "why_wrong": "opinion 是明确表态的看法，view 更强调看的角度"
+        },
+        {
+          "word": "sight",
+          "why_wrong": "sight 是视力或景象，不表看法角度"
+        }
+      ],
+      "grading": [
+        "是否给出 view",
+        "是否体现中性视角",
+        "是否与 insight 的褒义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "From my point of ____, this is wrong.",
+      "answer": "view",
+      "distractors": [
+        {
+          "word": "opinion",
+          "why_wrong": "point of opinion 不成立；固定表达是 point of view"
+        },
+        {
+          "word": "insight",
+          "why_wrong": "point of insight 不成立；固定表达是 point of view"
+        },
+        {
+          "word": "idea",
+          "why_wrong": "point of idea 不成立；固定表达是 point of view"
+        }
+      ],
+      "grading": [
+        "point of view 的固定表达",
+        "空格填词头 view",
+        "中性视角"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「依我看，这是错的」，用 view。",
+      "answer": "From my point of view, this is wrong.",
+      "distractors": [],
+      "grading": [
+        "from my point of view",
+        "中性视角",
+        "没有写成 insight"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

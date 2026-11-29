@@ -1,0 +1,71 @@
+{
+  "headword": "invoice",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「写着请付款的纸从商家寄出」——付款前开给客户的索款单是？",
+      "answer": "invoice",
+      "distractors": [
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是付完钱的凭证，方向相反"
+        },
+        {
+          "word": "bill",
+          "why_wrong": "bill 是通用账单，商业交易里商家开具的正式索款单用 invoice"
+        },
+        {
+          "word": "order",
+          "why_wrong": "order 是订货单，不是要求付款的单据"
+        }
+      ],
+      "grading": [
+        "是否给出 invoice",
+        "是否体现付款前",
+        "是否与 receipt 的付款后区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We will pay after we get the ____.",
+      "answer": "invoice",
+      "distractors": [
+        {
+          "word": "receipt",
+          "why_wrong": "还没付款就先拿到 receipt 逻辑不通；付款前收到的是 invoice"
+        },
+        {
+          "word": "order",
+          "why_wrong": "get the order 是收到订单，不是索款单"
+        },
+        {
+          "word": "payment",
+          "why_wrong": "get the payment 是收到款项，方向相反"
+        }
+      ],
+      "grading": [
+        "pay after get the invoice 的逻辑",
+        "付款前单据",
+        "没有写成 receipt"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「供应商寄来了维修费用的发票」，用 invoice。",
+      "answer": "The supplier sent an invoice for the repairs.",
+      "distractors": [],
+      "grading": [
+        "send an invoice for",
+        "付款前索款单",
+        "没有写成 receipt"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

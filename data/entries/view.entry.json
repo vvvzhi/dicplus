@@ -1,0 +1,109 @@
+{
+  "headword": "view",
+  "pos_forms": [
+    {
+      "form": "views",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/vjuː/",
+    "amE": "/vjuː/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "views and judgement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a way of looking at or thinking about something; a personal standpoint or angle",
+      "definition_zh": "看法、视角（中性的「怎么看」，谁都可以有）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "point of view",
+          "in my view",
+          "a different view",
+          "world view"
+        ]
+      },
+      "examples": [
+        {
+          "en": "From my point of view, this is wrong.",
+          "zh": "依我看，这是错的。",
+          "context": "表达看法"
+        },
+        {
+          "en": "We have different views on the issue.",
+          "zh": "我们对这个问题看法不同。",
+          "context": "讨论"
+        }
+      ],
+      "chunks": [
+        "point of view",
+        "in my view",
+        "a different view",
+        "world view"
+      ],
+      "translation_type": "近义词",
+      "note": "view 是中性的「看法、视角」，谁都可以有；insight 有褒义预设，说某人 has insight 是在夸他有洞察力。"
+    }
+  ],
+  "memory": {
+    "core_image": "站在一个窗口向外看，看到的角度。",
+    "mnemonic": {
+      "text": "view 的画面是「站在一个窗口向外看」——只是视角，中性，谁都有。insight 是「看见了别人没看见的东西」，是夸人的话。中文「视角/洞察」都叫「看法」，英文按有没有夸的预设分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "opinion",
+        "perspective",
+        "outlook"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "review",
+        "preview"
+      ],
+      "root_affix": "view（看，拉丁语 videre）"
+    },
+    "contrast": [
+      {
+        "with": "insight",
+        "sense_id": "s1",
+        "distinction": "view 是中性的「看法、视角」，谁都可以有；insight 有褒义预设，说某人 has insight 是在夸他有洞察力。From my insight 不成立，要说 From my point of view。",
+        "l1_interference": "*From my insight, this is wrong.* → From my point of view, this is wrong."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+3+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

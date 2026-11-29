@@ -1,0 +1,108 @@
+{
+  "headword": "opinion",
+  "pos_forms": [
+    {
+      "form": "opinions",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əˈpɪnjən/",
+    "amE": "/əˈpɪnjən/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "views and judgement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a belief or judgement about something, which need not be based on evidence",
+      "definition_zh": "看法、意见（个人判断，可以毫无依据）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "in my opinion",
+          "have an opinion",
+          "public opinion",
+          "opinion poll"
+        ]
+      },
+      "examples": [
+        {
+          "en": "In my opinion, the plan will fail.",
+          "zh": "依我看，这个计划会失败。",
+          "context": "表达看法"
+        },
+        {
+          "en": "Everyone is entitled to their opinion.",
+          "zh": "人人都有表达看法的权利。",
+          "context": "陈述"
+        }
+      ],
+      "chunks": [
+        "in my opinion",
+        "have an opinion",
+        "public opinion",
+        "opinion poll"
+      ],
+      "translation_type": "近义词",
+      "note": "opinion 只要求你有一个看法，可以毫无依据；insight 要求你看到别人没看到的那一层，通常要有依据或深度。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人随口说出「我觉得」。",
+    "mnemonic": {
+      "text": "opinion 的画面是「一个人随口说我觉得」——有个看法就行，不需要证据。insight 是「看到别人没看到的那一层」，有深度。中文「我觉得」如果真只是看法就说 in my opinion；要说有见地得用 insight。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "view",
+        "belief",
+        "judgement"
+      ],
+      "antonyms": [
+        "fact"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "opin（认为，拉丁语 opinari）"
+    },
+    "contrast": [
+      {
+        "with": "insight",
+        "sense_id": "s1",
+        "distinction": "opinion 只要求你有一个看法，可以毫无依据；insight 要求你看到别人没看到的那一层，通常要有依据或深度。In my insight 是把两者混成一个词。",
+        "l1_interference": "*In my insight, the plan will fail.* → In my opinion, the plan will fail. / My insight is that the plan will fail because..."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

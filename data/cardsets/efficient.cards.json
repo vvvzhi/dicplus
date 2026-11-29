@@ -1,0 +1,71 @@
+{
+  "headword": "efficient",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一台机器用一半的电干同样的活」——强调少投入多产出的形容词是？",
+      "answer": "efficient",
+      "distractors": [
+        {
+          "word": "effective",
+          "why_wrong": "effective 强调达到预期效果，不强调省资源"
+        },
+        {
+          "word": "quick",
+          "why_wrong": "quick 只是快，不代表投入产出比高"
+        },
+        {
+          "word": "useful",
+          "why_wrong": "useful 是有用，不涉及资源消耗"
+        }
+      ],
+      "grading": [
+        "是否给出 efficient",
+        "是否体现投入产出比",
+        "是否与 effective 的结果义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The new system is ____ because it uses half the energy.",
+      "answer": "efficient",
+      "distractors": [
+        {
+          "word": "effective",
+          "why_wrong": "uses half the energy 讲的是省资源；强调结果才用 effective"
+        },
+        {
+          "word": "efficiently",
+          "why_wrong": "efficiently 是副词，is 后需形容词"
+        },
+        {
+          "word": "usable",
+          "why_wrong": "usable 是「能用的」，不表达省资源的投入产出比"
+        }
+      ],
+      "grading": [
+        "efficient 作表语",
+        "省资源语义",
+        "没有写成 effective"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「新系统高效，因为只耗一半能源」，用 efficient。",
+      "answer": "The new system is efficient because it uses half the energy.",
+      "distractors": [],
+      "grading": [
+        "efficient 作表语",
+        "投入产出比",
+        "没有写成 effective"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

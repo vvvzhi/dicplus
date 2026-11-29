@@ -1,0 +1,110 @@
+{
+  "headword": "restriction",
+  "pos_forms": [
+    {
+      "form": "restrictions",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈstrɪkʃn/",
+    "amE": "/rɪˈstrɪkʃn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "limits and control",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a rule or law that limits what you are allowed to do; an official limit",
+      "definition_zh": "限制、禁令（人为规定不许做某事的规则）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "put a restriction on",
+          "strict restrictions",
+          "travel restrictions",
+          "lift restrictions"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The government put a restriction on smoking indoors.",
+          "zh": "政府规定室内禁止吸烟。",
+          "context": "法规"
+        },
+        {
+          "en": "Travel restrictions were lifted in June.",
+          "zh": "六月解除了旅行限制。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "put a restriction on",
+        "strict restrictions",
+        "travel restrictions",
+        "lift restrictions"
+      ],
+      "translation_type": "近义词",
+      "note": "restriction 是人为加上的禁令（规定「不许做某事」），constraint 是客观存在、限制可选范围的条件。"
+    }
+  ],
+  "memory": {
+    "core_image": "门上贴一张「禁止入内」的告示。",
+    "mnemonic": {
+      "text": "restriction 的画面是「门上贴一张禁止入内的告示」——有人下了规定。constraint 是「门太窄推不进去」，客观条件摆在那儿。中文「限制」两义都叫限制，英文看是人为规定还是客观条件。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "limit",
+        "ban",
+        "regulation"
+      ],
+      "antonyms": [
+        "freedom"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "restrict"
+      ],
+      "root_affix": "re-（回）+ strict（拉紧）→ 收紧不许通过"
+    },
+    "contrast": [
+      {
+        "with": "constraint",
+        "sense_id": "s1",
+        "distinction": "restriction 是人为加上的禁令（规定不许做某事），constraint 是客观存在、限制可选范围的条件。政府禁止室内吸烟是 restriction；房间太小放不下大桌子是 constraint。",
+        "l1_interference": "*The government put a constraint on smoking indoors.* → The government put a restriction on smoking indoors."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+1+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

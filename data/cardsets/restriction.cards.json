@@ -1,0 +1,71 @@
+{
+  "headword": "restriction",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「门上贴着禁止入内的告示」——人为规定不许做某事的规则是？",
+      "answer": "restriction",
+      "distractors": [
+        {
+          "word": "constraint",
+          "why_wrong": "constraint 是客观条件限制可选范围，不是人为禁令"
+        },
+        {
+          "word": "limitation",
+          "why_wrong": "limitation 是能力或范围的不足，不是规定"
+        },
+        {
+          "word": "restraint",
+          "why_wrong": "restraint 是自我克制，不是外部规定"
+        }
+      ],
+      "grading": [
+        "是否给出 restriction",
+        "是否体现人为禁令",
+        "是否与 constraint 的客观条件区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The government put a ____ on smoking indoors.",
+      "answer": "restriction",
+      "distractors": [
+        {
+          "word": "constraint",
+          "why_wrong": "put a constraint on smoking 不地道；政府禁止是人为规定，用 restriction"
+        },
+        {
+          "word": "limitation",
+          "why_wrong": "limitation 不搭配 put a ... on，也不表禁令"
+        },
+        {
+          "word": "restrain",
+          "why_wrong": "restrain 是动词，a 后需名词"
+        }
+      ],
+      "grading": [
+        "put a restriction on 的固定搭配",
+        "人为禁令",
+        "没有误用 constraint"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「政府规定室内禁止吸烟」，用 restriction。",
+      "answer": "The government put a restriction on smoking indoors.",
+      "distractors": [],
+      "grading": [
+        "put a restriction on",
+        "人为规定",
+        "没有写成 constraint"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
