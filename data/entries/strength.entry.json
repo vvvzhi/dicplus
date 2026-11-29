@@ -1,0 +1,117 @@
+{
+  "headword": "strength",
+  "pos_forms": [
+    {
+      "form": "strengths",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/streŋθ/",
+    "amE": "/streŋθ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "wellbeing and welfare",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the physical power needed to lift or move something; the quality of being hard to break",
+      "definition_zh": "力量、力气；强度（扛得住多大力而不坏）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "physical strength",
+          "the strength of",
+          "have the strength to",
+          "tensile strength"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He did not have the strength to lift the box.",
+          "zh": "他没力气抬起那个箱子。",
+          "context": "描述"
+        },
+        {
+          "en": "Engineers tested the strength of the bridge.",
+          "zh": "工程师测试了桥的强度。",
+          "context": "工程"
+        }
+      ],
+      "chunks": [
+        "physical strength",
+        "have the strength to",
+        "the strength of",
+        "tensile strength"
+      ],
+      "translation_type": "近义词",
+      "note": "strength 是「力量、力气」或「强度」——偏单一指标，扛得住多大的力而不断；fitness 是整体体能（耐力、力量、灵活性），resilience 是受压变形后能不能弹回原状。举得重是 strength，跑得远是 fitness，压完看回弹是 resilience。"
+    }
+  ],
+  "memory": {
+    "core_image": "一根柱子：推不倒、压不断——强度。",
+    "mnemonic": {
+      "text": "strength 的画面是「一根柱子压不断」——单一指标：能扛多大力。fitness 是「整体体能」（能不能跑、能举、能弯），resilience 是「压弯了还能弹回来」。中文「结实」「有劲」一句话带过，英文按「扛力、体能、回弹」三件事分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "power",
+        "force",
+        "toughness"
+      ],
+      "antonyms": [
+        "weakness"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "strong",
+        "strengthen"
+      ],
+      "root_affix": "strong（强）+ -th（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "fitness",
+        "sense_id": "s1",
+        "distinction": "strength 是「力量、力气」，偏单一指标（能举多重）；fitness 是整体体能，包含耐力、力量、灵活性。举得重是 strength，跑得远是 fitness。",
+        "l1_interference": "*She lifted 80 kg, so she has great fitness.*（力量）→ She lifted 80 kg, so she has great strength."
+      },
+      {
+        "with": "resilience",
+        "sense_id": "s1",
+        "distinction": "strength 是「强度」——扛得住多大的力而不断；resilience 是「受压变形之后能不能弹回原状」。测试方法也不同：压到裂是测 strength，压完看回弹是测 resilience。",
+        "l1_interference": "*The material has high strength, so it returns to shape after bending.*（回弹）→ The material has high resilience, so it returns to shape after bending."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+3+3+3+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

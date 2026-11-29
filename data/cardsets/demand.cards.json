@@ -1,0 +1,71 @@
+{
+  "headword": "demand",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「语气强硬、觉得自己有权得到，直接接名词或 that 从句」——用哪个动词？",
+      "answer": "demand",
+      "distractors": [
+        {
+          "word": "ask",
+          "why_wrong": "ask 是客气请求，对方可以拒绝；demand 几乎不给拒绝空间"
+        },
+        {
+          "word": "insist",
+          "why_wrong": "insist 接 on doing，强调固守立场；demand 直接接名词或 that 从句"
+        },
+        {
+          "word": "require",
+          "why_wrong": "require 指规定或客观需要，不带「觉得自己有权」的强硬情绪"
+        }
+      ],
+      "grading": [
+        "是否给出 demand",
+        "是否体现强硬有权要求",
+        "是否与 insist 的 on doing 搭配区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The workers ____ a pay rise.",
+      "answer": "demanded",
+      "distractors": [
+        {
+          "word": "asked",
+          "why_wrong": "asked for a pay rise 才成立；asked a pay rise 缺介词且语气太弱"
+        },
+        {
+          "word": "insisted",
+          "why_wrong": "insist 不能直接接 a pay rise 作宾语，要说 insist on a pay rise"
+        },
+        {
+          "word": "required",
+          "why_wrong": "required a pay rise 像规定或客观需要，不带工人强硬争取的语气"
+        }
+      ],
+      "grading": [
+        "demand 直接接名词作宾语",
+        "强硬要求语气",
+        "没有写成 asked"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她要求他立刻离开」，用 demand。",
+      "answer": "She demanded that he leave immediately.",
+      "distractors": [],
+      "grading": [
+        "demand that sb do 的虚拟语气",
+        "强硬要求语气",
+        "没有写成 asked"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

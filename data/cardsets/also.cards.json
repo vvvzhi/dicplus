@@ -1,0 +1,71 @@
+{
+  "headword": "also",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「清单上平静地再添一行」——放在动词前、be 后的「也」，用哪个副词？",
+      "answer": "also",
+      "distractors": [
+        {
+          "word": "as well",
+          "why_wrong": "as well 只能放句末，不能放在动词前或 be 后"
+        },
+        {
+          "word": "too",
+          "why_wrong": "too 是句末的「也」，不能放在句中动词前"
+        },
+        {
+          "word": "even",
+          "why_wrong": "even 带「比预期更极端」的惊讶意味，also 只是平静补充"
+        }
+      ],
+      "grading": [
+        "是否给出 also",
+        "是否体现句中位置",
+        "是否与 even 的惊讶语气区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She speaks French and ____ Spanish.",
+      "answer": "also",
+      "distractors": [
+        {
+          "word": "as well",
+          "why_wrong": "as well 要放句末（She speaks Spanish as well），不能放在名词前"
+        },
+        {
+          "word": "too",
+          "why_wrong": "too 放句末，不能放在 Spanish 前作前置修饰"
+        },
+        {
+          "word": "even",
+          "why_wrong": "even 带意外语气；这里只是平静补充还会一门语言"
+        }
+      ],
+      "grading": [
+        "also 放在动词前",
+        "平静补充义",
+        "没有写成 as well"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她会说法语，也会说西班牙语」，用 also。",
+      "answer": "She speaks French and also Spanish.",
+      "distractors": [],
+      "grading": [
+        "also 在句中位置正确",
+        "平静补充义",
+        "没有用 even 制造惊讶"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

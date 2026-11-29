@@ -1,0 +1,71 @@
+{
+  "headword": "reason",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「解释他为什么离开的那条动机」——短语 the ____ for leaving，用哪个名词？",
+      "answer": "reason",
+      "distractors": [
+        {
+          "word": "cause",
+          "why_wrong": "cause 指造成结果的客观起因（火灾的起因），不用来解释人的行为动机"
+        },
+        {
+          "word": "causation",
+          "why_wrong": "causation 指事件之间可验证的导致关系，偏学术，不能说 the causation for leaving"
+        },
+        {
+          "word": "motive",
+          "why_wrong": "motive 偏「内在动因」，常指犯罪或行为的驱动力；the reason for leaving 是日常问理由"
+        }
+      ],
+      "grading": [
+        "是否给出 reason",
+        "是否体现解释行为动机",
+        "是否与客观起因 cause 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "What is the ____ for your absence?",
+      "answer": "reason",
+      "distractors": [
+        {
+          "word": "cause",
+          "why_wrong": "the cause for your absence 不地道；cause 常接 of，且多指客观起因"
+        },
+        {
+          "word": "causation",
+          "why_wrong": "causation 不能与 for your absence 搭配，也不用于问人缺席的理由"
+        },
+        {
+          "word": "excuse",
+          "why_wrong": "excuse 是借口，带辩解意味；问缺席理由本身用 reason"
+        }
+      ],
+      "grading": [
+        "the reason for 的固定搭配",
+        "问理由而非客观起因",
+        "没有写成 excuse"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他迟到的理由是没赶上公交」，用 reason。",
+      "answer": "The reason for his lateness was a missed bus.",
+      "distractors": [],
+      "grading": [
+        "the reason for 的结构",
+        "解释的是行为动机",
+        "没有写成 cause"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

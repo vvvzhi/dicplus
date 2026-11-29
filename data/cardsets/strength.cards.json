@@ -1,0 +1,71 @@
+{
+  "headword": "strength",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这根柱子能扛多大压力而不断」——这个单一指标的「强度」，用哪个名词？",
+      "answer": "strength",
+      "distractors": [
+        {
+          "word": "fitness",
+          "why_wrong": "fitness 是整体体能（耐力、力量、灵活性），不是单一的抗力指标"
+        },
+        {
+          "word": "resilience",
+          "why_wrong": "resilience 是受压变形后弹回原状的能力，不是「扛到不断」的最大力"
+        },
+        {
+          "word": "power",
+          "why_wrong": "power 泛指power/电力/权力，不指材料或身体能承受的力"
+        }
+      ],
+      "grading": [
+        "是否给出 strength",
+        "是否体现「扛力、强度」这一单一指标",
+        "是否与回弹 resilience 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He did not have the ____ to lift the box.",
+      "answer": "strength",
+      "distractors": [
+        {
+          "word": "fitness",
+          "why_wrong": "have the fitness to lift 不自然；fitness 表整体健康水平，不表这一次举得动"
+        },
+        {
+          "word": "resilience",
+          "why_wrong": "resilience 是回弹能力，和举起箱子需要的力气无关"
+        },
+        {
+          "word": "force",
+          "why_wrong": "force 是施加的外力，不能说人 have the force to lift"
+        }
+      ],
+      "grading": [
+        "have the strength to do 的结构",
+        "力气义而非体能或回弹义",
+        "没有写成 force"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他没力气抬起那个箱子」，用 strength。",
+      "answer": "He did not have the strength to lift the box.",
+      "distractors": [],
+      "grading": [
+        "have the strength to do 的结构",
+        "单一力气义",
+        "没有写成 fitness"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

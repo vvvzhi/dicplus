@@ -1,0 +1,71 @@
+{
+  "headword": "claim",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「不带证据地陈述一个可能被质疑的事实」——He ____ he was at home，用哪个动词？",
+      "answer": "claim",
+      "distractors": [
+        {
+          "word": "insist",
+          "why_wrong": "insist 是顶着怀疑反复说、带情绪；claim 只是中性声称，不带对抗"
+        },
+        {
+          "word": "state",
+          "why_wrong": "state 是正式中性陈述，不含「可能被质疑、需要证据」这层意味"
+        },
+        {
+          "word": "argue",
+          "why_wrong": "argue 是论证、争辩，强调讲理由说服人，不是单纯声称"
+        }
+      ],
+      "grading": [
+        "是否给出 claim",
+        "是否体现可能被质疑的声称",
+        "是否与 insist 的对抗语气区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ that he was at home all evening.",
+      "answer": "claimed",
+      "distractors": [
+        {
+          "word": "insisted",
+          "why_wrong": "insisted that 语法成立但带反复坚持的情绪，不符合「中性声称」的语境"
+        },
+        {
+          "word": "stated",
+          "why_wrong": "stated that 是中性陈述事实，不含「别人可能质疑」的意味"
+        },
+        {
+          "word": "argued",
+          "why_wrong": "argued that 强调论证过程，不是先声明一个待证的事实"
+        }
+      ],
+      "grading": [
+        "claim that 从句的动词形式",
+        "中性声称语气",
+        "没有写成 insisted"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他声称整晚都在家」，用 claim。",
+      "answer": "He claimed that he was at home all evening.",
+      "distractors": [],
+      "grading": [
+        "claim that 从句的结构",
+        "声称而非坚持或陈述",
+        "没有写成 insisted"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

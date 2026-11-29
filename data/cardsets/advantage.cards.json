@@ -1,0 +1,71 @@
+{
+  "headword": "advantage",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「速度快是相对别人的有利条件」——这种可被天生或竞争获得的「优势」，用哪个名词？",
+      "answer": "advantage",
+      "distractors": [
+        {
+          "word": "benefits",
+          "why_wrong": "benefits 是雇主或国家提供的具体福利项目（医保、失业救济），不是泛指的「条件占优」"
+        },
+        {
+          "word": "lead",
+          "why_wrong": "lead 是比分或位次上的领先，能用数字量出来；advantage 是条件上的优势，量不出来"
+        },
+        {
+          "word": "edge",
+          "why_wrong": "edge 偏口语的「微弱优势」，常与 tiny/slight 连用；泛指有利条件用 advantage"
+        }
+      ],
+      "grading": [
+        "是否给出 advantage",
+        "是否体现相对他人占优",
+        "是否与 benefits 的福利义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Speaking two languages is a real ____ in this job.",
+      "answer": "advantage",
+      "distractors": [
+        {
+          "word": "benefit",
+          "why_wrong": "a real benefit 语法通顺但指具体好处，不对应「在求职中条件占优」这层意思"
+        },
+        {
+          "word": "lead",
+          "why_wrong": "a real lead 会被理解成线索或领先幅度，不能说语言能力是 lead"
+        },
+        {
+          "word": "advantageous",
+          "why_wrong": "advantageous 是形容词，此处需要名词作表语"
+        }
+      ],
+      "grading": [
+        "a real advantage 的名词形式",
+        "相对他人占优的语义",
+        "不与 benefits 混"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「会两门语言在这份工作里是真优势」，用 advantage。",
+      "answer": "Speaking two languages is a real advantage in this job.",
+      "distractors": [],
+      "grading": [
+        "advantage 作表语",
+        "体现相对他人更有利",
+        "没有写成 benefits"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

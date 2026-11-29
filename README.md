@@ -64,6 +64,7 @@ tools/batch21.json           扩展集词表（9 词 / 3 维度：证据与责�
 tools/batch22.json           扩展集词表（9 词 / 3 维度：责任与证明、词形与词性、身心状态）
 tools/batch23.json           扩展集词表（9 词 / 3 维度：证据链与因果、词形与搭配、情绪与关系）
 tools/batch24.json           扩展集词表（9 词 / 3 维度：结果与追加、取舍与举例、条件与比拟）
+tools/batch25.json           扩展集词表（9 词 / 3 维度：优势与原因、言说与要求、时间与并列副词）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -96,6 +97,7 @@ node tools/sample.js --list tools/batch21.json --min-coverage 100  # 第二十�
 node tools/sample.js --list tools/batch22.json --min-coverage 100  # 第二十二批 9 词
 node tools/sample.js --list tools/batch23.json --min-coverage 100  # 第二十三批 9 词
 node tools/sample.js --list tools/batch24.json --min-coverage 100  # 第二十四批 9 词
+node tools/sample.js --list tools/batch25.json --min-coverage 100  # 第二十五批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -107,9 +109,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十六条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十七条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -131,7 +133,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（三十七处值得注意的地方）
+## 设计取舍（三十八处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -584,6 +586,22 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     第四条是**位置也是语法**：as well 与 too 只能放句末，also 放句中，三者不能叠用；
     consequently 只能站句首或分号后，as a result 还能放句末。中文「也」「因此」位置随意，
     英文的位置本身就是一条约束。
+
+38. **同一句中文，英文要按「谁占优、谁解释、谁更强」分家** 第二十五批以整库最高的
+    四个缺口 `advantage` / `also` / `reason` / `strength` 为锚，补上言说要求与时间副词。
+    `advantage` 是条件上的占优（语域中性、量不出来），`benefits` 是一项项具体福利，
+    `lead` 是比分上的领先（能量出来）；`reason` 解释人的行为动机，`cause` 是客观起因，
+    `causation` 是可验证的导致关系；`strength` 是扛得住多大力而不断，
+    `fitness` 是整体体能，`resilience` 是压弯后弹回原状。中文「优势/原因/结实」都一个词，
+    英文按「条件还是数字、动机还是起因、扛力还是回弹」分开。
+    第二条是**言说动词的语气梯度**：`claim` 中性声称一个可能被质疑的事实，
+    `insist` 顶着怀疑反复说，`state` 正式中性陈述，`demand` 强硬要求、直接接名词或
+    that 从句（绝不加 on），`ask` 客气请求、把拒绝权留给对方，`tell` 是吩咐。
+    中文「声称/坚持/要求/让」都轻，英文按「有没有对抗、有没有商量」分开。
+    第三条是**时间副词看参照点**：`afterwards` 紧贴刚提到的那件事、纯副词不接宾语，
+    `later` 以某个时间点算起（three hours later），`after` 是介词或连词必须带东西；
+    `currently` 回答「什么时候」（正式），`actually` 回答「其实是不是」，中文常把后者误当
+    「目前」。`also` 平静地补充、只能站句中，`as well` 与 too 站句末，`even` 必须带惊讶。
 
 ## 扩展方向
 

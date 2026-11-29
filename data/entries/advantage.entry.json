@@ -1,0 +1,117 @@
+{
+  "headword": "advantage",
+  "pos_forms": [
+    {
+      "form": "advantages",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ədˈvɑːntɪdʒ/",
+    "amE": "/ədˈvæntɪdʒ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "causality and grammar",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a condition or quality that puts someone in a more favourable position than others",
+      "definition_zh": "优势、有利条件（相对别人更好的处境）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "an advantage over sb",
+          "take advantage of",
+          "a big advantage",
+          "to your advantage"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Speaking two languages is a real advantage in this job.",
+          "zh": "会两门语言在这份工作里是真正的优势。",
+          "context": "求职"
+        },
+        {
+          "en": "Their main advantage is speed.",
+          "zh": "他们的主要优势是速度。",
+          "context": "比较"
+        }
+      ],
+      "chunks": [
+        "an advantage over",
+        "take advantage of",
+        "a big advantage",
+        "to your advantage"
+      ],
+      "translation_type": "近义词",
+      "note": "advantage 泛指「优势、有利条件」，可以是天生的或竞争中的；benefits 特指雇主或国家提供的具体福利项目。advantage 也量不出来：lead 是位次或比分上的领先，advantage 是条件上的优势。"
+    }
+  ],
+  "memory": {
+    "core_image": "比赛里站在更靠前那条起跑线上的人。",
+    "mnemonic": {
+      "text": "advantage 的画面是「站在更靠前的起跑线」——条件上占优，但说不出具体多几分。lead 是记分牌上的领先（a lead of two points），能数出来；advantage 是「有人数优势」这种条件差。中文「优势/领先」常混，英文按「条件」还是「分差」分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "edge",
+        "benefit",
+        "upper hand"
+      ],
+      "antonyms": [
+        "disadvantage",
+        "drawback"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "advantageous"
+      ],
+      "root_affix": "advant（在前）+ -age（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "benefits",
+        "sense_id": "s1",
+        "distinction": "advantage 泛指「优势、有利条件」，可以是天生的或竞争中的；benefits 特指雇主或国家提供的具体福利项目。速度快是 advantage，医保是 benefits。",
+        "l1_interference": "*Speaking two languages is a benefit in this job.*（优势）→ Speaking two languages is an advantage in this job."
+      },
+      {
+        "with": "lead",
+        "sense_id": "s1",
+        "distinction": "lead 是「位次或比分上的领先」，可以用数字量出来（a lead of two points）；advantage 是「条件上的优势」，量不出来也说不出分差。说「我们领先他们两分」用 lead，说「我们有人数优势」用 advantage。",
+        "l1_interference": "*We have an advantage of two points.*（比分）→ We have a lead of two points."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

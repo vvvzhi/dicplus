@@ -1,0 +1,122 @@
+{
+  "headword": "demand",
+  "pos_forms": [
+    {
+      "form": "demanded",
+      "tag": "past"
+    },
+    {
+      "form": "demanding",
+      "tag": "ing"
+    },
+    {
+      "form": "demands",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dɪˈmɑːnd/",
+    "amE": "/dɪˈmænd/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "communication and persuasion",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to ask for something firmly and forcefully, as if you have the right to it",
+      "definition_zh": "要求、强烈要求（语气强硬，不容拒绝）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "demand sth",
+          "demand that sb (should) do",
+          "demand an answer",
+          "demand to know"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The workers demanded a pay rise.",
+          "zh": "工人们要求加薪。",
+          "context": "劳资"
+        },
+        {
+          "en": "She demanded that he leave immediately.",
+          "zh": "她要求他立刻离开。",
+          "context": "冲突"
+        }
+      ],
+      "chunks": [
+        "demand sth",
+        "demand that sb do",
+        "demand an answer",
+        "demand to know"
+      ],
+      "translation_type": "近义词",
+      "note": "demand 语气强硬、常用名词或 that 从句（demand an answer / demand that he leave），不带 on；insist 可以接 on doing，语气上更像「固守立场」而不只是「提出要求」。*demand on doing* 不成立。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只手拍在桌上——「我要求」。",
+    "mnemonic": {
+      "text": "demand 的画面是「拍桌子要求」——语气强硬，觉得自己有权得到。语法上它直接接名词或 that 从句（demand that he leave，用原形），绝不加 on；insist 才接 on doing。中文「要求/坚持」都轻，英文按「有权要求」还是「固守立场」分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "insist",
+        "require",
+        "request"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "demanding"
+      ],
+      "root_affix": "de-（加强）+ mand（命令、委托）"
+    },
+    "contrast": [
+      {
+        "with": "insist",
+        "sense_id": "s1",
+        "distinction": "demand 语气强硬、常用名词或 that 从句（demand an answer / demand that he leave），不带 on；insist 可以接 on doing，语气上更像「固守立场」而不只是「提出要求」。*demand on doing* 不成立。",
+        "l1_interference": "*He demanded on seeing the manager.* → He insisted on seeing the manager. / He demanded to see the manager."
+      },
+      {
+        "with": "ask",
+        "sense_id": "s1",
+        "distinction": "ask 是普通的「请求、询问」，语气客气，对方可以拒绝；demand 是强硬要求，几乎不给拒绝空间。问路是 ask，拍桌子要答复是 demand。",
+        "l1_interference": "*He asked the manager to explain, and would not take no for an answer, raising his voice.*（强硬）→ He demanded an explanation from the manager."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

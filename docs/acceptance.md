@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×19 = 269 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×20 = 278 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -208,6 +208,15 @@
 | 条件与比拟 | `if not` `in case of` `as if` | if not 接从句或短语皆可，unless 只能接从句；in case of 介词短语接名词，in case 连词接从句（*in case of it rains* 错）；as if 接从句，like 接名词 |
 
 
+扩展集（`tools/batch25.json`）补「优势与原因、言说要求与时间副词缺口层」。前二十四批按缺得最多优先补完后，整库仍有四个词被引用两次：`advantage` / `also` / `reason` / `strength`。本批以它们为锚，再补五个同族词：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 优势与原因 | `advantage` `reason` `strength` | advantage 条件上的占优（量不出来）vs lead 比分领先（a lead of two points）vs benefits 具体福利；reason 解释行为动机（the reason for leaving）vs cause 客观起因（the cause of the fire）vs causation 事件间可验证的导致关系；strength 单一扛力指标 vs fitness 整体体能 vs resilience 压后回弹 |
+| 言说与要求 | `claim` `demand` `ask` | claim 中性声称可能被质疑的事实 vs insist 顶着怀疑反复说 vs state 正式中性陈述；demand 强硬要求、直接接名词或 that 从句（*demand on doing* 错）vs ask 客气请求、留拒绝空间 vs tell 吩咐、无选择余地 |
+| 时间与并列副词 | `afterwards` `currently` `also` | afterwards 纯副词紧贴前文事件、不接宾语（*afterwards dinner* 错）vs later 以某时间点算起 vs after 介词/连词必须带宾语；currently 表时间（回答「什么时候」）vs actually 表预期落差（「其实」）；also 平静补充、站句中 vs as well/too 站句末 vs even 必须带惊讶 |
+
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -258,6 +267,7 @@ node tools/sample.js --list tools/batch21.json --min-coverage 100  # 第二十�
 node tools/sample.js --list tools/batch22.json --min-coverage 100  # 第二十二批同样卡 100%
 node tools/sample.js --list tools/batch23.json --min-coverage 100  # 第二十三批同样卡 100%
 node tools/sample.js --list tools/batch24.json --min-coverage 100  # 第二十四批同样卡 100%
+node tools/sample.js --list tools/batch25.json --min-coverage 100  # 第二十五批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -408,7 +418,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`、`tools/batch22.json`、`tools/batch23.json`、`tools/batch24.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`、`tools/batch22.json`、`tools/batch23.json`、`tools/batch24.json`、`tools/batch25.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

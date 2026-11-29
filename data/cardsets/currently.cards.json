@@ -1,0 +1,71 @@
+{
+  "headword": "currently",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「日历上圈出的今天」——正式文书里表示「目前、正在」，用哪个副词？",
+      "answer": "currently",
+      "distractors": [
+        {
+          "word": "actually",
+          "why_wrong": "actually 表事实与预期的落差（其实），不表时间，中文母语者常把它误当「目前」"
+        },
+        {
+          "word": "now",
+          "why_wrong": "now 是口语的「现在」；currently 更正式，常修饰持续状态"
+        },
+        {
+          "word": "presently",
+          "why_wrong": "presently 在英式英语里可指「不久后」，美式才指「目前」，歧义更大"
+        }
+      ],
+      "grading": [
+        "是否给出 currently",
+        "是否体现时间而非预期落差",
+        "是否与 actually 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I'm ____ working on the report.",
+      "answer": "currently",
+      "distractors": [
+        {
+          "word": "actually",
+          "why_wrong": "actually working 是「其实在做」（你以为我没做），不是回答「什么时候做」"
+        },
+        {
+          "word": "now",
+          "why_wrong": "now 口语可用但偏随意；正式工作汇报和公告里用 currently"
+        },
+        {
+          "word": "finally",
+          "why_wrong": "finally 表「终于」，带等待很久的意味，与「目前在做」无关"
+        }
+      ],
+      "grading": [
+        "currently 修饰持续状态",
+        "时间义而非预期落差",
+        "没有写成 actually"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我目前正在写这份报告」，用 currently。",
+      "answer": "I'm currently working on the report.",
+      "distractors": [],
+      "grading": [
+        "currently 放在 be 后、实义动词前",
+        "时间义",
+        "没有写成 actually"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

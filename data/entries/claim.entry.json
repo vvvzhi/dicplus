@@ -1,0 +1,124 @@
+{
+  "headword": "claim",
+  "pos_forms": [
+    {
+      "form": "claimed",
+      "tag": "past"
+    },
+    {
+      "form": "claiming",
+      "tag": "ing"
+    },
+    {
+      "form": "claims",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kleɪm/",
+    "amE": "/kleɪm/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B2"
+  },
+  "semantic_field": "communication and persuasion",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to state that something is true, without providing proof and often when others doubt it",
+      "definition_zh": "声称、自称（不带证明地陈述，常被质疑）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "claim that",
+          "claim to do",
+          "claim responsibility",
+          "claim damages"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He claims that he was at home all evening.",
+          "zh": "他声称整晚都在家。",
+          "context": "陈述"
+        },
+        {
+          "en": "The company claims responsibility for the leak.",
+          "zh": "公司声称对泄漏负责。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "claim that",
+        "claim to do",
+        "claim responsibility for",
+        "claim damages"
+      ],
+      "translation_type": "近义词",
+      "note": "insist 是「顶着怀疑重复说」，带情绪与重复；claim 是「声称」，中性陈述一个可能被质疑的事实，不带「别人不信我还是要说」的意味。He claims he was at home（声称）与 He insists he was at home（一口咬定）语气不同。"
+    }
+  ],
+  "memory": {
+    "core_image": "举着一张纸说「这是我的」——先声明，证据后补。",
+    "mnemonic": {
+      "text": "claim 的画面是「举着纸先声明」——话先说出来，证据不一定有；听的人可能信也可能不信。insist 是「你再不信我也要说」，带情绪和重复。中文「声称/坚持」都轻，英文按「有没有对抗」分开：中性陈述是 claim，顶着反对是 insist。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "assert",
+        "allege",
+        "maintain"
+      ],
+      "antonyms": [
+        "deny"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "claimant"
+      ],
+      "root_affix": "claim（喊、宣告，来自 clamare）"
+    },
+    "contrast": [
+      {
+        "with": "insist",
+        "sense_id": "s1",
+        "distinction": "insist 是「顶着怀疑重复说」，带情绪与重复；claim 是「声称」，中性陈述一个可能被质疑的事实，不带「别人不信我还是要说」的意味。He claims he was at home（声称）与 He insists he was at home（一口咬定）语气不同。",
+        "l1_interference": "*He insisted that he was at home, and nobody believed him, but he kept saying it calmly once.*（中性陈述）→ He claimed that he was at home."
+      },
+      {
+        "with": "state",
+        "sense_id": "s1",
+        "distinction": "state 是「陈述、说明」，中性且正式，不含「可能被质疑」的意味；claim 隐含「有人不信、需要证据」。报告里 state the facts 是陈述事实，claim innocence 是声称清白（可能被反驳）。",
+        "l1_interference": "*The report claimed the facts clearly and without dispute.*（中性陈述）→ The report stated the facts clearly and without dispute."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

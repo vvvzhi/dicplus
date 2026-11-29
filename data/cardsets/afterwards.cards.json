@@ -1,0 +1,71 @@
+{
+  "headword": "afterwards",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「散场后站在门外」——纯副词、后面不接宾语的「随后」，用哪个词？",
+      "answer": "afterwards",
+      "distractors": [
+        {
+          "word": "after",
+          "why_wrong": "after 是介词或连词，必须接宾语或从句（after dinner），不能单独作副词"
+        },
+        {
+          "word": "later",
+          "why_wrong": "later 以说话时刻或某时间点为参照，可指很久以后；afterwards 紧贴刚提到的事件"
+        },
+        {
+          "word": "soon",
+          "why_wrong": "soon 表「不久」，强调间隔短，不表示「紧接刚才那件事之后」"
+        }
+      ],
+      "grading": [
+        "是否给出 afterwards",
+        "是否体现纯副词不接宾语",
+        "是否与 after 的介词用法区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We had dinner and went out ____.",
+      "answer": "afterwards",
+      "distractors": [
+        {
+          "word": "after",
+          "why_wrong": "after 要带宾语（after dinner）；此处空后没有名词，不能用介词"
+        },
+        {
+          "word": "later",
+          "why_wrong": "later 以某个时间点算起（three hours later）；这里是紧接吃饭这件事之后"
+        },
+        {
+          "word": "beforehand",
+          "why_wrong": "beforehand 是「事先」，时间方向相反"
+        }
+      ],
+      "grading": [
+        "副词位置在句末",
+        "紧贴前文事件之后",
+        "没有写成 after"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我们吃了饭，之后出去了」，用 afterwards。",
+      "answer": "We had dinner and went out afterwards.",
+      "distractors": [],
+      "grading": [
+        "afterwards 作句末副词",
+        "紧接前文事件",
+        "后面没有接宾语"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "headword": "also",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈɔːlsəʊ/",
+    "amE": "/ˈɔːlsoʊ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "concession and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "in addition; used to add another item, usually placed in the middle of a clause",
+      "definition_zh": "也、还（句中位置：动词前、be 后）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "also + 动词",
+          "be + also",
+          "not only ... but also",
+          "also known as"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She speaks French and also Spanish.",
+          "zh": "她会说法语，也会说西班牙语。",
+          "context": "介绍能力"
+        },
+        {
+          "en": "He is also a member of the club.",
+          "zh": "他也是这个俱乐部的成员。",
+          "context": "补充"
+        }
+      ],
+      "chunks": [
+        "also + 动词",
+        "be + also",
+        "not only ... but also",
+        "also known as"
+      ],
+      "translation_type": "近义词",
+      "note": "also 通常放句中（动词前、be 后），as well 和 too 只能放句末。also 只表「另外还有」，不带意外；even 一定要带「这比预期更极端」。He also speaks French（还会法语）与 He even speaks French（连法语都会，真没想到）。"
+    }
+  ],
+  "memory": {
+    "core_image": "清单上再添一行——平平静静地加。",
+    "mnemonic": {
+      "text": "also 的画面是「清单上再添一行」——平静地补充，不带任何意外。位置也固定：动词前、be 后，不放句末（句末是 too / as well）。even 则一定带惊讶：「连这个都」。中文「也」既能补充也能带惊讶，英文必须分开：He also speaks French 与 He even speaks French 语气差很远。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "too",
+        "as well",
+        "in addition"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "all（全）+ so（如此）"
+    },
+    "contrast": [
+      {
+        "with": "as well",
+        "sense_id": "s1",
+        "distinction": "also 通常放句中（动词前、be 后），as well 只能放句末。中文「也」位置随意，英文按词选位置：also 站中间，as well 和 too 站句尾。",
+        "l1_interference": "*She speaks Spanish as well and French also at home.* → She speaks Spanish as well and also French at home."
+      },
+      {
+        "with": "even",
+        "sense_id": "s1",
+        "distinction": "also 只表「另外还有」，不带意外；even 一定要带「这比预期更极端」。He also speaks French（还会法语）与 He even speaks French（连法语都会，真没想到）。",
+        "l1_interference": "*He also speaks French, which surprised everyone.*（惊讶）→ He even speaks French, which surprised everyone."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+3+4+1)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

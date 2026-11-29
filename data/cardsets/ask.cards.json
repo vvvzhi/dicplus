@@ -1,0 +1,71 @@
+{
+  "headword": "ask",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「客气地请对方做事，把拒绝权留给对方」——____ sb to do，用哪个动词？",
+      "answer": "ask",
+      "distractors": [
+        {
+          "word": "tell",
+          "why_wrong": "tell sb to do 是吩咐，对方没有选择；对上级或客户用 tell 会显得冒犯"
+        },
+        {
+          "word": "demand",
+          "why_wrong": "demand 是强硬要求，不给拒绝空间，和客气请求的 ask 相反"
+        },
+        {
+          "word": "order",
+          "why_wrong": "order 是命令，语气比 tell 还强，不用于客气请求"
+        }
+      ],
+      "grading": [
+        "是否给出 ask",
+        "是否体现客气、对方可拒绝",
+        "是否与 tell 的指令义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ me to close the window.",
+      "answer": "asked",
+      "distractors": [
+        {
+          "word": "told",
+          "why_wrong": "told 是吩咐，语气不容拒绝；此处要表达客气请求"
+        },
+        {
+          "word": "demanded",
+          "why_wrong": "demand 不能说 demanded me to do，且语气过强"
+        },
+        {
+          "word": "ordered",
+          "why_wrong": "ordered 是命令，跟 close the window 的日常客气请求不符"
+        }
+      ],
+      "grading": [
+        "ask sb to do 的结构",
+        "客气请求语气",
+        "没有写成 told"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我请经理把文件发给我」，用 ask。",
+      "answer": "I asked my manager to send me the file.",
+      "distractors": [],
+      "grading": [
+        "ask sb to do 的结构",
+        "对上级用客气语气",
+        "没有写成 told"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

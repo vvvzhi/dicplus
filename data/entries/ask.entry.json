@@ -1,0 +1,123 @@
+{
+  "headword": "ask",
+  "pos_forms": [
+    {
+      "form": "asked",
+      "tag": "past"
+    },
+    {
+      "form": "asking",
+      "tag": "ing"
+    },
+    {
+      "form": "asks",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɑːsk/",
+    "amE": "/æsk/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "communication and persuasion",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to request something politely, leaving the other person free to refuse",
+      "definition_zh": "请求、请（语气客气，对方可拒绝）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "ask sb to do",
+          "ask for sth",
+          "ask sb for sth",
+          "ask a question"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She asked me to close the window.",
+          "zh": "她请我把窗户关上。",
+          "context": "日常"
+        },
+        {
+          "en": "Can I ask you a question?",
+          "zh": "我能问你一个问题吗？",
+          "context": "询问"
+        }
+      ],
+      "chunks": [
+        "ask sb to do",
+        "ask for sth",
+        "ask sb for sth",
+        "ask a question"
+      ],
+      "translation_type": "近义词",
+      "note": "tell sb to do 是吩咐，对方没有选择；ask sb to do 是请求，语气客气。对上级或客户用 tell 会显得冒犯。"
+    }
+  ],
+  "memory": {
+    "core_image": "敲敲门，等里面的人说「请进」。",
+    "mnemonic": {
+      "text": "ask 的画面是「先敲门等回应」——把选择权留给对方。tell sb to do 是「直接推门进去吩咐」，没有商量的余地。中文「让/叫」不分语气，英文按「客气请求」还是「指令」分开：对上级和客户必须用 ask。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "request",
+        "inquire",
+        "beg"
+      ],
+      "antonyms": [
+        "tell",
+        "order"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "ask（询问，古英语 āscian）"
+    },
+    "contrast": [
+      {
+        "with": "tell",
+        "sense_id": "s1",
+        "distinction": "tell sb to do 是吩咐，对方没有选择；ask sb to do 是请求，语气客气。对上级或客户用 tell 会显得冒犯。",
+        "l1_interference": "*I told my manager to send me the file.*（对上级）→ I asked my manager to send me the file."
+      },
+      {
+        "with": "demand",
+        "sense_id": "s1",
+        "distinction": "ask 是普通的「请求、询问」，语气客气，对方可以拒绝；demand 是强硬要求，几乎不给拒绝空间。问路是 ask，拍桌子要答复是 demand。",
+        "l1_interference": "*He asked the manager to explain, and would not take no for an answer, raising his voice.*（强硬）→ He demanded an explanation from the manager."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
