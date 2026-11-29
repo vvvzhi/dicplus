@@ -1,0 +1,107 @@
+{
+  "headword": "as well",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/əz wel/",
+    "amE": "/əz wel/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "concession and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "in addition; also, usually placed at the end of a clause",
+      "definition_zh": "也、同样（常放句末，偏书面/英式）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "..., as well",
+          "as well as + 名词",
+          "might as well",
+          "just as well"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She speaks French and Spanish as well.",
+          "zh": "她会说法语，也会说西班牙语。",
+          "context": "介绍能力"
+        },
+        {
+          "en": "Come early, and bring a friend as well.",
+          "zh": "早点来，也带个朋友来。",
+          "context": "邀请"
+        }
+      ],
+      "chunks": [
+        "..., as well",
+        "as well as",
+        "might as well",
+        "just as well"
+      ],
+      "translation_type": "等义词",
+      "note": "as well 与 too 同义，但更书面、更常用于英式；too 更口语且在美式里更常见。两者都放句末，不能同时用。"
+    }
+  ],
+  "memory": {
+    "core_image": "名单末尾再添一个名字——一样不落。",
+    "mnemonic": {
+      "text": "as well 的画面是「名单末尾再添一个名字」——放句末，语气比 too 稍书面，英式更常见。两者意思相同但不能叠用（*too as well*）。注意 as well as 是介词性的「以及」，后面接名词；单说 as well 才是句末的「也」。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "too",
+        "also",
+        "in addition"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "as（同样地）+ well（好、妥当）"
+    },
+    "contrast": [
+      {
+        "with": "too",
+        "sense_id": "s1",
+        "distinction": "as well 与 too 同义，但更书面、更常用于英式；too 更口语且在美式里更常见。两者都放句末，不能同时用。",
+        "l1_interference": "*She speaks Spanish too as well.* → She speaks Spanish as well."
+      },
+      {
+        "with": "also",
+        "sense_id": "s1",
+        "distinction": "also 通常放句中（动词前、be 后），as well 只能放句末。中文「也」位置随意，英文按词选位置：also 站中间，as well 和 too 站句尾。",
+        "l1_interference": "*She speaks Spanish as well and French also at home.* → She speaks Spanish as well and also French at home."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.65,
+      "initial_difficulty": 2.65,
+      "derivation": "mean=(1+1+2+2+4+1)/6=1.83 → D0=1+0.9×1.83=2.65；S0=2.5×e^(-0.35×(-0.17))=2.65d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

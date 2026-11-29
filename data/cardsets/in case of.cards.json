@@ -1,0 +1,71 @@
+{
+  "headword": "in case of",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「如遇火灾，请走楼梯」——后接名词的预防性条件，用哪个短语？",
+      "answer": "in case of",
+      "distractors": [
+        {
+          "word": "in case",
+          "why_wrong": "in case 是连词，后面接完整从句"
+        },
+        {
+          "word": "if",
+          "why_wrong": "if 后接从句，且不含预先准备意味"
+        },
+        {
+          "word": "in the case",
+          "why_wrong": "in the case 是「在这种情况下」，非应急"
+        }
+      ],
+      "grading": [
+        "是否给出 in case of",
+        "后接名词",
+        "与 in case 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ fire, use the stairs.",
+      "answer": "In case of",
+      "distractors": [
+        {
+          "word": "In case",
+          "why_wrong": "in case 后必须接完整从句"
+        },
+        {
+          "word": "If",
+          "why_wrong": "if 后接从句，不能直接接 fire"
+        },
+        {
+          "word": "In the case of",
+          "why_wrong": "in the case of 是「就……而言」，非应急"
+        }
+      ],
+      "grading": [
+        "In case of + 名词",
+        "应急规程",
+        "与 in case 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说保留收据以备退款，用 in case of。",
+      "answer": "Keep the receipt in case of a refund.",
+      "distractors": [],
+      "grading": [
+        "in case of + 名词",
+        "预备",
+        "与 in case 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "headword": "in addition to",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪn əˈdɪʃn tuː/",
+    "amE": "/ɪn əˈdɪʃn tuː/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "concession and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to add one more item to what has already been mentioned",
+      "definition_zh": "除……之外还（追加，不减）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "in addition to + 名词",
+          "in addition to doing",
+          "in addition",
+          "in addition to the fact that"
+        ]
+      },
+      "examples": [
+        {
+          "en": "In addition to the rent, we pay for parking.",
+          "zh": "除了房租，我们还要付停车费。",
+          "context": "费用说明"
+        },
+        {
+          "en": "In addition to teaching, she writes novels.",
+          "zh": "除了教书，她还写小说。",
+          "context": "介绍"
+        }
+      ],
+      "chunks": [
+        "in addition to",
+        "in addition to doing",
+        "in addition to the fact that"
+      ],
+      "translation_type": "等义词",
+      "note": "apart from 作「追加」讲等于 in addition to：Apart from the rent, we pay for parking。中文「除了……还」是加上去，英文要用表追加的短语，不能读成排除义。"
+    }
+  ],
+  "memory": {
+    "core_image": "往篮子里再放一样——原有的一样不少。",
+    "mnemonic": {
+      "text": "in addition to 的画面是「往篮子里再放一样」——原来那几样都还在，只是又加了一项。中文「除了」既能加也能减，英文必须选：追加用 in addition to / apart from（加），排除用 except（减）。判断标准只有一条——那一项算不算在内。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "apart from",
+        "besides",
+        "as well as"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "addition",
+        "add"
+      ],
+      "root_affix": "in（在）+ addition（增加）+ to"
+    },
+    "contrast": [
+      {
+        "with": "apart from",
+        "sense_id": "s1",
+        "distinction": "apart from 作「追加」讲等于 in addition to：Apart from the rent, we pay for parking。中文「除了……还」是加上去，英文要用表追加的短语，不能读成排除义。",
+        "l1_interference": "*Besides of the rent, we pay for parking.* → In addition to the rent, we pay for parking."
+      },
+      {
+        "with": "except",
+        "sense_id": "s1",
+        "distinction": "in addition to 是加法——原来那项算在内，再加一样；except 是减法——把那一项拿掉，其余才适用。Everyone came except Tom（Tom 没来）与 In addition to Tom, everyone came（Tom 也来了）方向相反。",
+        "l1_interference": "*Everyone came in addition to Tom, who was ill.*（Tom 没来）→ Everyone came except Tom, who was ill."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(2+1+3+2+4+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

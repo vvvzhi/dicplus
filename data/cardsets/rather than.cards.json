@@ -1,0 +1,71 @@
+{
+  "headword": "rather than",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我想要茶而不是咖啡」——表取舍偏好，用哪个短语？",
+      "answer": "rather than",
+      "distractors": [
+        {
+          "word": "instead of",
+          "why_wrong": "instead of 强调实际替换，此处只是偏好"
+        },
+        {
+          "word": "more than",
+          "why_wrong": "more than 是超过，与取舍无关"
+        },
+        {
+          "word": "other than",
+          "why_wrong": "other than 是排除，不是偏好"
+        }
+      ],
+      "grading": [
+        "是否给出 rather than",
+        "取舍偏好",
+        "与 instead of 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I'd like tea ____ coffee.",
+      "answer": "rather than",
+      "distractors": [
+        {
+          "word": "instead of",
+          "why_wrong": "instead of 表实际替换，此处表达偏好"
+        },
+        {
+          "word": "more than",
+          "why_wrong": "more than 表数量超过"
+        },
+        {
+          "word": "better than",
+          "why_wrong": "better than 是比较优劣"
+        }
+      ],
+      "grading": [
+        "rather than + 名词",
+        "偏好取舍",
+        "与 instead of 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我们该投资于人而不是建筑，用 rather than。",
+      "answer": "We should invest in people rather than buildings.",
+      "distractors": [],
+      "grading": [
+        "rather than + 平行成分",
+        "取舍",
+        "与 instead of 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

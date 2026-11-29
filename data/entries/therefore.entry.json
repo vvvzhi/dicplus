@@ -5,7 +5,10 @@
     "brE": "/ˈðeə.fɔːr/",
     "amE": "/ˈðer.fɔːr/"
   },
-  "frequency": { "band": "top3000", "cefr": "B1" },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
   "semantic_field": "discourse cause and inference",
   "senses": [
     {
@@ -14,9 +17,15 @@
       "is_prototype": true,
       "definition_en": "for that reason; as a result of what has just been said",
       "definition_zh": "因此、所以（由前面的内容推出结论）",
-      "register": ["正式"],
+      "register": [
+        "正式"
+      ],
       "grammar": {
-        "colligation": ["句子; therefore, 句子", "句子. Therefore, 句子", "and therefore"]
+        "colligation": [
+          "句子; therefore, 句子",
+          "句子. Therefore, 句子",
+          "and therefore"
+        ]
       },
       "examples": [
         {
@@ -30,7 +39,12 @@
           "context": "人事"
         }
       ],
-      "chunks": ["; therefore, ...", "therefore, ...", "and therefore", "therefore not"],
+      "chunks": [
+        "; therefore, ...",
+        "therefore, ...",
+        "and therefore",
+        "therefore not"
+      ],
       "translation_type": "近义词",
       "note": "therefore 是副词，不是连词——和 however 一样，不能直接连两个分句：*The sample is small therefore the results are weak* 是错的，要加分号或断句。它是**推论**标记（从前提出结论），不是单纯的原因标记：表原因用 because（后接原因），therefore 后面接的是结论。中文「所以」在口语里既能连句又能引出结论，英文 so 才承担口语连句，therefore 只适合书面。"
     }
@@ -43,8 +57,17 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["thus", "hence", "consequently", "as a result", "so"],
-      "antonyms": ["because", "however"],
+      "synonyms": [
+        "thus",
+        "hence",
+        "consequently",
+        "as a result",
+        "so"
+      ],
+      "antonyms": [
+        "because",
+        "however"
+      ],
       "hyponyms": [],
       "derivatives": [],
       "root_affix": "there + fore（古英语「在前」）"
@@ -85,6 +108,12 @@
         "sense_id": "s1",
         "distinction": "方向相反：therefore 顺着前提推结论，nevertheless 承认前提但结论不变。读论证时这两个词决定整段往哪个方向走——把 nevertheless 读成 therefore，会把「尽管这样，仍然」理解成「因为这样，所以」，结论正好读反。",
         "l1_interference": "*The evidence is thin, therefore the claim deserves a hearing.* （证据薄弱却仍值得一听，是转折）→ The evidence is thin; nevertheless, the claim deserves a hearing."
+      },
+      {
+        "with": "as a result",
+        "sense_id": "s1",
+        "distinction": "therefore 是「由推理得出」——前面是依据、后面是结论；as a result 是「由事实导致」——前面是原因、后面是实际后果。他没到场（事实），as a result 会议推迟；证据充分（依据），therefore 可以定案。",
+        "l1_interference": "*The meeting was postponed, therefore the manager was ill.*（因果而非推理）→ The manager was ill, and as a result the meeting was postponed."
       }
     ],
     "difficulty": {
@@ -97,7 +126,7 @@
     },
     "srs_seed": {
       "initial_stability": 1.62,
-      "initial_difficulty": 4.20,
+      "initial_difficulty": 4.2,
       "derivation": "mean=(2+5+3+3+5+1)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×(3.17-2))=1.66d，取 1.62d"
     }
   },

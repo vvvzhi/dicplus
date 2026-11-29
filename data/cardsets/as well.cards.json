@@ -1,0 +1,71 @@
+{
+  "headword": "as well",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她会说法语，也会说西班牙语」——句末的「也」，用哪个短语？",
+      "answer": "as well",
+      "distractors": [
+        {
+          "word": "too",
+          "why_wrong": "too 更口语，美式更常见，此处按书面用 as well"
+        },
+        {
+          "word": "also",
+          "why_wrong": "also 通常放句中，不放句末"
+        },
+        {
+          "word": "either",
+          "why_wrong": "either 用于否定句"
+        }
+      ],
+      "grading": [
+        "是否给出 as well",
+        "句末也",
+        "与 too 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She speaks French and Spanish ____.",
+      "answer": "as well",
+      "distractors": [
+        {
+          "word": "also",
+          "why_wrong": "also 放句中，句末用 as well"
+        },
+        {
+          "word": "too as well",
+          "why_wrong": "too 与 as well 不能叠用"
+        },
+        {
+          "word": "either",
+          "why_wrong": "肯定句不用 either"
+        }
+      ],
+      "grading": [
+        "句末 as well",
+        "追加",
+        "与 also 位置区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说早点来，也带个朋友来，用 as well。",
+      "answer": "Come early, and bring a friend as well.",
+      "distractors": [],
+      "grading": [
+        "句末 as well",
+        "追加",
+        "与 too 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

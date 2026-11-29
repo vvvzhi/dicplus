@@ -1,0 +1,107 @@
+{
+  "headword": "rather than",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈrɑːðə ðæn/",
+    "amE": "/ˈræðər ðæn/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B2"
+  },
+  "semantic_field": "concession and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "instead of; used to show preference for one of two options",
+      "definition_zh": "而不是、宁可（表取舍偏好）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "rather than + 名词",
+          "rather than do",
+          "rather than doing",
+          "would rather ... than"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I'd like tea rather than coffee.",
+          "zh": "我想要茶而不是咖啡。",
+          "context": "偏好"
+        },
+        {
+          "en": "We should invest in people rather than buildings.",
+          "zh": "我们该投资于人而不是建筑。",
+          "context": "论证"
+        }
+      ],
+      "chunks": [
+        "rather than",
+        "rather than do",
+        "would rather ... than",
+        "rather than doing"
+      ],
+      "translation_type": "近义词",
+      "note": "rather than 表「而非」，强调取舍偏好，可接平行成分；instead of 表「代替」，强调 B 顶替了 A。I'd like tea rather than coffee（偏好）vs I had tea instead of coffee（实际喝茶替了咖啡）。"
+    }
+  ],
+  "memory": {
+    "core_image": "岔路口选了左边——不是右边。",
+    "mnemonic": {
+      "text": "rather than 的画面是「岔路口选左边」——表达偏好和取舍，不是已经发生的事实。instead of 是「右边封了，走左边」——实际发生了替换。所以 I'd like tea rather than coffee 是偏好，I had tea instead of coffee 是既成事实。两者后面都要接平行成分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "instead of",
+        "more than",
+        "in preference to"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "rather（宁可）+ than（比）"
+    },
+    "contrast": [
+      {
+        "with": "instead of",
+        "sense_id": "s1",
+        "distinction": "rather than 表「而非」，强调取舍偏好，可接平行成分；instead of 表「代替」，强调 B 顶替了 A。I'd like tea rather than coffee（偏好）vs I had tea instead of coffee（实际喝茶替了咖啡）。",
+        "l1_interference": "*I drank tea rather than coffee because there was no coffee.*（实际替换）→ I drank tea instead of coffee because there was no coffee."
+      },
+      {
+        "with": "but",
+        "sense_id": "s1",
+        "distinction": "but 是否定前半句、转折到后半句（not A but B）；rather than 只是两者取一，可以是偏好而非否定。He is not a teacher but a doctor 是纠正，He chose teaching rather than medicine 是选择。",
+        "l1_interference": "*He is not a teacher rather than a doctor.* → He is not a teacher but a doctor."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+3+2+4+1)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

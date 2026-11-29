@@ -1,0 +1,71 @@
+{
+  "headword": "as if",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「他表现得像什么都没发生」——后接从句的「好像」，用哪个短语？",
+      "answer": "as if",
+      "distractors": [
+        {
+          "word": "like",
+          "why_wrong": "like 后面接名词，不接完整从句"
+        },
+        {
+          "word": "as",
+          "why_wrong": "as 单独表「作为」或「如同」，需配合"
+        },
+        {
+          "word": "as though if",
+          "why_wrong": "as though if 是错误叠加"
+        }
+      ],
+      "grading": [
+        "是否给出 as if",
+        "后接从句",
+        "与 like 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He acted ____ nothing had happened.",
+      "answer": "as if",
+      "distractors": [
+        {
+          "word": "like",
+          "why_wrong": "like 后接名词短语，不接从句"
+        },
+        {
+          "word": "as",
+          "why_wrong": "as nothing had happened 结构不成立"
+        },
+        {
+          "word": "as though if",
+          "why_wrong": "短语不能叠加"
+        }
+      ],
+      "grading": [
+        "as if + 从句",
+        "虚拟比拟",
+        "与 like 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说看起来要下雨了，用 as if。",
+      "answer": "It looks as if it's going to rain.",
+      "distractors": [],
+      "grading": [
+        "look as if",
+        "后接从句",
+        "与 like 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "headword": "other than",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈʌðə ðæn/",
+    "amE": "/ˈʌðər ðæn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "concession and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "except for; apart from",
+      "definition_zh": "除了……之外（排除义，与比较无关）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "other than + 名词",
+          "no ... other than",
+          "other than that",
+          "none other than"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There was no one there other than the guard.",
+          "zh": "除了警卫，那儿没有别人。",
+          "context": "描述"
+        },
+        {
+          "en": "Other than that, the plan is fine.",
+          "zh": "除此之外，计划没问题。",
+          "context": "评价"
+        }
+      ],
+      "chunks": [
+        "other than that",
+        "no one other than",
+        "none other than"
+      ],
+      "translation_type": "等义词",
+      "note": "other than 是「除了」（= except），与比较无关；more than 才是「超过」。中文「除了」与「比」在句子里位置不同，但英文两个短语都以 than 结尾，容易混。"
+    }
+  ],
+  "memory": {
+    "core_image": "把所有东西划掉，只剩这一样在外。",
+    "mnemonic": {
+      "text": "other than 的画面是「划掉一圈，只剩一样在外」——纯排除，等于 except。它和比较毫无关系，只是碰巧也以 than 结尾，所以常被误当成 more than（超过）。判断办法：能不能换成 except？能就是 other than。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "except",
+        "apart from",
+        "besides"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "other（其他）+ than（比、除）"
+    },
+    "contrast": [
+      {
+        "with": "than",
+        "sense_id": "s1",
+        "distinction": "other than 是「除了」（= except），与比较无关；more than 才是「超过」。中文「除了」与「比」在句子里位置不同，但英文两个短语都以 than 结尾，容易混。",
+        "l1_interference": "*He has more other than ten books.* → He has more than ten books."
+      },
+      {
+        "with": "besides",
+        "sense_id": "s1",
+        "distinction": "other than 是减法——把它拿掉，其余才算；besides 是加法——除了它还有别的。No one other than the guard（只有警卫）与 Besides the guard, two clerks were there（警卫之外还有两名职员）方向相反。",
+        "l1_interference": "*Other than the guard, two clerks were there.*（还有别人）→ Besides the guard, two clerks were there."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(2+1+3+2+4+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

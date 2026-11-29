@@ -1,0 +1,71 @@
+{
+  "headword": "in addition to",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「除了房租，我们还要付停车费」——追加而不是排除，用哪个短语？",
+      "answer": "in addition to",
+      "distractors": [
+        {
+          "word": "except",
+          "why_wrong": "except 是排除，房租不算在内"
+        },
+        {
+          "word": "besides of",
+          "why_wrong": "besides 后面不加 of"
+        },
+        {
+          "word": "instead of",
+          "why_wrong": "instead of 是替代，不是追加"
+        }
+      ],
+      "grading": [
+        "是否给出 in addition to",
+        "追加",
+        "与 except 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ the rent, we pay for parking.",
+      "answer": "In addition to",
+      "distractors": [
+        {
+          "word": "Except",
+          "why_wrong": "except 是减法，与「还要付」矛盾"
+        },
+        {
+          "word": "Instead of",
+          "why_wrong": "instead of 是替代关系"
+        },
+        {
+          "word": "Addition to",
+          "why_wrong": "缺少 in，不是完整短语"
+        }
+      ],
+      "grading": [
+        "In addition to + 名词",
+        "追加",
+        "与 except 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说除了教书她还写小说，用 in addition to。",
+      "answer": "In addition to teaching, she writes novels.",
+      "distractors": [],
+      "grading": [
+        "in addition to doing",
+        "追加",
+        "与 except 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

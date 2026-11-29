@@ -5,7 +5,10 @@
     "brE": "/bɪˈsaɪdz/",
     "amE": "/bɪˈsaɪdz/"
   },
-  "frequency": { "band": "top3000", "cefr": "B1" },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
   "semantic_field": "discourse contrast and addition",
   "senses": [
     {
@@ -14,9 +17,14 @@
       "is_prototype": true,
       "definition_en": "in addition to someone or something; apart from",
       "definition_zh": "除了……之外（还）（把某物算进来，另外还有）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["besides + 名词/代词/动名词", "besides doing sth"]
+        "colligation": [
+          "besides + 名词/代词/动名词",
+          "besides doing sth"
+        ]
       },
       "examples": [
         {
@@ -30,7 +38,12 @@
           "context": "交代秘密"
         }
       ],
-      "chunks": ["besides the rent", "besides you", "besides doing sth", "nobody besides"],
+      "chunks": [
+        "besides the rent",
+        "besides you",
+        "besides doing sth",
+        "nobody besides"
+      ],
       "translation_type": "近义词",
       "note": "besides 作介词是「加进来」的意思：Besides the rent 意味着房租之外还有别的开销，房租本身也照付。它的对手是 except——except 是「排除出去」，Everyone except Tom came 里 Tom 没来。中文「除了」两种情况都用同一个词，这是本词最容易错的地方：*Everyone besides Tom came* 会被理解为「Tom 也来了，另外还有别人」。判断方法：能换成「除了……还」用 besides，能换成「除了……都/没有」用 except。"
     },
@@ -40,9 +53,14 @@
       "is_prototype": false,
       "definition_en": "used to add another reason or point, especially when the listener may not have considered it",
       "definition_zh": "况且、再说（补充一条理由，常带「而且本来也」的口语味）",
-      "register": ["口语"],
+      "register": [
+        "口语"
+      ],
       "grammar": {
-        "colligation": ["句子. Besides, 句子", "Besides, 句子"]
+        "colligation": [
+          "句子. Besides, 句子",
+          "Besides, 句子"
+        ]
       },
       "examples": [
         {
@@ -56,7 +74,11 @@
           "context": "朋友建议打电话"
         }
       ],
-      "chunks": ["Besides, ...", "and besides", "besides which"],
+      "chunks": [
+        "Besides, ...",
+        "and besides",
+        "besides which"
+      ],
       "translation_type": "近义词",
       "note": "这个义项是副词，位置固定在句首（或分号后），后面必须带逗号。它补的理由常是「顺带一提、本来如此」的那种，语气比 moreover 轻得多，也更口语。中文「再说」正好对应：两个都是「补充一条不太重要的理由」。注意它与介词义的分界：后面接名词是介词（besides the rent），后面接完整句子是副词（Besides, it's raining）。"
     }
@@ -69,8 +91,16 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["apart from", "in addition to", "as well as", "moreover"],
-      "antonyms": ["except", "but for"],
+      "synonyms": [
+        "apart from",
+        "in addition to",
+        "as well as",
+        "moreover"
+      ],
+      "antonyms": [
+        "except",
+        "but for"
+      ],
       "hyponyms": [],
       "derivatives": [],
       "root_affix": "beside（在旁边）+ s，副词性属格"
@@ -93,6 +123,12 @@
         "sense_id": "s1",
         "distinction": "apart from 有两种读法，正好横跨 besides 与 except：Apart from the rent, we pay for parking（= besides，加）；Apart from Tom, everyone came（= except，减）。所以要表达清楚「加」还是「减」时，直接用 besides / except 比 apart from 稳。",
         "l1_interference": "*Apart from Tom, everyone came, and Tom came too.* （apart from 被读成了 besides，与后半句矛盾）→ Besides Tom, everyone came."
+      },
+      {
+        "with": "other than",
+        "sense_id": "s1",
+        "distinction": "other than 是减法——把它拿掉，其余才算；besides 是加法——除了它还有别的。No one other than the guard（只有警卫）与 Besides the guard, two clerks were there（警卫之外还有两名职员）方向相反。",
+        "l1_interference": "*Other than the guard, two clerks were there.*（还有别人）→ Besides the guard, two clerks were there."
       }
     ],
     "difficulty": {

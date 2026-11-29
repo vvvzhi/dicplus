@@ -1,0 +1,107 @@
+{
+  "headword": "as if",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/əz ɪf/",
+    "amE": "/əz ɪf/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "concession and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "in a way that suggests something is true, though it may not be; as though",
+      "definition_zh": "好像、仿佛（后接从句，未必真实）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "as if + 从句",
+          "look as if",
+          "as if to do",
+          "It looks as if"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It looks as if it's going to rain.",
+          "zh": "看起来要下雨了。",
+          "context": "天气"
+        },
+        {
+          "en": "He acted as if nothing had happened.",
+          "zh": "他表现得像什么都没发生。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "look as if",
+        "as if + 从句",
+        "as if to do",
+        "it looks as if"
+      ],
+      "translation_type": "近义词",
+      "note": "like 后面接名词（looks like rain），as if 后面接从句（looks as if it's going to rain）。中文「看起来要下雨」两种情况都能说，英文看后面跟的是名词还是句子。口语里 like 也能接从句，但书面更规范的是 as if。"
+    }
+  ],
+  "memory": {
+    "core_image": "戴着面具演另一个人——像，但不是。",
+    "mnemonic": {
+      "text": "as if 的画面是「戴面具演戏」——表现得像真的一样，但未必真。它是连词，后面接完整从句（as if nothing had happened）；like 后面接名词（looks like rain）。中文「好像」两种情况都能说，英文按后面跟名词还是句子分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "as though",
+        "like",
+        "seemingly"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "as（如同）+ if（如果）"
+    },
+    "contrast": [
+      {
+        "with": "like",
+        "sense_id": "s1",
+        "distinction": "like 后面接名词（looks like rain），as if 后面接从句（looks as if it's going to rain）。中文「看起来要下雨」两种情况都能说，英文看后面跟的是名词还是句子。口语里 like 也能接从句，但书面更规范的是 as if。",
+        "l1_interference": "*It looks like it is going to rain heavily, as if the sky.*（名词）→ It looks like rain."
+      },
+      {
+        "with": "as though",
+        "sense_id": "s1",
+        "distinction": "as if 与 as though 完全同义，as though 略正式、书面更常见；口语里 as if 更常用。语体差别，不是语义差别。",
+        "l1_interference": "*He acted as though nothing had happened, as if.* → He acted as though nothing had happened."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(2+1+2+2+4+1)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

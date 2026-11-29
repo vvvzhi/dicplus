@@ -1,0 +1,71 @@
+{
+  "headword": "as a result",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「航班延误，结果我们错过了会议」——引出由前文导致的事，用哪个短语？",
+      "answer": "as a result",
+      "distractors": [
+        {
+          "word": "consequently",
+          "why_wrong": "consequently 只能放句首或分号后，且更书面偏负面"
+        },
+        {
+          "word": "therefore",
+          "why_wrong": "therefore 强调由推理得出结论，不是事实导致后果"
+        },
+        {
+          "word": "as a reason",
+          "why_wrong": "as a reason 不是英语固定短语"
+        }
+      ],
+      "grading": [
+        "是否给出 as a result",
+        "由事实导致",
+        "与 therefore 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The flight was delayed and ____ we missed the meeting.",
+      "answer": "as a result",
+      "distractors": [
+        {
+          "word": "consequently",
+          "why_wrong": "consequently 更书面，且不与 and 连用"
+        },
+        {
+          "word": "therefore",
+          "why_wrong": "therefore 表推理结论，此处是事实后果"
+        },
+        {
+          "word": "result",
+          "why_wrong": "result 是名词，此处需要连接短语"
+        }
+      ],
+      "grading": [
+        "and as a result",
+        "事实后果",
+        "与 consequently 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说他因丑闻辞职，用 as a result of。",
+      "answer": "He resigned as a result of the scandal.",
+      "distractors": [],
+      "grading": [
+        "as a result of",
+        "事实因果",
+        "与 therefore 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

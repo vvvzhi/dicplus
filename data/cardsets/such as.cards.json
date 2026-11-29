@@ -1,0 +1,71 @@
+{
+  "headword": "such as",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「柑橘类水果如橙子和柠檬」——书面举例，用哪个短语？",
+      "answer": "such as",
+      "distractors": [
+        {
+          "word": "like",
+          "why_wrong": "like 更口语，书面用 such as"
+        },
+        {
+          "word": "for example",
+          "why_wrong": "for example 引出整句，不嵌入名词短语"
+        },
+        {
+          "word": "as such",
+          "why_wrong": "as such 是「就其本身而言」，不是举例"
+        }
+      ],
+      "grading": [
+        "是否给出 such as",
+        "书面举例",
+        "与 like 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Citrus fruits ____ oranges and lemons are rich in vitamin C.",
+      "answer": "such as",
+      "distractors": [
+        {
+          "word": "like",
+          "why_wrong": "like 口语可，但书面说明文用 such as"
+        },
+        {
+          "word": "example",
+          "why_wrong": "example 需要 for example 完整形式"
+        },
+        {
+          "word": "as",
+          "why_wrong": "as 单独不表举例"
+        }
+      ],
+      "grading": [
+        "such as + 名词",
+        "举例",
+        "与 like 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说避免高脂食物如薯片和黄油，用 such as。",
+      "answer": "Avoid fatty foods such as chips and butter.",
+      "distractors": [],
+      "grading": [
+        "such as + 名词",
+        "书面举例",
+        "不加冒号"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

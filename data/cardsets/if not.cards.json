@@ -1,0 +1,71 @@
+{
+  "headword": "if not",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「快点，不然我们要迟到了」——覆盖两种情况的条件短语，用哪个？",
+      "answer": "if not",
+      "distractors": [
+        {
+          "word": "unless",
+          "why_wrong": "unless 只引导从句，不能独立连接两个句子"
+        },
+        {
+          "word": "otherwise",
+          "why_wrong": "otherwise 是副词，不是条件短语"
+        },
+        {
+          "word": "if no",
+          "why_wrong": "if no 后接名词，不说 if not 这样用"
+        }
+      ],
+      "grading": [
+        "是否给出 if not",
+        "条件两路",
+        "与 unless 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Hurry up, ____ we will be late.",
+      "answer": "if not",
+      "distractors": [
+        {
+          "word": "unless",
+          "why_wrong": "unless 后接从句，此处是独立连接"
+        },
+        {
+          "word": "otherwise",
+          "why_wrong": "otherwise 也可通，但此处按条件短语用 if not"
+        },
+        {
+          "word": "if no",
+          "why_wrong": "if no 需接名词"
+        }
+      ],
+      "grading": [
+        "if not, ...",
+        "条件短语",
+        "与 unless 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她才华出众，虽然还没出名，用 if not。",
+      "answer": "She is talented, if not yet famous.",
+      "distractors": [],
+      "grading": [
+        "if not + 形容词",
+        "让步递进",
+        "与 unless 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

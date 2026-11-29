@@ -63,6 +63,7 @@ tools/batch20.json           扩展集词表（9 词 / 3 维度：空间与通�
 tools/batch21.json           扩展集词表（9 词 / 3 维度：证据与责任名词、词形与词性、让步与条件功能词）
 tools/batch22.json           扩展集词表（9 词 / 3 维度：责任与证明、词形与词性、身心状态）
 tools/batch23.json           扩展集词表（9 词 / 3 维度：证据链与因果、词形与搭配、情绪与关系）
+tools/batch24.json           扩展集词表（9 词 / 3 维度：结果与追加、取舍与举例、条件与比拟）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -94,6 +95,7 @@ node tools/sample.js --list tools/batch20.json --min-coverage 100  # 第二十�
 node tools/sample.js --list tools/batch21.json --min-coverage 100  # 第二十一批 9 词
 node tools/sample.js --list tools/batch22.json --min-coverage 100  # 第二十二批 9 词
 node tools/sample.js --list tools/batch23.json --min-coverage 100  # 第二十三批 9 词
+node tools/sample.js --list tools/batch24.json --min-coverage 100  # 第二十四批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -105,9 +107,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十五条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十六条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -129,7 +131,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（三十六处值得注意的地方）
+## 设计取舍（三十七处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -563,6 +565,25 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     likely 是中性预测，liable to 偏「易于遭坏事」（liable to error）。
     第四条是**情绪与福利涉及强弱与层级**：joy 强烈短暂，happiness 持久平静，pleasure 偏感官享受；
     benefits 是工资单上一项项补贴，welfare 是整个福利制度；influence 是慢慢渗透，affect 可以直接、物理。
+
+
+37. **连接短语的真正难点是「后面接什么」** 第二十四批补的是句间衔接与介词短语，
+    整库缺口早已全部降到 1，这批的九个词全靠互相引用串成一张网：
+    `as a result` / `in addition to` / `as well` / `rather than` / `such as` /
+    `other than` / `if not` / `in case of` / `as if`。
+    第一条是**「除了」在英文里是两道相反的算术**：in addition to 是加法（原来那项算在内，
+    再加一样），other than 是减法（把它拿掉，其余才算）。中文一个「除了」两向都通，
+    判断只看一件事——那一项算不算在内。这一批把两向各建一个词条，让对照在复习时正面对撞。
+    第二条是**结构比词义更容易错**：in case 是连词接从句，in case of 是介词短语接名词，
+    所以 *in case of it rains* 不成立；as if 接从句，like 接名词（looks like rain /
+    looks as if it is going to rain）；if not 两条路都能走，unless 只能接从句。
+    中文「以防」「好像」后面接名词还是接句子都无所谓，英文必须先定词形再填内容。
+    第三条是**取舍与替代是两种事实状态**：rather than 表偏好（I'd like tea rather than coffee），
+    instead of 表已发生的替换（I had tea instead of coffee）。同理 as a result 是事实导致的后果，
+    therefore 是推理得出的结论——中文「所以」一个词，英文分「事实链」与「推理链」。
+    第四条是**位置也是语法**：as well 与 too 只能放句末，also 放句中，三者不能叠用；
+    consequently 只能站句首或分号后，as a result 还能放句末。中文「也」「因此」位置随意，
+    英文的位置本身就是一条约束。
 
 ## 扩展方向
 

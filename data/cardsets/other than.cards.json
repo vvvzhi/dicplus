@@ -1,0 +1,71 @@
+{
+  "headword": "other than",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「除了警卫，那儿没有别人」——排除义，用哪个短语？",
+      "answer": "other than",
+      "distractors": [
+        {
+          "word": "more than",
+          "why_wrong": "more than 是超过，与排除无关"
+        },
+        {
+          "word": "besides",
+          "why_wrong": "besides 是加法，还有别人"
+        },
+        {
+          "word": "than",
+          "why_wrong": "than 单独表比较，不表排除"
+        }
+      ],
+      "grading": [
+        "是否给出 other than",
+        "排除义",
+        "与 more than 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There was no one there ____ the guard.",
+      "answer": "other than",
+      "distractors": [
+        {
+          "word": "more than",
+          "why_wrong": "more than the guard 表数量超过"
+        },
+        {
+          "word": "besides",
+          "why_wrong": "besides 表还有别人，与 no one 矛盾"
+        },
+        {
+          "word": "than",
+          "why_wrong": "than 需要比较级配合"
+        }
+      ],
+      "grading": [
+        "no one other than",
+        "排除",
+        "与 besides 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说除此之外计划没问题，用 other than that。",
+      "answer": "Other than that, the plan is fine.",
+      "distractors": [],
+      "grading": [
+        "other than that",
+        "排除",
+        "与 besides 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
