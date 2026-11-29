@@ -1,0 +1,41 @@
+{
+  "headword": "of course",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "对方问「车能借我开吗」，你答「当然可以，回头把油加满」。这个表示「理所当然、当然同意」的短语是？",
+      "answer": "of course",
+      "distractors": [
+        { "word": "of course not", "why_wrong": "意思是「当然不行」，与同意的回答相反" },
+        { "word": "in fact", "why_wrong": "in fact 是补充事实，不作同意应答" },
+        { "word": "at least", "why_wrong": "at least 是「至少」，不表示理所当然" }
+      ],
+      "grading": ["是否给出 of course", "是否体现「理所当然／同意」", "是否与否定形式 of course not 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "\"Are you coming?\" \"____.\"",
+      "answer": "Of course",
+      "distractors": [
+        { "word": "Of the course", "why_wrong": "多出定冠词，固定说法是 of course" },
+        { "word": "In course", "why_wrong": "没有这个搭配，介词用错" },
+        { "word": "On course", "why_wrong": "on course 是「在正轨上、进展顺利」，不作同意应答" }
+      ],
+      "grading": ["of course 的固定形式", "作为独立应答", "没有多出冠词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「车当然可以借你开，回头把油加满就行」，用 of course 开头。",
+      "answer": "Of course you can borrow the car — just fill it up afterwards.",
+      "distractors": [],
+      "grading": ["of course 置于句首表示理所当然", "后接完整主谓", "没有写成 *Of course you can borrow the car?*（误作疑问）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "headword": "suitcase",
+  "pos_forms": [{ "form": "suitcases", "tag": "plural" }],
+  "phonetics": { "brE": "/ˈsuːt.keɪs/", "amE": "/ˈsuːt.keɪs/" },
+  "frequency": { "band": "top6000", "cefr": "A2" },
+  "semantic_field": "travel and transport",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a case with a handle, used for carrying clothes and other things when you travel",
+      "definition_zh": "行李箱、手提箱（带提手装衣物的一只箱子，可数）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["pack a suitcase", "a wheeled suitcase", "two suitcases", "live out of a suitcase"]
+      },
+      "examples": [
+        {
+          "en": "I packed a suitcase and took the first train.",
+          "zh": "我收拾了一只箱子就上了头班车。",
+          "context": "出行"
+        },
+        {
+          "en": "Her suitcase was too heavy to lift onto the rack.",
+          "zh": "她的箱子太重，举不上行李架。",
+          "context": "火车上"
+        }
+      ],
+      "chunks": ["pack a suitcase", "a wheeled suitcase", "two suitcases", "live out of a suitcase"],
+      "translation_type": "近义词",
+      "note": "suitcase 是可数的「一只箱子」；luggage / baggage 是包括箱子、背包、手提袋在内的全部行李，不可数。问「行李放哪儿」说 leave my luggage，不是 leave my suitcase。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只带轮子的硬箱立在传送带上。",
+    "mnemonic": {
+      "text": "suit（一套衣服）+ case（箱子）：专门装一身行头的箱子——一只有提手、能数。行李整体的 luggage / baggage 是这一只只箱子加背包的总和，所以不可数。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["case", "trunk", "bag"],
+      "antonyms": [],
+      "hyponyms": ["wheeled suitcase", "carry-on suitcase"],
+      "derivatives": ["case"],
+      "root_affix": "suit（一套衣服）+ case（箱、盒）"
+    },
+    "contrast": [
+      {
+        "with": "luggage",
+        "sense_id": "s1",
+        "distinction": "suitcase 是可数的单个硬箱；luggage 是包括箱子、背包、手提袋在内的全部行李，不可数。所以「行李寄放在哪儿」问的是 luggage，指着那只箱子说才是 suitcase。",
+        "l1_interference": "*Do you have a place for my suitcase?* （指全部行李）→ Do you have a place for my luggage?"
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 1,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(3+1+1+2+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

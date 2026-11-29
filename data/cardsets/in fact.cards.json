@@ -1,0 +1,41 @@
+{
+  "headword": "in fact",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "前一句说「数据有限」，接着补上「样本其实只覆盖十座城市」这个更有分量的事实。这个书面短语是？",
+      "answer": "in fact",
+      "distractors": [
+        { "word": "actually", "why_wrong": "actually 更口语、常带纠正意味，且可放句末，此处是书面补强" },
+        { "word": "in time", "why_wrong": "in time 是「及时」，与补充事实无关" },
+        { "word": "at last", "why_wrong": "at last 是「终于」，表时间而非补充事实" }
+      ],
+      "grading": ["是否给出 in fact", "是否体现「补充更有力的事实」", "是否与 actually 的纠正义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The data is limited; ____, the sample covers only ten cities.",
+      "answer": "in fact",
+      "distractors": [
+        { "word": "in time", "why_wrong": "in time 是「及时」，句意不通" },
+        { "word": "at least", "why_wrong": "at least 是「至少」，与「其实只有十座」的收紧方向相反" },
+        { "word": "in short", "why_wrong": "in short 是「总之」，用于概括而非补充新事实" }
+      ],
+      "grading": ["in fact 后接逗号置句首", "表示补充事实", "没有写成 at least"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他说自己没事。事实是他已经两天没睡」，用 in fact 承接。",
+      "answer": "He said he was fine. In fact, he had not slept for two days.",
+      "distractors": [],
+      "grading": ["in fact 置于句首并加逗号", "用过去完成时表示更早的事实", "没有写成 *In the fact*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

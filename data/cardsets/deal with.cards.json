@@ -1,0 +1,41 @@
+{
+  "headword": "deal with",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "桌上堆着一沓投诉单，经理开始一张张处理，还没办完。这个「着手处理」的短语动词是？",
+      "answer": "deal with",
+      "distractors": [
+        { "word": "solve", "why_wrong": "solve 是问题已经没了，此处只是开始处理" },
+        { "word": "deal in", "why_wrong": "deal in 是「经营某类商品」，不是处理事情" },
+        { "word": "deal out", "why_wrong": "deal out 是「分发」，宾语是人或物，不是问题" }
+      ],
+      "grading": ["是否给出 deal with", "是否体现「着手但未办完」", "是否与 solve 的完成义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She is good at ____ difficult customers.",
+      "answer": "dealing with",
+      "distractors": [
+        { "word": "dealing", "why_wrong": "缺 with，deal 单独用不表示「应对某人」" },
+        { "word": "solving", "why_wrong": "solve 的宾语是问题，不能是 customers" },
+        { "word": "dealing in", "why_wrong": "deal in 指经营商品，不能接人" }
+      ],
+      "grading": ["be good at doing 的结构", "deal with 接人表示「应付」", "没有漏掉 with"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「经理下午会处理你的投诉」，用 deal with。",
+      "answer": "The manager will deal with your complaint this afternoon.",
+      "distractors": [],
+      "grading": ["deal with + 投诉这类事务", "将来时 will deal with", "没有写成 *will solve your complaint*（暗示彻底解决）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

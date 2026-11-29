@@ -1,0 +1,41 @@
+{
+  "headword": "baggage",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "机场转盘上滚出一只只箱子和背包，合起来是这一趟带的全部东西。美式最常用的那个不可数名词是？",
+      "answer": "baggage",
+      "distractors": [
+        { "word": "luggage", "why_wrong": "luggage 也指行李，但英式更常用，且没有「心理包袱」的引申义" },
+        { "word": "suitcase", "why_wrong": "suitcase 是可数的单只箱子，不包括背包和手提袋" },
+        { "word": "bag", "why_wrong": "bag 是一个包，可数，不能用来说全部行李" }
+      ],
+      "grading": ["是否给出 baggage", "是否知道它是不可数的总称", "是否与 suitcase 的单件义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We had to pay extra for excess ____.",
+      "answer": "baggage",
+      "distractors": [
+        { "word": "baggages", "why_wrong": "不可数名词不加 -s，这个形式不存在" },
+        { "word": "suitcase", "why_wrong": "excess suitcase 不是固定说法，超重说的是行李总量" },
+        { "word": "bags", "why_wrong": "excess bags 口语勉强可通，但机场固定用语是 excess baggage" }
+      ],
+      "grading": ["excess baggage 的固定搭配", "baggage 不可数", "没有写成 baggages"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「请到三号转盘取行李」，用 baggage 作不可数名词。",
+      "answer": "Please collect your baggage from carousel three.",
+      "distractors": [],
+      "grading": ["baggage 作不可数名词", "collect your baggage 的搭配", "没有写成 *your baggages*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

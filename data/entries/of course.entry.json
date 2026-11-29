@@ -1,0 +1,79 @@
+{
+  "headword": "of course",
+  "pos_forms": [],
+  "phonetics": { "brE": "/əv ˈkɔːs/", "amE": "/əv ˈkɔːrs/" },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "discourse markers",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to say that something is expected or natural, or simply to agree",
+      "definition_zh": "当然（表示理所当然、你本来就知道，或单纯表示同意）",
+      "register": ["口语", "中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["Of course, ...", "of course not", "yes, of course", "of course you can"]
+      },
+      "examples": [
+        {
+          "en": "Of course you can borrow the car — just fill it up afterwards.",
+          "zh": "车当然可以借你开，回头把油加满就行。",
+          "context": "家人之间"
+        },
+        {
+          "en": "\"Are you coming?\" \"Of course.\"",
+          "zh": "「你来吗？」「当然。」",
+          "context": "对话"
+        }
+      ],
+      "chunks": ["Of course, ...", "of course not", "yes, of course", "of course you can"],
+      "translation_type": "近义词",
+      "note": "中文「当然」有时带「这还用问」的锐气，英文 of course 也能被读成敷衍（Of course you're right）。要强调证据摆在眼前，用 obviously / clearly 更稳。书面语里两者都该少用。"
+    }
+  ],
+  "memory": {
+    "core_image": "对方刚问完，你抬手一让：这还用说。",
+    "mnemonic": {
+      "text": "of course 走的是「course 这条路本来就这么铺」——事情本来就该这样，所以是「理所当然」。它同时兼着「我同意」这个社交功能，因此在争论里很容易被听成敷衍。obviously 不含同意的意思，只强调证据明显。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["naturally", "certainly", "obviously"],
+      "antonyms": ["surprisingly", "by no means"],
+      "hyponyms": [],
+      "derivatives": ["course"],
+      "root_affix": "of（属于）+ course（路线、进程，拉丁 cursus）"
+    },
+    "contrast": [
+      {
+        "with": "obviously",
+        "sense_id": "s1",
+        "distinction": "of course 承认「这是理所当然、你本来就知道」，也可以单纯表示同意；obviously 更强调「证据摆在眼前」。争论时 of course 常被当成敷衍，obviously 常被当成居高临下。",
+        "l1_interference": "*Of course, the data is wrong.* （其实在强调证据明显）→ Obviously, the data is wrong."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(1+4+2+4+5+3)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "headword": "clock",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "厨房墙上挂着一只圆盘，秒针一格一格走。这个「挂墙或摆桌上的计时器」是？",
+      "answer": "clock",
+      "distractors": [
+        { "word": "watch", "why_wrong": "watch 戴在手腕上，跟着人走，不挂墙" },
+        { "word": "timer", "why_wrong": "timer 是倒计时器，不显示当前时刻" },
+        { "word": "calendar", "why_wrong": "calendar 显示日期，不显示时间" }
+      ],
+      "grading": ["是否给出 clock", "是否知道它固定在墙上或桌上", "是否与 watch 的佩戴义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ in the kitchen is ten minutes fast.",
+      "answer": "clock",
+      "distractors": [
+        { "word": "watch", "why_wrong": "厨房里挂的是 clock；watch 指手腕上的表" },
+        { "word": "time", "why_wrong": "the time in the kitchen is ten minutes fast 不成立，缺具体的器物" },
+        { "word": "hour", "why_wrong": "hour 是时长单位，不是器物" }
+      ],
+      "grading": ["the clock in the kitchen 的搭配", "clock 作可数名词", "没有写成 watch"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「员工昼夜不停抢修供电」，用 around the clock。",
+      "answer": "Staff worked around the clock to restore the power.",
+      "distractors": [],
+      "grading": ["around the clock 表示昼夜不停", "clock 前有定冠词", "没有写成 *around clock*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

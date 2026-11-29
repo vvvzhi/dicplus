@@ -1,0 +1,79 @@
+{
+  "headword": "for example",
+  "pos_forms": [],
+  "phonetics": { "brE": "/fər ɪɡˈzɑːm.pəl/", "amE": "/fər ɪɡˈzæm.pəl/" },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "concession and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to introduce one thing that shows what you mean, either inside a sentence or as a whole sentence",
+      "definition_zh": "例如（可以引出整句，也可以插在句中引出具体一项）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["For example, ...", "..., for example, Japan", "take X for example", "for instance"]
+      },
+      "examples": [
+        {
+          "en": "Many countries, for example Japan and Korea, have ageing populations.",
+          "zh": "很多国家，比如日本和韩国，人口在老龄化。",
+          "context": "报告"
+        },
+        {
+          "en": "Take the bus, for example; it is cheaper than the train.",
+          "zh": "就说公交车吧，比火车便宜。",
+          "context": "出行建议"
+        }
+      ],
+      "chunks": ["For example, ...", "take X for example", "for instance", "such as Japan and Korea"],
+      "translation_type": "近义词",
+      "note": "for example 引出的是整句或整项，能独立成句、能放句首，两侧必须有逗号；such as 只是把例子嵌进名词短语，后面不能紧跟逗号。"
+    }
+  ],
+  "memory": {
+    "core_image": "句子里插进一个带逗号的小牌子：例如。",
+    "mnemonic": {
+      "text": "for example 是一个独立的「插话块」，前后都得有逗号，甚至可以自成一句；such as 是长在名词短语里的零件，后面不能加逗号。中文两个都译「例如」，英文看它占不占一个短语的位置。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["for instance", "such as", "e.g."],
+      "antonyms": ["in general"],
+      "hyponyms": [],
+      "derivatives": ["example", "exemplify"],
+      "root_affix": "for（为了）+ example（例子，拉丁 exemplum）"
+    },
+    "contrast": [
+      {
+        "with": "such as",
+        "sense_id": "s1",
+        "distinction": "for example 引出的是整句或整项，可独立成句、可放句首；such as 只是把例子嵌进名词短语里。写论文举例整句话用 for example，列举某类中的几项用 such as。",
+        "l1_interference": "*Many countries, such as, Japan and Korea, ...* → Many countries, for example Japan and Korea, ... / Many countries such as Japan and Korea ..."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+4+2+2+5+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

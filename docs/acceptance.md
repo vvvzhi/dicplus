@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×36 = 422 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×37 = 431 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -361,6 +361,15 @@
 | 可能与依据 | `possible` `theoretical` `experiential` | possible 把握低且能接 it is possible for sb to do vs likely 把握更高、不能这样用 for；theoretical 由原理推出（theoretical framework）vs empirical 由测量得来；experiential 指通过做来学（experiential learning）vs empirical 指证据来源、experienced 指熟练 |
 
 
+扩展集（`tools/batch42.json`）补「行李与器物、处理与举例、制度与关系缺口层」。前四十一批后整库所有缺口均为 1。本批选九个成体系的词：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 行李与器物 | `baggage` `suitcase` `clock` | baggage 不可数总称且美式常用、另有 emotional baggage 引申义 vs luggage；suitcase 可数指单只箱子（pack a suitcase）vs luggage 是全部行李；clock 挂墙或摆桌（the clock on the wall）vs watch 戴手腕 |
+| 处理与举例 | `break down` `deal with` `for example` | break down 用于机器车辆故障 vs 单用 break 是碎裂；deal with 着手处理、问题未必消失 vs solve 问题已没了；for example 可独立成句、两侧逗号 vs such as 嵌在名词短语内 |
+| 制度与关系 | `depend on` `in fact` `of course` | depend on 主语是结果时「取决于」、是需要支持一方时「依靠」；in fact 补更有分量的事实、偏书面 vs actually 口语常带纠错；of course 兼「理所当然」与「同意」、易被读成敷衍 vs obviously 强调证据明显 |
+
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -428,6 +437,7 @@ node tools/sample.js --list tools/batch38.json --min-coverage 100  # 第三十�
 node tools/sample.js --list tools/batch39.json --min-coverage 100  # 第三十九批同样卡 100%
 node tools/sample.js --list tools/batch40.json --min-coverage 100  # 第四十批同样卡 100%
 node tools/sample.js --list tools/batch41.json --min-coverage 100  # 第四十一批同样卡 100%
+node tools/sample.js --list tools/batch42.json --min-coverage 100  # 第四十二批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -578,7 +588,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`、`tools/batch22.json`、`tools/batch23.json`、`tools/batch24.json`、`tools/batch25.json`、`tools/batch26.json`、`tools/batch27.json`、`tools/batch28.json`、`tools/batch29.json`、`tools/batch30.json`、`tools/batch31.json`、`tools/batch32.json`、`tools/batch33.json`、`tools/batch34.json`、`tools/batch35.json`、`tools/batch36.json`、`tools/batch37.json`、`tools/batch38.json`、`tools/batch39.json`、`tools/batch40.json`、`tools/batch41.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`、`tools/batch22.json`、`tools/batch23.json`、`tools/batch24.json`、`tools/batch25.json`、`tools/batch26.json`、`tools/batch27.json`、`tools/batch28.json`、`tools/batch29.json`、`tools/batch30.json`、`tools/batch31.json`、`tools/batch32.json`、`tools/batch33.json`、`tools/batch34.json`、`tools/batch35.json`、`tools/batch36.json`、`tools/batch37.json`、`tools/batch38.json`、`tools/batch39.json`、`tools/batch40.json`、`tools/batch41.json`、`tools/batch42.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

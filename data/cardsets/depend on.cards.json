@@ -1,0 +1,76 @@
+{
+  "headword": "depend on",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "报名人多价格就低、人少就高——结果由另一个因素决定。这个短语是？",
+      "answer": "depend on",
+      "distractors": [
+        { "word": "rely on", "why_wrong": "rely on 是「指望某人可靠」，主语必须是需要支持的一方，没有「视……而定」的意思" },
+        { "word": "count on", "why_wrong": "count on 是「算在计划里、指望」，同样不表示条件决定结果" },
+        { "word": "turn on", "why_wrong": "turn on 是打开（电器），不是「取决于」" }
+      ],
+      "grading": ["是否给出 depend on", "是否体现「由条件决定」", "是否与 rely on 的信任义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The price ____ how many people sign up.",
+      "answer": "depends on",
+      "distractors": [
+        { "word": "relies on", "why_wrong": "relies on 主语应是有赖于他人的一方，价格不是「信任」报名人数" },
+        { "word": "depends", "why_wrong": "depend 后必须接 on 才能引出条件" },
+        { "word": "counts on", "why_wrong": "counts on 是「指望」，不表示条件决定结果" }
+      ],
+      "grading": ["depend on + 名词性从句", "第三人称单数 depends", "没有漏掉 on"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「去不去要看天气」，用 depend on 且主语是「去不去」这件事。",
+      "answer": "Whether we go depends on the weather.",
+      "distractors": [],
+      "grading": ["whether 从句作主语", "depend on 表示「视……而定」", "没有写成 *relies on*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这个村子的用水全靠那条河，离了它就没水。这个「依赖、靠……支撑」的短语是？",
+      "answer": "depend on",
+      "distractors": [
+        { "word": "rely on", "why_wrong": "rely on 侧重「信得过、能托付」，村子对河没有信任可言" },
+        { "word": "count on", "why_wrong": "count on 偏口语的「算在计划里」，不表示生存层面的依赖" },
+        { "word": "look on", "why_wrong": "look on 是旁观，方向完全不对" }
+      ],
+      "grading": ["是否给出 depend on 的依靠义", "是否体现「离了就运转不了」", "是否与 rely on 的信任义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The village ____ the river for its water.",
+      "answer": "depends on",
+      "distractors": [
+        { "word": "relies on", "why_wrong": "语法可通，但「村子依赖河流」用 depend on 更中性自然" },
+        { "word": "depends", "why_wrong": "缺 on，无法引出依赖的对象" },
+        { "word": "counts on", "why_wrong": "counts on 是「指望」，语气与生存依赖不搭" }
+      ],
+      "grading": ["depend on sb/sth for sth 的句型", "第三人称单数", "没有漏掉 on"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「进度交给她尽可放心」，用 depend on。",
+      "answer": "You can depend on her to keep the schedule.",
+      "distractors": [],
+      "grading": ["depend on sb to do 的句型", "表示「信得过」", "没有写成 *depend her*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "headword": "depend on",
+  "pos_forms": [
+    { "form": "depended on", "tag": "past" },
+    { "form": "depended on", "tag": "pp" },
+    { "form": "depends on", "tag": "3sg" },
+    { "form": "depending on", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/dɪˈpend ɒn/", "amE": "/dɪˈpend ɑːn/" },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "reliance and insistence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to be decided by something else, so that the result changes when that thing changes",
+      "definition_zh": "取决于、视……而定（结果由另一个因素决定）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["depend on how much", "depend on the weather", "it depends on whether", "depending on"]
+      },
+      "examples": [
+        {
+          "en": "The price depends on how many people sign up.",
+          "zh": "价格取决于报名人数。",
+          "context": "课程咨询"
+        },
+        {
+          "en": "Whether we go depends on the weather.",
+          "zh": "去不去要看天气。",
+          "context": "约行程"
+        }
+      ],
+      "chunks": ["depend on how much", "depend on the weather", "it depends on whether", "depending on"],
+      "translation_type": "近义词",
+      "note": "本义项主语是「结果」：The price depends on the order。主语换成「需要支持的一方」就是下一条「依靠」（The village depends on the river）。同一个短语，主语决定读哪条。"
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "definition_en": "to need someone or something in order to live or keep working",
+      "definition_zh": "依靠、依赖（缺少对方就活不下去或运转不了）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["depend on sb for sth", "depend on benefits", "financially dependent on", "you can depend on me"]
+      },
+      "examples": [
+        {
+          "en": "The village depends on the river for its water.",
+          "zh": "这个村子的用水全靠那条河。",
+          "context": "地方志"
+        },
+        {
+          "en": "You can depend on her to keep the schedule.",
+          "zh": "进度交给她尽可放心。",
+          "context": "团队协作"
+        }
+      ],
+      "chunks": ["depend on sb for sth", "depend on benefits", "you can depend on me", "financially dependent on"],
+      "translation_type": "近义词",
+      "note": "这一义项主语是「需要支持的一方」：人、村子、机构。中文「靠」两个字把「取决于」和「依靠」都说了，英文同一个短语靠主语区分。"
+    }
+  ],
+  "memory": {
+    "core_image": "一根绳子吊着水桶，桶全靠这根绳。",
+    "mnemonic": {
+      "text": "depend 来自拉丁 dependere「悬挂于」——画面是一根绳子吊着桶。桶在下面（依靠），绳子的松紧决定桶的高低（取决于）。同一个短语，看主语站在哪一头：结果是「视……而定」，需要支持的一方是「依靠」。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["rely on", "hinge on", "count on"],
+      "antonyms": ["be independent of"],
+      "hyponyms": [],
+      "derivatives": ["depend", "dependent", "dependence", "dependable"],
+      "root_affix": "de-（向下）+ pend（悬挂，拉丁 pendere）"
+    },
+    "contrast": [
+      {
+        "with": "depend",
+        "sense_id": "s1",
+        "distinction": "s1 是「取决于」（条件决定结果），s2 是「依靠」（需要支持才能运转）。同一个短语，主语是「结果」时是取决于（The price depends on the order），主语是「需要支持的一方」时是依靠（The village depends on the river）。",
+        "l1_interference": "*The village depends on how much rain falls.*（混淆）→ The village's water supply depends on how much rain falls."
+      },
+      {
+        "with": "rely on",
+        "sense_id": "s2",
+        "distinction": "rely on 只用于「指望某人某物可靠」，主语一定是需要支持的一方，没有「取决于」的意思；depend on 两种都能说。想表达「看情况」只能用 depend on。",
+        "l1_interference": "*It relies on the weather whether we go.* → It depends on the weather whether we go."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+3+2+3+5+4)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

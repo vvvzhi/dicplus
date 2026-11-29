@@ -1,0 +1,79 @@
+{
+  "headword": "in fact",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ɪn ˈfækt/", "amE": "/ɪn ˈfækt/" },
+  "frequency": { "band": "top1000", "cefr": "B1" },
+  "semantic_field": "discourse markers",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to add a fact that is stronger or more surprising than what you have just said",
+      "definition_zh": "事实上、其实（补一个更有力或更意外的事实）",
+      "register": ["正式", "中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["In fact, ...", "in fact the opposite is true", "as a matter of fact", "in actual fact"]
+      },
+      "examples": [
+        {
+          "en": "The data is limited; in fact, the sample covers only ten cities.",
+          "zh": "数据有限；事实上，样本只覆盖了十座城市。",
+          "context": "论文讨论"
+        },
+        {
+          "en": "He said he was fine. In fact, he had not slept for two days.",
+          "zh": "他说自己没事。事实是他已经两天没睡。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": ["In fact, ...", "in fact the opposite is true", "as a matter of fact", "in actual fact"],
+      "translation_type": "近义词",
+      "note": "in fact 补的是「更有分量的事实」，偏书面，很少放句末；actually 更口语，常带纠正对方的意思，可以放句末。"
+    }
+  ],
+  "memory": {
+    "core_image": "报告正文后面加了一行「事实是：只测了十座城」。",
+    "mnemonic": {
+      "text": "in fact 是「把事实摆上来」——语气是加重、补充，不是纠错。actually 更像「你猜错了，其实是……」。所以学术写作里补强证据用 in fact，对话里纠正别人用 actually；位置上 in fact 也几乎不落在句末。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["as a matter of fact", "indeed"],
+      "antonyms": ["supposedly", "allegedly"],
+      "hyponyms": [],
+      "derivatives": ["fact", "factual"],
+      "root_affix": "in（在……之中）+ fact（事实，拉丁 factum）"
+    },
+    "contrast": [
+      {
+        "with": "actually",
+        "sense_id": "s1",
+        "distinction": "两者都表「其实」，in fact 更强调「补充一个更有力的事实」且更书面，actually 更口语、更常带纠正意味。位置上 in fact 很少放句末，actually 可以。",
+        "l1_interference": "*The data is limited, actually the sample covers ten cities.* （书面补充更有力的事实）→ The data is limited; in fact, the sample covers ten cities."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+4+2+3+5+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

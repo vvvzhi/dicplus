@@ -1,0 +1,79 @@
+{
+  "headword": "baggage",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˈbæɡ.ɪdʒ/", "amE": "/ˈbæɡ.ɪdʒ/" },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "travel and transport",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the bags and cases that you take with you when you travel",
+      "definition_zh": "行李（旅行时带的箱包总称，不可数；美式更常用）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["two pieces of baggage", "excess baggage", "collect your baggage", "emotional baggage"]
+      },
+      "examples": [
+        {
+          "en": "Please collect your baggage from carousel three.",
+          "zh": "请到三号转盘取行李。",
+          "context": "机场广播"
+        },
+        {
+          "en": "We had to pay extra for excess baggage.",
+          "zh": "行李超重，我们多付了钱。",
+          "context": "值机"
+        }
+      ],
+      "chunks": ["two pieces of baggage", "excess baggage", "collect your baggage", "emotional baggage"],
+      "translation_type": "近义词",
+      "note": "不可数：不能说 *two baggages*，两件说 two pieces of baggage。美式日常更爱用 baggage，英式多用 luggage。baggage 还有引申义「心理包袱」（emotional baggage），luggage 没有这个用法。"
+    }
+  ],
+  "memory": {
+    "core_image": "传送带上一个接一个滚出来的箱子。",
+    "mnemonic": {
+      "text": "bag（包）+ -age（集合名词后缀）：所有包打成一堆，正好对应它不可数——问「几件」要说 pieces。行李在美式叫 baggage，英式叫 luggage，但 baggage 多一层「心理包袱」的比喻。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["luggage", "belongings"],
+      "antonyms": [],
+      "hyponyms": ["excess baggage", "hand baggage"],
+      "derivatives": ["bag"],
+      "root_affix": "bag（包）+ -age（集合名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "luggage",
+        "sense_id": "s1",
+        "distinction": "意义相同、同样不可数。baggage 在美式更常用，luggage 在英式更常用；此外 baggage 有引申义「心理包袱」（emotional baggage），luggage 没有这个用法。",
+        "l1_interference": "*He carries a lot of luggages from his childhood.* （想表达心理包袱）→ He carries a lot of baggage from his childhood."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+2+3+2+4+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

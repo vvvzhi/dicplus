@@ -1,0 +1,41 @@
+{
+  "headword": "suitcase",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "带提手、装一整套衣物、能拎上行李架的那只箱子，可数。这个名词是？",
+      "answer": "suitcase",
+      "distractors": [
+        { "word": "luggage", "why_wrong": "luggage 是全部行李的总称，不可数，不能指一只箱子" },
+        { "word": "baggage", "why_wrong": "baggage 同样是不可数的总称，且偏美式" },
+        { "word": "rack", "why_wrong": "rack 是行李架本身，不是装东西的箱子" }
+      ],
+      "grading": ["是否给出 suitcase", "是否知道它可数、指单只箱子", "是否与 luggage 的总称义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ a suitcase and took the first train.",
+      "answer": "packed",
+      "distractors": [
+        { "word": "pack", "why_wrong": "叙述已发生的事，需要过去式 packed" },
+        { "word": "filled", "why_wrong": "filled a suitcase 语法可通但缺「收拾行装」的意思" },
+        { "word": "put", "why_wrong": "put a suitcase 后面必须接方位，单独用不表示收拾行李" }
+      ],
+      "grading": ["pack a suitcase 的搭配", "过去式 packed", "没有写成原形 pack"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她的箱子太重，举不上行李架」，用 suitcase 的复数或单数均可。",
+      "answer": "Her suitcase was too heavy to lift onto the rack.",
+      "distractors": [],
+      "grading": ["suitcase 指单只箱子", "too ... to 的结构", "没有写成 *Her luggage was too heavy to lift*（指全部行李时不合情境）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "headword": "break down",
+  "pos_forms": [
+    { "form": "broke down", "tag": "past" },
+    { "form": "broken down", "tag": "pp" },
+    { "form": "breaks down", "tag": "3sg" },
+    { "form": "breaking down", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/ˌbreɪk ˈdaʊn/", "amE": "/ˌbreɪk ˈdaʊn/" },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "breaking and repairing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to stop working because of a fault, used of machines and vehicles",
+      "definition_zh": "（机器、车辆）出故障、抛锚、坏掉",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["the car broke down", "break down on the motorway", "break down completely", "a breakdown"]
+      },
+      "examples": [
+        {
+          "en": "My car broke down on the motorway, so I called a tow truck.",
+          "zh": "我的车在高速上抛锚了，只好叫拖车。",
+          "context": "路上"
+        },
+        {
+          "en": "The lift has broken down again; take the stairs.",
+          "zh": "电梯又坏了，走楼梯吧。",
+          "context": "办公楼"
+        }
+      ],
+      "chunks": ["break down on the motorway", "break down completely", "a breakdown", "break down and cry"],
+      "translation_type": "近义词",
+      "note": "机器、车辆「坏了」必须用 break down，不能单用 break——单用是「碎裂」。本条只收机器故障这一义；break down 还表示「情绪崩溃」「把数据拆开」，不在本条训练范围。"
+    }
+  ],
+  "memory": {
+    "core_image": "车停在应急车道上，引擎盖冒着白烟。",
+    "mnemonic": {
+      "text": "break down 的画面是「车停应急道、引擎盖冒烟」：整个系统停摆（down），不是某块碎裂。所以机器、车辆一律 break down，单用 break 只剩「砸碎」的意思。中文一个「坏了」把两种情况都说完了。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["fail", "conk out", "give out"],
+      "antonyms": ["run smoothly", "start up"],
+      "hyponyms": [],
+      "derivatives": ["breakdown"],
+      "root_affix": "break（断）+ down（向下、停摆）"
+    },
+    "contrast": [
+      {
+        "with": "break",
+        "sense_id": "s1",
+        "distinction": "机器、车辆「坏了」必须说 break down，不能单用 break——单用是「碎裂」或「违反」。这是中文「坏了」一词盖住两类造成的高发错误。",
+        "l1_interference": "*My car broke on the motorway.* → My car broke down on the motorway."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(2+2+2+3+5+4)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

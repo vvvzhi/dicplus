@@ -1,0 +1,41 @@
+{
+  "headword": "for example",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "先说一句概括，然后整句另起，举出日本和韩国这两个具体国家。这个能独立成句的举例短语是？",
+      "answer": "for example",
+      "distractors": [
+        { "word": "such as", "why_wrong": "such as 只能嵌在名词短语里，不能独立成句" },
+        { "word": "for instance", "why_wrong": "for instance 也能独立成句，但本条要与 such as 的嵌入用法分工" },
+        { "word": "in example", "why_wrong": "没有这个搭配，介词用错" }
+      ],
+      "grading": ["是否给出 for example", "是否知道它能独立成句", "是否与 such as 的嵌入用法区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Many countries, ____ Japan and Korea, have ageing populations.",
+      "answer": "for example",
+      "distractors": [
+        { "word": "such as", "why_wrong": "such as Japan and Korea 后面不能再跟逗号加谓语，结构不对" },
+        { "word": "for instance", "why_wrong": "for instance 放这里语法可通，但与本句逗号夹注的写法不如 for example 常见" },
+        { "word": "as example", "why_wrong": "缺冠词，固定说法是 as an example 或 for example" }
+      ],
+      "grading": ["for example 两侧逗号夹注", "举例对象紧跟其后", "没有写成 such as 加逗号"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「就说公交车吧，比火车便宜」，用 take ... for example。",
+      "answer": "Take the bus, for example; it is cheaper than the train.",
+      "distractors": [],
+      "grading": ["take X for example 的固定说法", "for example 前有逗号", "没有写成 *take the bus such as*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

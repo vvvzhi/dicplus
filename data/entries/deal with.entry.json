@@ -1,0 +1,84 @@
+{
+  "headword": "deal with",
+  "pos_forms": [
+    { "form": "dealt with", "tag": "past" },
+    { "form": "dealt with", "tag": "pp" },
+    { "form": "deals with", "tag": "3sg" },
+    { "form": "dealing with", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/ˈdiːl wɪð/", "amE": "/ˈdiːl wɪð/" },
+  "frequency": { "band": "top1000", "cefr": "B1" },
+  "semantic_field": "inquiry and intention",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to take action about a problem or a difficult situation, without saying whether it is finished",
+      "definition_zh": "处理、应对（着手去办，不保证问题已经消失）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["deal with a problem", "deal with complaints", "know how to deal with sb", "deal with the matter"]
+      },
+      "examples": [
+        {
+          "en": "The manager will deal with your complaint this afternoon.",
+          "zh": "经理下午会处理你的投诉。",
+          "context": "客服"
+        },
+        {
+          "en": "She is good at dealing with difficult customers.",
+          "zh": "她很会应付难缠的客户。",
+          "context": "职场评价"
+        }
+      ],
+      "chunks": ["deal with a problem", "deal with complaints", "how to deal with sb", "deal with the matter"],
+      "translation_type": "近义词",
+      "note": "deal with 只说「动手去办」，问题可能还在；solve 是「问题没了」。所以 I dealt with it 不等于 I solved it，汇报进度时这两个词差一整档。"
+    }
+  ],
+  "memory": {
+    "core_image": "桌上堆着一沓投诉单，有人一张张翻过去签字。",
+    "mnemonic": {
+      "text": "deal 本义是「分牌、分派」——deal with 是把事情分到自己手上接着办，动作在「接住并着手」，不在「办完」。solve 才画上句号。中文一个「处理」把这两步糊在一起了。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["handle", "tackle", "cope with"],
+      "antonyms": ["ignore", "leave alone"],
+      "hyponyms": [],
+      "derivatives": ["deal", "dealing"],
+      "root_affix": "deal（分配、分派，古英语 dǣlan）"
+    },
+    "contrast": [
+      {
+        "with": "solve",
+        "sense_id": "s1",
+        "distinction": "deal with 是着手处理，问题未必消失；solve 是已解决，问题没了。I dealt with the problem 不等于 I solved the problem。",
+        "l1_interference": "*I dealt with the problem, so it's gone.* → I solved the problem. / I dealt with it, but it may come back."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+3+2+3+5+4)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

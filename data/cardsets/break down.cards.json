@@ -1,0 +1,41 @@
+{
+  "headword": "break down",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "车在高速上突然熄火停在应急车道，引擎盖冒烟，走不了了。这个「机器出故障」的短语动词是？",
+      "answer": "break down",
+      "distractors": [
+        { "word": "break", "why_wrong": "单用 break 是「碎裂、弄断」，机器坏了不能只说 break" },
+        { "word": "break up", "why_wrong": "break up 是分手或散会，不表示机器故障" },
+        { "word": "break out", "why_wrong": "break out 是爆发（战争、火灾），与故障无关" }
+      ],
+      "grading": ["是否给出 break down", "是否知道机器故障必须带 down", "是否与单用 break 的碎裂义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "My car ____ on the motorway, so I called a tow truck.",
+      "answer": "broke down",
+      "distractors": [
+        { "word": "broke", "why_wrong": "broke on the motorway 会被读成「车碎在高速上」，缺 down" },
+        { "word": "broken down", "why_wrong": "此处是叙述过去的独立句子，需要过去式而非过去分词" },
+        { "word": "breaks down", "why_wrong": "与 called 时态不一致，应用过去式" }
+      ],
+      "grading": ["break down 的过去式 broke down", "机器故障义", "没有写成单用 broke"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「电梯又坏了，走楼梯吧」，用 break down 的完成时。",
+      "answer": "The lift has broken down again; take the stairs.",
+      "distractors": [],
+      "grading": ["has broken down 的完成时", "break down 用于设备", "没有写成 *has broken*"],
+      "conceal_until_answer": true
+    }
+  ]
+}
