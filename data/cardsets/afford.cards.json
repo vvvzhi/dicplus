@@ -1,0 +1,71 @@
+{
+  "headword": "afford",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「钱包对着价签比一比」——说某件东西是否超出预算，用哪个动词？",
+      "answer": "afford",
+      "distractors": [
+        {
+          "word": "broke",
+          "why_wrong": "broke 陈述「我没钱」的整体财务状况，不评价这一件东西"
+        },
+        {
+          "word": "spend",
+          "why_wrong": "spend 是实际花钱的动作，不表示「钱够不够买」"
+        },
+        {
+          "word": "pay",
+          "why_wrong": "pay 是付款行为，不表达承受能力"
+        }
+      ],
+      "grading": [
+        "是否给出 afford",
+        "是否体现单项开支的承受力",
+        "是否与 broke 的整体状态区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I can't ____ this bag.",
+      "answer": "afford",
+      "distractors": [
+        {
+          "word": "broke",
+          "why_wrong": "cant broke 不成立；broke 是形容词，不能作动词"
+        },
+        {
+          "word": "buy",
+          "why_wrong": "can't buy 是「不买」，不表示「买不起」的承受力"
+        },
+        {
+          "word": "pay",
+          "why_wrong": "pay this bag 搭配不对，付款对象应是人或账单"
+        }
+      ],
+      "grading": [
+        "can't afford + 名词的结构",
+        "承受力语义",
+        "没有误用 broke"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我买不起这个包」，用 afford。",
+      "answer": "I can't afford this bag.",
+      "distractors": [],
+      "grading": [
+        "can't afford 的否定结构",
+        "单项开支超出预算",
+        "没有写成 I am broke"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "headword": "soon",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/suːn/",
+    "amE": "/suːn/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "time reference",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "in a short time from the present moment or from a stated point",
+      "definition_zh": "不久、很快（从现在或某时点起时间短）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "soon after",
+          "before long",
+          "soon enough",
+          "as soon as possible"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He will arrive soon.",
+          "zh": "他很快就会到。",
+          "context": "日常"
+        },
+        {
+          "en": "Soon afterwards, the lights went out.",
+          "zh": "不久之后，灯灭了。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "soon after",
+        "before long",
+        "soon enough",
+        "as soon as possible"
+      ],
+      "translation_type": "近义词",
+      "note": "soon 单独用是「不久之后」（He will arrive soon），只说时间短；as soon as possible 是「尽早」的固定祈使表达。中文「很快」既能单独用也能嵌进「尽快」，英文不能把 soon 塞进 as soon as possible 的槽里另造短语。"
+    }
+  ],
+  "memory": {
+    "core_image": "秒针离下一格只差一点。",
+    "mnemonic": {
+      "text": "soon 的画面是「秒针离下一格只差一点」——只说「快了」，不给起算事件。later 一定有个起算点（two months later），now 是这一秒本身。中文「很快 / 马上 / 一会儿」都轻，英文 soon 只管时间短，紧接关系要交给 as soon as。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "shortly",
+        "before long",
+        "in a moment"
+      ],
+      "antonyms": [
+        "later"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "soon（不久，古英语 sōna）"
+    },
+    "contrast": [
+      {
+        "with": "as soon as",
+        "sense_id": "s1",
+        "distinction": "soon 单独用只说时间短（He will arrive soon）；as soon as 接从句表「一……就」，as soon as possible 是固定表达「尽早」。*Please reply soon possible* 不成立。",
+        "l1_interference": "*Please reply soon possible.* → Please reply as soon as possible."
+      },
+      {
+        "with": "later",
+        "sense_id": "s1",
+        "distinction": "soon 从现在算起很短时间后；later 从某个参照点算起，可长可短。He arrived soon 是「比预期快到」，He arrived later than expected 是「比预期晚到」。",
+        "l1_interference": "*He arrived soon than expected.*（更晚）→ He arrived later than expected."
+      },
+      {
+        "with": "now",
+        "sense_id": "s1",
+        "distinction": "now 是此刻，soon 是从此刻往后一小段。He is here now 是他现在在这儿，He will be here soon 是他很快会到。",
+        "l1_interference": "*He will be here now, in ten minutes.* → He will be here soon, in ten minutes."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.65,
+      "initial_difficulty": 2.65,
+      "derivation": "mean=(1+1+2+2+4+1)/6=1.83 → D0=1+0.9×1.83=2.65；S0=2.5×e^(-0.35×(-0.17))=2.65d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

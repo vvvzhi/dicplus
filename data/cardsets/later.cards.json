@@ -1,0 +1,71 @@
+{
+  "headword": "later",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「以某个已知时间点算起的往后时刻」——two months ____，用哪个时间副词？",
+      "answer": "later",
+      "distractors": [
+        {
+          "word": "after",
+          "why_wrong": "after 是介词，必须把参照词写出来（after two months）；空后没有名词时不能用"
+        },
+        {
+          "word": "afterwards",
+          "why_wrong": "afterwards 紧贴刚提到的那件事，不以 two months 这样的时间点算起"
+        },
+        {
+          "word": "soon",
+          "why_wrong": "soon 只说「不久」，不带某个已知参照点，也不能与 two months 搭配"
+        }
+      ],
+      "grading": [
+        "是否给出 later",
+        "是否体现从某时间点算起",
+        "是否与 after 的介词用法区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He found a job two months ____.",
+      "answer": "later",
+      "distractors": [
+        {
+          "word": "after",
+          "why_wrong": "two months after 后面还要接事件（after the interview）；单独放句末要用 later"
+        },
+        {
+          "word": "afterwards",
+          "why_wrong": "two months afterwards 不自然；有明确时间点 two months 时用 later"
+        },
+        {
+          "word": "soon",
+          "why_wrong": "two months soon 不成立，soon 不与时间段连用表示「多久以后」"
+        }
+      ],
+      "grading": [
+        "时间段 + later 的结构",
+        "从起算点往后的语义",
+        "没有写成 after"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「两个月后我找到了工作」，用 later。",
+      "answer": "I found a job two months later.",
+      "distractors": [],
+      "grading": [
+        "时间段 + later 的位置",
+        "以某时间点算起",
+        "没有写成 after"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

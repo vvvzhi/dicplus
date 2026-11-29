@@ -1,0 +1,121 @@
+{
+  "headword": "now",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/naʊ/",
+    "amE": "/naʊ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "time reference",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "at this moment; in the period that the speaker is in",
+      "definition_zh": "现在、此刻（说话人所在的时间点或阶段）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "right now",
+          "by now",
+          "from now on",
+          "now and then"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I am busy now.",
+          "zh": "我现在很忙。",
+          "context": "日常"
+        },
+        {
+          "en": "Now the position is vacant.",
+          "zh": "这个职位现在空缺。",
+          "context": "招聘"
+        }
+      ],
+      "chunks": [
+        "right now",
+        "by now",
+        "from now on",
+        "now and then"
+      ],
+      "translation_type": "等义词",
+      "note": "now 指此刻或当下阶段；currently 更正式、多用于书面汇报与公告，且常修饰持续状态。then 指上文提到的另一个时间点（过去或将来），now 指说话这一刻。"
+    }
+  ],
+  "memory": {
+    "core_image": "钟面上正指着这一秒。",
+    "mnemonic": {
+      "text": "now 的画面是「钟面正指着这一秒」——说话的当下。then 把指针拨到上文那件事的时间，later 往后拨一格，soon 说「离这格不远」。currently 也是当下，但只出现在正式文书里。中文「现在」一个词通吃，英文按语域和参照点分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "at present",
+        "right now",
+        "currently"
+      ],
+      "antonyms": [
+        "then"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "now（现在，古英语 nū）"
+    },
+    "contrast": [
+      {
+        "with": "currently",
+        "sense_id": "s1",
+        "distinction": "now 是口语的「现在」，可指此刻也可指当下阶段；currently 更正式，多用于书面汇报与公告，且常修饰持续状态。日常对话用 now，正式文书用 currently。",
+        "l1_interference": "*Now the position is vacant, as stated in the official notice.* → The position is currently vacant."
+      },
+      {
+        "with": "then",
+        "sense_id": "s1",
+        "distinction": "now 指说话这一刻，then 指上文提到的另一个时间点（过去或将来）。谈过去的事用 then，不能用 now。",
+        "l1_interference": "*I was at university now.*（谈过去）→ I was at university then."
+      },
+      {
+        "with": "later",
+        "sense_id": "s1",
+        "distinction": "now 是此刻立刻做，later 是以此刻为参照往后推。I will do it now 是马上做，I will do it later 是待会儿做。",
+        "l1_interference": "*I will do it now, after lunch.*（待会儿）→ I will do it later, after lunch."
+      },
+      {
+        "with": "soon",
+        "sense_id": "s1",
+        "distinction": "now 是此刻本身，soon 是从此刻起不长的一段时间之后。He is here now 是他现在在这儿，He will be here soon 是他很快会到。",
+        "l1_interference": "*He will be here now, in ten minutes.* → He will be here soon, in ten minutes."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.65,
+      "initial_difficulty": 2.65,
+      "derivation": "mean=(1+1+2+2+4+1)/6=1.83 → D0=1+0.9×1.83=2.65；S0=2.5×e^(-0.35×(-0.17))=2.65d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

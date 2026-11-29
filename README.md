@@ -65,6 +65,7 @@ tools/batch22.json           扩展集词表（9 词 / 3 维度：责任与证�
 tools/batch23.json           扩展集词表（9 词 / 3 维度：证据链与因果、词形与搭配、情绪与关系）
 tools/batch24.json           扩展集词表（9 词 / 3 维度：结果与追加、取舍与举例、条件与比拟）
 tools/batch25.json           扩展集词表（9 词 / 3 维度：优势与原因、言说与要求、时间与并列副词）
+tools/batch26.json           扩展集词表（9 词 / 3 维度：时间参照、确定与可能、能力与价值）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -98,6 +99,7 @@ node tools/sample.js --list tools/batch22.json --min-coverage 100  # 第二十�
 node tools/sample.js --list tools/batch23.json --min-coverage 100  # 第二十三批 9 词
 node tools/sample.js --list tools/batch24.json --min-coverage 100  # 第二十四批 9 词
 node tools/sample.js --list tools/batch25.json --min-coverage 100  # 第二十五批 9 词
+node tools/sample.js --list tools/batch26.json --min-coverage 100  # 第二十六批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -109,9 +111,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十七条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十八条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -133,7 +135,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（三十八处值得注意的地方）
+## 设计取舍（三十九处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -602,6 +604,18 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     `later` 以某个时间点算起（three hours later），`after` 是介词或连词必须带东西；
     `currently` 回答「什么时候」（正式），`actually` 回答「其实是不是」，中文常把后者误当
     「目前」。`also` 平静地补充、只能站句中，`as well` 与 too 站句末，`even` 必须带惊讶。
+
+39. **时间词必须先问「参照点是什么」** 第二十六批补上整库最后两个双重缺口 `later` 与
+    `now`。`later` 一定有个起算点（two months later），`after` 是介词必须把参照词写出来，
+    `afterwards` 紧贴刚提到的那件事，`soon` 只说时间短、不给起算事件；`now` 是说话这一刻，
+    `then` 是上文另一时点，`currently` 是同一当下的正式书面版。中文「之后 / 后来 / 很快 /
+    现在」靠语境分，英文靠词类和参照点分。
+    第二条是**「担保」是副词也能编码的信息**：`sure` 口语拍胸脯，`certain` 书面盖章、还能站
+    到 `It is certain that` 里，`apparently` 隔着毛玻璃看人——明说「我不担保」，
+    `obviously` 才是「明摆着」。中文「显然 / 肯定 / 听说」常混，英文用说话人的确定程度分家。
+    第三条是**「便宜」和「买不起」不是一回事**：`cheap` 只比价签数字，`bargain` 是买到值的
+    评价，`afford` 是钱包对价签的承受力，`broke` 是钱包空了的整体状态，`apiece` 是账本上每人
+    写同一个数。中文一句话带过，英文按「价格、评价、承受力、总额、单价」各就各位。
 
 ## 扩展方向
 

@@ -1,0 +1,71 @@
+{
+  "headword": "apiece",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「账本上每个人后面写同一个数」——放在数量后、强调每人一份的书面副词是？",
+      "answer": "apiece",
+      "distractors": [
+        {
+          "word": "each",
+          "why_wrong": "each 也表单价但更口语；apiece 更书面、强调分给每人"
+        },
+        {
+          "word": "per",
+          "why_wrong": "per 是介词，必须直接接单位（per person），不能放在数量后"
+        },
+        {
+          "word": "individual",
+          "why_wrong": "individual 是形容词「个别的」，不是单价副词"
+        }
+      ],
+      "grading": [
+        "是否给出 apiece",
+        "是否体现每人一份",
+        "是否与 each 的语域区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The tickets are ten pounds ____.",
+      "answer": "apiece",
+      "distractors": [
+        {
+          "word": "each",
+          "why_wrong": "each 在这里语法通顺但偏口语；这句书面报价用 apiece 更贴切"
+        },
+        {
+          "word": "per",
+          "why_wrong": "per 要放在单位前（per ticket），不能放数量后"
+        },
+        {
+          "word": "piece",
+          "why_wrong": "piece 是名词「一块」，不能表示单价"
+        }
+      ],
+      "grading": [
+        "数量 + apiece 的位置",
+        "书面语域",
+        "没有误用 per"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他们每人分到两个苹果」，用 apiece。",
+      "answer": "They were given two apples apiece.",
+      "distractors": [],
+      "grading": [
+        "数量 + apiece 的结构",
+        "每人一份的语义",
+        "语域书面自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

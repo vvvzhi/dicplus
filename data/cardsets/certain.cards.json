@@ -1,0 +1,135 @@
+{
+  "headword": "certain",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「盖章确认」——比 sure 正式、能用于 It is ____ that 的形容词是？",
+      "answer": "certain",
+      "distractors": [
+        {
+          "word": "sure",
+          "why_wrong": "sure 更口语，不能用于 It is sure that 的非人称句"
+        },
+        {
+          "word": "apparently",
+          "why_wrong": "apparently 是「据说」，说话人不担保，与确信相反"
+        },
+        {
+          "word": "possible",
+          "why_wrong": "possible 表「可能」，不表完全确信"
+        }
+      ],
+      "grading": [
+        "是否给出 certain",
+        "是否体现正式确信",
+        "是否会用在非人称句"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「说话人知道是谁却不点名」——比 some 更书面的「某个」，用哪个限定词？",
+      "answer": "certain",
+      "distractors": [
+        {
+          "word": "some",
+          "why_wrong": "some + 单数是真不知道或不愿说；a certain 暗示说话人知道是谁"
+        },
+        {
+          "word": "sure",
+          "why_wrong": "sure 是确信的形容词，不能作限定词修饰 man"
+        },
+        {
+          "word": "particular",
+          "why_wrong": "particular 强调「特定的这一个」而非「不点名的某个」，语用不同"
+        }
+      ],
+      "grading": [
+        "是否给出 certain",
+        "是否体现不点名但知道",
+        "是否与 some 的差别说清"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ man asked for you, but he left no name.",
+      "answer": "A certain",
+      "distractors": [
+        {
+          "word": "Some",
+          "why_wrong": "some 表真不知道；这里暗示说话人知道是谁只是不点名，用 A certain"
+        },
+        {
+          "word": "Sure",
+          "why_wrong": "sure 是形容词不能作限定词"
+        },
+        {
+          "word": "Certain",
+          "why_wrong": "泛指某个男人需加不定冠词 a certain；直接用 certain 不合语法"
+        }
+      ],
+      "grading": [
+        "a certain + 单数名词",
+        "不点名的语义",
+        "首字母大写"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句正式公告说「会议肯定会被取消」，用 certain。",
+      "answer": "It is certain that the meeting will be cancelled.",
+      "distractors": [],
+      "grading": [
+        "It is certain that 的非人称结构",
+        "正式语域",
+        "没有写成 It is sure that"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「有个男士找过你」，用 certain。",
+      "answer": "A certain man asked for you.",
+      "distractors": [],
+      "grading": [
+        "a certain + 单数名词",
+        "知道但不点名",
+        "没有写成 A some man"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It is ____ that the meeting will be cancelled.",
+      "answer": "certain",
+      "distractors": [
+        {
+          "word": "sure",
+          "why_wrong": "sure 更口语，不能用于 It is sure that 的非人称句"
+        },
+        {
+          "word": "apparently",
+          "why_wrong": "apparently 表「据说」，说话人不担保，与 It is ... that 的确定性冲突"
+        },
+        {
+          "word": "likely",
+          "why_wrong": "likely 表「可能」，达不到 It is ... that 的完全确定语气"
+        }
+      ],
+      "grading": [
+        "It is certain that 的非人称结构",
+        "正式确信",
+        "没有写成 It is sure that"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

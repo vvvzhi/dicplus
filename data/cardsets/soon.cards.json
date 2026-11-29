@@ -1,0 +1,71 @@
+{
+  "headword": "soon",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「秒针离下一格只差一点」——只说「不久之后」、不带起算事件的副词是？",
+      "answer": "soon",
+      "distractors": [
+        {
+          "word": "later",
+          "why_wrong": "later 一定有个起算时间点（two months later），soon 只说时间短"
+        },
+        {
+          "word": "now",
+          "why_wrong": "now 是此刻本身，soon 是从此刻往后一小段"
+        },
+        {
+          "word": "currently",
+          "why_wrong": "currently 表当下正在，不表未来「不久之后」"
+        }
+      ],
+      "grading": [
+        "是否给出 soon",
+        "是否体现「时间短」",
+        "是否与 later 的起算点区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He will arrive ____.",
+      "answer": "soon",
+      "distractors": [
+        {
+          "word": "later",
+          "why_wrong": "later 要有参照点（He arrived later that day）；单独说「很快到」用 soon"
+        },
+        {
+          "word": "now",
+          "why_wrong": "will arrive now 不自然；now 指此刻，不是「不久后」"
+        },
+        {
+          "word": "currently",
+          "why_wrong": "currently 修饰持续状态，与将来时 will arrive 不搭"
+        }
+      ],
+      "grading": [
+        "soon 与将来时搭配",
+        "从现在起时间短",
+        "没有写成 later"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他很快就会到」，用 soon。",
+      "answer": "He will arrive soon.",
+      "distractors": [],
+      "grading": [
+        "soon 放在句末",
+        "时间短的未来事件",
+        "没有起算事件"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "now",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「钟面正指着这一秒」——口语里回答「什么时候」，用哪个副词？",
+      "answer": "now",
+      "distractors": [
+        {
+          "word": "currently",
+          "why_wrong": "currently 更正式，多用于书面汇报；口语里用 now"
+        },
+        {
+          "word": "then",
+          "why_wrong": "then 指上文提到的另一个时间点（过去或将来），不是说话这一刻"
+        },
+        {
+          "word": "later",
+          "why_wrong": "later 是以此刻为参照往后推的时刻，不是此刻本身"
+        }
+      ],
+      "grading": [
+        "是否给出 now",
+        "是否体现说话当下",
+        "是否与 then 的参照时间区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I am busy ____; can we talk later?",
+      "answer": "now",
+      "distractors": [
+        {
+          "word": "currently",
+          "why_wrong": "currently 虽表当下但偏正式，这句日常对话用 now 更自然"
+        },
+        {
+          "word": "then",
+          "why_wrong": "then 指另一时间点，与后面的 later 相对但现在发生了冲突"
+        },
+        {
+          "word": "soon",
+          "why_wrong": "soon 表「不久后」，与 am busy 的当下状态不符"
+        }
+      ],
+      "grading": [
+        "now 表此刻",
+        "与 later 形成现在/待会的对比",
+        "没有用正式语域的 currently"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我现在很忙」，用 now。",
+      "answer": "I am busy now.",
+      "distractors": [],
+      "grading": [
+        "now 放在句末",
+        "说话当下",
+        "语域口语自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

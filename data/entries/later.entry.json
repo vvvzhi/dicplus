@@ -1,0 +1,122 @@
+{
+  "headword": "later",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈleɪtə/",
+    "amE": "/ˈleɪtər/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "time reference",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "at a time after a point that has just been mentioned, or measured from a point in the past",
+      "definition_zh": "后来、以后（以说话时刻或某个已知时间点算起）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "two months later",
+          "later that day",
+          "see you later",
+          "a little later"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He left later that evening.",
+          "zh": "他那天晚上晚些时候离开了。",
+          "context": "叙述"
+        },
+        {
+          "en": "I found a job two months later.",
+          "zh": "两个月后我找到了工作。",
+          "context": "求职"
+        }
+      ],
+      "chunks": [
+        "two months later",
+        "later that day",
+        "see you later",
+        "a little later"
+      ],
+      "translation_type": "近义词",
+      "note": "after 后面要跟参照事件（after he left），later 是单独的时间副词、以说话时刻或某个时间点为参照（two months later = 两个月后）。afterwards 紧贴刚提到的那件事，later 可以指很久以后。"
+    }
+  ],
+  "memory": {
+    "core_image": "钟面上从某点往后拨一格。",
+    "mnemonic": {
+      "text": "later 的画面是「从钟面上某个刻度往后拨一格」——一定有个起算点：说话时，或上文提到的那件事。after 是介词，必须把起算点写出来（after dinner）；soon 没有刻度，只说「不久」。中文「之后 / 后来 / 很快」混着用，英文靠有没有起算点分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "afterwards",
+        "subsequently",
+        "later on"
+      ],
+      "antonyms": [
+        "earlier",
+        "before"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "late（晚）+ -r（比较级后缀）"
+    },
+    "contrast": [
+      {
+        "with": "after",
+        "sense_id": "s1",
+        "distinction": "after 后面必须跟参照词或从句（after dinner / after he left），later 是副词单独用（two months later）。中文「之后」两种都行，*after two months later* 把两者叠用就成了重复。",
+        "l1_interference": "*He found a job after two months later.* → He found a job two months later."
+      },
+      {
+        "with": "afterwards",
+        "sense_id": "s1",
+        "distinction": "afterwards 紧贴刚提到的那件事（We had dinner and went out afterwards），later 从某个时间点算起，可以指很久以后（three hours later）。说完一件事接「随后」用 afterwards，说「后来」用 later。",
+        "l1_interference": "*We had dinner and went out three hours afterwards.* → We had dinner and went out three hours later."
+      },
+      {
+        "with": "soon",
+        "sense_id": "s1",
+        "distinction": "soon 只说「不久之后」，不带起算事件；later 以某个已知时间点算起，可长可短。He will arrive soon 是「很快到」，He arrived later 是「比预期或比某事件晚到」。",
+        "l1_interference": "*He arrived soon than expected.*（更晚）→ He arrived later than expected."
+      },
+      {
+        "with": "now",
+        "sense_id": "s1",
+        "distinction": "now 是说话这一刻，later 是相对某个参照点往后的时刻。I will do it now 是立刻做，I will do it later 是待会儿做；中文「现在 / 待会儿」分得清，英文靠 now / later 一对副词。",
+        "l1_interference": "*I will do it now, after lunch.*（待会儿）→ I will do it later, after lunch."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+3+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

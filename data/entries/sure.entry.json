@@ -1,0 +1,107 @@
+{
+  "headword": "sure",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ʃʊə/",
+    "amE": "/ʃʊr/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "epistemic certainty",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "confident that something is true, with no doubt in your mind",
+      "definition_zh": "确信的、有把握的（口语常用）",
+      "register": [
+        "口语",
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "be sure of",
+          "be sure that",
+          "make sure",
+          "for sure"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I'm sure he will come.",
+          "zh": "我确信他会来。",
+          "context": "日常"
+        },
+        {
+          "en": "Are you sure about the date?",
+          "zh": "你对日期有把握吗？",
+          "context": "确认"
+        }
+      ],
+      "chunks": [
+        "be sure of",
+        "be sure that",
+        "make sure",
+        "for sure"
+      ],
+      "translation_type": "近义词",
+      "note": "be sure 与 be certain 都表「确信」，但 sure 更口语、更常用在 I am sure (that) 的句型里；certain 更正式，且常用于 It is certain that 的非人称句。中文「确定」在口语和书面不分，英文语气不同。"
+    }
+  ],
+  "memory": {
+    "core_image": "心里那块石头落了地。",
+    "mnemonic": {
+      "text": "sure 的画面是「心里石头落地」——日常说话拍胸脯。certain 是同一个意思的正式版，能站到 It is certain that 这种非人称句里；sure 不行。中文「确定」口语书面一样，英文要按场合选。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "certain",
+        "confident",
+        "positive"
+      ],
+      "antonyms": [
+        "unsure",
+        "doubtful"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "surely"
+      ],
+      "root_affix": "sure（确定，古英语 sicer）"
+    },
+    "contrast": [
+      {
+        "with": "certain",
+        "sense_id": "s1",
+        "distinction": "sure 更口语，常用 I am sure (that)；certain 更正式，可用于 It is certain that 的非人称句。It is sure that 不成立。",
+        "l1_interference": "*It is sure that he will come.* → It is certain that he will come."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

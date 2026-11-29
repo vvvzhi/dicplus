@@ -1,0 +1,116 @@
+{
+  "headword": "afford",
+  "pos_forms": [
+    {
+      "form": "afforded",
+      "tag": "past"
+    },
+    {
+      "form": "affording",
+      "tag": "ing"
+    },
+    {
+      "form": "affords",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əˈfɔːd/",
+    "amE": "/əˈfɔːrd/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "possession and value",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to have enough money or resources to pay for something",
+      "definition_zh": "买得起、负担得起（钱或资源够用）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "can afford",
+          "can't afford to do",
+          "afford the cost",
+          "barely afford"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I can't afford this bag.",
+          "zh": "我买不起这个包。",
+          "context": "购物"
+        },
+        {
+          "en": "We can't afford to take another risk.",
+          "zh": "我们再冒一次险就承受不起了。",
+          "context": "决策"
+        }
+      ],
+      "chunks": [
+        "can afford",
+        "can't afford to do",
+        "afford the cost",
+        "barely afford"
+      ],
+      "translation_type": "近义词",
+      "note": "中文「我买不起」常被直译成 I am broke，但那是在陈述「我没钱」；只想说这件东西超出预算时，can't afford it 更准确，不涉及整体财务状况。"
+    }
+  ],
+  "memory": {
+    "core_image": "钱包对着价签比一比。",
+    "mnemonic": {
+      "text": "afford 的画面是「钱包对着价签比一比」——只判这一件买不买得起。broke 是「钱包空了」——说的是整体财务状况。中文「买不起」常被直译成 I am broke，其实那是在宣布自己没钱，不是评价这件东西。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "manage",
+        "bear",
+        "stand"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "affordable"
+      ],
+      "root_affix": "af-（向）+ ford（促成、向前）"
+    },
+    "contrast": [
+      {
+        "with": "broke",
+        "sense_id": "s1",
+        "distinction": "broke 陈述整体财务状况「没钱」；afford 说某一项开支超出预算。I am broke for this bag 不自然，买不起这个包应说 I can't afford this bag。",
+        "l1_interference": "*I'm broke for this bag.* → I can't afford this bag."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

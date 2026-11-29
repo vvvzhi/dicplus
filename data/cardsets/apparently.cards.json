@@ -1,0 +1,71 @@
+{
+  "headword": "apparently",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「隔着毛玻璃看人」——说话人不担保真实性、只说「据说」的副词是？",
+      "answer": "apparently",
+      "distractors": [
+        {
+          "word": "obviously",
+          "why_wrong": "obviously 是「明显如此」，说话人担保；apparently 不担保"
+        },
+        {
+          "word": "certainly",
+          "why_wrong": "certainly 表肯定，与 apparently 的不担保正相反"
+        },
+        {
+          "word": "surely",
+          "why_wrong": "surely 表达强烈确信或反问，不是转述不确定的消息"
+        }
+      ],
+      "grading": [
+        "是否给出 apparently",
+        "是否体现不担保",
+        "是否与 obviously 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ he resigned, according to the news.",
+      "answer": "Apparently",
+      "distractors": [
+        {
+          "word": "Obviously",
+          "why_wrong": "消息来源不明时不该担保，不能用 Obviously"
+        },
+        {
+          "word": "Certainly",
+          "why_wrong": "certainly 表肯定，与 according to the news 的不确定来源冲突"
+        },
+        {
+          "word": "Surely",
+          "why_wrong": "surely 表确信或反问，不适合转述未经证实的消息"
+        }
+      ],
+      "grading": [
+        "Apparently + 逗号",
+        "不担保真实性",
+        "根据消息的转述语气"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：根据新闻写一句「据说他辞职了」，用 apparently。",
+      "answer": "Apparently he resigned, according to the news.",
+      "distractors": [],
+      "grading": [
+        "Apparently 置于句首",
+        "不担保真实性",
+        "没有误用 Obviously"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

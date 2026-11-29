@@ -1,0 +1,71 @@
+{
+  "headword": "sure",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「心里石头落地」——口语里拍胸脯说「我确信」，用哪个形容词？",
+      "answer": "sure",
+      "distractors": [
+        {
+          "word": "certain",
+          "why_wrong": "certain 更正式，能站到 It is certain that 里；日常 I am sure 用 sure"
+        },
+        {
+          "word": "apparently",
+          "why_wrong": "apparently 是「据说、看起来」，说话人不担保，与确信相反"
+        },
+        {
+          "word": "likely",
+          "why_wrong": "likely 表「可能」，不表确信"
+        }
+      ],
+      "grading": [
+        "是否给出 sure",
+        "是否体现口语确信",
+        "是否与 certain 的语域区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I'm ____ he will come.",
+      "answer": "sure",
+      "distractors": [
+        {
+          "word": "certain",
+          "why_wrong": "I am certain 语法成立但偏正式；日常对话里 I am sure 更自然"
+        },
+        {
+          "word": "apparently",
+          "why_wrong": "I am apparently 不成立；apparently 是句副词，不作表语"
+        },
+        {
+          "word": "surely",
+          "why_wrong": "surely 是副词，不能直接作 I am 的表语"
+        }
+      ],
+      "grading": [
+        "be sure that 的口语结构",
+        "确信的语气",
+        "没有误用 surely"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我确信他会来」，用 sure。",
+      "answer": "I'm sure he will come.",
+      "distractors": [],
+      "grading": [
+        "be sure that 的结构",
+        "口语语域",
+        "没有用 It is sure that"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

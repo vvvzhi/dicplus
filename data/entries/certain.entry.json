@@ -1,0 +1,149 @@
+{
+  "headword": "certain",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈsɜːtn/",
+    "amE": "/ˈsɜːrtn/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "epistemic certainty",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "completely confident that something is true; used in more formal contexts than sure",
+      "definition_zh": "确信的、肯定的（比 sure 正式）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "be certain that",
+          "be certain of",
+          "for certain",
+          "It is certain that"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I am certain that he is right.",
+          "zh": "我确信他是对的。",
+          "context": "表态"
+        },
+        {
+          "en": "It is certain that the meeting will be cancelled.",
+          "zh": "会议肯定会被取消。",
+          "context": "公告"
+        }
+      ],
+      "chunks": [
+        "be certain that",
+        "be certain of",
+        "for certain",
+        "It is certain that"
+      ],
+      "translation_type": "近义词",
+      "note": "certain 比 sure 正式：I am sure 日常，It is certain that 书面。中文「肯定」一个词通吃，英文按句型分场合。"
+    },
+    {
+      "id": "s2",
+      "pos": "det.",
+      "is_prototype": false,
+      "definition_en": "one particular person or thing, known to the speaker but not named",
+      "definition_zh": "某个、某种（说话人知道是谁但不想点名）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a certain + 单数名词",
+          "certain people",
+          "to a certain extent"
+        ]
+      },
+      "examples": [
+        {
+          "en": "A certain man asked for you.",
+          "zh": "有个男士找过你。",
+          "context": "转述"
+        },
+        {
+          "en": "She keeps a certain distance from the team.",
+          "zh": "她和团队保持着某种距离。",
+          "context": "描述"
+        }
+      ],
+      "chunks": [
+        "a certain man",
+        "certain people",
+        "to a certain extent"
+      ],
+      "translation_type": "近义词",
+      "note": "some + 单数（some guy）与 a certain + 单数（a certain guy）都表「某个」，但 a certain 更书面、且常暗示说话人其实知道是谁；some 是真不知道或不愿说。"
+    }
+  ],
+  "memory": {
+    "core_image": "点一下头：确定，却不报名字。",
+    "mnemonic": {
+      "text": "certain 有两张脸：一张是「盖章确认」（I am certain），比 sure 正式；另一张是「手指某人却不报名字」（a certain man），比 some 更书面且暗示我知道是谁。中文「确定 / 某个」两个字，英文靠句型和语域分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "sure",
+        "confident",
+        "particular"
+      ],
+      "antonyms": [
+        "uncertain"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "certainly",
+        "certainty"
+      ],
+      "root_affix": "certain（确定，经古法语来自拉丁 certus）"
+    },
+    "contrast": [
+      {
+        "with": "sure",
+        "sense_id": "s1",
+        "distinction": "certain 比 sure 正式，可用于 It is certain that 的非人称句；sure 更口语，常用 I am sure (that)。It is sure that 不成立。",
+        "l1_interference": "*It is sure that he will come.* → It is certain that he will come."
+      },
+      {
+        "with": "some",
+        "sense_id": "s2",
+        "distinction": "some + 单数（some guy）是真不知道或不愿说；a certain + 单数（a certain guy）更书面，常暗示说话人其实知道是谁。",
+        "l1_interference": "*A some man asked for you.* → A certain man asked for you."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "cheap",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「价签数字比平时小一截」——只描述价格低、不带值不值评价的形容词是？",
+      "answer": "cheap",
+      "distractors": [
+        {
+          "word": "bargain",
+          "why_wrong": "bargain 是名词或动词，暗含「比原价省、买到值」的评价"
+        },
+        {
+          "word": "affordable",
+          "why_wrong": "affordable 强调「买得起」，不是单纯价格低"
+        },
+        {
+          "word": "economical",
+          "why_wrong": "economical 强调节约、划算，使用范围比价格本身宽"
+        }
+      ],
+      "grading": [
+        "是否给出 cheap",
+        "是否体现只比价格",
+        "是否与 bargain 的评价义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This bag is very ____.",
+      "answer": "cheap",
+      "distractors": [
+        {
+          "word": "bargain",
+          "why_wrong": "bargain 是名词，very bargain 不成立；要说 a real bargain"
+        },
+        {
+          "word": "afford",
+          "why_wrong": "afford 是动词，不能作表语"
+        },
+        {
+          "word": "cheaply",
+          "why_wrong": "cheaply 是副词，不能作 is 的表语"
+        }
+      ],
+      "grading": [
+        "形容词作表语",
+        "只描述价格低",
+        "没有误用 bargain"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这个包很便宜」，用 cheap。",
+      "answer": "This bag is cheap.",
+      "distractors": [],
+      "grading": [
+        "cheap 作表语",
+        "价格低义",
+        "没有写成 a bargain"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
