@@ -1,0 +1,76 @@
+{
+  "headword": "fixture",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「浴室的固定装置很旧但很干净」——装在房子上搬不走的设备，用哪个词？",
+      "answer": "fixture",
+      "distractors": [
+        { "word": "furniture", "why_wrong": "furniture 是可移动的陈设，不是固定装置" },
+        { "word": "equipment", "why_wrong": "equipment 是为活动配备的用具，不强调固定" },
+        { "word": "fitting", "why_wrong": "fitting 偏配件小件，fixture 指固定装置整体" }
+      ],
+      "grading": ["是否给出 fixture", "固定不可移动", "与 furniture 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The sale includes all ____ and fittings.",
+      "answer": "fixtures",
+      "distractors": [
+        { "word": "furniture", "why_wrong": "fixtures and fittings 是房产固定搭配，不含 furniture" },
+        { "word": "facilities", "why_wrong": "facilities 指设施整体，不用于这个固定短语" },
+        { "word": "equipments", "why_wrong": "equipment 不可数，没有 equipments 形式" }
+      ],
+      "grading": ["fixtures and fittings", "复数形式", "与 furniture 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说吊灯是固定在天花板上的装置，用 fixture。",
+      "answer": "The light is a fixture on the ceiling.",
+      "distractors": [],
+      "grading": ["fixture 单数", "固定含义", "与 furniture 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他是办公室的常驻人物」——待得久、被视为固定一员，用哪个词？",
+      "answer": "fixture",
+      "distractors": [
+        { "word": "furniture", "why_wrong": "part of the furniture 才指人，且带贬义；单独 furniture 不指人" },
+        { "word": "regular", "why_wrong": "regular 指常客或常规，语气不同" },
+        { "word": "permanent", "why_wrong": "permanent 是形容词，此处需要名词" }
+      ],
+      "grading": ["是否给出 fixture", "指人的常驻义", "与 furniture 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "After twenty years he's a ____ in the office—everyone knows him.",
+      "answer": "fixture",
+      "distractors": [
+        { "word": "furniture", "why_wrong": "a furniture 不成立，这个说法要用 part of the furniture" },
+        { "word": "regular", "why_wrong": "a regular 指常客，不强调「固定一员」" },
+        { "word": "member", "why_wrong": "a member 是普通成员，没有「待得久」的含义" }
+      ],
+      "grading": ["a fixture in", "指人的常驻义", "与 furniture 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说那棵老树是广场的固定景观，用 fixture。",
+      "answer": "The old tree is a fixture of the village square.",
+      "distractors": [],
+      "grading": ["a fixture of", "固定景观含义", "与 furniture 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

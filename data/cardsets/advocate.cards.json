@@ -1,0 +1,76 @@
+{
+  "headword": "advocate",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「许多专家主张更严格的排放管控」——及物动词「提倡、主张」，用哪个词？",
+      "answer": "advocate",
+      "distractors": [
+        { "word": "advocacy", "why_wrong": "advocacy 是名词，指倡导这件事" },
+        { "word": "advertise", "why_wrong": "advertise 是付费投放广告，不表主张" },
+        { "word": "suggest", "why_wrong": "suggest 语气轻，只是提出想法" }
+      ],
+      "grading": ["是否给出 advocate", "动词直接接宾语", "不加 for"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Many experts ____ stricter controls on emissions.",
+      "answer": "advocate",
+      "distractors": [
+        { "word": "advocate for", "why_wrong": "advocate 作动词不加 for" },
+        { "word": "advertise", "why_wrong": "advertise 是做广告，不表政策主张" },
+        { "word": "advocacy", "why_wrong": "advocacy 是名词，此处需要动词" }
+      ],
+      "grading": ["advocate + 宾语", "不加 for", "与 advocacy 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她提倡教孩子质疑权威，用 advocate doing。",
+      "answer": "She advocates teaching children to question authority.",
+      "distractors": [],
+      "grading": ["advocate doing", "第三人称单数", "与 advertise 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她是残障权利的倡导者」——指人的名词「支持者」，用哪个词？",
+      "answer": "advocate",
+      "distractors": [
+        { "word": "advocacy", "why_wrong": "advocacy 指倡导这件事，不指人" },
+        { "word": "champion", "why_wrong": "champion 强调主动捍卫，advocate 侧重公开主张" },
+        { "word": "advertiser", "why_wrong": "advertiser 是广告主，语义不同" }
+      ],
+      "grading": ["是否给出 advocate", "名词指人", "与 advocacy 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She is a leading ____ of disability rights.",
+      "answer": "advocate",
+      "distractors": [
+        { "word": "advocate for", "why_wrong": "此处前面已有 a leading，不能再加 for 构成名词短语" },
+        { "word": "advocacy", "why_wrong": "a advocacy 不成立，advocacy 不可数" },
+        { "word": "advertising", "why_wrong": "advertising 指广告业，不指人" }
+      ],
+      "grading": ["an advocate of", "名词指人", "与 advocacy 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说他是免费教育的支持者，用 advocate for。",
+      "answer": "He is an advocate for free education.",
+      "distractors": [],
+      "grading": ["an advocate for", "名词用法", "与动词 advocate 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

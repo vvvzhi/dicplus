@@ -1,0 +1,150 @@
+{
+  "headword": "fixture",
+  "pos_forms": [
+    { "form": "fixtures", "tag": "plural" }
+  ],
+  "phonetics": {
+    "brE": "/ˈfɪkstʃə(r)/",
+    "amE": "/ˈfɪkstʃər/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "space and furnishing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a piece of equipment or furniture that is fixed in place in a building",
+      "definition_zh": "固定装置、固定设备（装在房子上搬不走的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a fixture",
+          "fixtures and fittings",
+          "bathroom fixtures",
+          "light fixture"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The bathroom fixtures were old but clean.",
+          "zh": "浴室的固定装置很旧但很干净。",
+          "context": "谈房屋"
+        },
+        {
+          "en": "The sale includes all fixtures and fittings.",
+          "zh": "出售包括所有固定装置与配件。",
+          "context": "房产广告"
+        }
+      ],
+      "chunks": [
+        "fixtures and fittings",
+        "bathroom fixtures",
+        "light fixture",
+        "built-in fixture"
+      ],
+      "translation_type": "近义词",
+      "note": "fixture 是固定在房子上搬不走的（吊灯、嵌入式衣柜、洗手池），furniture 是可移动的。房产广告里 fixtures and fittings 专指这些固定件。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "someone or something that has been in a place or situation for a long time and is considered a permanent part of it",
+      "definition_zh": "固定成员、常驻人物（待得久、被视为不变的一部分）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a fixture in",
+          "a fixture on",
+          "be a fixture"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He's a fixture in the office—everyone knows him.",
+          "zh": "他是办公室的常驻人物——人人都认识他。",
+          "context": "谈人"
+        },
+        {
+          "en": "The old tree is a fixture of the village square.",
+          "zh": "那棵老树是村口广场的固定景观。",
+          "context": "谈地方"
+        }
+      ],
+      "chunks": [
+        "a fixture in",
+        "a fixture of",
+        "be a fixture"
+      ],
+      "translation_type": "近义词",
+      "note": "指人时 a fixture in the office 是中性说法，强调待得久、已成常驻；part of the furniture 则带「待得太久、谁都不觉得稀奇」的轻微贬义。两者指人时都要带冠词 a fixture / part of the furniture，但不能说 *a furniture*。"
+    }
+  ],
+  "memory": {
+    "core_image": "焊在墙上的灯座——搬不走，也换不掉。",
+    "mnemonic": {
+      "text": "fixture 来自 fix（固定），核心是「焊死了」：装置焊在墙上搬不走（light fixture），人待在办公室太久也成了常驻（a fixture in the office）。furniture 是可搬动的陈设，part of the furniture 指人时带「不稀奇」的贬义，a fixture 则中性。中文「固定装置/常驻」两个义，英文靠 fix 这根线串起来。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "fitting",
+        "installation",
+        "permanent feature"
+      ],
+      "antonyms": [
+        "furniture"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "fix"
+      ],
+      "root_affix": "fix（固定）+ -ture（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "furniture",
+        "sense_id": "s1",
+        "distinction": "fixture 固定在房子上搬不走（吊灯、嵌入式衣柜、洗手池）；furniture 是可移动的。房产广告里 fixtures and fittings 专指固定件。",
+        "l1_interference": "*The wardrobe is too heavy to move—it's furniture.*（嵌入式衣柜）→ The wardrobe is too heavy to move—it's a fixture."
+      },
+      {
+        "with": "furniture",
+        "sense_id": "s2",
+        "distinction": "这个义项只以 part of the furniture 这个固定说法出现，指「待得太久、谁都不觉得稀奇的人」。fixture 意思接近但更中性（a fixture in the office）。两者指人时都不能加冠词 *a furniture* 不成立，但 a fixture 可以。",
+        "l1_interference": "*After twenty years he's a furniture in the office.* → After twenty years he's part of the furniture. / He's a fixture in the office."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+3+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

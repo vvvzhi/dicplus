@@ -1,0 +1,41 @@
+{
+  "headword": "accountable",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「经理要就预算向董事会负责」——必须向权威解释并承担后果，用哪个形容词？",
+      "answer": "accountable",
+      "distractors": [
+        { "word": "accountability", "why_wrong": "accountability 是名词，此处需要形容词" },
+        { "word": "responsible", "why_wrong": "responsible 泛指负责，不强调向权威交代" },
+        { "word": "liable", "why_wrong": "liable 指有法律责任或易于某事，语气不同" }
+      ],
+      "grading": ["是否给出 accountable", "向谁交代并承担后果", "与 responsible 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The manager is ____ to the board for the budget.",
+      "answer": "accountable",
+      "distractors": [
+        { "word": "accountability", "why_wrong": "is 后接形容词，不用名词 accountability" },
+        { "word": "accountable of", "why_wrong": "accountable 搭配 to/for，不用 of" },
+        { "word": "responsible", "why_wrong": "responsible to the board for 虽可说，但此处强调问责应用 accountable" }
+      ],
+      "grading": ["accountable to sb for sth", "介词搭配", "与 responsible 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说部长必须为决定承担责任，用 held accountable。",
+      "answer": "Ministers must be held accountable for their decisions.",
+      "distractors": [],
+      "grading": ["be held accountable for", "问责含义", "与 responsible 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

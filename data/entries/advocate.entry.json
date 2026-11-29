@@ -1,0 +1,150 @@
+{
+  "headword": "advocate",
+  "pos_forms": [
+    { "form": "advocated", "tag": "past" },
+    { "form": "advocating", "tag": "ing" },
+    { "form": "advocates", "tag": "3sg" }
+  ],
+  "phonetics": {
+    "brE": "/ˈædvəkeɪt/ (v.), /ˈædvəkət/ (n.)",
+    "amE": "/ˈædvəkeɪt/ (v.), /ˈædvəkət/ (n.)"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "communication and persuasion",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to publicly support or recommend a particular policy, idea or group",
+      "definition_zh": "提倡、主张（公开支持某项政策或理念）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "advocate sth",
+          "advocate doing sth",
+          "advocate reform"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Many experts advocate stricter controls on emissions.",
+          "zh": "许多专家主张对排放实行更严格的管控。",
+          "context": "谈政策"
+        },
+        {
+          "en": "She advocates teaching children to question authority.",
+          "zh": "她提倡教孩子质疑权威。",
+          "context": "谈教育理念"
+        }
+      ],
+      "chunks": [
+        "advocate reform",
+        "advocate doing",
+        "advocate a policy"
+      ],
+      "translation_type": "近义词",
+      "note": "advocate 作动词直接接宾语（advocate reform），不加 for：*advocate for reform* 是常见错误。作名词指人时才是 an advocate of/for sth（支持者）。动词读 /ˈædvəkeɪt/，名词读 /ˈædvəkət/。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person who publicly supports or defends a particular cause or group",
+      "definition_zh": "倡导者、支持者（为某项事业公开辩护的人）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "an advocate of sth",
+          "an advocate for sth",
+          "a leading advocate"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She is a leading advocate of disability rights.",
+          "zh": "她是残障权利的著名倡导者。",
+          "context": "谈社会活动"
+        },
+        {
+          "en": "He was an advocate for free education.",
+          "zh": "他是免费教育的支持者。",
+          "context": "谈主张"
+        }
+      ],
+      "chunks": [
+        "an advocate of",
+        "an advocate for",
+        "a leading advocate"
+      ],
+      "translation_type": "等义词",
+      "note": "名词 advocate 指人，搭配 of 或 for 都行（an advocate of/for sth）；动词 advocate 不加 for。名词读 /ˈædvəkət/，动词读 /ˈædvəkeɪt/，词性靠读音与位置区分。"
+    }
+  ],
+  "memory": {
+    "core_image": "站出来为主张举旗：动作是动词，举旗的人是名词。",
+    "mnemonic": {
+      "text": "advocate 的动词与名词靠读音和搭配分家：动词读 /ˈædvəkeɪt/，直接接宾语（advocate reform，不加 for）；名词读 /ˈædvəkət/，指人时接 of/for（an advocate of reform）。中文「倡导者/倡导」同根，英文靠词尾读音与介词区分；advertising 花钱卖货，advocacy 靠道理说服人改观念。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "champion",
+        "uphold",
+        "support"
+      ],
+      "antonyms": [
+        "oppose"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "advocacy"
+      ],
+      "root_affix": "ad-（向）+ voc（呼喊）+ -ate（动词/名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "advocacy",
+        "sense_id": "s1",
+        "distinction": "advocate 既是动词也是名词：动词直接接宾语（advocate reform），不加 for；名词指人时是 an advocate of/for sth。*advocate for reform* 作动词时是常见错误。advocacy 则是名词，指倡导这件事。",
+        "l1_interference": "*The group advocates for reform.*（动词用法）→ The group advocates reform. / The group is an advocate for reform."
+      },
+      {
+        "with": "champion",
+        "sense_id": "s2",
+        "distinction": "名词 advocate 与 champion 都指为某项事业公开辩护的人，但 champion 强调「 actively 捍卫、打赢」的行动感，advocate 更侧重「公开主张、说服舆论」。an advocate of free education 是常见搭配。",
+        "l1_interference": "*He is a champion for free education in every speech.*（只是公开主张，无捍卫行动）→ He is an advocate for free education in every speech."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+3+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

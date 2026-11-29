@@ -1,0 +1,149 @@
+{
+  "headword": "will",
+  "pos_forms": [
+    { "form": "would", "tag": "past" },
+    { "form": "won't", "tag": "negative" }
+  ],
+  "phonetics": {
+    "brE": "/wɪl/",
+    "amE": "/wɪl/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "modality and futurity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "used to say that something is expected or certain to happen in the future",
+      "definition_zh": "会、将要（表示真实会发生的将来）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "will + 动词原形",
+          "will be",
+          "will have done",
+          "I think it will"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It will rain tomorrow.",
+          "zh": "明天会下雨。",
+          "context": "谈天气"
+        },
+        {
+          "en": "I will call you when I arrive.",
+          "zh": "我到了会给你打电话。",
+          "context": "许诺"
+        }
+      ],
+      "chunks": [
+        "will + 原形",
+        "will be",
+        "will have done",
+        "I will"
+      ],
+      "translation_type": "近义词",
+      "note": "will 表真会发生（It will rain tomorrow）；would 表想像中的会（If it rained, I would stay home）。中文「会」一个字覆盖两者，中文母语者常在条件句里误用 will：*If I had time, I will learn* 应为 would learn。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "used to make a request, often sounding direct or slightly commanding",
+      "definition_zh": "你愿意……吗（直接请求，甚至有点命令味）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "Will you + 原形",
+          "Won't you + 原形",
+          "Will you please"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Will you close the window?",
+          "zh": "你把窗户关上好吗？",
+          "context": "对熟人请求"
+        },
+        {
+          "en": "Will you please be quiet?",
+          "zh": "请安静一点好吗？",
+          "context": "课堂"
+        }
+      ],
+      "chunks": [
+        "Will you",
+        "Won't you",
+        "Will you please"
+      ],
+      "translation_type": "近义词",
+      "note": "Will you close the window? 是直接请求，甚至有点命令味；Would you close the window? 客气。对上级、客户、陌生人用 Would，对熟人用 Can / Could 即可。中文「你能……吗」不带敬语标记，直译 Will you 容易显得生硬。"
+    }
+  ],
+  "memory": {
+    "core_image": "指未来的实线箭头：真实会发生；请求时指向对方。",
+    "mnemonic": {
+      "text": "will 与 would 的区别是「真实 vs 想像」：It will rain 是真会下，If it rained, I would stay home 是假设。请求时 Will you 是直接甚至带命令味，Would you 才客气——中文「会/能」不带敬语，照搬 will 容易冒犯人。中文一个「会」字，英文靠 will / would 分开真实度和礼貌度。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "be going to",
+        "shall",
+        "would"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "would"
+      ],
+      "root_affix": "will（意志、将来）"
+    },
+    "contrast": [
+      {
+        "with": "would",
+        "sense_id": "s1",
+        "distinction": "will 表真会发生（It will rain tomorrow），would 表想像中的会（If it rained, I would stay home）。中文「会」一个字覆盖两者，所以中文母语者常在条件句里误用 will：*If I had time, I will learn* 应为 would learn。",
+        "l1_interference": "*If I had time, I will learn French.* → If I had time, I would learn French."
+      },
+      {
+        "with": "would",
+        "sense_id": "s2",
+        "distinction": "Will you close the window? 是直接请求，甚至有点命令味；Would you close the window? 客气。对上级、客户、陌生人用 Would，对熟人用 Can / Could 即可。中文「你能……吗」不带敬语标记，直译 Will you 容易显得生硬。",
+        "l1_interference": "*Will you please sign here, sir?*（对客户）→ Would you please sign here, sir?"
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+2+4+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

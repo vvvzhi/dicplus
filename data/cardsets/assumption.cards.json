@@ -1,0 +1,41 @@
+{
+  "headword": "assumption",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这个论证建立在价格保持低位的前提上」——当成已知先接受、不检验的前提，用哪个词？",
+      "answer": "assumption",
+      "distractors": [
+        { "word": "hypothesis", "why_wrong": "hypothesis 是摆出来准备检验的命题" },
+        { "word": "premise", "why_wrong": "premise 是明确写出的推理前提，不是默认条件" },
+        { "word": "theory", "why_wrong": "theory 是经过验证的理论体系" }
+      ],
+      "grading": ["是否给出 assumption", "默认接受不检验", "与 hypothesis 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The argument rests on the ____ that prices will stay low.",
+      "answer": "assumption",
+      "distractors": [
+        { "word": "hypothesis", "why_wrong": "hypothesis 要被检验，这里是默认接受的前提" },
+        { "word": "premise", "why_wrong": "premise 是明确写出的推理前提，此处强调默认条件" },
+        { "word": "theory", "why_wrong": "theory 是理论，不是默认前提" }
+      ],
+      "grading": ["rests on the assumption that", "默认前提", "与 hypothesis 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我们先作个假设看看推出什么，用 make an assumption。",
+      "answer": "Let's make an assumption and see where it leads.",
+      "distractors": [],
+      "grading": ["make an assumption", "默认前提含义", "与 hypothesis 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

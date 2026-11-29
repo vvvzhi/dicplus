@@ -1,0 +1,41 @@
+{
+  "headword": "advise",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「医生劝他戒烟」——及物动词「建议某人做某事」，用哪个词？",
+      "answer": "advise",
+      "distractors": [
+        { "word": "advice", "why_wrong": "advice 是不可数名词，不能接 sb to do" },
+        { "word": "suggest", "why_wrong": "suggest 不能说 suggest sb to do" },
+        { "word": "persuade", "why_wrong": "persuade 是成功说服，advise 只是给出建议" }
+      ],
+      "grading": ["是否给出 advise", "advise sb to do 结构", "与 advice 的词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The doctor ____ him to stop smoking.",
+      "answer": "advised",
+      "distractors": [
+        { "word": "adviced", "why_wrong": "advice 是名词，没有过去式 adviced" },
+        { "word": "suggested", "why_wrong": "suggest 不能接 him to do" },
+        { "word": "persuaded", "why_wrong": "persuade 表示已经说服，语义不同" }
+      ],
+      "grading": ["advise sb to do", "过去式 advised", "与 advice 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我建议等到明天，用 advise doing。",
+      "answer": "I advise waiting until tomorrow.",
+      "distractors": [],
+      "grading": ["advise doing", "动名词搭配", "与 advice 名词区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

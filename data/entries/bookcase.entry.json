@@ -1,0 +1,110 @@
+{
+  "headword": "bookcase",
+  "pos_forms": [
+    { "form": "bookcases", "tag": "plural" }
+  ],
+  "phonetics": {
+    "brE": "/ˈbʊkkeɪs/",
+    "amE": "/ˈbʊkkeɪs/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "space and furnishing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a piece of furniture with shelves for storing books",
+      "definition_zh": "书架（整件带层板的家具）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a bookcase",
+          "a tall bookcase",
+          "on the bookcase",
+          "build a bookcase"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She built a tall bookcase for the study.",
+          "zh": "她给书房做了一个高书架。",
+          "context": "谈家具"
+        },
+        {
+          "en": "The bookcase is full of old novels.",
+          "zh": "书架上摆满了旧小说。",
+          "context": "描述房间"
+        }
+      ],
+      "chunks": [
+        "a tall bookcase",
+        "on the bookcase",
+        "build a bookcase",
+        "a bookcase full of"
+      ],
+      "translation_type": "等义词",
+      "note": "bookcase 是整件带层板的家具（中文的「书架」），shelf 是其中一层平板。中文一个词管两个层级，英文必须分开：I bought a bookcase（买整件）vs I fixed a shelf（修一层板）。"
+    }
+  ],
+  "memory": {
+    "core_image": "地上的多层柜子，每层板都是 shelf。",
+    "mnemonic": {
+      "text": "bookcase 拆开是 book + case（装书的柜子），是整件家具；shelf 是柜子里每一层横板。中文「书架」一个词既指整件也指层板，英文必须按层级选词：买回来的是 a bookcase，放书的那层是 a shelf。复数是 shelves（f → ves）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "bookshelf",
+        "shelving"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "shelf"
+      ],
+      "derivatives": [],
+      "root_affix": "book（书）+ case（箱、柜）"
+    },
+    "contrast": [
+      {
+        "with": "shelf",
+        "sense_id": "s1",
+        "distinction": "bookcase 是整件带层板的家具（中文的「书架」），shelf 是其中一层平板。中文一个词管两个层级，英文必须分开。",
+        "l1_interference": "*I bought two bookcases for the wall—one shelf above the other.*（只装了两层板）→ I put up two shelves on the wall. / I bought a bookcase."
+      },
+      {
+        "with": "bookshelf",
+        "sense_id": "s1",
+        "distinction": "bookshelf 与 bookcase 基本同义，都指整件书架；但严格说 bookshelf 偏开放式层架，bookcase 常指带侧板甚至柜门的整件家具。日常可互换，但 shelf 只有「一层板」义。",
+        "l1_interference": "*Each bookshelf of the cabinet holds twenty books.*（指每层板）→ Each shelf of the cabinet holds twenty books."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+4+3+4+2+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

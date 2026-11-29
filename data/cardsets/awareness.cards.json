@@ -1,0 +1,41 @@
+{
+  "headword": "awareness",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这场活动提高了人们对风险的认识」——察觉到某事存在的一般感知，用哪个词？",
+      "answer": "awareness",
+      "distractors": [
+        { "word": "insight", "why_wrong": "insight 在医学心理语境指自知力，特指承认自己有病" },
+        { "word": "consciousness", "why_wrong": "consciousness 指清醒状态或整体意识形态" },
+        { "word": "perception", "why_wrong": "perception 偏感官知觉和看法，语气不同" }
+      ],
+      "grading": ["是否给出 awareness", "一般察觉知悉", "与 insight 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The campaign raised ____ of the risks.",
+      "answer": "awareness",
+      "distractors": [
+        { "word": "insight", "why_wrong": "raise insight of 不是搭配，且 insight 搭配 into" },
+        { "word": "consciousness", "why_wrong": "raise consciousness 不用于风险认识" },
+        { "word": "aware", "why_wrong": "aware 是形容词，此处需要名词" }
+      ],
+      "grading": ["raise awareness", "与 insight 区分", "名词用法"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说人们对这个问题的认识在加深，用 awareness。",
+      "answer": "There is growing awareness of the problem.",
+      "distractors": [],
+      "grading": ["growing awareness of", "一般感知", "与 insight 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

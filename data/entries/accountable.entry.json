@@ -1,0 +1,114 @@
+{
+  "headword": "accountable",
+  "pos_forms": [
+    { "form": "accountability", "tag": "noun" }
+  ],
+  "phonetics": {
+    "brE": "/əˈkaʊntəbl/",
+    "amE": "/əˈkaʊntəbl/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "responsibility and ownership",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "required to explain your actions and accept responsibility for them, especially to someone in authority",
+      "definition_zh": "负有责任的、需要交代的（向谁说明并承担后果）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "accountable to sb",
+          "accountable for sth",
+          "be held accountable",
+          "accountable to sb for sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The manager is accountable to the board for the budget.",
+          "zh": "经理要就预算向董事会负责。",
+          "context": "谈管理"
+        },
+        {
+          "en": "Ministers must be held accountable for their decisions.",
+          "zh": "部长必须为他们的决定承担责任。",
+          "context": "谈政治"
+        }
+      ],
+      "chunks": [
+        "accountable to",
+        "accountable for",
+        "be held accountable",
+        "accountable to sb for sth"
+      ],
+      "translation_type": "近义词",
+      "note": "accountable 是形容词，作表语时接 to（向谁）与 for（为什么）：accountable to the board for the budget。*accountable of* 和 *accountable on* 都是错的。"
+    }
+  ],
+  "memory": {
+    "core_image": "账本前被问：向谁交代（to）、交代什么（for）。",
+    "mnemonic": {
+      "text": "accountable 来自 account（账目、交代），画面是「拿着账本被问话」：to 指问话的人（向谁），for 指要交代的事（为什么）。*accountable of / on* 都错。与 responsible 相比，accountable 更强调「必须解释并接受后果」，常用于制度与问责场景（held accountable）。中文「负责」一个词，英文靠 to / for 把对象与事项分开。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "responsible",
+        "answerable",
+        "liable"
+      ],
+      "antonyms": [
+        "unaccountable"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "accountability",
+        "account"
+      ],
+      "root_affix": "ac-（向）+ count（数、算账）+ -able（形容词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "accountability",
+        "sense_id": "s1",
+        "distinction": "accountable 是形容词，作表语时接 to（向谁）与 for（为什么）：accountable to the board for the budget。写 *accountable of* 或 *accountable on* 都是错的；accountability 是对应的名词。",
+        "l1_interference": "*The board wants more accountable for the spending.* → The board wants more accountability for the spending. / The manager is accountable for the spending."
+      },
+      {
+        "with": "responsible",
+        "sense_id": "s1",
+        "distinction": "responsible 泛指「负责、是原因」，用法更广（responsible for the children / the error）；accountable 强调「必须向权威解释并接受后果」，用于制度性问责，常搭配 held accountable 与 to sb。",
+        "l1_interference": "*The committee is accountable for the safe operation of the plant.*（强调日常负责）→ The committee is responsible for the safe operation of the plant."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+3+3+3+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "headword": "assumption",
+  "pos_forms": [
+    { "form": "assumptions", "tag": "plural" }
+  ],
+  "phonetics": {
+    "brE": "/əˈsʌmpʃn/",
+    "amE": "/əˈsʌmpʃn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "cognition and argument",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "something that you accept as true or certain without proof, as a starting point for reasoning or action",
+      "definition_zh": "假设、前提（当成已知条件先接受，通常不去检验）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "an assumption",
+          "make an assumption",
+          "based on the assumption that",
+          "under the assumption"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The argument rests on the assumption that prices will stay low.",
+          "zh": "这个论证建立在价格将保持低位的前提上。",
+          "context": "谈论证"
+        },
+        {
+          "en": "Let's make an assumption and see where it leads.",
+          "zh": "我们先作个假设，看看会推出什么。",
+          "context": "讨论"
+        }
+      ],
+      "chunks": [
+        "make an assumption",
+        "based on the assumption that",
+        "a hidden assumption",
+        "under the assumption"
+      ],
+      "translation_type": "近义词",
+      "note": "assumption 是「当成已知条件先接受」的前提，通常不去检验，错了整个论证就塌；hypothesis 是「摆出来准备检验」的命题。回归模型里的正态性假设是 assumption，被检验的效应是 hypothesis。"
+    }
+  ],
+  "memory": {
+    "core_image": "不打地基就默认地面平——这个默认是前提。",
+    "mnemonic": {
+      "text": "assumption 来自 assume（假定接受），核心是「先认下来、不验证」：它是论证的地基，错了整栋楼塌。hypothesis 则是「摆出来等检验」的命题——一个不验、一个专等验。中文「假设」一个词盖两者，英文按「要不要检验」分开：正态性假设是 assumption，实验假设是 hypothesis。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "presupposition",
+        "premise",
+        "hypothesis"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "assume"
+      ],
+      "root_affix": "as-（向）+ sump（拿、取）+ -tion（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "hypothesis",
+        "sense_id": "s1",
+        "distinction": "assumption 是「当成已知条件先接受」的前提，通常不去检验，错了整个论证就塌；hypothesis 是「摆出来准备检验」的命题。回归模型里的正态性假设是 assumption，被检验的效应是 hypothesis。",
+        "l1_interference": "*The study tests the assumption that the drug works.*（要检验的命题）→ The study tests the hypothesis that the drug works."
+      },
+      {
+        "with": "premise",
+        "sense_id": "s1",
+        "distinction": "premise 是论证中明确写出的前提句，是推理的一环；assumption 常是没写明、默认成立的条件。三段论里的大前提是 premise，没说出口的默认条件是 assumption。",
+        "l1_interference": "*All men are mortal is an assumption in the argument.*（明确写出的前提）→ All men are mortal is a premise in the argument."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+3+3+3+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

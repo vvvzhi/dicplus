@@ -1,0 +1,41 @@
+{
+  "headword": "aisle",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「您要靠窗还是靠过道的座位」——座位之间的窄通道，用哪个词？",
+      "answer": "aisle",
+      "distractors": [
+        { "word": "corridor", "why_wrong": "corridor 是楼内通道，两侧是房间" },
+        { "word": "passage", "why_wrong": "passage 泛指通道，不专指座位间走道" },
+        { "word": "walkway", "why_wrong": "walkway 指供人走的道路，语气不同" }
+      ],
+      "grading": ["是否给出 aisle", "座位间通道", "与 corridor 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Would you like a window seat or an ____ seat?",
+      "answer": "aisle",
+      "distractors": [
+        { "word": "corridor", "why_wrong": "飞机上不说 corridor seat，要用 aisle seat" },
+        { "word": "passage", "why_wrong": "passage seat 不是固定搭配" },
+        { "word": "middle", "why_wrong": "middle seat 是中间座位，与过道相对" }
+      ],
+      "grading": ["an aisle seat", "飞机座位搭配", "与 corridor 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她沿货架间走道去找麦片，用 aisle。",
+      "answer": "She walked down the aisle to find the cereal.",
+      "distractors": [],
+      "grading": ["walk down the aisle", "货架间通道", "与 corridor 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

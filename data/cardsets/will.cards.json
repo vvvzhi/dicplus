@@ -1,0 +1,76 @@
+{
+  "headword": "will",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「明天会下雨」——表示真实会发生的将来，用哪个情态词？",
+      "answer": "will",
+      "distractors": [
+        { "word": "would", "why_wrong": "would 表想像中的会，用于假设" },
+        { "word": "should", "why_wrong": "should 表应该，语义不同" },
+        { "word": "might", "why_wrong": "might 表可能性很低，不是确定会" }
+      ],
+      "grading": ["是否给出 will", "真实将来", "与 would 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It ____ rain tomorrow, according to the forecast.",
+      "answer": "will",
+      "distractors": [
+        { "word": "would", "why_wrong": "would 表想像中的会，这里是真实预报" },
+        { "word": "should", "why_wrong": "should 表应该，不表将来" },
+        { "word": "might", "why_wrong": "might 表可能性低，不是预报的确定语气" }
+      ],
+      "grading": ["真实将来用 will", "与 would 区分", "动词原形配合"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我到了会给你打电话，用 will。",
+      "answer": "I will call you when I arrive.",
+      "distractors": [],
+      "grading": ["will + 原形", "真实将来", "时间从句配合"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「你把窗户关上好吗」——直接、略带命令味的请求，用哪个句式？",
+      "answer": "will you",
+      "distractors": [
+        { "word": "would you", "why_wrong": "would you 客气礼貌，不是直接请求" },
+        { "word": "could you", "why_wrong": "could you 更委婉，语气不同" },
+        { "word": "must you", "why_wrong": "must you 带不满质问语气，不是普通请求" }
+      ],
+      "grading": ["是否给出 will you", "直接请求语气", "与 would you 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ you please sign here, sir?（对客户，要客气）",
+      "answer": "Would",
+      "distractors": [
+        { "word": "Will", "why_wrong": "对客户用 Will 显得生硬，应该用 Would" },
+        { "word": "Must", "why_wrong": "Must you 是质问，不是礼貌请求" },
+        { "word": "Shall", "why_wrong": "Shall you 不用于请求句式" }
+      ],
+      "grading": ["Would you please", "礼貌请求", "与 Will you 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句对熟人说「把窗户关上好吗」，用 Will you。",
+      "answer": "Will you close the window?",
+      "distractors": [],
+      "grading": ["Will you + 原形", "直接请求", "与 Would you 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

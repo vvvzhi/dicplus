@@ -58,6 +58,7 @@ tools/batch15.json           扩展集词表（9 词 / 4 维度：放弃与坚�
 tools/batch16.json           扩展集词表（9 词 / 4 维度：数量表达、看与找、说话与传达、程度与推测）
 tools/batch17.json           扩展集词表（9 词 / 4 维度：状态与结果、方式与研究、因果与影响、规则与走向）
 tools/batch18.json           扩展集词表（9 词 / 4 维度：范围与容纳、方式与模式、情感与传达、社会与制度）
+tools/batch19.json           扩展集词表（9 词 / 4 维度：形态与词性、空间与陈设、认知与论证、责任与归属）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -84,6 +85,7 @@ node tools/sample.js --list tools/batch15.json --min-coverage 100  # 第十五�
 node tools/sample.js --list tools/batch16.json --min-coverage 100  # 第十六批 9 词
 node tools/sample.js --list tools/batch17.json --min-coverage 100  # 第十七批 9 词
 node tools/sample.js --list tools/batch18.json --min-coverage 100  # 第十八批 9 词
+node tools/sample.js --list tools/batch19.json --min-coverage 100  # 第十九批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -95,9 +97,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十一条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -119,7 +121,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（三十一处值得注意的地方）
+## 设计取舍（三十二处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -475,6 +477,24 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     第五条是**同一动词自动他动要分开**：raise 是及物的（raise a question / raise children），
     arise 是不及物的（a question arises）；养育义上美式 raise them 不能拆，英式 bring them up
     必须夹代词。中文「提高/出现/养育」三个义，英文靠及物性与小品词切开。
+
+
+32. **中文一个字，英文分两路：词性、空间层级与真实度** 第十九批
+    按缺得最多优先补了九个词，整库最高缺口降到 1：`advise` / `advocate` /
+    `will` / `fixture` / `bookcase` / `aisle` /
+    `assumption` / `awareness` / `accountable`。
+    第一条是**词尾定词性**：advice（-ce，不可数，读 /s/）与 advise（-se，动词，读 /z/）；
+    advocate 动词直接接宾语（advocate reform，不加 for），名词才是 an advocate of/for，
+    读音也从 /ˈædvəkeɪt/ 变 /ˈædvəkət/。
+    第二条是**中文「会」字盖两种真实度**：will 表真会发生，would 表想像中的会；Will you
+    直接请求有点命令味，Would you 才客气。条件句里中文母语者常错用 will。
+    第三条是**空间名词看两侧是什么**：fixture 焊在墙上搬不走（furniture 可移动，
+    fixtures and fittings 专指固定件），bookcase 是整件家具、shelf 只是一层板，
+    aisle 两侧是座位货架（飞机上说 aisle seat），corridor 两侧是房间。
+    第四条是**认知名词看「验不验」与「看多深」**：assumption 默认接受不检验（错了论证就塌），
+    hypothesis 摆出来等检验；awareness 是知道有这么回事，insight 在临床特指承认自己有病。
+    第五条是**责任名词靠介词分工**：accountable to sb for sth（向谁、为什么），
+    *accountable of / on* 都错；它比 responsible 更强调向权威解释并接受后果。
 
 ## 扩展方向
 

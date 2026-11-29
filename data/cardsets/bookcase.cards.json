@@ -1,0 +1,41 @@
+{
+  "headword": "bookcase",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她给书房做了一个高书架」——整件带层板的家具，用哪个词？",
+      "answer": "bookcase",
+      "distractors": [
+        { "word": "shelf", "why_wrong": "shelf 只是其中一层平板，不是整件家具" },
+        { "word": "bookshelf", "why_wrong": "bookshelf 偏开放式层架，bookcase 常指带侧板的整件" },
+        { "word": "cabinet", "why_wrong": "cabinet 是柜子，不专指放书" }
+      ],
+      "grading": ["是否给出 bookcase", "整件家具", "与 shelf 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She built a tall ____ for the study.",
+      "answer": "bookcase",
+      "distractors": [
+        { "word": "shelf", "why_wrong": "a tall shelf 只指一层高板，不是整件家具" },
+        { "word": "bookshelf", "why_wrong": "bookshelf 偏开放层架，此处强调整件书柜" },
+        { "word": "rack", "why_wrong": "rack 是架子，不用于书房整件书柜" }
+      ],
+      "grading": ["a tall bookcase", "整件家具", "与 shelf 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说书架上摆满了旧小说，用 bookcase。",
+      "answer": "The bookcase is full of old novels.",
+      "distractors": [],
+      "grading": ["bookcase 整件", "be full of 搭配", "与 shelf 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

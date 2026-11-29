@@ -1,0 +1,115 @@
+{
+  "headword": "awareness",
+  "pos_forms": [
+    { "form": "aware", "tag": "adj." }
+  ],
+  "phonetics": {
+    "brE": "/əˈweənəs/",
+    "amE": "/əˈwernəs/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "cognition and argument",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "knowledge or perception that a situation or fact exists, especially through experience or observation",
+      "definition_zh": "意识、察觉（知道有这么回事，一般感知）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "awareness of sth",
+          "raise awareness",
+          "public awareness",
+          "be aware that"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The campaign raised awareness of the risks.",
+          "zh": "这场活动提高了人们对风险的认识。",
+          "context": "谈宣传"
+        },
+        {
+          "en": "There is growing awareness of the problem.",
+          "zh": "人们对这个问题的认识在加深。",
+          "context": "谈社会"
+        }
+      ],
+      "chunks": [
+        "raise awareness",
+        "awareness of",
+        "public awareness",
+        "be aware that"
+      ],
+      "translation_type": "近义词",
+      "note": "awareness 是「察觉到有这么回事」（对自身状态或外界的一般感知）；insight 在医学、心理语境专指「承认自己有病、需要治」的自知力，是临床上要评估的指标。搭配介词是 insight into sth，不是 *insight of*。"
+    }
+  ],
+  "memory": {
+    "core_image": "心里亮起一盏小灯：知道某件事存在，但还没看透。",
+    "mnemonic": {
+      "text": "awareness 来自 aware（知道的），核心是「感知到存在」——亮灯但没看透。insight 是「看进里面」，在医学心理语境特指承认自己有病、需要治的自知力，是临床评估指标，搭配 insight into sth。中文「意识/自知力」常混，英文按「一般知道」还是「承认病灶」分开。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "perception",
+        "recognition",
+        "consciousness"
+      ],
+      "antonyms": [
+        "ignorance"
+      ],
+      "hyponyms": [
+        "insight"
+      ],
+      "derivatives": [
+        "aware"
+      ],
+      "root_affix": "a-（加强）+ ware（留意、看守）+ -ness（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "insight",
+        "sense_id": "s1",
+        "distinction": "awareness 是「察觉到有这么回事」（对自身状态或外界的一般感知），insight 在医学、心理语境专指「承认自己有病、需要治」的自知力，是临床上要评估的指标。搭配介词是 into：have insight into sth，不是 *insight of*。",
+        "l1_interference": "*The patient has good insight of his condition.* → The patient has good insight into his condition. / He has good awareness of his condition."
+      },
+      {
+        "with": "consciousness",
+        "sense_id": "s1",
+        "distinction": "consciousness 是「清醒、有意识」的生理心理状态（lose consciousness），或指整体意识形态；awareness 是「知道某件具体事」。可以说 awareness of the problem，不说 *consciousness of the problem*。",
+        "l1_interference": "*He regained awareness after the operation.*（醒过来）→ He regained consciousness after the operation."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+3+3+3+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

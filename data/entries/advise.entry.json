@@ -1,0 +1,117 @@
+{
+  "headword": "advise",
+  "pos_forms": [
+    { "form": "advised", "tag": "past" },
+    { "form": "advising", "tag": "ing" },
+    { "form": "advises", "tag": "3sg" }
+  ],
+  "phonetics": {
+    "brE": "/ədˈvaɪz/",
+    "amE": "/ədˈvaɪz/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "communication and persuasion",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to tell someone what you think they should do, especially based on your knowledge or experience",
+      "definition_zh": "建议、劝告（及物动词，可接 sb to do）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "advise sb to do sth",
+          "advise doing sth",
+          "advise sb on sth",
+          "be advised that"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The doctor advised him to stop smoking.",
+          "zh": "医生劝他戒烟。",
+          "context": "医疗建议"
+        },
+        {
+          "en": "I advise waiting until tomorrow.",
+          "zh": "我建议等到明天。",
+          "context": "表达建议"
+        }
+      ],
+      "chunks": [
+        "advise sb to do",
+        "advise doing",
+        "advise sb on",
+        "be advised that"
+      ],
+      "translation_type": "近义词",
+      "note": "advice 是不可数名词，advise 是动词。词尾 -ce / -se 决定词性，读音也不同：advice 里 c 读 /s/，advise 里 s 读 /z/。可以说 some advice（名词）或 advise sb to do（动词），不能说 *an advice* 或 *advice sb*。"
+    }
+  ],
+  "memory": {
+    "core_image": "写着建议的便条：名词收袋里，动词递手上。",
+    "mnemonic": {
+      "text": "advice 与 advise 靠词尾分家：-ce 结尾是名词（不可数，some advice，c 读 /s/），-se 结尾是动词（advise sb to do，s 读 /z/）。中文「建议」一个词兼两类，英文拼写与读音都不同。同理还有 practice / practise、license / licence 的名词动词分工。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "suggest",
+        "recommend",
+        "counsel"
+      ],
+      "antonyms": [
+        "dissuade"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "advice",
+        "advisor",
+        "advisory"
+      ],
+      "root_affix": "ad-（向）+ vis（看）+ -e（动词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "advice",
+        "sense_id": "s1",
+        "distinction": "advice 是名词（不可数），advise 是动词（及物，后可接 sb to do）。词尾 -ce / -se 决定词性，读音也不同：advice 里 c 读 /s/，advise 里 s 读 /z/。",
+        "l1_interference": "*He gave me an advise. / *He advised me to do.*（想说「一条建议」）→ He gave me a piece of advice. / He advised me to do it."
+      },
+      {
+        "with": "suggest",
+        "sense_id": "s1",
+        "distinction": "advise 语气更重、基于经验给出「应该怎么做」，可接 sb to do；suggest 语气轻，是「提出一个想法」，不能说 *suggest sb to do*，要说 suggest that sb (should) do。",
+        "l1_interference": "*I suggest him to wait.* → I advise him to wait. / I suggest that he wait."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+3+4+1)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
