@@ -1,0 +1,105 @@
+{
+  "headword": "completely",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/kəmˈpliːtli/",
+    "amE": "/kəmˈpliːtli/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "degree and intensity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "in every way; to the fullest extent, used only with adjectives that cannot be graded",
+      "definition_zh": "完全地（只搭配绝对、不可分级的形容词）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "completely different",
+          "completely exhausted",
+          "completely forgotten",
+          "completely certain"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I was completely exhausted after the trip.",
+          "zh": "旅行后我精疲力竭。",
+          "context": "描述状态"
+        },
+        {
+          "en": "The answers were completely different.",
+          "zh": "答案完全不同。",
+          "context": "比较"
+        }
+      ],
+      "chunks": [
+        "completely different",
+        "completely exhausted",
+        "completely forgotten",
+        "completely certain"
+      ],
+      "translation_type": "近义词",
+      "note": "quite 与绝对形容词连用时才等于 completely；换成可分级形容词，quite 退回「相当」，而 completely 只能配绝对形容词。"
+    }
+  ],
+  "memory": {
+    "core_image": "杯子倒到一滴不剩。",
+    "mnemonic": {
+      "text": "completely 的画面是「杯子倒到一滴不剩」——只能配本身就没有程度的词（different、exhausted、certain）。good、tired 这种能加 very 的词不能配 completely。中文「完全」常随便叠加，英文先看形容词能不能分级。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "totally",
+        "entirely",
+        "absolutely"
+      ],
+      "antonyms": [
+        "partly"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "complete"
+      ],
+      "root_affix": "complete（完全的）+ -ly"
+    },
+    "contrast": [
+      {
+        "with": "quite",
+        "sense_id": "s1",
+        "distinction": "与绝对形容词连用时 quite 才等于 completely；换成可分级形容词，quite 退回「相当」，而 completely 仍只能配绝对形容词——*completely good*、*completely tired* 都不成立。",
+        "l1_interference": "*I am completely tired after the trip.* → I am quite tired after the trip. / I am completely exhausted."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.65,
+      "initial_difficulty": 2.65,
+      "derivation": "mean=(1+1+2+2+4+1)/6=1.83 → D0=1+0.9×1.83=2.65；S0=2.5×e^(-0.35×(-0.17))=2.65d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

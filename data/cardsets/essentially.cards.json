@@ -1,0 +1,71 @@
+{
+  "headword": "essentially",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「剥掉外壳露出骨头」——谈性质本质、比 basically 更书面的副词是？",
+      "answer": "essentially",
+      "distractors": [
+        {
+          "word": "basically",
+          "why_wrong": "basically 是「概括地说」，谈信息层面；essentially 谈性质本身"
+        },
+        {
+          "word": "generally",
+          "why_wrong": "generally 是「通常」，可被反例推翻；essentially 说本质"
+        },
+        {
+          "word": "completely",
+          "why_wrong": "completely 是全量程度，不表示「本质上」"
+        }
+      ],
+      "grading": [
+        "是否给出 essentially",
+        "是否体现本质而非概括",
+        "是否与 generally 的通常义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____, it is a data problem.",
+      "answer": "Essentially",
+      "distractors": [
+        {
+          "word": "Basically",
+          "why_wrong": "basically 是「一句话概括」，这里谈的是问题本质，且语境偏书面"
+        },
+        {
+          "word": "Generally",
+          "why_wrong": "generally 表「通常」，与「本质上是数据问题」不搭"
+        },
+        {
+          "word": "Completely",
+          "why_wrong": "completely 不修饰整句，不能放句首作话语标记"
+        }
+      ],
+      "grading": [
+        "Essentially 置于句首加逗号",
+        "本质语义",
+        "首字母大写"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「本质上，这是个数据问题」，用 essentially。",
+      "answer": "Essentially, it is a data problem.",
+      "distractors": [],
+      "grading": [
+        "Essentially 置于句首",
+        "谈性质本质",
+        "没有写成 Generally"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

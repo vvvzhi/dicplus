@@ -1,0 +1,117 @@
+{
+  "headword": "inform",
+  "pos_forms": [
+    {
+      "form": "informed",
+      "tag": "past"
+    },
+    {
+      "form": "informing",
+      "tag": "ing"
+    },
+    {
+      "form": "informs",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪnˈfɔːm/",
+    "amE": "/ɪnˈfɔːrm/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "communication and information",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to tell someone facts or news, especially in an official or formal way",
+      "definition_zh": "通知、告知（动词，常带正式意味）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "inform sb of sth",
+          "inform sb that",
+          "keep sb informed",
+          "be informed"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please inform me when the results come out.",
+          "zh": "结果出来时请通知我。",
+          "context": "工作"
+        },
+        {
+          "en": "We informed the client of the delay.",
+          "zh": "我们把延期的事告知了客户。",
+          "context": "商务"
+        }
+      ],
+      "chunks": [
+        "inform sb of sth",
+        "inform sb that",
+        "keep sb informed",
+        "be informed"
+      ],
+      "translation_type": "近义词",
+      "note": "information 是名词，inform 是动词（inform sb of sth / inform sb that）。中文「通知」既是名词也是动词，所以学习者会把 information 当动词用。"
+    }
+  ],
+  "memory": {
+    "core_image": "把一张写着消息的纸条递到对方手里。",
+    "mnemonic": {
+      "text": "inform 的画面是「把写着消息的纸条递到对方手里」——是个动作，动词。information 是那张纸条本身，名词。中文「通知」两用，英文按词性分；inform 后面跟人：inform sb of sth。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "tell",
+        "notify",
+        "advise"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "information",
+        "informed"
+      ],
+      "root_affix": "in-（使）+ form（形成、告知）"
+    },
+    "contrast": [
+      {
+        "with": "information",
+        "sense_id": "s1",
+        "distinction": "information 是名词，inform 是动词（inform sb of sth / inform sb that ...）。中文「通知」既是名词也是动词，*Please information me* 不成立。",
+        "l1_interference": "*Please information me when the results come out.* → Please inform me when the results come out."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+3+3+4+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "completely",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「杯子倒到一滴不剩」——只搭配不可分级绝对形容词的「完全地」是？",
+      "answer": "completely",
+      "distractors": [
+        {
+          "word": "quite",
+          "why_wrong": "quite 配可分级形容词时退回「相当」（quite tired）；completely 只配绝对形容词"
+        },
+        {
+          "word": "almost",
+          "why_wrong": "almost 是「差一点」，与 completely 的「全量」相反"
+        },
+        {
+          "word": "partly",
+          "why_wrong": "partly 是「部分地」，与 completely 正相反"
+        }
+      ],
+      "grading": [
+        "是否给出 completely",
+        "是否体现全量无程度",
+        "是否与 quite 的分级用法区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I was ____ exhausted after the trip.",
+      "answer": "completely",
+      "distractors": [
+        {
+          "word": "quite",
+          "why_wrong": "quite exhausted 偏弱；exhausted 是绝对形容词，用 completely 才到位"
+        },
+        {
+          "word": "very",
+          "why_wrong": "very 不修饰 exhausted 这类绝对形容词"
+        },
+        {
+          "word": "almost",
+          "why_wrong": "almost exhausted 是「快累瘫了」，不是「已经累瘫」"
+        }
+      ],
+      "grading": [
+        "completely + 绝对形容词",
+        "全量语义",
+        "没有写成 very exhausted"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「旅行后我精疲力竭」，用 completely。",
+      "answer": "I was completely exhausted after the trip.",
+      "distractors": [],
+      "grading": [
+        "completely + exhausted",
+        "绝对形容词搭配",
+        "没有误用 tired"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

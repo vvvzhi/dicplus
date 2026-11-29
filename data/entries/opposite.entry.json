@@ -1,0 +1,104 @@
+{
+  "headword": "opposite",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈɒpəzɪt/",
+    "amE": "/ˈɑːpəzɪt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "space and position",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "directly across from; on the other side of a street, room, or space",
+      "definition_zh": "在……对面（本身可作介词，直接接名词）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "opposite the station",
+          "right opposite",
+          "sit opposite",
+          "the opposite side"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The shop is opposite the station.",
+          "zh": "商店在车站对面。",
+          "context": "指路"
+        },
+        {
+          "en": "She sat opposite me at dinner.",
+          "zh": "吃饭时她坐我对面。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "opposite the station",
+        "right opposite",
+        "sit opposite",
+        "the opposite side"
+      ],
+      "translation_type": "近义词",
+      "note": "across from 是介词短语、需要 from；opposite 本身可作介词，直接接名词。英式口语更常用 opposite，美式更常用 across from。"
+    }
+  ],
+  "memory": {
+    "core_image": "隔着一条马路，两扇门正对着。",
+    "mnemonic": {
+      "text": "opposite 的画面是「隔着一条马路两扇门正对着」——一个词就能接名词（opposite the station）。across from 必须带 from 才成立。中文「在对面」不挑词，英文按词形选：英式爱 opposite，美式爱 across from。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "across from",
+        "facing",
+        "over the way"
+      ],
+      "antonyms": [
+        "next to",
+        "beside"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "ob-（朝向）+ pos（放置）"
+    },
+    "contrast": [
+      {
+        "with": "across",
+        "sense_id": "s1",
+        "distinction": "两者都表「在对面」，但 across from 是介词短语、需要 from；opposite 本身可作介词，直接接名词。英式口语更常用 opposite，美式更常用 across from。",
+        "l1_interference": "*The shop is across the station.* → The shop is across from the station. / The shop is opposite the station."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "headword": "above",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/əˈbʌv/",
+    "amE": "/əˈbʌv/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "space and position",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "at a higher position than something, without touching or crossing it",
+      "definition_zh": "在……上方（只说明位置更高，不涉及越过或覆盖）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "above the table",
+          "high above",
+          "just above",
+          "above sea level"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The lamp hangs above the table.",
+          "zh": "灯挂在桌子上方。",
+          "context": "描述位置"
+        },
+        {
+          "en": "The plane flew above the clouds.",
+          "zh": "飞机在云层上方飞行。",
+          "context": "飞行"
+        }
+      ],
+      "chunks": [
+        "above the table",
+        "high above",
+        "just above",
+        "above sea level"
+      ],
+      "translation_type": "近义词",
+      "note": "above 只说明位置更高，不涉及跨越（the lamp above the table）；over 含有从上方越过或覆盖的意思。飞机在云层上方是 above the clouds，飞越整片云区是 over the clouds。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "at a higher place or position; used when the reference point is clear from context",
+      "definition_zh": "在上面、以上（参照点由上下文给出）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "from above",
+          "the room above",
+          "as mentioned above",
+          "above all"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The flat above is empty.",
+          "zh": "楼上的公寓空着。",
+          "context": "居住"
+        },
+        {
+          "en": "As mentioned above, the cost is high.",
+          "zh": "如上所述，成本很高。",
+          "context": "书面"
+        }
+      ],
+      "chunks": [
+        "from above",
+        "above all",
+        "as mentioned above"
+      ],
+      "translation_type": "近义词",
+      "note": "作副词时 above 后面不接名词，参照点由上下文给出（the room above）；作介词时必须接宾语（above the table）。"
+    }
+  ],
+  "memory": {
+    "core_image": "一盏灯悬在桌子正上方。",
+    "mnemonic": {
+      "text": "above 的画面是「灯悬在桌子正上方」——只有高度差，没碰到也没越过。over 的画面是「手从上方盖过去或跨过去」，能覆盖、能穿越。中文「上方」一个词，英文看有没有「越过/覆盖」的动作。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "over",
+        "higher than",
+        "on top of"
+      ],
+      "antonyms": [
+        "below",
+        "under"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "a-（在）+ bove（上，与 by 同源）"
+    },
+    "contrast": [
+      {
+        "with": "over",
+        "sense_id": "s1",
+        "distinction": "above 只说明位置更高，不涉及跨越（the lamp above the table）；over 含有「从上方越过或覆盖」的意思。飞机在云层上方是 above the clouds，飞越整片云区是 over the clouds。",
+        "l1_interference": "*The plane flew above the mountains to Milan.* → The plane flew over the mountains to Milan."
+      },
+      {
+        "with": "on",
+        "sense_id": "s2",
+        "distinction": "作副词时 above 后面不接名词，参照点由上下文给出（the room above）；作介词时必须接宾语（above the table）。",
+        "l1_interference": "*The room on above is empty.* → The room above is empty."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+2+3+4+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

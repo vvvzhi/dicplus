@@ -1,0 +1,71 @@
+{
+  "headword": "exactly",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「指针不偏不倚钉在六上」——表示分毫不差、与 almost 互斥的副词是？",
+      "answer": "exactly",
+      "distractors": [
+        {
+          "word": "almost",
+          "why_wrong": "almost 是「差一点」，与 exactly 的「正好」互斥"
+        },
+        {
+          "word": "approximately",
+          "why_wrong": "approximately 是「大约」，与 exactly 的精确相反"
+        },
+        {
+          "word": "completely",
+          "why_wrong": "completely 是全量程度，不修饰具体数字"
+        }
+      ],
+      "grading": [
+        "是否给出 exactly",
+        "是否体现精确无误差",
+        "是否与 almost 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It is ____ six o'clock.",
+      "answer": "exactly",
+      "distractors": [
+        {
+          "word": "almost",
+          "why_wrong": "almost six 是「差一点六点」，与「正好六点」不同"
+        },
+        {
+          "word": "about",
+          "why_wrong": "about six 是「大约六点」，不精确"
+        },
+        {
+          "word": "completely",
+          "why_wrong": "completely six o'clock 不成立；completely 不修饰时间点"
+        }
+      ],
+      "grading": [
+        "exactly + 时间点",
+        "分毫不差的语义",
+        "没有与 almost 叠用"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「现在正好六点」，用 exactly。",
+      "answer": "It is exactly six o'clock.",
+      "distractors": [],
+      "grading": [
+        "exactly 放在时间点前",
+        "精确语义",
+        "没有写成 almost"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

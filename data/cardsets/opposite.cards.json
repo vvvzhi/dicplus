@@ -1,0 +1,71 @@
+{
+  "headword": "opposite",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「隔着一条马路两扇门正对着」——本身可作介词、直接接名词的「在对面」是？",
+      "answer": "opposite",
+      "distractors": [
+        {
+          "word": "across",
+          "why_wrong": "across 表「在对面」需要加 from（across from）；不能直接接名词"
+        },
+        {
+          "word": "against",
+          "why_wrong": "against 表「靠着、反对」，不表在对面"
+        },
+        {
+          "word": "beside",
+          "why_wrong": "beside 表「在旁边」，不是隔着路对着"
+        }
+      ],
+      "grading": [
+        "是否给出 opposite",
+        "是否体现直接接名词",
+        "是否与 across from 的介词短语区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The shop is ____ the station.",
+      "answer": "opposite",
+      "distractors": [
+        {
+          "word": "across",
+          "why_wrong": "across the station 是「穿过车站」，不是「在车站对面」；要对面需 across from"
+        },
+        {
+          "word": "beside",
+          "why_wrong": "beside 是「在旁边」，不表隔路相对"
+        },
+        {
+          "word": "over",
+          "why_wrong": "over the station 是「在车站上方或越过车站」，不表对面"
+        }
+      ],
+      "grading": [
+        "opposite 直接接名词",
+        "隔路相对的语义",
+        "没有误用 across"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「商店在车站对面」，用 opposite。",
+      "answer": "The shop is opposite the station.",
+      "distractors": [],
+      "grading": [
+        "opposite + 名词的结构",
+        "对面义",
+        "没有写成 across the station"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

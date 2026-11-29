@@ -1,0 +1,119 @@
+{
+  "headword": "guess",
+  "pos_forms": [
+    {
+      "form": "guessed",
+      "tag": "past"
+    },
+    {
+      "form": "guessing",
+      "tag": "ing"
+    },
+    {
+      "form": "guesses",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ges/",
+    "amE": "/ges/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "thinking and understanding",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to give an answer or form an opinion without enough information to be sure",
+      "definition_zh": "猜测、猜（可以完全没依据，也不需要验证）",
+      "register": [
+        "口语",
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "guess that",
+          "guess at",
+          "take a guess",
+          "wild guess"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I guess he is about forty.",
+          "zh": "我猜他大概四十岁。",
+          "context": "闲聊"
+        },
+        {
+          "en": "Take a guess — who won?",
+          "zh": "猜一下——谁赢了？",
+          "context": "游戏"
+        }
+      ],
+      "chunks": [
+        "guess that",
+        "guess at",
+        "take a guess",
+        "wild guess"
+      ],
+      "translation_type": "近义词",
+      "note": "guess 是随口一猜，可以完全没依据，也不需要验证；hypothesis 暗示这个猜测有办法查证。和朋友闲聊用 guess，写进调查报告用 hypothesis。"
+    }
+  ],
+  "memory": {
+    "core_image": "闭着眼随手指向一个答案。",
+    "mnemonic": {
+      "text": "guess 的画面是「闭眼随手一指」——不需要依据，也不打算验证。hypothesis 是「先画个靶再去找证据」，必须能被查证。中文「猜」一个词，英文按有没有验证打算分成两件事。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "suppose",
+        "assume",
+        "estimate"
+      ],
+      "antonyms": [
+        "know"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "guesswork"
+      ],
+      "root_affix": "guess（猜测，中古英语 gessen）"
+    },
+    "contrast": [
+      {
+        "with": "hypothesis",
+        "sense_id": "s1",
+        "distinction": "guess 是随口一猜，可以完全没依据，也不需要验证；hypothesis 暗示这个猜测有办法查证。和朋友闲聊用 guess，写进调查报告用 hypothesis。",
+        "l1_interference": "*My guess is that the leak came from inside, and we will check it.* → Our working hypothesis is that the leak came from inside, and we will check it."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

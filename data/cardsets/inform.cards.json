@@ -1,0 +1,71 @@
+{
+  "headword": "inform",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「把写着消息的纸条递给对方」——作动词表「通知」，用哪个词？",
+      "answer": "inform",
+      "distractors": [
+        {
+          "word": "information",
+          "why_wrong": "information 是名词「信息」，不能当动词用"
+        },
+        {
+          "word": "tell",
+          "why_wrong": "tell 虽也表告知但口语随意；inform 更正式，常带官方语气"
+        },
+        {
+          "word": "say",
+          "why_wrong": "say 后接说的内容，不接被通知的人（say sb 不成立）"
+        }
+      ],
+      "grading": [
+        "是否给出 inform",
+        "是否体现动词词性",
+        "是否与 information 的名词区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Please ____ me when the results come out.",
+      "answer": "inform",
+      "distractors": [
+        {
+          "word": "information",
+          "why_wrong": "information 是名词，不能作谓语动词"
+        },
+        {
+          "word": "say",
+          "why_wrong": "say 不能直接接人作宾语，要说 tell me 或 inform me"
+        },
+        {
+          "word": "notice",
+          "why_wrong": "notice 是「注意到」，不表「通知某人」"
+        }
+      ],
+      "grading": [
+        "inform sb 的动词结构",
+        "正式语气",
+        "没有误用 information"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「结果出来时请通知我」，用 inform。",
+      "answer": "Please inform me when the results come out.",
+      "distractors": [],
+      "grading": [
+        "inform + 宾语 + 从句",
+        "正式通知语气",
+        "没有写成 information"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

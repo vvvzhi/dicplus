@@ -66,6 +66,7 @@ tools/batch23.json           扩展集词表（9 词 / 3 维度：证据链与�
 tools/batch24.json           扩展集词表（9 词 / 3 维度：结果与追加、取舍与举例、条件与比拟）
 tools/batch25.json           扩展集词表（9 词 / 3 维度：优势与原因、言说与要求、时间与并列副词）
 tools/batch26.json           扩展集词表（9 词 / 3 维度：时间参照、确定与可能、能力与价值）
+tools/batch27.json           扩展集词表（9 词 / 3 维度：空间与位置、程度与限定、认知与传达）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -100,6 +101,7 @@ node tools/sample.js --list tools/batch23.json --min-coverage 100  # 第二十�
 node tools/sample.js --list tools/batch24.json --min-coverage 100  # 第二十四批 9 词
 node tools/sample.js --list tools/batch25.json --min-coverage 100  # 第二十五批 9 词
 node tools/sample.js --list tools/batch26.json --min-coverage 100  # 第二十六批 9 词
+node tools/sample.js --list tools/batch27.json --min-coverage 100  # 第二十七批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -111,9 +113,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十八条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十九条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -135,7 +137,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（三十九处值得注意的地方）
+## 设计取舍（四十处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -616,6 +618,18 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     第三条是**「便宜」和「买不起」不是一回事**：`cheap` 只比价签数字，`bargain` 是买到值的
     评价，`afford` 是钱包对价签的承受力，`broke` 是钱包空了的整体状态，`apiece` 是账本上每人
     写同一个数。中文一句话带过，英文按「价格、评价、承受力、总额、单价」各就各位。
+
+40. **「在……上/前/对面」要先定是哪种空间关系** 第二十七批补空间位置词：`above` 只说高度、
+    不接触也不越过，`over` 含越过或覆盖，`on` 必须接触；`in front of` 是空间前面，
+    `before` 是时间之前；`opposite` 本身可作介词直接接名词，`across` 要加 from 才表对面。
+    中文「上/前/对面」一个方位词通吃，英文按接触、方向、词形分开。
+    第二条是**程度副词挑搭档**：`completely` 只能配不可分级的绝对形容词（exhausted、
+    different），`quite` 配可分级形容词时只是「相当」；`exactly` 是分毫不差，与 `almost`
+    的「差一点」互斥；`essentially` 谈本质，`basically` 是概括，`generally` 是通常。
+    中文「完全/正好/说到底」常叠加，英文先看词的搭配和层面。
+    第三条是**「猜」和「通知」也有词性门槛**：`guess` 随口一猜、不打算验证，`hypothesis`
+    才是可查证的假设；`idea` 是点子，`insight` 是洞见；`inform` 是动词、`information` 是名词，
+    中文「通知」两用时不能把 information 当动词。
 
 ## 扩展方向
 

@@ -1,0 +1,71 @@
+{
+  "headword": "idea",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「灯泡一亮冒出的点子」——任何念头都可、可大可小的名词是？",
+      "answer": "idea",
+      "distractors": [
+        {
+          "word": "insight",
+          "why_wrong": "insight 是对事物运作方式的洞见，指向解释而非点子"
+        },
+        {
+          "word": "opinion",
+          "why_wrong": "opinion 是对某事的评价或看法，不是点子"
+        },
+        {
+          "word": "thought",
+          "why_wrong": "thought 偏脑中一闪而过的想法，idea 更接近成形的方案或念头"
+        }
+      ],
+      "grading": [
+        "是否给出 idea",
+        "是否体现任意大小的念头",
+        "是否与 insight 的洞见义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He gave me a good ____: use a blue button.",
+      "answer": "idea",
+      "distractors": [
+        {
+          "word": "insight",
+          "why_wrong": "这是具体方案（点子），不是对用户的洞见，用 idea"
+        },
+        {
+          "word": "advice",
+          "why_wrong": "advice 是不可数名词，不能说 a good advice"
+        },
+        {
+          "word": "opinion",
+          "why_wrong": "opinion 是看法，不是可执行方案"
+        }
+      ],
+      "grading": [
+        "a good idea + 冒号解释",
+        "点子语义",
+        "没有写成 insight"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他给了我一个好点子：用蓝色按钮」，用 idea。",
+      "answer": "He gave me a good idea: use a blue button.",
+      "distractors": [],
+      "grading": [
+        "a good idea 的结构",
+        "点子而非洞见",
+        "没有写成 insight"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

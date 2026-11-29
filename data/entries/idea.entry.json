@@ -1,0 +1,108 @@
+{
+  "headword": "idea",
+  "pos_forms": [
+    {
+      "form": "ideas",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/aɪˈdɪə/",
+    "amE": "/aɪˈdiːə/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "thinking and understanding",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a thought or plan that comes to mind; any notion, whether large or small",
+      "definition_zh": "念头、主意、想法（任何点子，可大可小）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a good idea",
+          "have an idea",
+          "the idea of",
+          "I have no idea"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He gave me a good idea: use a blue button.",
+          "zh": "他给了我一个好点子：用蓝色按钮。",
+          "context": "讨论方案"
+        },
+        {
+          "en": "I have no idea where she went.",
+          "zh": "我完全不知道她去哪儿了。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a good idea",
+        "have an idea",
+        "the idea of",
+        "I have no idea"
+      ],
+      "translation_type": "近义词",
+      "note": "idea 是任何念头，可大可小；insight 是对事物运作方式的认识，指向解释而非点子。做产品时 a good idea 是方案，a good insight 是对用户的发现。"
+    }
+  ],
+  "memory": {
+    "core_image": "灯泡亮了——一个点子冒出来。",
+    "mnemonic": {
+      "text": "idea 的画面是「灯泡一亮，点子冒出来」——任何念头都算。insight 是「突然看懂了机器怎么转」——指向解释和发现。中文「好想法」两义通吃，英文按是方案还是洞见分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "notion",
+        "thought",
+        "plan"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "ideal"
+      ],
+      "root_affix": "idea（想法，来自希腊语 idein 看）"
+    },
+    "contrast": [
+      {
+        "with": "insight",
+        "sense_id": "s1",
+        "distinction": "idea 是任何念头，可大可小；insight 是对事物运作方式的认识，指向解释而非点子。做产品时 a good idea 是方案，a good insight 是对用户的发现。",
+        "l1_interference": "*He gave me a good insight: use a blue button.*（这是点子）→ He gave me a good idea: use a blue button."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

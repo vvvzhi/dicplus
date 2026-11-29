@@ -1,0 +1,71 @@
+{
+  "headword": "guess",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「闭着眼随手一指」——随口一猜、不打算验证的动词是？",
+      "answer": "guess",
+      "distractors": [
+        {
+          "word": "hypothesis",
+          "why_wrong": "hypothesis 暗示猜测有办法查证，guess 不需要依据也不验证"
+        },
+        {
+          "word": "know",
+          "why_wrong": "know 是确知，与 guess 的不确定正相反"
+        },
+        {
+          "word": "estimate",
+          "why_wrong": "estimate 是根据数据估算，不是随口猜"
+        }
+      ],
+      "grading": [
+        "是否给出 guess",
+        "是否体现无需依据和验证",
+        "是否与 hypothesis 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ he is about forty.",
+      "answer": "guess",
+      "distractors": [
+        {
+          "word": "know",
+          "why_wrong": "know 是确知，与 about forty 的不确定语气冲突"
+        },
+        {
+          "word": "hypothesis",
+          "why_wrong": "hypothesis 是名词，不能作谓语动词"
+        },
+        {
+          "word": "think",
+          "why_wrong": "think 表经过考虑的看法，guess 更随意；这里随口猜用 guess"
+        }
+      ],
+      "grading": [
+        "guess that 从句结构",
+        "不确定语气",
+        "没有误用 hypothesis"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我猜他大概四十岁」，用 guess。",
+      "answer": "I guess he is about forty.",
+      "distractors": [],
+      "grading": [
+        "guess + 从句",
+        "随口猜测",
+        "没有写成 I know"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

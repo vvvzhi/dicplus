@@ -1,0 +1,103 @@
+{
+  "headword": "in front of",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪn frʌnt əv/",
+    "amE": "/ɪn frʌnt əv/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "space and position",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "at a position ahead of and facing something or someone; in a place further forward than",
+      "definition_zh": "在……前面（空间位置，面向某物的一侧）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "in front of the house",
+          "stand in front of",
+          "right in front of",
+          "in front of me"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The car is parked in front of the shop.",
+          "zh": "车停在商店前面。",
+          "context": "描述位置"
+        },
+        {
+          "en": "She stood in front of the class and spoke.",
+          "zh": "她站在全班面前讲话。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "in front of the house",
+        "stand in front of",
+        "right in front of",
+        "in front of me"
+      ],
+      "translation_type": "近义词",
+      "note": "before 表时间，in front of 表空间位置。中文「在……前」一个说法，英文按时间和空间分。"
+    }
+  ],
+  "memory": {
+    "core_image": "车头朝着店门停在人行横道前。",
+    "mnemonic": {
+      "text": "in front of 的画面是「车头朝着店门停在前面」——一定是空间里面向某物。before 是时间轴上的「之前」。中文「前」既指时间又指空间，英文把两件事分给两个词。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "before",
+        "ahead of",
+        "facing"
+      ],
+      "antonyms": [
+        "behind"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "in + front（前面）+ of"
+    },
+    "contrast": [
+      {
+        "with": "before",
+        "sense_id": "s1",
+        "distinction": "before 表时间，in front of 表空间位置。中文「在……前」一个说法，*He stood before the house* 错，*He arrived in front of noon* 也错。",
+        "l1_interference": "*The car is parked before the shop.* → The car is parked in front of the shop."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.65,
+      "initial_difficulty": 2.65,
+      "derivation": "mean=(1+1+2+2+4+1)/6=1.83 → D0=1+0.9×1.83=2.65；S0=2.5×e^(-0.35×(-0.17))=2.65d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

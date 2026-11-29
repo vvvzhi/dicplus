@@ -1,0 +1,136 @@
+{
+  "headword": "above",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「灯悬在桌子正上方、没碰到」——只说明位置更高的介词是？",
+      "answer": "above",
+      "distractors": [
+        {
+          "word": "over",
+          "why_wrong": "over 含从上方越过或覆盖的意思；只说位置更高用 above"
+        },
+        {
+          "word": "on",
+          "why_wrong": "on 表示接触表面；悬空不接触用 above"
+        },
+        {
+          "word": "up",
+          "why_wrong": "up 是副词表方向朝上，不能作介词接名词"
+        }
+      ],
+      "grading": [
+        "是否给出 above",
+        "是否体现不接触的高度差",
+        "是否与 over 的越过义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The lamp hangs ____ the table.",
+      "answer": "above",
+      "distractors": [
+        {
+          "word": "over",
+          "why_wrong": "over 暗示覆盖或越过；灯只是悬在上方，用 above"
+        },
+        {
+          "word": "on",
+          "why_wrong": "on 要接触表面；hangs 说明悬空，不能用 on"
+        },
+        {
+          "word": "up",
+          "why_wrong": "up 不能接名词作介词"
+        }
+      ],
+      "grading": [
+        "above + 名词的结构",
+        "悬空不接触",
+        "没有写成 over"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「楼上的那间公寓」——参照点由上下文给出、后面不接名词的副词用法是？",
+      "answer": "above",
+      "distractors": [
+        {
+          "word": "over",
+          "why_wrong": "over 作副词多表「结束」或「翻过来」，不表示「楼上的」"
+        },
+        {
+          "word": "on",
+          "why_wrong": "on 作副词表「继续」或「开着」，不表位置更高"
+        },
+        {
+          "word": "upstairs",
+          "why_wrong": "upstairs 也表楼上但强调上楼的方向或楼层，语用不同"
+        }
+      ],
+      "grading": [
+        "是否给出 above",
+        "是否体现副词不接名词",
+        "是否与介词用法区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "As mentioned ____, the cost is high.",
+      "answer": "above",
+      "distractors": [
+        {
+          "word": "over",
+          "why_wrong": "as mentioned over 不成立；书面固定表达是 as mentioned above"
+        },
+        {
+          "word": "on",
+          "why_wrong": "as mentioned on 不成立；as 后要接 above 表「如上」"
+        },
+        {
+          "word": "before",
+          "why_wrong": "as mentioned before 虽能说但偏口语，书面用 as mentioned above"
+        }
+      ],
+      "grading": [
+        "as mentioned above 的固定表达",
+        "副词用法",
+        "没有用 before"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「飞机在云层上方飞行」，用 above。",
+      "answer": "The plane flew above the clouds.",
+      "distractors": [],
+      "grading": [
+        "above 作介词接名词",
+        "只表位置不表越过",
+        "没有写成 over"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「楼上的公寓空着」，用 above。",
+      "answer": "The flat above is empty.",
+      "distractors": [],
+      "grading": [
+        "above 作后置副词",
+        "参照点由上下文给出",
+        "后面没有接名词"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

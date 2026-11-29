@@ -1,0 +1,71 @@
+{
+  "headword": "in front of",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「车头朝着店门停在前面」——表空间位置、不是时间「之前」的短语是？",
+      "answer": "in front of",
+      "distractors": [
+        {
+          "word": "before",
+          "why_wrong": "before 表时间上的「之前」；空间位置用 in front of"
+        },
+        {
+          "word": "ahead",
+          "why_wrong": "ahead 是副词，单独用不接名词；表「在某物前面」要用 ahead of"
+        },
+        {
+          "word": "front",
+          "why_wrong": "front 是名词，不能单独作介词"
+        }
+      ],
+      "grading": [
+        "是否给出 in front of",
+        "是否体现空间位置",
+        "是否与 before 的时间义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The car is parked ____ the shop.",
+      "answer": "in front of",
+      "distractors": [
+        {
+          "word": "before",
+          "why_wrong": "before the shop 会被理解成时间或顺序，停车位置要用 in front of"
+        },
+        {
+          "word": "ahead",
+          "why_wrong": "ahead 是不及物副词，不能直接接 the shop"
+        },
+        {
+          "word": "against",
+          "why_wrong": "against 是「靠着、逆着」，不表「在……前面」"
+        }
+      ],
+      "grading": [
+        "in front of + 名词",
+        "空间位置",
+        "没有写成 before"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「车停在商店前面」，用 in front of。",
+      "answer": "The car is parked in front of the shop.",
+      "distractors": [],
+      "grading": [
+        "in front of + 名词",
+        "空间而非时间",
+        "没有写成 before"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

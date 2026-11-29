@@ -1,0 +1,106 @@
+{
+  "headword": "exactly",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪɡˈzæktli/",
+    "amE": "/ɪɡˈzæktli/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "degree and intensity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "precisely; not more or less, used to say a number, time, or statement is correct in every detail",
+      "definition_zh": "确切地、正好（数字或时间分毫不差）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "exactly six",
+          "exactly what I mean",
+          "exactly the same",
+          "not exactly"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It is exactly six o'clock.",
+          "zh": "现在正好六点。",
+          "context": "报时"
+        },
+        {
+          "en": "That is exactly what I mean.",
+          "zh": "那正是我的意思。",
+          "context": "确认"
+        }
+      ],
+      "chunks": [
+        "exactly six",
+        "exactly what I mean",
+        "exactly the same",
+        "not exactly"
+      ],
+      "translation_type": "近义词",
+      "note": "almost 与 exactly 互相排斥，不能同时修饰一个数（*almost exactly six* 只在刻意模糊时成立）。要准点用 exactly six，要「差一点六点」用 almost six。"
+    }
+  ],
+  "memory": {
+    "core_image": "指针不偏不倚钉在六上。",
+    "mnemonic": {
+      "text": "exactly 的画面是「指针不偏不倚钉在六上」——分毫不差。almost 是「差一点点到六」。两个词互相排斥，中文「差一点正好六点」听着顺，英文 *almost exactly six* 基本不成立。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "precisely",
+        "just",
+        "right"
+      ],
+      "antonyms": [
+        "approximately",
+        "almost"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "exact"
+      ],
+      "root_affix": "exact（精确的）+ -ly"
+    },
+    "contrast": [
+      {
+        "with": "almost",
+        "sense_id": "s1",
+        "distinction": "almost 与 exactly 互相排斥，不能同时修饰一个数——*almost exactly six* 只在「刻意模糊」时成立。要准点用 exactly six，要差一点用 almost six。",
+        "l1_interference": "*It is almost exactly six o'clock sharp.* → It is almost six o'clock. / It is exactly six o'clock."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.65,
+      "initial_difficulty": 2.65,
+      "derivation": "mean=(1+1+2+2+4+1)/6=1.83 → D0=1+0.9×1.83=2.65；S0=2.5×e^(-0.35×(-0.17))=2.65d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
