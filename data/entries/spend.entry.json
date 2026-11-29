@@ -1,0 +1,124 @@
+{
+  "headword": "spend",
+  "pos_forms": [
+    {
+      "form": "spent",
+      "tag": "past"
+    },
+    {
+      "form": "spent",
+      "tag": "pp"
+    },
+    {
+      "form": "spending",
+      "tag": "ing"
+    },
+    {
+      "form": "spends",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/spend/",
+    "amE": "/spend/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "money and resources",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to use money or time for something, with a person as the subject",
+      "definition_zh": "花（钱或时间）：人作主语，后接 on + 名词或 -ing",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "spend money on sth",
+          "spend time doing",
+          "spend two hours on it",
+          "spend the night"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I spent two hours on the report.",
+          "zh": "我在这份报告上花了两个小时。",
+          "context": "工作"
+        },
+        {
+          "en": "She spends a lot of money on books.",
+          "zh": "她花很多钱买书。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "spend money on sth",
+        "spend time doing",
+        "spend two hours on it",
+        "spend the night"
+      ],
+      "translation_type": "近义词",
+      "note": "take 用 it 作形式主语（It took me two hours）；spend 用人作主语，后面接 -ing 或 on。两个词都译「花时间」，句法完全不同。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人从钱包里一张张往外数钱。",
+    "mnemonic": {
+      "text": "spend 的画面是「一个人从钱包里一张张往外数钱」——主语一定是花钱的人，后面的东西用 on 接。take 的画面是「这件事本身要花多久」，主语是事，常用 It took me...。中文「花了两小时」不分主宾，英文看谁在花。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "use",
+        "pay out",
+        "expend"
+      ],
+      "antonyms": [
+        "save",
+        "earn"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "spending",
+        "spent"
+      ],
+      "root_affix": "spend（用尽，古英语 spendan）"
+    },
+    "contrast": [
+      {
+        "with": "take",
+        "sense_id": "s1",
+        "distinction": "take 用 it 作形式主语（It took me two hours）；spend 用人作主语，后面接 -ing 或 on（I spent two hours on it）。两个词都译「花时间」，句法完全不同。",
+        "l1_interference": "*I took two hours to write the report.* → It took me two hours to write the report. / I spent two hours writing it."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

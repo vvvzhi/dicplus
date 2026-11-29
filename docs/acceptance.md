@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×26 = 332 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×27 = 341 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -271,6 +271,15 @@
 | 坚持与推迟 | `persist` `postpone` `quit` | persist in doing 自己不停 vs insist on doing 要求别人；postpone 正式、宾语不拆开 vs put off 口语、代词夹中间（put it off）；quit 彻底不干（辞职、戒烟）、过去式同形 vs stop 只是不再继续 |
 
 
+扩展集（`tools/batch32.json`）补「花费与收入、感知与理解、评价与性格缺口层」。前三十一批后整库所有缺口均为 1。本批选九个成体系的词：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 花费与收入 | `spend` `sell` `income` | spend 人作主语 + on / -ing vs take 用 it 作形式主语 vs cost 以物作主语；sell 动词（This shop sells）vs sale 名词；income 按期间净额 vs receipts 当天现金流 |
+| 感知与理解 | `seem` `understand` `instinct` | seem 可基于间接信息 vs look 靠视觉所见；understand 内容理解 vs catch 听清声音（I didn't catch your name）；instinct 天生本能（by instinct）vs intuition 经验积累的判断 |
+| 评价与性格 | `fair` `greedy` `optimistic` | fair 形容词（a fair decision）vs fairly 副词（decided fairly）；greedy 贬义、贪财不知足 vs ambitious 中性或褒义、求成就；optimistic 对结果的判断 vs ambitious 目标高低（too ambitious 不是 too optimistic） |
+
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -328,6 +337,7 @@ node tools/sample.js --list tools/batch28.json --min-coverage 100  # 第二十�
 node tools/sample.js --list tools/batch29.json --min-coverage 100  # 第二十九批同样卡 100%
 node tools/sample.js --list tools/batch30.json --min-coverage 100  # 第三十批同样卡 100%
 node tools/sample.js --list tools/batch31.json --min-coverage 100  # 第三十一批同样卡 100%
+node tools/sample.js --list tools/batch32.json --min-coverage 100  # 第三十二批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -478,7 +488,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`、`tools/batch22.json`、`tools/batch23.json`、`tools/batch24.json`、`tools/batch25.json`、`tools/batch26.json`、`tools/batch27.json`、`tools/batch28.json`、`tools/batch29.json`、`tools/batch30.json`、`tools/batch31.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`、`tools/batch22.json`、`tools/batch23.json`、`tools/batch24.json`、`tools/batch25.json`、`tools/batch26.json`、`tools/batch27.json`、`tools/batch28.json`、`tools/batch29.json`、`tools/batch30.json`、`tools/batch31.json`、`tools/batch32.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

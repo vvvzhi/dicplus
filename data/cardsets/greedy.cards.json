@@ -1,0 +1,71 @@
+{
+  "headword": "greedy",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一只手抓满金币，还想再抓一把」——贬义、多指钱与物不知足的形容词是？",
+      "answer": "greedy",
+      "distractors": [
+        {
+          "word": "ambitious",
+          "why_wrong": "ambitious 是要做成事，褒义或中性，指成就与位置"
+        },
+        {
+          "word": "generous",
+          "why_wrong": "generous 是慷慨，与贪心正相反"
+        },
+        {
+          "word": "selfish",
+          "why_wrong": "selfish 是只顾自己，不特指对财物不知足"
+        }
+      ],
+      "grading": [
+        "是否给出 greedy",
+        "是否体现贬义贪财",
+        "是否与 ambitious 的上进义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ landlord raised the rent again.",
+      "answer": "greedy",
+      "distractors": [
+        {
+          "word": "ambitious",
+          "why_wrong": "ambitious landlord 是「有抱负的房东」，与抱怨语境不符"
+        },
+        {
+          "word": "generous",
+          "why_wrong": "generous landlord 与涨房租的抱怨相反"
+        },
+        {
+          "word": "greed",
+          "why_wrong": "greed 是名词，不能修饰 landlord"
+        }
+      ],
+      "grading": [
+        "greedy 修饰人",
+        "贬义贪财",
+        "没有写成 ambitious"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「那个贪心的房东又涨了房租」，用 greedy。",
+      "answer": "The greedy landlord raised the rent again.",
+      "distractors": [],
+      "grading": [
+        "greedy 作定语",
+        "贬义",
+        "没有写成 ambitious"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

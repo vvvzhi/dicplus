@@ -1,0 +1,71 @@
+{
+  "headword": "income",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「工资单最后一行扣完税的数字」——按期间算的净额收入是？",
+      "answer": "income",
+      "distractors": [
+        {
+          "word": "receipt",
+          "why_wrong": "receipts 是一笔笔实际收到的款项，不扣成本、不分期间"
+        },
+        {
+          "word": "revenue",
+          "why_wrong": "revenue 多指企业营收总额，未扣成本"
+        },
+        {
+          "word": "salary",
+          "why_wrong": "salary 特指薪水，income 还包括其他来源"
+        }
+      ],
+      "grading": [
+        "是否给出 income",
+        "是否体现净额与期间",
+        "是否与 receipts 的流水义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Her monthly ____ covers the rent.",
+      "answer": "income",
+      "distractors": [
+        {
+          "word": "receipts",
+          "why_wrong": "monthly receipts 指每月流水，不表个人净收入"
+        },
+        {
+          "word": "income tax",
+          "why_wrong": "income tax 是所得税，不是钱本身"
+        },
+        {
+          "word": "salary",
+          "why_wrong": "salary 虽可，但 monthly income 是更宽的固定说法"
+        }
+      ],
+      "grading": [
+        "monthly income 的搭配",
+        "净额概念",
+        "没有写成 receipts"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她的月收入够付房租」，用 income。",
+      "answer": "Her monthly income covers the rent.",
+      "distractors": [],
+      "grading": [
+        "monthly income 结构",
+        "按期间的净额",
+        "没有写成 receipts"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

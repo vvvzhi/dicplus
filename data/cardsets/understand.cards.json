@@ -1,0 +1,71 @@
+{
+  "headword": "understand",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一句话在脑子里终于对上意思」——内容层面的「懂」是？",
+      "answer": "understand",
+      "distractors": [
+        {
+          "word": "catch",
+          "why_wrong": "catch 指听清声音（I didn't catch your name），不指理解内容"
+        },
+        {
+          "word": "hear",
+          "why_wrong": "hear 只是听见，不代表明白意思"
+        },
+        {
+          "word": "listen",
+          "why_wrong": "listen 是主动去听的动作，不含理解"
+        }
+      ],
+      "grading": [
+        "是否给出 understand",
+        "是否体现内容理解",
+        "是否与 catch 的听清义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I don't ____ this sentence.",
+      "answer": "understand",
+      "distractors": [
+        {
+          "word": "catch",
+          "why_wrong": "catch this sentence 偏「听不清这句」，书面看不懂用 understand"
+        },
+        {
+          "word": "hear",
+          "why_wrong": "hear this sentence 只表听见声音"
+        },
+        {
+          "word": "know",
+          "why_wrong": "know this sentence 不表理解意思"
+        }
+      ],
+      "grading": [
+        "understand + 宾语",
+        "内容理解义",
+        "没有误用 catch"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我不明白这个句子」，用 understand。",
+      "answer": "I don't understand this sentence.",
+      "distractors": [],
+      "grading": [
+        "understand + 宾语",
+        "理解而非听清",
+        "没有写成 catch"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

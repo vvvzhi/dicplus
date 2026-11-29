@@ -1,0 +1,123 @@
+{
+  "headword": "understand",
+  "pos_forms": [
+    {
+      "form": "understood",
+      "tag": "past"
+    },
+    {
+      "form": "understood",
+      "tag": "pp"
+    },
+    {
+      "form": "understanding",
+      "tag": "ing"
+    },
+    {
+      "form": "understands",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌʌndəˈstænd/",
+    "amE": "/ˌʌndərˈstænd/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "perception and understanding",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to know the meaning of something; to grasp what is meant, as opposed to merely hearing it",
+      "definition_zh": "理解、明白（内容层面；听不清要用 catch，不是 understand）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "understand sth",
+          "understand why",
+          "I don't understand",
+          "make yourself understood"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I don't understand this sentence.",
+          "zh": "我不明白这个句子。",
+          "context": "学习"
+        },
+        {
+          "en": "She understands why he left.",
+          "zh": "她理解他为什么离开。",
+          "context": "人际"
+        }
+      ],
+      "chunks": [
+        "understand sth",
+        "understand why",
+        "I don't understand",
+        "make yourself understood"
+      ],
+      "translation_type": "近义词",
+      "note": "没听清时说 I didn't catch that；没理解时才说 I don't understand。前者暗示是声音问题，后者暗示是内容问题，对外人说话时前者更礼貌。"
+    }
+  ],
+  "memory": {
+    "core_image": "一句话在脑子里终于对上了意思。",
+    "mnemonic": {
+      "text": "understand 的画面是「一句话在脑子里终于对上意思」——是内容层面的懂。没听清是耳朵没接住，用 catch（I didn't catch your name）。中文「没听懂」两义都管，英文按声音还是意思分，客气话先说 catch。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "grasp",
+        "follow",
+        "comprehend"
+      ],
+      "antonyms": [
+        "misunderstand"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "understanding",
+        "understandable"
+      ],
+      "root_affix": "under（在下）+ stand（站）→ 站在下面托住"
+    },
+    "contrast": [
+      {
+        "with": "catch",
+        "sense_id": "s1",
+        "distinction": "没听清时说 I didn't catch that；没理解时才说 I don't understand。前者暗示是声音问题，后者暗示是内容问题，对外人说话时前者更礼貌。",
+        "l1_interference": "*Sorry, I don't understand your name.* → Sorry, I didn't catch your name."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+3+2+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

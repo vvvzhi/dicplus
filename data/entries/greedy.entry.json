@@ -1,0 +1,114 @@
+{
+  "headword": "greedy",
+  "pos_forms": [
+    {
+      "form": "greedier",
+      "tag": "comp"
+    },
+    {
+      "form": "greediest",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈɡriːdi/",
+    "amE": "/ˈɡriːdi/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "evaluation and character",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "wanting much more than you need, especially of money or possessions; disapproving",
+      "definition_zh": "贪婪的、贪心的（贬义，多指钱与物，不知足）",
+      "register": [
+        "贬"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "greedy for money",
+          "greedy for power",
+          "a greedy look",
+          "too greedy"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He is greedy for promotion and does not care who he hurts.",
+          "zh": "他急着往上爬，不管伤了谁。",
+          "context": "评价"
+        },
+        {
+          "en": "The greedy landlord raised the rent again.",
+          "zh": "贪心的房东又涨了房租。",
+          "context": "抱怨"
+        }
+      ],
+      "chunks": [
+        "greedy for money",
+        "greedy for power",
+        "a greedy look",
+        "too greedy"
+      ],
+      "translation_type": "近义词",
+      "note": "greedy 是要得多、不知足，贬义，多指钱与物；ambitious 是要做成事，褒义或中性，指的是成就与位置。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只手抓满金币，还想再抓一把。",
+    "mnemonic": {
+      "text": "greedy 的画面是「一只手抓满金币还想再抓」——贬义，冲的是钱和物。ambitious 的画面是「盯着更高的位置想做成事」，可以是夸。中文「有野心」两义都通，英文看要的是占有还是成就。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "grasping",
+        "selfish",
+        "acquisitive"
+      ],
+      "antonyms": [
+        "generous"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "greed"
+      ],
+      "root_affix": "greed（贪欲）+ -y（形容词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "ambitious",
+        "sense_id": "s1",
+        "distinction": "greedy 是要得多、不知足，贬义，多指钱与物；ambitious 是要做成事，褒义或中性，指的是成就与位置。说同事 ambitious 是夸他上进，说 greedy 是批评。",
+        "l1_interference": "*He is very greedy for promotion.*（想说他上进）→ He is very ambitious and wants to be promoted."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+3+2+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

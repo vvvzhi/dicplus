@@ -1,0 +1,71 @@
+{
+  "headword": "sell",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「店主把货递出去换回钱」——店铺作主语时要用第三人称单数的动词是？",
+      "answer": "sell",
+      "distractors": [
+        {
+          "word": "sale",
+          "why_wrong": "sale 是名词，不能作谓语；This shop sales 是错的"
+        },
+        {
+          "word": "buy",
+          "why_wrong": "buy 是买进，方向与「卖」相反"
+        },
+        {
+          "word": "offer",
+          "why_wrong": "offer 是提供，不强调换钱这个交易"
+        }
+      ],
+      "grading": [
+        "是否给出 sell",
+        "是否体现动词词性",
+        "是否与 sale 的名词区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This shop ____ cheap clothes.",
+      "answer": "sells",
+      "distractors": [
+        {
+          "word": "sales",
+          "why_wrong": "sales 是名词复数，不能作谓语动词"
+        },
+        {
+          "word": "sell",
+          "why_wrong": "主语 This shop 是第三人称单数，需 sells"
+        },
+        {
+          "word": "sale",
+          "why_wrong": "sale 是名词，不能作谓语"
+        }
+      ],
+      "grading": [
+        "sell 的第三人称单数",
+        "动词作谓语",
+        "没有误用 sales"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这家店卖便宜衣服」，用 sell。",
+      "answer": "This shop sells cheap clothes.",
+      "distractors": [],
+      "grading": [
+        "sells + 宾语",
+        "动词词性",
+        "没有写成 sales"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

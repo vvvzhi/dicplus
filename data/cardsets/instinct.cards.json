@@ -1,0 +1,71 @@
+{
+  "headword": "instinct",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「刚破壳的小鸟张嘴就知道要吃」——天生、不靠经验的行为倾向是？",
+      "answer": "instinct",
+      "distractors": [
+        {
+          "word": "intuition",
+          "why_wrong": "intuition 是经验攒出来、说不清过程的判断"
+        },
+        {
+          "word": "habit",
+          "why_wrong": "habit 是反复养成的习惯，不是天生"
+        },
+        {
+          "word": "instinctive",
+          "why_wrong": "instinctive 是形容词；by 后面要接名词 instinct"
+        }
+      ],
+      "grading": [
+        "是否给出 instinct",
+        "是否体现天生不需学习",
+        "是否与 intuition 的经验义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Birds build nests by ____.",
+      "answer": "instinct",
+      "distractors": [
+        {
+          "word": "intuition",
+          "why_wrong": "by intuition 暗示靠经验判断；鸟类筑巢是本能"
+        },
+        {
+          "word": "habit",
+          "why_wrong": "by habit 是出于习惯，鸟筑巢不是学来的习惯"
+        },
+        {
+          "word": "instinctive",
+          "why_wrong": "by 后需名词，instinctive 是形容词"
+        }
+      ],
+      "grading": [
+        "by instinct 的固定搭配",
+        "名词词性",
+        "没有写成 intuition"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「鸟类凭本能筑巢」，用 instinct。",
+      "answer": "Birds build nests by instinct.",
+      "distractors": [],
+      "grading": [
+        "by instinct",
+        "天生本能义",
+        "没有写成 intuition"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "fair",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「天平两边正好持平」——修饰名词、表公平的形容词是？",
+      "answer": "fair",
+      "distractors": [
+        {
+          "word": "fairly",
+          "why_wrong": "fairly 是副词，不能修饰名词（a fairly decision 错）"
+        },
+        {
+          "word": "just",
+          "why_wrong": "just 也表公正但偏书面法律语境；日常评价用 fair"
+        },
+        {
+          "word": "equal",
+          "why_wrong": "equal 是数量相等，不等于处理得公道"
+        }
+      ],
+      "grading": [
+        "是否给出 fair",
+        "是否体现形容词词性",
+        "是否与 fairly 的副词区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "They made a ____ decision.",
+      "answer": "fair",
+      "distractors": [
+        {
+          "word": "fairly",
+          "why_wrong": "a fairly decision 是副词占了形容词位置，直接错"
+        },
+        {
+          "word": "equal",
+          "why_wrong": "an equal decision 不表决定公道"
+        },
+        {
+          "word": "just",
+          "why_wrong": "a just decision 偏法律裁决；日常评价用 fair"
+        }
+      ],
+      "grading": [
+        "a fair + 名词",
+        "形容词位置",
+        "没有误用 fairly"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他们做了一个公平的决定」，用 fair。",
+      "answer": "They made a fair decision.",
+      "distractors": [],
+      "grading": [
+        "a fair decision",
+        "形容词修饰名词",
+        "没有写成 fairly"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

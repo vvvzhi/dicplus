@@ -1,0 +1,71 @@
+{
+  "headword": "seem",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「隔着雾看人影，靠轮廓推测」——可基于间接信息的「似乎」是？",
+      "answer": "seem",
+      "distractors": [
+        {
+          "word": "look",
+          "why_wrong": "look 靠肉眼所见（You look tired）；靠声音推断用 seem"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "sound 只用于听觉线索（That sounds good），不通用"
+        },
+        {
+          "word": "appear",
+          "why_wrong": "appear 更书面，且常指出场；日常判断用 seem"
+        }
+      ],
+      "grading": [
+        "是否给出 seem",
+        "是否体现间接信息",
+        "是否与 look 的视觉义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It ____ that the plan will fail.",
+      "answer": "seems",
+      "distractors": [
+        {
+          "word": "looks",
+          "why_wrong": "It looks that 不成立；look 用 it looks as if"
+        },
+        {
+          "word": "seem",
+          "why_wrong": "主语 It 是第三人称单数，需 seems"
+        },
+        {
+          "word": "sounds",
+          "why_wrong": "sounds that 不成立；sound 后接形容词或 like"
+        }
+      ],
+      "grading": [
+        "it seems that 的句型",
+        "第三人称单数",
+        "没有写成 looks that"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「从声音判断他好像累了」，用 seem。",
+      "answer": "He seems tired, judging from his voice.",
+      "distractors": [],
+      "grading": [
+        "seem + 形容词",
+        "非视觉线索",
+        "没有写成 looks"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

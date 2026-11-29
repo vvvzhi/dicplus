@@ -1,0 +1,103 @@
+{
+  "headword": "income",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈɪnkʌm/",
+    "amE": "/ˈɪnkʌm/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "money and resources",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the money a person or organization receives over a period, after considering costs",
+      "definition_zh": "收入、所得（一段时间内的净额概念，涉及成本与期间）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "monthly income",
+          "a source of income",
+          "income tax",
+          "low income"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Her monthly income covers the rent.",
+          "zh": "她的月收入够付房租。",
+          "context": "生活"
+        },
+        {
+          "en": "The family has no regular income.",
+          "zh": "这家人没有固定收入。",
+          "context": "报道"
+        }
+      ],
+      "chunks": [
+        "monthly income",
+        "a source of income",
+        "income tax",
+        "low income"
+      ],
+      "translation_type": "近义词",
+      "note": "receipts 是「实际收到的款项」（现金流入，财报里用复数），income 是「收入」这个净额概念，涉及成本与期间。指当天收到的现金只能说 the day's receipts。"
+    }
+  ],
+  "memory": {
+    "core_image": "工资单最后一行那个扣完税的数字。",
+    "mnemonic": {
+      "text": "income 的画面是「工资单最后一行扣完税的数字」——是净额，按期间算。receipts 是「收银机里今天进了多少现金」，一笔一笔的流入。中文「收入」两义都管，英文看是净额概念还是当天流水。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "earnings",
+        "salary",
+        "revenue"
+      ],
+      "antonyms": [
+        "expenditure"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "in（进）+ come（来）→ 进来的钱"
+    },
+    "contrast": [
+      {
+        "with": "receipt",
+        "sense_id": "s1",
+        "distinction": "receipts 是「实际收到的款项」（现金流入，财报里用复数），income 是「收入」这个净额概念，涉及成本与期间。指当天收到的现金只能说 the day's receipts。",
+        "l1_interference": "*The shop's income for the day was 5,000 yuan.* → The shop's receipts for the day were 5,000 yuan."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+3+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

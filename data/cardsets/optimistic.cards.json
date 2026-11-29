@@ -1,0 +1,71 @@
+{
+  "headword": "optimistic",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一个人望天觉得明天会放晴」——对结果抱好预期的形容词是？",
+      "answer": "optimistic",
+      "distractors": [
+        {
+          "word": "ambitious",
+          "why_wrong": "ambitious 说的是目标定得高，不是对结果的判断"
+        },
+        {
+          "word": "pessimistic",
+          "why_wrong": "pessimistic 是悲观，方向相反"
+        },
+        {
+          "word": "optimism",
+          "why_wrong": "optimism 是名词，不能作表语描述人"
+        }
+      ],
+      "grading": [
+        "是否给出 optimistic",
+        "是否体现对结果的判断",
+        "是否与 ambitious 的目标义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She is ____ about the results.",
+      "answer": "optimistic",
+      "distractors": [
+        {
+          "word": "ambitious",
+          "why_wrong": "ambitious about the results 搭配不成立；目标才用 ambitious"
+        },
+        {
+          "word": "optimism",
+          "why_wrong": "optimism 是名词，不能放在 is 后作表语"
+        },
+        {
+          "word": "hopeful",
+          "why_wrong": "hopeful 也成立但更偏「抱有希望」，固定搭配是 optimistic about"
+        }
+      ],
+      "grading": [
+        "optimistic about 的搭配",
+        "形容词作表语",
+        "没有误用 optimism"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她对结果很乐观」，用 optimistic。",
+      "answer": "She is optimistic about the results.",
+      "distractors": [],
+      "grading": [
+        "optimistic about",
+        "对结果的判断",
+        "没有写成 optimism"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

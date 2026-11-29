@@ -1,0 +1,115 @@
+{
+  "headword": "fair",
+  "pos_forms": [
+    {
+      "form": "fairer",
+      "tag": "comp"
+    },
+    {
+      "form": "fairest",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/feə/",
+    "amE": "/fer/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "evaluation and character",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "treating everyone equally and according to the rules; just and reasonable",
+      "definition_zh": "公平的、合理的（形容词，修饰决定、规则、做法）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a fair decision",
+          "be fair to sb",
+          "fair enough",
+          "it is fair to say"
+        ]
+      },
+      "examples": [
+        {
+          "en": "They made a fair decision.",
+          "zh": "他们做了一个公平的决定。",
+          "context": "评价"
+        },
+        {
+          "en": "It is fair to say the plan worked.",
+          "zh": "说这个计划成功了是公允的。",
+          "context": "评论"
+        }
+      ],
+      "chunks": [
+        "a fair decision",
+        "be fair to sb",
+        "fair enough",
+        "it is fair to say"
+      ],
+      "translation_type": "近义词",
+      "note": "fair 是形容词（a fair decision），fairly 是副词（decided fairly）。a fairly decision 是形容词位置放了副词，直接错；口语的 He treated me fair 在书面要写 fairly。"
+    }
+  ],
+  "memory": {
+    "core_image": "一架天平两边指针停在正中。",
+    "mnemonic": {
+      "text": "fair 的画面是「天平两边正好持平」——它修饰名词（a fair decision）。要修饰动词就得用副词 fairly（decided fairly）。中文「公平」不加词尾，英文形容词副词必须分开，位置一换就错。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "just",
+        "reasonable",
+        "impartial"
+      ],
+      "antonyms": [
+        "unfair"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "fairly",
+        "fairness"
+      ],
+      "root_affix": "fair（公平，古英语 fæger）"
+    },
+    "contrast": [
+      {
+        "with": "fairly",
+        "sense_id": "s1",
+        "distinction": "fair 是形容词（a fair decision），fairly 是副词（decided fairly）。a fairly decision 是形容词位置放了副词，直接错；口语 He treated me fair 在书面要写 fairly。",
+        "l1_interference": "*They made a fairly decision.* → They made a fair decision."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

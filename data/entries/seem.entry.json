@@ -1,0 +1,116 @@
+{
+  "headword": "seem",
+  "pos_forms": [
+    {
+      "form": "seemed",
+      "tag": "past"
+    },
+    {
+      "form": "seeming",
+      "tag": "ing"
+    },
+    {
+      "form": "seems",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/siːm/",
+    "amE": "/siːm/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "perception and understanding",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to appear to be something, based on what you observe or infer rather than on direct sight",
+      "definition_zh": "似乎、好像（可以是基于间接信息的判断，不限于肉眼所见）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "seem + adj.",
+          "seem to do",
+          "it seems that",
+          "seem like"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He seems tired, judging from his voice.",
+          "zh": "从声音判断他好像累了。",
+          "context": "观察"
+        },
+        {
+          "en": "It seems that the plan will fail.",
+          "zh": "这个计划似乎会失败。",
+          "context": "判断"
+        }
+      ],
+      "chunks": [
+        "seem + adj.",
+        "seem to do",
+        "it seems that",
+        "seem like"
+      ],
+      "translation_type": "近义词",
+      "note": "look 作系动词靠视觉印象（You look tired 你看上去累），seem 是更通用的「似乎」，可以基于间接信息。"
+    }
+  ],
+  "memory": {
+    "core_image": "隔着雾看一个人影，靠轮廓推测。",
+    "mnemonic": {
+      "text": "seem 的画面是「隔着雾看一个人影靠轮廓推测」——信息来源不限眼睛，可以是声音、语气、推理。look 是「肉眼一看就是」（You look tired）。中文「看起来」两义都通，英文按是不是眼见分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "appear",
+        "look",
+        "sound"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "seemingly"
+      ],
+      "root_affix": "seem（合适、像，古诺斯语 sœma）"
+    },
+    "contrast": [
+      {
+        "with": "look",
+        "sense_id": "s1",
+        "distinction": "look 作系动词靠视觉印象（You look tired 你看上去累），seem 是更通用的「似乎」，可以基于间接信息。两人外貌看着累用 look，从语气判断他可能累用 seem。",
+        "l1_interference": "*You seem tired, your eyes are red.*（强调肉眼所见）→ You look tired, your eyes are red."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+3+2+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "headword": "sell",
+  "pos_forms": [
+    {
+      "form": "sold",
+      "tag": "past"
+    },
+    {
+      "form": "sold",
+      "tag": "pp"
+    },
+    {
+      "form": "selling",
+      "tag": "ing"
+    },
+    {
+      "form": "sells",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/sel/",
+    "amE": "/sel/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "money and resources",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to give something to someone in exchange for money; (of a shop) to offer goods for sale",
+      "definition_zh": "卖、出售（动词；店铺作主语时用 sells）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "sell sth",
+          "sell sth to sb",
+          "sell for + 价格",
+          "sell well"
+        ]
+      },
+      "examples": [
+        {
+          "en": "This shop sells cheap clothes.",
+          "zh": "这家店卖便宜衣服。",
+          "context": "购物"
+        },
+        {
+          "en": "He sold his old car for ten thousand yuan.",
+          "zh": "他把旧车卖了一万块。",
+          "context": "交易"
+        }
+      ],
+      "chunks": [
+        "sell sth",
+        "sell sth to sb",
+        "sell for + 价格",
+        "sell well"
+      ],
+      "translation_type": "近义词",
+      "note": "sell 是动词，sale 是名词。中文「这家店卖衣服」是动词句，英文不能拿名词顶上；This shop sales cheap clothes 是错的。"
+    }
+  ],
+  "memory": {
+    "core_image": "店主把手里的货递出去，换回钱。",
+    "mnemonic": {
+      "text": "sell 的画面是「店主把货递出去换回钱」——它是动词，店铺作主语就用 sells。sale 是名词，是「一场促销」或「一笔销售」。中文「卖」没有词性变化，英文名词动词分开，on sale 才是「打折」。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "offer",
+        "trade",
+        "market"
+      ],
+      "antonyms": [
+        "buy"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "sale",
+        "seller"
+      ],
+      "root_affix": "sell（卖，古英语 sellan 给予）"
+    },
+    "contrast": [
+      {
+        "with": "sale",
+        "sense_id": "s1",
+        "distinction": "sell 是动词，sale 是名词。中文「这家店卖衣服」是动词句，英文不能拿名词顶上：This shop sells cheap clothes；要说促销才用 have a sale。",
+        "l1_interference": "*This shop sales cheap clothes.* → This shop sells cheap clothes. / This shop has a sale on clothes."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "spend",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一个人从钱包里一张张往外数钱」——人作主语、后接 on 或 -ing 的「花」是？",
+      "answer": "spend",
+      "distractors": [
+        {
+          "word": "take",
+          "why_wrong": "take 用 it 作形式主语（It took me two hours），主语是事情"
+        },
+        {
+          "word": "cost",
+          "why_wrong": "cost 的主语是东西（It cost me 100 yuan），不是花钱的人"
+        },
+        {
+          "word": "pay",
+          "why_wrong": "pay 后一般接钱或账单，不带 on / -ing 的时间用法"
+        }
+      ],
+      "grading": [
+        "是否给出 spend",
+        "是否体现人作主语",
+        "是否与 take 的 it 结构区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ two hours on the report.",
+      "answer": "spent",
+      "distractors": [
+        {
+          "word": "took",
+          "why_wrong": "I took two hours 不如 It took me two hours 自然；人作主语要用 spent"
+        },
+        {
+          "word": "cost",
+          "why_wrong": "cost 不能以人作主语；I cost two hours 不成立"
+        },
+        {
+          "word": "spend",
+          "why_wrong": "句子是过去的事，应用过去式 spent"
+        }
+      ],
+      "grading": [
+        "spend time on sth 的结构",
+        "过去式 spent",
+        "没有误用 took"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我在这份报告上花了两个小时」，用 spend。",
+      "answer": "I spent two hours on the report.",
+      "distractors": [],
+      "grading": [
+        "spent + 时间 + on",
+        "人作主语",
+        "没有写成 It took"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
