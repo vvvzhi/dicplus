@@ -1,0 +1,75 @@
+{
+  "headword": "think",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "在心里掂量一件事、形成自己的看法，可能说错——这个动词是？",
+      "answer": "think",
+      "distractors": [
+        { "word": "know", "why_wrong": "know 是已确认的事实，不靠猜测" },
+        { "word": "find", "why_wrong": "find 侧重亲身体验后的判断，需要接宾语和形容词" },
+        { "word": "believe", "why_wrong": "believe 偏「相信某人」，语气更肯定" }
+      ],
+      "grading": ["是否给出 think", "是否体现「个人判断、可能错」", "是否与 know 的确定性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ this plan will work.",
+      "answer": "think",
+      "distractors": [
+        { "word": "know", "why_wrong": "know 不接 will 表推测，且语气过硬" },
+        { "word": "think about", "why_wrong": "think about 是「考虑」，不直接接从句" },
+        { "word": "thought", "why_wrong": "此处是现在的看法，用一般现在时" }
+      ],
+      "grading": ["think (that) + 从句 的句型", "一般现在时 think", "没有误用 know"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「读完这本书之后我觉得它很有用」，用 think + that 从句。",
+      "answer": "After reading the book, I think it is very useful.",
+      "distractors": [],
+      "grading": ["think + that 从句（可省略 that）", "从句用完整的主谓结构", "没有写成 *I think the book very useful*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "一时想不起对方的名字，脑子里怎么翻也翻不出来——用哪个短语？",
+      "answer": "think of",
+      "distractors": [
+        { "word": "think about", "why_wrong": "think about 是反复琢磨，不是「想不起来」" },
+        { "word": "think over", "why_wrong": "think over 是仔细考虑一段时间" },
+        { "word": "think up", "why_wrong": "think up 是编造出、设计出，偏刻意" }
+      ],
+      "grading": ["是否给出 think of", "是否体现「脑子里冒出／想不起」", "是否与 think about 的琢磨义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I can't ____ his name right now.",
+      "answer": "think of",
+      "distractors": [
+        { "word": "think about", "why_wrong": "think about his name 是「琢磨他的名字」，不表示想不起来" },
+        { "word": "think", "why_wrong": "此处必须有 of，单用 think 不成立" },
+        { "word": "think over", "why_wrong": "think over 需要较长时间，与 right now 不符" }
+      ],
+      "grading": ["can't think of 的固定说法", "of 不能省", "没有误用 think about"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「她在公交车上想到了一个好主意」，用 think of。",
+      "answer": "She thought of a good idea on the bus.",
+      "distractors": [],
+      "grading": ["think of a idea 的搭配", "think of 的过去式 thought of", "没有写成 *thought about a good idea*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

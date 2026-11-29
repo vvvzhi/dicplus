@@ -1,0 +1,41 @@
+{
+  "headword": "stroll",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "晚饭后沿着海边慢慢走，不赶时间也没有目的地——这个动词是？",
+      "answer": "stroll",
+      "distractors": [
+        { "word": "walk", "why_wrong": "walk 是中性的走，可以赶路，不含悠闲意味" },
+        { "word": "wander", "why_wrong": "wander 含走岔、迷路的意味，路线不清楚" },
+        { "word": "march", "why_wrong": "march 是步伐整齐地行进，速度快、有目的" }
+      ],
+      "grading": ["是否给出 stroll", "是否体现「悠闲无目的」", "是否与 walk 的中性义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We ____ along the beach after dinner.",
+      "answer": "strolled",
+      "distractors": [
+        { "word": "stroll", "why_wrong": "after dinner 指过去，需要过去式 strolled" },
+        { "word": "marched", "why_wrong": "march 是快步整齐行进，与海边散步不符" },
+        { "word": "hurried", "why_wrong": "hurry 是赶时间快走，与悠闲散步的语境相反" }
+      ],
+      "grading": ["stroll along 的搭配", "过去式 strolled", "没有加 fast"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「晚饭后我们沿着海边散了很久的步」，用 stroll。",
+      "answer": "After dinner we strolled along the beach for a long time.",
+      "distractors": [],
+      "grading": ["stroll along 的搭配", "过去式 strolled", "没有写成 *strolled fast*（自相矛盾）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

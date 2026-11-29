@@ -1,0 +1,66 @@
+{
+  "headword": "recipe",
+  "pos_forms": [
+    { "form": "recipes", "tag": "plural" }
+  ],
+  "phonetics": { "brE": "/ˈres.ə.pi/", "amE": "/ˈres.ə.pi/" },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "cooking and documents",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a set of instructions for preparing a particular dish, including the list of ingredients",
+      "definition_zh": "食谱、菜谱（做某道菜的材料清单和步骤）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["a recipe for sth", "follow a recipe", "a recipe book"]
+      },
+      "examples": [
+        { "en": "She gave me her recipe for chocolate cake.", "zh": "她把她的巧克力蛋糕食谱给了我。", "context": "家庭烘焙" },
+        { "en": "Follow the recipe exactly the first time.", "zh": "第一次做时严格照着菜谱来。", "context": "厨房" }
+      ],
+      "chunks": ["a recipe for sth", "follow a recipe", "a recipe book"],
+      "translation_type": "等义词",
+      "note": "recipe 的 p 要发音，读作 /ˈres.ə.pi/；与 receipt（收据，p 不发音）拼写相近但意义无关。引申用法 a recipe for disaster 指「酿成灾难的配方」，是比喻，不是菜谱。"
+    }
+  ],
+  "memory": {
+    "core_image": "一张写着材料和步骤的卡片，旁边放着量杯。",
+    "mnemonic": {
+      "text": "recipe 里有「re-ci-pe」，读三个音节 /ˈres-ə-pi/，中间那个 p 要念出来；receipt 的 p 不发音。一个在厨房（怎么做菜），一个在收银台（付了多少钱），别看拼写像就混。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["cookbook", "formula"],
+      "antonyms": [],
+      "hyponyms": ["cookbook"],
+      "derivatives": [],
+      "root_affix": "拉丁语 recipere「拿、收」，原指医生开的配方"
+    },
+    "contrast": [
+      {
+        "with": "receipt",
+        "sense_id": "s1",
+        "distinction": "拼写只差两个字母，意义毫无关系：recipe 是菜谱，读 /ˈres.ə.pi/，p 要发音；receipt 是收据，p 不发音。把蛋糕的 recipe 写成 receipt，等于把做法写成小票。",
+        "l1_interference": "*She gave me the receipt for the cake.* → She gave me the recipe for the cake."
+      },
+      {
+        "with": "prescription",
+        "sense_id": "s1",
+        "distinction": "recipe 是做菜的配方，任何人都能照着做；prescription 是医生开的处方，需药剂师配药。中文「方子」两用，英文按厨房还是药房分。",
+        "l1_interference": "*The doctor wrote me a recipe for the medicine.* → The doctor wrote me a prescription for the medicine."
+      }
+    ],
+    "difficulty": { "frequency": 2, "concreteness": 2, "spelling": 4, "semantic_transparency": 2, "interference": 4, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+4+2+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

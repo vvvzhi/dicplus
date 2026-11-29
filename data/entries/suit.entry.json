@@ -1,0 +1,69 @@
+{
+  "headword": "suit",
+  "pos_forms": [
+    { "form": "suits", "tag": "plural" },
+    { "form": "suited", "tag": "past" },
+    { "form": "suited", "tag": "pp" },
+    { "form": "suiting", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/suːt/", "amE": "/suːt/" },
+  "frequency": { "band": "top1000", "cefr": "B1" },
+  "semantic_field": "appropriateness and clothing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to be appropriate for someone or suitable for a particular purpose or situation",
+      "definition_zh": "适合、合适（符合要求或场合）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["sth suits sb", "suit sb's needs", "be suited to sth", "suit down to the ground"]
+      },
+      "examples": [
+        { "en": "This colour really suits you.", "zh": "这个颜色很适合你。", "context": "挑选衣服" },
+        { "en": "The venue suits our needs perfectly.", "zh": "这个场地完全符合我们的需要。", "context": "活动安排" }
+      ],
+      "chunks": ["sth suits sb", "suit sb's needs", "be suited to sth"],
+      "translation_type": "近义词",
+      "note": "suit 作动词是及物：The colour suits you，不能说 *The colour suits to you*。它后面不接不定式：*The novel suits to be filmed* 不成立，要换成 The novel lends itself to being filmed。名词 suit 是「一套西装」，与动词同形。"
+    }
+  ],
+  "memory": {
+    "core_image": "一件衣服穿在身上，正好合身。",
+    "mnemonic": {
+      "text": "suit 的画面来自「一套合身的衣服」：衣服和人刚好匹配，所以引申为「适合某人」。它直接接宾语（suit you），不用 to；to 只出现在 be suited to 这个被动结构里。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["fit", "match", "be appropriate for"],
+      "antonyms": ["unsuit", "clash"],
+      "hyponyms": [],
+      "derivatives": ["suitable", "suitability", "unsuitable"],
+      "root_affix": "古法语 suitte「跟随、一套」，与「一套衣服」同源"
+    },
+    "contrast": [
+      {
+        "with": "fit",
+        "sense_id": "s1",
+        "distinction": "fit 指尺寸、形状「合身」（The shoes fit me）；suit 指颜色、款式、场合「适合」（The colour suits you）。鞋子小了是 fit 的问题，红鞋配黑西装是 suit 的问题。中文「合适」两义通吃，英文分尺寸和观感。",
+        "l1_interference": "*This colour fits you perfectly.*（想说颜色适合）→ This colour suits you perfectly."
+      },
+      {
+        "with": "lend",
+        "sense_id": "s1",
+        "distinction": "lend 的第二义 lend itself to 是固定说法，主语是物，后面直接跟名词或动名词；suit 后面不能接 to do，也不能接 itself。中文都译成「适合」，但句法完全不同：suit 是及物动词直接带宾语，lend itself to 是「事物＋反身代词＋to」。",
+        "l1_interference": "*The novel suits to be filmed.* → The novel lends itself to being filmed."
+      }
+    ],
+    "difficulty": { "frequency": 1, "concreteness": 2, "spelling": 2, "semantic_transparency": 3, "interference": 4, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

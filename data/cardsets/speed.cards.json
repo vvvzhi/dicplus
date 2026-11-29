@@ -1,0 +1,75 @@
+{
+  "headword": "speed",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "仪表盘上那个数字，回答「多快」，单位是公里每小时——这个名词是？",
+      "answer": "speed",
+      "distractors": [
+        { "word": "momentum", "why_wrong": "momentum 还包含质量与方向，仪表盘读数不含这些" },
+        { "word": "pace", "why_wrong": "pace 是步速、节奏，带主观控制的意味" },
+        { "word": "distance", "why_wrong": "distance 是距离，不是单位时间内的位移" }
+      ],
+      "grading": ["是否给出 speed", "是否体现「单位时间内的快慢」", "是否与 momentum 的动量义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The car was travelling at a ____ of 90 km/h.",
+      "answer": "speed",
+      "distractors": [
+        { "word": "pace", "why_wrong": "at a pace of 90 km/h 不自然，pace 不配具体数值" },
+        { "word": "momentum", "why_wrong": "momentum 不能接 km/h 这类单位" },
+        { "word": "speeds", "why_wrong": "at a 后需要单数名词" }
+      ],
+      "grading": ["at a speed of + 数值 的搭配", "单数名词", "没有误用 pace"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「火车出站后加快了速度」，用 pick up speed。",
+      "answer": "The train picked up speed after the station.",
+      "distractors": [],
+      "grading": ["pick up speed 的搭配", "过去式 picked up", "没有写成 *picked up pace*（pace 不用这个搭配）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "车开得比法定限速还快，被摄像头拍下要罚款——这个动词是？",
+      "answer": "speed",
+      "distractors": [
+        { "word": "race", "why_wrong": "race 是和对手比快，不是超过限速" },
+        { "word": "rush", "why_wrong": "rush 是匆忙赶路，未必超速违法" },
+        { "word": "hurry", "why_wrong": "hurry 是加快动作，与限速无关" }
+      ],
+      "grading": ["是否给出 speed", "是否体现「超过法定速度」", "是否与 race 的比赛义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He was fined for ____ on the motorway.",
+      "answer": "speeding",
+      "distractors": [
+        { "word": "racing", "why_wrong": "racing 是比赛或飙车竞速，不等于超速违法" },
+        { "word": "speed", "why_wrong": "介词 for 后需要动名词 speeding" },
+        { "word": "speedy", "why_wrong": "speedy 是形容词，不能作介词宾语" }
+      ],
+      "grading": ["for doing 结构中的动名词", "speeding 双写规则", "没有误用 racing"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「他因在高速公路上超速被罚款」，用 speed 的动词形式。",
+      "answer": "He was fined for speeding on the motorway.",
+      "distractors": [],
+      "grading": ["for speeding 的搭配", "动名词 speeding", "没有写成 *for racing*（那是比赛）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

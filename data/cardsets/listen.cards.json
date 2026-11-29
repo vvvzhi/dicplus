@@ -1,0 +1,41 @@
+{
+  "headword": "listen",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "主动把注意力转向声音、身体朝着声源——这个动词是？注意它后面要加一个介词。",
+      "answer": "listen",
+      "distractors": [
+        { "word": "hear", "why_wrong": "hear 是声音自己进耳朵，常是无意的" },
+        { "word": "overhear", "why_wrong": "overhear 是无意中偷听到别人的话" },
+        { "word": "sound", "why_wrong": "sound 是「听起来」，主语是声音本身" }
+      ],
+      "grading": ["是否给出 listen", "是否体现「主动转注意力」", "是否与 hear 的无意义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ to the podcast on the way home.",
+      "answer": "listened",
+      "distractors": [
+        { "word": "listen", "why_wrong": "on the way home 指过去，需要过去式 listened" },
+        { "word": "heard", "why_wrong": "hear 不接 to，且此处是特意去听" },
+        { "word": "listening", "why_wrong": "句子需要限定动词，不是分词" }
+      ],
+      "grading": ["listen to sth 的搭配", "过去式 listened", "没有漏掉 to"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我做晚饭时一直在听收音机」，用 listen。",
+      "answer": "I listened to the radio while I was cooking dinner.",
+      "distractors": [],
+      "grading": ["listen 后必须加 to", "过去式 listened", "没有写成 *I listened the radio*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

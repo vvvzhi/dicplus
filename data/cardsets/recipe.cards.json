@@ -1,0 +1,41 @@
+{
+  "headword": "recipe",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "做巧克力蛋糕要哪些材料、先做什么后做什么，写在一张卡片上——这个名词是？",
+      "answer": "recipe",
+      "distractors": [
+        { "word": "receipt", "why_wrong": "receipt 是付款后拿到的收据，跟做菜无关" },
+        { "word": "prescription", "why_wrong": "prescription 是医生开的处方，要去药房配药" },
+        { "word": "menu", "why_wrong": "menu 是餐厅的菜单，只列菜品不写步骤" }
+      ],
+      "grading": ["是否给出 recipe", "是否体现「材料＋步骤」", "是否与 receipt 的收据义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She gave me her ____ for chocolate cake.",
+      "answer": "recipe",
+      "distractors": [
+        { "word": "receipt", "why_wrong": "receipt 是收据，不会写怎么做蛋糕" },
+        { "word": "prescription", "why_wrong": "prescription 是药方，不用于蛋糕" },
+        { "word": "recipes", "why_wrong": "her 后接单数，且冠军指一份食谱" }
+      ],
+      "grading": ["a recipe for sth 的搭配", "单数名词", "没有误用 receipt"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「第一次做时严格照着菜谱来」，用 recipe。",
+      "answer": "Follow the recipe exactly the first time.",
+      "distractors": [],
+      "grading": ["follow a recipe 的搭配", "定冠词 the recipe", "没有写成 *follow the receipt*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

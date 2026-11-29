@@ -1,0 +1,41 @@
+{
+  "headword": "accept",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "东西已经寄到手里、你也点头愿意要——表示这种「主观收下」的动词是？",
+      "answer": "accept",
+      "distractors": [
+        { "word": "receive", "why_wrong": "receive 只是客观收到，不表示愿不愿意要" },
+        { "word": "admit", "why_wrong": "admit 是承认事实或准许进入，不是收下东西" },
+        { "word": "refuse", "why_wrong": "refuse 是拒绝，方向正好相反" }
+      ],
+      "grading": ["是否给出 accept", "是否体现「愿意要」", "是否与 receive 的客观义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ the job offer the next morning.",
+      "answer": "accepted",
+      "distractors": [
+        { "word": "accept", "why_wrong": "the next morning 指过去，需要过去式 accepted" },
+        { "word": "received", "why_wrong": "received the offer 只是收到了邀约，没说她答应" },
+        { "word": "admitted", "why_wrong": "admit 后接错误或事实，不接 job offer" }
+      ],
+      "grading": ["accept an offer 的搭配", "过去式 accepted", "没有误用 received"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我收到了邀请，但决定不接受」，用 accept。",
+      "answer": "I received the invitation but decided not to accept it.",
+      "distractors": [],
+      "grading": ["receive 与 accept 两个动作都出现", "accept 作及物动词带宾语 it", "没有把「收到」直接写成 accepted"],
+      "conceal_until_answer": true
+    }
+  ]
+}

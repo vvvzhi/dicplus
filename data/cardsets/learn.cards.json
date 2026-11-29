@@ -1,0 +1,41 @@
+{
+  "headword": "learn",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "原来不会游泳，跟着教练学了一个夏天，现在会了——表示这个「从不会到会」的动词是？",
+      "answer": "learn",
+      "distractors": [
+        { "word": "know", "why_wrong": "know 是已经掌握的状态，不表示获得的过程" },
+        { "word": "study", "why_wrong": "study 只说不保证结果，未必学会" },
+        { "word": "teach", "why_wrong": "teach 是教别人，方向相反" }
+      ],
+      "grading": ["是否给出 learn", "是否体现「获得的过程」", "是否与 know 的状态义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ about the change only yesterday.",
+      "answer": "learned",
+      "distractors": [
+        { "word": "knew", "why_wrong": "knew 表示昨天就已经掌握了，与 only yesterday 的「才知道」矛盾" },
+        { "word": "learn", "why_wrong": "only yesterday 指过去，需要过去式 learned" },
+        { "word": "studied", "why_wrong": "study about 不自然，且此处是「得知」" }
+      ],
+      "grading": ["learn about sth 的搭配", "过去式 learned", "没有误用 knew"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她六岁时学会了游泳」，用 learn to do。",
+      "answer": "She learned to swim when she was six.",
+      "distractors": [],
+      "grading": ["learn to do sth 的句型", "过去式 learned", "没有写成 *learned swimming*（也可但次选）或 *studied to swim*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

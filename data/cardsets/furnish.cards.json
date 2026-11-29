@@ -1,0 +1,41 @@
+{
+  "headword": "furnish",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "一间空房搬进沙发、床和书桌，变得能住人——这个动词是？",
+      "answer": "furnish",
+      "distractors": [
+        { "word": "equip", "why_wrong": "equip 是配工具设备，不是摆家具" },
+        { "word": "provide", "why_wrong": "provide 泛指提供，没有「布置陈设」的画面" },
+        { "word": "build", "why_wrong": "build 是建造房子本身，不是往里摆家具" }
+      ],
+      "grading": ["是否给出 furnish", "是否体现「摆家具陈设」", "是否与 equip 的配设备义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "They ____ the flat with second-hand furniture.",
+      "answer": "furnished",
+      "distractors": [
+        { "word": "furnish", "why_wrong": "叙述过去的事，需要过去式 furnished" },
+        { "word": "equipped", "why_wrong": "equipped with furniture 不自然，家具用 furnish" },
+        { "word": "provided", "why_wrong": "provided the flat with furniture 语法可通但不如 furnished 准确" }
+      ],
+      "grading": ["furnish sth with sth 的句型", "过去式 furnished", "没有误用 equipped"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这间公寓配好了家具」，用 be furnished with。",
+      "answer": "The flat is furnished with a bed, a desk and a sofa.",
+      "distractors": [],
+      "grading": ["be furnished with 的被动结构", "过去分词 furnished", "没有写成 *is equipped with a bed*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "headword": "speed",
+  "pos_forms": [
+    { "form": "speeds", "tag": "plural" },
+    { "form": "speeded", "tag": "past" },
+    { "form": "sped", "tag": "past" },
+    { "form": "speeded", "tag": "pp" },
+    { "form": "sped", "tag": "pp" },
+    { "form": "speeding", "tag": "ing" },
+    { "form": "speeds", "tag": "3sg" }
+  ],
+  "phonetics": { "brE": "/spiːd/", "amE": "/spiːd/" },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "motion and velocity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the rate at which something moves or happens, measured as distance over time",
+      "definition_zh": "速度、速率（单位时间内走过的距离）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数/不可数",
+        "colligation": ["at speed", "at a speed of", "pick up speed", "full speed"]
+      },
+      "examples": [
+        { "en": "The car was travelling at a speed of 90 km/h.", "zh": "汽车以每小时 90 公里的速度行驶。", "context": "交通" },
+        { "en": "The train picked up speed after the station.", "zh": "火车出站后加快了速度。", "context": "旅途" }
+      ],
+      "chunks": ["at a speed of", "pick up speed", "full speed", "at speed"],
+      "translation_type": "等义词",
+      "note": "speed 是可量化的快慢数值：at a speed of 90 km/h。引申说「势头、推进力」时用 momentum 更准：The project is gaining momentum 说的是「推开了」，gaining speed 只说不慢。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to move or happen very quickly; also, to drive faster than the legal limit",
+      "definition_zh": "飞驰、超速（驾驶超过法定速度）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["speed along", "speed up", "speed through sth", "speeding ticket"]
+      },
+      "examples": [
+        { "en": "The ambulance sped through the traffic.", "zh": "救护车在车流中飞驰而过。", "context": "急救" },
+        { "en": "He was fined for speeding on the motorway.", "zh": "他因在高速公路上超速被罚款。", "context": "交通执法" }
+      ],
+      "chunks": ["speed along", "speed up", "speed through sth", "speeding ticket"],
+      "translation_type": "近义词",
+      "note": "过去式常用 sped，也可写 speeded；作「加速」讲时 speeded up 更常见。超速罚款是 speeding ticket / fine for speeding，中文「开快车」不一定违法，英文 speeding 专指超速。"
+    }
+  ],
+  "memory": {
+    "core_image": "速度表指针停在 90 那个读数上。",
+    "mnemonic": {
+      "text": "speed 的画面是仪表盘上的数字：只量快慢。momentum 的画面是推一辆 heavy cart：还管质量和方向。项目「势头起来了」是 momentum，车「开到 90」才是 speed。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["velocity", "pace", "rate"],
+      "antonyms": ["slowness"],
+      "hyponyms": ["velocity"],
+      "derivatives": ["speedy", "speeding"],
+      "root_affix": "古英语 spēd「成功、迅速」"
+    },
+    "contrast": [
+      {
+        "with": "momentum",
+        "sense_id": "s1",
+        "distinction": "speed 只是快慢的数值，momentum 还包含「质量和方向」，所以重的东西慢也照样有动量。引申义上 speed 不能替代 momentum：The campaign gained speed 只说不慢，不说「推开了」。",
+        "l1_interference": "*The project is gaining speed.*（想说势头起来了）→ The project is gaining momentum."
+      },
+      {
+        "with": "race",
+        "sense_id": "s2",
+        "distinction": "作动词时 speed 只说「飞快地移动」，可指超速（He was fined for speeding），没有对手；race 是「和……比快」或「赶时间飞奔」（He raced me to the gate）。中文「飙车」两可，英文看有没有比赛对象与违法超速。",
+        "l1_interference": "*He raced on the motorway and got a ticket.*（想说超速）→ He sped on the motorway and got a ticket."
+      },
+      {
+        "with": "pace",
+        "sense_id": "s1",
+        "distinction": "pace 是「步速、节奏」，带有主观控制的意味（set the pace / work at your own pace）；speed 是客观测出的快慢。跑步配速用 pace，仪表盘读数用 speed。",
+        "l1_interference": "*Run at your own speed.*（想说按自己的节奏）→ Run at your own pace."
+      }
+    ],
+    "difficulty": { "frequency": 1, "concreteness": 2, "spelling": 2, "semantic_transparency": 3, "interference": 3, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+2+3+3+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

@@ -1,0 +1,41 @@
+{
+  "headword": "suit",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "一件衣服的颜色和款式穿在你身上正相配，表示这种「适合某人」的动词是？",
+      "answer": "suit",
+      "distractors": [
+        { "word": "fit", "why_wrong": "fit 只讲尺寸合不合身，不讲颜色款式相配" },
+        { "word": "match", "why_wrong": "match 是两件东西彼此相配，不是「适合人」" },
+        { "word": "suit to", "why_wrong": "suit 是及物动词，直接接人，不加 to" }
+      ],
+      "grading": ["是否给出 suit", "是否体现「颜色款式适合人」", "是否与 fit 的尺寸义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This colour really ____ you.",
+      "answer": "suits",
+      "distractors": [
+        { "word": "suit", "why_wrong": "主语 this colour 是第三人称单数，需要 suits" },
+        { "word": "fits", "why_wrong": "颜色不谈合身，fit 用于尺寸" },
+        { "word": "suits to", "why_wrong": "suit 直接接宾语，不加 to" }
+      ],
+      "grading": ["sth suits sb 的句型", "第三人称单数 suits", "没有加 to"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这间会议室符合我们的需要」，用 suit。",
+      "answer": "This meeting room suits our needs.",
+      "distractors": [],
+      "grading": ["suit sth 的及物用法", "第三人称单数 suits", "没有写成 *suits to our needs*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

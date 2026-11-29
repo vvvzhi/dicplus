@@ -1,0 +1,69 @@
+{
+  "headword": "stroll",
+  "pos_forms": [
+    { "form": "strolled", "tag": "past" },
+    { "form": "strolled", "tag": "pp" },
+    { "form": "strolls", "tag": "3sg" },
+    { "form": "strolling", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/strəʊl/", "amE": "/stroʊl/" },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "movement and walking",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to walk in a slow, relaxed way, especially for pleasure",
+      "definition_zh": "漫步、闲逛（慢慢地走，没有目的地，为消遣）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["stroll along", "stroll through sth", "go for a stroll", "stroll down the street"]
+      },
+      "examples": [
+        { "en": "We strolled along the beach after dinner.", "zh": "晚饭后我们沿着海滩散步。", "context": "度假" },
+        { "en": "She strolled through the market, looking at the stalls.", "zh": "她慢悠悠地逛市场，看着各个摊位。", "context": "逛街" }
+      ],
+      "chunks": ["stroll along", "stroll through sth", "go for a stroll", "stroll down the street"],
+      "translation_type": "近义词",
+      "note": "stroll 自带「悠闲、无目的」的意味，所以不能和 fast 搭配：*strolled fast* 自相矛盾。赶时间快走用 walk fast 或 hurry。名词搭配是 go for a stroll。"
+    }
+  ],
+  "memory": {
+    "core_image": "拿着冰淇淋沿海边慢慢走，不看表。",
+    "mnemonic": {
+      "text": "stroll 和「滚」（roll）押韵：轮子慢慢滚，不赶路。它的语义里就写着「慢」和「为消遣」，所以一旦加上 fast 就自相矛盾。赶路是 walk fast / hurry，不是 stroll。",
+      "strategy": "谐音",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": ["saunter", "amble", "wander"],
+      "antonyms": ["hurry", "rush", "march"],
+      "hyponyms": [],
+      "derivatives": ["stroller"],
+      "root_affix": "17 世纪德语 strollen「闲逛」"
+    },
+    "contrast": [
+      {
+        "with": "walk",
+        "sense_id": "s1",
+        "distinction": "stroll 是悠闲地散步、没有目的地；walk 是中性的「走」，可以赶路。赶时间快走是 walk fast，不能用 stroll——stroll fast 本身自相矛盾。",
+        "l1_interference": "*We strolled fast to catch the train.* → We walked fast to catch the train."
+      },
+      {
+        "with": "wander",
+        "sense_id": "s1",
+        "distinction": "stroll 是路线清楚、心情放松的散步（沿街、沿海边）；wander 含「走岔了、迷路」的意味（wander around the old town）。中文「逛」两可，英文看有没有走丢。",
+        "l1_interference": "*We wandered along the beach happily.*（路线明确）→ We strolled along the beach happily."
+      }
+    ],
+    "difficulty": { "frequency": 3, "concreteness": 2, "spelling": 3, "semantic_transparency": 2, "interference": 3, "polysemy": 1 },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+3+2+3+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0 因词频低取 1.98d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}
