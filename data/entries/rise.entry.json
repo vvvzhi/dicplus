@@ -1,0 +1,123 @@
+{
+  "headword": "rise",
+  "pos_forms": [
+    {
+      "form": "rose",
+      "tag": "past"
+    },
+    {
+      "form": "risen",
+      "tag": "pp"
+    },
+    {
+      "form": "rising",
+      "tag": "ing"
+    },
+    {
+      "form": "rises",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/raɪz/",
+    "amE": "/raɪz/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "change and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to go up or increase in level, amount, or position, often with a concrete subject",
+      "definition_zh": "上升、上涨（物理高度的升高或数量增加，主语可具体）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "the sun rises",
+          "prices rise",
+          "rise by 10%",
+          "rise from"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The sun rises at six in winter.",
+          "zh": "冬天太阳六点升起。",
+          "context": "叙述"
+        },
+        {
+          "en": "Prices rose by ten percent.",
+          "zh": "价格上涨了百分之十。",
+          "context": "经济"
+        }
+      ],
+      "chunks": [
+        "the sun rises",
+        "prices rise",
+        "rise by 10%",
+        "rise from"
+      ],
+      "translation_type": "近义词",
+      "note": "rise 是物理上的上升（the sun rises、prices rise），可以有具体的主语；arise 只用于抽象事物的出现。"
+    }
+  ],
+  "memory": {
+    "core_image": "温度计里的水银柱一节节往上爬。",
+    "mnemonic": {
+      "text": "rise 的画面是「温度计水银柱往上爬」——具体的东西升高，太阳、价格都行。arise 是「抽象的东西冒出来」（a question arose），主语不能是太阳。中文「出现/上升」都叫升，英文看主语是具体还是抽象。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "increase",
+        "go up",
+        "climb"
+      ],
+      "antonyms": [
+        "fall",
+        "drop"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "rising"
+      ],
+      "root_affix": "rise（升起，古英语 rīsan）"
+    },
+    "contrast": [
+      {
+        "with": "arise",
+        "sense_id": "s1",
+        "distinction": "rise 是物理上的上升（the sun rises、prices rise），可以有具体的主语；arise 只用于抽象事物的出现。a question rose 不成立，the sun arose 也不是正常说法。",
+        "l1_interference": "*A new question rose after the meeting.* → A new question arose after the meeting."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -73,6 +73,7 @@ tools/batch30.json           扩展集词表（9 词 / 3 维度：到达与取�
 tools/batch31.json           扩展集词表（9 词 / 3 维度：知识与判断、转述与假装、坚持与推迟）
 tools/batch32.json           扩展集词表（9 词 / 3 维度：花费与收入、感知与理解、评价与性格）
 tools/batch33.json           扩展集词表（9 词 / 3 维度：约束与边界、数据与凭据、看法与效能）
+tools/batch34.json           扩展集词表（9 词 / 3 维度：动作与方向、变化与状态、言语与态度）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -114,6 +115,7 @@ node tools/sample.js --list tools/batch30.json --min-coverage 100  # 第三十�
 node tools/sample.js --list tools/batch31.json --min-coverage 100  # 第三十一批 9 词
 node tools/sample.js --list tools/batch32.json --min-coverage 100  # 第三十二批 9 词
 node tools/sample.js --list tools/batch33.json --min-coverage 100  # 第三十三批 9 词
+node tools/sample.js --list tools/batch34.json --min-coverage 100  # 第三十四批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -125,9 +127,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三十五条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三十六条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -149,7 +151,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（四十六处值得注意的地方）
+## 设计取舍（四十七处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -717,6 +719,18 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     `view` 是中性视角（point of view），`insight` 则预设你看到了别人没看到的那一层，是夸人。
     `efficient` 说的是投入产出比（省一半电），`effective` 说的是确实达到效果；有效可以费钱，
     高效也可能达不到目的。中文「有效」两个意思都管，英文分结果和成本。
+
+47. **「拉、追、取」各有别的说法在旁边** 第三十四批补动作词：`pull` 是通用的拉，
+    `draw` 平稳从容（拉窗帘），`drag` 拖重物磨蹭；`chase` 及物、强调追上抓住，`run after`
+    可以只是跟着跑；取钱 `withdraw` 美式常用，`draw on` 却是「动用存款」，介词一换意思就变。
+    中文「拉/追/取」都不挑词，英文按力度、是否及物、介词分。
+    第二条是**「上升」的主语决定动词**：`rise` 主语可以是太阳、价格（具体），`arise` 只用于
+    抽象事物出现（a question arose）；`happen` 中性记录发生什么，`go on` 带关切或质问；
+    `stagnant` 是带贬义的停滞（死水、死气沉沉的经济），`stationary` 只是没变。
+    第三条是**「说好话/坏话」也有语域**：`praise` 是正式公开表扬，`compliment` 是私人一句客气话；
+    `condemn` 是正式公开谴责，`damn` 只活在 damning evidence 这类固定搭配里；
+    `publicity` 中性让人知道（新机宣传也能用），`propaganda` 一定贬义、操纵立场。
+    中文「夸/骂/宣传」不分正式私人、中性贬义，英文分。
 
 ## 扩展方向
 

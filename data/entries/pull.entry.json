@@ -1,0 +1,116 @@
+{
+  "headword": "pull",
+  "pos_forms": [
+    {
+      "form": "pulled",
+      "tag": "past"
+    },
+    {
+      "form": "pulling",
+      "tag": "ing"
+    },
+    {
+      "form": "pulls",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/pʊl/",
+    "amE": "/pʊl/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "movement and force",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to move something towards yourself or in the direction of the person applying force",
+      "definition_zh": "拉、拖（通用的用力使物体朝自己方向移动）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "pull the door",
+          "pull sb towards",
+          "pull out",
+          "pull a chair"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He pulled the chair closer to the table.",
+          "zh": "他把椅子拉近桌子。",
+          "context": "日常"
+        },
+        {
+          "en": "She pulled the door open.",
+          "zh": "她把门拉开。",
+          "context": "动作"
+        }
+      ],
+      "chunks": [
+        "pull the door",
+        "pull sb towards",
+        "pull out",
+        "pull a chair"
+      ],
+      "translation_type": "近义词",
+      "note": "pull 是通用词，什么力都行；draw 偏平稳、从容地拉（拉窗帘、拉椅子），拖重物磨蹭地拉是 drag。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只手朝自己这边拽一根绳子。",
+    "mnemonic": {
+      "text": "pull 的画面是「一只手朝自己这边拽绳子」——什么力、什么质感都可以。draw 是「平稳从容地拉」（draw the curtains），drag 是「拖着重物磨蹭地拉」。中文「拉」一个字，英文按力度和质感分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "draw",
+        "drag",
+        "haul"
+      ],
+      "antonyms": [
+        "push"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "pull（拉，古英语 pullian）"
+    },
+    "contrast": [
+      {
+        "with": "draw",
+        "sense_id": "s1",
+        "distinction": "pull 是通用词，什么力都行；draw 偏平稳、从容地拉（拉窗帘、拉椅子），拖重物磨蹭地拉是 drag。He pulled the curtains 不如 He drew the curtains 自然。",
+        "l1_interference": "*He pulled the curtains before bed.* → He drew the curtains before bed."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

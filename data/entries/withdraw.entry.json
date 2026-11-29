@@ -1,0 +1,122 @@
+{
+  "headword": "withdraw",
+  "pos_forms": [
+    {
+      "form": "withdrew",
+      "tag": "past"
+    },
+    {
+      "form": "withdrawn",
+      "tag": "pp"
+    },
+    {
+      "form": "withdrawing",
+      "tag": "ing"
+    },
+    {
+      "form": "withdraws",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/wɪðˈdrɔː/",
+    "amE": "/wɪðˈdrɔː/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "movement and force",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to take money out of an account; also, to remove yourself or a statement from a situation",
+      "definition_zh": "取出（钱）、撤回（人或话）：美式取钱常用词",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "withdraw money",
+          "withdraw from",
+          "withdraw a statement",
+          "withdraw troops"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I withdrew 200 pounds from my account.",
+          "zh": "我从账户里取了二百英镑。",
+          "context": "银行"
+        },
+        {
+          "en": "He withdrew his earlier comment.",
+          "zh": "他收回了先前的话。",
+          "context": "正式"
+        }
+      ],
+      "chunks": [
+        "withdraw money",
+        "withdraw from",
+        "withdraw a statement",
+        "withdraw troops"
+      ],
+      "translation_type": "近义词",
+      "note": "取钱英式常用 draw (out)，美式常用 withdraw；两者都对，但 draw on 是「动用存款」，介词不同意思也不同。"
+    }
+  ],
+  "memory": {
+    "core_image": "手从钱夹里抽出一张钞票，账户少了一笔。",
+    "mnemonic": {
+      "text": "withdraw 的画面是「从账户里抽出钱，余额少了」——取钱这个动作，美式爱用。英式说 draw (out)。注意 draw on 是「动用存款」，介词一换意思就变，不能说 draw on 200 pounds 表示取出。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "draw out",
+        "remove",
+        "retreat"
+      ],
+      "antonyms": [
+        "deposit"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "withdrawal"
+      ],
+      "root_affix": "with-（回、反）+ draw（拉）→ 往回拉出"
+    },
+    "contrast": [
+      {
+        "with": "draw",
+        "sense_id": "s1",
+        "distinction": "取钱英式常用 draw (out)，美式常用 withdraw；两者都对，但 draw on 是「动用存款」，介词不同意思也不同。I drew on 200 pounds 是错的。",
+        "l1_interference": "*I drew on 200 pounds from my account.* → I drew 200 pounds from my account. / I withdrew 200 pounds from my account."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+1+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

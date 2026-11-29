@@ -1,0 +1,116 @@
+{
+  "headword": "stagnant",
+  "pos_forms": [
+    {
+      "form": "more stagnant",
+      "tag": "comp"
+    },
+    {
+      "form": "most stagnant",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈstæɡnənt/",
+    "amE": "/ˈstæɡnənt/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "change and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "not moving, developing, or changing; noticeably inactive and usually bad",
+      "definition_zh": "停滞的、死气沉沉的（不流动、不发展，明显贬义）",
+      "register": [
+        "贬"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "stagnant water",
+          "a stagnant economy",
+          "remain stagnant",
+          "stagnant growth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The pond was covered with stagnant water.",
+          "zh": "池塘里是一潭死水。",
+          "context": "描写"
+        },
+        {
+          "en": "Sales were stagnant and everyone was worried.",
+          "zh": "销售停滞，大家都很担心。",
+          "context": "商务"
+        }
+      ],
+      "chunks": [
+        "stagnant water",
+        "a stagnant economy",
+        "remain stagnant",
+        "stagnant growth"
+      ],
+      "translation_type": "近义词",
+      "note": "stagnant 是「停滞的、不流动的」，带明显贬义（stagnant water 死水，stagnant economy 死气沉沉）；stationary 中性，只是说数量没变。"
+    }
+  ],
+  "memory": {
+    "core_image": "一潭泛着绿藻的死水。",
+    "mnemonic": {
+      "text": "stagnant 的画面是「一潭泛绿藻的死水」——不动还发臭，贬义。stationary 是「数量没变」，中性描述；steady 是「稳定地持续」，还在涨。中文「停滞」看着中性，英文用 stagnant 就是在批评。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "still",
+        "inactive",
+        "idle"
+      ],
+      "antonyms": [
+        "flowing",
+        "dynamic"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "stagnate",
+        "stagnation"
+      ],
+      "root_affix": "stagn（站住、停滞，拉丁语 stagnum 死水）"
+    },
+    "contrast": [
+      {
+        "with": "stationary",
+        "sense_id": "s1",
+        "distinction": "stagnant 是停滞不流动，带明显贬义（stagnant water 死水、stagnant economy 死气沉沉）；stationary 中性，只是说数量没变。Sales were stationary 是描述，stagnant 是批评。",
+        "l1_interference": "*Sales were stationary and everyone was worried.*（想说情况糟糕）→ Sales were stagnant and everyone was worried."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+1+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

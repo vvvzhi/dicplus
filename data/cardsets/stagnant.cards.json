@@ -1,0 +1,71 @@
+{
+  "headword": "stagnant",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一潭泛着绿藻的死水」——停滞不流动、明显贬义的形容词是？",
+      "answer": "stagnant",
+      "distractors": [
+        {
+          "word": "stationary",
+          "why_wrong": "stationary 只是数量没变，中性描述，不含贬义"
+        },
+        {
+          "word": "steady",
+          "why_wrong": "steady 是稳定地持续，往往还在涨"
+        },
+        {
+          "word": "still",
+          "why_wrong": "still 是静止不动，不表停滞不发展的贬义"
+        }
+      ],
+      "grading": [
+        "是否给出 stagnant",
+        "是否体现贬义停滞",
+        "是否与 stationary 的中性区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The pond was covered with ____ water.",
+      "answer": "stagnant",
+      "distractors": [
+        {
+          "word": "stationary",
+          "why_wrong": "stationary water 只说水没动；发绿藻的死水是 stagnant water"
+        },
+        {
+          "word": "still",
+          "why_wrong": "still water 是平静的水，没有死水的贬义"
+        },
+        {
+          "word": "steady",
+          "why_wrong": "steady water 不成立；steady 修饰持续的增长"
+        }
+      ],
+      "grading": [
+        "stagnant water 的固定搭配",
+        "贬义死水",
+        "没有写成 still"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「销售停滞，大家都很担心」，用 stagnant。",
+      "answer": "Sales were stagnant and everyone was worried.",
+      "distractors": [],
+      "grading": [
+        "stagnant 作表语",
+        "贬义停滞",
+        "没有写成 stationary"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

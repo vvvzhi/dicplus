@@ -1,0 +1,71 @@
+{
+  "headword": "condemn",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「盖着章的公开声明写着强烈谴责」——正式公开反对的及物动词是？",
+      "answer": "condemn",
+      "distractors": [
+        {
+          "word": "damn",
+          "why_wrong": "damn 作动词几乎只活在 damning evidence 这类搭配里，不用作日常谴责"
+        },
+        {
+          "word": "praise",
+          "why_wrong": "praise 是表扬，方向相反"
+        },
+        {
+          "word": "criticize",
+          "why_wrong": "criticize 是一般批评，语气与正式程度都低于 condemn"
+        }
+      ],
+      "grading": [
+        "是否给出 condemn",
+        "是否体现正式公开谴责",
+        "是否与 damn 的固定搭配区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The government ____ the attack.",
+      "answer": "condemned",
+      "distractors": [
+        {
+          "word": "damned",
+          "why_wrong": "damned the attack 不自然；正式谴责用 condemned"
+        },
+        {
+          "word": "criticized",
+          "why_wrong": "criticized the attack 偏一般评论；政府声明确认用 condemned"
+        },
+        {
+          "word": "praised",
+          "why_wrong": "praised the attack 意思完全相反"
+        }
+      ],
+      "grading": [
+        "condemn + 事件",
+        "过去式 condemned",
+        "没有写成 damned"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「政府谴责了这次袭击」，用 condemn。",
+      "answer": "The government condemned the attack.",
+      "distractors": [],
+      "grading": [
+        "condemned + 宾语",
+        "正式公开谴责",
+        "没有写成 damned"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "publicity",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「新品海报贴满街角，只为让人知道」——中性表「宣传、曝光」的名词是？",
+      "answer": "publicity",
+      "distractors": [
+        {
+          "word": "propaganda",
+          "why_wrong": "propaganda 是贬义，指为操纵立场传播的片面信息"
+        },
+        {
+          "word": "secrecy",
+          "why_wrong": "secrecy 是保密，与让人知道相反"
+        },
+        {
+          "word": "reputation",
+          "why_wrong": "reputation 是名声，不表让人知道的推广动作"
+        }
+      ],
+      "grading": [
+        "是否给出 publicity",
+        "是否体现中性让人知道",
+        "是否与 propaganda 的贬义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company planned a ____ campaign for the new phone.",
+      "answer": "publicity",
+      "distractors": [
+        {
+          "word": "propaganda",
+          "why_wrong": "propaganda campaign 带操纵立场贬义；新品推广用 publicity campaign"
+        },
+        {
+          "word": "secret",
+          "why_wrong": "secret campaign 与推广目的相反"
+        },
+        {
+          "word": "public",
+          "why_wrong": "public 是形容词，publicity campaign 才表宣传活动"
+        }
+      ],
+      "grading": [
+        "publicity campaign 的搭配",
+        "中性推广",
+        "没有写成 propaganda"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说『这家公司新手机宣传做得很成功』，用 publicity。",
+      "answer": "The company's publicity for the new phone worked well.",
+      "distractors": [],
+      "grading": [
+        "publicity for sth",
+        "中性宣传",
+        "没有写成 propaganda"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

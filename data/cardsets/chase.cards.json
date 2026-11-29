@@ -1,0 +1,71 @@
+{
+  "headword": "chase",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「撒腿在后面追，手已经伸出去」——直接接对象、强调追上的动词是？",
+      "answer": "chase",
+      "distractors": [
+        {
+          "word": "follow",
+          "why_wrong": "follow 是跟随，不强调追上抓住的意图"
+        },
+        {
+          "word": "run after",
+          "why_wrong": "run after 是「朝目标方向跟着跑」，未必追上，且是短语"
+        },
+        {
+          "word": "flee",
+          "why_wrong": "flee 是逃跑，与追赶方向相反"
+        }
+      ],
+      "grading": [
+        "是否给出 chase",
+        "是否体现及物追上",
+        "是否与 follow 的跟随义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ the thief but could not catch him.",
+      "answer": "chased",
+      "distractors": [
+        {
+          "word": "chased after",
+          "why_wrong": "chase 是及物动词，chased after the thief 冗余"
+        },
+        {
+          "word": "followed",
+          "why_wrong": "followed the thief 只是跟着，不突出追捕"
+        },
+        {
+          "word": "ran",
+          "why_wrong": "ran the thief 不成立；run 表追要用 run after"
+        }
+      ],
+      "grading": [
+        "chase + 对象",
+        "过去式 chased",
+        "没有与 after 叠用"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他追那个小偷，但没追上」，用 chase。",
+      "answer": "He chased the thief but could not catch him.",
+      "distractors": [],
+      "grading": [
+        "chased + 宾语",
+        "追捕语义",
+        "没有写成 chased after"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

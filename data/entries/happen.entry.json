@@ -1,0 +1,116 @@
+{
+  "headword": "happen",
+  "pos_forms": [
+    {
+      "form": "happened",
+      "tag": "past"
+    },
+    {
+      "form": "happening",
+      "tag": "ing"
+    },
+    {
+      "form": "happens",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈhæpən/",
+    "amE": "/ˈhæpən/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "change and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to take place or occur, especially without being planned; what is the current situation",
+      "definition_zh": "发生、进行（问进展时中性；What's happening 不带情绪）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "what happened",
+          "happen to sb",
+          "it happened that",
+          "as it happens"
+        ]
+      },
+      "examples": [
+        {
+          "en": "What's happening with the project?",
+          "zh": "项目现在进展如何？",
+          "context": "正式询问"
+        },
+        {
+          "en": "I do not know what happened.",
+          "zh": "我不知道发生了什么。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "what happened",
+        "happen to sb",
+        "it happened that",
+        "as it happens"
+      ],
+      "translation_type": "近义词",
+      "note": "What's going on 口语、带关切或质问；What's happening 中性、只是问进展。正式报告用 What is happening。"
+    }
+  ],
+  "memory": {
+    "core_image": "日历上一格写着「今日无事」，只是记录发生什么。",
+    "mnemonic": {
+      "text": "happen 的画面是「日历上一格写着今日无事」——中性记录发生了什么。going on 是「凑过去问怎么了」，口语、带关切或质问。中文「怎么了」两种语气都有，英文看你要的是进展还是情绪。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "occur",
+        "take place",
+        "go on"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "happening"
+      ],
+      "root_affix": "hap（机会、运气）+ -pen（动词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "go on",
+        "sense_id": "s1",
+        "distinction": "What's going on 口语、带关切或质问；What's happening 中性、只是问进展。正式报告用 What is happening，不用 What's going on。",
+        "l1_interference": "*What is going on with the project?* 对上级略显质问 → What is happening with the project? / What is the current status of the project?"
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

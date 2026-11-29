@@ -1,0 +1,71 @@
+{
+  "headword": "withdraw",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「从账户里抽出钱，余额少了」——美式取钱常用、正式语域的动词是？",
+      "answer": "withdraw",
+      "distractors": [
+        {
+          "word": "deposit",
+          "why_wrong": "deposit 是存钱进去，与取钱方向相反"
+        },
+        {
+          "word": "draw on",
+          "why_wrong": "draw on 是动用存款，不是取出；介词不同意思不同"
+        },
+        {
+          "word": "remove",
+          "why_wrong": "remove 是一般移走，不专指从账户取钱"
+        }
+      ],
+      "grading": [
+        "是否给出 withdraw",
+        "是否体现从账户取出",
+        "是否与 draw on 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ 200 pounds from my account.",
+      "answer": "withdrew",
+      "distractors": [
+        {
+          "word": "withdraw",
+          "why_wrong": "叙述过去的一次取款，应用过去式 withdrew"
+        },
+        {
+          "word": "drew on",
+          "why_wrong": "drew on 200 pounds 是错误表达；draw on 表动用，不表取出"
+        },
+        {
+          "word": "deposited",
+          "why_wrong": "deposited 是存钱，方向相反"
+        }
+      ],
+      "grading": [
+        "withdraw + 金额 + from",
+        "过去式 withdrew",
+        "没有误用 drew on"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我从账户里取了二百英镑」，用 withdraw。",
+      "answer": "I withdrew 200 pounds from my account.",
+      "distractors": [],
+      "grading": [
+        "withdrew + 金额 + from",
+        "取款语义",
+        "没有写成 deposited"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

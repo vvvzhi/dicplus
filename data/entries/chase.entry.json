@@ -1,0 +1,117 @@
+{
+  "headword": "chase",
+  "pos_forms": [
+    {
+      "form": "chased",
+      "tag": "past"
+    },
+    {
+      "form": "chasing",
+      "tag": "ing"
+    },
+    {
+      "form": "chases",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/tʃeɪs/",
+    "amE": "/tʃeɪs/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "movement and force",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to run after someone or something in order to catch them",
+      "definition_zh": "追赶、追逐（及物动词，直接接对象，强调追上抓住）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "chase the thief",
+          "chase after",
+          "chase a dream",
+          "chase sb away"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He chased the thief but could not catch him.",
+          "zh": "他追那个小偷，但没追上。",
+          "context": "叙述"
+        },
+        {
+          "en": "The dog chased the cat across the garden.",
+          "zh": "狗追着猫穿过花园。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "chase the thief",
+        "chase after",
+        "chase a dream",
+        "chase sb away"
+      ],
+      "translation_type": "近义词",
+      "note": "chase 是及物动词，直接接追赶对象（chase the dog）；run after / go after 是短语，after 引出目标。chase 更强调追上并抓住。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人撒开腿在后面追，手已经伸出去。",
+    "mnemonic": {
+      "text": "chase 的画面是「撒腿在后面追，手已经伸出去」——目标直接接在动词后（chase the thief）。run after 只是「朝目标方向跟着跑」，未必追上。中文「追」一个字，英文按是否及物、是否强调抓到分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "pursue",
+        "run after",
+        "follow"
+      ],
+      "antonyms": [
+        "flee",
+        "escape"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "chase（追逐，古法语 chacier）"
+    },
+    "contrast": [
+      {
+        "with": "after",
+        "sense_id": "s1",
+        "distinction": "chase 是及物动词，直接接追赶对象（chase the dog）；run after / go after 是短语，after 引出目标。chase 更强调追上并抓住，run after 可以只是跟着跑。",
+        "l1_interference": "*He chased after the thief.* → He chased the thief. / He ran after the thief."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(2+1+2+2+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

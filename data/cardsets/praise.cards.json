@@ -1,0 +1,71 @@
+{
+  "headword": "praise",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「老师在全班面前竖大拇指」——正式或公开认可的「表扬」是？",
+      "answer": "praise",
+      "distractors": [
+        {
+          "word": "compliment",
+          "why_wrong": "compliment 是一句客气好听的私话，语体更轻"
+        },
+        {
+          "word": "criticize",
+          "why_wrong": "criticize 是批评，与表扬相反"
+        },
+        {
+          "word": "flatter",
+          "why_wrong": "flatter 是奉承，带贬义，不是真诚表扬"
+        }
+      ],
+      "grading": [
+        "是否给出 praise",
+        "是否体现正式公开认可",
+        "是否与 compliment 的私人语气区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The teacher ____ her for the essay in class.",
+      "answer": "praised",
+      "distractors": [
+        {
+          "word": "complimented",
+          "why_wrong": "complimented her for the essay in class 偏私人夸奖；课堂公开认可用 praised"
+        },
+        {
+          "word": "flattered",
+          "why_wrong": "flattered 是奉承，贬义，不是老师表扬"
+        },
+        {
+          "word": "criticized",
+          "why_wrong": "criticized 是批评，意思相反"
+        }
+      ],
+      "grading": [
+        "praise sb for sth 的结构",
+        "正式公开认可",
+        "没有写成 complimented"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「老师在课上表扬了她的作文」，用 praise。",
+      "answer": "The teacher praised her for the essay in class.",
+      "distractors": [],
+      "grading": [
+        "praised sb for sth",
+        "公开表扬",
+        "没有写成 complimented"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "pull",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一只手朝自己这边拽绳子」——通用表「拉、拖」的动词是？",
+      "answer": "pull",
+      "distractors": [
+        {
+          "word": "draw",
+          "why_wrong": "draw 偏平稳从容地拉（拉窗帘）；通用用力用 pull"
+        },
+        {
+          "word": "push",
+          "why_wrong": "push 是推，方向与拉相反"
+        },
+        {
+          "word": "drag",
+          "why_wrong": "drag 是拖着重物磨蹭地拉，含费力拖拉的质感"
+        }
+      ],
+      "grading": [
+        "是否给出 pull",
+        "是否体现朝自己方向拉",
+        "是否与 draw 的从容义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ the chair closer to the table.",
+      "answer": "pulled",
+      "distractors": [
+        {
+          "word": "drew",
+          "why_wrong": "drew 偏从容地拉窗帘、抽屉；搬椅子这种普通用力拉用 pulled"
+        },
+        {
+          "word": "pushed",
+          "why_wrong": "pushed the chair closer 是推过去，方向相反"
+        },
+        {
+          "word": "dragged",
+          "why_wrong": "dragged 暗示拖着重物磨蹭，椅子近一点用 pulled 更自然"
+        }
+      ],
+      "grading": [
+        "pull + 宾语 + closer 的结构",
+        "过去式 pulled",
+        "没有写成 pushed"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他把椅子拉近桌子」，用 pull。",
+      "answer": "He pulled the chair closer to the table.",
+      "distractors": [],
+      "grading": [
+        "pulled + 宾语 + closer",
+        "拉的方向",
+        "没有写成 pushed"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

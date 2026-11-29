@@ -1,0 +1,71 @@
+{
+  "headword": "happen",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「日历上一格写着今日无事」——中性记录「发生了什么」的动词是？",
+      "answer": "happen",
+      "distractors": [
+        {
+          "word": "go on",
+          "why_wrong": "What's going on 口语、带关切或质问；中性问进展用 happen"
+        },
+        {
+          "word": "occur",
+          "why_wrong": "occur 更正式书面；日常问发生什么用 happen"
+        },
+        {
+          "word": "appear",
+          "why_wrong": "appear 是出现或显得，不表事件发生"
+        }
+      ],
+      "grading": [
+        "是否给出 happen",
+        "是否体现中性发生",
+        "是否与 go on 的情绪义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I do not know what ____.",
+      "answer": "happened",
+      "distractors": [
+        {
+          "word": "happens",
+          "why_wrong": "不知道已经发生了什么，应用过去式 happened"
+        },
+        {
+          "word": "goes on",
+          "why_wrong": "what goes on 带口语关切语气；中性叙述用 happened"
+        },
+        {
+          "word": "occurred",
+          "why_wrong": "occurred 太正式；日常叙述用 happened"
+        }
+      ],
+      "grading": [
+        "what happened 的固定表达",
+        "过去式 happened",
+        "没有写成 goes on"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说『项目现在进展如何』，用 happening。",
+      "answer": "What's happening with the project?",
+      "distractors": [],
+      "grading": [
+        "What's happening 的中性语气",
+        "问进展",
+        "没有写成 going on"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

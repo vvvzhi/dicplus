@@ -1,0 +1,71 @@
+{
+  "headword": "rise",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「温度计的水银柱往上爬」——具体事物上升、数量增加的动词是？",
+      "answer": "rise",
+      "distractors": [
+        {
+          "word": "arise",
+          "why_wrong": "arise 只用于抽象事物出现（a question arose），主语不能是太阳"
+        },
+        {
+          "word": "fall",
+          "why_wrong": "fall 是下降，方向相反"
+        },
+        {
+          "word": "raise",
+          "why_wrong": "raise 是及物动词，需要宾语；日出、涨价是不及物的 rise"
+        }
+      ],
+      "grading": [
+        "是否给出 rise",
+        "是否体现具体上升",
+        "是否与 arise 的抽象义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Prices ____ by ten percent last year.",
+      "answer": "rose",
+      "distractors": [
+        {
+          "word": "arose",
+          "why_wrong": "arose 用于抽象问题出现；价格上涨是 rose"
+        },
+        {
+          "word": "raised",
+          "why_wrong": "raised 是及物，需要有人抬高价格；prices 自己做主语用 rose"
+        },
+        {
+          "word": "rise",
+          "why_wrong": "last year 指过去，应用过去式 rose"
+        }
+      ],
+      "grading": [
+        "rise by + 幅度",
+        "过去式 rose",
+        "没有写成 arose"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「价格上涨了百分之十」，用 rise。",
+      "answer": "Prices rose by ten percent.",
+      "distractors": [],
+      "grading": [
+        "rose by + 幅度",
+        "具体数量上涨",
+        "没有写成 arose"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

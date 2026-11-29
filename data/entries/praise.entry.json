@@ -1,0 +1,118 @@
+{
+  "headword": "praise",
+  "pos_forms": [
+    {
+      "form": "praised",
+      "tag": "past"
+    },
+    {
+      "form": "praising",
+      "tag": "ing"
+    },
+    {
+      "form": "praises",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/preɪz/",
+    "amE": "/preɪz/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "speech and attitude",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to express approval or admiration, especially formally or publicly",
+      "definition_zh": "表扬、称赞（正式或公开的认可）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "praise sb for sth",
+          "be praised as",
+          "praise the efforts",
+          "in praise of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The teacher praised her for the essay in class.",
+          "zh": "老师在课上表扬了她的作文。",
+          "context": "教育"
+        },
+        {
+          "en": "He was praised as a hero.",
+          "zh": "他被称赞为英雄。",
+          "context": "报道"
+        }
+      ],
+      "chunks": [
+        "praise sb for sth",
+        "be praised as",
+        "praise the efforts",
+        "in praise of"
+      ],
+      "translation_type": "近义词",
+      "note": "praise 是「表扬、称赞」，可指正式或公开的认可；compliment 更常见为一句客气好听的话，语体更轻、更私人。"
+    }
+  ],
+  "memory": {
+    "core_image": "老师在全班面前竖起大拇指。",
+    "mnemonic": {
+      "text": "praise 的画面是「老师在全班面前竖大拇指」——正式、公开的认可。compliment 是「邻居夸你外套好看」，一句客气好听的私话。中文「夸」两级都管，英文按公开还是私下分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "compliment",
+        "applaud",
+        "commend"
+      ],
+      "antonyms": [
+        "criticize"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "praiseworthy"
+      ],
+      "root_affix": "praise（称赞，古法语 preisier 估价）"
+    },
+    "contrast": [
+      {
+        "with": "compliment",
+        "sense_id": "s1",
+        "distinction": "praise 是表扬、称赞，可指正式或公开的认可；compliment 更常见为一句客气好听的话，语体更轻、更私人。老师表扬用 praise，邻居夸外套用 compliment。",
+        "l1_interference": "*The teacher gave her a compliment for the essay in class.*（正式表扬）→ The teacher praised her for the essay in class."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
