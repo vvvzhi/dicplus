@@ -1,0 +1,71 @@
+{
+  "headword": "propagate",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一粒种子落进土里，长出一片新的」——中性传播观点、疾病、植物的动词是？",
+      "answer": "propagate",
+      "distractors": [
+        {
+          "word": "propaganda",
+          "why_wrong": "propaganda 是名词且贬义，不能作谓语"
+        },
+        {
+          "word": "promote",
+          "why_wrong": "promote 偏推广商品或提拔，不用于疾病植物"
+        },
+        {
+          "word": "announce",
+          "why_wrong": "announce 是宣布一次，不表持续扩散"
+        }
+      ],
+      "grading": [
+        "是否给出 propagate",
+        "是否体现中性扩散",
+        "是否与 propaganda 的词性区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "They ____ the idea through posters.",
+      "answer": "propagate",
+      "distractors": [
+        {
+          "word": "propaganda",
+          "why_wrong": "propaganda 是名词，不能作谓语"
+        },
+        {
+          "word": "announce",
+          "why_wrong": "announce 是宣布，不表通过海报持续传播"
+        },
+        {
+          "word": "propagates",
+          "why_wrong": "They 是复数，谓语用原形 propagate"
+        }
+      ],
+      "grading": [
+        "propagate + 观点作宾语",
+        "主谓一致",
+        "没有当成名词 propaganda"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他们通过海报传播这个想法」，用 propagate。",
+      "answer": "They propagate the idea through posters.",
+      "distractors": [],
+      "grading": [
+        "propagate + 宾语",
+        "中性传播",
+        "没有写成 propaganda"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "headword": "deter",
+  "pos_forms": [
+    {
+      "form": "deterred",
+      "tag": "past"
+    },
+    {
+      "form": "deterring",
+      "tag": "ing"
+    },
+    {
+      "form": "deters",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dɪˈtɜː(r)/",
+    "amE": "/dɪˈtɜːr/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "stopping and enforcement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to make someone decide not to do something, especially by showing that the result would be bad",
+      "definition_zh": "威慑、阻止（用后果吓退某人，正式语域）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "deter sb from doing",
+          "deter crime",
+          "deter attackers",
+          "a deterrent effect"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The high price deterred him from buying.",
+          "zh": "高价让他打消了买的念头。",
+          "context": "日常"
+        },
+        {
+          "en": "Cameras help deter crime.",
+          "zh": "摄像头有助于震慑犯罪。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "deter sb from doing",
+        "deter crime",
+        "deter attackers",
+        "a deterrent effect"
+      ],
+      "translation_type": "近义词",
+      "note": "deter 是「（用威慑）阻止某人做某事」，宾语后接 from doing，语气正式、带威慑意味；put off 只是让人不想做，语气轻得多。"
+    }
+  ],
+  "memory": {
+    "core_image": "一块写着「内有监控」的牌子挂在门口。",
+    "mnemonic": {
+      "text": "deter 的画面是「门口挂着内有监控的牌子」——用后果把人吓退，正式、带威慑。put off 是「这味道闻着就不想吃了」，只是让人没兴致，语气轻。中文「劝退」两种都有，英文一个靠威慢一个靠扫兴。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "discourage",
+        "prevent",
+        "dissuade"
+      ],
+      "antonyms": [
+        "encourage",
+        "tempt"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "deterrent",
+        "deterrence"
+      ],
+      "root_affix": "de-（离）+ ter（吓，拉丁语 terrere）→ 吓走"
+    },
+    "contrast": [
+      {
+        "with": "put off",
+        "sense_id": "s1",
+        "distinction": "deter 是用威慑阻止某人做某事，宾语后接 from doing，语气正式；put off 只是让人不想做，语气轻得多。The high price put him off buying 与 deterred him from buying 都通，但后者更像威慑。",
+        "l1_interference": "*The high price put off him from buying.* → The high price put him off buying. / The high price deterred him from buying."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+1+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

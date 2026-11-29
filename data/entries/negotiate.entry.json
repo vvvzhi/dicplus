@@ -1,0 +1,119 @@
+{
+  "headword": "negotiate",
+  "pos_forms": [
+    {
+      "form": "negotiated",
+      "tag": "past"
+    },
+    {
+      "form": "negotiating",
+      "tag": "ing"
+    },
+    {
+      "form": "negotiates",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/nɪˈɡəʊʃieɪt/",
+    "amE": "/nɪˈɡoʊʃieɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "bargaining and spreading",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to discuss something formally in order to reach an agreement, as with a contract, treaty, or salary",
+      "definition_zh": "谈判、协商（正式场合，围绕合同、条约、薪资达成协议）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "negotiate a contract",
+          "negotiate with sb",
+          "negotiate a deal",
+          "negotiate over"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The union negotiated the new contract for three weeks.",
+          "zh": "工会为新合同谈了三个星期。",
+          "context": "职场"
+        },
+        {
+          "en": "They are negotiating with the supplier.",
+          "zh": "他们正在和供应商谈判。",
+          "context": "商务"
+        }
+      ],
+      "chunks": [
+        "negotiate a contract",
+        "negotiate with sb",
+        "negotiate a deal",
+        "negotiate over"
+      ],
+      "translation_type": "近义词",
+      "note": "negotiate 用于正式谈判（合同、条约、薪资），bargain 只围绕价钱或条件来回争；bargain 作砍价时一般不带宾语。"
+    }
+  ],
+  "memory": {
+    "core_image": "长桌两边各坐一排人，中间摊着合同草稿。",
+    "mnemonic": {
+      "text": "negotiate 的画面是「长桌两边各坐一排人，中间摊着合同」——正式、有议题、要签东西。bargain 是「菜市场为一斤菜来回砍价」，只围绕价钱，且一般不带宾语。中文「谈」两个都能用，英文看场合正式不正式。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "bargain",
+        "discuss",
+        "mediate"
+      ],
+      "antonyms": [
+        "dictate"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "negotiation",
+        "negotiator"
+      ],
+      "root_affix": "neg-（不）+ oti（闲）+ -ate → 不得闲，来回周旋"
+    },
+    "contrast": [
+      {
+        "with": "bargain",
+        "sense_id": "s1",
+        "distinction": "negotiate 用于正式谈判（合同、条约、薪资），bargain 只围绕价钱或条件来回争，作砍价时一般不带宾语，要说 bargain with sb over sth。",
+        "l1_interference": "*The union bargained the new contract for three weeks.* → The union negotiated the new contract for three weeks."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+1+3+2+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "promotion",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「货架挂满买一送一的黄标签」——为自家商品造势、受益方是自己的名词是？",
+      "answer": "promotion",
+      "distractors": [
+        {
+          "word": "advocacy",
+          "why_wrong": "advocacy 是为他人主张或群体争取，受益方不是自己"
+        },
+        {
+          "word": "propaganda",
+          "why_wrong": "propaganda 是贬义操纵立场，不指正常促销"
+        },
+        {
+          "word": "publicity",
+          "why_wrong": "publicity 只是让人知道，不一定为卖货"
+        }
+      ],
+      "grading": [
+        "是否给出 promotion",
+        "是否体现自家受益",
+        "是否与 advocacy 的公益义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The store is running a sales ____ this week.",
+      "answer": "promotion",
+      "distractors": [
+        {
+          "word": "advocacy",
+          "why_wrong": "sales advocacy 不成立；促销活动是 sales promotion"
+        },
+        {
+          "word": "propaganda",
+          "why_wrong": "sales propaganda 贬义且不地道"
+        },
+        {
+          "word": "promote",
+          "why_wrong": "promote 是动词，sales 后需要名词"
+        }
+      ],
+      "grading": [
+        "sales promotion 的搭配",
+        "促销义",
+        "没有写成 advocacy"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这家公司新手机的推广铺天盖地」，用 promotion。",
+      "answer": "The company's promotion of its new phone was everywhere.",
+      "distractors": [],
+      "grading": [
+        "promotion of sth",
+        "自家商品宣传",
+        "没有写成 advocacy"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

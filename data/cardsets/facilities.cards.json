@@ -1,0 +1,71 @@
+{
+  "headword": "facilities",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一片场地排着篮球架、单杠和更衣室」——可数的成套配备、服务是？",
+      "answer": "facilities",
+      "distractors": [
+        {
+          "word": "furniture",
+          "why_wrong": "furniture 不可数，指家具桌子椅子，不是运动场地配备"
+        },
+        {
+          "word": "equipment",
+          "why_wrong": "equipment 指器材总体，不包含场馆服务"
+        },
+        {
+          "word": "device",
+          "why_wrong": "device 是单个小装置，不指成套场地"
+        }
+      ],
+      "grading": [
+        "是否给出 facilities",
+        "是否体现成套配备与服务",
+        "是否与 furniture 的家具义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The hotel has excellent sports ____.",
+      "answer": "facilities",
+      "distractors": [
+        {
+          "word": "furniture",
+          "why_wrong": "sports furniture 不成立；体育场地配备是 sports facilities"
+        },
+        {
+          "word": "device",
+          "why_wrong": "a sports device 指单个器材，不能概括整套场馆"
+        },
+        {
+          "word": "facility",
+          "why_wrong": "excellent sports facility 指单个场馆；成套配备用复数"
+        }
+      ],
+      "grading": [
+        "sports facilities 的搭配",
+        "复数形式",
+        "没有写成 furniture"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这家酒店有很好的体育设施」，用 facilities。",
+      "answer": "The hotel has excellent sports facilities.",
+      "distractors": [],
+      "grading": [
+        "sports facilities",
+        "成套配备",
+        "没有写成 furniture"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

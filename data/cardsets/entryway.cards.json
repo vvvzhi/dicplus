@@ -1,0 +1,71 @@
+{
+  "headword": "entryway",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「门一推开，脚边一排鞋，钩子上挂着钥匙」——进门那一小块地方是？",
+      "answer": "entryway",
+      "distractors": [
+        {
+          "word": "hallway",
+          "why_wrong": "hallway 是从门口延伸出去的过道，能一路走到别的房间"
+        },
+        {
+          "word": "doorway",
+          "why_wrong": "doorway 只是门框那一道开口，不是一块落脚区"
+        },
+        {
+          "word": "corridor",
+          "why_wrong": "corridor 是建筑内的长通道，范围大得多"
+        }
+      ],
+      "grading": [
+        "是否给出 entryway",
+        "是否体现入口小块区域",
+        "是否与 hallway 的过道义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Put the shoes in the ____ by the door.",
+      "answer": "entryway",
+      "distractors": [
+        {
+          "word": "hallway",
+          "why_wrong": "hallway 指延伸的过道；门口放鞋的那块地方是 entryway"
+        },
+        {
+          "word": "doorway",
+          "why_wrong": "in the doorway 是站在门框里，不是放鞋的落地区"
+        },
+        {
+          "word": "corridor",
+          "why_wrong": "corridor 多指公共建筑的长廊，家庭门口不用"
+        }
+      ],
+      "grading": [
+        "in the entryway 的搭配",
+        "入口小块区域",
+        "没有写成 hallway"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「把鞋放在玄关」，用 entryway。",
+      "answer": "Put the shoes in the entryway.",
+      "distractors": [],
+      "grading": [
+        "in the entryway",
+        "入口区",
+        "没有写成 hallway"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

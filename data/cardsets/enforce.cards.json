@@ -1,0 +1,71 @@
+{
+  "headword": "enforce",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「把法规条文按在桌上说照这个办」——宾语是规则本身、靠权威让人遵守的动词是？",
+      "answer": "enforce",
+      "distractors": [
+        {
+          "word": "police",
+          "why_wrong": "police 的宾语是区域或活动（police the area），不是规则"
+        },
+        {
+          "word": "obey",
+          "why_wrong": "obey 是遵守，主语是被约束者，不是执法方"
+        },
+        {
+          "word": "apply",
+          "why_wrong": "apply 是适用或申请，不表强制让人遵守"
+        }
+      ],
+      "grading": [
+        "是否给出 enforce",
+        "是否体现规则作宾语",
+        "是否与 police 的区域宾语区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Officers ____ the new rules.",
+      "answer": "enforce",
+      "distractors": [
+        {
+          "word": "police",
+          "why_wrong": "police the new rules 不成立；police 的宾语是区域或活动"
+        },
+        {
+          "word": "obey",
+          "why_wrong": "obey the new rules 是警员自己遵守，不是让公众遵守"
+        },
+        {
+          "word": "enforces",
+          "why_wrong": "Officers 是复数，谓语用原形 enforce"
+        }
+      ],
+      "grading": [
+        "enforce + 规则作宾语",
+        "主谓一致用 enforce",
+        "没有写成 police"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「警员执行这些新规定」，用 enforce。",
+      "answer": "Officers enforce the new rules.",
+      "distractors": [],
+      "grading": [
+        "enforce + 规则",
+        "执法语域",
+        "没有写成 police"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

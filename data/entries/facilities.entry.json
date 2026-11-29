@@ -1,0 +1,109 @@
+{
+  "headword": "facilities",
+  "pos_forms": [
+    {
+      "form": "facility",
+      "tag": "base"
+    }
+  ],
+  "phonetics": {
+    "brE": "/fəˈsɪlətiz/",
+    "amE": "/fəˈsɪlətiz/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "objects and space",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "buildings, services, or pieces of equipment provided for a particular purpose, usually countable",
+      "definition_zh": "设施（可数：公厕、健身器材、体育场馆这类成套配备）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "public facilities",
+          "sports facilities",
+          "facilities for",
+          "basic facilities"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The town lacks basic facilities such as clinics.",
+          "zh": "这个镇缺少诊所这类基本设施。",
+          "context": "公共"
+        },
+        {
+          "en": "The hotel has excellent sports facilities.",
+          "zh": "这家酒店有很好的体育设施。",
+          "context": "旅游"
+        }
+      ],
+      "chunks": [
+        "public facilities",
+        "sports facilities",
+        "facilities for",
+        "basic facilities"
+      ],
+      "translation_type": "近义词",
+      "note": "中文「设施」对 facilities（可数），street furniture 是不可数集合名词，专指长椅、路灯、路牌、垃圾桶这些摆在街上的物件。"
+    }
+  ],
+  "memory": {
+    "core_image": "一片场地排着篮球架、单杠和更衣室。",
+    "mnemonic": {
+      "text": "facilities 的画面是「场地里排着篮球架、单杠和更衣室」——可数，一件件配备。street furniture 是不可数集合名词，只指街上摆的长椅、路灯、路牌。中文「设施」两个都叫，英文看是不是街道装饰类。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "amenities",
+        "services",
+        "installations"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "facilitate",
+        "facility"
+      ],
+      "root_affix": "facil（容易，拉丁语 facilis）+-ity（名词后缀）→ 让事情好办的配备"
+    },
+    "contrast": [
+      {
+        "with": "furniture",
+        "sense_id": "s1",
+        "distinction": "facilities 可数，指公厕、健身器材这类成套设备；street furniture 是不可数集合名词，专指长椅、路灯、路牌、垃圾桶这些摆在街上的物件。",
+        "l1_interference": "*The council installed new street facilities such as benches and lamps.* → The council installed new street furniture such as benches and lamps."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+1+3+2+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "negotiate",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「长桌两边各坐一排人，中间摊着合同草稿」——正式谈合同条约的动词是？",
+      "answer": "negotiate",
+      "distractors": [
+        {
+          "word": "bargain",
+          "why_wrong": "bargain 只围绕价钱来回争，且一般不带宾语"
+        },
+        {
+          "word": "argue",
+          "why_wrong": "argue 是争吵辩论，不表达成协议"
+        },
+        {
+          "word": "discuss",
+          "why_wrong": "discuss 是讨论，未必为达成有约束力的协议"
+        }
+      ],
+      "grading": [
+        "是否给出 negotiate",
+        "是否体现正式谈判",
+        "是否与 bargain 的砍价义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The union ____ the new contract for three weeks.",
+      "answer": "negotiated",
+      "distractors": [
+        {
+          "word": "bargained",
+          "why_wrong": "bargained the new contract 及物不地道；正式谈合同用 negotiated"
+        },
+        {
+          "word": "discussed",
+          "why_wrong": "discussed 只是讨论，不表谈到签下合同"
+        },
+        {
+          "word": "negotiate",
+          "why_wrong": "for three weeks 叙述过去，应用过去式 negotiated"
+        }
+      ],
+      "grading": [
+        "negotiate + 合同作宾语",
+        "过去式 negotiated",
+        "没有写成 bargained"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「工会为新合同谈了三个星期」，用 negotiate。",
+      "answer": "The union negotiated the new contract for three weeks.",
+      "distractors": [],
+      "grading": [
+        "negotiated + 合同",
+        "正式谈判",
+        "没有写成 bargained"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

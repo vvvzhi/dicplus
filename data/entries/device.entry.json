@@ -1,0 +1,108 @@
+{
+  "headword": "device",
+  "pos_forms": [
+    {
+      "form": "devices",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dɪˈvaɪs/",
+    "amE": "/dɪˈvaɪs/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "objects and space",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a single piece of equipment made for a particular purpose, countable one by one",
+      "definition_zh": "装置、设备（可数，指单个器件）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a mobile device",
+          "an electronic device",
+          "a tracking device",
+          "a device for"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We bought three new devices for the lab.",
+          "zh": "我们给实验室买了三台新装置。",
+          "context": "工作"
+        },
+        {
+          "en": "This device measures air quality.",
+          "zh": "这个装置测量空气质量。",
+          "context": "技术"
+        }
+      ],
+      "chunks": [
+        "a mobile device",
+        "an electronic device",
+        "a tracking device",
+        "a device for"
+      ],
+      "translation_type": "近义词",
+      "note": "device 可数，指单个装置（a device）；equipment 不可数，是设备的总体。"
+    }
+  ],
+  "memory": {
+    "core_image": "桌上一台台小仪器，每台都能单独数出来。",
+    "mnemonic": {
+      "text": "device 的画面是「桌上一台台小仪器，每台都能数」——可数，单件。equipment 是「一整套设备」的统称，不可数，没有 equipments。中文「设备」两个都能用，英文看能不能一个个数。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "gadget",
+        "instrument",
+        "apparatus"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "devise"
+      ],
+      "root_affix": "de-（分开）+ vis（分）→ 分开设计出来的东西"
+    },
+    "contrast": [
+      {
+        "with": "equipment",
+        "sense_id": "s1",
+        "distinction": "device 可数，指单个装置（a device）；equipment 不可数，是设备的总体。三个装置是 three devices，一批设备是 a lot of equipment，没有 equipments。",
+        "l1_interference": "*We bought three new equipments for the lab.* → We bought three new devices for the lab. / We bought a lot of new equipment."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+3+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

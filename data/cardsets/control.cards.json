@@ -1,0 +1,71 @@
+{
+  "headword": "control",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「双手握着方向盘，往哪开他说了算」——自己主动施加的掌控力是？",
+      "answer": "control",
+      "distractors": [
+        {
+          "word": "constraint",
+          "why_wrong": "constraint 是外部条件限制你，施力方向相反"
+        },
+        {
+          "word": "requirement",
+          "why_wrong": "requirement 是必须满足的条件，不表掌控权"
+        },
+        {
+          "word": "influence",
+          "why_wrong": "influence 是施加影响，未必能支配"
+        }
+      ],
+      "grading": [
+        "是否给出 control",
+        "是否体现主动掌控",
+        "是否与 constraint 的外部限制区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The fire is now under ____.",
+      "answer": "control",
+      "distractors": [
+        {
+          "word": "constraint",
+          "why_wrong": "under constraint 指受条件制约；火势被控制住是 under control"
+        },
+        {
+          "word": "requirement",
+          "why_wrong": "under requirement 不成立；固定表达是 under control"
+        },
+        {
+          "word": "power",
+          "why_wrong": "under power 指靠动力运行，与火势无关"
+        }
+      ],
+      "grading": [
+        "under control 的固定搭配",
+        "掌控义",
+        "没有写成 under constraint"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「火势现在已被控制住」，用 control。",
+      "answer": "The fire is now under control.",
+      "distractors": [],
+      "grading": [
+        "under control",
+        "掌控义",
+        "没有写成 constraint"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

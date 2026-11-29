@@ -1,0 +1,71 @@
+{
+  "headword": "device",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「桌上一台台小仪器，每台都能单独数出来」——可数的单个装置是？",
+      "answer": "device",
+      "distractors": [
+        {
+          "word": "equipment",
+          "why_wrong": "equipment 不可数，是设备总体，不能一台台数"
+        },
+        {
+          "word": "facilities",
+          "why_wrong": "facilities 指成套场地设施、服务，不是单个小仪器"
+        },
+        {
+          "word": "machine",
+          "why_wrong": "machine 偏大型机械，不泛指小装置"
+        }
+      ],
+      "grading": [
+        "是否给出 device",
+        "是否体现可数单件",
+        "是否与 equipment 的不可数区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We bought three new ____ for the lab.",
+      "answer": "devices",
+      "distractors": [
+        {
+          "word": "equipments",
+          "why_wrong": "equipment 不可数，没有 equipments 这个复数"
+        },
+        {
+          "word": "equipment",
+          "why_wrong": "three new equipment 数词与不可数名词冲突"
+        },
+        {
+          "word": "device",
+          "why_wrong": "three 后需复数 devices"
+        }
+      ],
+      "grading": [
+        "three + 复数可数名词",
+        "devices 的复数形式",
+        "没有误用 equipments"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我们给实验室买了三台新装置」，用 device。",
+      "answer": "We bought three new devices for the lab.",
+      "distractors": [],
+      "grading": [
+        "three new devices",
+        "可数单件",
+        "没有写成 equipments"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

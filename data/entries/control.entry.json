@@ -1,0 +1,119 @@
+{
+  "headword": "control",
+  "pos_forms": [
+    {
+      "form": "controlled",
+      "tag": "past"
+    },
+    {
+      "form": "controlling",
+      "tag": "ing"
+    },
+    {
+      "form": "controls",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kənˈtrəʊl/",
+    "amE": "/kənˈtroʊl/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "stopping and enforcement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the power to direct or manage something, held and applied by the person in charge",
+      "definition_zh": "控制、支配权（自己主动施加的掌控力）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "under control",
+          "take control of",
+          "lose control",
+          "quality control"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The fire is now under control.",
+          "zh": "火势现在已被控制住。",
+          "context": "新闻"
+        },
+        {
+          "en": "She took control of the project.",
+          "zh": "她接管了这个项目。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "under control",
+        "take control of",
+        "lose control",
+        "quality control"
+      ],
+      "translation_type": "近义词",
+      "note": "control 是「掌控、支配」（你主动施加的力），constraint 是「限制你的力」。under control 是被管住了，under constraints 是受条件制约。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人双手握着方向盘，车往哪开他说了算。",
+    "mnemonic": {
+      "text": "control 的画面是「双手握方向盘，往哪开他说了算」——施加者是你。constraint 反过来，是外面的条件卡着你。under control 是「管住了」，under constraints 是「被条件逼着」。中文「受控」「受限」都叫控制，英文看谁使劲。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "command",
+        "authority",
+        "management"
+      ],
+      "antonyms": [
+        "chaos"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "controller",
+        "controllable"
+      ],
+      "root_affix": "contra-（相反）+ rol（卷轴）→ 对着账本核对、掌握"
+    },
+    "contrast": [
+      {
+        "with": "constraint",
+        "sense_id": "s1",
+        "distinction": "control 是掌控、支配，是你主动施加的力；constraint 是限制你的力，来自外部条件。under control 是被管住了，under constraints 是受条件制约。",
+        "l1_interference": "*The project is under control of the budget.* → The project is constrained by the budget. / within budget constraints."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+2+4+3)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

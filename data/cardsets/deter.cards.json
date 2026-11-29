@@ -1,0 +1,71 @@
+{
+  "headword": "deter",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「门口挂着内有监控的牌子」——用后果吓退某人、后接 from doing 的正式动词是？",
+      "answer": "deter",
+      "distractors": [
+        {
+          "word": "put off",
+          "why_wrong": "put off 只是让人没兴致，语气轻，不带威慑"
+        },
+        {
+          "word": "prevent",
+          "why_wrong": "prevent 是客观上使其不能发生，不强调用后果吓退"
+        },
+        {
+          "word": "discourage",
+          "why_wrong": "discourage 偏打击积极性，威慑意味弱于 deter"
+        }
+      ],
+      "grading": [
+        "是否给出 deter",
+        "是否体现威慑阻止",
+        "是否与 put off 的轻语气区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The high price ____ him from buying.",
+      "answer": "deterred",
+      "distractors": [
+        {
+          "word": "put off",
+          "why_wrong": "put off 要写成 put him off buying，不能接 from doing"
+        },
+        {
+          "word": "prevented",
+          "why_wrong": "prevented 也可接 from，但本题考 deterred 的威慑义"
+        },
+        {
+          "word": "deter",
+          "why_wrong": "叙述过去的高价影响，应用过去式 deterred"
+        }
+      ],
+      "grading": [
+        "deter sb from doing 的结构",
+        "过去式 deterred",
+        "没有误用 put off him"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「高价让他打消了买的念头」，用 deter。",
+      "answer": "The high price deterred him from buying.",
+      "distractors": [],
+      "grading": [
+        "deterred him from buying",
+        "威慑阻止",
+        "没有写成 put off him"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

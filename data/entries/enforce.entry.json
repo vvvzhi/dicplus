@@ -1,0 +1,120 @@
+{
+  "headword": "enforce",
+  "pos_forms": [
+    {
+      "form": "enforced",
+      "tag": "past"
+    },
+    {
+      "form": "enforcing",
+      "tag": "ing"
+    },
+    {
+      "form": "enforces",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪnˈfɔːs/",
+    "amE": "/ɪnˈfɔːrs/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "C1"
+  },
+  "semantic_field": "stopping and enforcement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to make people obey a law or rule, using authority; the object is the rule itself",
+      "definition_zh": "执行、实施（法规本身作宾语，靠权威让人遵守）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "enforce the law",
+          "enforce a ban",
+          "strictly enforced",
+          "enforce rules"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Officers enforce the new rules.",
+          "zh": "警员执行这些新规定。",
+          "context": "法规"
+        },
+        {
+          "en": "The ban is strictly enforced.",
+          "zh": "这项禁令执行得很严。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "enforce the law",
+        "enforce a ban",
+        "strictly enforced",
+        "enforce rules"
+      ],
+      "translation_type": "近义词",
+      "note": "enforce 的宾语是「规则本身」（enforce the law / a ban），police 的宾语是「区域或活动」（police the area / the border）。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只手把法规条文按在桌上，说「照这个办」。",
+    "mnemonic": {
+      "text": "enforce 的画面是「把法规条文按在桌上说照这个办」——宾语是规则本身。police 的宾语是地方：police the area 是「在那儿盯着」。所以「执行规定」用 enforce，「在某地巡查」才用 police。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "implement",
+        "apply",
+        "impose"
+      ],
+      "antonyms": [
+        "ignore",
+        "waive"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "enforcement",
+        "enforceable"
+      ],
+      "root_affix": "en-（使进入）+ force（力量）→ 用力量压着执行"
+    },
+    "contrast": [
+      {
+        "with": "police",
+        "sense_id": "s1",
+        "distinction": "enforce 的宾语是规则本身（enforce the law / a ban），police 的宾语是区域或活动（police the area / the border）。执行规定用 enforce，在某地盯住规定有没有被遵守才用 police。",
+        "l1_interference": "*Officers police the new rules.* → Officers enforce the new rules. / Officers police the area where the new rules apply."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+1+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

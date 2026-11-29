@@ -75,6 +75,7 @@ tools/batch32.json           扩展集词表（9 词 / 3 维度：花费与收�
 tools/batch33.json           扩展集词表（9 词 / 3 维度：约束与边界、数据与凭据、看法与效能）
 tools/batch34.json           扩展集词表（9 词 / 3 维度：动作与方向、变化与状态、言语与态度）
 tools/batch35.json           扩展集词表（9 词 / 3 维度：方法与实施、对抗与让步、持续与惯力）
+tools/batch36.json           扩展集词表（9 词 / 3 维度：阻止与执行、协商与传播、器物与空间）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -118,6 +119,7 @@ node tools/sample.js --list tools/batch32.json --min-coverage 100  # 第三十�
 node tools/sample.js --list tools/batch33.json --min-coverage 100  # 第三十三批 9 词
 node tools/sample.js --list tools/batch34.json --min-coverage 100  # 第三十四批 9 词
 node tools/sample.js --list tools/batch35.json --min-coverage 100  # 第三十五批 9 词
+node tools/sample.js --list tools/batch36.json --min-coverage 100  # 第三十六批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -129,9 +131,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三十七条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三十八条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检、batch36 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -153,7 +155,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（四十八处值得注意的地方）
+## 设计取舍（四十九处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -743,6 +745,16 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     第三条是**「撑多久」和「多快回弹」不是一件事**：`endurance` 比时间跨度（马拉松），
     `resilience` 比受创后的恢复速度（灾后重建）；`steady growth` 是匀速还在涨，`stationary`
     是线拉平了；`momentum` 是带着势头往前，`inertia` 是该变而不变。
+
+49. **「执行法规」与「盯住一个区域」互换了宾语就错了** 第三十六批补实施与器物：`enforce` 的
+    宾语是规则本身（enforce the law / a ban），`police` 的宾语是区域或活动（police the area）；
+    `deter` 接 sb from doing 且带威慑，`put off` 只是让人没兴致，还要说 put sb off doing。
+    第二条是**词性一变，词义也跟着变**：`propagate` 是中性动词（传播观点、疾病、植物），
+    `propaganda` 是贬义名词（操纵立场的片面信息），词源相同也不能互换；`promotion` 为自家商品
+    造势，`advocacy` 为别人争权益；`negotiate` 谈合同条约，`bargain` 只围着价钱，且常常不带宾语。
+    第三条是**可数不可数决定能不能一件件数**：`device` 可数（three devices），`equipment`
+    不可数（没有 equipments）；`facilities` 是成套配备与服务，`street furniture` 是不可数集合名词
+    （长椅、路灯、路牌）；`entryway` 只是进门那一小块，`hallway` 是往里延伸的过道。
 
 ## 扩展方向
 
