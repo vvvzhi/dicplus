@@ -1,0 +1,71 @@
+{
+  "headword": "intend",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「本子上写着计划，旁边打勾」——正式明确、不带遗憾色彩的「打算」是？",
+      "answer": "intend",
+      "distractors": [
+        {
+          "word": "mean",
+          "why_wrong": "mean to do 常带「本来想但没做」的遗憾意味"
+        },
+        {
+          "word": "want",
+          "why_wrong": "want 只是想要，不表达已定下的意图"
+        },
+        {
+          "word": "plan",
+          "why_wrong": "plan 强调安排细节，intend 只说有这个意图"
+        }
+      ],
+      "grading": [
+        "是否给出 intend",
+        "是否体现正式明确",
+        "是否与 mean 的遗憾色彩区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ to call, but forgot.",
+      "answer": "intended",
+      "distractors": [
+        {
+          "word": "meant",
+          "why_wrong": "meant to call 自带可惜没打的遗憾；本题是中性陈述本打算"
+        },
+        {
+          "word": "intend",
+          "why_wrong": "but forgot 叙述过去，应用过去式 intended"
+        },
+        {
+          "word": "wanted",
+          "why_wrong": "wanted to call 只是想，不表已形成意图"
+        }
+      ],
+      "grading": [
+        "intend to do",
+        "过去式 intended",
+        "没有写成 meant"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我本打算打电话，但忘了」，用 intend。",
+      "answer": "I intended to call, but forgot.",
+      "distractors": [],
+      "grading": [
+        "intended to call",
+        "明确意图",
+        "没有写成 meant"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

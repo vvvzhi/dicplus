@@ -1,0 +1,71 @@
+{
+  "headword": "complementary",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一把锁配一把钥匙，缺一把都不成」——合起来彼此成全的形容词是？",
+      "answer": "complementary",
+      "distractors": [
+        {
+          "word": "complimentary",
+          "why_wrong": "complimentary 是免费赠送或称赞的，不表互补"
+        },
+        {
+          "word": "supplementary",
+          "why_wrong": "supplementary 是额外补充的，不是彼此成全"
+        },
+        {
+          "word": "compatible",
+          "why_wrong": "compatible 是能兼容共存，不强调互补使彼此完整"
+        }
+      ],
+      "grading": [
+        "是否给出 complementary",
+        "是否体现互补",
+        "是否与 complimentary 的免费义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Their skills are ____.",
+      "answer": "complementary",
+      "distractors": [
+        {
+          "word": "complimentary",
+          "why_wrong": "complimentary skills 会理解成「被夸的技能」，搭配错误"
+        },
+        {
+          "word": "supplementary",
+          "why_wrong": "supplementary skills 指额外加的技能，不是彼此互补"
+        },
+        {
+          "word": "complement",
+          "why_wrong": "complement 是动词或名词，are 后需形容词"
+        }
+      ],
+      "grading": [
+        "complementary skills",
+        "互补义",
+        "没有写成 complimentary"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他们的技能互补」，用 complementary。",
+      "answer": "Their skills are complementary.",
+      "distractors": [],
+      "grading": [
+        "skills are complementary",
+        "互补",
+        "没有写成 complimentary"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

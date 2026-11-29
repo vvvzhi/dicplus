@@ -1,0 +1,71 @@
+{
+  "headword": "search",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「掀开沙发垫一寸寸找钥匙」——找具体东西、常接 for 的动词是？",
+      "answer": "search",
+      "distractors": [
+        {
+          "word": "research",
+          "why_wrong": "research 是为发现新知识系统调查，接 into / on，不是找钥匙"
+        },
+        {
+          "word": "seek",
+          "why_wrong": "seek 偏抽象地追求或寻找机会，语气正式"
+        },
+        {
+          "word": "find",
+          "why_wrong": "find 是找到的结果，search 是找的过程"
+        }
+      ],
+      "grading": [
+        "是否给出 search",
+        "是否体现找具体东西",
+        "是否与 research 的调查义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "They ____ for the keys everywhere.",
+      "answer": "searched",
+      "distractors": [
+        {
+          "word": "researched",
+          "why_wrong": "researched for the keys 不成立；找钥匙用 searched for"
+        },
+        {
+          "word": "found",
+          "why_wrong": "found 是找到，不与 for 连用"
+        },
+        {
+          "word": "search",
+          "why_wrong": "叙述过去到处找，应用过去式 searched"
+        }
+      ],
+      "grading": [
+        "search for 的结构",
+        "过去式 searched",
+        "没有写成 researched"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他们到处找钥匙」，用 search。",
+      "answer": "They searched for the keys everywhere.",
+      "distractors": [],
+      "grading": [
+        "searched for",
+        "找具体东西",
+        "没有写成 researched"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

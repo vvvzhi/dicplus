@@ -1,0 +1,118 @@
+{
+  "headword": "search",
+  "pos_forms": [
+    {
+      "form": "searched",
+      "tag": "past"
+    },
+    {
+      "form": "searching",
+      "tag": "ing"
+    },
+    {
+      "form": "searches",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/sɜːtʃ/",
+    "amE": "/sɜːrtʃ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "inquiry and intention",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to look carefully for a particular person or thing that is missing or hard to find",
+      "definition_zh": "搜寻、寻找（找具体的东西，常接 for）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "search for",
+          "search a place",
+          "search through",
+          "search online"
+        ]
+      },
+      "examples": [
+        {
+          "en": "They searched for the keys everywhere.",
+          "zh": "他们到处找钥匙。",
+          "context": "日常"
+        },
+        {
+          "en": "Police searched the building.",
+          "zh": "警方搜查了那栋楼。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "search for",
+        "search a place",
+        "search through",
+        "search online"
+      ],
+      "translation_type": "近义词",
+      "note": "search 是「找具体的东西」（search for the keys），research 是「为发现新知识而系统调查」；search 常接 for，research 常接 into / on。"
+    }
+  ],
+  "memory": {
+    "core_image": "把沙发垫全掀起来，一寸一寸找那串钥匙。",
+    "mnemonic": {
+      "text": "search 的画面是「掀开沙发垫一寸寸找钥匙」——找具体的、丢了的东西，常接 for。research 是「为发现新知识系统调查」，接 into / on。中文「找/研究」都叫查，英文看宾语是钥匙还是课题。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "look for",
+        "hunt",
+        "seek"
+      ],
+      "antonyms": [
+        "find"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "research"
+      ],
+      "root_affix": "search（搜寻，古法语 cerchier）"
+    },
+    "contrast": [
+      {
+        "with": "research",
+        "sense_id": "s1",
+        "distinction": "search 是找具体的东西，常接 for；research 是为发现新知识而系统调查，常接 into / on。searching into the causes 说科研是错的。",
+        "l1_interference": "*They are searching into the causes of the disease.*（指科研）→ They are researching the causes of the disease. / They are doing research into the causes."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+3+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

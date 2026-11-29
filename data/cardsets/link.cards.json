@@ -1,0 +1,71 @@
+{
+  "headword": "link",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「铁链一头拴烟囱，一头拴病历」——暗示因果机制、语气较强的「关联」是？",
+      "answer": "link",
+      "distractors": [
+        {
+          "word": "correlate",
+          "why_wrong": "correlate 只说一起变化，更中性谨慎"
+        },
+        {
+          "word": "connect",
+          "why_wrong": "connect 偏物理连接，不暗示研究里的因果"
+        },
+        {
+          "word": "associate",
+          "why_wrong": "associate 是联想或泛泛联系，语气弱于 link"
+        }
+      ],
+      "grading": [
+        "是否给出 link",
+        "是否体现语气较强",
+        "是否与 correlate 的中性区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Researchers ____ the chemical to liver damage.",
+      "answer": "linked",
+      "distractors": [
+        {
+          "word": "correlated",
+          "why_wrong": "correlated 要接 with，且语气中性；暗示因果用 linked to"
+        },
+        {
+          "word": "link",
+          "why_wrong": "叙述过去的研究，应用过去式 linked"
+        },
+        {
+          "word": "connected",
+          "why_wrong": "connected the chemical to 偏物理接上，研究里用 linked to"
+        }
+      ],
+      "grading": [
+        "link A to B",
+        "过去式 linked",
+        "没有写成 correlated"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「研究人员把这种化学物质与肝损伤联系起来」，用 link。",
+      "answer": "Researchers linked the chemical to liver damage.",
+      "distractors": [],
+      "grading": [
+        "linked A to B",
+        "因果暗示",
+        "没有写成 correlated"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

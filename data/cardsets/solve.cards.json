@@ -1,0 +1,71 @@
+{
+  "headword": "solve",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「题目旁画了对勾，答案写好」——问题已经不存在的「解决」是？",
+      "answer": "solve",
+      "distractors": [
+        {
+          "word": "deal with",
+          "why_wrong": "deal with 是着手处理，问题未必消失"
+        },
+        {
+          "word": "handle",
+          "why_wrong": "handle 是应付处理，不保证问题被解决"
+        },
+        {
+          "word": "attempt",
+          "why_wrong": "attempt 是尝试，问题未必解决；solve 是彻底解决"
+        }
+      ],
+      "grading": [
+        "是否给出 solve",
+        "是否体现问题已消失",
+        "是否与 deal with 的处理义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ the problem, so it is gone.",
+      "answer": "solved",
+      "distractors": [
+        {
+          "word": "dealt with",
+          "why_wrong": "dealt with the problem 只是处理过，不表示问题已消失"
+        },
+        {
+          "word": "handled",
+          "why_wrong": "handled the problem 偏应付，语义弱于 solved"
+        },
+        {
+          "word": "solve",
+          "why_wrong": "so it is gone 指已发生，应用过去式 solved"
+        }
+      ],
+      "grading": [
+        "solve a problem",
+        "过去式 solved",
+        "没有写成 dealt with"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我把问题解决了，它已经不在了」，用 solve。",
+      "answer": "I solved the problem, so it is gone.",
+      "distractors": [],
+      "grading": [
+        "solved the problem",
+        "问题已解决",
+        "没有写成 dealt with"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

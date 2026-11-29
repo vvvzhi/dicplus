@@ -1,0 +1,126 @@
+{
+  "headword": "solve",
+  "pos_forms": [
+    {
+      "form": "solved",
+      "tag": "past"
+    },
+    {
+      "form": "solving",
+      "tag": "ing"
+    },
+    {
+      "form": "solves",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/sɒlv/",
+    "amE": "/sɑːlv/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "inquiry and intention",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to find the answer to a problem, so that the difficulty is completely resolved",
+      "definition_zh": "解决（找到答案，问题已不复存在）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "solve a problem",
+          "solve the equation",
+          "solve a mystery",
+          "solve a crisis"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I solved the problem, so it is gone.",
+          "zh": "我把问题解决了，它已经不在了。",
+          "context": "日常"
+        },
+        {
+          "en": "Scientists solved the mystery.",
+          "zh": "科学家解开了这个谜。",
+          "context": "科学"
+        }
+      ],
+      "chunks": [
+        "solve a problem",
+        "solve the equation",
+        "solve a mystery",
+        "solve a crisis"
+      ],
+      "translation_type": "近义词",
+      "note": "deal with 是「着手处理」，问题未必消失；solve 是「已解决」，问题没了。"
+    }
+  ],
+  "memory": {
+    "core_image": "一道数学题旁边画了对勾，答案写好了。",
+    "mnemonic": {
+      "text": "solve 的画面是「题目旁画了对勾，答案写好」——问题已经没了。deal with 是「伸手接住这个问题开始弄」，搞完没搞定不一定。中文「处理/解决」常混，英文看问题消没消失。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "resolve",
+        "work out",
+        "figure out"
+      ],
+      "antonyms": [
+        "create",
+        "raise"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "solution",
+        "soluble"
+      ],
+      "root_affix": "solv（松开，拉丁语 solvere）→ 把结解开"
+    },
+    "contrast": [
+      {
+        "with": "deal with",
+        "sense_id": "s1",
+        "distinction": "deal with 是着手处理，问题未必消失；solve 是已解决，问题没了。I dealt with the problem 不等于 I solved the problem。",
+        "l1_interference": "*I dealt with the problem, so it's gone.* → I solved the problem. / I dealt with it, but it may come back."
+      },
+      {
+        "with": "deal",
+        "sense_id": "s1",
+        "distinction": "solve 是已解决，问题彻底没了；deal with 只是着手处理，问题未必消失。I solved the problem 意味着问题不在了，I dealt with it 可能还会回来。",
+        "l1_interference": "*I dealt with the problem, so it is gone.* → I solved the problem. / I dealt with it, but it may come back."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

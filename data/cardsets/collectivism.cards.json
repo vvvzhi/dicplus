@@ -1,0 +1,71 @@
+{
+  "headword": "collectivism",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一桌人先商量再动筷，个人往后排」——群体优先于个人的中性术语是？",
+      "answer": "collectivism",
+      "distractors": [
+        {
+          "word": "individualism",
+          "why_wrong": "individualism 是个人优先，方向相反"
+        },
+        {
+          "word": "selfishness",
+          "why_wrong": "selfishness 是损人利己的贬义词，不是价值排序术语"
+        },
+        {
+          "word": "communalism",
+          "why_wrong": "communalism 偏社区自治主张，不特指群体优先的价值排序"
+        }
+      ],
+      "grading": [
+        "是否给出 collectivism",
+        "是否体现群体优先",
+        "是否与 individualism 的对立区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The study compares individualism and ____.",
+      "answer": "collectivism",
+      "distractors": [
+        {
+          "word": "selfishness",
+          "why_wrong": "selfishness 是贬义品质，不能和个人主义构成社会学对照"
+        },
+        {
+          "word": "independence",
+          "why_wrong": "independence 是状态，不是与 individualism 对举的价值立场"
+        },
+        {
+          "word": "collective",
+          "why_wrong": "collective 是形容词或名词指集体，这里是「集体主义」术语"
+        }
+      ],
+      "grading": [
+        "individualism and collectivism 的对举",
+        "中性术语",
+        "没有写成 selfishness"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这项研究比较个人主义与集体主义」，用 collectivism。",
+      "answer": "The study compares individualism and collectivism.",
+      "distractors": [],
+      "grading": [
+        "compares individualism and collectivism",
+        "价值排序术语",
+        "没有写成 selfishness"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

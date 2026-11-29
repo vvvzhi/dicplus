@@ -1,0 +1,71 @@
+{
+  "headword": "constitute",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「十二块积木拼起来，底下写着这门课」——部分作主语表「构成」的动词是？",
+      "answer": "constitute",
+      "distractors": [
+        {
+          "word": "comprise",
+          "why_wrong": "comprise 从整体出发报成分，主语是整体"
+        },
+        {
+          "word": "include",
+          "why_wrong": "include 是包含，不强调部分共同组成整体"
+        },
+        {
+          "word": "compose",
+          "why_wrong": "compose 常用被动 be composed of，主语是整体"
+        }
+      ],
+      "grading": [
+        "是否给出 constitute",
+        "是否体现部分作主语",
+        "是否与 comprise 的整体主语区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Twelve lectures ____ the course.",
+      "answer": "constitute",
+      "distractors": [
+        {
+          "word": "comprise",
+          "why_wrong": "lectures 是部分；comprise 的主语应是 the course"
+        },
+        {
+          "word": "consist",
+          "why_wrong": "consist 是不及物，要说 the course consists of twelve lectures"
+        },
+        {
+          "word": "constitutes",
+          "why_wrong": "Twelve lectures 是复数，谓语用原形 constitute"
+        }
+      ],
+      "grading": [
+        "部分 + constitute + 整体",
+        "主谓一致",
+        "没有写成 comprise"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「十二讲构成这门课」，用 constitute。",
+      "answer": "Twelve lectures constitute the course.",
+      "distractors": [],
+      "grading": [
+        "lectures constitute the course",
+        "部分作主语",
+        "没有写成 comprise"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

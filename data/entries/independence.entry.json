@@ -1,0 +1,106 @@
+{
+  "headword": "independence",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌɪndɪˈpendəns/",
+    "amE": "/ˌɪndɪˈpendəns/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "values and stance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the state of not relying on others for support, control, or decisions",
+      "definition_zh": "独立、自主（靠自己、不靠别人，偏能力与关系）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "financial independence",
+          "declare independence",
+          "gain independence",
+          "independence from"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She values independence, so she lives alone.",
+          "zh": "她重视独立，所以一个人住。",
+          "context": "日常"
+        },
+        {
+          "en": "The country gained independence in 1960.",
+          "zh": "这个国家在 1960 年获得独立。",
+          "context": "历史"
+        }
+      ],
+      "chunks": [
+        "financial independence",
+        "declare independence",
+        "gain independence",
+        "independence from"
+      ],
+      "translation_type": "无对应词",
+      "note": "independence 是「不依赖他人」的状态，偏能力与关系；individualism 是「认为个人应优先」的信念，偏价值。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人自己拎箱子、自己办手续，不用谁陪。",
+    "mnemonic": {
+      "text": "independence 的画面是「自己拎箱子、自己办手续，不用人陪」——说的是不依赖别人这个状态。individualism 是「我认为个人该优先于集体」，是信念。一个人可以很独立却不主张个人主义，两个不是一回事。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "autonomy",
+        "self-reliance",
+        "freedom"
+      ],
+      "antonyms": [
+        "dependence"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "independent",
+        "independently"
+      ],
+      "root_affix": "in-（不）+ de-（向下）+ pend（挂）+-ence → 不挂在别人身上"
+    },
+    "contrast": [
+      {
+        "with": "individualism",
+        "sense_id": "s1",
+        "distinction": "independence 是不依赖他人的状态，偏能力与关系；individualism 是认为个人应优先的信念，偏价值。一个人可以很独立却不主张个人主义。",
+        "l1_interference": "*She values individualism, so she lives alone.*（混用）→ She values independence, so she lives alone."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

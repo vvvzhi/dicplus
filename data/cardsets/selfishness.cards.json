@@ -1,0 +1,71 @@
+{
+  "headword": "selfishness",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一块蛋糕全自己吃了，别人一口没分到」——损人利己、明确贬义的名词是？",
+      "answer": "selfishness",
+      "distractors": [
+        {
+          "word": "individualism",
+          "why_wrong": "individualism 是中性价值立场，不必然损人"
+        },
+        {
+          "word": "generosity",
+          "why_wrong": "generosity 是慷慨，方向相反"
+        },
+        {
+          "word": "greed",
+          "why_wrong": "greed 是贪得无厌，侧重想要更多而非只顾自己"
+        }
+      ],
+      "grading": [
+        "是否给出 selfishness",
+        "是否体现损人利己",
+        "是否与 individualism 的中性区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He was accused of ____.",
+      "answer": "selfishness",
+      "distractors": [
+        {
+          "word": "individualism",
+          "why_wrong": "accused of individualism 不成立；被指责自私用 selfishness"
+        },
+        {
+          "word": "generosity",
+          "why_wrong": "accused of generosity 语义荒谬"
+        },
+        {
+          "word": "selfish",
+          "why_wrong": "selfish 是形容词，of 后需名词"
+        }
+      ],
+      "grading": [
+        "accused of + 名词",
+        "自私贬义",
+        "没有写成 individualism"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他被指责自私」，用 selfishness。",
+      "answer": "He was accused of selfishness.",
+      "distractors": [],
+      "grading": [
+        "accused of selfishness",
+        "贬义品质",
+        "没有写成 individualism"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

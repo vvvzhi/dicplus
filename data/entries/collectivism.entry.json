@@ -1,0 +1,106 @@
+{
+  "headword": "collectivism",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/kəˈlektɪvɪzəm/",
+    "amE": "/kəˈlektɪvɪzəm/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "values and stance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the belief or practice that the group or community should take priority over the individual",
+      "definition_zh": "集体主义（群体优先于个人的价值立场，中性术语）",
+      "register": [
+        "术语",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "individualism versus collectivism",
+          "a culture of collectivism",
+          "collectivism values",
+          "shift towards collectivism"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The study compares individualism and collectivism.",
+          "zh": "这项研究比较个人主义与集体主义。",
+          "context": "学术"
+        },
+        {
+          "en": "Collectivism shaped the team culture.",
+          "zh": "集体主义塑造了团队文化。",
+          "context": "社会"
+        }
+      ],
+      "chunks": [
+        "individualism versus collectivism",
+        "a culture of collectivism",
+        "collectivism values",
+        "shift towards collectivism"
+      ],
+      "translation_type": "无对应词",
+      "note": "collectivism 是 individualism 的对立面：群体优先于个人。两者都是描述价值排序的中性术语，不是好坏判断。"
+    }
+  ],
+  "memory": {
+    "core_image": "一桌人先商量再动筷，个人想吃的往后排。",
+    "mnemonic": {
+      "text": "collectivism 的画面是「一桌人先商量再动筷」——群体排前、个人排后，是一种价值排序。individualism 反过来把个人排前。两者都是社会学中性术语，不是在骂人也不是在夸人。中文「集体主义」常带立场，学术里这个词没有褒贬。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "communalism",
+        "group orientation"
+      ],
+      "antonyms": [
+        "individualism"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "collective",
+        "collectivist"
+      ],
+      "root_affix": "collect（聚集）+ -ive（形容词）+ -ism（主义）→ 以集体为本"
+    },
+    "contrast": [
+      {
+        "with": "individualism",
+        "sense_id": "s1",
+        "distinction": "collectivism 是 individualism 的对立面：群体优先于个人。两者都是描述两种价值排序的中性术语，不是好坏判断。individualism versus collectivism 是社会学常见对照。",
+        "l1_interference": "*Chinese readers hear selfishness when they read individualism.*（误把中性术语当贬义）→ individualism versus collectivism 只是两种价值排序。"
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+1+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

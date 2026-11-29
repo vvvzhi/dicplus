@@ -1,0 +1,118 @@
+{
+  "headword": "link",
+  "pos_forms": [
+    {
+      "form": "linked",
+      "tag": "past"
+    },
+    {
+      "form": "linking",
+      "tag": "ing"
+    },
+    {
+      "form": "links",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/lɪŋk/",
+    "amE": "/lɪŋk/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "composition and relation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to connect two or more things, often suggesting a real mechanism, cause, or association",
+      "definition_zh": "关联、联系起来（语气较强，常暗示因果或机制）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "link A to B",
+          "link A with B",
+          "be linked to",
+          "link up"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Researchers linked the chemical to liver damage.",
+          "zh": "研究人员把这种化学物质与肝损伤联系起来。",
+          "context": "研究"
+        },
+        {
+          "en": "The two events are closely linked.",
+          "zh": "这两件事密切相关。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "link A to B",
+        "link A with B",
+        "be linked to",
+        "link up"
+      ],
+      "translation_type": "近义词",
+      "note": "link 可以是因果、机制、结构上的连接，语气比 correlation 强；研究里 X is linked to Y 通常暗示可能有害。"
+    }
+  ],
+  "memory": {
+    "core_image": "铁链的一头拴着冒烟的烟囱，另一头拴着病人的病历。",
+    "mnemonic": {
+      "text": "link 的画面是「铁链一头拴烟囱，一头拴病历」——真的连起来，还暗示因果、可能有害。correlate 是「两条曲线一起起伏」，只说同时变化，更谨慎。中文「相关」一个词，英文看语气强不强。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "connect",
+        "associate",
+        "relate"
+      ],
+      "antonyms": [
+        "separate"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "linkage"
+      ],
+      "root_affix": "hl link（环，古诺尔斯语 hlekkr）→ 链条的一环"
+    },
+    "contrast": [
+      {
+        "with": "correlation",
+        "sense_id": "s1",
+        "distinction": "link 可以是因果、机制、结构上的连接，语气比 correlation 强；研究里 X is linked to Y 通常暗示可能有害，X is correlated with Y 更中性谨慎。",
+        "l1_interference": "*Smoking is correlated with cancer, so the chemical must be banned.*（想强调因果）→ Smoking is linked to cancer."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+1+2+3+4+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

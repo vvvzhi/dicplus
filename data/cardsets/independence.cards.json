@@ -1,0 +1,71 @@
+{
+  "headword": "independence",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「自己拎箱子、自己办手续，不用人陪」——不依赖他人的状态是？",
+      "answer": "independence",
+      "distractors": [
+        {
+          "word": "individualism",
+          "why_wrong": "individualism 是个人优先的信念，不是不依赖人的状态"
+        },
+        {
+          "word": "autonomy",
+          "why_wrong": "autonomy 偏自主权，不强调日常不依赖他人"
+        },
+        {
+          "word": "freedom",
+          "why_wrong": "freedom 是自由，不受约束，与依赖无关"
+        }
+      ],
+      "grading": [
+        "是否给出 independence",
+        "是否体现不依赖他人",
+        "是否与 individualism 的信念义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She values ____, so she lives alone.",
+      "answer": "independence",
+      "distractors": [
+        {
+          "word": "individualism",
+          "why_wrong": "独居体现的是不依赖人，不是主张个人优先的信念"
+        },
+        {
+          "word": "selfishness",
+          "why_wrong": "selfishness 是自私贬义，与独居无关"
+        },
+        {
+          "word": "autonomy",
+          "why_wrong": "values autonomy 偏重视自主权，独居语境更常用 independence"
+        }
+      ],
+      "grading": [
+        "values independence",
+        "不依赖状态",
+        "没有写成 individualism"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她重视独立，所以一个人住」，用 independence。",
+      "answer": "She values independence, so she lives alone.",
+      "distractors": [],
+      "grading": [
+        "values independence",
+        "独立状态",
+        "没有写成 individualism"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
