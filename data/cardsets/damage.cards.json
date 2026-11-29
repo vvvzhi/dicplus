@@ -1,0 +1,76 @@
+{
+  "headword": "damage",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "暴风雨过后，屋顶瓦片掀掉几片、墙面渗水，修一修还能住。这个「损坏造成的损失」的名词是？",
+      "answer": "damage",
+      "distractors": [
+        { "word": "ruin", "why_wrong": "ruin 是彻底毁掉、基本不可挽回，程度比这次损失重得多" },
+        { "word": "injury", "why_wrong": "injury 用于人或身体受伤，不用于房屋、物品" },
+        { "word": "break", "why_wrong": "break 是断成几块的动词，不能表示「损坏的程度与损失」" }
+      ],
+      "grading": ["是否给出 damage", "是否体现「受损但仍可修」", "是否与 ruin 的不可挽回区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The storm caused serious ____ to the roof of the school.",
+      "answer": "damage",
+      "distractors": [
+        { "word": "damages", "why_wrong": "复数 damages 在法律文本里专指损害赔偿金，不是「几处损坏」" },
+        { "word": "ruin", "why_wrong": "ruin 前面不能这么搭配，且语义是彻底毁掉" },
+        { "word": "injury", "why_wrong": "injury 指人身伤害，屋顶不会有 injury" }
+      ],
+      "grading": ["damage to sth 的不可数用法", "cause serious damage 的搭配", "没有写成 damages"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「霜冻造成的损坏由保险赔付」，用 damage 作不可数名词。",
+      "answer": "The insurance will pay for any damage done by frost.",
+      "distractors": [],
+      "grading": ["damage 作不可数名词（不加 -s、不加 a）", "damage done by sth 的结构", "没有写成 *any damages*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "冰雹砸在停车场几辆车上，留下凹坑和裂纹，车还照开。这个「使其受损」的动词是？",
+      "answer": "damage",
+      "distractors": [
+        { "word": "break", "why_wrong": "break 是断成几块、彻底不能运转，凹坑和裂纹还没到那一步" },
+        { "word": "ruin", "why_wrong": "ruin 是彻底毁掉，几乎不可挽回，这里车还能开" },
+        { "word": "harm", "why_wrong": "harm 多用于人或抽象事物，不用于车辆这类物品的损坏" }
+      ],
+      "grading": ["是否给出 damage 的动词用法", "是否体现「受损但还能用」", "是否与 break 的程度区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Hail ____ several cars in the car park last night.",
+      "answer": "damaged",
+      "distractors": [
+        { "word": "broke", "why_wrong": "broke several cars 会被理解为把车砸断、砸废，程度过重" },
+        { "word": "ruined", "why_wrong": "ruined 是彻底报废，冰雹只砸出凹坑" },
+        { "word": "damage", "why_wrong": "last night 要求过去式，原形不成立" }
+      ],
+      "grading": ["damage 作及物动词，宾语是物品", "过去式 damaged", "没有写成 ruined"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「那则传闻把他的名声损害得很厉害」，用 damage 的被动加 badly。",
+      "answer": "His reputation was badly damaged by the rumour.",
+      "distractors": [],
+      "grading": ["be badly damaged 的被动结构", "damage 可带 reputation 这类抽象宾语", "没有写成 *was badly broken*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

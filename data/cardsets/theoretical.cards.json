@@ -1,0 +1,41 @@
+{
+  "headword": "theoretical",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "论文里写满公式和推导，但一张数据表都没有。描述这种「从原理推出、不必有实测」的形容词是？",
+      "answer": "theoretical",
+      "distractors": [
+        { "word": "empirical", "why_wrong": "empirical 恰恰相反，指靠观察与测量得来" },
+        { "word": "anecdotal", "why_wrong": "anecdotal 是零散个人见闻，既不系统也不是理论推导" },
+        { "word": "hypothetical", "why_wrong": "hypothetical 是「假设的」，强调未经验证，不指知识来源是推理" }
+      ],
+      "grading": ["是否给出 theoretical", "是否体现「由原理推出」", "是否与 empirical 的来源义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The paper has a ____ framework but no data section.",
+      "answer": "theoretical",
+      "distractors": [
+        { "word": "empirical", "why_wrong": "empirical framework 与后半句 no data section 自相矛盾" },
+        { "word": "anecdotal", "why_wrong": "anecdotal 修饰 framework 不成立，它不是学术框架的类型" },
+        { "word": "theory", "why_wrong": "theory 是名词，此处需要形容词修饰 framework" }
+      ],
+      "grading": ["theoretical framework 的学术搭配", "theoretical 作定语", "没有写成 *theory framework*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「那个优势只是理论上成立，没人证明过它管用」，用 purely theoretical。",
+      "answer": "That advantage is purely theoretical; nobody has shown it works.",
+      "distractors": [],
+      "grading": ["purely theoretical 的搭配", "theoretical 作表语", "没有写成 *purely empirical*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "headword": "employee",
+  "pos_forms": [{ "form": "employees", "tag": "plural" }],
+  "phonetics": { "brE": "/ɪmˈplɔɪ.iː/", "amE": "/ɪmˈplɔɪ.iː/" },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "groups and collectives",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a person who is paid to work for a company or an organisation",
+      "definition_zh": "雇员、员工（拿工资为某家公司或机构工作的一个人）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["a full-time employee", "employees of the company", "hire an employee", "former employee"]
+      },
+      "examples": [
+        {
+          "en": "The company has about 200 employees in three countries.",
+          "zh": "这家公司在三个国家共有约两百名员工。",
+          "context": "公司介绍"
+        },
+        {
+          "en": "Every employee gets two weeks of paid leave.",
+          "zh": "每位员工都有两周带薪假。",
+          "context": "员工手册"
+        }
+      ],
+      "chunks": ["a full-time employee", "hire an employee", "former employee", "employees of the company"],
+      "translation_type": "近义词",
+      "note": "employee 是可数的一个个人，可以说 an employee / three employees；staff 是整个员工群体，不可数，不能指一个人。所以「他是我们的一名员工」说 He is one of our employees 或 He is a member of staff。"
+    }
+  ],
+  "memory": {
+    "core_image": "工牌上印着一个名字和一张脸。",
+    "mnemonic": {
+      "text": "employ（雇用）+ -ee（被……的人）：被雇的那个人，一张工牌对一个人，可以数。staff 是一整块「全体人员」，像一片林子，不能指其中一棵。中文「员工」两个层级都管。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["worker", "member of staff"],
+      "antonyms": ["employer"],
+      "hyponyms": ["full-time employee", "former employee"],
+      "derivatives": ["employ", "employer", "employment"],
+      "root_affix": "em-（使进入）+ ploy（折叠、使用，拉丁 plicare）+ -ee（受动者）"
+    },
+    "contrast": [
+      {
+        "with": "staff",
+        "sense_id": "s1",
+        "distinction": "employee 可数，指一个具体的人（an employee / three employees）；staff 是全体人员的集合，不可数，不能指单个人。所以「他是我们的一名员工」是 He is one of our employees 或 He is a member of staff。",
+        "l1_interference": "*He is a staff in our company.* → He is a member of staff in our company. / He is one of our employees."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 1,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(2+2+2+1+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

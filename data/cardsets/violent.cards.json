@@ -1,0 +1,41 @@
+{
+  "headword": "violent",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "天黑后示威者开始砸车窗、掀护栏，警察介入。形容这种「真的动用暴力」的形容词是？",
+      "answer": "violent",
+      "distractors": [
+        { "word": "aggressive", "why_wrong": "aggressive 可以是态度凶、语气冲，未必造成实际伤害" },
+        { "word": "hostile", "why_wrong": "hostile 是态度上的敌意与不友好，不必然有动作" },
+        { "word": "assertive", "why_wrong": "assertive 是自信坚定地表达立场，褒义，与暴力无关" }
+      ],
+      "grading": ["是否给出 violent", "是否体现「实际造成伤害」", "是否与 aggressive 的态度义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The demonstration turned ____ after dark.",
+      "answer": "violent",
+      "distractors": [
+        { "word": "aggressive", "why_wrong": "turned aggressive 说态度变凶；砸车窗、掀护栏已构成暴力，用 violent" },
+        { "word": "hostile", "why_wrong": "turned hostile 指气氛转为敌对，程度不到实际动手" },
+        { "word": "violence", "why_wrong": "violence 是名词，turn 后需要形容词作补语" }
+      ],
+      "grading": ["turn + 形容词 的系表结构", "violent 修饰事态升级", "没有写成名词 violence"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他因对同事施暴被起诉」，用 violent 修饰 conduct。",
+      "answer": "He was charged with violent conduct towards a colleague.",
+      "distractors": [],
+      "grading": ["violent 作定语修饰 conduct", "be charged with 的搭配", "没有写成 *aggressive conduct* 来指施暴"],
+      "conceal_until_answer": true
+    }
+  ]
+}

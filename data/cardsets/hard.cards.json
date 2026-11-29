@@ -1,0 +1,41 @@
+{
+  "headword": "hard",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她下了整班还每天啃书到深夜。表示「努力地、下苦功」的这个副词是？",
+      "answer": "hard",
+      "distractors": [
+        { "word": "hardly", "why_wrong": "hardly 是「几乎不」，意思与「努力地」相反" },
+        { "word": "hardy", "why_wrong": "hardy 是形容词「耐寒的、能吃苦的」，不能作副词修饰 study" },
+        { "word": "strongly", "why_wrong": "strongly 多修饰意见、感受（strongly agree），不表示下苦功" }
+      ],
+      "grading": ["是否给出 hard", "是否知道副词不加 -ly", "是否避免误用 hardly"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She studies ____ every evening, even after a full shift.",
+      "answer": "hard",
+      "distractors": [
+        { "word": "hardly", "why_wrong": "hardly studies 会变成「几乎不学习」，把意思说反" },
+        { "word": "hardy", "why_wrong": "hardy 是形容词，不能修饰动词 studies" },
+        { "word": "harder", "why_wrong": "此处没有比较对象，不需要比较级" }
+      ],
+      "grading": ["study hard 的搭配", "副词用原形 hard", "没有写成 hardly"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「想跟上这门课，你得下大功夫」，用 try hard。",
+      "answer": "You have to try hard to keep up with this class.",
+      "distractors": [],
+      "grading": ["try hard 的搭配", "hard 作副词不加 -ly", "没有写成 *try hardly*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

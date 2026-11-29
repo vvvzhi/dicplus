@@ -1,0 +1,41 @@
+{
+  "headword": "whole",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "一整本书从第一页读到最后一页，没有跳过任何一章。表示「完整的、整个的」的形容词是？",
+      "answer": "whole",
+      "distractors": [
+        { "word": "all", "why_wrong": "all 是限定词，位置在冠词前（all the book），不能直接放在 the 之后" },
+        { "word": "every", "why_wrong": "every 只接单数可数名词，且指「每一个」而非「整体」" },
+        { "word": "entire", "why_wrong": "entire 意思接近但更书面；此处考的是与 all 的词序与搭配分工" }
+      ],
+      "grading": ["是否给出 whole", "是否知道位置在 the 之后", "是否与 all 的词序区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I read the ____ book in one weekend.",
+      "answer": "whole",
+      "distractors": [
+        { "word": "all", "why_wrong": "all 必须放在 the 之前：all the book，不能放在 the 后面" },
+        { "word": "every", "why_wrong": "every 不能与 the 连用，且要说 every chapter" },
+        { "word": "wholly", "why_wrong": "wholly 是副词「完全地」，不能修饰名词 book" }
+      ],
+      "grading": ["the whole book 的词序", "whole 作定语形容词", "没有写成 the all book"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她一上午都在重写报告」，用 the whole morning。",
+      "answer": "She spent the whole morning rewriting the report.",
+      "distractors": [],
+      "grading": ["the whole + 时间名词", "spend time doing 的结构", "没有写成 *the all morning*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

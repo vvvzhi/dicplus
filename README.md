@@ -80,6 +80,7 @@ tools/batch37.json           扩展集词表（9 词 / 3 维度：篇章与模�
 tools/batch38.json           扩展集词表（9 词 / 3 维度：探究与意图、构成与互补、价值与立场）
 tools/batch39.json           扩展集词表（9 词 / 3 维度：显隐与保有、破坏与抓取、影响与器物）
 tools/batch40.json           扩展集词表（9 词 / 3 维度：停与放、减与分、私与独）
+tools/batch41.json           扩展集词表（9 词 / 3 维度：损伤与强度、整体与人员、可能与依据）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -128,6 +129,7 @@ node tools/sample.js --list tools/batch37.json --min-coverage 100  # 第三十�
 node tools/sample.js --list tools/batch38.json --min-coverage 100  # 第三十八批 9 词
 node tools/sample.js --list tools/batch39.json --min-coverage 100  # 第三十九批 9 词
 node tools/sample.js --list tools/batch40.json --min-coverage 100  # 第四十批 9 词
+node tools/sample.js --list tools/batch41.json --min-coverage 100  # 第四十一批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -139,9 +141,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样四十二条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样四十三条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检、batch36 抽检、batch37 抽检、batch38 抽检、batch39 抽检、batch40 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检、batch36 抽检、batch37 抽检、batch38 抽检、batch39 抽检、batch40 抽检、batch41 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -163,7 +165,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（五十三处值得注意的地方）
+## 设计取舍（五十四处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -806,6 +808,21 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     （personal opinion），既不评价证据也不表示不对外；`private` 才强调与公共隔开
     （in private，不是 *in privacy*）；`solitude` 是自己选的、可以享受的独处，
     `loneliness` 才带难受，`privacy` 是被保护起来的边界。中文一个「私人」「孤独」把三层全说完了。
+
+54. **「坏了」「不少」「不可能」都要问一句：到什么程度、能不能数、归谁管** 第四十一批补损伤、
+    整体与依据：`damage` 是受损但仍能用的损失，不可数（any damage），复数 `damages` 在法律
+    语域专指赔偿金——同一串字母换个数就换了意思；`break` 是断成几块、彻底不转，`ruin` 是不可
+    挽回。第二条是**强度词要看有没有真动手**：`violent` 一定造成实际的力与伤害，
+    `aggressive` 只是态度凶，中文一个「凶」把两步都说完了。
+    第三条是**后缀能把意思翻面**：`hard` 的副词就是原形（work hard），加 `-ly` 的 `hardly`
+    是「几乎不」——`She studies hard` 与 `She hardly studies` 只差四个字母，说的是相反的两件事。
+    第四条是**一个词管一个人还是一群人**：`whole` 只接单数可数、位置在冠词后（the whole book），
+    `all` 位置在冠词前；`employee` 可数、指一个人（200 employees），`staff` 是不可数的全体，
+    既不能指单个人也不能直接跟数字，`personnel` 更进一步，语域正式、偏管理档案口径
+    （the personnel department，不是 staff department）。
+    第五条是**「依据」要问是推的还是测的、是谁的经验**：`theoretical` 从原理推出，数据表可以是
+    空的；`empirical` 从测量得来，可以没有理论解释；`experiential` 说的却是「通过做来学」，
+    主语是人和课程（experiential learning）——三个词都能译成「经验的」，落点分别是原理、数据、人。
 
 ## 扩展方向
 

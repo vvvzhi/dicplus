@@ -1,0 +1,41 @@
+{
+  "headword": "personnel",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "公司里管档案、合同、入职手续的那个部门，统称全体人员时用的正式名词是？",
+      "answer": "personnel",
+      "distractors": [
+        { "word": "employee", "why_wrong": "employee 是可数的一个人，不指全体人员这一集合" },
+        { "word": "personal", "why_wrong": "personal 是形容词「个人的」，拼写只差一个字母但词性完全不同" },
+        { "word": "people", "why_wrong": "people 是泛指人们，不带机构管理口径" }
+      ],
+      "grading": ["是否给出 personnel", "是否知道它是集合名词、语域正式", "是否与 personal 的拼写区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Please contact the ____ department about your contract.",
+      "answer": "personnel",
+      "distractors": [
+        { "word": "staff", "why_wrong": "the staff department 不是固定说法，人事部的固定名称是 personnel department" },
+        { "word": "personal", "why_wrong": "personal department 不成立，personal 是形容词「个人的」" },
+        { "word": "employee", "why_wrong": "employee department 不是部门名称" }
+      ],
+      "grading": ["the personnel department 的固定说法", "personnel 作定语", "没有写成 the staff department"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「所有新进人员都必须完成安全培训」，用 personnel 作集合名词。",
+      "answer": "All new personnel must complete the safety training.",
+      "distractors": [],
+      "grading": ["personnel 作不可数集合名词", "all new personnel 的搭配", "没有写成 *personnels*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

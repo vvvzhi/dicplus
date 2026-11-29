@@ -1,0 +1,79 @@
+{
+  "headword": "possible",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˈpɒs.ə.bəl/", "amE": "/ˈpɑː.sə.bəl/" },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "causality and grammar",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "that may happen or may be true, but is not certain to",
+      "definition_zh": "可能的（有可能发生或成立，但把握不高）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["it is possible that", "it is possible for sb to do", "as soon as possible", "possible causes"]
+      },
+      "examples": [
+        {
+          "en": "It is possible that the flight will be delayed again.",
+          "zh": "航班有可能再次延误。",
+          "context": "机场广播"
+        },
+        {
+          "en": "It is possible for her to finish the work today.",
+          "zh": "她今天有可能把活干完。",
+          "context": "工作安排"
+        }
+      ],
+      "chunks": ["it is possible that", "it is possible for sb to do", "as soon as possible", "possible causes"],
+      "translation_type": "近义词",
+      "note": "possible 只表示「不是不可能」，把握程度低；likely 是「很可能」，把握更高。句式也不同：it is possible for sb to do 成立，*it is likely for sb to do* 不成立。"
+    }
+  ],
+  "memory": {
+    "core_image": "天气预报写着「有雨」，但云还没压过来。",
+    "mnemonic": {
+      "text": "possible 只排除「不可能」，剩下的都算——把握可以很低。likely 是往「会发生」那边挪了一大步。句式也是分水岭：possible 能接 for sb to do，likely 只能接 that 从句或 to do（主语是人时）。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["conceivable", "feasible"],
+      "antonyms": ["impossible", "certain"],
+      "hyponyms": [],
+      "derivatives": ["possibly", "possibility", "impossible"],
+      "root_affix": "poss（能够，拉丁 posse）+ -ible（可……的）"
+    },
+    "contrast": [
+      {
+        "with": "likely",
+        "sense_id": "s1",
+        "distinction": "possible 是「有可能」，把握较低；likely 是「很可能」，把握更高。句式也不同：it is possible for sb to do 成立，likely 不能这么用。",
+        "l1_interference": "*It is likely for her to finish today.* → It is possible for her to finish today. / She is likely to finish today."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+2+2+2+5+4)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

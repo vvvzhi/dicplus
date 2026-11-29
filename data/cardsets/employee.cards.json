@@ -1,0 +1,41 @@
+{
+  "headword": "employee",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "工牌上印着一个人的名字和照片，他拿工资为公司工作。表示「一名雇员」的可数名词是？",
+      "answer": "employee",
+      "distractors": [
+        { "word": "staff", "why_wrong": "staff 是全体人员的集合名词，不可数，不能指一个人" },
+        { "word": "personnel", "why_wrong": "personnel 同样是集合名词，且偏正式管理口径" },
+        { "word": "employer", "why_wrong": "employer 是雇主，方向正好相反" }
+      ],
+      "grading": ["是否给出 employee", "是否知道它可数、指个人", "是否与 staff 的集合义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company has about 200 ____ in three countries.",
+      "answer": "employees",
+      "distractors": [
+        { "word": "staff", "why_wrong": "staff 不可数，不能与 200 这样的数字直接连用" },
+        { "word": "personnel", "why_wrong": "personnel 也不能直接数，需说 200 members of personnel 才行" },
+        { "word": "employee", "why_wrong": "200 后需要复数 employees" }
+      ],
+      "grading": ["200 employees 的复数形式", "employee 可数", "没有写成 200 staff"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他是我们公司的一名员工」，用 employee 的复数形式。",
+      "answer": "He is one of our employees.",
+      "distractors": [],
+      "grading": ["one of + 复数名词", "employees 用复数", "没有写成 *He is a staff*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "headword": "experiential",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ɪkˌspɪə.riˈen.ʃəl/", "amE": "/ɪkˌspɪr.iˈen.ʃəl/" },
+  "frequency": { "band": "top10000", "cefr": "C1" },
+  "semantic_field": "research and evidence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "based on doing something yourself rather than on reading or listening about it",
+      "definition_zh": "体验式的、亲身实践得来的（靠亲手做、亲身经历，而不是听讲或读书）",
+      "register": ["术语"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["experiential learning", "experiential knowledge", "an experiential programme", "hands-on"]
+      },
+      "examples": [
+        {
+          "en": "The course is built around experiential learning: students run a real shop for a term.",
+          "zh": "这门课以体验式学习为主：学生要实打实开一学期店。",
+          "context": "课程介绍"
+        },
+        {
+          "en": "Her knowledge of the job is experiential, not academic.",
+          "zh": "她对这个岗位的了解来自实践，不是书本。",
+          "context": "招聘面试"
+        }
+      ],
+      "chunks": ["experiential learning", "experiential knowledge", "an experiential programme", "experiential education"],
+      "translation_type": "近义词",
+      "note": "experiential 的主语通常是人或课程（student-centred），说的是「通过做来学」；empirical 说的是「证据来自测量」，主语通常是研究、数据。experienced 又是另一件事：指「干得久、熟练」。"
+    }
+  ],
+  "memory": {
+    "core_image": "学生系着围裙在真店里收银，不是看视频。",
+    "mnemonic": {
+      "text": "experience + -ial：靠亲身经历得来的。它描述的是「怎么学」——上手做；empirical 描述的是「证据怎么来」——测出来。两个词都能译成「经验的」，但一个看人，一个看数据。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["hands-on", "practical"],
+      "antonyms": ["theoretical", "book-based"],
+      "hyponyms": ["experiential learning"],
+      "derivatives": ["experience", "experienced", "experientially"],
+      "root_affix": "ex-（出来）+ peri（尝试，拉丁 periri）+ -ent + -ial"
+    },
+    "contrast": [
+      {
+        "with": "empirical",
+        "sense_id": "s1",
+        "distinction": "experiential 指「亲身经历的、体验式学习」，主语通常是人或课程（experiential learning）；empirical 指「靠观察与测量得到的知识」，主语通常是研究或证据。",
+        "l1_interference": "*The study offers experiential evidence from 500 surveys.* → The study offers empirical evidence from 500 surveys."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(4+2+4+3+4+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

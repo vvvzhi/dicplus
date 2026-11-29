@@ -1,0 +1,41 @@
+{
+  "headword": "possible",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "天气预报说「明天可能有雨」，但概率只有三成，把握不高。表示这种「有可能但不一定」的形容词是？",
+      "answer": "possible",
+      "distractors": [
+        { "word": "likely", "why_wrong": "likely 是「很可能」，把握明显更高，且句式不同" },
+        { "word": "probable", "why_wrong": "probable 也偏「很可能」，把握高于 possible" },
+        { "word": "certain", "why_wrong": "certain 是「确定」，与「把握不高」正相反" }
+      ],
+      "grading": ["是否给出 possible", "是否体现「把握低」", "是否与 likely 的概率强度区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It is ____ for her to finish the work today.",
+      "answer": "possible",
+      "distractors": [
+        { "word": "likely", "why_wrong": "it is likely for sb to do 不成立，likely 不能这样用 for 引出主语" },
+        { "word": "probable", "why_wrong": "probable 同样不接 for sb to do 的结构" },
+        { "word": "possibly", "why_wrong": "possibly 是副词，此处需要形容词作表语" }
+      ],
+      "grading": ["it is possible for sb to do 的句型", "possible 作表语形容词", "没有写成 likely"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「航班有可能再次延误」，用 it is possible that 的结构。",
+      "answer": "It is possible that the flight will be delayed again.",
+      "distractors": [],
+      "grading": ["it is possible that + 从句", "possible 作表语", "没有写成 *It is possible for the flight to delay again* 这类错配"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "headword": "experiential",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这门课不讲课，学生要实打实开一学期店，靠亲手做来学。描述这种「体验式」的形容词是？",
+      "answer": "experiential",
+      "distractors": [
+        { "word": "empirical", "why_wrong": "empirical 说的是证据来自测量，主语通常是研究、数据，不是学习者" },
+        { "word": "experienced", "why_wrong": "experienced 指「干得久、熟练」，不表示学习方式" },
+        { "word": "theoretical", "why_wrong": "theoretical 指从原理推出，与亲手做正相反" }
+      ],
+      "grading": ["是否给出 experiential", "是否体现「通过做来学」", "是否与 empirical 的证据义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The course is built around ____ learning: students run a real shop for a term.",
+      "answer": "experiential",
+      "distractors": [
+        { "word": "empirical", "why_wrong": "empirical learning 不是教学法术语，且冒号后说的是上手做" },
+        { "word": "experienced", "why_wrong": "experienced learning 不成立，experienced 修饰人" },
+        { "word": "experiment", "why_wrong": "experiment 是名词，此处需要形容词修饰 learning" }
+      ],
+      "grading": ["experiential learning 的术语搭配", "experiential 作定语", "没有写成 *experienced learning*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她对这个岗位的了解来自实践，不是书本」，用 experiential 作表语。",
+      "answer": "Her knowledge of the job is experiential, not academic.",
+      "distractors": [],
+      "grading": ["experiential 作表语", "与 academic 形成对照", "没有写成 *is experience*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

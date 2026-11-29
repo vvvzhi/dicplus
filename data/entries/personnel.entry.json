@@ -1,0 +1,79 @@
+{
+  "headword": "personnel",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˌpɜː.səˈnel/", "amE": "/ˌpɝː.səˈnel/" },
+  "frequency": { "band": "top6000", "cefr": "C1" },
+  "semantic_field": "groups and collectives",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "all the people who work for an organisation, especially considered as a managed group",
+      "definition_zh": "全体人员、员工队伍（机构里的人，按管理口径统称）",
+      "register": ["正式"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["the personnel department", "military personnel", "personnel records", "personnel management"]
+      },
+      "examples": [
+        {
+          "en": "All new personnel must complete the safety training.",
+          "zh": "所有新进人员都必须完成安全培训。",
+          "context": "公司规章"
+        },
+        {
+          "en": "Please contact the personnel department about your contract.",
+          "zh": "合同的事请找人事部。",
+          "context": "入职办理"
+        }
+      ],
+      "chunks": ["the personnel department", "military personnel", "personnel records", "personnel management"],
+      "translation_type": "近义词",
+      "note": "personnel 和 staff 一样是集合名词、不指单个人，但语域更正式、偏管理与档案口径：人事部是 the personnel department，不能说 *the staff department*。"
+    }
+  ],
+  "memory": {
+    "core_image": "人事部柜子里一排贴着编号的档案袋。",
+    "mnemonic": {
+      "text": "personnel 与 personal 同源（拉丁 personalis），但走的是「人员名册」这条线：一整个机构的人被编成档案、纳入管理。所以它正式、偏管理口径——the personnel department 是人事部，不能说成 staff department。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["staff", "workforce", "employees"],
+      "antonyms": [],
+      "hyponyms": ["military personnel", "medical personnel"],
+      "derivatives": ["personality", "personal"],
+      "root_affix": "person（人，拉丁 persona）+ -nel（集合名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "staff",
+        "sense_id": "s1",
+        "distinction": "personnel 也是集合名词、不指单个人，但更正式、偏管理口径（人事部门、人事档案）；staff 是日常说法。the personnel department 是人事部，不能换成 *the staff department*。",
+        "l1_interference": "*Please contact the staff department about your contract.* → Please contact the personnel department about your contract."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+2+3+3+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

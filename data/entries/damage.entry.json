@@ -1,0 +1,116 @@
+{
+  "headword": "damage",
+  "pos_forms": [
+    { "form": "damaged", "tag": "past" },
+    { "form": "damaged", "tag": "pp" },
+    { "form": "damages", "tag": "3sg" },
+    { "form": "damaging", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/ˈdæm.ɪdʒ/", "amE": "/ˈdæm.ɪdʒ/" },
+  "frequency": { "band": "top1000", "cefr": "B1" },
+  "semantic_field": "damage and influence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "harm done to something so that it is broken, marked or made less good",
+      "definition_zh": "损坏、损伤（东西被弄坏后留下的损失，不可数）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["damage to sth", "cause damage", "serious damage", "do damage to sth"]
+      },
+      "examples": [
+        {
+          "en": "The storm caused serious damage to the roof of the school.",
+          "zh": "暴风雨把学校的屋顶弄坏得很严重。",
+          "context": "灾后评估"
+        },
+        {
+          "en": "The insurance will pay for any damage done by frost.",
+          "zh": "霜冻造成的损坏由保险赔付。",
+          "context": "保险条款"
+        }
+      ],
+      "chunks": ["damage to sth", "cause damage", "serious damage", "do damage to sth"],
+      "translation_type": "近义词",
+      "note": "这一义项不可数：不能说 *a damage* 或 *two damages*。复数 damages 在法律文本里专指「损害赔偿金」，是另一个意思，不是「几处损坏」。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "definition_en": "to harm something so that it is broken, marked or less good, but usually still usable",
+      "definition_zh": "损坏、弄坏（使其受损，但通常还能用）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["damage sth", "be damaged by", "badly damaged", "damage sb's reputation"]
+      },
+      "examples": [
+        {
+          "en": "Hail damaged several cars in the car park last night.",
+          "zh": "昨晚的冰雹把停车场好几辆车砸坏了。",
+          "context": "天气"
+        },
+        {
+          "en": "His reputation was badly damaged by the rumour.",
+          "zh": "那则传闻把他的名声损害得很厉害。",
+          "context": "职场"
+        }
+      ],
+      "chunks": ["be badly damaged", "damage sb's reputation", "damage the environment"],
+      "translation_type": "近义词",
+      "note": "这一义项是「受损但还能用」：刮花、进水、轻度变形都是 damage。断成几块、彻底不能运转才是 break。"
+    }
+  ],
+  "memory": {
+    "core_image": "车身被刮出一道长痕，车还照开。",
+    "mnemonic": {
+      "text": "damage 的画面是「车门上一道长划痕，车照样能开」——坏了、有损失，但没报废。break 是断成几块、彻底不转。中文「坏了」两个字盖住两种程度，英文按还能不能用分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["harm", "injury", "destruction"],
+      "antonyms": ["repair", "restoration"],
+      "hyponyms": ["water damage", "frost damage"],
+      "derivatives": ["damaged", "damaging"],
+      "root_affix": "damn（损失，拉丁 damnum）→ damage"
+    },
+    "contrast": [
+      {
+        "with": "ruin",
+        "sense_id": "s1",
+        "distinction": "ruin 是彻底毁掉、基本不可挽回（ruined his reputation）；damage 是能计量、常能修复的损失（repair the damage）。所以「保险赔的损失」是 damage，「这地方彻底废了」是 ruin。",
+        "l1_interference": "*The flood did a big damage to the village.* → The flood did a lot of damage to the village."
+      },
+      {
+        "with": "break",
+        "sense_id": "s2",
+        "distinction": "damage 是受损但仍可用（车被刮花是 damaged）；break 是断成几块或彻底不能运转。所以屋顶被掀掉几片瓦是 damaged，房梁断了才是 broken。",
+        "l1_interference": "*The storm breaked the roof.* → The storm damaged the roof."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+2+2+5+3)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

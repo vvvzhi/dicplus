@@ -1,0 +1,79 @@
+{
+  "headword": "violent",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˈvaɪə.lənt/", "amE": "/ˈvaɪə.lənt/" },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "character and attitude",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "using force in order to hurt people or to cause serious harm",
+      "definition_zh": "使用暴力的、会伤人的（真的动手或造成伤害）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["a violent attack", "turn violent", "violent crime", "violent protests"]
+      },
+      "examples": [
+        {
+          "en": "The demonstration turned violent after dark.",
+          "zh": "天黑之后示威变成了暴力冲突。",
+          "context": "新闻"
+        },
+        {
+          "en": "He was charged with violent conduct towards a colleague.",
+          "zh": "他因对同事施暴被起诉。",
+          "context": "法庭报道"
+        }
+      ],
+      "chunks": ["turn violent", "a violent attack", "violent crime", "violent protests"],
+      "translation_type": "近义词",
+      "note": "violent 一定要有实际的力或伤害：动手、砸东西、造成身体损伤。只是态度凶、语气冲是 aggressive，未必有动作。中文「他很凶」翻成 violent 会把程度说重。"
+    }
+  ],
+  "memory": {
+    "core_image": "玻璃碎一地，椅子被掀翻在墙角。",
+    "mnemonic": {
+      "text": "violent 的画面是「玻璃碎一地、椅子被掀翻」——已经造成破坏。aggressive 只是「龇牙低吼」，还没扑上来。中文一个「凶」把两步都说完了，英文按有没有真动手分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["brutal", "savage", "forceful"],
+      "antonyms": ["peaceful", "gentle", "calm"],
+      "hyponyms": ["violent crime", "domestic violence"],
+      "derivatives": ["violence", "violently"],
+      "root_affix": "vis（力，拉丁 vis）+ -olent（形容词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "aggressive",
+        "sense_id": "s1",
+        "distinction": "aggressive 可以是态度凶、语气冲，未必动手；violent 一定涉及实际的暴力或伤害。an aggressive dog 只是龇牙低吼，a violent dog 已经咬过人。",
+        "l1_interference": "*He got violent in the meeting and shouted at everyone.* （只是吵得凶）→ He got aggressive in the meeting and shouted at everyone."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+2+2+5+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
