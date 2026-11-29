@@ -1,0 +1,71 @@
+{
+  "headword": "likely",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「明天很可能下雨」——中性的「很可能」，用哪个词？",
+      "answer": "likely",
+      "distractors": [
+        {
+          "word": "liable",
+          "why_wrong": "liable to 偏易于遭受坏事，不用于中性天气预测"
+        },
+        {
+          "word": "possible",
+          "why_wrong": "possible 把握较低，likely 把握更高"
+        },
+        {
+          "word": "probable",
+          "why_wrong": "probable 更正式，likely 更常用"
+        }
+      ],
+      "grading": [
+        "是否给出 likely",
+        "中性概率",
+        "与 liable 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It is ____ to rain tomorrow.",
+      "answer": "likely",
+      "distractors": [
+        {
+          "word": "liable",
+          "why_wrong": "liable to rain 不自然，天气用 likely"
+        },
+        {
+          "word": "possible",
+          "why_wrong": "possible to rain 不用这种句型，应说 it is possible that"
+        },
+        {
+          "word": "likelihood",
+          "why_wrong": "likelihood 是名词，此处需要形容词"
+        }
+      ],
+      "grading": [
+        "be likely to do",
+        "中性概率",
+        "与 liable 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她很可能在家，用 likely。",
+      "answer": "She is most likely at home.",
+      "distractors": [],
+      "grading": [
+        "most likely",
+        "推测",
+        "与 possible 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "headword": "apparent",
+  "pos_forms": [
+    {
+      "form": "apparently",
+      "tag": "adv."
+    }
+  ],
+  "phonetics": {
+    "brE": "/əˈpærənt/",
+    "amE": "/əˈpærənt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "evidence and cognition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "seeming to be true or real on first sight, though it may later prove otherwise",
+      "definition_zh": "表面上的、看起来的（未必真是如此）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "an apparent error",
+          "it is apparent that",
+          "be apparent to sb",
+          "for no apparent reason"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The apparent error turned out to be correct.",
+          "zh": "那个看似错误的地方结果是对的。",
+          "context": "判断"
+        },
+        {
+          "en": "It soon became apparent that no one was coming.",
+          "zh": "很快就清楚没人会来。",
+          "context": "察觉"
+        }
+      ],
+      "chunks": [
+        "an apparent error",
+        "it is apparent that",
+        "be apparent to",
+        "for no apparent reason"
+      ],
+      "translation_type": "近义词",
+      "note": "apparent 常指「表面上看起来」（可能并非如此），obvious 指确实明显。an apparent error 可能只是看着像错，an obvious error 是真的一眼错。"
+    }
+  ],
+  "memory": {
+    "core_image": "隔着毛玻璃看东西——像，但未必真。",
+    "mnemonic": {
+      "text": "apparent 的画面是「隔着毛玻璃看」——第一眼像那么回事，细看可能不是。obvious 是「摆在眼前、挡都挡不住」，确实明显。an apparent error 可能只是看着像错，an obvious error 是真错。中文「明显」一个词，英文按「表面像」还是「确实清楚」分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "obvious",
+        "seeming",
+        "evident"
+      ],
+      "antonyms": [
+        "actual"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "apparently"
+      ],
+      "root_affix": "ap-（朝、向）+ par（出现）+ -ent（形容词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "obvious",
+        "sense_id": "s1",
+        "distinction": "apparent 常指「表面上看起来」（可能并非如此），obvious 指确实明显。an apparent error 可能只是看着像错，an obvious error 是真的一眼错。",
+        "l1_interference": "*The apparent mistake was fixed at once because everyone could see it.*（真的一眼错）→ The obvious mistake was fixed at once because everyone could see it."
+      },
+      {
+        "with": "clear",
+        "sense_id": "s1",
+        "distinction": "clear 指清楚、不含糊，说话或写出来让人一看就懂；apparent 只说外表给人的印象，不保证真实。a clear answer 是讲得明白，an apparent answer 是看着像答案。",
+        "l1_interference": "*Her apparent explanation was easy to follow.*（讲得明白）→ Her clear explanation was easy to follow."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+3+4+1)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

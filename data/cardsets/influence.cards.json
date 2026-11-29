@@ -1,0 +1,71 @@
+{
+  "headword": "influence",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「他的老师对他影响很大」——渐进、间接地左右，用哪个动词？",
+      "answer": "influence",
+      "distractors": [
+        {
+          "word": "affect",
+          "why_wrong": "affect 偏一次性、物理性改变，不强调慢慢塑造"
+        },
+        {
+          "word": "sway",
+          "why_wrong": "sway 强调在辩论中动摇立场，不指长期塑造"
+        },
+        {
+          "word": "impact",
+          "why_wrong": "impact 作动词是冲击式影响，语气重"
+        }
+      ],
+      "grading": [
+        "是否给出 influence",
+        "渐进间接",
+        "与 affect 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "His teacher ____ him greatly.",
+      "answer": "influence",
+      "distractors": [
+        {
+          "word": "affect",
+          "why_wrong": "affect him greatly 也可，但老师塑造人用 influence"
+        },
+        {
+          "word": "sway",
+          "why_wrong": "sway 强调立场动摇，此处是长期影响"
+        },
+        {
+          "word": "influenced",
+          "why_wrong": "叙述过去的事，用过去式"
+        }
+      ],
+      "grading": [
+        "influence sb greatly",
+        "长期塑造",
+        "与 affect 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说老师对他影响很大，用 influence。",
+      "answer": "His teacher influenced him greatly.",
+      "distractors": [],
+      "grading": [
+        "influence sb greatly",
+        "长期塑造",
+        "与 affect 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

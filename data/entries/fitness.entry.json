@@ -1,0 +1,109 @@
+{
+  "headword": "fitness",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈfɪtnəs/",
+    "amE": "/ˈfɪtnəs/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "wellbeing and welfare",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the state of being physically strong and able to exercise or do active work",
+      "definition_zh": "体能、身体素质（能不能跑、能不能举）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "physical fitness",
+          "good fitness",
+          "fitness training",
+          "fitness centre"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Regular exercise improves fitness.",
+          "zh": "规律锻炼能提升体能。",
+          "context": "谈锻炼"
+        },
+        {
+          "en": "He has good health but poor fitness.",
+          "zh": "他没病，但体能差。",
+          "context": "对比"
+        }
+      ],
+      "chunks": [
+        "physical fitness",
+        "fitness training",
+        "fitness centre",
+        "improve fitness"
+      ],
+      "translation_type": "无对应词",
+      "note": "fitness 指体能、身体素质（能不能跑能举），health 指有没有病。一个人可能没病（good health）但体能差（poor fitness）。"
+    }
+  ],
+  "memory": {
+    "core_image": "跑步机上测出来的成绩——体能，不是体检单。",
+    "mnemonic": {
+      "text": "fitness 的画面是「跑步机上的成绩」——能跑多远、能举多重。health 的画面是「体检报告」——有没有病。中文「健康」常把两者都包了，英文分开：没病是 health，能练是 fitness。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "health",
+        "strength",
+        "physical condition"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "fit"
+      ],
+      "root_affix": "fit（强健、合适）+ -ness（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "health",
+        "sense_id": "s1",
+        "distinction": "fitness 指体能、身体素质（能不能跑能举），health 指有没有病。一个人可能没病（good health）但体能差（poor fitness）。",
+        "l1_interference": "*He has good health, so he can run a marathon.*（体能）→ He has good fitness, so he can run a marathon."
+      },
+      {
+        "with": "strength",
+        "sense_id": "s1",
+        "distinction": "strength 是「力量、力气」，偏单一指标（能举多重）；fitness 是整体体能，包含耐力、力量、灵活性。举得重是 strength，跑得远是 fitness。",
+        "l1_interference": "*She lifted 80 kg, so she has great fitness.*（力量）→ She lifted 80 kg, so she has great strength."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+4+2+4+3+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

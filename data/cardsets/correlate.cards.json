@@ -1,0 +1,71 @@
+{
+  "headword": "correlate",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「收入与教育水平相关」——表示两者一起变化，用哪个动词？",
+      "answer": "correlate",
+      "distractors": [
+        {
+          "word": "relate",
+          "why_wrong": "relate to 泛指有关，不要求数据上的同步变化"
+        },
+        {
+          "word": "connect",
+          "why_wrong": "connect 是连接，语义不同"
+        },
+        {
+          "word": "cause",
+          "why_wrong": "cause 是导致，correlate 只说同变"
+        }
+      ],
+      "grading": [
+        "是否给出 correlate",
+        "一起变化",
+        "与 relate 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Income ____ with education level.",
+      "answer": "correlate",
+      "distractors": [
+        {
+          "word": "relate",
+          "why_wrong": "relate with 不常用，relate to 才表有关"
+        },
+        {
+          "word": "correlates",
+          "why_wrong": "主语 Income 是第三人称单数，动词加 s"
+        },
+        {
+          "word": "correlated",
+          "why_wrong": "此处陈述一般事实，用一般现在时"
+        }
+      ],
+      "grading": [
+        "correlate with",
+        "统计相关",
+        "介词 with"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我们把两组结果对应起来看，用 correlate。",
+      "answer": "We correlated the two sets of results.",
+      "distractors": [],
+      "grading": [
+        "correlate A with B 结构",
+        "对应起来看",
+        "与 causation 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

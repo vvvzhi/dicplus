@@ -1,0 +1,71 @@
+{
+  "headword": "apparent",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「那个看似错误的地方结果是对的」——表面上看起来、未必真是，用哪个形容词？",
+      "answer": "apparent",
+      "distractors": [
+        {
+          "word": "obvious",
+          "why_wrong": "obvious 是真的一眼明显，apparent 只说表面看着像"
+        },
+        {
+          "word": "clear",
+          "why_wrong": "clear 是清楚不含糊，不强调表面的假象"
+        },
+        {
+          "word": "evident",
+          "why_wrong": "evident 强调有证据表明，apparent 只是第一眼印象"
+        }
+      ],
+      "grading": [
+        "是否给出 apparent",
+        "表面印象",
+        "与 obvious 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ error turned out to be correct.",
+      "answer": "apparent",
+      "distractors": [
+        {
+          "word": "obvious",
+          "why_wrong": "obvious error 是真错，与原句结果是对的矛盾"
+        },
+        {
+          "word": "clear",
+          "why_wrong": "clear error 侧重错误清楚，不表看似错误"
+        },
+        {
+          "word": "apparently",
+          "why_wrong": "apparently 是副词，此处需要形容词"
+        }
+      ],
+      "grading": [
+        "an apparent error",
+        "表面印象",
+        "与 obvious 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说很快就清楚没人会来，用 apparent。",
+      "answer": "It soon became apparent that no one was coming.",
+      "distractors": [],
+      "grading": [
+        "became apparent that",
+        "表面察觉",
+        "与 obvious 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

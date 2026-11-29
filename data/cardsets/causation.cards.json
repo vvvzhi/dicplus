@@ -1,0 +1,71 @@
+{
+  "headword": "causation",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「相关并不证明因果」——一个事件导致另一个的关系，用哪个名词？",
+      "answer": "causation",
+      "distractors": [
+        {
+          "word": "correlation",
+          "why_wrong": "correlation 只说两者同变，不表导致"
+        },
+        {
+          "word": "reason",
+          "why_wrong": "reason 是行为的理由或动机，不是事件导致关系"
+        },
+        {
+          "word": "cause",
+          "why_wrong": "cause 是具体原因，causation 是这种关系本身"
+        }
+      ],
+      "grading": [
+        "是否给出 causation",
+        "导致关系",
+        "与 correlation 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Correlation does not prove ____.",
+      "answer": "causation",
+      "distractors": [
+        {
+          "word": "correlation",
+          "why_wrong": "correlation 已在句首，不能自证"
+        },
+        {
+          "word": "reason",
+          "why_wrong": "prove reason 语义不通"
+        },
+        {
+          "word": "cause",
+          "why_wrong": "prove cause 也通，但学术表达用 causation 指这种关系"
+        }
+      ],
+      "grading": [
+        "prove causation",
+        "导致关系",
+        "与 correlation 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说报告没能确立因果关系，用 causation。",
+      "answer": "The report failed to establish causation.",
+      "distractors": [],
+      "grading": [
+        "establish causation",
+        "导致关系",
+        "与 correlation 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

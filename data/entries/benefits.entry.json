@@ -1,0 +1,114 @@
+{
+  "headword": "benefits",
+  "pos_forms": [
+    {
+      "form": "benefit",
+      "tag": "singular"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈbenɪfɪts/",
+    "amE": "/ˈbenɪfɪts/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "wellbeing and welfare",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "specific payments, advantages or services provided by an employer or the state",
+      "definition_zh": "福利项目、补贴（具体的一项一项）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "health benefits",
+          "unemployment benefits",
+          "employee benefits",
+          "benefits package"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The job includes health benefits.",
+          "zh": "这份工作包含医保福利。",
+          "context": "求职"
+        },
+        {
+          "en": "Unemployment benefits ended after six months.",
+          "zh": "失业救济金在六个月后停发。",
+          "context": "社会政策"
+        }
+      ],
+      "chunks": [
+        "health benefits",
+        "unemployment benefits",
+        "employee benefits",
+        "benefits package"
+      ],
+      "translation_type": "近义词",
+      "note": "benefits 指具体的福利项目或补贴（health benefits、unemployment benefits），welfare 指整体福利制度或救助体系。具体一项是 benefit，整个体系是 welfare。"
+    }
+  ],
+  "memory": {
+    "core_image": "工资单上逐项列出的补贴——一项一项。",
+    "mnemonic": {
+      "text": "benefits 的画面是「工资单上逐项列出的补贴」——医保、失业救济，一项一项。welfare 是「整个福利制度」。中文「福利」既指具体补贴也指制度，英文按「一项项」还是「一整套」分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "welfare",
+        "advantages",
+        "perks"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "benefit"
+      ],
+      "root_affix": "bene（好）+ fit（做）+ -s（复数）"
+    },
+    "contrast": [
+      {
+        "with": "welfare",
+        "sense_id": "s1",
+        "distinction": "benefits 指具体的福利项目或补贴（health benefits、unemployment benefits），welfare 指整体福利制度或救助体系。具体一项是 benefit，整个体系是 welfare。",
+        "l1_interference": "*The company offers a welfare package including health insurance.*（具体项目）→ The company offers a benefits package including health insurance."
+      },
+      {
+        "with": "advantage",
+        "sense_id": "s1",
+        "distinction": "advantage 泛指「优势、有利条件」，可以是天生的或竞争中的；benefits 特指雇主或国家提供的具体福利项目。速度快是 advantage，医保是 benefits。",
+        "l1_interference": "*Speaking two languages is a benefit in this job.*（优势）→ Speaking two languages is an advantage in this job."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+2+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

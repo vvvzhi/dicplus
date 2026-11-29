@@ -1,0 +1,116 @@
+{
+  "headword": "joy",
+  "pos_forms": [
+    {
+      "form": "joys",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dʒɔɪ/",
+    "amE": "/dʒɔɪ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "wellbeing and welfare",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a feeling of great delight, often sudden and short-lived",
+      "definition_zh": "喜悦、欢欣（强烈而短暂）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "with joy",
+          "a moment of joy",
+          "jump for joy",
+          "tears of joy"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The child jumped for joy when she saw the gift.",
+          "zh": "孩子看到礼物时高兴得跳起来。",
+          "context": "日常"
+        },
+        {
+          "en": "She cried with joy at the news.",
+          "zh": "她听到消息喜极而泣。",
+          "context": "描述情绪"
+        }
+      ],
+      "chunks": [
+        "with joy",
+        "jump for joy",
+        "tears of joy",
+        "a moment of joy"
+      ],
+      "translation_type": "近义词",
+      "note": "joy 是更强烈、更短暂的喜悦（a moment of joy）；happiness 是较持久、较平静的幸福感。中文「快乐/喜悦」的强弱，英文靠 joy / happiness 分开。"
+    }
+  ],
+  "memory": {
+    "core_image": "一下子蹦起来的那一下——瞬间的狂喜。",
+    "mnemonic": {
+      "text": "joy 的画面是「蹦起来那一下」——强烈、突然、短暂。happiness 是「持续平静的幸福感」，像暖阳。中文「快乐/喜悦」分得轻，英文靠 joy / happiness 分强弱：jump for joy 不能换成 jump for happiness。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "happiness",
+        "delight",
+        "pleasure"
+      ],
+      "antonyms": [
+        "sorrow"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "joyful"
+      ],
+      "root_affix": "joy（喜悦，来自 gaudere 高兴）"
+    },
+    "contrast": [
+      {
+        "with": "happiness",
+        "sense_id": "s1",
+        "distinction": "joy 是更强烈、更短暂的喜悦（a moment of joy）；happiness 是较持久、较平静的幸福感。中文「快乐/喜悦」的强弱，英文靠 joy / happiness 分开。",
+        "l1_interference": "*The child jumped for happiness when she saw the gift.* → The child jumped for joy when she saw the gift."
+      },
+      {
+        "with": "pleasure",
+        "sense_id": "s1",
+        "distinction": "pleasure 指「愉快、享受」，偏感官或活动的满足（the pleasure of reading）；joy 更强烈、更像情绪爆发。读书的快乐是 pleasure，重逢那一刻是 joy。",
+        "l1_interference": "*It gives me great joy to read in the evening.*（享受）→ It gives me great pleasure to read in the evening."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+2+2+3+3+1)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

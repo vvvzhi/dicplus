@@ -1,0 +1,71 @@
+{
+  "headword": "joy",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「孩子高兴得跳起来」——强烈而短暂的喜悦，用哪个词？",
+      "answer": "joy",
+      "distractors": [
+        {
+          "word": "happiness",
+          "why_wrong": "happiness 是持久平静的幸福感，不强调瞬间爆发"
+        },
+        {
+          "word": "pleasure",
+          "why_wrong": "pleasure 是享受、愉快，语气更轻"
+        },
+        {
+          "word": "delight",
+          "why_wrong": "delight 也是高兴，但 jump for joy 是固定搭配"
+        }
+      ],
+      "grading": [
+        "是否给出 joy",
+        "强烈短暂",
+        "与 happiness 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The child jumped for ____ when she saw the gift.",
+      "answer": "joy",
+      "distractors": [
+        {
+          "word": "happiness",
+          "why_wrong": "jump for happiness 不是固定搭配"
+        },
+        {
+          "word": "pleasure",
+          "why_wrong": "pleasure 语气轻，跳起来用 joy"
+        },
+        {
+          "word": "joys",
+          "why_wrong": "单数，不用复数"
+        }
+      ],
+      "grading": [
+        "jump for joy",
+        "瞬间狂喜",
+        "与 happiness 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她听到消息喜极而泣，用 joy。",
+      "answer": "She cried with joy at the news.",
+      "distractors": [],
+      "grading": [
+        "with joy",
+        "强烈情绪",
+        "与 pleasure 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

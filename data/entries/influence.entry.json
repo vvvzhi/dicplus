@@ -1,0 +1,122 @@
+{
+  "headword": "influence",
+  "pos_forms": [
+    {
+      "form": "influenced",
+      "tag": "past"
+    },
+    {
+      "form": "influencing",
+      "tag": "ing"
+    },
+    {
+      "form": "influences",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈɪnfluəns/",
+    "amE": "/ˈɪnfluəns/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "causality and grammar",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to have an indirect and gradual effect on someone or something, shaping opinions or decisions",
+      "definition_zh": "影响、左右（渐进、间接，多作用于人或决定）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "influence sb",
+          "influence a decision",
+          "be influenced by",
+          "influence the way"
+        ]
+      },
+      "examples": [
+        {
+          "en": "His teacher influenced him greatly.",
+          "zh": "他的老师对他影响很大。",
+          "context": "谈成长"
+        },
+        {
+          "en": "The report influenced the committee's decision.",
+          "zh": "这份报告影响了委员会的决定。",
+          "context": "谈决策"
+        }
+      ],
+      "chunks": [
+        "influence sb",
+        "influence a decision",
+        "be influenced by",
+        "influence the way"
+      ],
+      "translation_type": "近义词",
+      "note": "influence 偏「逐渐地、间接地左右（人或决定）」，主语多为人、观点、环境；affect 更中性、更宽，可以是一次性的、物理性的改变（温度影响收成）。说药物、天气、故障这类直接作用，用 affect 更自然。"
+    }
+  ],
+  "memory": {
+    "core_image": "水慢慢渗透进海绵——间接、渐进地改变。",
+    "mnemonic": {
+      "text": "influence 的画面是「水慢慢渗进海绵」——间接、渐进地改变人的想法或决定。affect 更宽，可以是一次性的、物理性的（温度 affect 收成，药物 affect 身体）。中文「影响」一个字，英文按「慢慢左右」还是「直接作用」分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "affect",
+        "sway",
+        "impact"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "influential"
+      ],
+      "root_affix": "in-（进入）+ flu（流）+ -ence（名词/动词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "affect",
+        "sense_id": "s1",
+        "distinction": "influence 偏「逐渐地、间接地左右（人或决定）」，主语多为人、观点、环境；affect 更中性、更宽，可以是一次性、物理性的改变（温度影响收成）。说药物、天气、故障这类直接作用，用 affect 更自然。",
+        "l1_interference": "*The cold weather influenced the crops.*（直接物理作用）→ The cold weather affected the crops."
+      },
+      {
+        "with": "sway",
+        "sense_id": "s1",
+        "distinction": "sway 是「动摇、左右立场」，强调让人从一边倒向另一边，常指在辩论中游说；influence 更宽泛、更长期。演讲 sway 了听众，家庭教育 influence 了一个人。",
+        "l1_interference": "*His family swayed his character over twenty years.*（长期塑造）→ His family influenced his character over twenty years."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

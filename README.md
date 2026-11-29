@@ -62,6 +62,7 @@ tools/batch19.json           扩展集词表（9 词 / 4 维度：形态与词�
 tools/batch20.json           扩展集词表（9 词 / 3 维度：空间与通道、认知与证据、语法与搭配）
 tools/batch21.json           扩展集词表（9 词 / 3 维度：证据与责任名词、词形与词性、让步与条件功能词）
 tools/batch22.json           扩展集词表（9 词 / 3 维度：责任与证明、词形与词性、身心状态）
+tools/batch23.json           扩展集词表（9 词 / 3 维度：证据链与因果、词形与搭配、情绪与关系）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -92,6 +93,7 @@ node tools/sample.js --list tools/batch19.json --min-coverage 100  # 第十九�
 node tools/sample.js --list tools/batch20.json --min-coverage 100  # 第二十批 9 词
 node tools/sample.js --list tools/batch21.json --min-coverage 100  # 第二十一批 9 词
 node tools/sample.js --list tools/batch22.json --min-coverage 100  # 第二十二批 9 词
+node tools/sample.js --list tools/batch23.json --min-coverage 100  # 第二十三批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -103,9 +105,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十四条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十五条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -127,7 +129,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（三十五处值得注意的地方）
+## 设计取舍（三十六处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -546,6 +548,21 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     recommend 带正面背书（recommend sb to do），suggest 只是提出供考虑；obvious 一眼看出，evident 从证据推出。
     第四条是**身心状态分层**：happiness 是情绪感受，health 是身体有无疾病，wellbeing 是综合状态，
     welfare 是政府发的补助制度。中文「幸福/健康/福利」都轻，英文靠「感受、体检、制度」三个场景切开。
+
+
+36. **相关不是因果，表面不是事实** 第二十三批按缺得最多优先补了九个词，
+    整库缺口全部降到 1：`apparent` / `causation` / `correlate` / `compliment` /
+    `fitness` / `likely` / `joy` / `benefits` / `influence`。
+    第一条是**证据链上三个不同的位置**：causation 是一个导致另一个（多米诺骨牌），
+    correlation 只说两者同变（两张牌同时倒，可能有人在推），apparent 只是第一眼像。
+    冰淇淋销量与溺水人数高度相关，但原因是天气热——correlation 不能推出 causation。
+    第二条是**同一个概念的名词与动词要分开放**：correlate 的介词是 with（A correlates with B，
+    被动 be correlated with），写成 *correlated to* 是高频错；correlation 是名词、causation 是关系本身。
+    第三条是**拼写与词义一起考**：compliment（-i-，赞美）与 complement（-e-，补足）都合法，
+    拼写检查不会救你；fitness（体能）与 health（有无病）一个测跑步机一个看体检单；
+    likely 是中性预测，liable to 偏「易于遭坏事」（liable to error）。
+    第四条是**情绪与福利涉及强弱与层级**：joy 强烈短暂，happiness 持久平静，pleasure 偏感官享受；
+    benefits 是工资单上一项项补贴，welfare 是整个福利制度；influence 是慢慢渗透，affect 可以直接、物理。
 
 ## 扩展方向
 

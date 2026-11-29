@@ -1,0 +1,71 @@
+{
+  "headword": "fitness",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「规律锻炼能提升体能」——身体素质、能不能跑能举，用哪个词？",
+      "answer": "fitness",
+      "distractors": [
+        {
+          "word": "health",
+          "why_wrong": "health 是有没有病，fitness 是体能"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "strength 是单一力量指标，fitness 是整体体能"
+        },
+        {
+          "word": "wellbeing",
+          "why_wrong": "wellbeing 是综合状态，不专指体能"
+        }
+      ],
+      "grading": [
+        "是否给出 fitness",
+        "体能",
+        "与 health 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Regular exercise improves ____.",
+      "answer": "fitness",
+      "distractors": [
+        {
+          "word": "health",
+          "why_wrong": "improve health 也可，但运动直接提升的是体能"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "strength 只管力量，此处泛指体能"
+        },
+        {
+          "word": "healthy",
+          "why_wrong": "healthy 是形容词，此处需要名词"
+        }
+      ],
+      "grading": [
+        "improve fitness",
+        "体能",
+        "与 health 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说他没病但体能差，用 fitness。",
+      "answer": "He has good health but poor fitness.",
+      "distractors": [],
+      "grading": [
+        "poor fitness",
+        "体能",
+        "与 health 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

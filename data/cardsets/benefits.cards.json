@@ -1,0 +1,71 @@
+{
+  "headword": "benefits",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这份工作包含医保福利」——具体的一项项福利补贴，用哪个词？",
+      "answer": "benefits",
+      "distractors": [
+        {
+          "word": "welfare",
+          "why_wrong": "welfare 是整体福利制度，不指具体项目"
+        },
+        {
+          "word": "advantage",
+          "why_wrong": "advantage 是优势，不是雇主提供的福利"
+        },
+        {
+          "word": "perks",
+          "why_wrong": "perks 偏口语额外好处，benefits 更正式"
+        }
+      ],
+      "grading": [
+        "是否给出 benefits",
+        "具体福利项目",
+        "与 welfare 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The job includes health ____.",
+      "answer": "benefits",
+      "distractors": [
+        {
+          "word": "welfare",
+          "why_wrong": "health welfare 不是固定搭配"
+        },
+        {
+          "word": "advantage",
+          "why_wrong": "health advantage 语义不同"
+        },
+        {
+          "word": "benefit",
+          "why_wrong": "health benefits 习惯用复数表一整套项目"
+        }
+      ],
+      "grading": [
+        "health benefits",
+        "具体项目",
+        "与 welfare 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说失业救济金在六个月后停发，用 benefits。",
+      "answer": "Unemployment benefits ended after six months.",
+      "distractors": [],
+      "grading": [
+        "unemployment benefits",
+        "具体补贴",
+        "与 welfare 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "headword": "correlate",
+  "pos_forms": [
+    {
+      "form": "correlated",
+      "tag": "past"
+    },
+    {
+      "form": "correlating",
+      "tag": "ing"
+    },
+    {
+      "form": "correlates",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈkɒrəleɪt/",
+    "amE": "/ˈkɔːrəleɪt/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "causality and grammar",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to be connected or similar to something else; to show that two things change together",
+      "definition_zh": "相关、把两者对应起来看",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "A correlates with B",
+          "correlate A with B",
+          "be correlated with",
+          "strongly correlated"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Income correlates with education level.",
+          "zh": "收入与教育水平相关。",
+          "context": "学术写作"
+        },
+        {
+          "en": "We correlated the two sets of results.",
+          "zh": "我们把两组结果对应起来看。",
+          "context": "研究"
+        }
+      ],
+      "chunks": [
+        "correlate with",
+        "be correlated with",
+        "correlate A with B",
+        "strongly correlated"
+      ],
+      "translation_type": "近义词",
+      "note": "correlate 是动词，用法是 A correlates with B（不及物）或 correlate A with B（及物，表示把两者对应起来看）。*A is correlated to B* 是高频错误，介词该用 with。"
+    }
+  ],
+  "memory": {
+    "core_image": "两条曲线同步起伏，但谁也没推谁。",
+    "mnemonic": {
+      "text": "correlate 的画面是「两条曲线同步起伏」——只说一起变，不说是谁导致的。介词固定：A correlates with B，被动是 be correlated with，不说 *correlated to*。中文「相关」一个词，英文搭配要卡死 with。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "correlation",
+        "relate",
+        "connect"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "correlation"
+      ],
+      "root_affix": "cor-（共同）+ relat（关联）+ -e（动词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "correlation",
+        "sense_id": "s1",
+        "distinction": "correlate 是动词，correlation 是名词。Income correlates with education = There is a correlation between income and education。介词都用 with / between，不用 to。",
+        "l1_interference": "*There is a correlate between income and education.* → There is a correlation between income and education."
+      },
+      {
+        "with": "relate",
+        "sense_id": "s1",
+        "distinction": "relate to 是「与……有关、涉及」，范围很宽；correlate with 是统计意义上的「一起变化」，要求可测的数据。说「这个问题与预算有关」用 relate to，说「身高与体重相关」用 correlate with。",
+        "l1_interference": "*This question correlates with the budget.*（泛泛有关）→ This question relates to the budget."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+3+3+4+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

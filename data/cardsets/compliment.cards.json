@@ -1,0 +1,71 @@
+{
+  "headword": "compliment",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她夸了我的夹克」——赞美、恭维，用哪个词？",
+      "answer": "compliment",
+      "distractors": [
+        {
+          "word": "complement",
+          "why_wrong": "complement 是补足、相配，-e-"
+        },
+        {
+          "word": "praise",
+          "why_wrong": "praise 是正式表扬，compliment 是客气的好听话"
+        },
+        {
+          "word": "admiration",
+          "why_wrong": "admiration 是钦佩这种情感，不是说出的话"
+        }
+      ],
+      "grading": [
+        "是否给出 compliment",
+        "赞美的话",
+        "与 complement 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She paid me a ____ on my jacket.",
+      "answer": "compliment",
+      "distractors": [
+        {
+          "word": "complement",
+          "why_wrong": "complement 是补足物，不是夸奖"
+        },
+        {
+          "word": "praise",
+          "why_wrong": "pay a praise 不是固定搭配"
+        },
+        {
+          "word": "compliments",
+          "why_wrong": "a 后接单数"
+        }
+      ],
+      "grading": [
+        "pay sb a compliment",
+        "赞美",
+        "与 complement 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我把这话当成一句赞美，用 compliment。",
+      "answer": "I took it as a compliment.",
+      "distractors": [],
+      "grading": [
+        "as a compliment",
+        "赞美",
+        "与 complement 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
