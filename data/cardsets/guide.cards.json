@@ -1,0 +1,71 @@
+{
+  "headword": "guide",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「导游举着小旗走在前面，一边走一边讲解」——沿途带路并讲解的动词是？",
+      "answer": "guide",
+      "distractors": [
+        {
+          "word": "lead",
+          "why_wrong": "lead 只强调走在前头带路，不包含讲解"
+        },
+        {
+          "word": "show",
+          "why_wrong": "show sb around 只是带看，不强调讲解与照看"
+        },
+        {
+          "word": "follow",
+          "why_wrong": "follow 是跟着走，方向相反"
+        }
+      ],
+      "grading": [
+        "是否给出 guide",
+        "是否体现讲解照看",
+        "是否与 lead 的纯带路区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ the tourists around the museum.",
+      "answer": "guided",
+      "distractors": [
+        {
+          "word": "led",
+          "why_wrong": "led the tourists around 只是带路；有讲解的参观用 guided"
+        },
+        {
+          "word": "showed",
+          "why_wrong": "showed the tourists around 偏带看，不含讲解"
+        },
+        {
+          "word": "guides",
+          "why_wrong": "叙述过去的一次参观，应用过去式 guided"
+        }
+      ],
+      "grading": [
+        "guide sb around 的搭配",
+        "过去式 guided",
+        "没有写成 led"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她带游客参观了博物馆」，用 guide。",
+      "answer": "She guided the tourists around the museum.",
+      "distractors": [],
+      "grading": [
+        "guided sb around",
+        "带路兼讲解",
+        "没有写成 led"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

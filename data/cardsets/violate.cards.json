@@ -1,0 +1,71 @@
+{
+  "headword": "violate",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「踩过一条写着违法的红线」——法律语域里「违反」法律、权利、条约的动词是？",
+      "answer": "violate",
+      "distractors": [
+        {
+          "word": "break",
+          "why_wrong": "break 是日常搭配，规则和承诺都用它；法律文书语域用 violate"
+        },
+        {
+          "word": "ignore",
+          "why_wrong": "ignore 是不理会，不表正式违反约束"
+        },
+        {
+          "word": "refuse",
+          "why_wrong": "refuse 是拒绝，不表已经违反"
+        }
+      ],
+      "grading": [
+        "是否给出 violate",
+        "是否体现法律语域",
+        "是否与 break 的日常义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company ____ the safety rules.",
+      "answer": "violated",
+      "distractors": [
+        {
+          "word": "broke",
+          "why_wrong": "broke the safety rules 口语可通，但法规语境正式说法是 violated"
+        },
+        {
+          "word": "ignored",
+          "why_wrong": "ignored 是不理不睬，不表已被认定违反"
+        },
+        {
+          "word": "violates",
+          "why_wrong": "叙述已发生的一次违规，应用过去式 violated"
+        }
+      ],
+      "grading": [
+        "violate + 规则",
+        "过去式 violated",
+        "没有写成 ignored"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「公司违反了安全规定」，用 violate。",
+      "answer": "The company violated the safety rules.",
+      "distractors": [],
+      "grading": [
+        "violated + 规则",
+        "正式违反",
+        "没有写成 broke"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

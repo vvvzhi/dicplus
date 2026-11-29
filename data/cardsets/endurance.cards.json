@@ -1,0 +1,71 @@
+{
+  "headword": "endurance",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「跑到三十公里，腿在抖，还在往前迈」——长时间坚持的能力是？",
+      "answer": "endurance",
+      "distractors": [
+        {
+          "word": "resilience",
+          "why_wrong": "resilience 是受创后恢复的速度，不是撑多久"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "strength 是力量大小，不表长时间坚持"
+        },
+        {
+          "word": "patience",
+          "why_wrong": "patience 是耐心等，不表体力上的持久"
+        }
+      ],
+      "grading": [
+        "是否给出 endurance",
+        "是否体现时间跨度",
+        "是否与 resilience 的恢复义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Marathon running requires great ____.",
+      "answer": "endurance",
+      "distractors": [
+        {
+          "word": "resilience",
+          "why_wrong": "跑马拉松比的是能撑多久，不是受伤后恢复多快"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "requires great strength 指力量，马拉松考的是 endurance"
+        },
+        {
+          "word": "patience",
+          "why_wrong": "patience 是耐心，不能形容体力持久"
+        }
+      ],
+      "grading": [
+        "require endurance 的搭配",
+        "长时间坚持",
+        "没有写成 resilience"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「跑马拉松需要极强的耐力」，用 endurance。",
+      "answer": "Marathon running requires great endurance.",
+      "distractors": [],
+      "grading": [
+        "requires great endurance",
+        "持久力",
+        "没有写成 resilience"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

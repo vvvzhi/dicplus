@@ -1,0 +1,120 @@
+{
+  "headword": "steady",
+  "pos_forms": [
+    {
+      "form": "steadier",
+      "tag": "comp"
+    },
+    {
+      "form": "steadiest",
+      "tag": "sup"
+    },
+    {
+      "form": "steadily",
+      "tag": "adv"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈstedi/",
+    "amE": "/ˈstedi/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "persistence and momentum",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "continuing to develop at a regular rate without sudden changes; still moving in the same direction",
+      "definition_zh": "稳定的、稳步的（按固定速率持续，隐含仍在变化）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "steady growth",
+          "a steady increase",
+          "hold steady",
+          "steady progress"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company reported steady growth.",
+          "zh": "公司报告了稳定增长。",
+          "context": "财经"
+        },
+        {
+          "en": "Keep the camera steady.",
+          "zh": "把相机端稳。",
+          "context": "操作"
+        }
+      ],
+      "chunks": [
+        "steady growth",
+        "a steady increase",
+        "hold steady",
+        "steady progress"
+      ],
+      "translation_type": "近义词",
+      "note": "steady 是「稳定地持续」（steady growth 稳定增长），隐含还在涨；stationary 是完全不动，既不涨也不跌。"
+    }
+  ],
+  "memory": {
+    "core_image": "一条斜度不大但一直往上走的线。",
+    "mnemonic": {
+      "text": "steady 的画面是「一条斜度不大但一直往上走的线」——匀速还在动。stationary 是「线拉平了，一动不动」，不涨不跌。中文「平稳」两个意思都管，英文看还在不在变。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "stable",
+        "constant",
+        "regular"
+      ],
+      "antonyms": [
+        "unstable",
+        "erratic"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "steadily",
+        "steadiness"
+      ],
+      "root_affix": "stead（位置、立足处）+-y（形容词后缀）→ 站得住的"
+    },
+    "contrast": [
+      {
+        "with": "stationary",
+        "sense_id": "s1",
+        "distinction": "steady 是稳定地持续（steady growth 稳定增长），隐含还在涨；stationary 是完全不动，既不涨也不跌。steady sales 与 stationary sales 意思不同。",
+        "l1_interference": "*The company reported stationary growth of 5% a year.*（想说持续增长）→ The company reported steady growth of 5% a year."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+3+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

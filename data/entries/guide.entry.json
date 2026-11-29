@@ -1,0 +1,119 @@
+{
+  "headword": "guide",
+  "pos_forms": [
+    {
+      "form": "guided",
+      "tag": "past"
+    },
+    {
+      "form": "guiding",
+      "tag": "ing"
+    },
+    {
+      "form": "guides",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɡaɪd/",
+    "amE": "/ɡaɪd/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "methods and action",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to show someone the way and explain what they are seeing along the route",
+      "definition_zh": "带领、导游（沿途带路并讲解照看）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "guide tourists around",
+          "guide sb through",
+          "guide sb to",
+          "a guided tour"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She guided the tourists around the museum.",
+          "zh": "她带游客参观了博物馆。",
+          "context": "旅游"
+        },
+        {
+          "en": "He guided us through the old town.",
+          "zh": "他带我们穿过老城。",
+          "context": "旅游"
+        }
+      ],
+      "chunks": [
+        "guide tourists around",
+        "guide sb through",
+        "guide sb to",
+        "a guided tour"
+      ],
+      "translation_type": "近义词",
+      "note": "guide 强调沿途讲解、照看（guide tourists around the museum），lead 只强调走在前头、带路。"
+    }
+  ],
+  "memory": {
+    "core_image": "导游举着小旗走在前面，一边走一边讲解。",
+    "mnemonic": {
+      "text": "guide 的画面是「导游举旗走在前面，一边走一边讲解」——带路还带解释和照看。lead 只是「走在最前头」，把人带到就行，不必开口。中文「带」两个意思都管，英文看要不要讲解。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "lead",
+        "conduct",
+        "steer"
+      ],
+      "antonyms": [
+        "follow"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "guidance",
+        "guideline"
+      ],
+      "root_affix": "guide（引导，古法语 guider）"
+    },
+    "contrast": [
+      {
+        "with": "lead",
+        "sense_id": "s1",
+        "distinction": "guide 强调沿途讲解、照看，带路的同时介绍；lead 只强调走在前头、带路，不必开口。带路不必介绍，领队才要讲解。",
+        "l1_interference": "*He led us around the museum and explained every painting.* → He guided us around the museum and explained every painting."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

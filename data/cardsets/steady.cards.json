@@ -1,0 +1,71 @@
+{
+  "headword": "steady",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一条斜度不大但一直往上走的线」——按固定速率持续变化的形容词是？",
+      "answer": "steady",
+      "distractors": [
+        {
+          "word": "stationary",
+          "why_wrong": "stationary 是完全不动，既不涨也不跌"
+        },
+        {
+          "word": "stable",
+          "why_wrong": "stable 强调不轻易变坏，未必持续增长"
+        },
+        {
+          "word": "flat",
+          "why_wrong": "flat 是走平了，没有变化"
+        }
+      ],
+      "grading": [
+        "是否给出 steady",
+        "是否体现仍在变化",
+        "是否与 stationary 的不动区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company reported ____ growth of five percent a year.",
+      "answer": "steady",
+      "distractors": [
+        {
+          "word": "stationary",
+          "why_wrong": "stationary growth 自相矛盾；不动就不叫增长"
+        },
+        {
+          "word": "flat",
+          "why_wrong": "flat growth 指零增长，与每年百分之五冲突"
+        },
+        {
+          "word": "still",
+          "why_wrong": "still growth 不成立；still 修饰静态"
+        }
+      ],
+      "grading": [
+        "steady growth 的搭配",
+        "持续增长",
+        "没有写成 stationary"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「公司报告了每年百分之五的稳定增长」，用 steady。",
+      "answer": "The company reported steady growth of five percent a year.",
+      "distractors": [],
+      "grading": [
+        "steady growth",
+        "持续而非停滞",
+        "没有写成 stationary"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

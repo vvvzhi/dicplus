@@ -1,0 +1,71 @@
+{
+  "headword": "surrender",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「举起白旗，枪放到地上」——战争层面放下武器的正式动词是？",
+      "answer": "surrender",
+      "distractors": [
+        {
+          "word": "give in",
+          "why_wrong": "give in 多指日常小事让步，语气轻；战争投降用 surrender"
+        },
+        {
+          "word": "give up",
+          "why_wrong": "give up 是放弃尝试，不表军事投降"
+        },
+        {
+          "word": "yield",
+          "why_wrong": "yield 偏让路、让出优先权，军事投降的正式词是 surrender"
+        }
+      ],
+      "grading": [
+        "是否给出 surrender",
+        "是否体现军事投降",
+        "是否与 give in 的日常义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The soldiers ____ at dawn.",
+      "answer": "surrendered",
+      "distractors": [
+        {
+          "word": "gave in",
+          "why_wrong": "gave in at dawn 语气太轻，像日常让步；军事投降用 surrendered"
+        },
+        {
+          "word": "surrenders",
+          "why_wrong": "at dawn 叙述过去事件，应用过去式 surrendered"
+        },
+        {
+          "word": "gave up",
+          "why_wrong": "gave up 是放弃，不表正式投降"
+        }
+      ],
+      "grading": [
+        "surrender 的过去式",
+        "军事语域",
+        "没有写成 gave in"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「士兵在黎明时投降了」，用 surrender。",
+      "answer": "The soldiers surrendered at dawn.",
+      "distractors": [],
+      "grading": [
+        "surrendered at dawn",
+        "军事投降",
+        "没有写成 gave in"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

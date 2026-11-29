@@ -1,0 +1,71 @@
+{
+  "headword": "hostile",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「满屋子人抱着手臂，一句话不说地盯着你」——立场对抗、偏态度关系的形容词是？",
+      "answer": "hostile",
+      "distractors": [
+        {
+          "word": "aggressive",
+          "why_wrong": "aggressive 偏行为方式，是冲上来动手，不是冷着对抗"
+        },
+        {
+          "word": "unfriendly",
+          "why_wrong": "unfriendly 只是一般不友好，程度与正式度都轻于 hostile"
+        },
+        {
+          "word": "angry",
+          "why_wrong": "angry 是情绪愤怒，不表立场上的敌对"
+        }
+      ],
+      "grading": [
+        "是否给出 hostile",
+        "是否体现立场对抗",
+        "是否与 aggressive 的行为义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The proposal met a ____ reception.",
+      "answer": "hostile",
+      "distractors": [
+        {
+          "word": "aggressive",
+          "why_wrong": "an aggressive reception 不地道；遭敌意对待是 a hostile reception"
+        },
+        {
+          "word": "angry",
+          "why_wrong": "an angry reception 指接待者本人发怒，与「遭敌视」不同"
+        },
+        {
+          "word": "unfriendly",
+          "why_wrong": "unfriendly 程度太轻；正式语境的敌意用 hostile"
+        }
+      ],
+      "grading": [
+        "a hostile reception 的搭配",
+        "敌对态度",
+        "没有写成 aggressive"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这个提议遭到敌意对待」，用 hostile。",
+      "answer": "The proposal met a hostile reception.",
+      "distractors": [],
+      "grading": [
+        "hostile reception",
+        "敌意立场",
+        "没有写成 aggressive"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

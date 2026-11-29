@@ -1,0 +1,71 @@
+{
+  "headword": "conduct",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「拿着问卷把整场调查从头带到尾」——偏学术语域、宾语常是研究或调查的动词是？",
+      "answer": "conduct",
+      "distractors": [
+        {
+          "word": "carry out",
+          "why_wrong": "carry out 宾语范围更宽，命令、修桥都能用；学术调查的正式说法是 conduct"
+        },
+        {
+          "word": "make",
+          "why_wrong": "make a survey 口语且笼统；正式语域用 conduct a survey"
+        },
+        {
+          "word": "perform",
+          "why_wrong": "perform 多接任务、手术、演出，不接 survey"
+        }
+      ],
+      "grading": [
+        "是否给出 conduct",
+        "是否体现学术语域",
+        "是否与 carry out 的宽宾语区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The team ____ a survey of 500 readers.",
+      "answer": "conducted",
+      "distractors": [
+        {
+          "word": "carried out",
+          "why_wrong": "carried out a survey 也成立但不够学术；本题考 conduct 与 survey 的正式搭配"
+        },
+        {
+          "word": "made",
+          "why_wrong": "made a survey 口语化，学术写作不用"
+        },
+        {
+          "word": "performed",
+          "why_wrong": "performed a survey 不地道；perform 不接 survey"
+        }
+      ],
+      "grading": [
+        "conduct a survey 的搭配",
+        "过去式 conducted",
+        "没有写成 made"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「团队对五百名读者做了调查」，用 conduct。",
+      "answer": "The team conducted a survey of 500 readers.",
+      "distractors": [],
+      "grading": [
+        "conducted a survey of",
+        "学术语域",
+        "没有写成 made a survey"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

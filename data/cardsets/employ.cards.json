@@ -1,0 +1,71 @@
+{
+  "headword": "employ",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「工牌挂到新人脖子上，合同签了名」——宾语是人、讲劳动关系的动词是？",
+      "answer": "employ",
+      "distractors": [
+        {
+          "word": "staff",
+          "why_wrong": "staff 作动词宾语是场所或岗位，讲「配齐人」，不接人数作宾语"
+        },
+        {
+          "word": "use",
+          "why_wrong": "use 是用工具或方法，不表建立劳动关系"
+        },
+        {
+          "word": "hire",
+          "why_wrong": "hire 偏一次性聘用，employ 更强调持续雇用关系"
+        }
+      ],
+      "grading": [
+        "是否给出 employ",
+        "是否体现劳动关系",
+        "是否与 staff 的场所宾语区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company ____ 200 people.",
+      "answer": "employs",
+      "distractors": [
+        {
+          "word": "staffs",
+          "why_wrong": "staffs 200 people 不成立；staff 的宾语是场所或岗位"
+        },
+        {
+          "word": "uses",
+          "why_wrong": "uses 200 people 把人当工具，语义错误"
+        },
+        {
+          "word": "takes",
+          "why_wrong": "takes 200 people 不表雇用；要说 takes on 200 people"
+        }
+      ],
+      "grading": [
+        "employ + 人数作宾语",
+        "第三人称单数 employs",
+        "没有写成 staffs"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这家公司雇了两百人」，用 employ。",
+      "answer": "The company employs 200 people.",
+      "distractors": [],
+      "grading": [
+        "employs + 人数",
+        "劳动关系",
+        "没有写成 staffs"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

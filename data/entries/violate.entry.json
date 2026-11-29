@@ -1,0 +1,120 @@
+{
+  "headword": "violate",
+  "pos_forms": [
+    {
+      "form": "violated",
+      "tag": "past"
+    },
+    {
+      "form": "violating",
+      "tag": "ing"
+    },
+    {
+      "form": "violates",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈvaɪəleɪt/",
+    "amE": "/ˈvaɪəleɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "C1"
+  },
+  "semantic_field": "conflict and concession",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to break a law, right, treaty, or formal rule; to act against something officially binding",
+      "definition_zh": "违反（法律、权利、条约等正式约束，法律语域）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "violate the law",
+          "violate sb's rights",
+          "violate a treaty",
+          "violate privacy"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company violated the safety rules.",
+          "zh": "公司违反了安全规定。",
+          "context": "法规"
+        },
+        {
+          "en": "The search violated her privacy.",
+          "zh": "这次搜查侵犯了她的隐私。",
+          "context": "法律"
+        }
+      ],
+      "chunks": [
+        "violate the law",
+        "violate sb's rights",
+        "violate a treaty",
+        "violate privacy"
+      ],
+      "translation_type": "近义词",
+      "note": "violate 是正式、法律语域的「违反」（violate the law / sb's rights / a treaty），break 是日常搭配，规则、承诺、约定都用它。"
+    }
+  ],
+  "memory": {
+    "core_image": "一条红线被踩过去，边上写着「违法」。",
+    "mnemonic": {
+      "text": "violate 的画面是「踩过一条写着违法的红线」——正式、法律文书里的违反，宾语是法律、权利、条约。break 是日常话，rules、promise、约定都用它。break a promise 自然，violate a promise 生硬得像起诉书。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "breach",
+        "infringe",
+        "break"
+      ],
+      "antonyms": [
+        "obey",
+        "respect"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "violation",
+        "violator"
+      ],
+      "root_affix": "viol（暴力，拉丁语 violare 施暴）+-ate（动词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "break",
+        "sense_id": "s1",
+        "distinction": "violate 是正式、法律语域的违反，宾语是法律、权利、条约；break 是日常搭配，规则、承诺、约定都用它。break a promise 自然，violate a promise 生硬得像法律文书。",
+        "l1_interference": "*He violated his promise to her.* → He broke his promise to her."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+1+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

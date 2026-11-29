@@ -1,0 +1,71 @@
+{
+  "headword": "inertia",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「熄了火的车还顺着坡往前滑」——不肯改变现有状态的名词是？",
+      "answer": "inertia",
+      "distractors": [
+        {
+          "word": "momentum",
+          "why_wrong": "momentum 是带着势头往前冲，多指好势头"
+        },
+        {
+          "word": "laziness",
+          "why_wrong": "laziness 指人懒，不表系统或物体维持原状态"
+        },
+        {
+          "word": "stability",
+          "why_wrong": "stability 是稳定，不含「该变而不变」的贬义"
+        }
+      ],
+      "grading": [
+        "是否给出 inertia",
+        "是否体现维持原状态",
+        "是否与 momentum 的冲力区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Institutional ____ slowed the reform.",
+      "answer": "inertia",
+      "distractors": [
+        {
+          "word": "momentum",
+          "why_wrong": "momentum slowed the reform 逻辑相反；势头是推动改革的"
+        },
+        {
+          "word": "laziness",
+          "why_wrong": "institutional laziness 指机构里的人懒，不表体制抗拒变化"
+        },
+        {
+          "word": "stability",
+          "why_wrong": "stability slowed the reform 语义不清；抗拒改变用 inertia"
+        }
+      ],
+      "grading": [
+        "institutional inertia 的搭配",
+        "抗拒改变",
+        "没有写成 momentum"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「机构惰性拖慢了改革」，用 inertia。",
+      "answer": "Institutional inertia slowed the reform.",
+      "distractors": [],
+      "grading": [
+        "institutional inertia",
+        "抗拒改变",
+        "没有写成 momentum"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
