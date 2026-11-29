@@ -1,0 +1,71 @@
+{
+  "headword": "happiness",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「金钱买不到幸福」——情绪上的快乐感受，用哪个词？",
+      "answer": "happiness",
+      "distractors": [
+        {
+          "word": "wellbeing",
+          "why_wrong": "wellbeing 是综合状态，不是单一情绪"
+        },
+        {
+          "word": "joy",
+          "why_wrong": "joy 是更强烈短暂的喜悦"
+        },
+        {
+          "word": "satisfaction",
+          "why_wrong": "satisfaction 是满足感，语气不同"
+        }
+      ],
+      "grading": [
+        "是否给出 happiness",
+        "情绪感受",
+        "与 wellbeing 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She smiled with ____.",
+      "answer": "happiness",
+      "distractors": [
+        {
+          "word": "wellbeing",
+          "why_wrong": "smile with wellbeing 搭配不当"
+        },
+        {
+          "word": "joy",
+          "why_wrong": "joy 也可，此处强调幸福感用 happiness"
+        },
+        {
+          "word": "happy",
+          "why_wrong": "happy 是形容词，此处需要名词"
+        }
+      ],
+      "grading": [
+        "with happiness",
+        "情绪感受",
+        "与 wellbeing 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她幸福地笑了，用 happiness。",
+      "answer": "She smiled with happiness.",
+      "distractors": [],
+      "grading": [
+        "with happiness",
+        "情绪感受",
+        "与 joy 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

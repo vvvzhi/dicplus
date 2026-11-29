@@ -1,0 +1,111 @@
+{
+  "headword": "happiness",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈhæpinəs/",
+    "amE": "/ˈhæpinəs/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "wellbeing and welfare",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the state of feeling pleased and satisfied; emotional joy",
+      "definition_zh": "快乐、幸福感（情绪上的感受）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "happiness",
+          "with happiness",
+          "a sense of happiness",
+          "wish sb happiness"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Money cannot buy happiness.",
+          "zh": "金钱买不到幸福。",
+          "context": "谈幸福"
+        },
+        {
+          "en": "She smiled with happiness.",
+          "zh": "她幸福地笑了。",
+          "context": "描述情绪"
+        }
+      ],
+      "chunks": [
+        "with happiness",
+        "wish sb happiness",
+        "a sense of happiness",
+        "pursuit of happiness"
+      ],
+      "translation_type": "等义词",
+      "note": "happiness 是情绪上的快乐，是感受；wellbeing 是「总的来说过得不错」，包含睡眠、健康、安全感、人际这些条件。一个人可能不特别快乐但 wellbeing 良好，也可能一时很兴奋却长期身心受损。"
+    }
+  ],
+  "memory": {
+    "core_image": "脸上一个大大的笑容——此刻的感受。",
+    "mnemonic": {
+      "text": "happiness 是「当下的快乐感受」，画面是笑脸；wellbeing 是「总体过得不错」，要算睡眠、健康、安全感、人际这些条件。中文「幸福」一个词常混，英文按「情绪感受」还是「综合状态」分开：一时兴奋是 happiness，长期安稳是 wellbeing。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "joy",
+        "wellbeing",
+        "satisfaction"
+      ],
+      "antonyms": [
+        "sadness"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "happy"
+      ],
+      "root_affix": "happy（快乐的）+ -ness（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "wellbeing",
+        "sense_id": "s1",
+        "distinction": "happiness 是情绪上的快乐，是感受；wellbeing 是「总的来说过得不错」，包含睡眠、健康、安全感、人际这些条件。一个人可能不特别快乐但 wellbeing 良好。",
+        "l1_interference": "*She has high happiness because she sleeps well and has good friends.*（综合状态）→ She has a high sense of wellbeing."
+      },
+      {
+        "with": "joy",
+        "sense_id": "s1",
+        "distinction": "joy 是更强烈、更短暂的喜悦（a moment of joy）；happiness 是较持久、较平静的幸福感。中文「快乐/喜悦」的强弱，英文靠 joy / happiness 分开。",
+        "l1_interference": "*The child jumped with happiness when she saw the gift.*（强烈瞬间的喜悦）→ The child jumped with joy when she saw the gift."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.65,
+      "initial_difficulty": 2.65,
+      "derivation": "mean=(1+2+2+3+2+1)/6=1.83 → D0=1+0.9×1.83=2.65；S0=2.5×e^(-0.35×(-0.17))=2.65d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

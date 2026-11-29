@@ -61,6 +61,7 @@ tools/batch18.json           扩展集词表（9 词 / 4 维度：范围与容�
 tools/batch19.json           扩展集词表（9 词 / 4 维度：形态与词性、空间与陈设、认知与论证、责任与归属）
 tools/batch20.json           扩展集词表（9 词 / 3 维度：空间与通道、认知与证据、语法与搭配）
 tools/batch21.json           扩展集词表（9 词 / 3 维度：证据与责任名词、词形与词性、让步与条件功能词）
+tools/batch22.json           扩展集词表（9 词 / 3 维度：责任与证明、词形与词性、身心状态）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -90,6 +91,7 @@ node tools/sample.js --list tools/batch18.json --min-coverage 100  # 第十八�
 node tools/sample.js --list tools/batch19.json --min-coverage 100  # 第十九批 9 词
 node tools/sample.js --list tools/batch20.json --min-coverage 100  # 第二十批 9 词
 node tools/sample.js --list tools/batch21.json --min-coverage 100  # 第二十一批 9 词
+node tools/sample.js --list tools/batch22.json --min-coverage 100  # 第二十二批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -101,9 +103,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十三条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十四条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -125,7 +127,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（三十四处值得注意的地方）
+## 设计取舍（三十五处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -529,6 +531,21 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     第三条是**让步词看对阻力的态度**：in spite of / despite 承认障碍且克服了，regardless of
     是把因素整个划掉不管；though 口语还能站句尾，although 不能。中文「尽管/不管」都轻，
     英文靠介词与连词的位置切开。
+
+
+35. **「责任」要分三层，「证词」不等于「证据」，「福利」不等于「过得不错」** 第二十二批
+    按缺得最多优先补了九个词，整库最高缺口为 2（`responsibility` 与 `testimony`）：`responsibility` /
+    `testimony` / `conclusion` / `liable` / `recommend` / `obvious` /
+    `happiness` / `health` / `welfare`。
+    第一条是**责任名词按「管、交代、赔钱」三层切开**：responsibility 是「这事归我管」，可以有责无权；
+    accountability 是「出了事我要向人交代」，一定有上级看着；liability 是法律上能赔钱的那层。
+    可负责而不问责（背锅的基层），也可问责而不负责执行（签字的主管）。
+    第二条是**证明链上的三个位置**：testimony 是证人当庭说出的那番话（give evidence 才是「作证」这个动作），
+    evidence 是可累积的材料，proof 是足以定论的终点；conclusion 是推理终点，premise 是起点。
+    第三条是**词形与词性继续坑人**：liable 要赔钱或「易于」（liable for / liable to），responsible 泛指职责；
+    recommend 带正面背书（recommend sb to do），suggest 只是提出供考虑；obvious 一眼看出，evident 从证据推出。
+    第四条是**身心状态分层**：happiness 是情绪感受，health 是身体有无疾病，wellbeing 是综合状态，
+    welfare 是政府发的补助制度。中文「幸福/健康/福利」都轻，英文靠「感受、体检、制度」三个场景切开。
 
 ## 扩展方向
 

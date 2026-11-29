@@ -1,0 +1,71 @@
+{
+  "headword": "liable",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「公司负有损害赔偿责任」——法律上要赔钱，用哪个形容词？",
+      "answer": "liable",
+      "distractors": [
+        {
+          "word": "responsible",
+          "why_wrong": "responsible 泛指职责，不涉及法律赔偿"
+        },
+        {
+          "word": "likely",
+          "why_wrong": "likely 是中性「可能」，不表法律责任"
+        },
+        {
+          "word": "accountable",
+          "why_wrong": "accountable 是治理问责，不强调赔钱"
+        }
+      ],
+      "grading": [
+        "是否给出 liable",
+        "法律赔偿责任",
+        "与 responsible 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company is ____ for damages.",
+      "answer": "liable",
+      "distractors": [
+        {
+          "word": "responsible",
+          "why_wrong": "responsible for damages 语气泛，法律赔偿用 liable"
+        },
+        {
+          "word": "likely",
+          "why_wrong": "likely for damages 语法不通"
+        },
+        {
+          "word": "liability",
+          "why_wrong": "liability 是名词，此处需要形容词"
+        }
+      ],
+      "grading": [
+        "be liable for",
+        "法律赔偿",
+        "与 responsible 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我们都容易犯错，用 liable to。",
+      "answer": "We are all liable to make mistakes.",
+      "distractors": [],
+      "grading": [
+        "be liable to",
+        "易于义",
+        "与 likely 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

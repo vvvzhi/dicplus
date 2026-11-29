@@ -1,0 +1,71 @@
+{
+  "headword": "obvious",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「显然他错了」——一眼就看出、不证自明，用哪个词？",
+      "answer": "obvious",
+      "distractors": [
+        {
+          "word": "evident",
+          "why_wrong": "evident 稍正式，强调从证据推出"
+        },
+        {
+          "word": "apparent",
+          "why_wrong": "apparent 常指表面上看起来，可能并非如此"
+        },
+        {
+          "word": "clear",
+          "why_wrong": "clear 语气中性，obvious 更强"
+        }
+      ],
+      "grading": [
+        "是否给出 obvious",
+        "不证自明",
+        "与 evident 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It's ____ that he's wrong.",
+      "answer": "obvious",
+      "distractors": [
+        {
+          "word": "evident",
+          "why_wrong": "evident 也可通，但日常口语用 obvious 更自然"
+        },
+        {
+          "word": "apparent",
+          "why_wrong": "it's apparent that 偏书面，此处口语用 obvious"
+        },
+        {
+          "word": "obviously",
+          "why_wrong": "它是副词，此处需要表语形容词"
+        }
+      ],
+      "grading": [
+        "it's obvious that",
+        "口语明显",
+        "与 evident 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说报告里有个一眼能看出的错误，用 obvious。",
+      "answer": "There was an obvious mistake in the report.",
+      "distractors": [],
+      "grading": [
+        "an obvious mistake",
+        "明显含义",
+        "与 apparent 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

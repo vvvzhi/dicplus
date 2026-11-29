@@ -1,0 +1,113 @@
+{
+  "headword": "responsibility",
+  "pos_forms": [
+    {
+      "form": "responsibilities",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rɪˌspɒnsəˈbɪləti/",
+    "amE": "/rɪˌspɑːnsəˈbɪləti/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "responsibility and ownership",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the state of having the job or duty of dealing with something or someone; blame for something that happened",
+      "definition_zh": "责任、职责（这事归我管，或这事是我的错）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "responsibility for sth",
+          "take responsibility",
+          "a sense of responsibility",
+          "sense of duty"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She took responsibility for the project.",
+          "zh": "她承担了这个项目的责任。",
+          "context": "谈职责"
+        },
+        {
+          "en": "The driver bore responsibility for the accident.",
+          "zh": "司机承担了事故的责任。",
+          "context": "谈成因"
+        }
+      ],
+      "chunks": [
+        "take responsibility for",
+        "responsibility for",
+        "a sense of responsibility"
+      ],
+      "translation_type": "近义词",
+      "note": "responsibility 是「这事归我管」，可以有责无权；accountability 是「出了事我要向人交代」，一定有上级或公众在看着。responsibility 泛指责任，liability 特指能用金钱衡量的法律赔偿。"
+    }
+  ],
+  "memory": {
+    "core_image": "手里捧着一件事：这事归我，我得管。",
+    "mnemonic": {
+      "text": "responsibility 来自 respond（回应），核心是「这事归我、我得回应」——可以只是职责，也可以是错的成因。accountability 更窄，强调有人盯着你要交代；liability 更窄，强调要赔钱。中文「责任」一个词，英文按「管、交代、赔钱」三种力度分开。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "accountability",
+        "liability",
+        "duty"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "responsible"
+      ],
+      "root_affix": "re-（回）+ spond（承诺、回应）+ -ibility（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "accountability",
+        "sense_id": "s1",
+        "distinction": "responsibility 是「这事归我管」，可以有责无权；accountability 是「出了事我要向人交代」，一定有上级或公众在看着。可负责而不问责（背锅的基层），也可问责而不负责执行（签字的主管）。",
+        "l1_interference": "*The clerk has full accountability for the filing but no responsibility.*（岗位负责）→ The clerk has full responsibility for the filing but no accountability."
+      },
+      {
+        "with": "liability",
+        "sense_id": "s1",
+        "distinction": "responsibility 泛指责任，可大可小；liability 特指法律上的赔偿责任，通常能用金钱衡量。照顾孩子是 responsibility，产品致害的赔偿是 liability。",
+        "l1_interference": "*Looking after the kids is a heavy liability.* → Looking after the kids is a heavy responsibility."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+3+3+4+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

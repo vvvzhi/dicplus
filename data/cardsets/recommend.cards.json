@@ -1,0 +1,71 @@
+{
+  "headword": "recommend",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「你能推荐一位好医生吗」——带正面背书的推荐，用哪个词？",
+      "answer": "recommend",
+      "distractors": [
+        {
+          "word": "suggest",
+          "why_wrong": "suggest 只是提出供考虑，不背书"
+        },
+        {
+          "word": "advise",
+          "why_wrong": "advise 是专业指引，不是推荐人选"
+        },
+        {
+          "word": "propose",
+          "why_wrong": "propose 是正式提案，不表推荐"
+        }
+      ],
+      "grading": [
+        "是否给出 recommend",
+        "正面背书推荐",
+        "与 suggest 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I highly ____ this book.",
+      "answer": "recommend",
+      "distractors": [
+        {
+          "word": "suggest",
+          "why_wrong": "highly suggest 不自然，推荐用 recommend"
+        },
+        {
+          "word": "advise",
+          "why_wrong": "advise this book 语义不通"
+        },
+        {
+          "word": "recommended",
+          "why_wrong": "I 后用动词原形"
+        }
+      ],
+      "grading": [
+        "highly recommend",
+        "推荐含义",
+        "与 suggest 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说我强烈推荐这本书，用 recommend。",
+      "answer": "I highly recommend this book.",
+      "distractors": [],
+      "grading": [
+        "highly recommend",
+        "推荐含义",
+        "与 suggest 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

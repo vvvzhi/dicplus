@@ -1,0 +1,111 @@
+{
+  "headword": "liable",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈlaɪəbl/",
+    "amE": "/ˈlaɪəbl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "C1"
+  },
+  "semantic_field": "responsibility and ownership",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "legally responsible for something, especially for paying compensation; likely to do or suffer something",
+      "definition_zh": "有法律责任的、易于……的（ liable for / liable to）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "liable for damages",
+          "liable to error",
+          "be held liable",
+          "jointly liable"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company is liable for damages.",
+          "zh": "公司负有损害赔偿责任。",
+          "context": "法律"
+        },
+        {
+          "en": "We are all liable to make mistakes.",
+          "zh": "我们都容易犯错。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "liable for damages",
+        "liable to error",
+        "be held liable",
+        "jointly liable"
+      ],
+      "translation_type": "无对应词",
+      "note": "liable 特指法律上要赔钱、有责任（liability），或易于某事（liable to error）；responsible 泛指职责与成因，不一定涉及法律赔偿。"
+    }
+  ],
+  "memory": {
+    "core_image": "被法律绑住要掏钱，或被说「很容易……」。",
+    "mnemonic": {
+      "text": "liable 与 liability（赔偿责任）同根，核心是「法律上跑不掉」——liable for damages 要赔钱；另一个义项是「易于」（liable to error），因为「有倾向」就像被绑着往那边倒。responsible 泛指职责，不一定要赔钱。中文「有责任的/易于的」两个义，英文靠 for / to 分开。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "responsible",
+        "accountable",
+        "prone"
+      ],
+      "antonyms": [
+        "exempt"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "liability"
+      ],
+      "root_affix": "liab（绑住、义务）+ -le（形容词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "responsible",
+        "sense_id": "s1",
+        "distinction": "liable 特指法律上要赔钱、有责任（liability），或易于某事（liable to error）；responsible 泛指职责与成因，不一定涉及法律赔偿。照顾孩子是 responsible，产品致害赔偿是 liable。",
+        "l1_interference": "*She is liable for the children.*（照顾孩子）→ She is responsible for the children."
+      },
+      {
+        "with": "likely",
+        "sense_id": "s1",
+        "distinction": "likely 是中性「可能」，liable to 偏「易于遭受不好的事」（liable to error / liable to floods）。说「可能下雨」用 likely to rain，不用 liable to rain。",
+        "l1_interference": "*It is liable to rain tomorrow.* → It is likely to rain tomorrow."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+3+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "headword": "health",
+  "pos_forms": [
+    {
+      "form": "healthy",
+      "tag": "adj."
+    }
+  ],
+  "phonetics": {
+    "brE": "/helθ/",
+    "amE": "/helθ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "wellbeing and welfare",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the state of being physically well and free from illness",
+      "definition_zh": "健康（身体状况，有无疾病）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "good health",
+          "mental health",
+          "public health",
+          "in good health"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Smoking is bad for your health.",
+          "zh": "吸烟有害健康。",
+          "context": "谈健康"
+        },
+        {
+          "en": "The checkup confirmed he is in good health.",
+          "zh": "体检确认他身体状况良好。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "good health",
+        "mental health",
+        "public health",
+        "in good health"
+      ],
+      "translation_type": "等义词",
+      "note": "health 严格指身体状况（有无疾病），wellbeing 还要算上情绪、压力、关系。体检报告给的是 health，问「最近过得怎么样」问的是 wellbeing。英文常并列：health and wellbeing。"
+    }
+  ],
+  "memory": {
+    "core_image": "一张体检报告：各项指标正常就是健康。",
+    "mnemonic": {
+      "text": "health 的画面是「体检报告」——身体有没有病，指标说清楚。wellbeing 是更大的框，还要算情绪、压力、人际关系。中文「健康」常扩到心理，英文 health 主要看身体（mental health 要明说）。英文常并列 health and wellbeing，因为两者不完全重合。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "wellbeing",
+        "fitness",
+        "wellness"
+      ],
+      "antonyms": [
+        "illness"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "healthy"
+      ],
+      "root_affix": "health（健康，来自 hale 健全）"
+    },
+    "contrast": [
+      {
+        "with": "wellbeing",
+        "sense_id": "s1",
+        "distinction": "health 严格指身体状况（有无疾病），wellbeing 还要算上情绪、压力、关系。体检报告给的是 health，问「最近过得怎么样」问的是 wellbeing。",
+        "l1_interference": "*How is your health these days, including stress and relationships?* → How is your wellbeing these days?"
+      },
+      {
+        "with": "fitness",
+        "sense_id": "s1",
+        "distinction": "fitness 指体能、身体素质（能不能跑能举），health 指有没有病。一个人可能没病（good health）但体能差（poor fitness）。",
+        "l1_interference": "*He has good health, so he can run a marathon.*（体能）→ He has good fitness, so he can run a marathon."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+4+2+4+3+1)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

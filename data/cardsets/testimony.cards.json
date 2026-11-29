@@ -1,0 +1,71 @@
+{
+  "headword": "testimony",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「证人宣誓后作了证词」——证人当庭说的话，用哪个词？",
+      "answer": "testimony",
+      "distractors": [
+        {
+          "word": "evidence",
+          "why_wrong": "evidence 泛指证据，不专指证人说的话"
+        },
+        {
+          "word": "proof",
+          "why_wrong": "proof 是足以定论的证明"
+        },
+        {
+          "word": "statement",
+          "why_wrong": "statement 是一般陈述，不强调法庭证词"
+        }
+      ],
+      "grading": [
+        "是否给出 testimony",
+        "证人亲口的话",
+        "与 evidence 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The witness gave ____ under oath.",
+      "answer": "testimony",
+      "distractors": [
+        {
+          "word": "evidence",
+          "why_wrong": "give evidence 是作证动作，give testimony 强调说出的证词内容"
+        },
+        {
+          "word": "proof",
+          "why_wrong": "give proof 不是法庭作证的说法"
+        },
+        {
+          "word": "testimonies",
+          "why_wrong": "单数证词，不用复数"
+        }
+      ],
+      "grading": [
+        "give testimony",
+        "证词含义",
+        "与 evidence 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说专家的证词令人信服，用 testimony。",
+      "answer": "The testimony of the expert was convincing.",
+      "distractors": [],
+      "grading": [
+        "testimony 单数",
+        "证词含义",
+        "与 proof 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

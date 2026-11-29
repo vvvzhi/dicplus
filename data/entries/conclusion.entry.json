@@ -1,0 +1,116 @@
+{
+  "headword": "conclusion",
+  "pos_forms": [
+    {
+      "form": "conclusions",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kənˈkluːʒn/",
+    "amE": "/kənˈkluːʒn/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "cognition and argument",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the final judgement or opinion reached after considering the evidence or reasoning",
+      "definition_zh": "结论（推理或论证得出的终点）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "reach a conclusion",
+          "come to a conclusion",
+          "in conclusion",
+          "draw a conclusion"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The report reached a surprising conclusion.",
+          "zh": "报告得出了令人意外的结论。",
+          "context": "谈报告"
+        },
+        {
+          "en": "In conclusion, the policy has failed.",
+          "zh": "总之，这项政策失败了。",
+          "context": "总结"
+        }
+      ],
+      "chunks": [
+        "reach a conclusion",
+        "come to a conclusion",
+        "in conclusion",
+        "draw a conclusion"
+      ],
+      "translation_type": "等义词",
+      "note": "premise 是推理的起点，conclusion 是推理得出的终点。前提在前、结论在后，一个论证可以有多个 premise，但通常只有一个 conclusion。"
+    }
+  ],
+  "memory": {
+    "core_image": "沿着推理台阶走到底，脚下那块最后的平台。",
+    "mnemonic": {
+      "text": "conclusion 来自 conclude（结束），核心是「推理走到头得出的判断」——终点。premise 是起点台阶。中文「结论」直白，英文与 premise 成对记：前提在前、结论在后。写作里 in conclusion 是总结信号。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "result",
+        "judgement",
+        "deduction"
+      ],
+      "antonyms": [
+        "premise"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "conclude"
+      ],
+      "root_affix": "con-（一起）+ clud（关闭）+ -sion（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "premise",
+        "sense_id": "s1",
+        "distinction": "premise 是推理的起点，conclusion 是推理得出的终点。前提在前、结论在后，一个论证可以有多个 premise 但通常只有一个 conclusion。",
+        "l1_interference": "*Therefore the argument reaches its premise.* → Therefore the argument reaches its conclusion."
+      },
+      {
+        "with": "result",
+        "sense_id": "s1",
+        "distinction": "result 泛指任何事情的结果（实验、比赛、计算），不一定要经过推理；conclusion 特指思考论证后得出的判断。实验结果是 result，据此得出的判断是 conclusion。",
+        "l1_interference": "*The experiment reached a conclusion in five minutes.*（实验结果）→ The experiment produced a result in five minutes."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+3+3+3+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "welfare",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这个国家在社会福利上投入巨大」——政府提供的救助制度，用哪个词？",
+      "answer": "welfare",
+      "distractors": [
+        {
+          "word": "wellbeing",
+          "why_wrong": "wellbeing 是人的状态，不是制度"
+        },
+        {
+          "word": "benefits",
+          "why_wrong": "benefits 是具体福利项目，不是整体制度"
+        },
+        {
+          "word": "happiness",
+          "why_wrong": "happiness 是情绪快乐"
+        }
+      ],
+      "grading": [
+        "是否给出 welfare",
+        "福利制度",
+        "与 wellbeing 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The country spends heavily on social ____.",
+      "answer": "welfare",
+      "distractors": [
+        {
+          "word": "wellbeing",
+          "why_wrong": "social wellbeing 不是固定搭配"
+        },
+        {
+          "word": "benefits",
+          "why_wrong": "social benefits 是具体补贴，此处泛指福利制度"
+        },
+        {
+          "word": "security",
+          "why_wrong": "social security 是社保制度，与 social welfare 语义侧重不同"
+        }
+      ],
+      "grading": [
+        "social welfare",
+        "福利制度",
+        "与 benefits 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说许多家庭依赖福利救济金，用 welfare。",
+      "answer": "Many families depend on welfare payments.",
+      "distractors": [],
+      "grading": [
+        "welfare payments",
+        "救助制度",
+        "与 wellbeing 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

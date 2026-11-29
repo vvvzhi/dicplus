@@ -1,0 +1,71 @@
+{
+  "headword": "health",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「吸烟有害健康」——身体状况、有无疾病，用哪个词？",
+      "answer": "health",
+      "distractors": [
+        {
+          "word": "wellbeing",
+          "why_wrong": "wellbeing 还要算情绪压力关系"
+        },
+        {
+          "word": "fitness",
+          "why_wrong": "fitness 是体能素质，不指有无疾病"
+        },
+        {
+          "word": "happiness",
+          "why_wrong": "happiness 是情绪快乐"
+        }
+      ],
+      "grading": [
+        "是否给出 health",
+        "身体状况",
+        "与 wellbeing 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Smoking is bad for your ____.",
+      "answer": "health",
+      "distractors": [
+        {
+          "word": "wellbeing",
+          "why_wrong": "bad for your wellbeing 也可，但吸烟主要伤身体用 health"
+        },
+        {
+          "word": "fitness",
+          "why_wrong": "bad for your fitness 偏体能，此处泛指健康"
+        },
+        {
+          "word": "healthy",
+          "why_wrong": "healthy 是形容词，此处需要名词"
+        }
+      ],
+      "grading": [
+        "be bad for health",
+        "身体健康",
+        "与 wellbeing 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说体检确认他身体状况良好，用 health。",
+      "answer": "The checkup confirmed he is in good health.",
+      "distractors": [],
+      "grading": [
+        "in good health",
+        "身体状况",
+        "与 fitness 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

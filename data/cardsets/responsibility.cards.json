@@ -1,0 +1,71 @@
+{
+  "headword": "responsibility",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她承担了这个项目的责任」——泛指责任、职责，用哪个名词？",
+      "answer": "responsibility",
+      "distractors": [
+        {
+          "word": "accountability",
+          "why_wrong": "accountability 强调向权威交代并接受后果"
+        },
+        {
+          "word": "liability",
+          "why_wrong": "liability 特指法律上的赔偿责任"
+        },
+        {
+          "word": "duty",
+          "why_wrong": "duty 是义务或本分，语气不同"
+        }
+      ],
+      "grading": [
+        "是否给出 responsibility",
+        "泛指责任",
+        "与 accountability/liability 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She took ____ for the project.",
+      "answer": "responsibility",
+      "distractors": [
+        {
+          "word": "accountability",
+          "why_wrong": "take accountability 强调接受问责，此处只是承担职责"
+        },
+        {
+          "word": "liability",
+          "why_wrong": "liability 是法律赔偿，不用于项目职责"
+        },
+        {
+          "word": "responsible",
+          "why_wrong": "responsible 是形容词，此处需要名词"
+        }
+      ],
+      "grading": [
+        "take responsibility for",
+        "泛指职责",
+        "与 liability 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说照顾孩子是沉重的责任，用 responsibility。",
+      "answer": "Looking after the kids is a heavy responsibility.",
+      "distractors": [],
+      "grading": [
+        "responsibility 名词",
+        "泛指职责",
+        "与 liability 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

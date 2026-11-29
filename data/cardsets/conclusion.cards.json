@@ -1,0 +1,71 @@
+{
+  "headword": "conclusion",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「报告得出了令人意外的结论」——推理的终点，用哪个词？",
+      "answer": "conclusion",
+      "distractors": [
+        {
+          "word": "premise",
+          "why_wrong": "premise 是推理的起点"
+        },
+        {
+          "word": "result",
+          "why_wrong": "result 泛指事情结果，不特指推理判断"
+        },
+        {
+          "word": "judgement",
+          "why_wrong": "judgement 是判断力或判决，语义不同"
+        }
+      ],
+      "grading": [
+        "是否给出 conclusion",
+        "推理终点",
+        "与 premise 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The report reached a surprising ____.",
+      "answer": "conclusion",
+      "distractors": [
+        {
+          "word": "premise",
+          "why_wrong": "reach a premise 语义不通"
+        },
+        {
+          "word": "result",
+          "why_wrong": "reach a result 指实验结果，论证得出结论用 conclusion"
+        },
+        {
+          "word": "conclusions",
+          "why_wrong": "a 后接单数"
+        }
+      ],
+      "grading": [
+        "reach a conclusion",
+        "推理终点",
+        "与 result 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说总之这项政策失败了，用 in conclusion。",
+      "answer": "In conclusion, the policy has failed.",
+      "distractors": [],
+      "grading": [
+        "in conclusion",
+        "总结信号",
+        "与 premise 区分"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

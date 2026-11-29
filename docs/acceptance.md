@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×16 = 242 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×17 = 251 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -181,6 +181,15 @@
 | 让步与条件功能词 | `in spite of` `regardless of` `though` | in spite of / despite 承认障碍且克服了，regardless of 把因素整个划掉不管；though 口语还能站句尾，although 不能 |
 
 
+扩展集（`tools/batch22.json`）补「责任证明词、词形词性与身心状态缺口层」。前二十一批按缺得最多优先补完了实词主干、功能词、短语动词、高频辨析词、抽象名词、范围方式制度词、形态认知词、通道证据搭配词与让步功能词，整库剩余最高缺口为 2（`responsibility` 与 `testimony`）。本批选这两个加七个成体系的词：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 责任与证明 | `responsibility` `testimony` `conclusion` | responsibility 是「这事归我管」（可有责无权），accountability 是「要向人交代」，liability 是法律赔偿；testimony 是证人当庭说的话（give evidence 才是作证动作），evidence 是材料，proof 是定论；conclusion 是推理终点，premise 是起点 |
+| 词形与词性 | `liable` `recommend` `obvious` | liable 法律赔偿或易于（liable for / liable to）vs responsible 泛指职责；recommend 带正面背书（recommend sb to do）vs suggest 只提出供考虑；obvious 一眼看出 vs evident 从证据推出 |
+| 身心状态 | `happiness` `health` `welfare` | happiness 是情绪感受，health 是身体有无疾病，wellbeing 是综合状态（睡眠、压力、关系），welfare 是政府福利制度（welfare payments）——中文「幸福/健康/福利」都轻，英文按场景切开 |
+
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -228,6 +237,7 @@ node tools/sample.js --list tools/batch18.json --min-coverage 100  # 第十八�
 node tools/sample.js --list tools/batch19.json --min-coverage 100  # 第十九批同样卡 100%
 node tools/sample.js --list tools/batch20.json --min-coverage 100  # 第二十批同样卡 100%
 node tools/sample.js --list tools/batch21.json --min-coverage 100  # 第二十一批同样卡 100%
+node tools/sample.js --list tools/batch22.json --min-coverage 100  # 第二十二批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -378,7 +388,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`、`tools/batch22.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

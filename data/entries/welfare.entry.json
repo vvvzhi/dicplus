@@ -1,0 +1,107 @@
+{
+  "headword": "welfare",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈwelfeə(r)/",
+    "amE": "/ˈwelfər/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "wellbeing and welfare",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the state of being healthy, safe and comfortable, especially when provided by a government or organisation; financial support given by the state",
+      "definition_zh": "福利、福祉（尤指政府提供的救助与制度）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "social welfare",
+          "welfare payments",
+          "on welfare",
+          "child welfare"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The country spends heavily on social welfare.",
+          "zh": "这个国家在社会福利上投入巨大。",
+          "context": "谈政策"
+        },
+        {
+          "en": "Many families depend on welfare payments.",
+          "zh": "许多家庭依赖福利救济金。",
+          "context": "谈救助"
+        }
+      ],
+      "chunks": [
+        "social welfare",
+        "welfare payments",
+        "on welfare",
+        "child welfare"
+      ],
+      "translation_type": "近义词",
+      "note": "welfare 指福利制度与救助（welfare payments、social welfare），是政府做什么；wellbeing 指人过得怎么样，是结果。判断政策看 wellbeing，发放补助看 welfare。"
+    }
+  ],
+  "memory": {
+    "core_image": "政府发出的一张补助支票——制度层面的照顾。",
+    "mnemonic": {
+      "text": "welfare 的画面是「政府发的补助支票」——制度、救助、政策（welfare payments）。wellbeing 是「人过得怎么样」的结果。中文「福利」常同时指制度和个人感受，英文按「政府做什么」还是「人过得怎样」分开：发补助是 welfare，过得不错是 wellbeing。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "wellbeing",
+        "benefits",
+        "social security"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "well（好）+ fare（境况、出行）"
+    },
+    "contrast": [
+      {
+        "with": "wellbeing",
+        "sense_id": "s1",
+        "distinction": "welfare 指福利制度与救助（welfare payments、social welfare），是政府做什么；wellbeing 指人过得怎么样，是结果。判断政策看 wellbeing，发放补助看 welfare。",
+        "l1_interference": "*The new policy improved welfare payments and also raised people's welfare.*（制度与个人结果要分开）→ The new policy improved welfare payments and also raised people's wellbeing."
+      },
+      {
+        "with": "benefits",
+        "sense_id": "s1",
+        "distinction": "benefits 指具体的福利项目或补贴（health benefits、unemployment benefits），welfare 指整体福利制度或救助体系。具体一项是 benefit，整个体系是 welfare。",
+        "l1_interference": "*The company offers a welfare package including health insurance.*（具体项目）→ The company offers a benefits package including health insurance."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+3+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
