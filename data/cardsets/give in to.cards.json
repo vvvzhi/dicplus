@@ -1,0 +1,41 @@
+{
+  "headword": "give in to",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「向压力让步」「向诱惑低头」——不再坚持、屈从于某股力量，后面必须带 to 的短语是？",
+      "answer": "give in to",
+      "distractors": [
+        { "word": "give in", "why_wrong": "give in 不带对象，单独说「我让步了」；有对象时要加 to" },
+        { "word": "give up", "why_wrong": "give up 是自己放弃做某事，没有外部对手" },
+        { "word": "give away", "why_wrong": "give away 是白送或泄露，不是让步" }
+      ],
+      "grading": ["是否给出 give in to", "是否知道必须带 to 引出对象", "是否与 give up 的放弃义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The manager ____ the workers' demands.",
+      "answer": "gave in to",
+      "distractors": [
+        { "word": "gave in", "why_wrong": "有让步对象 workers' demands 时必须加 to" },
+        { "word": "gave up", "why_wrong": "give up 后不接「向某人让步」的对象" },
+        { "word": "gave in with", "why_wrong": "没有 give in with 这个搭配，介词用错" }
+      ],
+      "grading": ["give in to sb's demands 的搭配", "过去式 gave in to", "没有漏掉 to"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她拒绝向诱惑低头」，用 give in to。",
+      "answer": "She refused to give in to the temptation.",
+      "distractors": [],
+      "grading": ["refuse to give in to 的结构", "to 后接名词短语", "没有写成 *give in the temptation*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

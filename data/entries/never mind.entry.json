@@ -1,0 +1,120 @@
+{
+  "headword": "never mind",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌnev.ə ˈmaɪnd/",
+    "amE": "/ˌnev.ɚ ˈmaɪnd/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "speech and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to tell someone not to worry about something, especially after they apologize",
+      "definition_zh": "没关系、别在意（接受道歉或安抚对方，语气温和）",
+      "register": [
+        "口语",
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "Never mind.",
+          "never mind about it",
+          "never mind, ...",
+          "oh, never mind"
+        ]
+      },
+      "examples": [
+        {
+          "en": "\"Sorry I'm late.\" \"Never mind, we've just started.\"",
+          "zh": "「抱歉我迟到了。」「没关系，我们刚开始。」",
+          "context": "会议开场"
+        },
+        {
+          "en": "Never mind about the report—we can do it tomorrow.",
+          "zh": "报告的事别急，我们明天再做。",
+          "context": "同事之间"
+        }
+      ],
+      "chunks": [
+        "Never mind.",
+        "never mind about it",
+        "never mind, ...",
+        "oh, never mind"
+      ],
+      "translation_type": "近义词",
+      "note": "Never mind 主要是「没关系，别在意」，用来接受道歉或安抚；Forget it 更像「这事别提了」，可以善意收尾，也可以带不耐。别人道歉时 Never mind 最稳，Forget it 语气偏硬，对客户或上级慎用。"
+    }
+  ],
+  "memory": {
+    "core_image": "对方道歉时你抬手一摆：没事，别往心里去。",
+    "mnemonic": {
+      "text": "never（别）+ mind（放在心上）：字面上是「别放在心上」，正是温和的安抚。forget it 是「忘了它吧」，更像把话题关掉，语气可软可硬。中文「没事没事」对谁都能说，英文要看对象选哪个。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "That's all right",
+        "no problem",
+        "don't worry about it"
+      ],
+      "antonyms": [
+        "never forget",
+        "hold a grudge"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "mind",
+        "never"
+      ],
+      "root_affix": "never（从不）+ mind（介意、放在心上，古英语 gemynd）"
+    },
+    "contrast": [
+      {
+        "with": "forget it",
+        "sense_id": "s1",
+        "distinction": "Never mind 主要是「没关系，别在意」，用来接受道歉或安抚；Forget it 更像「这事别提了」，可以善意收尾，也可以带一点不耐。别人道歉时 Never mind 最稳，Forget it 对客户或上级慎用。",
+        "l1_interference": "*Sorry I'm late.* — *Forget it.*（对客户偏冷淡）→ Never mind. / That's all right."
+      },
+      {
+        "with": "never mind about",
+        "sense_id": "s1",
+        "distinction": "单独一句 Never mind 是安抚；要指明「别在意哪件事」时加 about：never mind about the report。直接接名词（*never mind the report*）虽可通，但语气变成「别管那事了」，不是接受道歉。",
+        "l1_interference": "*Sorry about the report.* — *Never mind the report.*（像在岔开话题）→ Never mind about it."
+      },
+      {
+        "with": "forget",
+        "sense_id": "s1",
+        "distinction": "Forget it（forget 的祈使用法）更像「这事别提了」，可善意收尾也可带不耐；Never mind 是温和的「没关系、别在意」，专门用来接受道歉。别人道歉时 Never mind 最稳，Forget it 对客户或上级慎用。",
+        "l1_interference": "*Sorry I am late.* — *Forget it.*（对客户偏冷淡）→ Never mind. / That is all right."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 5,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(2+5+2+3+4+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

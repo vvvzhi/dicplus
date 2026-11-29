@@ -1,0 +1,41 @@
+{
+  "headword": "well-being",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「身心健康、安适」那个不可数名词，英式常带连字符、也可合写。是哪个？",
+      "answer": "well-being",
+      "distractors": [
+        { "word": "happiness", "why_wrong": "happiness 是「快乐、幸福」这种鲜明情绪，不是持续安适状态" },
+        { "word": "wellness", "why_wrong": "wellness 偏健康产业用语，不是这个标准拼法" },
+        { "word": "welfare", "why_wrong": "welfare 偏制度性的福利，不是个人身心状态" }
+      ],
+      "grading": ["是否给出 well-being", "是否知道带连字符是英式常见拼法", "是否与 happiness 的情绪义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Sleep and exercise are important for your ____.",
+      "answer": "well-being",
+      "distractors": [
+        { "word": "wellness", "why_wrong": "wellness 偏健康产业用语，此处标准词是 well-being" },
+        { "word": "welfare", "why_wrong": "welfare 指福利制度，不指个人身心状态" },
+        { "word": "happiness", "why_wrong": "importance for your happiness 语法可通，但本条要的是「身心健康」这个词" }
+      ],
+      "grading": ["well-being 作不可数名词", "带连字符的拼法", "没有写成 *well being* 分开"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「身心健康对每个人都重要」，用 well-being。",
+      "answer": "Well-being is important for everyone.",
+      "distractors": [],
+      "grading": ["well-being 作主语", "带连字符的拼法", "没有写成 *Wellbeing is...* 混用两种拼法"],
+      "conceal_until_answer": true
+    }
+  ]
+}

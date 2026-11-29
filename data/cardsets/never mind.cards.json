@@ -1,0 +1,41 @@
+{
+  "headword": "never mind",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "对方道歉时温和地说「没关系，别在意」——字面是「别放在心上」的那个应答是？",
+      "answer": "never mind",
+      "distractors": [
+        { "word": "forget it", "why_wrong": "forget it 更像「这事别提了」，对客户或上级语气偏硬" },
+        { "word": "never mind about", "why_wrong": "never mind about 后要接具体事，单独应答不用 about" },
+        { "word": "no wonder", "why_wrong": "no wonder 是「难怪」，不用于接受道歉" }
+      ],
+      "grading": ["是否给出 never mind", "是否知道用于接受道歉的温和语气", "是否与 forget it 的语气差区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "\"Sorry I'm late.\" \"____, we've just started.\"",
+      "answer": "Never mind",
+      "distractors": [
+        { "word": "Forget it", "why_wrong": "forget it 对同事偏冷淡，此处温和安抚更合适" },
+        { "word": "Never mind about", "why_wrong": "单独应答后不接 about，此处后面是完整句子" },
+        { "word": "No problem", "why_wrong": "no problem 也能应答，但本条要「别放在心上」这个固定说法" }
+      ],
+      "grading": ["Never mind 作为独立应答", "置于句首大写并加逗号", "没有误用 forget it"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「报告的事别急，我们明天再做」，用 never mind about。",
+      "answer": "Never mind about the report—we can do it tomorrow.",
+      "distractors": [],
+      "grading": ["never mind about sth 的搭配", "后接具体事", "没有写成 *Never mind the report*（语气变成岔开话题）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

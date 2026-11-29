@@ -1,0 +1,58 @@
+{
+  "headword": "stationery",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˈsteɪ.ʃən.ri/", "amE": "/ˈsteɪ.ʃən.er.i/" },
+  "frequency": { "band": "top10000", "cefr": "B2" },
+  "semantic_field": "school and office supplies",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "materials such as paper, envelopes and pens that are used for writing or office work",
+      "definition_zh": "文具、信纸信封（书写办公用品的总称，不可数）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["a stationery shop", "office stationery", "a piece of stationery", "stationery supplies"]
+      },
+      "examples": [
+        { "en": "The stationery shop on the corner sells envelopes and notebooks.", "zh": "街角那家文具店卖信封和笔记本。", "context": "街景" },
+        { "en": "We need to order stationery before the new term.", "zh": "开学前我们得订一批文具。", "context": "办公室" }
+      ],
+      "chunks": ["a stationery shop", "office stationery", "a piece of stationery", "stationery supplies"],
+      "translation_type": "近义词",
+      "note": "stationery 是「文具」（结尾 -ery），不可数；stationary 是形容词「静止的」（结尾 -ary）。记法：stationery 的 e 来自 envelope（信封）。这两个词拼错时拼写检查不会报错，只会让句子莫名其妙。"
+    }
+  ],
+  "memory": {
+    "core_image": "一格一格分隔的文具盒里躺着信封和信纸。",
+    "mnemonic": {
+      "text": "stationery 结尾 -ery，里面那个 e 想成 envelope（信封）：信纸信封就是文具。stationary 结尾 -ary，是「站在原地不动」。中文「文具」和「静止」差得远，英文只差一个字母，且拼写检查抓不出来。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["writing materials", "office supplies"],
+      "antonyms": [],
+      "hyponyms": ["envelope", "notepad", "paperclip"],
+      "derivatives": ["stationer", "stationers"],
+      "root_affix": "station（摊位、站点，拉丁 statio）+ -ery（场所／集合名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "stationary",
+        "sense_id": "s1",
+        "distinction": "stationery 是「文具」（信纸、信封），不可数名词，结尾 -ery；stationary 是形容词「静止的」，结尾 -ary。记法：stationery 的 e 来自 envelope。这两个词拼错时拼写检查不会报错，只会让句子莫名其妙。",
+        "l1_interference": "*The car was stationery at the lights.* → The car was stationary at the lights."
+      }
+    ],
+    "difficulty": { "frequency": 4, "concreteness": 5, "spelling": 4, "semantic_transparency": 2, "interference": 5, "polysemy": 1 },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(4+5+4+2+5+1)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

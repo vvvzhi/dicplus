@@ -1,0 +1,69 @@
+{
+  "headword": "give in to",
+  "pos_forms": [
+    { "form": "gave in to", "tag": "past" },
+    { "form": "given in to", "tag": "pp" },
+    { "form": "gives in to", "tag": "3sg" },
+    { "form": "giving in to", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/ˌɡɪv ˈɪn tuː/", "amE": "/ˌɡɪv ˈɪn tuː/" },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "conflict and yielding",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to stop resisting and accept what someone or something demands",
+      "definition_zh": "向……让步、屈从于（不再坚持，接受对方或某种力量）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["give in to pressure", "give in to demands", "give in to temptation", "refuse to give in to"]
+      },
+      "examples": [
+        { "en": "The manager gave in to the workers' demands.", "zh": "经理向工人的要求让步了。", "context": "劳资协商" },
+        { "en": "She refused to give in to the temptation.", "zh": "她拒绝向诱惑低头。", "context": "叙述" }
+      ],
+      "chunks": ["give in to pressure", "give in to demands", "give in to temptation", "refuse to give in to"],
+      "translation_type": "近义词",
+      "note": "让步的对象必须用 to 引出：give in to pressure。直接接宾语（*give in pressure*）是高频错误，因为中文「向压力让步」的「向」容易被省掉。give in 不带对象时可以单独说：OK, I give in。"
+    }
+  ],
+  "memory": {
+    "core_image": "拔河的绳子慢慢被拉过去，一边松了手。",
+    "mnemonic": {
+      "text": "give in 是「往里交出阵地」，in 表示退让；要让让步有对象，得再用 to 把那股力量引出来——give in to pressure。中文「向压力让步」的「向」不能省，英文同理。不带对象时单独说 I give in 就行。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["yield to", "give way to", "surrender to", "submit to"],
+      "antonyms": ["resist", "stand firm", "insist on"],
+      "hyponyms": [],
+      "derivatives": ["give", "giving"],
+      "root_affix": "give（给、交出，古英语 gifan）+ in（向内）+ to（介词）"
+    },
+    "contrast": [
+      {
+        "with": "give in",
+        "sense_id": "s1",
+        "distinction": "让步的对象必须用 to 引出：give in to pressure。不带对象时可以单独说 OK, I give in——不能说 *OK, I give in to* 悬空。直接接宾语（*give in pressure*）是高频错误。",
+        "l1_interference": "*The manager gave in the workers' demands.* → The manager gave in to the workers' demands."
+      },
+      {
+        "with": "give up",
+        "sense_id": "s1",
+        "distinction": "give up 是自己不再做某件事（give up smoking），没有对手；give in to 是向某股外部力量让步，一定有对象。一个对内放弃，一个对外屈从。",
+        "l1_interference": "*He gave in to smoking last year.* → He gave up smoking last year."
+      }
+    ],
+    "difficulty": { "frequency": 2, "concreteness": 3, "spelling": 2, "semantic_transparency": 3, "interference": 5, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+3+2+3+5+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

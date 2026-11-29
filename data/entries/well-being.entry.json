@@ -1,0 +1,64 @@
+{
+  "headword": "well-being",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˌwel ˈbiː.ɪŋ/", "amE": "/ˌwel ˈbiː.ɪŋ/" },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "health and comfort",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the state of being healthy, comfortable and content, both physically and mentally",
+      "definition_zh": "身心健康、安适（身体无病痛、心情平稳满足的综合状态）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["physical and mental well-being", "a sense of well-being", "promote well-being", "well-being of the team"]
+      },
+      "examples": [
+        { "en": "Sleep and exercise are important for your well-being.", "zh": "睡眠和运动对身心健康很重要。", "context": "健康建议" },
+        { "en": "A sense of well-being is not the same as happiness.", "zh": "安适感不等于幸福。", "context": "心理学教材" }
+      ],
+      "chunks": ["physical and mental well-being", "a sense of well-being", "promote well-being", "well-being of the team"],
+      "translation_type": "近义词",
+      "note": "带连字符的 well-being 是英式常见拼法，wellbeing 是合写形式，两者都对；同一篇文档里要统一。GDPR 等法规文本用 well-being，人力资源材料多写 wellbeing。"
+    }
+  ],
+  "memory": {
+    "core_image": "一张体检单和一张笑脸并排贴着。",
+    "mnemonic": {
+      "text": "well（好）+ being（存在、状态）：「处在好的状态」就是身心健康。连字符版 well-being 是英式常见拼法，合写 wellbeing 在人力资源材料里更多；两者都对，但同一篇文档要统一写法。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["wellness", "health", "welfare", "contentment"],
+      "antonyms": ["ill-being", "distress"],
+      "hyponyms": ["physical well-being", "mental well-being"],
+      "derivatives": ["well", "being"],
+      "root_affix": "well（好）+ being（存在、状态）"
+    },
+    "contrast": [
+      {
+        "with": "wellbeing",
+        "sense_id": "s1",
+        "distinction": "带连字符的 well-being 是英式常见拼法，wellbeing 是合写形式，两者都对；同一篇文档里要统一。GDPR 等法规文本用 well-being，人力资源材料多写 wellbeing。",
+        "l1_interference": "*The well being of the team matters.* → The well-being of the team matters. / The wellbeing of the team matters."
+      },
+      {
+        "with": "happiness",
+        "sense_id": "s1",
+        "distinction": "well-being 是「身心安适」的持续状态，可以没有强烈的快乐；happiness 是「快乐、幸福」这种更鲜明的情绪。安稳但不兴奋可以是 well-being，却不一定是 happiness。",
+        "l1_interference": "*A quiet life without excitement has no well-being.*（想说「不快乐」）→ A quiet life without excitement may still have well-being, though not much happiness."
+      }
+    ],
+    "difficulty": { "frequency": 4, "concreteness": 5, "spelling": 4, "semantic_transparency": 3, "interference": 4, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 1.4,
+      "initial_difficulty": 4.3,
+      "derivation": "mean=(4+5+4+3+4+2)/6=3.67 → D0=1+0.9×3.67=4.30；S0=2.5×e^(-0.35×1.67)=1.40d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

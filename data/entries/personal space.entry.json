@@ -1,0 +1,64 @@
+{
+  "headword": "personal space",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˌpɜː.sən.əl ˈspeɪs/", "amE": "/ˌpɝː.sən.əl ˈspeɪs/" },
+  "frequency": { "band": "top10000", "cefr": "B1" },
+  "semantic_field": "personal boundaries",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "the physical distance around a person that they do not want others to enter",
+      "definition_zh": "个人空间、安全距离（身体周围不愿被人贴近的一圈距离）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["invade my personal space", "need personal space", "give sb some personal space", "respect personal space"]
+      },
+      "examples": [
+        { "en": "He stood too close and invaded my personal space.", "zh": "他站得太近，侵犯了我的个人空间。", "context": "排队时" },
+        { "en": "Give her some personal space—she has had a long day.", "zh": "让她静静待会儿，她今天累坏了。", "context": "家人之间" }
+      ],
+      "chunks": ["invade my personal space", "need personal space", "give sb some personal space", "respect personal space"],
+      "translation_type": "近义词",
+      "note": "personal space 指身体周围那一圈物理距离，被人贴太近就叫 invades my personal space；privacy 是信息与注视的边界，隔着屏幕也能被侵犯。"
+    }
+  ],
+  "memory": {
+    "core_image": "人身边画着一个虚线圈，别人踩进圈就亮红灯。",
+    "mnemonic": {
+      "text": "personal（个人的）+ space（空间）：画在身体周围的一圈距离，踩进来就是 invade。privacy 画的是信息和注视的边界，人不在场也能被侵犯。中文「私人空间」两边都能指，英文看是身体距离还是信息边界。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["personal bubble", "physical distance"],
+      "antonyms": ["closeness"],
+      "hyponyms": [],
+      "derivatives": ["personal", "space"],
+      "root_affix": "personal（个人的，拉丁 personalis）+ space（空间，拉丁 spatium）"
+    },
+    "contrast": [
+      {
+        "with": "privacy",
+        "sense_id": "s1",
+        "distinction": "personal space 指身体周围那一圈物理距离，被人贴太近就叫 invades my personal space；privacy 是信息与注视的边界，隔着屏幕也能被侵犯。",
+        "l1_interference": "*He stood too close and invaded my privacy.* → He stood too close and invaded my personal space."
+      },
+      {
+        "with": "solitude",
+        "sense_id": "s1",
+        "distinction": "personal space 是「别贴太近」的距离要求，人可以身处人群；solitude 是「独自待着」的状态，重点身边没人。想一个人待会儿用 want some solitude，嫌对方站太近用 personal space。",
+        "l1_interference": "*I need some personal space; please leave the room.*（想独处）→ I need some solitude; please leave the room."
+      }
+    ],
+    "difficulty": { "frequency": 3, "concreteness": 5, "spelling": 3, "semantic_transparency": 3, "interference": 4, "polysemy": 1 },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(3+5+3+3+4+1)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

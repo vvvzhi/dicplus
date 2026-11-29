@@ -1,0 +1,41 @@
+{
+  "headword": "stationery",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "信纸、信封、笔记本这些书写办公用品的总称，不可数，结尾是 -ery 而不是 -ary。这个词是？",
+      "answer": "stationery",
+      "distractors": [
+        { "word": "stationary", "why_wrong": "stationary 是形容词「静止的」，结尾 -ary，不是文具" },
+        { "word": "stationer", "why_wrong": "stationer 是「文具商」这个人，不是用品总称" },
+        { "word": "equipment", "why_wrong": "equipment 是设备器材，不特指书写用品" }
+      ],
+      "grading": ["是否给出 stationery", "是否知道它不可数、指文具", "是否与 stationary 的拼写区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ shop on the corner sells envelopes and notebooks.",
+      "answer": "stationery",
+      "distractors": [
+        { "word": "stationary", "why_wrong": "stationary 是形容词「静止的」，a stationary shop 不成立" },
+        { "word": "station", "why_wrong": "station shop 不是卖文具的说法" },
+        { "word": "stationers", "why_wrong": "stationers 指文具商（人／店名），此处需要名词作定语" }
+      ],
+      "grading": ["stationery shop 的固定搭配", "名词作定语", "没有误用 stationary"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「开学前我们得订一批文具」，用 stationery。",
+      "answer": "We need to order stationery before the new term.",
+      "distractors": [],
+      "grading": ["stationery 作不可数名词", "没有加 -s", "没有写成 *stationary*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

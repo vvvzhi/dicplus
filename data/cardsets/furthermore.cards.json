@@ -1,0 +1,41 @@
+{
+  "headword": "furthermore",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "学术写作里再加一条同方向的论点，比 moreover 更强调「论证更进一步」的那个正式连接副词是？",
+      "answer": "furthermore",
+      "distractors": [
+        { "word": "moreover", "why_wrong": "moreover 意思接近但更轻，furthermore 更强调论证推进、更学术" },
+        { "word": "besides", "why_wrong": "besides 可用于口语，此处要求正式书面连接词" },
+        { "word": "however", "why_wrong": "however 是转折，不是补充同方向论点" }
+      ],
+      "grading": ["是否给出 furthermore", "是否知道它偏学术、表推进", "是否与 besides 的口语语域区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The plan is expensive. ____, it will take a year to implement.",
+      "answer": "Furthermore",
+      "distractors": [
+        { "word": "Nevertheless", "why_wrong": "nevertheless 是转折让步，此处是同方向补充" },
+        { "word": "Besides", "why_wrong": "besides 偏口语，此处是正式评估报告" },
+        { "word": "Therefore", "why_wrong": "therefore 表结果，此处不是推论" }
+      ],
+      "grading": ["furthermore 置于句首加逗号", "表示同方向补充", "没有误用转折词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句论文讨论说「此外，这些结果还没能复现」，用 furthermore。",
+      "answer": "Furthermore, the results have not been replicated.",
+      "distractors": [],
+      "grading": ["furthermore 置于句首并加逗号", "后接完整陈述", "没有写成 *Besides, ...*（口语化）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

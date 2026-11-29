@@ -1,0 +1,41 @@
+{
+  "headword": "openness",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她对新想法的开放态度让人耳目一新」——愿意听、愿意敞开，可指态度也可指信息公开的名词是？",
+      "answer": "openness",
+      "distractors": [
+        { "word": "transparency", "why_wrong": "transparency 更正式，特指制度上可查、信息可得，不指态度" },
+        { "word": "honesty", "why_wrong": "honesty 是说实话、不骗人，管真话不管姿态" },
+        { "word": "secrecy", "why_wrong": "secrecy 是保密，意思相反" }
+      ],
+      "grading": ["是否给出 openness", "是否知道它可指态度开放", "是否与 transparency 的制度义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Her ____ to new ideas is refreshing.",
+      "answer": "openness",
+      "distractors": [
+        { "word": "transparency", "why_wrong": "transparency to new ideas 不成立，它指制度可查" },
+        { "word": "honesty", "why_wrong": "honesty to new ideas 搭配不对，honesty 不与 to 表对象" },
+        { "word": "open", "why_wrong": "open 是形容词，此处需要名词" }
+      ],
+      "grading": ["openness to sth 的搭配", "不可数名词", "没有误用 transparency"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「公司承诺建立公开透明的文化」，用 openness。",
+      "answer": "The company promised a culture of openness.",
+      "distractors": [],
+      "grading": ["a culture of openness 的搭配", "openness 作不可数名词", "没有写成 *culture of transparency*（那是可查性）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

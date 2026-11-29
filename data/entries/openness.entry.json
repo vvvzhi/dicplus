@@ -1,0 +1,64 @@
+{
+  "headword": "openness",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˈəʊ.pən.nəs/", "amE": "/ˈoʊ.pən.nəs/" },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "responsibility and governance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the quality of being willing to listen, consider new ideas or share information",
+      "definition_zh": "开放、坦率（愿意听、愿意接受新想法，也可指信息公开）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["openness to new ideas", "openness with sb", "intellectual openness", "a culture of openness"]
+      },
+      "examples": [
+        { "en": "Her openness to new ideas is refreshing.", "zh": "她对新想法的开放态度让人耳目一新。", "context": "团队评价" },
+        { "en": "The company promised a culture of openness.", "zh": "公司承诺建立公开透明的文化。", "context": "内部信" }
+      ],
+      "chunks": ["openness to new ideas", "openness with sb", "intellectual openness", "a culture of openness"],
+      "translation_type": "近义词",
+      "note": "openness 更口语、更宽泛，可指态度开放、愿意交流；transparency 更正式，特指制度上可查、信息可得。说一个人 open-minded 可以，说 transparency of mind 就不对。"
+    }
+  ],
+  "memory": {
+    "core_image": "一扇敞开的门，门外是新点子，门内有人愿意听。",
+    "mnemonic": {
+      "text": "open（开）+ -ness（名词后缀）：把门打开的状态——既可以是心里那扇门（愿意听新想法），也可以是信息那扇门（愿意公开）。transparency 是玻璃墙，强调外人看得见；openness 是敞开的门，强调主人愿意。中文都译「开放」，英文看焦点在态度还是制度。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["transparency", "candour", "receptiveness"],
+      "antonyms": ["closed-mindedness", "secrecy"],
+      "hyponyms": ["intellectual openness"],
+      "derivatives": ["open", "openly", "open-minded"],
+      "root_affix": "open（开，古英语 open）+ -ness（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "transparency",
+        "sense_id": "s1",
+        "distinction": "openness 更口语、更宽泛，可指态度开放、愿意交流；transparency 更正式，特指制度上可查、信息可得。说一个人 open-minded 可以，说 transparency of mind 就不对。",
+        "l1_interference": "*Her transparency to new ideas is refreshing.* → Her openness to new ideas is refreshing."
+      },
+      {
+        "with": "honesty",
+        "sense_id": "s1",
+        "distinction": "honesty 是「说实话、不骗人」，管的是真话；openness 是「愿意听、愿意敞开」，管的是姿态。一个人可以诚实但封闭（只说自己想说的），也可以开放但不全说。",
+        "l1_interference": "*Her honesty to new ideas is refreshing.*（想说态度开放）→ Her openness to new ideas is refreshing."
+      }
+    ],
+    "difficulty": { "frequency": 4, "concreteness": 5, "spelling": 4, "semantic_transparency": 3, "interference": 4, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 1.4,
+      "initial_difficulty": 4.3,
+      "derivation": "mean=(4+5+4+3+4+2)/6=3.67 → D0=1+0.9×3.67=4.30；S0=2.5×e^(-0.35×1.67)=1.40d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

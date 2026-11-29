@@ -1,0 +1,41 @@
+{
+  "headword": "personal space",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "身体周围那一圈不愿被人贴近的距离，被踩进去就叫 invade。这个短语是？",
+      "answer": "personal space",
+      "distractors": [
+        { "word": "privacy", "why_wrong": "privacy 是信息与注视的边界，隔着屏幕也能被侵犯" },
+        { "word": "solitude", "why_wrong": "solitude 是「独自待着」的状态，不是身体距离" },
+        { "word": "territory", "why_wrong": "territory 指领地，语气和范围都不对" }
+      ],
+      "grading": ["是否给出 personal space", "是否知道它指物理距离", "是否与 privacy 的信息边界区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He stood too close and invaded my ____.",
+      "answer": "personal space",
+      "distractors": [
+        { "word": "privacy", "why_wrong": "站得太近侵犯的是身体距离，不是隐私" },
+        { "word": "personal", "why_wrong": "personal 是形容词，此处需要名词短语" },
+        { "word": "space", "why_wrong": "space 单独用太宽泛，固定说法是 personal space" }
+      ],
+      "grading": ["invade my personal space 的搭配", "名词短语完整", "没有误用 privacy"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「给她点空间，她今天累坏了」，用 personal space。",
+      "answer": "Give her some personal space—she has had a long day.",
+      "distractors": [],
+      "grading": ["give sb some personal space 的搭配", "some 修饰不可数名词", "没有写成 *solitude*（那是独处状态）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

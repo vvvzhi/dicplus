@@ -1,15 +1,27 @@
 {
   "headword": "forget",
   "pos_forms": [
-    { "form": "forgot", "tag": "past" },
-    { "form": "forgotten", "tag": "pp" },
-    { "form": "forgetting", "tag": "ing" }
+    {
+      "form": "forgot",
+      "tag": "past"
+    },
+    {
+      "form": "forgotten",
+      "tag": "pp"
+    },
+    {
+      "form": "forgetting",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/fəˈɡet/",
     "amE": "/fɚˈɡet/"
   },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "cognition and memory",
   "senses": [
     {
@@ -18,10 +30,17 @@
       "is_prototype": true,
       "definition_en": "to be unable to remember a fact or an experience",
       "definition_zh": "忘记、想不起来（已经发生的事记不住了）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["~ + 名词", "~ + doing（忘了做过）", "~ + that-clause", "~ + wh-clause"]
+        "colligation": [
+          "~ + 名词",
+          "~ + doing（忘了做过）",
+          "~ + that-clause",
+          "~ + wh-clause"
+        ]
       },
       "examples": [
         {
@@ -35,7 +54,12 @@
           "context": "回忆童年"
         }
       ],
-      "chunks": ["forget sb's name", "never forget doing sth", "forget all about it", "I forgot"],
+      "chunks": [
+        "forget sb's name",
+        "never forget doing sth",
+        "forget all about it",
+        "I forgot"
+      ],
       "translation_type": "近义词",
       "note": "这个义项后面接 doing，因为那件事已经发生过：先看见了海，后来才（没）忘。中文「忘记做过」的「过」就是这层信号，英文用 doing 承载。"
     },
@@ -44,10 +68,15 @@
       "pos": "v.",
       "definition_en": "to not do something because you did not think of it at the right time",
       "definition_zh": "忘了去做（该做而没做）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["~ + to do（忘了要做）", "forget to do sth"]
+        "colligation": [
+          "~ + to do（忘了要做）",
+          "forget to do sth"
+        ]
       },
       "examples": [
         {
@@ -61,7 +90,12 @@
           "context": "出行提醒"
         }
       ],
-      "chunks": ["forget to do sth", "don't forget to", "forget to mention", "I forgot to say"],
+      "chunks": [
+        "forget to do sth",
+        "don't forget to",
+        "forget to mention",
+        "I forgot to say"
+      ],
       "translation_type": "近义词",
       "note": "补语是 to do：事情该做但没做，动作停在「未发生」的状态。所以 forget to lock 的结果是门没锁；forget locking 只是「想不起锁没锁」，门可能锁了。中文「忘了锁门」有歧义，英文靠补语定死。"
     },
@@ -70,10 +104,16 @@
       "pos": "v.",
       "definition_en": "used in commands to tell someone not to worry about something",
       "definition_zh": "（祈使）别放在心上、不用管",
-      "register": ["口语"],
+      "register": [
+        "口语"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["Forget it.", "Forget about sth", "Forget the whole thing."]
+        "colligation": [
+          "Forget it.",
+          "Forget about sth",
+          "Forget the whole thing."
+        ]
       },
       "examples": [
         {
@@ -87,7 +127,11 @@
           "context": "安慰"
         }
       ],
-      "chunks": ["Forget it.", "Forget about it", "forget the whole thing"],
+      "chunks": [
+        "Forget it.",
+        "Forget about it",
+        "forget the whole thing"
+      ],
       "translation_type": "无对应词",
       "note": "祈使的 Forget it 是独立的语用单位，意思是「这事到此为止」，不是字面的「忘掉它」。中文最接近的是「算了」「别提了」。回答别人的道歉时也用 Forget it，等于 Never mind。"
     }
@@ -100,10 +144,21 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["fail to remember", "leave behind", "overlook"],
-      "antonyms": ["remember", "recall"],
+      "synonyms": [
+        "fail to remember",
+        "leave behind",
+        "overlook"
+      ],
+      "antonyms": [
+        "remember",
+        "recall"
+      ],
       "hyponyms": [],
-      "derivatives": ["forgetful", "forgetfulness", "unforgettable"],
+      "derivatives": [
+        "forgetful",
+        "forgetfulness",
+        "unforgettable"
+      ],
       "root_affix": "古英语 forgietan，for-「away」+ gietan「grasp」，字面「失去把握」"
     },
     "contrast": [
@@ -135,7 +190,7 @@
       "polysemy": 3
     },
     "srs_seed": {
-      "initial_stability": 1.70,
+      "initial_stability": 1.7,
       "initial_difficulty": 3.8,
       "derivation": "mean=(1+2+4+2+5+3)/6=2.83 → D0=1+0.9×2.83=3.55；不规则过去式 forgot/forgotten 再加补语对立，S0 取 1.70d"
     }

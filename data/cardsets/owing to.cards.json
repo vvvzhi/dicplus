@@ -1,0 +1,41 @@
+{
+  "headword": "owing to",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "书面报告里放在句首、只接名词短语的正式原因短语，与 due to 同义但多作状语。是哪个？",
+      "answer": "owing to",
+      "distractors": [
+        { "word": "due to", "why_wrong": "due to 更常跟在 be 后作表语，此处是句首状语" },
+        { "word": "because of", "why_wrong": "because of 更口语，此处要求正式书面用语" },
+        { "word": "because", "why_wrong": "because 后要接完整从句，不能只接名词短语" }
+      ],
+      "grading": ["是否给出 owing to", "是否知道它作状语、可放句首", "是否与 due to 的表语用法区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ traffic, the train was late.",
+      "answer": "Owing to",
+      "distractors": [
+        { "word": "Due to", "why_wrong": "due to 多作表语放在 be 后，句首状语用 owing to 更自然" },
+        { "word": "Owe to", "why_wrong": "owe 是动词，没有 owe to 作原因短语的用法" },
+        { "word": "Because", "why_wrong": "because 后需要主谓完整的从句，traffic 不是从句" }
+      ],
+      "grading": ["owing to 置于句首", "后接名词短语", "没有误用 because"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句书面语说「火车晚点了，原因是堵车」，把 owing to 放在句中。",
+      "answer": "The train was late, owing to traffic.",
+      "distractors": [],
+      "grading": ["owing to 放在句中作状语", "前后有逗号", "没有写成 *was owing to* 作表语"],
+      "conceal_until_answer": true
+    }
+  ]
+}

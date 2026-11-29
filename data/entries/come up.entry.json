@@ -1,0 +1,69 @@
+{
+  "headword": "come up",
+  "pos_forms": [
+    { "form": "came up", "tag": "past" },
+    { "form": "come up", "tag": "pp" },
+    { "form": "comes up", "tag": "3sg" },
+    { "form": "coming up", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/ˌkʌm ˈʌp/", "amE": "/ˌkʌm ˈʌp/" },
+  "frequency": { "band": "top1000", "cefr": "B1" },
+  "semantic_field": "ideas and invention",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to occur or be mentioned, usually without anyone planning it",
+      "definition_zh": "出现、被提起（话题、机会、问题自己冒出来，不及物）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["A problem came up", "come up in conversation", "come up again", "what came up"]
+      },
+      "examples": [
+        { "en": "A problem came up during the meeting.", "zh": "会上冒出了一个问题。", "context": "会议记录" },
+        { "en": "Your name came up in conversation yesterday.", "zh": "昨天聊天时提到了你的名字。", "context": "日常" }
+      ],
+      "chunks": ["A problem came up", "come up in conversation", "come up again", "what came up"],
+      "translation_type": "近义词",
+      "note": "come up 是不及物，意思「（话题、机会）出现」：A problem came up。要说出「谁想出的」，必须加 with 再接内容（come up with a plan）。少了 with 就变成「问题自己冒出来」。"
+    }
+  ],
+  "memory": {
+    "core_image": "地板缝里自己冒出一个问题气泡，没人去捡。",
+    "mnemonic": {
+      "text": "come up 是「自己浮上来」——问题、名字、机会从底下冒出来，主语是那件事，不带宾语。想说「谁把它想出来并拿出来」，得给它加 with：come up with a plan。中文「出现」和「想出」都带个「出」，英文靠有没有 with 分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["arise", "come to light", "be mentioned"],
+      "antonyms": ["disappear", "be settled"],
+      "hyponyms": [],
+      "derivatives": ["come", "upcoming"],
+      "root_affix": "come（来，古英语 cuman）+ up（向上）"
+    },
+    "contrast": [
+      {
+        "with": "come up with",
+        "sense_id": "s1",
+        "distinction": "come up 是不及物，意思是「（话题、机会）出现」：A problem came up。要说出「谁想出的」，必须加 with 再接内容。少了 with 就变成「问题自己冒出来」。",
+        "l1_interference": "*We came up a new plan.* → We came up with a new plan."
+      },
+      {
+        "with": "come up to",
+        "sense_id": "s1",
+        "distinction": "come up to 是「走近」或「达到（标准）」（come up to expectations）；介词是 to，不是 with。come up 单独用时没有「达到」的意思。",
+        "l1_interference": "*The results didn't come up with our expectations.* → The results didn't come up to our expectations."
+      }
+    ],
+    "difficulty": { "frequency": 1, "concreteness": 3, "spelling": 2, "semantic_transparency": 3, "interference": 5, "polysemy": 3 },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+3+2+3+5+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

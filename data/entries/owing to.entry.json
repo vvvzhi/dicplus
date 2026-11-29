@@ -1,0 +1,64 @@
+{
+  "headword": "owing to",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˈəʊ.ɪŋ tuː/", "amE": "/ˈoʊ.ɪŋ tuː/" },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "causality and grammar",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "because of something, used mainly as an adverbial at the start or in the middle of a clause",
+      "definition_zh": "由于、因为（正式原因短语，多作状语，常放句首或句中）",
+      "register": ["正式", "中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["Owing to ...", "owing to the fact that", "owing largely to", "all owing to"]
+      },
+      "examples": [
+        { "en": "Owing to traffic, the train was late.", "zh": "由于堵车，火车晚点了。", "context": "车站通报" },
+        { "en": "The train was late, owing to traffic.", "zh": "火车晚点了，原因是堵车。", "context": "书面叙述" }
+      ],
+      "chunks": ["Owing to ...", "owing to the fact that", "owing largely to", "all owing to"],
+      "translation_type": "近义词",
+      "note": "owing to 与 due to 同义、都偏正式，但 owing to 多作状语放句首或句中，很少作表语；due to 常跟在 be 后。它后面只接名词短语，要接从句用 owing to the fact that。"
+    }
+  ],
+  "memory": {
+    "core_image": "句首挂一个牌子：由于——后面挂一个名词短语。",
+    "mnemonic": {
+      "text": "owing 是 owe（欠）的 -ing：把结果「归欠给」某个原因，所以天生是个状语，挂在句首或句中。due to 也是「归给」，但更常站在 be 后面当表语。中文都译「由于」，英文看它站在句子的哪个位置。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["due to", "because of", "thanks to", "on account of"],
+      "antonyms": ["despite", "regardless of"],
+      "hyponyms": [],
+      "derivatives": ["owe", "owing"],
+      "root_affix": "owe（欠，古英语 āgan）+ -ing + to（介词）"
+    },
+    "contrast": [
+      {
+        "with": "due to",
+        "sense_id": "s1",
+        "distinction": "owing to 与 due to 同义、都偏正式，但 owing to 多作状语放句首或句中，很少作表语；due to 常跟在 be 后。书面报告里 Owing to traffic, the train was late 自然，The delay was owing to traffic 略显生硬。",
+        "l1_interference": "*The delay was owing to traffic.*（正式表语偏硬）→ The delay was due to traffic."
+      },
+      {
+        "with": "because of",
+        "sense_id": "s1",
+        "distinction": "because of 更口语、更常用，owing to 更正式、多见于书面；两者都只接名词短语。日常对话说 because of traffic 更自然，写报告用 owing to traffic 更得体。",
+        "l1_interference": "*Owing to traffic, the train was late.*（日常对话过正式）→ Because of traffic, the train was late."
+      }
+    ],
+    "difficulty": { "frequency": 1, "concreteness": 2, "spelling": 2, "semantic_transparency": 3, "interference": 4, "polysemy": 1 },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+2+3+4+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

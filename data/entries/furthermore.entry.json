@@ -1,0 +1,63 @@
+{
+  "headword": "furthermore",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˌfɜː.ðəˈmɔː/", "amE": "/ˌfɝː.ðəˈmɔːr/" },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "discourse contrast and addition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to add a further point that strengthens or extends an argument",
+      "definition_zh": "此外、而且（再加一条同方向的论点，语气书面）",
+      "register": ["正式", "中性"],
+      "grammar": {
+        "colligation": ["Furthermore, ...", "..., and furthermore ...", "furthermore, more importantly"]
+      },
+      "examples": [
+        { "en": "The plan is expensive. Furthermore, it will take a year to implement.", "zh": "这个方案很贵。而且，实施起来要一年。", "context": "评估报告" },
+        { "en": "Furthermore, the results have not been replicated.", "zh": "此外，这些结果还没能复现。", "context": "论文讨论" }
+      ],
+      "chunks": ["Furthermore, ...", "and furthermore ...", "furthermore, more importantly"],
+      "translation_type": "近义词",
+      "note": "几乎与 moreover 同义，furthermore 更常用于学术写作，且更强调「论证更进一步」；moreover 在正式书面里出现频率略低。两者可互换，但都不适合口语。"
+    }
+  ],
+  "memory": {
+    "core_image": "论证的第二级台阶上又立一块牌子：还有一条。",
+    "mnemonic": {
+      "text": "further（更进一步）+ more（更多）：在已有的论点上再往前走一步、再加一点——这就是「此外」。moreover 拆成 more + over，语气略轻。两者是书面连接词，口语里说 besides / also 更自然。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["moreover", "besides", "in addition", "what is more"],
+      "antonyms": ["however", "nevertheless"],
+      "hyponyms": [],
+      "derivatives": ["further", "farther"],
+      "root_affix": "further（更远、进一步，far 的比较级）+ more（更多）"
+    },
+    "contrast": [
+      {
+        "with": "moreover",
+        "sense_id": "s1",
+        "distinction": "几乎同义，furthermore 更常用于学术写作，且更强调「论证更进一步」；moreover 在正式书面里出现频率略低。两者可互换，但都不适合口语。",
+        "l1_interference": "*Furthermore, I also think so.* （口语表态用书面连接词）→ Besides, I think so too."
+      },
+      {
+        "with": "besides",
+        "sense_id": "s1",
+        "distinction": "besides 可用于口语，常放在句首或句末，语气轻；furthermore 是正式书面连接词，几乎只在句首。随口补充用 besides，写论文用 furthermore。",
+        "l1_interference": "*I don't want to go. Furthermore, it's raining.*（口语里过硬）→ I don't want to go. Besides, it's raining."
+      }
+    ],
+    "difficulty": { "frequency": 4, "concreteness": 5, "spelling": 3, "semantic_transparency": 3, "interference": 4, "polysemy": 1 },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4.0,
+      "derivation": "mean=(4+5+3+3+4+1)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

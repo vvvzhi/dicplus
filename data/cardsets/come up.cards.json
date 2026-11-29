@@ -1,0 +1,41 @@
+{
+  "headword": "come up",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「会上冒出了一个问题」「聊天时提到了你的名字」——话题或问题自己出现，不及物的那个短语是？",
+      "answer": "come up",
+      "distractors": [
+        { "word": "come up with", "why_wrong": "come up with 是「想出（方案）」，主语是人、有宾语" },
+        { "word": "come up to", "why_wrong": "come up to 是「走近／达到（标准）」，介词是 to" },
+        { "word": "come across", "why_wrong": "come across 是「偶然遇到」，强调碰巧发现" }
+      ],
+      "grading": ["是否给出 come up", "是否知道它不及物、主语是那件事", "是否与 come up with 的及物义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Your name ____ in conversation yesterday.",
+      "answer": "came up",
+      "distractors": [
+        { "word": "came up with", "why_wrong": "come up with 后必须接想出的内容，此处没有宾语" },
+        { "word": "came", "why_wrong": "come 单独用不表示「被提及」" },
+        { "word": "comes up", "why_wrong": "与 yesterday 的过去时不一致" }
+      ],
+      "grading": ["come up in conversation 的搭配", "过去式 came up", "没有加 with"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「昨天聊天时提到了你的名字」，用 come up。",
+      "answer": "Your name came up in conversation yesterday.",
+      "distractors": [],
+      "grading": ["come up 作不及物动词", "过去式 came up", "没有写成 *came up with your name*"],
+      "conceal_until_answer": true
+    }
+  ]
+}
