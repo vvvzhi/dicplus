@@ -1,0 +1,69 @@
+{
+  "headword": "know",
+  "pos_forms": [
+    { "form": "knew", "tag": "past" },
+    { "form": "known", "tag": "pp" },
+    { "form": "knows", "tag": "3sg" },
+    { "form": "knowing", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/nəʊ/", "amE": "/noʊ/" },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "cognition and memory",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to have information or understanding about something, usually from earlier experience or learning",
+      "definition_zh": "知道、懂（早已掌握的信息或理解，状态动词）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["know that ...", "know how to do sth", "I know", "as far as I know"]
+      },
+      "examples": [
+        { "en": "I know the answer to this question.", "zh": "我知道这道题的答案。", "context": "课堂" },
+        { "en": "\"I forgot your name.\" \"I know, I know.\"", "zh": "「我忘了你的名字。」「我知道，我知道。」", "context": "对话" }
+      ],
+      "chunks": ["know that ...", "know how to do sth", "I know", "as far as I know"],
+      "translation_type": "近义词",
+      "note": "I see 是「刚听你说完，我现在懂了」；I know 是「我早就知道」。两个都译「我知道了」，但 see 回应对方的解释，know 回应新信息——用错会显得不耐烦。"
+    }
+  ],
+  "memory": {
+    "core_image": "脑子里已经存好一条信息，伸手就能取出来。",
+    "mnemonic": {
+      "text": "know 是「脑子里早存着」的状态；see 是「听你一说，我现在看见了」。别人解释完你该说 I see，不是 I know（那像在说「我早知道了」，很堵人）。过去式 knew、分词 known 是不规则形，要单独记。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["understand", "be aware of"],
+      "antonyms": ["not know", "be ignorant of"],
+      "hyponyms": [],
+      "derivatives": ["knowledge", "known", "well-known"],
+      "root_affix": "know（知道，古英语 cnāwan）"
+    },
+    "contrast": [
+      {
+        "with": "see",
+        "sense_id": "s1",
+        "distinction": "I see 是「刚听你说完，我现在懂了」；I know 是「我早就知道」。两个都译「我知道了」，但 see 回应对方的解释，know 回应新信息——用错会显得不耐烦。",
+        "l1_interference": "*I know, I know.* （回应别人的解释）→ I see. / I see what you mean."
+      },
+      {
+        "with": "learn",
+        "sense_id": "s1",
+        "distinction": "know 是「已经知道」的状态，learn 是「从不知道到知道」的过程。说「我昨天才知道」要用 learned，不能用 knew——knew 表示昨天就已经掌握了。",
+        "l1_interference": "*I knew about it only yesterday.* → I learned about it only yesterday."
+      }
+    ],
+    "difficulty": { "frequency": 1, "concreteness": 4, "spelling": 2, "semantic_transparency": 2, "interference": 4, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+4+2+2+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

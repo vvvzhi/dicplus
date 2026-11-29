@@ -1,0 +1,41 @@
+{
+  "headword": "race",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "有对手、有名次、比谁快的那场竞赛，与独自跑一圈的 a run 相对。这个名词是？",
+      "answer": "race",
+      "distractors": [
+        { "word": "run", "why_wrong": "a run 只是「跑一趟」，没有对手和名次" },
+        { "word": "competition", "why_wrong": "competition 泛指各类竞赛，此处特指比速度的赛跑" },
+        { "word": "jog", "why_wrong": "jog 是慢跑锻炼，不是竞赛" }
+      ],
+      "grading": ["是否给出 race", "是否体现「有对手、有名次」", "是否与 a run 的独跑义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I took part in a ____ and came second.",
+      "answer": "race",
+      "distractors": [
+        { "word": "run", "why_wrong": "took part in a run and came second 不自然，名次属于比赛" },
+        { "word": "jog", "why_wrong": "jog 是慢跑，不能拿名次" },
+        { "word": "race with", "why_wrong": "此处需要单数名词作宾语，不加 with" }
+      ],
+      "grading": ["take part in a race 的搭配", "可数名词单数", "没有误用 a run"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她赢了百米赛跑」，用 race。",
+      "answer": "She won the 100-metre race.",
+      "distractors": [],
+      "grading": ["win a race 的搭配", "100-metre 作定语用连字符", "没有写成 *100-metres race*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "headword": "loan",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "银行放贷、金额大、有正式手续的那个动词，美式常用；日常借橡皮仍用 lend。是哪个？",
+      "answer": "loan",
+      "distractors": [
+        { "word": "lend", "why_wrong": "lend 用于日常小物件借出，不强调金融正式手续" },
+        { "word": "borrow", "why_wrong": "borrow 是借入，方向相反" },
+        { "word": "owe", "why_wrong": "owe 是「欠（钱）」，不是「贷出」的动作" }
+      ],
+      "grading": ["是否给出 loan", "是否体现金融语境", "是否与 lend 的日常用法区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The bank ____ her the money for the house.",
+      "answer": "loaned",
+      "distractors": [
+        { "word": "loans", "why_wrong": "叙述过去的事需要过去式 loaned" },
+        { "word": "borrowed", "why_wrong": "borrow 是借入，主语应该是借款人而不是银行" },
+        { "word": "lent", "why_wrong": "语法可通，但银行放贷的正式语境用 loaned 更准" }
+      ],
+      "grading": ["loan sb money 的句型", "过去式 loaned", "没有误用 borrowed"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「银行按不同利率放贷」，用 loan。",
+      "answer": "Banks loan money at different rates.",
+      "distractors": [],
+      "grading": ["loan money 的搭配", "loan 作及物动词", "没有写成 *Banks borrow money*（方向反了）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

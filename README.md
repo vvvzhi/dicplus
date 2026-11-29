@@ -84,6 +84,7 @@ tools/batch41.json           扩展集词表（9 词 / 3 维度：损伤与强�
 tools/batch42.json           扩展集词表（9 词 / 3 维度：行李与器物、处理与举例、制度与关系）
 tools/batch43.json           扩展集词表（9 词 / 3 维度：语气层级、依赖与因果、制度词汇）
 tools/batch44.json           扩展集词表（9 词 / 3 维度：拼写与书写、短语边界、语篇与语用）
+tools/batch45.json           扩展集词表（9 词 / 3 维度：运动与竞速、词性转换、认知与相遇）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -136,6 +137,7 @@ node tools/sample.js --list tools/batch41.json --min-coverage 100  # 第四十�
 node tools/sample.js --list tools/batch42.json --min-coverage 100  # 第四十二批 9 词
 node tools/sample.js --list tools/batch43.json --min-coverage 100  # 第四十三批 9 词
 node tools/sample.js --list tools/batch44.json --min-coverage 100  # 第四十四批 9 词
+node tools/sample.js --list tools/batch45.json --min-coverage 100  # 第四十五批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -147,9 +149,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样四十六条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样四十七条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检、batch36 抽检、batch37 抽检、batch38 抽检、batch39 抽检、batch40 抽检、batch41 抽检、batch42 抽检、batch43 抽检、batch44 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检、batch36 抽检、batch37 抽检、batch38 抽检、batch39 抽检、batch40 抽检、batch41 抽检、batch42 抽检、batch43 抽检、batch44 抽检、batch45 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -171,7 +173,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（五十七处值得注意的地方）
+## 设计取舍（五十八处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -868,6 +870,19 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     第三条是**同一个补充，看站在什么场合说**：`openness` 是愿意听的敞开态度，
     `transparency` 是制度上可查；`furthermore` 写论文推进论证，随口补充用 `besides`；
     `Never mind` 温和地接受道歉，`Forget it` 却可能带不耐——中文一句「没事」通向三个语气。
+
+58. **动词的方向、词性和「听到还是听见」都要靠语境定** 第四十五批补运动与竞速、
+     词性转换、认知与相遇。第一条是**同一个「跑」差在有没有对手和目标**：`jog` 是
+     慢跑锻炼，`run` 是中性的跑，`sprint` 是全力冲刺；`walk` 始终有一只脚着地，
+     `stroll` 只是悠闲逛，`race` 才有对手和名次——中文一个「跑」把三件事都盖住了。
+     第二条是**词性一换，方向和场合也换了**：`loan` 作动词多为美式金融语境的贷出，
+     日常小物件借出仍是 `lend`，借入才是 `borrow`；`receive` 是客观收到，`accept`
+     是主观接受；`equip` 是动词配齐设备，`equipment` 不可数，不能写成 *equipments*。
+     第三条是**「知道」「碰头」「听见」分的是状态与过程**：`know` 是早已掌握的状态，
+     `learn` 是获得新知的过程；`meet` 是初次见面或约好碰头，交往义的 `see` 常用进行时；
+     `hear` 是声音自己进耳朵，`listen` 是主动去听。中文一句话不标这些差别，
+     英文用动词本身和搭配守住它们。
+
 
 ## 扩展方向
 

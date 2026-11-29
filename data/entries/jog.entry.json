@@ -1,0 +1,69 @@
+{
+  "headword": "jog",
+  "pos_forms": [
+    { "form": "jogged", "tag": "past" },
+    { "form": "jogged", "tag": "pp" },
+    { "form": "jogs", "tag": "3sg" },
+    { "form": "jogging", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/dʒɒɡ/", "amE": "/dʒɑːɡ/" },
+  "frequency": { "band": "top6000", "cefr": "B1" },
+  "semantic_field": "movement and force",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to run slowly and steadily, usually for exercise rather than to get somewhere quickly",
+      "definition_zh": "慢跑（为锻炼而跑，速度不快、节奏稳）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["go jogging", "jog every morning", "jog along the river", "jog for exercise"]
+      },
+      "examples": [
+        { "en": "I jog every morning for exercise.", "zh": "我每天早上慢跑锻炼。", "context": "日常" },
+        { "en": "She went jogging along the river before breakfast.", "zh": "她早饭前沿着河边慢跑。", "context": "生活" }
+      ],
+      "chunks": ["go jogging", "jog every morning", "jog along the river", "jog for exercise"],
+      "translation_type": "近义词",
+      "note": "jog 是慢跑（为锻炼、速度慢），run 是中性的「跑」，可快可慢。说「我每天慢跑」用 jog 或 go jogging 更准；jog 的过去式/分词要双写 g：jogged。"
+    }
+  ],
+  "memory": {
+    "core_image": "清晨河畔一个人不紧不慢地小跑，呼吸均匀。",
+    "mnemonic": {
+      "text": "jog 的画面是「晨练时那步小跑」——不为赶路，只为动起来。run 是中性总称，可快可慢；jog 专指慢而稳的那种。中文「跑步」笼统，英文按目的和速度分；别忘 jogged 要双写 g。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["run slowly", "go for a run"],
+      "antonyms": ["sprint"],
+      "hyponyms": [],
+      "derivatives": ["jogger", "jogging"],
+      "root_affix": "jog（轻推、慢跑，词源不明）"
+    },
+    "contrast": [
+      {
+        "with": "run",
+        "sense_id": "s1",
+        "distinction": "jog 是慢跑（为锻炼、速度慢），run 是中性的「跑」，可快可慢。说「我每天慢跑」用 jog 或 go jogging 更准。",
+        "l1_interference": "*I run slowly every morning for exercise.* → I jog every morning for exercise."
+      },
+      {
+        "with": "sprint",
+        "sense_id": "s1",
+        "distinction": "sprint 是全力冲刺、短时间跑得最快；jog 是慢而稳的晨练。一个拼速度，一个拼耐力，中文「跑」字都盖住了。",
+        "l1_interference": "*He jogged to the finish line and won.*（想说冲刺）→ He sprinted to the finish line and won."
+      }
+    ],
+    "difficulty": { "frequency": 3, "concreteness": 1, "spelling": 2, "semantic_transparency": 3, "interference": 4, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+1+2+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

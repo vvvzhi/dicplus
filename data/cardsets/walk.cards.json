@@ -1,0 +1,41 @@
+{
+  "headword": "walk",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "每一步都至少有一只脚踩在地上，走得再快也不算跑——这个「步行」的动词是？",
+      "answer": "walk",
+      "distractors": [
+        { "word": "run", "why_wrong": "run 每一步之间双脚同时离地，与走的定义不同" },
+        { "word": "stroll", "why_wrong": "stroll 是悠闲散步、没有目的，此处只是中性地说步行" },
+        { "word": "jog", "why_wrong": "jog 是慢跑，仍有双脚离地的瞬间" }
+      ],
+      "grading": ["是否给出 walk", "是否知道「始终有一只脚着地」", "是否与 run 的定义差区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ fast to catch the train, but didn't run.",
+      "answer": "walked",
+      "distractors": [
+        { "word": "walk", "why_wrong": "叙述过去的事，需要过去式 walked" },
+        { "word": "ran", "why_wrong": "句末明确说 didn't run，不能前后矛盾" },
+        { "word": "strolled", "why_wrong": "stroll 是悠闲散步，与赶火车的语境不搭" }
+      ],
+      "grading": ["walk fast 的搭配", "过去式 walked", "没有误用 strolled"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我们牵着狗在公园里遛了一圈」，用 walk the dog。",
+      "answer": "We walked the dog around the park.",
+      "distractors": [],
+      "grading": ["walk the dog 的搭配", "过去式 walked", "没有写成 *we walked with the dog*（意思不同）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

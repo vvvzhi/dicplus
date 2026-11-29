@@ -1,0 +1,69 @@
+{
+  "headword": "equip",
+  "pos_forms": [
+    { "form": "equipped", "tag": "past" },
+    { "form": "equipped", "tag": "pp" },
+    { "form": "equips", "tag": "3sg" },
+    { "form": "equipping", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/ɪˈkwɪp/", "amE": "/ɪˈkwɪp/" },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "mass nouns and countability",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to provide a person or place with the tools, machines or knowledge needed for a purpose",
+      "definition_zh": "装备、配备（给人或场所提供所需的工具、设备）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["equip sb/sth with sth", "be equipped with", "well equipped", "equip yourself for"]
+      },
+      "examples": [
+        { "en": "The school equipped every classroom with a projector.", "zh": "学校给每间教室都配了投影仪。", "context": "学校新闻" },
+        { "en": "The car is equipped with airbags.", "zh": "这辆车配有安全气囊。", "context": "产品说明" }
+      ],
+      "chunks": ["equip sb/sth with sth", "be equipped with", "well equipped", "equip yourself for"],
+      "translation_type": "近义词",
+      "note": "equipment 是名词，equip 是动词（equip sb/sth with sth）。中文「装备」名词动词同形，学习者会把 -ment 省掉当动词，或反过来把 equipment 当动词。过去式/分词要双写 p：equipped。"
+    }
+  ],
+  "memory": {
+    "core_image": "一间空教室被搬进投影仪，逐个工位配齐。",
+    "mnemonic": {
+      "text": "equip 是动词「配齐设备」，equipment 是名词「设备」那堆东西。中文「装备」一个词两用，英文靠 -ment 分家。记搭配 equip ... with ...；过去式 equipped 要双写 p，和 jogged 同理。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["furnish", "fit out", "provide"],
+      "antonyms": ["strip", "remove"],
+      "hyponyms": [],
+      "derivatives": ["equipment", "equipped"],
+      "root_affix": "equip（配备，古法语 esquiper）"
+    },
+    "contrast": [
+      {
+        "with": "equipment",
+        "sense_id": "s1",
+        "distinction": "equipment 是名词，equip 是动词（equip sb/sth with sth）。中文「装备」名词动词同形，学习者会把 -ment 省掉当动词，或反过来把 equipment 当动词。",
+        "l1_interference": "*The school equipmented every classroom with a projector.* → The school equipped every classroom with a projector."
+      },
+      {
+        "with": "furnish",
+        "sense_id": "s1",
+        "distinction": "furnish 多指「布置家具、陈设」（furnish a room），equip 指配齐工具设备、让你能干事。给房子配家具用 furnish，给实验室配仪器用 equip。",
+        "l1_interference": "*The lab was furnished with microscopes.*（想说配仪器）→ The lab was equipped with microscopes."
+      }
+    ],
+    "difficulty": { "frequency": 4, "concreteness": 2, "spelling": 3, "semantic_transparency": 3, "interference": 5, "polysemy": 1 },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(4+2+3+3+5+1)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

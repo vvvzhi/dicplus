@@ -1,0 +1,41 @@
+{
+  "headword": "hear",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "声音自己传进耳朵，常是无意中听到的那个动词，与主动去听的 listen 相对。是哪个？",
+      "answer": "hear",
+      "distractors": [
+        { "word": "listen", "why_wrong": "listen 是主动把注意力转向声音，常接 to" },
+        { "word": "see", "why_wrong": "see 是用眼睛看，不是用耳朵听" },
+        { "word": "overhear", "why_wrong": "overhear 特指无意中偷听到别人的话，此处只是中性「听见」" }
+      ],
+      "grading": ["是否给出 hear", "是否体现「声音传进耳朵」", "是否与 listen 的主动义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ a strange noise in the kitchen.",
+      "answer": "heard",
+      "distractors": [
+        { "word": "listened", "why_wrong": "listen 是不及物，要接 to；听见声音用 hear" },
+        { "word": "hear", "why_wrong": "叙述过去的事，需要过去式 heard" },
+        { "word": "listened to", "why_wrong": "listened to a strange noise 表示特意去听，语境是意外听见" }
+      ],
+      "grading": ["hear a noise 的搭配", "不规则过去式 heard", "没有误用 listened"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我听见他在浴室里唱歌」，用 hear sb doing sth。",
+      "answer": "I heard him singing in the shower.",
+      "distractors": [],
+      "grading": ["hear sb doing sth 的结构", "不规则过去式 heard", "没有写成 *hear him sing*（含义不同）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

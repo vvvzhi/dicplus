@@ -1,0 +1,69 @@
+{
+  "headword": "meet",
+  "pos_forms": [
+    { "form": "met", "tag": "past" },
+    { "form": "met", "tag": "pp" },
+    { "form": "meets", "tag": "3sg" },
+    { "form": "meeting", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/miːt/", "amE": "/miːt/" },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "sight and attention",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to come together with someone, either by arrangement or by chance, at the same place and time",
+      "definition_zh": "见面、遇见（第一次见或约好碰头，可在同一地点相遇）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["meet sb at ...", "meet for coffee", "nice to meet you", "meet with sb"]
+      },
+      "examples": [
+        { "en": "Nice to meet you—I've heard a lot about you.", "zh": "很高兴认识你，久仰大名。", "context": "初次见面" },
+        { "en": "Let's meet for coffee at three.", "zh": "我们三点一起喝咖啡吧。", "context": "约时间" }
+      ],
+      "chunks": ["meet sb at ...", "meet for coffee", "nice to meet you", "meet with sb"],
+      "translation_type": "近义词",
+      "note": "meet 是第一次见面或约好碰头，不含恋爱的意思；see sb 表示「交往」时必须用进行时（I'm seeing her）。中文「见」既是碰头也是交往，英文按时态和动词分。"
+    }
+  ],
+  "memory": {
+    "core_image": "两个人约在咖啡馆门口，第一次握手。",
+    "mnemonic": {
+      "text": "meet 的画面是「两个人走到同一地点」——初次认识或约好碰头，都用一个点。持续的恋爱是 be seeing sb，要用进行时。中文「见」把碰头和交往都管了，英文靠动词和时态分；过去式 met 不规则。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["encounter", "come across", "get together"],
+      "antonyms": ["avoid", "part"],
+      "hyponyms": [],
+      "derivatives": ["meeting", "meetup"],
+      "root_affix": "meet（遇见，古英语 mētan）"
+    },
+    "contrast": [
+      {
+        "with": "see",
+        "sense_id": "s1",
+        "distinction": "see sb 可以只是「见一面、碰头」，也可以是「交往」，后者必须用进行时。meet 是第一次见面或约好碰头，不含恋爱的意思。",
+        "l1_interference": "*I meet her for three years.* → I've been seeing her for three years."
+      },
+      {
+        "with": "meet with",
+        "sense_id": "s1",
+        "distinction": "meet sb 是「见到某人」，meet with sb 是「与某人会面商谈」，更正式、有议题；meet with 还可指「遭遇」（meet with an accident）。日常约朋友用 meet。",
+        "l1_interference": "*Let's meet with coffee at three.*（想约着喝咖啡）→ Let's meet for coffee at three."
+      }
+    ],
+    "difficulty": { "frequency": 1, "concreteness": 1, "spelling": 2, "semantic_transparency": 2, "interference": 5, "polysemy": 3 },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+1+2+2+5+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

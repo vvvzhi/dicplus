@@ -1,0 +1,41 @@
+{
+  "headword": "jog",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "清晨沿着河边不紧不慢地跑，只为锻炼、速度不快——这个动词是？",
+      "answer": "jog",
+      "distractors": [
+        { "word": "run", "why_wrong": "run 是中性的「跑」，可快可慢；此处强调慢而稳的晨练" },
+        { "word": "sprint", "why_wrong": "sprint 是全力冲刺，速度与目的都相反" },
+        { "word": "walk", "why_wrong": "walk 是走，始终有一只脚着地，不是跑" }
+      ],
+      "grading": ["是否给出 jog", "是否体现「慢跑锻炼」", "是否与 run/sprint 的速度差区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She went ____ along the river before breakfast.",
+      "answer": "jogging",
+      "distractors": [
+        { "word": "jog", "why_wrong": "go + -ing 表示去做某项活动，需要 jogging" },
+        { "word": "jogged", "why_wrong": "go jogged 不是固定搭配" },
+        { "word": "running", "why_wrong": "语法可通，但此处慢跑锻炼用 go jogging 更准" }
+      ],
+      "grading": ["go jogging 的固定搭配", "现在分词 jogging", "没有写成 go jog"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我每天早上慢跑锻炼」，用 jog。",
+      "answer": "I jog every morning for exercise.",
+      "distractors": [],
+      "grading": ["jog 作不及物动词", "for exercise 表示目的", "没有写成 *I run slowly*（不够准确）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "headword": "equip",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "给人或场所配齐工具、让你能干事的那个动词是哪个？注意它和同根的名词不是同一个词性。",
+      "answer": "equip",
+      "distractors": [
+        { "word": "equipment", "why_wrong": "equipment 是名词「设备」，不是动词" },
+        { "word": "furnish", "why_wrong": "furnish 多指布置家具陈设，不是配工具设备" },
+        { "word": "provide", "why_wrong": "provide 泛指提供，不特指配齐设备" }
+      ],
+      "grading": ["是否给出 equip", "是否知道它是动词", "是否与 equipment 的词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The car is ____ with airbags.",
+      "answer": "equipped",
+      "distractors": [
+        { "word": "equip", "why_wrong": "is 后需要过去分词构成被动，equip 是原形" },
+        { "word": "equipment", "why_wrong": "equipment 是名词，不能作表语" },
+        { "word": "furnished", "why_wrong": "furnished with 指配家具，车内安全气囊用 equipped" }
+      ],
+      "grading": ["be equipped with 的被动结构", "过去分词 equipped 双写 p", "没有误用 equipment"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「学校给每间教室都配了投影仪」，用 equip。",
+      "answer": "The school equipped every classroom with a projector.",
+      "distractors": [],
+      "grading": ["equip sth with sth 的句型", "过去式 equipped 双写 p", "没有写成 *equipmented*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

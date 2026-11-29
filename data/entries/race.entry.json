@@ -1,0 +1,68 @@
+{
+  "headword": "race",
+  "pos_forms": [
+    { "form": "races", "tag": "plural" },
+    { "form": "raced", "tag": "past" },
+    { "form": "racing", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/reɪs/", "amE": "/reɪs/" },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "movement and force",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a competition to see who can run, drive or travel fastest over a set distance",
+      "definition_zh": "赛跑、比赛（有对手、有名次、比谁快的竞赛）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["take part in a race", "win a race", "a 100-metre race", "the race for the title"]
+      },
+      "examples": [
+        { "en": "I took part in a race and came second.", "zh": "我参加了一场比赛，拿了第二。", "context": "运动会" },
+        { "en": "She won the 100-metre race.", "zh": "她赢了百米赛跑。", "context": "报道" }
+      ],
+      "chunks": ["take part in a race", "win a race", "a 100-metre race", "the race for the title"],
+      "translation_type": "近义词",
+      "note": "a run 是「跑一趟」这件事本身（go for a run 去跑一圈），race 是有对手、有名次的比赛。中文「跑步」既指锻炼也指比赛，说「参加比赛拿了第二」必须用 race。"
+    }
+  ],
+  "memory": {
+    "core_image": "跑道上几条道并排，终点线上有名次牌。",
+    "mnemonic": {
+      "text": "race 的画面是「并排的跑道＋终点的名次牌」——有对手、要比快慢。run 只是「跑一趟」，可以独自绕湖一圈。中文「跑步」把锻炼和比赛都管了，英文看有没有对手和名次。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["competition", "contest"],
+      "antonyms": ["jog"],
+      "hyponyms": ["sprint", "marathon", "relay race"],
+      "derivatives": ["racer", "racing"],
+      "root_affix": "race（竞赛，古诺尔斯语 rás「奔跑」）"
+    },
+    "contrast": [
+      {
+        "with": "run",
+        "sense_id": "s1",
+        "distinction": "a run 是「跑一趟」这件事本身（go for a run 去跑一圈），race 是有对手、有名次的比赛。中文「跑步」既指锻炼也指比赛，说「参加比赛拿了第二」必须用 race。",
+        "l1_interference": "*I took part in a run and came second.* → I took part in a race and came second."
+      },
+      {
+        "with": "competition",
+        "sense_id": "s1",
+        "distinction": "competition 泛指任何领域的竞赛（作文、演讲、商业竞标），race 特指比速度或比谁先到。说「演讲比赛」用 competition，不用 race。",
+        "l1_interference": "*She won the speech race.* → She won the speech competition."
+      }
+    ],
+    "difficulty": { "frequency": 2, "concreteness": 1, "spelling": 2, "semantic_transparency": 2, "interference": 4, "polysemy": 3 },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+1+2+2+4+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

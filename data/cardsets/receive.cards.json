@@ -1,0 +1,41 @@
+{
+  "headword": "receive",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "别人寄来、发来或付来的东西到了手里，客观「收到」的动词是？注意它不等于主观「接受」。",
+      "answer": "receive",
+      "distractors": [
+        { "word": "receipt", "why_wrong": "receipt 是名词「收据／收到」，不是动词" },
+        { "word": "accept", "why_wrong": "accept 是主观接受、认可，收到不等于愿意接受" },
+        { "word": "send", "why_wrong": "send 是寄出，方向相反" }
+      ],
+      "grading": ["是否给出 receive", "是否体现客观「收到」", "是否与 accept 的主观义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ your email this morning.",
+      "answer": "received",
+      "distractors": [
+        { "word": "receive", "why_wrong": "this morning 指过去，需要过去式 received" },
+        { "word": "receipt", "why_wrong": "receipt 是名词，此处需要动词" },
+        { "word": "accepted", "why_wrong": "received 是客观收到，此处没说是否接受" }
+      ],
+      "grading": ["receive an email 的搭配", "过去式 received", "没有误用 receipt"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「一收到付款我们就发货」，用 receive。",
+      "answer": "We will ship the goods when we receive the payment.",
+      "distractors": [],
+      "grading": ["receive 作动词", "时间状语从句用一般现在时表示将来", "没有写成 *on receive of*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "headword": "know",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "脑子里早已存着的信息、一伸手就能取出来——表示这种「知道」的状态动词是？",
+      "answer": "know",
+      "distractors": [
+        { "word": "see", "why_wrong": "see 是「听你说完我现在懂了」，针对刚得到的解释" },
+        { "word": "learn", "why_wrong": "learn 是从不知道到知道的过程，不是已有的状态" },
+        { "word": "think", "why_wrong": "think 是认为、思考，不表示掌握信息" }
+      ],
+      "grading": ["是否给出 know", "是否体现「早已知道的状态」", "是否与 see 的即时理解区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "\"I forgot your name.\" \"I ____, I know.\"",
+      "answer": "know",
+      "distractors": [
+        { "word": "see", "why_wrong": "此处回应的是自己忘名字这件事，用 I know, I know 表示「我知道」" },
+        { "word": "learn", "why_wrong": "learn 需要接宾语或不定式，此处是独立应答" },
+        { "word": "understand", "why_wrong": "understand 语气过重，不合自嘲语境" }
+      ],
+      "grading": ["I know, I know 的固定应答", "表示「我知道」", "没有写成 *I see, I see*（那是回应解释）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我很早就知道这件事了」，用 know 的过去式。",
+      "answer": "I knew about it a long time ago.",
+      "distractors": [],
+      "grading": ["不规则过去式 knew", "know about sth 的搭配", "没有写成 *knowed*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

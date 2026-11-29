@@ -1,0 +1,41 @@
+{
+  "headword": "meet",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "两个人第一次见面或约好在同一地点碰头，不含恋爱的意思。这个动词是？",
+      "answer": "meet",
+      "distractors": [
+        { "word": "see", "why_wrong": "see sb 表「交往」时要用进行时，meet 只表示碰头" },
+        { "word": "encounter", "why_wrong": "encounter 偏书面，常指意外遭遇" },
+        { "word": "greet", "why_wrong": "greet 是打招呼，不是碰头这件事" }
+      ],
+      "grading": ["是否给出 meet", "是否知道它是碰头／初次见面", "是否与 see 的交往义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Nice to ____ you—I've heard a lot about you.",
+      "answer": "meet",
+      "distractors": [
+        { "word": "see", "why_wrong": "nice to see you 用于再次见面，初次见面用 meet" },
+        { "word": "meeting", "why_wrong": "to 后需要动词原形 meet" },
+        { "word": "know", "why_wrong": "nice to know you 不用于初次见面的固定寒暄" }
+      ],
+      "grading": ["Nice to meet you 的固定说法", "动词原形", "没有误用 see（再次见面）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我们三点一起喝咖啡吧」，用 meet for。",
+      "answer": "Let's meet for coffee at three.",
+      "distractors": [],
+      "grading": ["meet for coffee 的搭配", "Let's 后接动词原形", "没有写成 *meet with coffee*"],
+      "conceal_until_answer": true
+    }
+  ]
+}
