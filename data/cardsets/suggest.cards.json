@@ -1,0 +1,41 @@
+{
+  "headword": "suggest",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我建议我们早点走」——语气轻、提出想法供考虑，用哪个词？",
+      "answer": "suggest",
+      "distractors": [
+        { "word": "advise", "why_wrong": "advise 语气重，凭经验给出该怎么做" },
+        { "word": "recommend", "why_wrong": "recommend 带正面背书，不只是提出想法" },
+        { "word": "propose", "why_wrong": "propose 更正式，常指正式提案" }
+      ],
+      "grading": ["是否给出 suggest", "语气轻提出想法", "与 advise 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ that we leave early.",
+      "answer": "suggest",
+      "distractors": [
+        { "word": "suggest to", "why_wrong": "suggest that 从句前不加 to" },
+        { "word": "advise", "why_wrong": "advise 语气重，此处是轻提想法" },
+        { "word": "suggests", "why_wrong": "主语 I 后用动词原形" }
+      ],
+      "grading": ["suggest that", "从句用法", "与 advise 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说你能推荐一家好餐厅吗，用 suggest。",
+      "answer": "Can you suggest a good restaurant?",
+      "distractors": [],
+      "grading": ["suggest + 名词", "提出想法", "与 recommend 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

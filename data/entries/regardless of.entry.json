@@ -1,0 +1,109 @@
+{
+  "headword": "regardless of",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/rɪˈɡɑːdləs əv/",
+    "amE": "/rɪˈɡɑːrdləs əv/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "concession and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "without taking something into consideration; no matter what",
+      "definition_zh": "不管、不论（把某因素整个排除在外）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "regardless of + 名词",
+          "regardless of whether",
+          "regardless of the fact that",
+          "regardless of what"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Everyone is welcome regardless of age.",
+          "zh": "不论年龄，人人受欢迎。",
+          "context": "谈准入"
+        },
+        {
+          "en": "The rules apply regardless of who you are.",
+          "zh": "规则对谁都适用，不分身份。",
+          "context": "谈规则"
+        }
+      ],
+      "chunks": [
+        "regardless of",
+        "regardless of whether",
+        "regardless of age",
+        "regardless of who"
+      ],
+      "translation_type": "等义词",
+      "note": "despite 承认阻力存在且确实造成困难；regardless of 是不管、不论，把某个因素整个排除在外，不含「仍然克服了」的意味。"
+    }
+  ],
+  "memory": {
+    "core_image": "把某个因素从考虑清单上整个划掉——它不算数。",
+    "mnemonic": {
+      "text": "regardless 拆开是 re-（再）+ gard（看）+ less（不），字面「不再看它」——把某个因素从考虑中划掉，不管它是什么（regardless of age / whether）。in spite of 是「障碍在那儿但我过去了」，强调克服；regardless of 是「这因素根本不算」，不含克服意味。中文「不管/尽管」常混，英文看是划掉还是克服。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "despite",
+        "in spite of",
+        "no matter"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "regard"
+      ],
+      "root_affix": "re-（再）+ gard（看、注意）+ -less（无）+ of"
+    },
+    "contrast": [
+      {
+        "with": "despite",
+        "sense_id": "s1",
+        "distinction": "despite 承认阻力存在且确实造成了困难；regardless of 是「不管、不论」，把某个因素整个排除在外，不含「仍然克服了」的意味。",
+        "l1_interference": "*Despite the rules, everyone was treated the same.*（规则不算数）→ Regardless of the rules, everyone was treated the same."
+      },
+      {
+        "with": "in spite of",
+        "sense_id": "s1",
+        "distinction": "in spite of 承认障碍存在且确实困难，强调「仍然克服」；regardless of 把因素排除，不含克服意味。带雨比赛照常是 in spite of the rain，不分年龄人人欢迎是 regardless of age。",
+        "l1_interference": "*We welcomed everyone in spite of age.* → We welcomed everyone regardless of age."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+3+4+1)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

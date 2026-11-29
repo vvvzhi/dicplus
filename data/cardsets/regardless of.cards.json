@@ -1,0 +1,41 @@
+{
+  "headword": "regardless of",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「不论年龄，人人受欢迎」——把某因素整个排除在外的「不管」，用哪个短语？",
+      "answer": "regardless of",
+      "distractors": [
+        { "word": "despite", "why_wrong": "despite 承认阻力存在且造成困难，不是排除因素" },
+        { "word": "in spite of", "why_wrong": "in spite of 强调克服了障碍，不是不管" },
+        { "word": "except for", "why_wrong": "except for 是排除例外，语义不同" }
+      ],
+      "grading": ["是否给出 regardless of", "排除因素不管", "与 despite 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Everyone is welcome ____ age.",
+      "answer": "regardless of",
+      "distractors": [
+        { "word": "despite", "why_wrong": "despite 后接名词表让步，不表「不论年龄」" },
+        { "word": "in spite of", "why_wrong": "in spite of age 意思不通" },
+        { "word": "except", "why_wrong": "except age 不表不论，语义相反" }
+      ],
+      "grading": ["regardless of age", "排除因素", "与 despite 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说规则对谁都适用不分身份，用 regardless of。",
+      "answer": "The rules apply regardless of who you are.",
+      "distractors": [],
+      "grading": ["regardless of who", "不管身份", "与 despite 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

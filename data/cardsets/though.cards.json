@@ -1,0 +1,41 @@
+{
+  "headword": "though",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「虽然很晚了，她还在工作」——口语的让步连词，用哪个词？",
+      "answer": "though",
+      "distractors": [
+        { "word": "although", "why_wrong": "although 更正式，此处口语用 though" },
+        { "word": "despite", "why_wrong": "despite 是介词，后接名词不接从句" },
+        { "word": "however", "why_wrong": "however 是副词，连接两个句子而非引导从句" }
+      ],
+      "grading": ["是否给出 though", "口语让步", "与 although 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It's a bit expensive. It's worth it, ____.",
+      "answer": "though",
+      "distractors": [
+        { "word": "although", "why_wrong": "although 不能放句末作补语" },
+        { "word": "despite", "why_wrong": "despite 是介词，不能单独放句末" },
+        { "word": "however", "why_wrong": "however 放句末需逗号且语气更正式，此处口语用 though" }
+      ],
+      "grading": ["句末 though", "口语转折补语", "与 although 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说虽然很晚了，她还在继续工作，用 though。",
+      "answer": "Though it was late, she kept working.",
+      "distractors": [],
+      "grading": ["Though + 从句", "让步含义", "与 despite 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

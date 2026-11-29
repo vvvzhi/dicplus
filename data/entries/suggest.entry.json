@@ -1,0 +1,113 @@
+{
+  "headword": "suggest",
+  "pos_forms": [
+    { "form": "suggested", "tag": "past" },
+    { "form": "suggesting", "tag": "ing" },
+    { "form": "suggests", "tag": "3sg" }
+  ],
+  "phonetics": {
+    "brE": "/səˈdʒest/",
+    "amE": "/səˈdʒest/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "communication and persuasion",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to put forward an idea or plan for someone to consider",
+      "definition_zh": "建议、提出（一个想法供考虑）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "suggest that sb (should) do",
+          "suggest doing sth",
+          "suggest sth to sb",
+          "can you suggest"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I suggest that we leave early.",
+          "zh": "我建议我们早点走。",
+          "context": "提出想法"
+        },
+        {
+          "en": "Can you suggest a good restaurant?",
+          "zh": "你能推荐一家好餐厅吗？",
+          "context": "征求意见"
+        }
+      ],
+      "chunks": [
+        "suggest that",
+        "suggest doing",
+        "suggest sth to sb",
+        "I suggest"
+      ],
+      "translation_type": "近义词",
+      "note": "advise 语气更重、基于经验给出「应该怎么做」，可接 sb to do；suggest 语气轻，是「提出一个想法」，不能说 *suggest sb to do*，要说 suggest that sb (should) do 或 suggest doing。"
+    }
+  ],
+  "memory": {
+    "core_image": "把一个想法放到桌上供人挑选——不逼你接受。",
+    "mnemonic": {
+      "text": "suggest 的画面是「把想法放桌上，你自己看着办」——语气轻，不强迫；advise 是「凭经验告诉你该怎么做」——语气重，带指引。语法上也有坑：suggest 不能接 sb to do，要说 suggest that sb (should) do 或 suggest doing；advise 可以 advise sb to do。中文「建议」一个词，英文靠语气和句型分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "advise",
+        "propose",
+        "recommend"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "suggestion"
+      ],
+      "root_affix": "sug-（在下）+ gest（带、提出）+ -ion（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "advise",
+        "sense_id": "s1",
+        "distinction": "advise 语气更重、基于经验给出「应该怎么做」，可接 sb to do；suggest 语气轻，是「提出一个想法」，不能说 *suggest sb to do*，要说 suggest that sb (should) do。",
+        "l1_interference": "*I suggest him to wait.* → I advise him to wait. / I suggest that he wait."
+      },
+      {
+        "with": "recommend",
+        "sense_id": "s1",
+        "distinction": "recommend 带「认可、推荐」的正面背书——我认为这个好；suggest 只是提出供考虑，不一定背书。recommend sb to do 可以，suggest sb to do 不行。",
+        "l1_interference": "*Can you suggest a good doctor you trust?*（带背书的推荐）→ Can you recommend a good doctor you trust?"
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

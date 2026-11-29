@@ -1,0 +1,113 @@
+{
+  "headword": "responsible",
+  "pos_forms": [
+    { "form": "responsibly", "tag": "adv." }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈspɒnsəbl/",
+    "amE": "/rɪˈspɑːnsəbl/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "responsibility and ownership",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "having the job or duty of dealing with something or someone; being the cause of something",
+      "definition_zh": "负责的、是原因的（泛指责任或成因）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "responsible for sth",
+          "be responsible to sb",
+          "a responsible person",
+          "hold sb responsible"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She is responsible for the children.",
+          "zh": "她负责照顾孩子。",
+          "context": "谈职责"
+        },
+        {
+          "en": "The driver was responsible for the accident.",
+          "zh": "司机是事故的责任人。",
+          "context": "谈成因"
+        }
+      ],
+      "chunks": [
+        "responsible for",
+        "be responsible to sb",
+        "a responsible person",
+        "hold sb responsible"
+      ],
+      "translation_type": "近义词",
+      "note": "responsible 泛指「负责、是原因」，用法更广（responsible for the children / the error）；accountable 强调必须向权威解释并接受后果，用于制度性问责，常搭配 held accountable 与 to sb。"
+    }
+  ],
+  "memory": {
+    "core_image": "手里捧着一件事的人——可能是职责，也可能是成因。",
+    "mnemonic": {
+      "text": "responsible 来自 respond（回应），核心是「这件事归你、你得回应」——可以指职责（responsible for the children），也可以指成因（responsible for the error）。accountable 更窄，强调向权威交代并接受后果（held accountable to sb）。中文「负责」一个词，英文按「泛指职责」还是「制度问责」分开。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "accountable",
+        "liable",
+        "answerable"
+      ],
+      "antonyms": [
+        "irresponsible"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "responsibility"
+      ],
+      "root_affix": "re-（回）+ spond（承诺、回应）+ -ible（形容词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "accountable",
+        "sense_id": "s1",
+        "distinction": "responsible 泛指「负责、是原因」，用法更广（responsible for the children / the error）；accountable 强调必须向权威解释并接受后果，用于制度性问责，常搭配 held accountable 与 to sb。",
+        "l1_interference": "*The manager is responsible to the board for the budget.*（制度问责）→ The manager is accountable to the board for the budget."
+      },
+      {
+        "with": "liable",
+        "sense_id": "s1",
+        "distinction": "liable 特指法律上要赔钱、有责任（liability），或易于某事（liable to error）；responsible 泛指职责与成因，不一定涉及法律赔偿。",
+        "l1_interference": "*The company is responsible for damages in court.*（法律赔偿）→ The company is liable for damages in court."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+3+3+4+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "headword": "premise",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这个论证建立在一个错误的前提上」——论证中明确写出的推理起点，用哪个词？",
+      "answer": "premise",
+      "distractors": [
+        { "word": "assumption", "why_wrong": "assumption 是没写明、默认成立的条件" },
+        { "word": "conclusion", "why_wrong": "conclusion 是推理的终点，不是起点" },
+        { "word": "proof", "why_wrong": "proof 是证明，不是推理的前提句" }
+      ],
+      "grading": ["是否给出 premise", "明确写出的前提", "与 assumption 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The argument rests on a false ____.",
+      "answer": "premise",
+      "distractors": [
+        { "word": "assumption", "why_wrong": "assumption 是没写明的默认条件，此处是论证中写明的前提" },
+        { "word": "conclusion", "why_wrong": "rests on a conclusion 语义不通" },
+        { "word": "proof", "why_wrong": "proof 是定论，不是论证起点" }
+      ],
+      "grading": ["a false premise", "推理起点", "与 assumption 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说三段论的两个前提都写得很清楚，用 premise。",
+      "answer": "Both premises of the syllogism are clearly stated.",
+      "distractors": [],
+      "grading": ["premises 复数", "推理前提", "与 assumption 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

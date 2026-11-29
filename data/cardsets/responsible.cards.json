@@ -1,0 +1,41 @@
+{
+  "headword": "responsible",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她负责照顾孩子」——泛指「负责、是原因」，用哪个形容词？",
+      "answer": "responsible",
+      "distractors": [
+        { "word": "accountable", "why_wrong": "accountable 强调向权威交代并接受后果" },
+        { "word": "liable", "why_wrong": "liable 特指法律赔偿或易于某事" },
+        { "word": "answerable", "why_wrong": "answerable 更窄，强调需要答辩" }
+      ],
+      "grading": ["是否给出 responsible", "泛指职责", "与 accountable 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She is ____ for the children.",
+      "answer": "responsible",
+      "distractors": [
+        { "word": "accountable", "why_wrong": "照顾孩子是日常职责，不是制度问责" },
+        { "word": "liable", "why_wrong": " liable for 用于法律赔偿，不用于照顾孩子" },
+        { "word": "responsibility", "why_wrong": "responsibility 是名词，此处需要形容词" }
+      ],
+      "grading": ["be responsible for", "泛指职责", "与 accountable 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说司机是事故的责任人，用 responsible for。",
+      "answer": "The driver was responsible for the accident.",
+      "distractors": [],
+      "grading": ["be responsible for", "成因责任", "与 accountable 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

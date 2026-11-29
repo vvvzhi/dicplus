@@ -1,0 +1,41 @@
+{
+  "headword": "liability",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「公司承担了事故的责任（要赔钱）」——法律上的赔偿责任，用哪个词？",
+      "answer": "liability",
+      "distractors": [
+        { "word": "accountability", "why_wrong": "accountability 是治理层面的交代义务，不一定赔钱" },
+        { "word": "responsibility", "why_wrong": "responsibility 泛指责任，不强调法律赔偿" },
+        { "word": "obligation", "why_wrong": "obligation 是义务，不一定能上法庭索赔" }
+      ],
+      "grading": ["是否给出 liability", "法律赔偿责任", "与 accountability 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company accepted ____ for the accident.",
+      "answer": "liability",
+      "distractors": [
+        { "word": "accountability", "why_wrong": "accept accountability 是接受问责，不强调赔偿" },
+        { "word": "responsibility", "why_wrong": "responsibility 泛指责任，此处强调法律赔偿" },
+        { "word": "liable", "why_wrong": "liable 是形容词，此处需要名词" }
+      ],
+      "grading": ["accept liability for", "法律赔偿义", "与 accountability 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说产品责任法保护消费者，用 liability。",
+      "answer": "Product liability laws protect consumers.",
+      "distractors": [],
+      "grading": ["product liability", "法律赔偿义", "与 accountability 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

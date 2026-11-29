@@ -1,0 +1,114 @@
+{
+  "headword": "effective",
+  "pos_forms": [
+    { "form": "effectively", "tag": "adv." }
+  ],
+  "phonetics": {
+    "brE": "/ɪˈfektɪv/",
+    "amE": "/ɪˈfektɪv/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B2"
+  },
+  "semantic_field": "causality and grammar",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "successful in producing the intended result; working as intended",
+      "definition_zh": "有效的、起作用的（产生预期效果）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "be effective",
+          "an effective way",
+          "cost-effective",
+          "effective immediately"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The new policy has been very effective.",
+          "zh": "新政策非常有效。",
+          "context": "谈政策"
+        },
+        {
+          "en": "This is an effective way to reduce costs.",
+          "zh": "这是降低成本的有效办法。",
+          "context": "谈方法"
+        }
+      ],
+      "chunks": [
+        "be effective",
+        "an effective way",
+        "cost-effective",
+        "effective immediately"
+      ],
+      "translation_type": "近义词",
+      "note": "effective 是形容词「有效的」，effect 是名词。法规「生效」用 come into effect，说某措施「有效」用 effective。别把 *come into effective* 当成固定说法。"
+    }
+  ],
+  "memory": {
+    "core_image": "机器插上电开始正常运转——有效、起作用。",
+    "mnemonic": {
+      "text": "effective（形容词，有效的）与 effect（名词，效果）同根：某措施 effective，就能产生 effect。法规「生效」是 come into effect（名词固定搭配），不能说 *come into effective*。中文「有效/生效」常混，英文靠词性和固定搭配分开。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "efficient",
+        "successful",
+        "workable"
+      ],
+      "antonyms": [
+        "ineffective"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "effect",
+        "effectively"
+      ],
+      "root_affix": "ef-（向外）+ fect（做、造成）+ -ive（形容词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "effect",
+        "sense_id": "s1",
+        "distinction": "effective 是形容词「有效的」，effect 是名词「效果」。法规「生效」用 come into effect，说某措施「有效」用 effective。别把 *come into effective* 当成固定说法。",
+        "l1_interference": "*The new law will come into effective next month.* → The new law will come into effect next month. / The new law will be effective next month."
+      },
+      {
+        "with": "efficient",
+        "sense_id": "s1",
+        "distinction": "effective 强调「达到预期效果」（result），efficient 强调「少花资源、效率高」（input vs output）。一项措施可以 effective 但 inefficient（有效但费钱）。",
+        "l1_interference": "*The new system is effective because it uses half the energy.*（强调省资源）→ The new system is efficient because it uses half the energy."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+3+3+4+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

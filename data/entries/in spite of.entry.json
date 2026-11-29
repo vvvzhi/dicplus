@@ -1,0 +1,107 @@
+{
+  "headword": "in spite of",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪn ˈspaɪt əv/",
+    "amE": "/ɪn ˈspaɪt əv/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "concession and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "without being affected by something that might have prevented it; even though",
+      "definition_zh": "尽管、虽然（承认阻力存在但没挡住）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "in spite of + 名词",
+          "in spite of the fact that",
+          "in spite of it all",
+          "in spite of doing"
+        ]
+      },
+      "examples": [
+        {
+          "en": "In spite of the rain, the match went ahead.",
+          "zh": "尽管下雨，比赛还是照常进行。",
+          "context": "谈让步"
+        },
+        {
+          "en": "She succeeded in spite of many difficulties.",
+          "zh": "尽管困难重重，她还是成功了。",
+          "context": "谈克服"
+        }
+      ],
+      "chunks": [
+        "in spite of",
+        "in spite of the fact that",
+        "in spite of it all",
+        "in spite of doing"
+      ],
+      "translation_type": "等义词",
+      "note": "in spite of 与 despite 意思用法完全相同，但 despite 更书面、更简洁。不能叠加成 *despite of*，也不能用古旧的 *in despite of*。"
+    }
+  ],
+  "memory": {
+    "core_image": "一堵墙挡在前面，人照样走过去了。",
+    "mnemonic": {
+      "text": "in spite of 的画面是「障碍明明在那儿，但没挡住」——承认阻力存在且确实困难，结果还是发生了。它和 despite 完全同义，despite 更书面简洁；别叠加成 *despite of*。中文「尽管」一个词，英文按语体选 in spite of / despite。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "despite",
+        "although",
+        "even though"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "in（在）+ spite（恶意、阻碍）+ of（介词）"
+    },
+    "contrast": [
+      {
+        "with": "despite",
+        "sense_id": "s1",
+        "distinction": "in spite of 与 despite 意思与用法完全相同，但 despite 更书面、更简洁。不能叠加成 *despite of*，也不能用古旧的 *in despite of*。",
+        "l1_interference": "*Despite of the rain, the match went ahead.* → Despite the rain, the match went ahead. / In spite of the rain, the match went ahead."
+      },
+      {
+        "with": "regardless of",
+        "sense_id": "s1",
+        "distinction": "in spite of 承认阻力存在且确实造成困难；regardless of 是不管、不论，把某个因素整个排除在外，不含「仍然克服了」的意味。",
+        "l1_interference": "*We went ahead in spite of the rules.*（完全不管规则）→ We went ahead regardless of the rules."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+2+3+4+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

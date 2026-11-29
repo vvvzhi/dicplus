@@ -1,0 +1,41 @@
+{
+  "headword": "in spite of",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「尽管下雨，比赛还是照常」——承认阻力但没挡住的「尽管」，用哪个短语？",
+      "answer": "in spite of",
+      "distractors": [
+        { "word": "despite", "why_wrong": "despite 同义但更书面简洁，此处日常叙述用 in spite of 更自然" },
+        { "word": "regardless of", "why_wrong": "regardless of 是把因素排除，不含克服意味" },
+        { "word": "although", "why_wrong": "although 是连词，后接从句不接名词" }
+      ],
+      "grading": ["是否给出 in spite of", "承认阻力仍发生", "与 regardless of 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ the rain, the match went ahead.",
+      "answer": "In spite of",
+      "distractors": [
+        { "word": "Despite of", "why_wrong": "despite 后不加 of，不能说 despite of" },
+        { "word": "Although", "why_wrong": "although 后接从句，不接名词短语 the rain" },
+        { "word": "Regardless of", "why_wrong": "regardless of 是不管，不强调克服阻力" }
+      ],
+      "grading": ["In spite of + 名词", "句首大写", "与 despite 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说尽管困难重重她还是成功了，用 in spite of。",
+      "answer": "She succeeded in spite of many difficulties.",
+      "distractors": [],
+      "grading": ["in spite of + 名词", "克服含义", "与 regardless of 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

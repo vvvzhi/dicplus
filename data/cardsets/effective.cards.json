@@ -1,0 +1,41 @@
+{
+  "headword": "effective",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「新政策非常有效」——形容词「有效的」，用哪个词？",
+      "answer": "effective",
+      "distractors": [
+        { "word": "effect", "why_wrong": "effect 是名词效果，此处需要形容词" },
+        { "word": "efficient", "why_wrong": "efficient 强调效率高省资源，effective 强调达到效果" },
+        { "word": "effectively", "why_wrong": "effectively 是副词，此处是表语" }
+      ],
+      "grading": ["是否给出 effective", "形容词词性", "与 effect/efficient 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The new policy has been very ____.",
+      "answer": "effective",
+      "distractors": [
+        { "word": "effect", "why_wrong": "very 后接形容词，不用名词 effect" },
+        { "word": "efficient", "why_wrong": "efficient 强调效率，此处强调政策起作用" },
+        { "word": "effectively", "why_wrong": "very effectively 是副词短语，此处需要表语形容词" }
+      ],
+      "grading": ["be effective", "形容词用法", "与 effect 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说新法律下月生效，用 be effective。",
+      "answer": "The new law will be effective next month.",
+      "distractors": [],
+      "grading": ["be effective", "形容词用法", "与 come into effect 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

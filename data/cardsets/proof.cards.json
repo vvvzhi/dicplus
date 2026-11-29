@@ -1,0 +1,41 @@
+{
+  "headword": "proof",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「数学家发表了这一定理的证明」——足以定论的证明，用哪个词？",
+      "answer": "proof",
+      "distractors": [
+        { "word": "evidence", "why_wrong": "evidence 是指向结论的材料，可强可弱，不定论" },
+        { "word": "testimony", "why_wrong": "testimony 是证词，属于证据的一种" },
+        { "word": "demonstration", "why_wrong": "demonstration 是演示或示威，语义不同" }
+      ],
+      "grading": ["是否给出 proof", "足以定论", "与 evidence 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There is no ____ that he was at the scene.",
+      "answer": "proof",
+      "distractors": [
+        { "word": "evidence", "why_wrong": "evidence 只是指向结论的材料，不保证定论" },
+        { "word": "testimony", "why_wrong": "a testimony 是证词，不与 there is no 搭配表定论" },
+        { "word": "proofs", "why_wrong": "there is 后接单数，不用复数 proofs" }
+      ],
+      "grading": ["proof that", "定论含义", "与 evidence 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说数学家给出了定理的两个证明，用 proof。",
+      "answer": "The mathematician gave two proofs of the theorem.",
+      "distractors": [],
+      "grading": ["two proofs 复数", "足以定论", "proof 可数"],
+      "conceal_until_answer": true
+    }
+  ]
+}

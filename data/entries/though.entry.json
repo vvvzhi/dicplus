@@ -1,0 +1,107 @@
+{
+  "headword": "though",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ðəʊ/",
+    "amE": "/ðoʊ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "concession and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conj.",
+      "is_prototype": true,
+      "definition_en": "used to introduce a fact that makes the main statement surprising; although",
+      "definition_zh": "虽然、尽管（引出让步）",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "though + 从句",
+          "even though",
+          "..., though（句末）",
+          "as though"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Though it was late, she kept working.",
+          "zh": "虽然很晚了，她还在继续工作。",
+          "context": "让步"
+        },
+        {
+          "en": "It's a bit expensive. It's worth it, though.",
+          "zh": "有点贵，不过还是值的。",
+          "context": "句末转折"
+        }
+      ],
+      "chunks": [
+        "even though",
+        "though + 从句",
+        "..., though",
+        "as though"
+      ],
+      "translation_type": "近义词",
+      "note": "although 更正式、更常出现在句首；though 更口语，还能放在句末（It's fine, though.），although 不能这么用。"
+    }
+  ],
+  "memory": {
+    "core_image": "说到一半回头补转折——though 可站句尾。",
+    "mnemonic": {
+      "text": "though 与 although 同义，区别在语体和位置：although 正式、爱站句首，though 口语、还能放到句尾补一句（It's worth it, though.），although 不能放句尾。中文「虽然/不过」常混，英文按场合选词，注意 though 还能当副词用。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "although",
+        "even though",
+        "despite"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "though（虽然，古英语 þeah）"
+    },
+    "contrast": [
+      {
+        "with": "although",
+        "sense_id": "s1",
+        "distinction": "although 更正式、更常出现在句首；though 更口语，还能放在句末（It's fine, though.），although 不能这么用。",
+        "l1_interference": "*It's a bit expensive. It's worth it, although.* → It's a bit expensive. It's worth it, though."
+      },
+      {
+        "with": "despite",
+        "sense_id": "s1",
+        "distinction": "though 是连词，后面接完整从句（though it was late）；despite 是介词，后面只接名词短语（despite the late hour）。中文「尽管」一个词，英文看后面成分。",
+        "l1_interference": "*Despite it was late, she kept working.* → Though it was late, she kept working. / Despite the late hour, she kept working."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+2+2+3+3+1)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

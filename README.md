@@ -60,6 +60,7 @@ tools/batch17.json           扩展集词表（9 词 / 4 维度：状态与结�
 tools/batch18.json           扩展集词表（9 词 / 4 维度：范围与容纳、方式与模式、情感与传达、社会与制度）
 tools/batch19.json           扩展集词表（9 词 / 4 维度：形态与词性、空间与陈设、认知与论证、责任与归属）
 tools/batch20.json           扩展集词表（9 词 / 3 维度：空间与通道、认知与证据、语法与搭配）
+tools/batch21.json           扩展集词表（9 词 / 3 维度：证据与责任名词、词形与词性、让步与条件功能词）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -88,6 +89,7 @@ node tools/sample.js --list tools/batch17.json --min-coverage 100  # 第十七�
 node tools/sample.js --list tools/batch18.json --min-coverage 100  # 第十八批 9 词
 node tools/sample.js --list tools/batch19.json --min-coverage 100  # 第十九批 9 词
 node tools/sample.js --list tools/batch20.json --min-coverage 100  # 第二十批 9 词
+node tools/sample.js --list tools/batch21.json --min-coverage 100  # 第二十一批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -99,9 +101,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十二条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十三条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -123,7 +125,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（三十三处值得注意的地方）
+## 设计取舍（三十四处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -512,6 +514,21 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     第三条是**语法短语看后面接什么**：because 接从句，because of 接名词短语；
     without doing 是没做，instead of doing 是用另一件事替代——中文「因为」「没」在口语里都轻，
     英文靠后面成分和介词切开。
+
+
+34. **责任名词分层，让步词看「克服还是划掉」** 第二十一批
+    按缺得最多优先补了九个词，整库缺口全部降到 1：`premise` / `liability` /
+    `proof` / `effective` / `suggest` / `responsible` /
+    `in spite of` / `regardless of` / `though`。
+    第一条是**责任名词按「赔不赔钱、写不写明」分层**：premise 是写明的前提句，assumption
+    是默认条件；liability 是法律赔偿（能上法庭），accountability 是治理问责；proof 是足以定论的
+    终点且可数，evidence 是可累积的材料且不可数。中文「责任/证明/前提」一个词，英文按强度切开。
+    第二条是**词性与搭配不让混**：effective 形容词对 effect 名词（come into effect 不说 *come
+    into effective*），suggest 语气轻不能接 sb to do（advise 可以），responsible 泛指职责、
+    accountable 才强调向权威交代。
+    第三条是**让步词看对阻力的态度**：in spite of / despite 承认障碍且克服了，regardless of
+    是把因素整个划掉不管；though 口语还能站句尾，although 不能。中文「尽管/不管」都轻，
+    英文靠介词与连词的位置切开。
 
 ## 扩展方向
 
