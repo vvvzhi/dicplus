@@ -1,0 +1,41 @@
+{
+  "headword": "due to",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「延误是因为桥上堵车」——正式通报里放在 was 后面、只接名词短语的原因短语是？",
+      "answer": "due to",
+      "distractors": [
+        { "word": "because of", "why_wrong": "because of 作状语更常见，正式表语里 due to 更稳" },
+        { "word": "owing to", "why_wrong": "owing to 多作状语，很少作表语" },
+        { "word": "because", "why_wrong": "because 后接完整从句，不能只接名词短语" }
+      ],
+      "grading": ["是否给出 due to", "是否体现「作表语、接名词短语」", "是否与 because 的从句用法区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The delay was ____ traffic on the bridge.",
+      "answer": "due to",
+      "distractors": [
+        { "word": "because of", "why_wrong": "语法可通，但正式书面表语用 due to 更得体" },
+        { "word": "because", "why_wrong": "because 后要接主谓完整的从句，traffic on the bridge 不是从句" },
+        { "word": "due", "why_wrong": "due 后必须有 to 才能引出原因" }
+      ],
+      "grading": ["be due to + 名词短语", "没有漏掉 to", "没有误用 because"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句复盘说「成功很大程度上归功于一个小团队」，用 due largely to。",
+      "answer": "The success was due largely to a small team.",
+      "distractors": [],
+      "grading": ["be due largely to 的插入位置", "后接名词短语", "没有写成 *due to largely*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

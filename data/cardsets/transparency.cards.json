@@ -1,0 +1,41 @@
+{
+  "headword": "transparency",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我们公开全部纪要」——让人看得见做了什么，但还没追到具体责任人。这个治理名词是？",
+      "answer": "transparency",
+      "distractors": [
+        { "word": "accountability", "why_wrong": "accountability 是「看得见之后能追到具体的人」，比公开多一层追责" },
+        { "word": "openness", "why_wrong": "openness 更口语、可指态度开放，此处是制度可查" },
+        { "word": "secrecy", "why_wrong": "secrecy 是「保密」，意思相反" }
+      ],
+      "grading": ["是否给出 transparency", "是否体现「让人看得见」", "是否与 accountability 的追责义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "A lack of ____ made the decision hard to defend.",
+      "answer": "transparency",
+      "distractors": [
+        { "word": "accountability", "why_wrong": "此处说的是「外人看不清」，是透明度不足，不是追责机制" },
+        { "word": "transparent", "why_wrong": "transparent 是形容词，a lack of 后需名词" },
+        { "word": "open", "why_wrong": "open 是形容词，此处需要名词" }
+      ],
+      "grading": ["a lack of transparency 的搭配", "不可数名词", "没有误用形容词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我们公开全部纪要，做到了完全透明」，用 transparency。",
+      "answer": "We publish all the minutes, so we have full transparency.",
+      "distractors": [],
+      "grading": ["transparency 表示「让人看得见」", "没有写成 *full accountability*（那是追责，不是公开）", "句子完整、意思清楚"],
+      "conceal_until_answer": true
+    }
+  ]
+}

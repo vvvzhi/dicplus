@@ -1,0 +1,58 @@
+{
+  "headword": "requirement",
+  "pos_forms": [{ "form": "requirements", "tag": "plural" }],
+  "phonetics": { "brE": "/rɪˈkwaɪə.mənt/", "amE": "/rɪˈkwaɪɚ.mənt/" },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "rules and specifications",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "something that is needed or demanded, especially as an official rule or a condition in a document",
+      "definition_zh": "要求、必要条件（正式规定或文件里必须做到的一条）",
+      "register": ["正式", "中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["meet the requirements", "a legal requirement", "entry requirements", "requirement that ..."]
+      },
+      "examples": [
+        { "en": "The scheduler cannot meet the requirement that no two jobs run at the same time.", "zh": "调度器无法满足「任意两个任务不能同时运行」这条要求。", "context": "需求文档" },
+        { "en": "Applicants must satisfy the entry requirements.", "zh": "申请人必须满足入学条件。", "context": "招生简章" }
+      ],
+      "chunks": ["meet the requirements", "a legal requirement", "entry requirements", "requirement that ..."],
+      "translation_type": "近义词",
+      "note": "requirement 是「必须做到的一条指标」，constraint 是「解必须落在其中的边界」。同一个限时指标，写进需求文档叫 requirement，写进模型当边界叫 constraint。"
+    }
+  ],
+  "memory": {
+    "core_image": "需求文档里一条打钩的清单项：系统必须做到这件事。",
+    "mnemonic": {
+      "text": "require（要求）+ -ment（名词后缀）：被人要求做到的那一条。constraint 是「绳子拴住的范围」，requirement 是「清单上打钩的目标」——一个划边界，一个定目标，中文都叫「要求」，英文分工明确。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["demand", "condition", "prerequisite", "specification"],
+      "antonyms": ["option", "suggestion"],
+      "hyponyms": ["entry requirement", "legal requirement"],
+      "derivatives": ["require", "required"],
+      "root_affix": "require（要求，拉丁 requirere）+ -ment（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "constraint",
+        "sense_id": "s1",
+        "distinction": "requirement 是「必须做到的功能或指标」（需求文档里那些条目），constraint 是「解必须落在其中的边界」（时间上限、内存上限、x > 0）。同一个限时指标，写进需求文档叫 requirement，写进模型当边界叫 constraint。",
+        "l1_interference": "*The scheduler cannot meet the constraint that every job must finish by 5 p.m.*（写在需求清单里）→ The scheduler cannot meet the requirement that every job must finish by 5 p.m."
+      }
+    ],
+    "difficulty": { "frequency": 2, "concreteness": 4, "spelling": 4, "semantic_transparency": 3, "interference": 4, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(2+4+4+3+4+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

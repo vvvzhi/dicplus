@@ -1,0 +1,41 @@
+{
+  "headword": "requirement",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "需求文档里一条「系统必须做到」的指标，与「解必须落在其中的边界」相对。这个可数名词是？",
+      "answer": "requirement",
+      "distractors": [
+        { "word": "constraint", "why_wrong": "constraint 是边界条件（时间上限、内存上限），不是必须做到的指标" },
+        { "word": "suggestion", "why_wrong": "suggestion 是建议，不强制做到" },
+        { "word": "limitation", "why_wrong": "limitation 是不足之处或能力边界，不是要求" }
+      ],
+      "grading": ["是否给出 requirement", "是否体现「必须做到的一条」", "是否与 constraint 的边界义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Applicants must satisfy the entry ____.",
+      "answer": "requirements",
+      "distractors": [
+        { "word": "requirement", "why_wrong": "entry requirements 习惯用复数，指一整组入学条件" },
+        { "word": "constraints", "why_wrong": "constraints 是限制条件，不是申请人要满足的条件" },
+        { "word": "suggestions", "why_wrong": "suggestions 是建议，不具强制性" }
+      ],
+      "grading": ["entry requirements 的固定搭配", "用复数", "没有误用 constraints"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句需求文档里的话说「调度器无法满足『任意两个任务不能同时运行』这条要求」，用 requirement that ...。",
+      "answer": "The scheduler cannot meet the requirement that no two jobs run at the same time.",
+      "distractors": [],
+      "grading": ["requirement that + 从句", "meet the requirement 的搭配", "没有写成 *constraint that*（此处是需求条目）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

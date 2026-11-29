@@ -1,0 +1,57 @@
+{
+  "headword": "clearly",
+  "pos_forms": [{ "form": "more clearly", "tag": "comp" }, { "form": "most clearly", "tag": "sup" }],
+  "phonetics": { "brE": "/ˈklɪə.li/", "amE": "/ˈklɪr.li/" },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "discourse markers",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "in a way that is easy to see, hear or understand, so that the facts are plain",
+      "definition_zh": "清楚地、明显地（把证据或事实摆明，不预设对方意见）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["speak clearly", "clearly visible", "Clearly, ...", "as clearly as possible"]
+      },
+      "examples": [
+        { "en": "Clearly, the email may not have reached you.", "zh": "显然，那封邮件可能没送到你手上。", "context": "工作沟通" },
+        { "en": "Please write more clearly so I can read the numbers.", "zh": "请写清楚一点，我好看清数字。", "context": "填写表格" }
+      ],
+      "chunks": ["speak clearly", "clearly visible", "Clearly, ...", "as clearly as possible"],
+      "translation_type": "近义词",
+      "note": "clearly 只陈述「证据清楚」，不预设对方该同意；obviously 预设「你也该同意」。对上级、客户用 clearly 少一层冒犯。"
+    }
+  ],
+  "memory": {
+    "core_image": "一张纸上把关键数字圈出来，谁看都看得见。",
+    "mnemonic": {
+      "text": "clear（清澈、清楚）加 -ly：把东西擦到透亮，只是说「看得清」，没有「这还用问」的架子。obviously 却把听众也拉进来——你该同意。中文一个「显然」把两个语气都管了，英文按听者的感受分。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["obviously", "plainly", "visibly"],
+      "antonyms": ["unclearly", "vaguely"],
+      "hyponyms": [],
+      "derivatives": ["clear", "clarity", "clarify"],
+      "root_affix": "clear（清楚，拉丁 clarus）+ -ly（副词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "obviously",
+        "sense_id": "s1",
+        "distinction": "clearly 只陈述「证据清楚」，不预设对方同意；obviously 预设「你也该同意」。对上级、客户改 clearly 立刻少一层冒犯：Clearly, we can't finish by Friday 是说明情况；Obviously, we can't 是「这还用说」。",
+        "l1_interference": "*Clearly, you didn't read the email.* （想带出「这还用说」的指责）→ Obviously, you didn't read the email."
+      }
+    ],
+    "difficulty": { "frequency": 2, "concreteness": 5, "spelling": 3, "semantic_transparency": 3, "interference": 4, "polysemy": 1 },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(2+5+3+3+4+1)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

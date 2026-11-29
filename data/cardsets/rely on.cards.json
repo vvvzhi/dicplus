@@ -1,0 +1,41 @@
+{
+  "headword": "rely on",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「进度交给她尽可放心」——强调「信得过、能托付」，而不是单纯「离不了」。这个短语是？",
+      "answer": "rely on",
+      "distractors": [
+        { "word": "depend on", "why_wrong": "depend on 只说「离不了」，没有「信得过」的评价色彩" },
+        { "word": "count on", "why_wrong": "count on 偏口语、强调「算进计划」，不是「信得过」" },
+        { "word": "trust", "why_wrong": "trust 直接接宾语，不带 on；此处要求短语动词" }
+      ],
+      "grading": ["是否给出 rely on", "是否体现「信得过」", "是否与 depend on 的客观依赖区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "You can ____ her to keep the schedule.",
+      "answer": "rely on",
+      "distractors": [
+        { "word": "rely", "why_wrong": "rely 后必须接 on 才能引出对象" },
+        { "word": "count on", "why_wrong": "count on 偏口语，此处「尽可放心」更适合 rely on" },
+        { "word": "trust on", "why_wrong": "trust 直接接宾语，没有 trust on 这个搭配" }
+      ],
+      "grading": ["rely on sb to do sth 的句型", "没有漏掉 on", "没有误用 trust on"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「诊所的物资靠捐款维持」，用 rely on。",
+      "answer": "The clinic relies on donations for its supplies.",
+      "distractors": [],
+      "grading": ["rely on sth for sth 的句型", "第三人称单数 relies", "没有写成 *relies donations*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

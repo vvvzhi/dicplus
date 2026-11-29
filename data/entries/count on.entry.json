@@ -1,0 +1,137 @@
+{
+  "headword": "count on",
+  "pos_forms": [
+    {
+      "form": "counted on",
+      "tag": "past"
+    },
+    {
+      "form": "counted on",
+      "tag": "pp"
+    },
+    {
+      "form": "counts on",
+      "tag": "3sg"
+    },
+    {
+      "form": "counting on",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈkaʊnt ɒn/",
+    "amE": "/ˈkaʊnt ɑːn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "reliance and insistence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to expect something to happen and include it in your plans, so you would be upset if it did not",
+      "definition_zh": "指望、算在计划里（把它当作确定的一项，落空会打乱安排）",
+      "register": [
+        "口语",
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "count on sb to do sth",
+          "count on sth happening",
+          "I'm counting on you",
+          "you can count on it"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I'm counting on you to finish the slides tonight.",
+          "zh": "幻灯片就指望你今晚做完了。",
+          "context": "同事之间"
+        },
+        {
+          "en": "Don't count on the train being on time in this weather.",
+          "zh": "这种天气别指望火车准点。",
+          "context": "出行提醒"
+        }
+      ],
+      "chunks": [
+        "count on sb to do sth",
+        "count on sth happening",
+        "I'm counting on you",
+        "you can count on it"
+      ],
+      "translation_type": "近义词",
+      "note": "count on 语气口语、带「算进计划」的味道；rely on 更书面、强调「信得过」。两者都必须带 on，不能说 *count your support*。"
+    }
+  ],
+  "memory": {
+    "core_image": "日历上圈定一项，标注「就指望它」。",
+    "mnemonic": {
+      "text": "count 是「数、算进去」——count on 把一件事算进计划里，落空就乱了。rely on 则是「信得过对方」。中文「指望」偏口语，正好对应 count on；写进合同、报告就换 rely on。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "rely on",
+        "bank on",
+        "depend on"
+      ],
+      "antonyms": [
+        "give up on",
+        "rule out"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "count",
+        "countable"
+      ],
+      "root_affix": "count（数、计算，拉丁 computare）+ on（在……之上）"
+    },
+    "contrast": [
+      {
+        "with": "rely on",
+        "sense_id": "s1",
+        "distinction": "count on 更口语，强调「把它算进计划」（I'm counting on you）；rely on 更书面，强调「信得过」。正式文档写 rely on，随口讲话用 count on。两者都不能省 on。",
+        "l1_interference": "*We are counting on your support in the report.*（正式书面偏口语）→ We are relying on your support."
+      },
+      {
+        "with": "depend on",
+        "sense_id": "s1",
+        "distinction": "depend on 还能表示「取决于」（The price depends on demand），count on 不能——它只用于「指望某事发生」。想说「看情况」只能用 depend on。",
+        "l1_interference": "*Whether we go counts on the weather.* → Whether we go depends on the weather."
+      },
+      {
+        "with": "rely",
+        "sense_id": "s1",
+        "distinction": "rely（rely on）强调「信得过、能托付」，更书面；count on 强调「把它算进计划」，更口语。随口托付用 count on，正式文件写 rely on。两者都不能省 on。",
+        "l1_interference": "*We are counting on your support in the report.*（正式书面偏口语）→ We are relying on your support."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+3+2+3+5+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

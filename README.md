@@ -82,6 +82,7 @@ tools/batch39.json           扩展集词表（9 词 / 3 维度：显隐与保�
 tools/batch40.json           扩展集词表（9 词 / 3 维度：停与放、减与分、私与独）
 tools/batch41.json           扩展集词表（9 词 / 3 维度：损伤与强度、整体与人员、可能与依据）
 tools/batch42.json           扩展集词表（9 词 / 3 维度：行李与器物、处理与举例、制度与关系）
+tools/batch43.json           扩展集词表（9 词 / 3 维度：语气层级、依赖与因果、制度词汇）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -132,6 +133,7 @@ node tools/sample.js --list tools/batch39.json --min-coverage 100  # 第三十�
 node tools/sample.js --list tools/batch40.json --min-coverage 100  # 第四十批 9 词
 node tools/sample.js --list tools/batch41.json --min-coverage 100  # 第四十一批 9 词
 node tools/sample.js --list tools/batch42.json --min-coverage 100  # 第四十二批 9 词
+node tools/sample.js --list tools/batch43.json --min-coverage 100  # 第四十三批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -143,9 +145,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样四十四条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样四十五条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检、batch36 抽检、batch37 抽检、batch38 抽检、batch39 抽检、batch40 抽检、batch41 抽检、batch42 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检、batch36 抽检、batch37 抽检、batch38 抽检、batch39 抽检、batch40 抽检、batch41 抽检、batch42 抽检、batch43 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -167,7 +169,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（五十五处值得注意的地方）
+## 设计取舍（五十六处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -839,6 +841,19 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     是需要支持的一方时是「依靠」，中文「靠」两个字盖住两种；`in fact` 补的是更有分量的事实，
     偏书面、少落句末，`actually` 更口语、常带纠错；`of course` 兼着「理所当然」和「我同意」
     两个功能，因此在争论里最容易被读成敷衍——要强调证据明显，换 `obviously` / `clearly`。
+
+56. **近义词不是「换一个词」，而是换一个说话姿势** 第四十三批补语气层级、依赖与因果、
+    制度词汇。第一条是**语气里有没有把听话人拉进来**：`clearly` 只说「证据清楚」，
+    `obviously` 却预设「你也该同意」，对客户说就是冒犯；`literally` / `figuratively` 是
+    「字面／比喻」的一对，`scarcely ... when` 与 `hardly ... when` 同构但更正式，
+    `than` 只属于 `no sooner`。
+    第二条是**「靠」字要看靠的是什么**：`rely on` 是信得过、能托付，`depend on` 只是
+    离不了、还能表「取决于」，`count on` 是把它算进计划——中文一个「靠」把三种姿势
+    全糊住了；`due to` 更正式、常作表语，`because of` 作状语，`because` 后接从句。
+    第三条是**制度词要问「管到哪一层」**：`requirement` 是清单上必须做到的一条，
+    `constraint` 是解必须落在其中的边界；`relationship` 是一切连接的总称，
+    `correlation` 专指统计同变；`transparency` 只让人看得见，`accountability` 才追到
+    具体的人。中文一个「要求」「关系」「公开」各盖两层，英文按管到哪一层分。
 
 ## 扩展方向
 

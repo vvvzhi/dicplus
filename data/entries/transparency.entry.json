@@ -1,0 +1,64 @@
+{
+  "headword": "transparency",
+  "pos_forms": [],
+  "phonetics": { "brE": "/trænˈspær.ən.si/", "amE": "/trænˈspɝː.ən.si/" },
+  "frequency": { "band": "top10000", "cefr": "C1" },
+  "semantic_field": "responsibility and governance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the quality of being open and easy for other people to see what is done and why",
+      "definition_zh": "透明、公开可查（外人能看清做了什么、依据什么）",
+      "register": ["正式", "中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["complete transparency", "transparency in government", "a lack of transparency", "financial transparency"]
+      },
+      "examples": [
+        { "en": "We publish all the minutes, so we have full transparency.", "zh": "我们公开全部纪要，做到了完全透明。", "context": "治理报告" },
+        { "en": "A lack of transparency made the decision hard to defend.", "zh": "缺乏透明度让这个决定难以辩护。", "context": "评论" }
+      ],
+      "chunks": ["complete transparency", "transparency in government", "a lack of transparency", "financial transparency"],
+      "translation_type": "近义词",
+      "note": "transparency 是「让人看得见」，accountability 是「看得见之后能追到具体的人」。公开会议记录是 transparency；纪要写明谁批的、谁执行、出了问题找谁，才是 accountability。"
+    }
+  ],
+  "memory": {
+    "core_image": "一间玻璃房子，里面每个人做什么都看得清。",
+    "mnemonic": {
+      "text": "trans-（穿过）+ par（显现，拉丁 parere）：光能穿透过去，里面一览无余——这就是「透明」。 accountability 是在这之后「向谁交代、由谁负责」，多了一层追责。中文一个「公开」常把两层都说了，英文按有没有追到人分。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["openness", "clarity", "disclosure"],
+      "antonyms": ["secrecy", "opacity"],
+      "hyponyms": ["financial transparency"],
+      "derivatives": ["transparent", "transparently"],
+      "root_affix": "trans-（穿过）+ par（显现，拉丁 parere）+ -ity（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "accountability",
+        "sense_id": "s1",
+        "distinction": "transparency 是「让人看得见」，accountability 是「看得见之后能追到具体的人」。公开会议记录是 transparency；纪要里写明谁批的、谁执行、出了问题找谁，才是 accountability。",
+        "l1_interference": "*We publish all the minutes, so we have full accountability.* （只有公开）→ We publish all the minutes, so we have full transparency."
+      },
+      {
+        "with": "openness",
+        "sense_id": "s1",
+        "distinction": "openness 更口语、更宽泛，可指态度开放、愿意交流；transparency 更正式，特指制度上可查、信息可得。说一个人 open-minded 可以，说 transparency of mind 就不对。",
+        "l1_interference": "*Her transparency to new ideas is refreshing.*（指态度开放）→ Her openness to new ideas is refreshing."
+      }
+    ],
+    "difficulty": { "frequency": 4, "concreteness": 5, "spelling": 5, "semantic_transparency": 3, "interference": 5, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 1.24,
+      "initial_difficulty": 4.6,
+      "derivation": "mean=(4+5+5+3+5+2)/6=4.00 → D0=1+0.9×4.00=4.60；S0=2.5×e^(-0.35×2.00)=1.24d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

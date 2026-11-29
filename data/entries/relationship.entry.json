@@ -1,0 +1,64 @@
+{
+  "headword": "relationship",
+  "pos_forms": [{ "form": "relationships", "tag": "plural" }],
+  "phonetics": { "brE": "/rɪˈleɪ.ʃən.ʃɪp/", "amE": "/rɪˈleɪ.ʃən.ʃɪp/" },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "connections and relations",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the way in which two people, groups or things are connected or involved with each other",
+      "definition_zh": "关系、关联（人与人、群体与事物之间的连接方式，范围最宽）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["a close relationship", "relationship between A and B", "relationship with sb", "diplomatic relations"]
+      },
+      "examples": [
+        { "en": "There is a close relationship between the two countries.", "zh": "这两国关系密切。", "context": "时事评论" },
+        { "en": "She has a good relationship with her colleagues.", "zh": "她和同事关系不错。", "context": "职场" }
+      ],
+      "chunks": ["a close relationship", "relationship between A and B", "relationship with sb", "diplomatic relations"],
+      "translation_type": "近义词",
+      "note": "relationship 范围最宽，可指人际、因果、结构关系；correlation 专指「同变」这一种，且通常是统计口径。说两者有关系不能直接说 correlation。"
+    }
+  ],
+  "memory": {
+    "core_image": "两点之间连着一条线，线上没标箭头也没标刻度。",
+    "mnemonic": {
+      "text": "relation（联系）+ -ship（状态、身份）：处在「相互有联系」的状态。这条线不标是人际、因果还是统计同变——要看具体场合。correlation 是这条线的一种特例：两点一起上下动、且通常量过。中文「关系」什么都能指，英文分场合。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["connection", "link", "association", "relation"],
+      "antonyms": ["disconnection"],
+      "hyponyms": ["correlation", "causation", "friendship"],
+      "derivatives": ["relate", "related", "relative"],
+      "root_affix": "relate（联系，拉丁 relatus）+ -ship（名词后缀，表状态）"
+    },
+    "contrast": [
+      {
+        "with": "correlation",
+        "sense_id": "s1",
+        "distinction": "relationship 范围最宽，可以指人际、因果、结构关系；correlation 专指「同变」这一种，且通常是统计口径。说两者有关系不能直接说 correlation。",
+        "l1_interference": "*There is a correlation between the two countries.* （指外交关系）→ There is a relationship between the two countries."
+      },
+      {
+        "with": "link",
+        "sense_id": "s1",
+        "distinction": "link 更像「一环扣一环」的具体连接，常暗示机制或因果，研究里 is linked to 常带「可能有害」的意味；relationship 是中性统称，不预设机制。",
+        "l1_interference": "*There is a link between the two departments.*（只是说有往来）→ There is a relationship between the two departments."
+      }
+    ],
+    "difficulty": { "frequency": 1, "concreteness": 4, "spelling": 4, "semantic_transparency": 2, "interference": 4, "polysemy": 3 },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+4+4+2+4+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

@@ -1,0 +1,63 @@
+{
+  "headword": "scarcely",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˈskeəs.li/", "amE": "/ˈskers.li/" },
+  "frequency": { "band": "top10000", "cefr": "C1" },
+  "semantic_field": "degree and intensity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "almost not at all, only just; barely enough",
+      "definition_zh": "几乎不、勉强（程度极低，差一点就不够）",
+      "register": ["正式", "中性"],
+      "grammar": {
+        "colligation": ["scarcely enough", "scarcely any", "scarcely believe", "scarcely ... when ..."]
+      },
+      "examples": [
+        { "en": "There was scarcely enough food for the whole group.", "zh": "食物勉强够全体吃，几乎不够。", "context": "远征记录" },
+        { "en": "I could scarcely believe what I was hearing.", "zh": "我简直不敢相信听到的内容。", "context": "叙述" }
+      ],
+      "chunks": ["scarcely enough", "scarcely any", "scarcely believe", "scarcely ... when ..."],
+      "translation_type": "近义词",
+      "note": "scarcely ... when 与 hardly ... when 结构相同，scarcely 更正式。三条公式里 when 配 hardly / scarcely，than 配 no sooner；scarcely 不能接 than。"
+    }
+  ],
+  "memory": {
+    "core_image": "碗底刚盖住一层米，勉强算一顿。",
+    "mnemonic": {
+      "text": "scarce（稀缺的）加 -ly：少到几乎没有。写倒装句时它和 hardly 并列在 when 一侧——Hardly/Scarcely had we arrived when it started raining；换成 than 只能用 No sooner had we arrived than it started raining。中文「刚一……就……」不标这三个词，只能按介词记。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["hardly", "barely", "almost not"],
+      "antonyms": ["plenty", "abundantly"],
+      "hyponyms": [],
+      "derivatives": ["scarce", "scarcity"],
+      "root_affix": "scarce（稀缺，拉丁 scarps/excarctus）+ -ly（副词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "hardly",
+        "sense_id": "s1",
+        "distinction": "hardly ... when 与 scarcely ... when 结构完全相同，scarcely 更正式。但 scarcely 不能换成 than——than 只属于 no sooner ... than。三条公式里 when 配 hardly / scarcely，than 配 no sooner。",
+        "l1_interference": "*Scarcely had we arrived than it started raining.* → Scarcely had we arrived when it started raining."
+      },
+      {
+        "with": "barely",
+        "sense_id": "s1",
+        "distinction": "barely 与 scarcely 都表「差一点就不够」，但 barely 更中性、口语也能用；scarcely 偏书面，且更常出现在 hardly/scarcely ... when 这类倒装句里。日常说「勉强及格」优先 barely passed。",
+        "l1_interference": "*He scarcely passed the exam.*（日常叙事偏硬）→ He barely passed the exam."
+      }
+    ],
+    "difficulty": { "frequency": 4, "concreteness": 5, "spelling": 4, "semantic_transparency": 3, "interference": 5, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 1.32,
+      "initial_difficulty": 4.45,
+      "derivation": "mean=(4+5+4+3+5+2)/6=3.83 → D0=1+0.9×3.83=4.45；S0=2.5×e^(-0.35×1.83)=1.32d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

@@ -1,0 +1,57 @@
+{
+  "headword": "figuratively",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˈfɪɡ.jə.rə.tɪv.li/", "amE": "/ˈfɪɡ.jə.lə.tɪv.li/" },
+  "frequency": { "band": "top10000", "cefr": "C1" },
+  "semantic_field": "discourse markers",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "in a metaphorical sense, not literally; using words as an image rather than as a factual description",
+      "definition_zh": "比喻地、象征性地（按意象理解，不是字面发生的事）",
+      "register": ["正式", "中性"],
+      "grammar": {
+        "colligation": ["speaking figuratively", "used figuratively", "figuratively speaking", "not literally but figuratively"]
+      },
+      "examples": [
+        { "en": "He exploded with anger, figuratively speaking, of course.", "zh": "当然，这是比喻——他气得简直要炸了。", "context": "叙述" },
+        { "en": "The word 'ship' is used figuratively here to mean a large vessel of state.", "zh": "这里的「船」是比喻用法，指国家这艘大船。", "context": "课文注释" }
+      ],
+      "chunks": ["figuratively speaking", "speaking figuratively", "used figuratively", "not literally but figuratively"],
+      "translation_type": "近义词",
+      "note": "literally 是「按字面」，figuratively 是「按比喻」，两者直接对立。中文没有这对词源上的对立，学习者往往只把 literally 当强调词，漏掉它的本职功能。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人头上冒火，旁边标注「比喻，不是真的着火」。",
+    "mnemonic": {
+      "text": "figure（形象、图形）→ figurative（用形象的）→ figuratively：走的是「图像那条路」，说的话是画出来的，不是照着事实记的。中文「比喻地」虽能对译，却没有与「字面地」共用词根的对称感，所以这对词要成对记。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["metaphorically", "in a figurative sense"],
+      "antonyms": ["literally", "verbatim"],
+      "hyponyms": [],
+      "derivatives": ["figure", "figurative", "figuration"],
+      "root_affix": "figure（形象，拉丁 figura）+ -ative（形容词后缀）+ -ly（副词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "literally",
+        "sense_id": "s1",
+        "distinction": "直接对立：literally 是「按字面」，figuratively 是「按比喻」。He literally exploded = 他真的炸了（不可能）；He figuratively exploded = 他气得像炸了一样。中文没有这对词源上的对立，所以学习者往往漏掉 literally 的这个本职功能，只用它当强调词。",
+        "l1_interference": "*He exploded with anger—literally.* （想说「气得要炸」，是比喻）→ He exploded with anger—figuratively."
+      }
+    ],
+    "difficulty": { "frequency": 4, "concreteness": 5, "spelling": 4, "semantic_transparency": 3, "interference": 5, "polysemy": 1 },
+    "srs_seed": {
+      "initial_stability": 1.4,
+      "initial_difficulty": 4.3,
+      "derivation": "mean=(4+5+4+3+5+1)/6=3.67 → D0=1+0.9×3.67=4.30；S0=2.5×e^(-0.35×1.67)=1.40d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

@@ -1,13 +1,31 @@
 {
   "headword": "depend on",
   "pos_forms": [
-    { "form": "depended on", "tag": "past" },
-    { "form": "depended on", "tag": "pp" },
-    { "form": "depends on", "tag": "3sg" },
-    { "form": "depending on", "tag": "ing" }
+    {
+      "form": "depended on",
+      "tag": "past"
+    },
+    {
+      "form": "depended on",
+      "tag": "pp"
+    },
+    {
+      "form": "depends on",
+      "tag": "3sg"
+    },
+    {
+      "form": "depending on",
+      "tag": "ing"
+    }
   ],
-  "phonetics": { "brE": "/dɪˈpend ɒn/", "amE": "/dɪˈpend ɑːn/" },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "phonetics": {
+    "brE": "/dɪˈpend ɒn/",
+    "amE": "/dɪˈpend ɑːn/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "reliance and insistence",
   "senses": [
     {
@@ -16,10 +34,17 @@
       "is_prototype": true,
       "definition_en": "to be decided by something else, so that the result changes when that thing changes",
       "definition_zh": "取决于、视……而定（结果由另一个因素决定）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "不及物",
-        "colligation": ["depend on how much", "depend on the weather", "it depends on whether", "depending on"]
+        "colligation": [
+          "depend on how much",
+          "depend on the weather",
+          "it depends on whether",
+          "depending on"
+        ]
       },
       "examples": [
         {
@@ -33,7 +58,12 @@
           "context": "约行程"
         }
       ],
-      "chunks": ["depend on how much", "depend on the weather", "it depends on whether", "depending on"],
+      "chunks": [
+        "depend on how much",
+        "depend on the weather",
+        "it depends on whether",
+        "depending on"
+      ],
       "translation_type": "近义词",
       "note": "本义项主语是「结果」：The price depends on the order。主语换成「需要支持的一方」就是下一条「依靠」（The village depends on the river）。同一个短语，主语决定读哪条。"
     },
@@ -42,10 +72,17 @@
       "pos": "phrase",
       "definition_en": "to need someone or something in order to live or keep working",
       "definition_zh": "依靠、依赖（缺少对方就活不下去或运转不了）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "不及物",
-        "colligation": ["depend on sb for sth", "depend on benefits", "financially dependent on", "you can depend on me"]
+        "colligation": [
+          "depend on sb for sth",
+          "depend on benefits",
+          "financially dependent on",
+          "you can depend on me"
+        ]
       },
       "examples": [
         {
@@ -59,7 +96,12 @@
           "context": "团队协作"
         }
       ],
-      "chunks": ["depend on sb for sth", "depend on benefits", "you can depend on me", "financially dependent on"],
+      "chunks": [
+        "depend on sb for sth",
+        "depend on benefits",
+        "you can depend on me",
+        "financially dependent on"
+      ],
       "translation_type": "近义词",
       "note": "这一义项主语是「需要支持的一方」：人、村子、机构。中文「靠」两个字把「取决于」和「依靠」都说了，英文同一个短语靠主语区分。"
     }
@@ -72,10 +114,21 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["rely on", "hinge on", "count on"],
-      "antonyms": ["be independent of"],
+      "synonyms": [
+        "rely on",
+        "hinge on",
+        "count on"
+      ],
+      "antonyms": [
+        "be independent of"
+      ],
       "hyponyms": [],
-      "derivatives": ["depend", "dependent", "dependence", "dependable"],
+      "derivatives": [
+        "depend",
+        "dependent",
+        "dependence",
+        "dependable"
+      ],
       "root_affix": "de-（向下）+ pend（悬挂，拉丁 pendere）"
     },
     "contrast": [
@@ -90,6 +143,12 @@
         "sense_id": "s2",
         "distinction": "rely on 只用于「指望某人某物可靠」，主语一定是需要支持的一方，没有「取决于」的意思；depend on 两种都能说。想表达「看情况」只能用 depend on。",
         "l1_interference": "*It relies on the weather whether we go.* → It depends on the weather whether we go."
+      },
+      {
+        "with": "count on",
+        "sense_id": "s2",
+        "distinction": "count on 是「指望、算进计划」，偏口语，没有「取决于」的意思。想说「看情况」只能用 depend on。托付某人做事口语用 count on，描述客观条件或条件决定结果用 depend on。",
+        "l1_interference": "*Whether we go counts on the weather.* → Whether we go depends on the weather."
       }
     ],
     "difficulty": {

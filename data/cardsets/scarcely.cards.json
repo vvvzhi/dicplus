@@ -1,0 +1,41 @@
+{
+  "headword": "scarcely",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "碗底刚盖住一层米，勉强够一顿——表示「几乎不、勉强」且偏书面的副词是？",
+      "answer": "scarcely",
+      "distractors": [
+        { "word": "barely", "why_wrong": "barely 意思接近，但更中性、口语也能用；此处偏书面且常配倒装" },
+        { "word": "hardly", "why_wrong": "hardly 意思接近，但 scarcely 更正式；此处要求书面那个" },
+        { "word": "clearly", "why_wrong": "clearly 是「清楚地」，方向相反" }
+      ],
+      "grading": ["是否给出 scarcely", "是否体现「勉强、几乎不」", "是否与 barely 的语域差区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ had we arrived when it started raining.",
+      "answer": "Scarcely",
+      "distractors": [
+        { "word": "No sooner", "why_wrong": "no sooner 要配 than，不能配 when" },
+        { "word": "Hardly", "why_wrong": "hardly 也能配 when，但本条书面语气要求更正式的 scarcely" },
+        { "word": "Scarce", "why_wrong": "scarce 是形容词，不能引导倒装句" }
+      ],
+      "grading": ["scarcely ... when 的倒装结构", "scarcely 置于句首", "没有配 than"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句书面语说「食物勉强够全体吃」，用 scarcely。",
+      "answer": "There was scarcely enough food for the whole group.",
+      "distractors": [],
+      "grading": ["scarcely enough 的搭配", "表示「勉强够」", "没有误用 *scarcely any*（意思不同）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

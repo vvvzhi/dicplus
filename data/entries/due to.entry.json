@@ -1,0 +1,64 @@
+{
+  "headword": "due to",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˈdjuː tuː/", "amE": "/ˈduː tuː/" },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "causality and grammar",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "caused by something, used after a linking verb and followed by a noun phrase",
+      "definition_zh": "由于、因为（常作表语，后接名词短语）",
+      "register": ["正式", "中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["be due to sth", "due to traffic", "due to a delay", "due largely to"]
+      },
+      "examples": [
+        { "en": "The delay was due to traffic on the bridge.", "zh": "延误是因为桥上堵车。", "context": "通报" },
+        { "en": "The success was due largely to a small team.", "zh": "成功很大程度上归功于一个小团队。", "context": "复盘" }
+      ],
+      "chunks": ["be due to sth", "due to traffic", "due to a delay", "due largely to"],
+      "translation_type": "近义词",
+      "note": "due to 与 because of 都接名词短语，但 due to 更正式、常作表语（The delay was due to traffic）；because of 作状语更常见。口语里 because of 更自然。"
+    }
+  ],
+  "memory": {
+    "core_image": "报告「原因」栏填上一个名词短语。",
+    "mnemonic": {
+      "text": "due 是「应付的、该给的」——due to 原是「该归给某原因」，所以天生适合放在 be 后面当表语，把结果归给一个名词。because of 是「因为」，更常挂在动词后面作状语。中文都译「因为」，英文看它在句子里站哪个位置。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["because of", "owing to", "thanks to", "on account of"],
+      "antonyms": ["despite", "regardless of"],
+      "hyponyms": [],
+      "derivatives": ["due", "dueness"],
+      "root_affix": "due（应付、应归，拉丁 debere）+ to（介词）"
+    },
+    "contrast": [
+      {
+        "with": "because of",
+        "sense_id": "s1",
+        "distinction": "due to 与 because of 都接名词短语，但 due to 更正式，常作表语（The delay was due to traffic）；because of 作状语更常见。口语里 because of 更自然。",
+        "l1_interference": "*The delay was because of traffic.*（正式书面表语）→ The delay was due to traffic."
+      },
+      {
+        "with": "owing to",
+        "sense_id": "s1",
+        "distinction": "owing to 与 due to 同义、都偏正式，但 owing to 多作状语放句首或句中，很少作表语；due to 常跟在 be 后。书面报告里 *Owing to traffic, the train was late* 自然，*The delay was owing to traffic* 略显生硬。",
+        "l1_interference": "*Owing to the delay was the train late.*（倒装不成立）→ The train was late owing to the delay."
+      }
+    ],
+    "difficulty": { "frequency": 1, "concreteness": 2, "spelling": 2, "semantic_transparency": 3, "interference": 4, "polysemy": 1 },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+2+3+4+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

@@ -1,0 +1,41 @@
+{
+  "headword": "figuratively",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「他气得像炸了一样」——头上冒火只是意象，不是真着火。表示「按比喻地」的副词是？",
+      "answer": "figuratively",
+      "distractors": [
+        { "word": "literally", "why_wrong": "literally 是「按字面」，用它就等于说人真的爆炸了" },
+        { "word": "clearly", "why_wrong": "clearly 是「清楚地」，与字面／比喻无关" },
+        { "word": "really", "why_wrong": "really 只是加强语气，不标明「非字面」" }
+      ],
+      "grading": ["是否给出 figuratively", "是否体现「按比喻」", "是否与 literally 直接对立"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He exploded with anger, ____ speaking, of course.",
+      "answer": "figuratively",
+      "distractors": [
+        { "word": "literally", "why_wrong": "literally speaking 等于说「按字面」，人不会真的爆炸" },
+        { "word": "clearly", "why_wrong": "没有 clearly speaking 这个搭配" },
+        { "word": "generally", "why_wrong": "generally speaking 是「一般来说」，不表示比喻" }
+      ],
+      "grading": ["figuratively speaking 的固定说法", "表示「比喻地说」", "没有误用 literally"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说明「这里的『船』是比喻用法，指国家这艘大船」，用 figuratively 或 used figuratively。",
+      "answer": "The word 'ship' is used figuratively here to mean a large vessel of state.",
+      "distractors": [],
+      "grading": ["used figuratively 的搭配", "表示比喻用法", "没有写成 *used literally*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

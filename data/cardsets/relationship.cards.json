@@ -1,0 +1,41 @@
+{
+  "headword": "relationship",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这两国关系密切」——泛指人际、外交、因果等各种连接，范围最宽的那个可数名词是？",
+      "answer": "relationship",
+      "distractors": [
+        { "word": "correlation", "why_wrong": "correlation 专指统计上的同变关系，不能用来指外交关系" },
+        { "word": "link", "why_wrong": "link 更具体、常暗示机制，泛指两国往来不如 relationship 自然" },
+        { "word": "connection", "why_wrong": "connection 偏「联系、关联」，指国家间关系时 relationship 更常用" }
+      ],
+      "grading": ["是否给出 relationship", "是否体现「范围最宽」", "是否与 correlation 的统计义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There is a close ____ between the two countries.",
+      "answer": "relationship",
+      "distractors": [
+        { "word": "correlation", "why_wrong": "correlation 用于统计同变，不能形容国家关系密切" },
+        { "word": "relate", "why_wrong": "relate 是动词，此处需要名词" },
+        { "word": "relations", "why_wrong": " diplomatic relations 可说，但 a close relations 的搭配不成立" }
+      ],
+      "grading": ["a close relationship between A and B", "可数名词单数", "没有误用 correlation"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她和同事关系不错」，用 relationship with sb。",
+      "answer": "She has a good relationship with her colleagues.",
+      "distractors": [],
+      "grading": ["relationship with sb 的搭配", "不定冠词 a", "没有写成 *a good correlation with*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

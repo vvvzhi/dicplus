@@ -1,0 +1,41 @@
+{
+  "headword": "clearly",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "对客户说「显然我们周五做不完」太像指责，换个只陈述「情况摆在那儿」、不预设对方同意的副词。哪个词？",
+      "answer": "clearly",
+      "distractors": [
+        { "word": "obviously", "why_wrong": "obviously 预设「你也该同意」，对客户说更显冒犯" },
+        { "word": "scarcely", "why_wrong": "scarcely 是「几乎不」，与「明显」无关" },
+        { "word": "literally", "why_wrong": "literally 是「按字面」，不是陈述证据明显" }
+      ],
+      "grading": ["是否给出 clearly", "是否体现「不预设对方同意」", "是否与 obviously 的语气差区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____, the email may not have reached you.",
+      "answer": "Clearly",
+      "distractors": [
+        { "word": "Obviously", "why_wrong": "此处是得体地说明情况，obviously 会被读成「这还用说」" },
+        { "word": "Scarcely", "why_wrong": "scarcely 放句首要倒装，且意思不对" },
+        { "word": "Barely", "why_wrong": "barely 是「几乎不」，不作句首评注状语" }
+      ],
+      "grading": ["clearly 置于句首加逗号", "语气不预设对方同意", "没有误用 obviously"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句对同事说「请写清楚一点，我好看清数字」，用 clearly。",
+      "answer": "Please write more clearly so I can read the numbers.",
+      "distractors": [],
+      "grading": ["write more clearly 的比较级", "clearly 修饰动作", "没有写成 *clear*（形容词不能修饰动词）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

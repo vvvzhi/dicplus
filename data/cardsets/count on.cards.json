@@ -1,0 +1,41 @@
+{
+  "headword": "count on",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "做计划时把一件事当作确定项算进去，落空就会打乱安排——口语里「指望」的那个短语是？",
+      "answer": "count on",
+      "distractors": [
+        { "word": "rely on", "why_wrong": "rely on 强调「信得过」，更书面，不带「算进计划」的安排感" },
+        { "word": "depend on", "why_wrong": "depend on 还能表示「取决于」，此处是「指望某事发生」" },
+        { "word": "bank on", "why_wrong": "bank on 意思接近但更俚、更少见，本条要口语常用的那个" }
+      ],
+      "grading": ["是否给出 count on", "是否体现「算进计划」", "是否与 rely on 的语域差区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I'm ____ you to finish the slides tonight.",
+      "answer": "counting on",
+      "distractors": [
+        { "word": "counting", "why_wrong": "缺 on，count sb to do 不是「指望某人做某事」的搭配" },
+        { "word": "counted on", "why_wrong": "I'm 后需要现在分词构成进行时，不能用过去式" },
+        { "word": "relying on", "why_wrong": "语法可通，但此处是随口托付，count on 更贴切" }
+      ],
+      "grading": ["be counting on sb to do 的句型", "现在分词 counting", "没有漏掉 on"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「别指望火车在这种天气准点」，用 count on 的否定祈使句。",
+      "answer": "Don't count on the train being on time in this weather.",
+      "distractors": [],
+      "grading": ["否定祈使句 Don't count on", "count on sth doing 的结构", "没有写成 *Don't count the train*"],
+      "conceal_until_answer": true
+    }
+  ]
+}
