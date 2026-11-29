@@ -1,0 +1,41 @@
+{
+  "headword": "come up to",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "陌生人向你走来问路，结果也达到了预期——这个带 to 的短语是？",
+      "answer": "come up to",
+      "distractors": [
+        { "word": "come up with", "why_wrong": "come up with 是「想出方案」，不是走近或达到标准" },
+        { "word": "come up", "why_wrong": "come up 单独用是「问题自己出现」，没有「达到」" },
+        { "word": "come across", "why_wrong": "come across 是「偶遇、被理解」，介词不同" }
+      ],
+      "grading": ["是否给出 come up to", "是否体现「走近／达到」", "是否与 come up with 的想出义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The results didn't ____ our expectations.",
+      "answer": "come up to",
+      "distractors": [
+        { "word": "come up with", "why_wrong": "come up with 是拿出方案，不与 expectations 搭配" },
+        { "word": "come up", "why_wrong": "come up 不及物，不能直接带 our expectations" },
+        { "word": "come up for", "why_wrong": "come up for 不是固定搭配" }
+      ],
+      "grading": ["come up to expectations 的搭配", "介词用 to", "没有误用 come up with"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「一个陌生人会走过来问路」，用 come up to。",
+      "answer": "A stranger will come up to you and ask for directions.",
+      "distractors": [],
+      "grading": ["come up to sb 的搭配", "过去式 came up to", "没有写成 *came up with me*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

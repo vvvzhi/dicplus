@@ -1,0 +1,67 @@
+{
+  "headword": "competition",
+  "pos_forms": [
+    { "form": "competitions", "tag": "plural" }
+  ],
+  "phonetics": { "brE": "/ˌkɒm.pəˈtɪʃ.ən/", "amE": "/ˌkɑːm.pəˈtɪʃ.ən/" },
+  "frequency": { "band": "top1000", "cefr": "B1" },
+  "semantic_field": "contests and rivalry",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "an event in which people try to win against each other; the activity of competing",
+      "definition_zh": "比赛、竞赛（演讲、作文、商业竞标等比试）；竞争（两方争夺同一个名额或市场）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数/不可数",
+        "colligation": ["a competition", "enter a competition", "win a competition", "in competition with sb", "fierce competition"]
+      },
+      "examples": [
+        { "en": "She won the speech competition at school.", "zh": "她赢得了学校的演讲比赛。", "context": "校园活动" },
+        { "en": "There is fierce competition for places at the university.", "zh": "这所大学的名额竞争很激烈。", "context": "升学" }
+      ],
+      "chunks": ["enter a competition", "win a competition", "in competition with sb", "fierce competition"],
+      "translation_type": "近义词",
+      "note": "competition 泛指任何领域的竞赛（作文、演讲、商业竞标），是可数的具体赛事；也可不可数表示「竞争」这种状态。race 特指比速度或比谁先到。说「演讲比赛」用 competition，不用 race。"
+    }
+  ],
+  "memory": {
+    "core_image": "一排选手站在台前，评委举着打分牌。",
+    "mnemonic": {
+      "text": "competition 来自 compete（一起追求）：大家争同一个目标，形式不限。race 的画面是跑道，只比谁先到；演讲、作文、商业竞标都用 competition。中文「比赛」一个词盖住所有，英文按比什么分。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["contest", "rivalry"],
+      "antonyms": ["cooperation"],
+      "hyponyms": ["race"],
+      "derivatives": ["compete", "competitor", "competitive"],
+      "root_affix": "拉丁语 competere：com-（一起）＋petere（追求）"
+    },
+    "contrast": [
+      {
+        "with": "race",
+        "sense_id": "s1",
+        "distinction": "competition 泛指任何领域的竞赛（作文、演讲、商业竞标），race 特指比速度或比谁先到。说「演讲比赛」用 competition，不用 race。",
+        "l1_interference": "*She won the speech race.* → She won the speech competition."
+      },
+      {
+        "with": "contest",
+        "sense_id": "s1",
+        "distinction": "contest 常指有明确 rules 和评委打分的活动（演讲、歌唱、辩论），competition 更通用，还可指市场上无形的竞争。校园比赛两者都行，商业竞争只能用 competition。",
+        "l1_interference": "*There is fierce contest for customers.* → There is fierce competition for customers."
+      }
+    ],
+    "difficulty": { "frequency": 1, "concreteness": 2, "spelling": 3, "semantic_transparency": 3, "interference": 3, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+3+3+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

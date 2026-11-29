@@ -1,0 +1,41 @@
+{
+  "headword": "get used to",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "一开始不习惯，过两周慢慢适应了——表示这个「变化过程」的短语是？",
+      "answer": "get used to",
+      "distractors": [
+        { "word": "be used to", "why_wrong": "be used to 是已经习惯了的状态，不强调变化过程" },
+        { "word": "used to", "why_wrong": "used to do 是过去常常做、现在不做了" },
+        { "word": "be used for", "why_wrong": "be used for 是「被用来」，主语通常是物" }
+      ],
+      "grading": ["是否给出 get used to", "是否体现「从不习惯到习惯的过程」", "是否与 be used to 的状态义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "After two weeks I ____ the noise.",
+      "answer": "got used to",
+      "distractors": [
+        { "word": "was used to", "why_wrong": "was used to 表示当时已经习惯，与 after two weeks 的变化过程不符" },
+        { "word": "used to", "why_wrong": "used to 后接动词原形，此处是名词 the noise" },
+        { "word": "get used to", "why_wrong": "after two weeks 指过去，需要 got used to" }
+      ],
+      "grading": ["get used to sth 的搭配", "过去式 got used to", "没有误用 was used to"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我正在慢慢习惯早起」，用 get used to doing。",
+      "answer": "I am getting used to getting up early.",
+      "distractors": [],
+      "grading": ["get used to doing 的结构", "to 后接动名词 getting up", "没有写成 *getting used to get up*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

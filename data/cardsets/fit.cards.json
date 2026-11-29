@@ -1,0 +1,41 @@
+{
+  "headword": "fit",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "钥匙插进锁孔，齿牙严丝合缝——表示尺寸、形状「正合适」的动词是？",
+      "answer": "fit",
+      "distractors": [
+        { "word": "suit", "why_wrong": "suit 讲颜色、款式、场合适不适合人" },
+        { "word": "match", "why_wrong": "match 是两件东西彼此相配，不是单件吻合" },
+        { "word": "equip", "why_wrong": "equip 是配齐工具设备，与尺寸无关" }
+      ],
+      "grading": ["是否给出 fit", "是否体现「尺寸形状吻合」", "是否与 suit 的观感义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "These shoes don't ____ me—they're too small.",
+      "answer": "fit",
+      "distractors": [
+        { "word": "suit", "why_wrong": "此处是尺寸问题，不是颜色款式问题" },
+        { "word": "fits", "why_wrong": "don't 后需要动词原形 fit" },
+        { "word": "match", "why_wrong": "match 是两件东西相配，不说鞋子 match 我" }
+      ],
+      "grading": ["sth fit sb 的句型", "don't 后用原形", "没有误用 suit"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这件外套我穿很合身」（说尺寸），用 fit。",
+      "answer": "This coat fits me perfectly.",
+      "distractors": [],
+      "grading": ["sth fits sb 的句型", "第三人称单数 fits", "没有写成 *This coat suits me*（那是颜色款式）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

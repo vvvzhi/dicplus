@@ -1,0 +1,71 @@
+{
+  "headword": "fit",
+  "pos_forms": [
+    { "form": "fitted", "tag": "past" },
+    { "form": "fit", "tag": "past" },
+    { "form": "fitted", "tag": "pp" },
+    { "form": "fit", "tag": "pp" },
+    { "form": "fits", "tag": "3sg" },
+    { "form": "fitting", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/fɪt/", "amE": "/fɪt/" },
+  "frequency": { "band": "top1000", "cefr": "B1" },
+  "semantic_field": "appropriateness and size",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to be the right size or shape for someone or something",
+      "definition_zh": "合身、合适（尺寸或形状正好）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": ["sth fits sb", "fit into sth", "fit the description", "fit in with sth"]
+      },
+      "examples": [
+        { "en": "These shoes don't fit me—they're too small.", "zh": "这双鞋我穿不合脚，太小了。", "context": "试鞋" },
+        { "en": "The new door fits the frame perfectly.", "zh": "新门和门框严丝合缝。", "context": "装修" }
+      ],
+      "chunks": ["sth fits sb", "fit into sth", "fit the description", "fit in with sth"],
+      "translation_type": "近义词",
+      "note": "fit 讲尺寸、形状合不合，suit 讲颜色、款式、场合适不适合人。鞋子小了是 fit 的问题，红鞋配黑西装是 suit 的问题。中文「合适」一字通吃，英文分尺寸和观感。过去式英式常用 fitted，美式常直接用 fit。"
+    }
+  ],
+  "memory": {
+    "core_image": "一把钥匙插进锁孔，齿牙刚好对上。",
+    "mnemonic": {
+      "text": "fit 的画面是「钥匙配锁」：尺寸、形状要严丝合缝，所以是物理上的合。suit 是「衣服配人」：讲的是颜色和气质相称。中文「合身/合适」都叫合适，英文按能不能量出来分。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["suit", "match", "be the right size"],
+      "antonyms": ["ill-fit"],
+      "hyponyms": [],
+      "derivatives": ["fitting", "fitness"],
+      "root_affix": "中古英语 fittingen「装上、配好」"
+    },
+    "contrast": [
+      {
+        "with": "suit",
+        "sense_id": "s1",
+        "distinction": "fit 指尺寸、形状「合身」（The shoes fit me）；suit 指颜色、款式、场合「适合」（The colour suits you）。鞋子小了是 fit 的问题，红鞋配黑西装是 suit 的问题。",
+        "l1_interference": "*This colour fits you perfectly.*（想说颜色适合）→ This colour suits you perfectly."
+      },
+      {
+        "with": "match",
+        "sense_id": "s1",
+        "distinction": "fit 是单件东西和人或孔位相合（钥匙开锁、鞋合脚）；match 是两件东西彼此相配（领带配衬衫）。中文「配」两义通吃，英文看是「吻合」还是「成双」。",
+        "l1_interference": "*These shoes match me well—they're my size.* → These shoes fit me well."
+      }
+    ],
+    "difficulty": { "frequency": 1, "concreteness": 2, "spelling": 2, "semantic_transparency": 3, "interference": 4, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

@@ -1,0 +1,41 @@
+{
+  "headword": "interested",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "人主动想了解某件事、愿意投入注意力——表示这种「感兴趣的」形容词是？",
+      "answer": "interested",
+      "distractors": [
+        { "word": "interesting", "why_wrong": "interesting 是「事物让人感兴趣」，主语是物或事" },
+        { "word": "noteworthy", "why_wrong": "noteworthy 是客观的「值得记一笔」，不带个人情绪" },
+        { "word": "curious", "why_wrong": "curious 偏「好奇」，常指想弄清楚原因" }
+      ],
+      "grading": ["是否给出 interested", "是否体现「人感到兴趣」", "是否与 interesting 的主语方向区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I am very ____ in this job.",
+      "answer": "interested",
+      "distractors": [
+        { "word": "interesting", "why_wrong": "主语 I 是人，不能说 I am interesting（那是「我这个人有意思」）" },
+        { "word": "interest", "why_wrong": "be 后需要形容词 interested" },
+        { "word": "interested at", "why_wrong": "固定搭配是 interested in，不是 at" }
+      ],
+      "grading": ["be interested in 的搭配", "主语是人用 -ed 形容词", "没有误用 interesting"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「你有兴趣跟我们一起去吗」，用 interested in doing。",
+      "answer": "Are you interested in coming with us?",
+      "distractors": [],
+      "grading": ["interested in doing 的结构", "in 后接动名词 coming", "没有写成 *interested to come*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "headword": "admit",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "不情愿地说出自己犯的错，或点头准许别人进来——这个动词是？",
+      "answer": "admit",
+      "distractors": [
+        { "word": "accept", "why_wrong": "accept 是接下别人给的东西或同意提议，不认事实" },
+        { "word": "confess", "why_wrong": "confess 是坦白罪行，语气更重、常带法律宗教色彩" },
+        { "word": "allow", "why_wrong": "allow 是允许，不含「承认事实」这一义项" }
+      ],
+      "grading": ["是否给出 admit", "是否体现「承认事实／准许进入」", "是否与 accept 的收下义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ my mistake to the manager.",
+      "answer": "admitted",
+      "distractors": [
+        { "word": "accepted", "why_wrong": "accept a mistake 不表示承认错误" },
+        { "word": "confessed", "why_wrong": "confess 语气过重，普通认错用 admit" },
+        { "word": "admit", "why_wrong": "叙述过去的事，需要过去式 admitted" }
+      ],
+      "grading": ["admit a mistake 的搭配", "过去式 admitted 双写 t", "没有误用 accepted"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「只有会员才能进入俱乐部」，用 be admitted to。",
+      "answer": "Only members are admitted to the club.",
+      "distractors": [],
+      "grading": ["be admitted to 的被动结构", "过去分词 admitted 双写 t", "没有写成 *are admitted in*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "headword": "study",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "台灯下摊开课本，为考试花时间读、练——这个「钻研过程」的动词是？",
+      "answer": "study",
+      "distractors": [
+        { "word": "learn", "why_wrong": "learn 是学会的结果，study 只说花了时间钻研" },
+        { "word": "research", "why_wrong": "research 是系统调查，多为学术或专业研究" },
+        { "word": "revise", "why_wrong": "revise 是考前复习已学内容，不是从头学新科目" }
+      ],
+      "grading": ["是否给出 study", "是否体现「花时间钻研的过程」", "是否与 learn 的结果义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ English for years before I could speak it.",
+      "answer": "studied",
+      "distractors": [
+        { "word": "learned", "why_wrong": "learned 表示学会了，与 before I could speak it 的过程叙述重复" },
+        { "word": "study", "why_wrong": "for years before 指过去，需要过去式 studied" },
+        { "word": "researched", "why_wrong": "research 后接课题或问题，不接语言学习" }
+      ],
+      "grading": ["study English 的搭配", "过去式 studied", "没有误用 learned"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她每晚花两小时准备期末考」，用 study 的动词义。",
+      "answer": "She studies for two hours every night before her final exam.",
+      "distractors": [],
+      "grading": ["study for an exam 的搭配", "第三人称单数 studies", "没有写成 *learns for her exam*（learn 不接 for an exam）"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "在论文里指「一项针对 200 名儿童的具体调查」，可作可数名词，用的是哪个词？",
+      "answer": "study",
+      "distractors": [
+        { "word": "research", "why_wrong": "research 不可数，指整个研究活动或领域，不指单项调查" },
+        { "word": "survey", "why_wrong": "survey 侧重问卷调查，范围窄于泛指的具体研究" },
+        { "word": "lesson", "why_wrong": "lesson 是一堂课，不是一项调查" }
+      ],
+      "grading": ["是否给出 study", "是否体现「一项具体研究」", "是否知道 study 可数而 research 不可数"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "This ____ of 200 children shows a clear pattern.",
+      "answer": "study",
+      "distractors": [
+        { "word": "research", "why_wrong": "research 不可数，不能说 a research of 200 children" },
+        { "word": "lesson", "why_wrong": "lesson 指一节课，不与 of 200 children 搭配" },
+        { "word": "studies", "why_wrong": "前面已有 this，后接单数 study" }
+      ],
+      "grading": ["a study of sth 的搭配", "study 作单数可数名词", "没有误用不可数 research"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「这项对 200 名儿童的研究显示出清楚的模式」，用 study 作名词。",
+      "answer": "This study of 200 children shows a clear pattern.",
+      "distractors": [],
+      "grading": ["a study of sth 的搭配", "study 作可数名词", "没有写成 *This research of 200 children*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

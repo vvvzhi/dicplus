@@ -1,0 +1,41 @@
+{
+  "headword": "provide",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "提前看到别人缺什么，就把东西备好递过去——这个「供给」的动词是？",
+      "answer": "provide",
+      "distractors": [
+        { "word": "offer", "why_wrong": "offer 是主动提出给，对方可以谢绝；provide 是实际供给" },
+        { "word": "furnish", "why_wrong": "furnish 本义是布置家具，正式语域才作「提供」" },
+        { "word": "supply", "why_wrong": "supply 偏成批、持续供应物资，与 provide 的通用供给略有差别" }
+      ],
+      "grading": ["是否给出 provide", "是否体现「实际把需要的东西给出去」", "是否与 offer 的「可以谢绝」区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The hotel ____ guests with free Wi-Fi.",
+      "answer": "provides",
+      "distractors": [
+        { "word": "provide", "why_wrong": "主语 the hotel 是第三人称单数，需要 provides" },
+        { "word": "provides for", "why_wrong": "provide for sb 是「供养」，不接具体的 Wi-Fi" },
+        { "word": "offers", "why_wrong": "offer sb sth 可直接接双宾语，但此处是 provides sb with sth 的句型" }
+      ],
+      "grading": ["provide sb with sth 的句型", "第三人称单数 provides", "没有漏掉 with"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这家慈善机构为困难家庭提供食物」，用 provide sth for sb。",
+      "answer": "The charity provides food for families in need.",
+      "distractors": [],
+      "grading": ["provide sth for sb 的句型", "没有写成 *provide families food*", "食物用不可数 food"],
+      "conceal_until_answer": true
+    }
+  ]
+}

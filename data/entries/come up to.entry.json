@@ -1,0 +1,64 @@
+{
+  "headword": "come up to",
+  "pos_forms": [],
+  "phonetics": { "brE": "/kʌm ʌp tuː/", "amE": "/kʌm ʌp tuː/" },
+  "frequency": { "band": "top10000", "cefr": "C1" },
+  "semantic_field": "movement and standards",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to approach someone or something; to reach an expected standard or level",
+      "definition_zh": "走近；达到（期望、标准）",
+      "register": ["正式"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["come up to sb", "come up to expectations", "come up to standard", "come up to the mark"]
+      },
+      "examples": [
+        { "en": "A stranger came up to me and asked for directions.", "zh": "一个陌生人走过来问路。", "context": "街头" },
+        { "en": "The results did not come up to our expectations.", "zh": "结果没有达到我们的预期。", "context": "项目复盘" }
+      ],
+      "chunks": ["come up to sb", "come up to expectations", "come up to standard"],
+      "translation_type": "无对应词",
+      "note": "come up to 的介词是 to，不是 with。come up with 是「想出、拿出」，come up 单独用是「（问题）出现」。三个短语只差一个介词，意思完全不同：人向你走来或结果达到标准用 come up to。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人走到门槛前，脚刚好踩到达标的那条线上。",
+    "mnemonic": {
+      "text": "come up 是「上来、走近」，to 给出终点：走到人跟前，或走到「标准」那条线。with 给的是「带着东西出来」，所以 come up with 才是「想出方案」。终点是 to，携带物是 with。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["approach", "measure up to"],
+      "antonyms": ["fall short of"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "come up（上来）＋ to（到）"
+    },
+    "contrast": [
+      {
+        "with": "come up with",
+        "sense_id": "s1",
+        "distinction": "come up to 是「走近」或「达到（标准）」（come up to expectations）；介词是 to，不是 with。come up with 是「想出、拿出方案」。少了 with 就变成「问题自己冒出来」。",
+        "l1_interference": "*The results didn't come up with our expectations.* → The results didn't come up to our expectations."
+      },
+      {
+        "with": "come up",
+        "sense_id": "s1",
+        "distinction": "come up to 是「走近」或「达到（标准）」，to 后必须接人或标准；come up 单独用时没有「达到」的意思，指话题、机会或问题自己出现（A problem came up）。",
+        "l1_interference": "*The results didn't come up.*（想说没达到预期）→ The results didn't come up to our expectations."
+      }
+    ],
+    "difficulty": { "frequency": 3, "concreteness": 2, "spelling": 2, "semantic_transparency": 3, "interference": 5, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+2+2+3+5+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

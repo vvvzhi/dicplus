@@ -1,0 +1,64 @@
+{
+  "headword": "get used to",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ɡet ˈjuːst tuː/", "amE": "/ɡet ˈjuːst tuː/" },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "adaptation and habit",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to gradually become accustomed to something that was strange or uncomfortable at first",
+      "definition_zh": "逐渐习惯于（从不习惯到习惯的变化过程）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["get used to sth", "get used to doing sth", "get used to the noise"]
+      },
+      "examples": [
+        { "en": "After two weeks I got used to the noise.", "zh": "两周后我慢慢习惯了噪声。", "context": "搬家" },
+        { "en": "I am getting used to getting up early.", "zh": "我正在慢慢习惯早起。", "context": "作息调整" }
+      ],
+      "chunks": ["get used to sth", "get used to doing sth"],
+      "translation_type": "无对应词",
+      "note": "get used to 强调「变化过程」，be used to 强调「已经习惯的状态」。After two weeks I got used to the noise 是两周后才习惯；I'm used to the noise 是现在已习惯。两个 to 后面都接名词或动名词，不接动词原形。"
+    }
+  ],
+  "memory": {
+    "core_image": "从「不适应」指向「适应」的箭头。",
+    "mnemonic": {
+      "text": "get 是「变得」，used to 是「习惯」：get used to 就是「变得习惯」，是一条路上的过程；be used to 是路上走完后的状态。中文「习惯了」两义都管，英文靠 get / be 分开。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["become accustomed to", "adapt to"],
+      "antonyms": ["be unused to"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "get（变得）＋ used（习惯的）＋ to（朝向）"
+    },
+    "contrast": [
+      {
+        "with": "be used to",
+        "sense_id": "s1",
+        "distinction": "be used to 是「已经习惯了」（状态），get used to 是「逐渐习惯」（变化过程）。After two weeks I got used to the noise（两周后慢慢习惯），I'm used to the noise（现在已习惯）。",
+        "l1_interference": "*I'm getting used to the cold.*（想说「已经习惯了」）→ I'm used to the cold."
+      },
+      {
+        "with": "used to",
+        "sense_id": "s1",
+        "distinction": "used to do 是「过去常常做、现在不做了」，后面接动词原形；get used to doing 是「逐渐习惯做」，后面接动名词。I used to smoke 是以前抽烟现在戒了，I got used to smoking 是慢慢习惯了抽烟。",
+        "l1_interference": "*I got used to smoke when I was young.* → I used to smoke when I was young."
+      }
+    ],
+    "difficulty": { "frequency": 2, "concreteness": 1, "spelling": 2, "semantic_transparency": 3, "interference": 5, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+1+2+3+5+2)/6=2.5 → D0=1+0.9×2.5=3.25；S0=2.5×e^(-0.35×0.5)=2.10d，因混淆度高取 1.98d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

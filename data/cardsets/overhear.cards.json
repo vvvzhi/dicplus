@@ -1,0 +1,41 @@
+{
+  "headword": "overhear",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "隔着门缝，别人在说话，你恰好听见而对方并不知道——这个动词是？",
+      "answer": "overhear",
+      "distractors": [
+        { "word": "listen", "why_wrong": "listen 是有意去听，必须带 to" },
+        { "word": "eavesdrop", "why_wrong": "eavesdrop 是刻意偷听，带贬义，常加 on" },
+        { "word": "hear", "why_wrong": "hear 是中性「听见」，不含「对方不知道你在听」" }
+      ],
+      "grading": ["是否给出 overhear", "是否体现「无意中、对方不知情」", "是否与 listen 的主动义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ two students talking about the exam in the corridor.",
+      "answer": "overheard",
+      "distractors": [
+        { "word": "listened", "why_wrong": "listen 是不及物，要加 to；此处是碰巧听见" },
+        { "word": "overhear", "why_wrong": "叙述过去的事，需要过去式 overheard" },
+        { "word": "eavesdropped", "why_wrong": "eavesdrop 是有意偷听，需加 on，语气也不合" }
+      ],
+      "grading": ["overhear sb doing sth 的结构", "过去式 overheard", "没有加 to"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我无意中听到两个学生在聊考试」，用 overhear。",
+      "answer": "I overheard two students talking about the exam.",
+      "distractors": [],
+      "grading": ["overhear sb doing sth 的结构", "过去式 overheard", "没有写成 *overheard to two students*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

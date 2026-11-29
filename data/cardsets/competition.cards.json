@@ -1,0 +1,41 @@
+{
+  "headword": "competition",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "演讲、作文、商业竞标都比，不一定比谁跑得快——这个「竞赛」的名词是？",
+      "answer": "competition",
+      "distractors": [
+        { "word": "race", "why_wrong": "race 特指比速度或比谁先到" },
+        { "word": "contest", "why_wrong": "contest 多指有明确规则和评委打分的活动，不用于市场争夺" },
+        { "word": "cooperation", "why_wrong": "cooperation 是合作，方向相反" }
+      ],
+      "grading": ["是否给出 competition", "是否体现「不限领域的竞赛」", "是否与 race 的速度义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She won the speech ____ at school.",
+      "answer": "competition",
+      "distractors": [
+        { "word": "race", "why_wrong": "演讲比赛不是比速度，不能用 race" },
+        { "word": "competitive", "why_wrong": "the 后需要名词，competitive 是形容词" },
+        { "word": "competitions", "why_wrong": "此处指某一场比赛，用单数" }
+      ],
+      "grading": ["speech competition 的搭配", "单数名词", "没有误用 race"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「大学录取名额的竞争很激烈」，用 fierce competition。",
+      "answer": "There is fierce competition for places at the university.",
+      "distractors": [],
+      "grading": ["fierce competition 的搭配", "不可数用法不加冠词 a", "没有写成 *fierce race*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

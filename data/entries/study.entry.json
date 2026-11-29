@@ -1,0 +1,90 @@
+{
+  "headword": "study",
+  "pos_forms": [
+    { "form": "studies", "tag": "plural" },
+    { "form": "studied", "tag": "past" },
+    { "form": "studied", "tag": "pp" },
+    { "form": "studying", "tag": "ing" },
+    { "form": "studies", "tag": "3sg" }
+  ],
+  "phonetics": { "brE": "/ˈstʌd.i/", "amE": "/ˈstʌd.i/" },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "learning and research",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to spend time learning a subject, usually by reading and practising",
+      "definition_zh": "学习、钻研（花时间读、练某门科目或技能）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": ["study English", "study for an exam", "study hard", "study at university"]
+      },
+      "examples": [
+        { "en": "I studied English for years before I could speak it.", "zh": "我学了多年英语才开口能说。", "context": "学语言" },
+        { "en": "She is studying for her final exam.", "zh": "她在为期末考试复习。", "context": "备考" }
+      ],
+      "chunks": ["study English", "study for an exam", "study hard", "study at university"],
+      "translation_type": "近义词",
+      "note": "study 是花时间钻研的过程，不保证学会；learn 是结果——真的得到了知识或技能。I studied English for years 只说学了多年，I learned English 才说学会了。中文「学」一个字盖住过程与结果，英文要分开。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a detailed examination of a subject, or a room in a house used for reading and working",
+      "definition_zh": "研究（一项具体调查）；书房",
+      "register": ["正式"],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": ["a study of sth", "a study into sth", "publish a study", "in the study"]
+      },
+      "examples": [
+        { "en": "This study of 200 children shows a clear pattern.", "zh": "这项对 200 名儿童的研究显示出清楚的模式。", "context": "学术报告" },
+        { "en": "He shut himself in the study to write the report.", "zh": "他把自己关进书房写报告。", "context": "居家" }
+      ],
+      "chunks": ["a study of sth", "publish a study", "a study into sth"],
+      "translation_type": "近义词",
+      "note": "study 作名词可数，指一项具体研究（a study of 200 children）；research 不可数，指研究这件事或整个领域。写论文说「本研究」用 this study，谈领域用 research。另一个名词义「书房」与学习同源，别和「学习」混为一谈。"
+    }
+  ],
+  "memory": {
+    "core_image": "一盏台灯下摊开的课本和笔记。",
+    "mnemonic": {
+      "text": "study 的画面是「台灯下的课本」：说明时间花在了钻研上，但合上书会不会，是 learn 的事。名词「一项研究」和「书房」都从这个画面长出来——一个是对着书查，一个是放书的房间。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["learn", "revise", "research"],
+      "antonyms": ["forget"],
+      "hyponyms": ["revise"],
+      "derivatives": ["student", "studious"],
+      "root_affix": "拉丁语 studium「热心、钻研」"
+    },
+    "contrast": [
+      {
+        "with": "learn",
+        "sense_id": "s1",
+        "distinction": "study 是花时间钻研的过程，不保证结果；learn 是得到了知识或技能的结果。I studied English for years 只说学了多年，I learned English 说真的学会了。中文「学」一个字盖住过程与结果，英文要分开。",
+        "l1_interference": "*I studied to swim last summer.*（想说学会了）→ I learned to swim last summer."
+      },
+      {
+        "with": "research",
+        "sense_id": "s2",
+        "distinction": "study 可数，指一项具体研究（a study of 200 children）；research 不可数，指研究这件事或这一整个领域。写论文说「本研究」用 this study，谈领域用 research。",
+        "l1_interference": "*This research of 200 children shows ...* → This study of 200 children shows ..."
+      }
+    ],
+    "difficulty": { "frequency": 1, "concreteness": 2, "spelling": 2, "semantic_transparency": 3, "interference": 3, "polysemy": 3 },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+3+3+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

@@ -1,0 +1,69 @@
+{
+  "headword": "admit",
+  "pos_forms": [
+    { "form": "admitted", "tag": "past" },
+    { "form": "admitted", "tag": "pp" },
+    { "form": "admits", "tag": "3sg" },
+    { "form": "admitting", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/ədˈmɪt/", "amE": "/ədˈmɪt/" },
+  "frequency": { "band": "top1000", "cefr": "B1" },
+  "semantic_field": "agreement and access",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to say that something is true, especially when you would rather not; to allow someone to enter",
+      "definition_zh": "承认（尤其是不情愿的事实）；准许进入",
+      "register": ["中性", "正式"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["admit a mistake", "admit that ...", "admit to doing sth", "be admitted to a hospital/school"]
+      },
+      "examples": [
+        { "en": "I admitted my mistake to the manager.", "zh": "我向经理承认了自己的错误。", "context": "职场" },
+        { "en": "Only members are admitted to the club.", "zh": "只有会员才能进入俱乐部。", "context": "准入" }
+      ],
+      "chunks": ["admit a mistake", "admit that ...", "admit to doing sth", "be admitted to"],
+      "translation_type": "近义词",
+      "note": "admit 作「承认」时接错误、事实或 that 从句；作「准许进入」时常见于 be admitted to a hospital / school。accept 是接下别人给的东西，两者动作方向不同：承认错误是 admit a mistake，不是 accept a mistake。过去式和现在分词双写 t：admitted / admitting。"
+    }
+  ],
+  "memory": {
+    "core_image": "门开一条缝，里面的人点头放你进去。",
+    "mnemonic": {
+      "text": "admit = ad-（向）＋mit（送、放）：把人往里放（准许进入），也把事实往话里放（承认）。点头放人进来和点头承认是真的，是同一个「放行」的动作。双写 t：admitted / admitting。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["confess", "acknowledge", "allow in"],
+      "antonyms": ["deny", "refuse"],
+      "hyponyms": ["confess"],
+      "derivatives": ["admission", "admittance"],
+      "root_affix": "拉丁语 admittere：ad-（向）＋mittere（送、放）"
+    },
+    "contrast": [
+      {
+        "with": "accept",
+        "sense_id": "s1",
+        "distinction": "accept 是接下对方给的东西或同意提议；admit 是承认事实或准许进入。接受道歉用 accept an apology，承认错误用 admit a mistake。中文「认了」两义通吃，英文看是收东西还是认事实。",
+        "l1_interference": "*I accepted my mistake.* → I admitted my mistake."
+      },
+      {
+        "with": "confess",
+        "sense_id": "s1",
+        "distinction": "confess 是坦白自己做错的事，语气更重、常带宗教或法律色彩；admit 是中性承认，可以只是承认一个事实。认错两者都行，承认「我没去过」这种事实只能用 admit。",
+        "l1_interference": "*He confessed that he had never been there.*（语气过重）→ He admitted that he had never been there."
+      }
+    ],
+    "difficulty": { "frequency": 2, "concreteness": 2, "spelling": 3, "semantic_transparency": 3, "interference": 4, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d，因拼写双写稍难取 2.10d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}
