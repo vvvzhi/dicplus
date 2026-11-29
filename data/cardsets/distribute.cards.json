@@ -1,0 +1,41 @@
+{
+  "headword": "distribute",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "志愿者把食物和毯子一份份发到每个幸存者手上。这个动词是？",
+      "answer": "distribute",
+      "distractors": [
+        { "word": "divide", "why_wrong": "divide 是切成几份，结果看的是几块，不管有没有人拿到" },
+        { "word": "deal", "why_wrong": "deal 作动词主要指发牌这一个具体场景，不能泛指发放物资" },
+        { "word": "collect", "why_wrong": "collect 是往回收拢，方向正相反" }
+      ],
+      "grading": ["是否给出 distribute", "是否体现「按份发到每个人手上」", "是否与 divide 的切分义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Volunteers ____ food and blankets to the survivors.",
+      "answer": "distributed",
+      "distractors": [
+        { "word": "divided", "why_wrong": "divided ... to 语法勉强可通，但语意是「切开分掉」，不强调人手一份" },
+        { "word": "dealt", "why_wrong": "deal 的发放对象限于牌，食物、毯子不这么搭" },
+        { "word": "distribute", "why_wrong": "叙述已发生的事，需用过去式 distributed" }
+      ],
+      "grading": ["distribute sth to sb 的句型", "过去式 distributed", "没有写成 dealt"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「传单在车站外发了一上午」，用 distribute 的被动。",
+      "answer": "Leaflets were distributed outside the station all morning.",
+      "distractors": [],
+      "grading": ["be distributed 的被动结构", "distribute 后接发放物", "没有写成 *were divided*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

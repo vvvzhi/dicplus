@@ -1,0 +1,41 @@
+{
+  "headword": "personal",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这是我自己的看法，不代表公司」——修饰这种「归某个人本身」的形容词是？",
+      "answer": "personal",
+      "distractors": [
+        { "word": "private", "why_wrong": "private 强调与公共隔开、不对外，不是「属于我这个人」这层归属" },
+        { "word": "individual", "why_wrong": "individual 作形容词偏「各个分开的」，不说 opinion 的归属" },
+        { "word": "own", "why_wrong": "own 必须与所有格连用（my own view），不能单独修饰名词" }
+      ],
+      "grading": ["是否给出 personal", "是否体现「属于某个人、与公家相对」", "是否与 private 的封闭义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Please keep your ____ belongings with you at all times.",
+      "answer": "personal",
+      "distractors": [
+        { "word": "private", "why_wrong": "private belongings 生硬；机场、车站的固定说法是 personal belongings" },
+        { "word": "individual", "why_wrong": "individual belongings 不是固定搭配，且 individual 偏「各个分别的」" },
+        { "word": "own", "why_wrong": "your own belongings 语法可通但语义重复，且此处是固定告示用语" }
+      ],
+      "grading": ["personal belongings 的固定搭配", "告示语域", "没有写成 private belongings"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这是我个人的看法，不代表公司」，用 personal 修饰 opinion。",
+      "answer": "In my personal opinion, the plan is too expensive.",
+      "distractors": [],
+      "grading": ["personal opinion 的搭配", "personal 作定语", "没有写成 *private opinion* 来表达「我的看法」"],
+      "conceal_until_answer": true
+    }
+  ]
+}

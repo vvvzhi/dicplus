@@ -1,0 +1,41 @@
+{
+  "headword": "reduce",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "公司把包装成本往下调了两成。这个「把某个量调低」的动词是？",
+      "answer": "reduce",
+      "distractors": [
+        { "word": "discount", "why_wrong": "discount 作动词时宾语是商品，不是成本或金额" },
+        { "word": "fall", "why_wrong": "fall 是不及物，价格自己下跌才用它，不能带宾语" },
+        { "word": "shrink", "why_wrong": "shrink 是自己缩水变小，不表示人主动去调低某个量" }
+      ],
+      "grading": ["是否给出 reduce", "是否体现「有人主动调低某个量」", "是否与 fell 的不及物用法区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company ____ packaging costs by 20% last year.",
+      "answer": "reduced",
+      "distractors": [
+        { "word": "discounted", "why_wrong": "discount 的宾语是商品（discounted the coats），costs 只能被 reduce" },
+        { "word": "fell", "why_wrong": "fall 不及物，后面不能接 packaging costs 作宾语" },
+        { "word": "reduce", "why_wrong": "last year 要求过去式，原形不成立" }
+      ],
+      "grading": ["reduce sth by + 幅度", "过去式 reduced", "没有写成 fell"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「学校附近限速降到每小时三十公里」，用 reduce。",
+      "answer": "Speed is reduced to 30 km/h near the school.",
+      "distractors": [],
+      "grading": ["be reduced to + 目标值", "reduce 带宾语 speed", "没有写成 *Speed reduces*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

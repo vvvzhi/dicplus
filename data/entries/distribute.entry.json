@@ -1,0 +1,84 @@
+{
+  "headword": "distribute",
+  "pos_forms": [
+    { "form": "distributed", "tag": "past" },
+    { "form": "distributed", "tag": "pp" },
+    { "form": "distributes", "tag": "3sg" },
+    { "form": "distributing", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/dɪˈstrɪb.juːt/", "amE": "/dɪˈstrɪb.juːt/" },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "distributing and sharing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to give parts of something to each person or place in a group",
+      "definition_zh": "分发、分配（把东西按份给到每个人或每个地方）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["distribute sth to sb", "distribute sth among sb", "distribute leaflets", "evenly distributed"]
+      },
+      "examples": [
+        {
+          "en": "Volunteers distributed food and blankets to the survivors.",
+          "zh": "志愿者把食物和毯子分给了幸存者。",
+          "context": "救灾"
+        },
+        {
+          "en": "Leaflets were distributed outside the station all morning.",
+          "zh": "传单在车站外发了一上午。",
+          "context": "宣传"
+        }
+      ],
+      "chunks": ["distribute sth to sb", "distribute sth among sb", "evenly distributed", "distribute leaflets"],
+      "translation_type": "近义词",
+      "note": "中文一个「分」盖住两件事：切成几份（divide）和发到每个人手上（distribute）。divide 的结果是几块，distribute 的结果是每个人都拿到。"
+    }
+  ],
+  "memory": {
+    "core_image": "一箱物资被逐份递到排队的每个人手里。",
+    "mnemonic": {
+      "text": "dis（分开）+ tribut（给予，拉丁 tribuere）：分开着给出去，一份一份发到每个人手上。divide 是拿刀切开，distribute 是伸手发下去——前者看刀口，后者看人手。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["hand out", "give out", "allocate"],
+      "antonyms": ["collect", "gather"],
+      "hyponyms": [],
+      "derivatives": ["distribution", "distributor"],
+      "root_affix": "dis-（分开）+ tribut（给予，拉丁 tribuere）"
+    },
+    "contrast": [
+      {
+        "with": "deal",
+        "sense_id": "s1",
+        "distinction": "deal 作动词主要指「发牌」这一个具体动作；distribute 泛指按份发放，可用于物资、传单、文件。牌桌上说 deal the cards，救灾说 distribute food。",
+        "l1_interference": "*They dealt the food to the survivors.* → They distributed the food to the survivors."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(3+2+4+3+4+3)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

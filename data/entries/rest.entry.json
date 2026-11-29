@@ -1,0 +1,79 @@
+{
+  "headword": "rest",
+  "pos_forms": [{ "form": "rests", "tag": "pl" }],
+  "phonetics": { "brE": "/rest/", "amE": "/rest/" },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "stopping and pausing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a period of time when you stop working or moving so that you get your energy back",
+      "definition_zh": "休息（停下来恢复体力的那段时间）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["take a rest", "have a rest", "a rest from sth", "need a rest"]
+      },
+      "examples": [
+        {
+          "en": "You look tired — take a rest for ten minutes.",
+          "zh": "你看着挺累，歇十分钟吧。",
+          "context": "关心同事"
+        },
+        {
+          "en": "After the operation she needed a complete rest.",
+          "zh": "手术之后她需要彻底静养。",
+          "context": "医嘱"
+        }
+      ],
+      "chunks": ["take a rest", "have a rest", "a well-earned rest", "need a rest"],
+      "translation_type": "近义词",
+      "note": "中文「休息」一个词盖住两种停：活动之间短歇（break）和停下来恢复体力（rest）。会议中途歇十分钟是 a break；睡一晚、术后静养才是 rest。"
+    }
+  ],
+  "memory": {
+    "core_image": "跑完一圈，人瘫在长椅上喘气喝口水。",
+    "mnemonic": {
+      "text": "长椅上喘气的那一下就是 rest：停下来把力气补回来，重点在「电量回充」。break 是两段事之间裂开的一道缝，时间短、接着还要干。中文都说「休息」，英文看你是回血还是中场。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["break", "nap", "breather"],
+      "antonyms": ["work", "labour"],
+      "hyponyms": ["nap", "lie-down"],
+      "derivatives": ["restful", "restless"],
+      "root_affix": "rest（古英语 ræst，歇息处）"
+    },
+    "contrast": [
+      {
+        "with": "break",
+        "sense_id": "s1",
+        "distinction": "rest 是停下来恢复体力（睡一晚、术后静养都算）；break 是活动之间的短暂中断（开会中间歇十分钟）。take a rest 偏「歇一阵子」，take a break 偏「先停一下再回来」。",
+        "l1_interference": "*Let's take a rest for ten minutes and then go on with the meeting.* → Let's take a break for ten minutes."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+1+2+4+3)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

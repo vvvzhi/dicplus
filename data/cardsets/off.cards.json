@@ -1,0 +1,41 @@
+{
+  "headword": "off",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "海报上写着原价划掉，旁边一个数字加一个表示「减掉」的小词：这件大衣便宜三成。这个跟在数字后的小词是？",
+      "answer": "off",
+      "distractors": [
+        { "word": "discount", "why_wrong": "discount 是名词，要说 a 30% discount，不能直接跟在数字后作补语" },
+        { "word": "down", "why_wrong": "down 表示方向朝下，不表示从原价里减掉多少" },
+        { "word": "less", "why_wrong": "less 是比较限定词（less money），不跟在百分比后表示减价" }
+      ],
+      "grading": ["是否给出 off", "是否知道它在数字后表示「减掉」", "是否与名词 discount 的用法区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Everything in the store is 30% ____ this week.",
+      "answer": "off",
+      "distractors": [
+        { "word": "discount", "why_wrong": "is 30% discount 缺冠词与名词结构，此处需要表语补语" },
+        { "word": "down", "why_wrong": "30% down 不是减价的固定说法" },
+        { "word": "cheap", "why_wrong": "cheap 是形容词，不能与百分比连用表示降幅" }
+      ],
+      "grading": ["be + 百分比 + off 的结构", "表示从原价减掉的比例", "没有写成 is 30% discount"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我那件大衣是打六折买的」，用 off 表示降幅。",
+      "answer": "I bought the coat at 40% off.",
+      "distractors": [],
+      "grading": ["at + 百分比 + off", "降幅与原价的关系算对（六折 = 减四成）", "没有写成 *at 60% off*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

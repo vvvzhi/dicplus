@@ -1,0 +1,41 @@
+{
+  "headword": "solitude",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "天没亮一个人在山上跑步，四周没人，他很享受这份安静。表示这种「独处」的名词是？",
+      "answer": "solitude",
+      "distractors": [
+        { "word": "privacy", "why_wrong": "privacy 是被保护、不被人看见的边界，不表示「一个人待着」这件事" },
+        { "word": "loneliness", "why_wrong": "loneliness 带「难受、想有人陪」的负面情绪，与「享受」冲突" },
+        { "word": "isolation", "why_wrong": "isolation 多指被隔离开、被动切断联系，含负面评价" }
+      ],
+      "grading": ["是否给出 solitude", "是否体现「主动选择的独处」", "是否与 loneliness 的负面情绪区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He enjoys the ____ of an early-morning run.",
+      "answer": "solitude",
+      "distractors": [
+        { "word": "privacy", "why_wrong": "the privacy of a run 不成立，privacy 指不被人查看的状态" },
+        { "word": "loneliness", "why_wrong": "loneliness 与 enjoys 语义冲突，享受不了孤单" },
+        { "word": "alone", "why_wrong": "alone 是形容词/副词，不能作名词被 the ... of 修饰" }
+      ],
+      "grading": ["the solitude of sth 的名词结构", "solitude 作不可数名词", "没有写成 the privacy of"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她大部分时间独自住在海边，写完了那部小说」，用 in solitude。",
+      "answer": "She wrote most of the novel in solitude, in a house by the sea.",
+      "distractors": [],
+      "grading": ["in solitude 的介词短语", "solitude 作不可数名词", "没有写成 *in privacy*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

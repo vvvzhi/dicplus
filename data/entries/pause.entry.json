@@ -1,0 +1,84 @@
+{
+  "headword": "pause",
+  "pos_forms": [
+    { "form": "paused", "tag": "past" },
+    { "form": "paused", "tag": "pp" },
+    { "form": "pauses", "tag": "3sg" },
+    { "form": "pausing", "tag": "ing" }
+  ],
+  "phonetics": { "brE": "/pɔːz/", "amE": "/pɔːz/" },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "stopping and pausing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to stop an activity for a short time and then continue it",
+      "definition_zh": "暂停（主动停下，过一会儿再继续）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": ["pause the video", "pause for a moment", "pause to do sth", "without pausing"]
+      },
+      "examples": [
+        {
+          "en": "She paused the film to answer the door.",
+          "zh": "她把电影按了暂停去开门。",
+          "context": "家里"
+        },
+        {
+          "en": "He paused for a moment before he replied.",
+          "zh": "他停了一下才回答。",
+          "context": "对话"
+        }
+      ],
+      "chunks": ["pause the video", "pause for a moment", "pause to think", "without pausing"],
+      "translation_type": "近义词",
+      "note": "中文「暂停」既可以是按暂停键（pause），也可以是活动之间歇一会儿（break）。开会中间歇十分钟是 have a break，不是 have a pause——pause 的前提是「本来在走，被人为按住」。"
+    }
+  ],
+  "memory": {
+    "core_image": "视频播到一半，手指按下两条竖线的暂停键。",
+    "mnemonic": {
+      "text": "pause 的画面是那个「两条竖线」的按钮：东西本来在走，是有人主动按住的，按一下还能接着播。break 是活动之间自然歇一会儿，pause 是人为按住、随时可以放行。中文「暂停」两件事都管，英文分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["halt", "interrupt", "break off"],
+      "antonyms": ["continue", "resume"],
+      "hyponyms": [],
+      "derivatives": ["paused", "pausing"],
+      "root_affix": "paus（停止，希腊 pausis）"
+    },
+    "contrast": [
+      {
+        "with": "break",
+        "sense_id": "s1",
+        "distinction": "pause 是主动按住某个进程、之后还要继续（按暂停键）；break 是两段活动之间自然插入的一段休息（take a break）。会议中间歇十分钟是 have a break，不是 have a pause。",
+        "l1_interference": "*We had a pause for ten minutes in the middle of the meeting.* → We had a break for ten minutes."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+1+2+4+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

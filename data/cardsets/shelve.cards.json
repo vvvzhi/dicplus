@@ -1,0 +1,41 @@
+{
+  "headword": "shelve",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "预算被砍，市里把新地铁线的方案先放一边，不再往下推。这个动词是？",
+      "answer": "shelve",
+      "distractors": [
+        { "word": "postpone", "why_wrong": "postpone 要带具体的新时间（until Friday），搁置是没有期限的" },
+        { "word": "cancel", "why_wrong": "cancel 是彻底取消，shelve 是留着但先不推进" },
+        { "word": "delay", "why_wrong": "delay 多指被意外拖慢，主语常是天气、故障等，不是主动决定放下" }
+      ],
+      "grading": ["是否给出 shelve", "是否体现「无限期不推进」", "是否与 cancel 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Plans for a second school have been ____ for now.",
+      "answer": "shelved",
+      "distractors": [
+        { "word": "shelfed", "why_wrong": "动词由 shelf 变来要去掉 f 加 -ve：shelve → shelved，写成 shelfed 是拼写错误" },
+        { "word": "postponed", "why_wrong": "postponed 后面要跟到什么时候，for now 恰恰表示没有期限" },
+        { "word": "cancelled", "why_wrong": "cancelled 是彻底作废，for now 说明方案还留着" }
+      ],
+      "grading": ["have been shelved 的被动结构", "过去分词拼写 shelved", "没有写成 shelfed"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「公司把扩建计划搁置了」，用 shelve。",
+      "answer": "The company shelved its expansion plans.",
+      "distractors": [],
+      "grading": ["shelve 作及物动词，宾语是计划/方案", "过去式 shelved", "没有写成 *shelfed* 或 *put on shelf*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

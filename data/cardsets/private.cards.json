@@ -1,0 +1,41 @@
+{
+  "headword": "private",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "一块地方从公共领域里被划出去，只归自己、不对外。这个形容词是？",
+      "answer": "private",
+      "distractors": [
+        { "word": "personal", "why_wrong": "personal 只说「属于我这个人」，不强调与公共隔开、不对外" },
+        { "word": "secret", "why_wrong": "secret 是刻意不让人知道，带隐瞒的意味；此处说的是归属界线" },
+        { "word": "individual", "why_wrong": "individual 是「单个的」，与集体相对，不表示对外封闭" }
+      ],
+      "grading": ["是否给出 private", "是否体现「与公共隔开」", "是否与 personal 的归属义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Could we talk about this in ____?",
+      "answer": "private",
+      "distractors": [
+        { "word": "privacy", "why_wrong": "in privacy 不是固定说法，「私下地」是 in private" },
+        { "word": "secret", "why_wrong": "in secret 是「偷偷地」，带隐瞒意味，不像 in private 那样只是避开旁人" },
+        { "word": "personal", "why_wrong": "in personal 不成立，personal 不能构成这个介词短语" }
+      ],
+      "grading": ["in private 的固定短语", "表示「私下、避开旁人」", "没有写成 in privacy"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这家人请求媒体尊重他们的私生活」，用 private 修饰 life。",
+      "answer": "The family asked the press to respect their private life.",
+      "distractors": [],
+      "grading": ["private life 的固定搭配", "private 作定语形容词", "没有写成 *privacy life*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

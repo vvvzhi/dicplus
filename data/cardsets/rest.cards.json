@@ -1,0 +1,41 @@
+{
+  "headword": "rest",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "跑完一圈坐下来，把力气补回来。这个「歇一阵、回血」的名词是？",
+      "answer": "rest",
+      "distractors": [
+        { "word": "break", "why_wrong": "break 是两段活动之间的短暂中断，回血养神的意味弱" },
+        { "word": "pause", "why_wrong": "pause 是主动按住某个进程，不能泛指歇着恢复体力" },
+        { "word": "nap", "why_wrong": "nap 专指白天睡一小觉，范围比「歇着」窄得多" }
+      ],
+      "grading": ["是否给出 rest", "是否体现「恢复体力」而非单纯中断", "是否与 break 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "After the operation she needed a complete ____.",
+      "answer": "rest",
+      "distractors": [
+        { "word": "break", "why_wrong": "a complete break 指彻底换一换环境，医嘱里指静养只说 rest" },
+        { "word": "pause", "why_wrong": "pause 指短暂按住进程，术后静养是长期的 rest" },
+        { "word": "stop", "why_wrong": "stop 是动作的终止，不能作「静养一段」的可数名词" }
+      ],
+      "grading": ["a complete rest 的固定搭配", "医疗语境下指静养", "没有写成 a complete break"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「你看着挺累，歇十分钟吧」，用 rest 的名词搭配 take a ~。",
+      "answer": "You look tired — take a rest for ten minutes.",
+      "distractors": [],
+      "grading": ["take a rest 的可数用法", "for + 时长", "没有写成 take a pause"],
+      "conceal_until_answer": true
+    }
+  ]
+}

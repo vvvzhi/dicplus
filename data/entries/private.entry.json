@@ -1,0 +1,85 @@
+{
+  "headword": "private",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˈpraɪ.vət/", "amE": "/ˈpraɪ.vət/" },
+  "frequency": { "band": "top1000", "cefr": "B1" },
+  "semantic_field": "personal boundaries",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "belonging to one person or a small group rather than to everyone",
+      "definition_zh": "私人的、不公开的（只归某个人或小圈子，不对外开放）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": ["private life", "a private matter", "in private", "private property"]
+      },
+      "examples": [
+        {
+          "en": "The family asked the press to respect their private life.",
+          "zh": "这家人请求媒体尊重他们的私生活。",
+          "context": "声明"
+        },
+        {
+          "en": "Could we talk about this in private?",
+          "zh": "这事我们能私下谈吗？",
+          "context": "办公室"
+        }
+      ],
+      "chunks": ["private life", "a private matter", "in private", "private property"],
+      "translation_type": "近义词",
+      "note": "「私下地」是 in private，不是 *in privacy*；说「私生活」是 private life，不是 *privacy life*。privacy 是名词（那层权利），private 是形容词（描述归属）。"
+    }
+  ],
+  "memory": {
+    "core_image": "门上挂着「私人」二字的牌子，走廊里的人只能看门。",
+    "mnemonic": {
+      "text": "private 与 privacy 同源，来自拉丁 privatus「被拿走的、单归某人的」：一块地方从公共里被划出去，只留给自己。它形容归属（private life / private property），privacy 才是那层权利本身。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["personal", "confidential", "exclusive"],
+      "antonyms": ["public", "shared"],
+      "hyponyms": [],
+      "derivatives": ["privately", "privacy"],
+      "root_affix": "priv-（个人的、被分开的，拉丁 privatus）+ -ate（形容词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "privacy",
+        "sense_id": "s1",
+        "distinction": "private 是形容词，描述「归某人不对外」；privacy 是名词，指那层不被查看传播的权利。因此 in private 是「私下地」，*in privacy* 几乎不这么说。",
+        "l1_interference": "*I want to discuss it in privacy.* → I want to discuss it in private."
+      },
+      {
+        "with": "personal",
+        "sense_id": "s1",
+        "distinction": "private 强调与公共领域隔开（private property / in private）；personal 强调「属于我这个人」而非公事（personal opinion / personal belongings）。my personal view 是我的看法，my private view 带上「不告诉别人」。",
+        "l1_interference": "*This is a private opinion, not the company's.* → This is a personal opinion, not the company's."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(2+3+2+3+5+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

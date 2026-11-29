@@ -1,0 +1,79 @@
+{
+  "headword": "solitude",
+  "pos_forms": [],
+  "phonetics": { "brE": "/ˈsɒl.ɪ.tjuːd/", "amE": "/ˈsɑː.lə.tuːd/" },
+  "frequency": { "band": "top10000", "cefr": "C1" },
+  "semantic_field": "personal boundaries",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the situation of being alone, especially when this is peaceful and chosen",
+      "definition_zh": "独处（一个人待着，常是自己选的、安静的那种）",
+      "register": ["正式", "中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["in solitude", "the joys of solitude", "live in solitude", "peaceful solitude"]
+      },
+      "examples": [
+        {
+          "en": "She wrote most of the novel in solitude, in a house by the sea.",
+          "zh": "这部小说大半是她在海边一间屋子里独自写成的。",
+          "context": "作家访谈"
+        },
+        {
+          "en": "He enjoys the solitude of an early-morning run.",
+          "zh": "他享受清早一个人跑步的那份安静。",
+          "context": "生活随笔"
+        }
+      ],
+      "chunks": ["in solitude", "the joys of solitude", "live in solitude", "peaceful solitude"],
+      "translation_type": "无对应词",
+      "note": "中文「孤独」带可怜、没人要的意味，「独处」偏中性；英文 solitude 多半是主动选择、甚至带褒义（the joys of solitude）。真的想说「孤单得难受」，用 loneliness 而不是 solitude。"
+    }
+  ],
+  "memory": {
+    "core_image": "清早无人的山路上只有一个人和脚步声。",
+    "mnemonic": {
+      "text": "sol（单独，拉丁 solus）+ -itude（状态）：一个人待着的状态。它描述的是「身边没人」这件事实本身，可以很享受；loneliness 才带「难受、想要人陪」。中文一个「孤独」把两件事都说完了。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["seclusion", "isolation", "privacy"],
+      "antonyms": ["company", "togetherness"],
+      "hyponyms": [],
+      "derivatives": ["solitary", "solo"],
+      "root_affix": "sol-（单独，拉丁 solus）+ -itude（状态名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "privacy",
+        "sense_id": "s1",
+        "distinction": "solitude 是「身边没人」这种状态，主动选择、可以很享受；privacy 是「不被人看见和打扰」的边界，重点在别人被挡在外面。想安静待着是 solitude，想不被看见是 privacy。",
+        "l1_interference": "*I enjoy the privacy of walking alone in the mountains.* → I enjoy the solitude of walking alone in the mountains."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(4+3+4+3+5+2)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "headword": "pause",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "视频播到一半，你按下一个按钮让它先停住，过一会儿还要接着看。这个动词是？",
+      "answer": "pause",
+      "distractors": [
+        { "word": "break", "why_wrong": "break 是两段活动之间歇一会儿，不能带视频、录音这类进程作宾语" },
+        { "word": "stop", "why_wrong": "stop 是彻底停下，不预设之后还要继续；此处只是按住一下" },
+        { "word": "halt", "why_wrong": "halt 多用于正式语境下的「叫停」（halt production），语域太重" }
+      ],
+      "grading": ["是否给出 pause", "是否体现「停下后还会继续」", "是否与 break 的中场休息义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ the film to answer the door.",
+      "answer": "paused",
+      "distractors": [
+        { "word": "broke", "why_wrong": "break 不接 film、video 这类进程作宾语，只能说 break for a moment" },
+        { "word": "stopped", "why_wrong": "stopped the film 是彻底关掉，不暗示之后接着看" },
+        { "word": "interrupted", "why_wrong": "interrupt 的主语通常是人或事件打断别人，不用于自己按住播放" }
+      ],
+      "grading": ["pause + 媒体/进程作宾语", "叙述过去用过去式 paused", "没有写成 broke"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她把视频暂停去开门」，用 pause。",
+      "answer": "She paused the video to answer the door.",
+      "distractors": [],
+      "grading": ["paused + the video", "用 to do 表示暂停的目的", "没有写成 *broke the video*"],
+      "conceal_until_answer": true
+    }
+  ]
+}
