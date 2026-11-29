@@ -1,0 +1,124 @@
+{
+  "headword": "bear",
+  "pos_forms": [
+    {
+      "form": "bore",
+      "tag": "past"
+    },
+    {
+      "form": "born",
+      "tag": "past participle passive"
+    },
+    {
+      "form": "borne",
+      "tag": "past participle active"
+    },
+    {
+      "form": "bearing",
+      "tag": "ing"
+    },
+    {
+      "form": "bears",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/beə/",
+    "amE": "/ber/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B2"
+  },
+  "semantic_field": "action and coping",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to endure something unpleasant, especially in negative sentences or formal writing",
+      "definition_zh": "忍受、承受（正式，常用于否定句）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "can't bear",
+          "bear the pain",
+          "bear the cost",
+          "bear in mind"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I cannot bear the thought of losing him.",
+          "zh": "我一想到会失去他就受不了。",
+          "context": "情感"
+        },
+        {
+          "en": "The company will bear the cost of the repairs.",
+          "zh": "公司将承担维修费用。",
+          "context": "商务"
+        }
+      ],
+      "chunks": [
+        "can't bear",
+        "bear the pain",
+        "bear the cost",
+        "bear in mind"
+      ],
+      "translation_type": "近义词",
+      "note": "put up with 与 bear 都表「忍受」，但 put up with 更口语、强调长期容忍，bear 更正式且常用于否定（can't bear the thought）。"
+    }
+  ],
+  "memory": {
+    "core_image": "背上压着一块石头，咬牙扛住。",
+    "mnemonic": {
+      "text": "bear 的画面是「背上压着石头咬牙扛住」——正式一点，尤其爱出现在 can't bear 里。put up with 是「累了还忍着，一直没走」，更口语、更长期。中文「受不了 / 忍不了」都轻，英文按语域和句型分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "endure",
+        "tolerate",
+        "stand"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "bearing"
+      ],
+      "root_affix": "bear（承载，古英语 beran）"
+    },
+    "contrast": [
+      {
+        "with": "put up with",
+        "sense_id": "s1",
+        "distinction": "put up with 与 bear 都表「忍受」，但 put up with 更口语、强调长期容忍，bear 更正式且常用于否定（can't bear the thought）。*I cannot put up with the thought of losing him* 不自然。",
+        "l1_interference": "*I cannot put up with the thought of losing him.* → I cannot bear the thought of losing him."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+1+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

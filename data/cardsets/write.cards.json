@@ -1,0 +1,71 @@
+{
+  "headword": "write",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一支笔在纸上落字」——主语必须是人、表写作的动词是？",
+      "answer": "write",
+      "distractors": [
+        {
+          "word": "say",
+          "why_wrong": "say 可用于物作主语（信上写着）；write 的主语必须是执笔的人"
+        },
+        {
+          "word": "speak",
+          "why_wrong": "speak 是口头说，write 是落到纸面或屏幕"
+        },
+        {
+          "word": "read",
+          "why_wrong": "read 是阅读，方向与 write 相反"
+        }
+      ],
+      "grading": [
+        "是否给出 write",
+        "是否体现人执笔",
+        "是否与 say 的物作主语用法区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ a long letter to her mother.",
+      "answer": "wrote",
+      "distractors": [
+        {
+          "word": "said",
+          "why_wrong": "said a letter 不成立；say 不能接 letter 作宾语"
+        },
+        {
+          "word": "spoke",
+          "why_wrong": "spoke a letter 不成立；信是写出来的不是说出来的"
+        },
+        {
+          "word": "wrote to",
+          "why_wrong": "wrote to a letter 搭配错误；write to 后接人（write to her mother）"
+        }
+      ],
+      "grading": [
+        "write a letter 的动词形式",
+        "过去时 wrote",
+        "没有误用 said"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「信上写着他要来」，注意物作主语，用 say 而非 write；这里请用 write 写一句人作主语的句子：「她给母亲写了一封长信。」",
+      "answer": "She wrote a long letter to her mother.",
+      "distractors": [],
+      "grading": [
+        "人作主语用 wrote",
+        "write a letter 的结构",
+        "没有误用 said"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

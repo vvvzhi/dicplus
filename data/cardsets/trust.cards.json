@@ -1,0 +1,71 @@
+{
+  "headword": "trust",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「把钥匙放心交到对方手里」——心理上信任、直接接宾语的动词是？",
+      "answer": "trust",
+      "distractors": [
+        {
+          "word": "rely",
+          "why_wrong": "rely 必须带 on（rely on sb），表具体事上依靠；trust 直接接宾语"
+        },
+        {
+          "word": "believe",
+          "why_wrong": "believe sb 是相信某人的话；trust 是整体信赖这个人"
+        },
+        {
+          "word": "depend",
+          "why_wrong": "depend 必须带 on（depend on sb），表离不开"
+        }
+      ],
+      "grading": [
+        "是否给出 trust",
+        "是否体现直接接宾语",
+        "是否与 rely on 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ him completely.",
+      "answer": "trust",
+      "distractors": [
+        {
+          "word": "rely",
+          "why_wrong": "rely him 不成立，必须说 rely on him"
+        },
+        {
+          "word": "trust in",
+          "why_wrong": "trust in him 偏宗教或抽象信赖；日常信任某人直接说 trust him"
+        },
+        {
+          "word": "believe",
+          "why_wrong": "believe him 是相信他这句话，不一定是信任这个人"
+        }
+      ],
+      "grading": [
+        "trust sb 的直接宾语结构",
+        "整体信赖语义",
+        "没有误用 rely"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我完全信任他」，用 trust。",
+      "answer": "I trust him completely.",
+      "distractors": [],
+      "grading": [
+        "trust + 宾语",
+        "信任而非依靠",
+        "没有写成 rely him"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

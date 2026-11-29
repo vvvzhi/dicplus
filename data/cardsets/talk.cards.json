@@ -1,0 +1,71 @@
+{
+  "headword": "talk",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「两人面对面来回递话」——随意、有来有往的「聊天」用哪个动词？",
+      "answer": "talk",
+      "distractors": [
+        {
+          "word": "speak",
+          "why_wrong": "speak 更正式，强调单向说话或语言能力；闲聊用 talk"
+        },
+        {
+          "word": "say",
+          "why_wrong": "say 后接具体内容，不表示来回交谈"
+        },
+        {
+          "word": "tell",
+          "why_wrong": "tell 是告诉某人，单向传递，不是聊天"
+        }
+      ],
+      "grading": [
+        "是否给出 talk",
+        "是否体现来回闲聊",
+        "是否与 speak 的正式义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We ____ about the weather for an hour.",
+      "answer": "talked",
+      "distractors": [
+        {
+          "word": "spoke",
+          "why_wrong": "spoke about 语法成立但偏正式；闲聊天气用 talked about 更自然"
+        },
+        {
+          "word": "said",
+          "why_wrong": "said about 不搭配，say 后要接具体内容"
+        },
+        {
+          "word": "told",
+          "why_wrong": "told about 是「讲述某事」，不表来回聊天"
+        }
+      ],
+      "grading": [
+        "talk about sth 的结构",
+        "随意闲聊语气",
+        "没有写成 spoke"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我们聊了一小时天气」，用 talk。",
+      "answer": "We talked about the weather for an hour.",
+      "distractors": [],
+      "grading": [
+        "talked about 的结构",
+        "来回闲聊语义",
+        "没有写成 spoke"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

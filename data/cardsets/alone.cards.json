@@ -1,0 +1,71 @@
+{
+  "headword": "alone",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「屋里只有一把椅子坐着人」——表单独一人、与有无兄弟姐妹无关的形容词是？",
+      "answer": "alone",
+      "distractors": [
+        {
+          "word": "only",
+          "why_wrong": "only child 是「独生子女」身份；alone 是当下没人在旁边的状态"
+        },
+        {
+          "word": "lonely",
+          "why_wrong": "lonely 是孤独的心理感受，alone 只说客观独处"
+        },
+        {
+          "word": "single",
+          "why_wrong": "single 表未婚或单一，不表独自一人"
+        }
+      ],
+      "grading": [
+        "是否给出 alone",
+        "是否体现独处状态",
+        "是否与 only 的身份义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She lives ____ in a small flat.",
+      "answer": "alone",
+      "distractors": [
+        {
+          "word": "only",
+          "why_wrong": "live only 不成立；表独居要用 live alone"
+        },
+        {
+          "word": "lonely",
+          "why_wrong": "lonely 是心理状态，live lonely 不自然；独居是客观状态"
+        },
+        {
+          "word": "single",
+          "why_wrong": "single 表未婚，与独居不是一回事"
+        }
+      ],
+      "grading": [
+        "live alone 的固定搭配",
+        "客观独处状态",
+        "没有写成 lonely"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她独自住在一间小公寓里」，用 alone。",
+      "answer": "She lives alone in a small flat.",
+      "distractors": [],
+      "grading": [
+        "live alone 结构",
+        "独居状态",
+        "没有写成 only child"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

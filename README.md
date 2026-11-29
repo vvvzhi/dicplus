@@ -67,6 +67,7 @@ tools/batch24.json           扩展集词表（9 词 / 3 维度：结果与追�
 tools/batch25.json           扩展集词表（9 词 / 3 维度：优势与原因、言说与要求、时间与并列副词）
 tools/batch26.json           扩展集词表（9 词 / 3 维度：时间参照、确定与可能、能力与价值）
 tools/batch27.json           扩展集词表（9 词 / 3 维度：空间与位置、程度与限定、认知与传达）
+tools/batch28.json           扩展集词表（9 词 / 3 维度：频率与概括、言语与关系、行为与应对）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -102,6 +103,7 @@ node tools/sample.js --list tools/batch24.json --min-coverage 100  # 第二十�
 node tools/sample.js --list tools/batch25.json --min-coverage 100  # 第二十五批 9 词
 node tools/sample.js --list tools/batch26.json --min-coverage 100  # 第二十六批 9 词
 node tools/sample.js --list tools/batch27.json --min-coverage 100  # 第二十七批 9 词
+node tools/sample.js --list tools/batch28.json --min-coverage 100  # 第二十八批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -113,9 +115,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十九条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三十条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -137,7 +139,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（四十处值得注意的地方）
+## 设计取舍（四十一处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -630,6 +632,17 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     第三条是**「猜」和「通知」也有词性门槛**：`guess` 随口一猜、不打算验证，`hypothesis`
     才是可查证的假设；`idea` 是点子，`insight` 是洞见；`inform` 是动词、`information` 是名词，
     中文「通知」两用时不能把 information 当动词。
+
+41. **中文的「一般来说 / 基本上」其实是三件事** 第二十八批以整库唯一的双重缺口
+    `generally` 为锚，把频率、比例、本质分开：`generally` 是通常、可被反例推翻，
+    `mostly` 是大部分、明确留例外，`basically` 是抓要点，`essentially` 是谈本质。
+    同批补的 `alone` 是「此刻没人在旁」的状态，`only child` 才是「独生子女」的身份。
+    第二条是**「说 / 写 / 信」的主语方向**：`talk` 是有来有往的闲聊，`speak` 更正式；
+    `write` 的主语必须是执笔的人，物作主语「信上写着」要用 `say`；`trust` 直接接宾语，
+    `rely` 必须带 on——中文「说」「靠」都不挑词，英文按方向和介词分。
+    第三条是**「试 / 忍 / 防」的语域与结构**：`attempt` 书面、只说试了一次，`try` 口语；
+    `bear` 正式、常用于 can't bear，`put up with` 口语、强调长期容忍；
+    `prevent` 书面、防患于未然，`stop` 口语、当场拦下，两者都用 from doing。
 
 ## 扩展方向
 

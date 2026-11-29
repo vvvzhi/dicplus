@@ -1,0 +1,118 @@
+{
+  "headword": "attempt",
+  "pos_forms": [
+    {
+      "form": "attempted",
+      "tag": "past"
+    },
+    {
+      "form": "attempting",
+      "tag": "ing"
+    },
+    {
+      "form": "attempts",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əˈtempt/",
+    "amE": "/əˈtempt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B2"
+  },
+  "semantic_field": "action and coping",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to try to do something, especially in a formal or written context, without guaranteeing success",
+      "definition_zh": "尝试、试图（书面，强调试一次这个动作本身）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "attempt to do",
+          "attempt at doing",
+          "make an attempt",
+          "attempted murder"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He attempted to fix the machine himself.",
+          "zh": "他试图自己修好这台机器。",
+          "context": "叙述"
+        },
+        {
+          "en": "She made an attempt to learn Spanish.",
+          "zh": "她尝试学西班牙语。",
+          "context": "书面"
+        }
+      ],
+      "chunks": [
+        "attempt to do",
+        "attempt at doing",
+        "make an attempt",
+        "attempted murder"
+      ],
+      "translation_type": "近义词",
+      "note": "attempt 更书面、更强调「尝试一次」这件事本身，名词 attempt 尤其常用；try 口语且更宽，还带「试试看行不行」的色彩。"
+    }
+  ],
+  "memory": {
+    "core_image": "伸手去够高处的果子，试一次。",
+    "mnemonic": {
+      "text": "attempt 的画面是「伸手够高处的果子，试一次」——重点在「试了一次」这个事实，常写进报告。try 是「试试看行不行」，日常随便用。中文「试」一个字，英文按书面还是口语分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "try",
+        "endeavour",
+        "essay"
+      ],
+      "antonyms": [
+        "succeed"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "attempted"
+      ],
+      "root_affix": "at-（向）+ tempt（尝试、试探）"
+    },
+    "contrast": [
+      {
+        "with": "try",
+        "sense_id": "s1",
+        "distinction": "attempt 更书面、更强调「尝试一次」这件事本身（attempt to do / attempt at doing 都可），名词 attempt 尤其常用；try 口语且更宽，还带「试试看行不行」的色彩。写论文用 attempt，日常用 try。",
+        "l1_interference": "*He made a try to fix it.* → He made an attempt to fix it. / He tried to fix it."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+3+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

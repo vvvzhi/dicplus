@@ -1,0 +1,71 @@
+{
+  "headword": "prevent",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「水管裂开前先拧紧阀门」——书面、强调防患于未然的「防止」是？",
+      "answer": "prevent",
+      "distractors": [
+        {
+          "word": "stop",
+          "why_wrong": "stop 更口语、强调当场拦下；prevent 更书面、强调事先防止"
+        },
+        {
+          "word": "avoid",
+          "why_wrong": "avoid 是避免自己卷入，prevent 是阻止某事发生"
+        },
+        {
+          "word": "block",
+          "why_wrong": "block 是物理堵塞通道，不表预防事件"
+        }
+      ],
+      "grading": [
+        "是否给出 prevent",
+        "是否体现事先防止",
+        "是否与 stop 的当场拦下区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The law ____ companies from polluting the river.",
+      "answer": "prevents",
+      "distractors": [
+        {
+          "word": "stops",
+          "why_wrong": "stops 也成立但偏口语；法律条文用 prevents 更正式"
+        },
+        {
+          "word": "avoids",
+          "why_wrong": "avoid companies from doing 不成立；avoid 后接动名词"
+        },
+        {
+          "word": "keeps",
+          "why_wrong": "keep sb from doing 虽成立但偏口语，法律语境用 prevent"
+        }
+      ],
+      "grading": [
+        "prevent sb from doing 的结构",
+        "法律书面语域",
+        "from 后接动名词"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「接种疫苗防止疾病传播」，用 prevent。",
+      "answer": "Vaccination prevents the spread of the disease.",
+      "distractors": [],
+      "grading": [
+        "prevent + 名词",
+        "事先预防语义",
+        "没有写成 stop 的口语版"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

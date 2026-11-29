@@ -1,0 +1,105 @@
+{
+  "headword": "mostly",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈməʊstli/",
+    "amE": "/ˈmoʊstli/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "frequency and generalization",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "mainly; for the greater part but not completely",
+      "definition_zh": "大部分、主要地（约七成，含「不是全部」的意思）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "mostly made of",
+          "mostly because",
+          "mostly finished",
+          "mostly young"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He is mostly healthy, apart from a bad knee.",
+          "zh": "除膝盖不好外，他大体健康。",
+          "context": "描述"
+        },
+        {
+          "en": "The audience was mostly students.",
+          "zh": "观众大多是学生。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "mostly made of",
+        "mostly because",
+        "mostly finished",
+        "mostly young"
+      ],
+      "translation_type": "近义词",
+      "note": "mostly 是「大部分」（约 70%，含「不是全部」的意思），basically 是「抓要点、略细节」。He is mostly healthy 暗示有例外；He is basically healthy 是总体没问题。"
+    }
+  ],
+  "memory": {
+    "core_image": "饼图上占七成的那一块。",
+    "mnemonic": {
+      "text": "mostly 的画面是「饼图上占七成的那一块」——大部分，但明确留了一块例外。basically 是「只抓要点，细节不管」。中文「基本上」两义都沾，英文按「有没有暗示例外」分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "mainly",
+        "largely",
+        "for the most part"
+      ],
+      "antonyms": [
+        "entirely"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "most"
+      ],
+      "root_affix": "most（最多）+ -ly"
+    },
+    "contrast": [
+      {
+        "with": "basically",
+        "sense_id": "s1",
+        "distinction": "mostly 是「大部分」（约七成，含「不是全部」的意思），basically 是「抓要点、略细节」。He is basically healthy 是总体没问题；He is mostly healthy 是大部分指标正常，暗示有例外。",
+        "l1_interference": "*The work is basically finished, except two small items.* → The work is mostly finished, except two small items."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(2+1+2+2+4+1)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

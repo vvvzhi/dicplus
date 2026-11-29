@@ -1,0 +1,71 @@
+{
+  "headword": "mostly",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「饼图上占七成的那一块」——表「大部分、含例外」的副词是？",
+      "answer": "mostly",
+      "distractors": [
+        {
+          "word": "basically",
+          "why_wrong": "basically 是抓要点略细节，不表比例；mostly 明确暗示不是全部"
+        },
+        {
+          "word": "generally",
+          "why_wrong": "generally 表频率惯例，mostly 表数量比例（约七成）"
+        },
+        {
+          "word": "completely",
+          "why_wrong": "completely 是全部，与 mostly 的「大部分、有例外」相反"
+        }
+      ],
+      "grading": [
+        "是否给出 mostly",
+        "是否体现大部分而非全部",
+        "是否与 basically 的概括义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The audience was ____ students.",
+      "answer": "mostly",
+      "distractors": [
+        {
+          "word": "basically",
+          "why_wrong": "basically students 不自然；这里说的是观众构成比例，用 mostly"
+        },
+        {
+          "word": "generally",
+          "why_wrong": "generally 表通常频率，不用来说明群体构成比例"
+        },
+        {
+          "word": "completely",
+          "why_wrong": "completely students 不成立；completely 不修饰名词"
+        }
+      ],
+      "grading": [
+        "mostly + 名词表构成",
+        "大部分比例",
+        "没有写成 generally"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「除膝盖不好外，他大体健康」，用 mostly。",
+      "answer": "He is mostly healthy, apart from a bad knee.",
+      "distractors": [],
+      "grading": [
+        "mostly 修饰形容词",
+        "暗示例外",
+        "没有写成 basically"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

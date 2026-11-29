@@ -1,0 +1,123 @@
+{
+  "headword": "write",
+  "pos_forms": [
+    {
+      "form": "wrote",
+      "tag": "past"
+    },
+    {
+      "form": "written",
+      "tag": "past participle"
+    },
+    {
+      "form": "writing",
+      "tag": "ing"
+    },
+    {
+      "form": "writes",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/raɪt/",
+    "amE": "/raɪt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "speech and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to put words on paper or a screen; to compose a text",
+      "definition_zh": "写、写作（人做主语，把文字落到纸面或屏幕上）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "write a letter",
+          "write to sb",
+          "write about sth",
+          "be written by"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She wrote a long letter to her mother.",
+          "zh": "她给母亲写了一封长信。",
+          "context": "日常"
+        },
+        {
+          "en": "He writes about the city in his blog.",
+          "zh": "他在博客里写这座城市。",
+          "context": "写作"
+        }
+      ],
+      "chunks": [
+        "write a letter",
+        "write to sb",
+        "write about sth",
+        "be written by"
+      ],
+      "translation_type": "近义词",
+      "note": "书面材料上「写着」用 say，不用 write。write 的主语必须是人，物作主语时 The letter writes that 不成立，要说 The letter says that。"
+    }
+  ],
+  "memory": {
+    "core_image": "一支笔在纸上落字。",
+    "mnemonic": {
+      "text": "write 的画面是「一支笔在纸上落字」——主语必须是执笔的人。信上「写着」不是信在写，所以用 say：The letter says that ...。中文「信上写着」容易直译成 the letter writes，英文按谁执笔分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "compose",
+        "jot down",
+        "pen"
+      ],
+      "antonyms": [
+        "read"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "writer",
+        "writing"
+      ],
+      "root_affix": "write（写，古英语 wrītan）"
+    },
+    "contrast": [
+      {
+        "with": "say",
+        "sense_id": "s1",
+        "distinction": "书面材料上「写着」用 say，不用 write。write 的主语必须是人，物作主语时 The letter writes that 不成立，要说 The letter says that。",
+        "l1_interference": "*The letter writes that he is coming.* → The letter says that he is coming."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+2+2+4+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

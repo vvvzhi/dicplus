@@ -1,0 +1,119 @@
+{
+  "headword": "prevent",
+  "pos_forms": [
+    {
+      "form": "prevented",
+      "tag": "past"
+    },
+    {
+      "form": "preventing",
+      "tag": "ing"
+    },
+    {
+      "form": "prevents",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/prɪˈvent/",
+    "amE": "/prɪˈvent/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "action and coping",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to stop something from happening, especially by taking action in advance",
+      "definition_zh": "防止、预防（事先阻止某事发生）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "prevent sb from doing",
+          "prevent sth",
+          "prevent the spread",
+          "take steps to prevent"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The law prevents companies from polluting the river.",
+          "zh": "法律防止公司污染河流。",
+          "context": "法规"
+        },
+        {
+          "en": "Vaccination prevents the spread of the disease.",
+          "zh": "接种疫苗防止疾病传播。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "prevent sb from doing",
+        "prevent the spread",
+        "take steps to prevent",
+        "prevent sth"
+      ],
+      "translation_type": "近义词",
+      "note": "prevent sb from doing 与 stop sb from doing 意思接近，但 prevent 更书面、更强调「防止于未然」；stop 更口语、更强调「当场拦下」。法律条文多用 prevent；注意 from 不能换成 to。"
+    }
+  ],
+  "memory": {
+    "core_image": "在水管裂开前先拧紧阀门。",
+    "mnemonic": {
+      "text": "prevent 的画面是「在水管裂开前先拧紧阀门」——防患于未然，书面正式。stop 是「水已经喷出来了，赶紧堵住」，当场拦下。中文「阻止 / 防止」常混，英文按事前还是当场、书面还是口语分；句型都是 from doing。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "stop",
+        "avoid",
+        "forestall"
+      ],
+      "antonyms": [
+        "allow",
+        "permit"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "prevention"
+      ],
+      "root_affix": "pre-（事先）+ vent（来，走向）"
+    },
+    "contrast": [
+      {
+        "with": "stop",
+        "sense_id": "s1",
+        "distinction": "prevent sb from doing 与 stop sb from doing 意思接近，但 prevent 更书面、更强调「防止于未然」；stop 更口语、更强调「当场拦下」。法律条文多用 prevent，日常多用 stop；from 不能换成 to。",
+        "l1_interference": "*The law prevents companies to pollute the river.* → The law prevents companies from polluting the river."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+3+2+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

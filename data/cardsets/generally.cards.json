@@ -1,0 +1,71 @@
+{
+  "headword": "generally",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「统计表上写着多数如此」——表频率惯例、允许例外的副词是？",
+      "answer": "generally",
+      "distractors": [
+        {
+          "word": "basically",
+          "why_wrong": "basically 是概括要点，不表频率；generally 说多数情况如此"
+        },
+        {
+          "word": "essentially",
+          "why_wrong": "essentially 谈本质，不是频率；generally 可被反例推翻"
+        },
+        {
+          "word": "mostly",
+          "why_wrong": "mostly 表「大部分」的比例，generally 表通常的频率惯例"
+        }
+      ],
+      "grading": [
+        "是否给出 generally",
+        "是否体现频率惯例",
+        "是否与 essentially 的本质义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____, people prefer email to letters.",
+      "answer": "Generally",
+      "distractors": [
+        {
+          "word": "Basically",
+          "why_wrong": "basically 是「说到底」，这里说的是通常情况，应允许多数之外的例外"
+        },
+        {
+          "word": "Essentially",
+          "why_wrong": "essentially 谈本质，不能替换表频率的 generally"
+        },
+        {
+          "word": "Mostly",
+          "why_wrong": "mostly 作句首副词不自然，且它表比例不表惯例"
+        }
+      ],
+      "grading": [
+        "Generally 置于句首加逗号",
+        "频率惯例语义",
+        "首字母大写"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「通常，人们更喜欢邮件而不是信件」，用 generally。",
+      "answer": "Generally, people prefer email to letters.",
+      "distractors": [],
+      "grading": [
+        "Generally 置于句首",
+        "多数如此、允许例外",
+        "没有写成 Essentially"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×22 = 296 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×23 = 305 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -235,6 +235,15 @@
 | 认知与传达 | `guess` `idea` `inform` | guess 随口猜、不验证 vs hypothesis 可查证的假设；idea 点子 vs insight 洞见；inform 动词（inform sb of sth）vs information 名词，中文「通知」两用不可混 |
 
 
+扩展集（`tools/batch28.json`）补「频率与概括、言语与关系、行为与应对缺口层」。前二十七批后整库只有 `generally` 一个双重缺口。本批以它为锚，再补八个同族词：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 频率与概括 | `generally` `mostly` `alone` | generally 通常、可被反例推翻 vs essentially 本质 vs basically 概括要点；mostly 大部分、暗示例外 vs basically 抓要点；alone 独处的状态 vs only child 独生子女的身份 |
+| 言语与关系 | `talk` `write` `trust` | talk 来回闲聊 vs speak 正式单向；write 主语必须是人，物作主语「写着」用 say；trust 直接接宾语 vs rely 必带 on |
+| 行为与应对 | `attempt` `bear` `prevent` | attempt 书面试一次 vs try 口语试试看；bear 正式、常用于 can't bear vs put up with 口语长期容忍；prevent 事先防止 vs stop 当场拦下，二者都用 from doing |
+
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -288,6 +297,7 @@ node tools/sample.js --list tools/batch24.json --min-coverage 100  # 第二十�
 node tools/sample.js --list tools/batch25.json --min-coverage 100  # 第二十五批同样卡 100%
 node tools/sample.js --list tools/batch26.json --min-coverage 100  # 第二十六批同样卡 100%
 node tools/sample.js --list tools/batch27.json --min-coverage 100  # 第二十七批同样卡 100%
+node tools/sample.js --list tools/batch28.json --min-coverage 100  # 第二十八批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -438,7 +448,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`、`tools/batch22.json`、`tools/batch23.json`、`tools/batch24.json`、`tools/batch25.json`、`tools/batch26.json`、`tools/batch27.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`、`tools/batch22.json`、`tools/batch23.json`、`tools/batch24.json`、`tools/batch25.json`、`tools/batch26.json`、`tools/batch27.json`、`tools/batch28.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

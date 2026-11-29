@@ -1,0 +1,71 @@
+{
+  "headword": "attempt",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「伸手够高处的果子，试一次」——书面、强调试一次这个事实的动词是？",
+      "answer": "attempt",
+      "distractors": [
+        {
+          "word": "try",
+          "why_wrong": "try 口语且带「试试看行不行」的色彩；attempt 更书面"
+        },
+        {
+          "word": "manage",
+          "why_wrong": "manage to do 是成功做到，attempt 不保证成功"
+        },
+        {
+          "word": "succeed",
+          "why_wrong": "succeed 是成功，与 attempt 的「尝试」相反"
+        }
+      ],
+      "grading": [
+        "是否给出 attempt",
+        "是否体现书面试一次",
+        "是否与 try 的语域区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ to fix the machine himself.",
+      "answer": "attempted",
+      "distractors": [
+        {
+          "word": "tried",
+          "why_wrong": "tried 也成立但偏口语；这句书面叙述用 attempted 更贴切"
+        },
+        {
+          "word": "managed",
+          "why_wrong": "managed to fix 是成功修好，attempted to fix 只是尝试"
+        },
+        {
+          "word": "succeeded",
+          "why_wrong": "succeeded to fix 不成立；succeed 后接 in doing"
+        }
+      ],
+      "grading": [
+        "attempt to do 的结构",
+        "书面语域",
+        "不暗示成功"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他试图自己修好这台机器」，用 attempt。",
+      "answer": "He attempted to fix the machine himself.",
+      "distractors": [],
+      "grading": [
+        "attempted to do 的结构",
+        "尝试不保证成功",
+        "没有写成 managed"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

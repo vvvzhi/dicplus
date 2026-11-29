@@ -1,0 +1,106 @@
+{
+  "headword": "alone",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/əˈləʊn/",
+    "amE": "/əˈloʊn/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "frequency and generalization",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "with no other people present; not accompanied by anyone",
+      "definition_zh": "独自的、单独的（身边没有别人，与有无家人无关）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "live alone",
+          "all alone",
+          "leave sb alone",
+          "stand alone"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She lives alone in a small flat.",
+          "zh": "她独自住在一间小公寓里。",
+          "context": "居住"
+        },
+        {
+          "en": "He was alone in the office.",
+          "zh": "办公室里只有他一个人。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "live alone",
+        "all alone",
+        "leave sb alone",
+        "stand alone"
+      ],
+      "translation_type": "近义词",
+      "note": "the only child 是「独生子女」这个身份；alone 是「单独一个人」的状态，与有没有兄弟姐妹无关。an only child 可以很热闹，live alone 是独居。"
+    }
+  ],
+  "memory": {
+    "core_image": "屋子里只有一把椅子坐着人。",
+    "mnemonic": {
+      "text": "alone 的画面是「屋里只有一把椅子坐着人」——说的是此刻有没有人陪，不回答「家里有几个孩子」。_only child 是身份，alone 是状态。中文「一个人」两义通吃，英文按身份还是状态分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "by oneself",
+        "solitary",
+        "on one's own"
+      ],
+      "antonyms": [
+        "accompanied",
+        "together"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "lonely"
+      ],
+      "root_affix": "al-（全部）+ one（一个）"
+    },
+    "contrast": [
+      {
+        "with": "only",
+        "sense_id": "s1",
+        "distinction": "the only child 是「独生子女」这个身份；alone 是「单独一个人」的状态，与有没有兄弟姐妹无关。an only child 可以很热闹，live alone 是独居。",
+        "l1_interference": "*She is an alone child.* → She is an only child."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

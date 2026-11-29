@@ -1,0 +1,119 @@
+{
+  "headword": "talk",
+  "pos_forms": [
+    {
+      "form": "talked",
+      "tag": "past"
+    },
+    {
+      "form": "talking",
+      "tag": "ing"
+    },
+    {
+      "form": "talks",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/tɔːk/",
+    "amE": "/tɔːk/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "speech and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to have a conversation with someone, usually informal and often two-way",
+      "definition_zh": "交谈、聊天（随意、多来回）",
+      "register": [
+        "口语",
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "talk to sb",
+          "talk with sb",
+          "talk about sth",
+          "talk over"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We talked about the weather for an hour.",
+          "zh": "我们聊了一小时天气。",
+          "context": "闲聊"
+        },
+        {
+          "en": "Can I talk to you for a moment?",
+          "zh": "能跟你聊一下吗？",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "talk to sb",
+        "talk with sb",
+        "talk about sth",
+        "talk over"
+      ],
+      "translation_type": "近义词",
+      "note": "talk 是「交谈、聊天」，常不及物或接 to/with sb，语气随意；speak 更正式，强调单向说话或语言能力。「聊聊天」用 talk，「说英语」用 speak。"
+    }
+  ],
+  "memory": {
+    "core_image": "两个人面对面来回递话。",
+    "mnemonic": {
+      "text": "talk 的画面是「两人面对面来回递话」——有来有往，随意聊天。speak 是「一个人对着人说话」或「说某门语言」。中文「说」一个字，英文按有没有来回、正式不正式分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "chat",
+        "converse",
+        "speak"
+      ],
+      "antonyms": [
+        "listen"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "talkative"
+      ],
+      "root_affix": "talk（交谈，中古英语 talken）"
+    },
+    "contrast": [
+      {
+        "with": "speak",
+        "sense_id": "s1",
+        "distinction": "talk 是「交谈、聊天」，常不及物或接 to/with sb，语气随意；speak 更正式，强调单向说话或语言能力。「聊聊天」用 talk，「说英语」用 speak。",
+        "l1_interference": "*We spoke about the weather for an hour.*（想说「闲聊」）→ We talked about the weather for an hour."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

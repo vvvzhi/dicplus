@@ -1,0 +1,71 @@
+{
+  "headword": "bear",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「背上压着石头咬牙扛住」——正式、常用于否定句的「忍受」是？",
+      "answer": "bear",
+      "distractors": [
+        {
+          "word": "put up with",
+          "why_wrong": "put up with 更口语、强调长期容忍；bear 更正式且常用于 can't bear"
+        },
+        {
+          "word": "carry",
+          "why_wrong": "carry 是具体搬运，不表心理忍受"
+        },
+        {
+          "word": "stand",
+          "why_wrong": "stand 表忍受时偏口语，与 bear 的正式语域不同"
+        }
+      ],
+      "grading": [
+        "是否给出 bear",
+        "是否体现正式忍受",
+        "是否与 put up with 的语域区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I cannot ____ the thought of losing him.",
+      "answer": "bear",
+      "distractors": [
+        {
+          "word": "put up with",
+          "why_wrong": "put up with the thought 不自然；「一想到就受不了」用 can't bear the thought"
+        },
+        {
+          "word": "stand",
+          "why_wrong": "can't stand 虽能表受不了但偏口语，这句用 bear 更贴切"
+        },
+        {
+          "word": "tolerate",
+          "why_wrong": "tolerate the thought 语义弱，不表达强烈的情感承受"
+        }
+      ],
+      "grading": [
+        "can't bear the thought 的固定表达",
+        "正式语域",
+        "没有写成 put up with"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我一想到会失去他就受不了」，用 bear。",
+      "answer": "I cannot bear the thought of losing him.",
+      "distractors": [],
+      "grading": [
+        "cannot bear the thought 的结构",
+        "正式强烈情感",
+        "没有写成 put up with"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

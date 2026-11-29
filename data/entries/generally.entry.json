@@ -1,0 +1,111 @@
+{
+  "headword": "generally",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈdʒenrəli/",
+    "amE": "/ˈdʒenrəli/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "frequency and generalization",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "usually; in most cases, though exceptions are possible",
+      "definition_zh": "通常、一般而言（多数情况如此，允许例外）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "generally speaking",
+          "generally true",
+          "generally accepted",
+          "generally, ..."
+        ]
+      },
+      "examples": [
+        {
+          "en": "Generally, people prefer email to letters.",
+          "zh": "通常，人们更喜欢邮件而不是信件。",
+          "context": "陈述惯例"
+        },
+        {
+          "en": "The rule is generally accepted.",
+          "zh": "这条规则被普遍接受。",
+          "context": "书面"
+        }
+      ],
+      "chunks": [
+        "generally speaking",
+        "generally accepted",
+        "generally true",
+        "generally, ..."
+      ],
+      "translation_type": "近义词",
+      "note": "generally 指「通常、一般情况」（频率或惯例），basically 指「概括本质」，essentially 指「本质上」。前者可以被反例推翻，后两者说的是性质。"
+    }
+  ],
+  "memory": {
+    "core_image": "一张写着「多数如此」的统计表。",
+    "mnemonic": {
+      "text": "generally 的画面是「统计表上写着多数如此」——说的是频率，允许例外。basically 是「抓要点」，essentially 是「谈本质」。中文「一般来说/基本上/说到底」常混，英文按频率、概括、本质三件事分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "usually",
+        "typically",
+        "in general"
+      ],
+      "antonyms": [
+        "rarely"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "general"
+      ],
+      "root_affix": "general（普遍的）+ -ly"
+    },
+    "contrast": [
+      {
+        "with": "basically",
+        "sense_id": "s1",
+        "distinction": "generally 指「通常、一般情况」（频率或惯例），basically 指「概括本质」。Generally, people prefer email 是「通常如此」，可以被反例推翻；Basically, people prefer email 是「说到底」。",
+        "l1_interference": "*Generally, the system needs rebuilding.*（想说「说到底要重建」）→ Basically, the system needs rebuilding."
+      },
+      {
+        "with": "essentially",
+        "sense_id": "s1",
+        "distinction": "generally 指「通常」，可被反例推翻；essentially 指「本质上是」，说的是性质。Generally, people prefer email 是「通常」，Essentially, it is a data problem 是「本质」。",
+        "l1_interference": "*Generally, the system needs rebuilding.*（想说本质）→ Essentially, the system needs rebuilding."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+3+2+4+1)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
