@@ -1,0 +1,159 @@
+{
+  "headword": "passage",
+  "pos_forms": [
+    { "form": "passages", "tag": "plural" }
+  ],
+  "phonetics": {
+    "brE": "/ˈpæsɪdʒ/",
+    "amE": "/ˈpæsɪdʒ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "space and passage",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a narrow way that allows people to pass through, such as a corridor or an opening between things",
+      "definition_zh": "通道、通路（泛指任何供人穿行的空间）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a narrow passage",
+          "a secret passage",
+          "a passage between",
+          "walk along the passage"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There is a narrow passage behind the stairs.",
+          "zh": "楼梯后面有一条窄通道。",
+          "context": "描述建筑"
+        },
+        {
+          "en": "The children ran along the passage to the garden.",
+          "zh": "孩子们沿着通道跑到花园。",
+          "context": "日常叙述"
+        }
+      ],
+      "chunks": [
+        "a narrow passage",
+        "a secret passage",
+        "a passage between",
+        "walk along the passage"
+      ],
+      "translation_type": "近义词",
+      "note": "passage 泛指任何供人通过的空间，也可以是文章的一段；aisle 专指座位或货架之间的窄走道，corridor 是建筑物内或地理上的狭长带状空间。飞机上说 aisle seat，不说 passage seat。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a short section of a written text or piece of music",
+      "definition_zh": "段落、乐段（文章或乐曲的一小段）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a passage from",
+          "a famous passage",
+          "read a passage",
+          "a passage of the book"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She read a famous passage from the novel aloud.",
+          "zh": "她朗读写了小说里的一段名言。",
+          "context": "谈文学"
+        },
+        {
+          "en": "The passage describes a journey through the mountains.",
+          "zh": "这段文字描写了一次穿山旅行。",
+          "context": "谈文本"
+        }
+      ],
+      "chunks": [
+        "a passage from",
+        "a famous passage",
+        "read a passage",
+        "a passage of"
+      ],
+      "translation_type": "近义词",
+      "note": "文章的一段叫 passage，不必是完整段落（paragraph）；music 里也用 passage 指乐段。中文「段落」一个词，英文按语境分清 passage（文段/乐段）和 paragraph（排版段落）。"
+    }
+  ],
+  "memory": {
+    "core_image": "穿行的窄缝，也可是一段文字之路。",
+    "mnemonic": {
+      "text": "passage 来自 pass（通过），核心是「 passage 是供穿过的路」——空间上是窄通道，文字上是「穿过一段话」。aisle 只管座位货架之间，corridor 只管楼内长廊，passage 最泛。中文「通道/段落」两个义，英文靠 pass 这条线串起来。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "corridor",
+        "walkway",
+        "section"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "aisle",
+        "hallway"
+      ],
+      "derivatives": [
+        "pass"
+      ],
+      "root_affix": "pass（通过）+ -age（名词后缀，表场所或结果）"
+    },
+    "contrast": [
+      {
+        "with": "aisle",
+        "sense_id": "s1",
+        "distinction": "passage 泛指任何供人通过的空间，也可以是文章的一段；aisle 专指座位或货架之间的窄走道。飞机上永远说 aisle seat，不说 passage seat。",
+        "l1_interference": "*Would you like a window or passage seat?* → Would you like a window or aisle seat?"
+      },
+      {
+        "with": "corridor",
+        "sense_id": "s1",
+        "distinction": "passage 更泛，可指任何穿行的通路（含地下通道、书中段落）；corridor 一定是建筑物内或地理上的狭长带状空间。",
+        "l1_interference": "*The underground corridor connected the two platforms.*（地下通道）→ The underground passage connected the two platforms."
+      },
+      {
+        "with": "paragraph",
+        "sense_id": "s2",
+        "distinction": "文章的一段叫 passage，不必是排版上的完整段落（paragraph）；paragraph 是按换行缩进切分的单位。说「读一段话」用 read a passage，强调排版段落才用 paragraph。",
+        "l1_interference": "*The teacher asked us to read a paragraph from the novel aloud.*（只说一段文字）→ The teacher asked us to read a passage from the novel aloud."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+3+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

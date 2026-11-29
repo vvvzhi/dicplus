@@ -1,0 +1,111 @@
+{
+  "headword": "hallway",
+  "pos_forms": [
+    { "form": "hallways", "tag": "plural" }
+  ],
+  "phonetics": {
+    "brE": "/ˈhɔːlweɪ/",
+    "amE": "/ˈhɔːlweɪ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "space and passage",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a passage in a house or building, especially the one just inside the front door",
+      "definition_zh": "门厅、过道（尤指进门那段或家里的走廊，较口语）",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a hallway",
+          "down the hallway",
+          "in the hallway",
+          "the front hallway"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Leave your coat in the hallway.",
+          "zh": "把外套放在门厅里。",
+          "context": "居家"
+        },
+        {
+          "en": "She walked down the hallway to the kitchen.",
+          "zh": "她沿过道走到厨房。",
+          "context": "居家"
+        }
+      ],
+      "chunks": [
+        "in the hallway",
+        "down the hallway",
+        "the front hallway",
+        "a long hallway"
+      ],
+      "translation_type": "近义词",
+      "note": "hallway 更口语，多指进门那段门厅或家里的过道；corridor 更正式，用于学校、医院、办公楼这类长楼道。自己家说 hallway，办公楼说 corridor。"
+    }
+  ],
+  "memory": {
+    "core_image": "一进门那段窄窄的家用过道，放鞋和外套的地方。",
+    "mnemonic": {
+      "text": "hallway 拆开是 hall（厅）+ way（路），画面是「进门那段厅里的路」——居家、口语、短。corridor 是拉丁来源的正式词，用于学校医院的长楼道。中文「走廊/过道」不分场合，英文按家用还是公用、口语还是正式选词。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "corridor",
+        "passage",
+        "entryway"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "hall"
+      ],
+      "root_affix": "hall（厅）+ way（路）"
+    },
+    "contrast": [
+      {
+        "with": "corridor",
+        "sense_id": "s1",
+        "distinction": "hallway 更口语，多指进门那段门厅或家里的过道；corridor 更正式，用于学校、医院、办公楼这类长楼道。",
+        "l1_interference": "*There's a long hallway in the office building with twenty doors.* → There's a long corridor in the office building with twenty doors."
+      },
+      {
+        "with": "entryway",
+        "sense_id": "s1",
+        "distinction": "entryway 专指进门那一小块地方（放钥匙鞋子的入口区），hallway 是从门口延伸出去的过道。两者都口语，但范围不同。",
+        "l1_interference": "*Put the shoes in the entryway and walk down it to the kitchen.*（延伸的过道）→ Put the shoes in the entryway and walk down the hallway to the kitchen."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+4+3+4+2+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

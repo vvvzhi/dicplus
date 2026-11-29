@@ -1,0 +1,41 @@
+{
+  "headword": "anecdotal",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这个说法基于零散见闻，不是严谨研究」——形容词「个例的、轶事性的」，用哪个词？",
+      "answer": "anecdotal",
+      "distractors": [
+        { "word": "empirical", "why_wrong": "empirical 是系统观察测量，方向相反" },
+        { "word": "personal", "why_wrong": "personal 只是个人的，不强调证据不可靠" },
+        { "word": "anecdote", "why_wrong": "anecdote 是名词轶事，此处需要形容词" }
+      ],
+      "grading": ["是否给出 anecdotal", "零散见闻、不可推广", "与 empirical 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The claim is based on ____ evidence, not a proper study.",
+      "answer": "anecdotal",
+      "distractors": [
+        { "word": "empirical", "why_wrong": "empirical evidence 是系统证据，与 not a proper study 矛盾" },
+        { "word": "personal", "why_wrong": "personal evidence 不是常用搭配" },
+        { "word": "anecdote", "why_wrong": "anecdote 是名词，不能修饰 evidence" }
+      ],
+      "grading": ["anecdotal evidence", "不可推广的见闻", "与 empirical 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说他的叙述生动但基本是个人见闻，用 anecdotal。",
+      "answer": "His account was vivid but largely anecdotal.",
+      "distractors": [],
+      "grading": ["be largely anecdotal", "零散见闻义", "与 empirical 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

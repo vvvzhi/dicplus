@@ -59,6 +59,7 @@ tools/batch16.json           扩展集词表（9 词 / 4 维度：数量表达�
 tools/batch17.json           扩展集词表（9 词 / 4 维度：状态与结果、方式与研究、因果与影响、规则与走向）
 tools/batch18.json           扩展集词表（9 词 / 4 维度：范围与容纳、方式与模式、情感与传达、社会与制度）
 tools/batch19.json           扩展集词表（9 词 / 4 维度：形态与词性、空间与陈设、认知与论证、责任与归属）
+tools/batch20.json           扩展集词表（9 词 / 3 维度：空间与通道、认知与证据、语法与搭配）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -86,6 +87,7 @@ node tools/sample.js --list tools/batch16.json --min-coverage 100  # 第十六�
 node tools/sample.js --list tools/batch17.json --min-coverage 100  # 第十七批 9 词
 node tools/sample.js --list tools/batch18.json --min-coverage 100  # 第十八批 9 词
 node tools/sample.js --list tools/batch19.json --min-coverage 100  # 第十九批 9 词
+node tools/sample.js --list tools/batch20.json --min-coverage 100  # 第二十批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -97,9 +99,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十一条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样二十二条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -121,7 +123,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（三十二处值得注意的地方）
+## 设计取舍（三十三处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -495,6 +497,21 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     hypothesis 摆出来等检验；awareness 是知道有这么回事，insight 在临床特指承认自己有病。
     第五条是**责任名词靠介词分工**：accountable to sb for sth（向谁、为什么），
     *accountable of / on* 都错；它比 responsible 更强调向权威解释并接受后果。
+
+
+33. **通道词的泛与专，认知词的信与疑** 第二十批
+    按缺得最多优先补了九个词，整库最高缺口降到 1：`passage` / `hallway` /
+    `inside` / `evident` / `anecdotal` / `intuition` /
+    `consciousness` / `because of` / `instead of`。
+    第一条是**通道词看两侧与范围**：passage 最泛（通路或文段），aisle 只管座位货架之间，
+    corridor 是楼内长廊，hallway 是家里口语门厅。inside 是物理内部，within 是抽象不越界
+    （within budget 不说 inside budget）。
+    第二条是**认知词按「证据强度」分层**：evidence 名词 / evident 形容词，拼写 -ence / -ent；
+    anecdotal 是零散见闻不能推广，empirical 是系统测量；intuition 是不经推理的感觉（对错未知），
+    insight 是看穿结构后的深刻理解；consciousness 是清醒状态或整体观念，awareness 是知道具体一件事。
+    第三条是**语法短语看后面接什么**：because 接从句，because of 接名词短语；
+    without doing 是没做，instead of doing 是用另一件事替代——中文「因为」「没」在口语里都轻，
+    英文靠后面成分和介词切开。
 
 ## 扩展方向
 

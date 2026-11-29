@@ -1,0 +1,151 @@
+{
+  "headword": "consciousness",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈkɒnʃəsnəs/",
+    "amE": "/ˈkɑːnʃəsnəs/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "evidence and cognition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the state of being awake and aware of your surroundings",
+      "definition_zh": "清醒、有意识（生理心理状态）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "lose consciousness",
+          "regain consciousness",
+          "be unconscious",
+          "consciousness of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He lost consciousness after the accident.",
+          "zh": "事故后他失去了意识。",
+          "context": "医疗"
+        },
+        {
+          "en": "She regained consciousness a few minutes later.",
+          "zh": "几分钟后她苏醒过来。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "lose consciousness",
+        "regain consciousness",
+        "full consciousness",
+        "be unconscious"
+      ],
+      "translation_type": "近义词",
+      "note": "consciousness 是清醒、有意识的生理心理状态（lose consciousness），或指整体意识形态；awareness 是知道某件具体事。可以说 awareness of the problem，不说 *consciousness of the problem*。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person's ideas and beliefs about something, considered as a whole",
+      "definition_zh": "意识、观念（指整体的思想观念体系）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "class consciousness",
+          "political consciousness",
+          "social consciousness",
+          "raise consciousness"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The movement raised political consciousness among workers.",
+          "zh": "这场运动提高了工人的政治意识。",
+          "context": "谈社会"
+        },
+        {
+          "en": "Class consciousness shaped how they saw the economy.",
+          "zh": "阶级意识影响了他们看待经济的方式。",
+          "context": "谈观念"
+        }
+      ],
+      "chunks": [
+        "class consciousness",
+        "political consciousness",
+        "social consciousness",
+        "raise consciousness"
+      ],
+      "translation_type": "近义词",
+      "note": "意识流、阶级意识这类「整体观念体系」用 consciousness；知道某件具体事用 awareness。中文「意识」一个词盖两层，英文靠语境与搭配分开。"
+    }
+  ],
+  "memory": {
+    "core_image": "一盏灯：亮着是清醒，照见观念是意识形态。",
+    "mnemonic": {
+      "text": "consciousness 的核心是「有意识」这盏灯：生理上亮着（lose / regain consciousness），观念上照见一整套想法（class consciousness）。awareness 是「知道某件具体事」，是灯下的一件物品。中文「意识」一个词盖两层，英文靠搭配分开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "awareness",
+        "perception",
+        "sentience"
+      ],
+      "antonyms": [
+        "unconsciousness"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "conscious",
+        "unconscious"
+      ],
+      "root_affix": "con-（共同）+ sci（知道）+ -ous + -ness（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "awareness",
+        "sense_id": "s1",
+        "distinction": "consciousness 是「清醒、有意识」的生理心理状态（lose consciousness），或指整体意识形态；awareness 是知道某件具体事。可以说 awareness of the problem，不说 *consciousness of the problem*。",
+        "l1_interference": "*He regained awareness after the operation.*（醒过来）→ He regained consciousness after the operation."
+      },
+      {
+        "with": "awareness",
+        "sense_id": "s2",
+        "distinction": "指整体观念体系时用 consciousness（class consciousness / political consciousness），指知道某件具体事用 awareness（awareness of the problem）。中文「意识」一词盖两层，英文靠搭配分开。",
+        "l1_interference": "*Workers developed a strong class awareness of their rights.*（阶级意识）→ Workers developed a strong class consciousness."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+4+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

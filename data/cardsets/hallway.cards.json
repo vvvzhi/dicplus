@@ -1,0 +1,41 @@
+{
+  "headword": "hallway",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「把外套放在门厅里」——进门那段较口语的家用过道，用哪个词？",
+      "answer": "hallway",
+      "distractors": [
+        { "word": "corridor", "why_wrong": "corridor 更正式，用于办公楼医院的长楼道" },
+        { "word": "passage", "why_wrong": "passage 泛指通道，不专指家门口那段" },
+        { "word": "entryway", "why_wrong": "entryway 只指进门那一小块地方，不含延伸过道" }
+      ],
+      "grading": ["是否给出 hallway", "家用口语过道", "与 corridor 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Leave your coat in the ____.",
+      "answer": "hallway",
+      "distractors": [
+        { "word": "corridor", "why_wrong": "自己家门厅不用正式的 corridor" },
+        { "word": "passage", "why_wrong": "in the passage 太泛，不指家门口" },
+        { "word": "entryway", "why_wrong": "放外套的延伸过道常用 hallway" }
+      ],
+      "grading": ["in the hallway", "家用门厅", "与 corridor 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她沿过道走到厨房，用 hallway。",
+      "answer": "She walked down the hallway to the kitchen.",
+      "distractors": [],
+      "grading": ["down the hallway", "家用过道", "与 corridor 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

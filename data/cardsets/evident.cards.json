@@ -1,0 +1,41 @@
+{
+  "headword": "evident",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「显然她工作太辛苦了」——形容词「明显的」，用哪个词？",
+      "answer": "evident",
+      "distractors": [
+        { "word": "evidence", "why_wrong": "evidence 是名词证据，此处需要形容词" },
+        { "word": "obvious", "why_wrong": "obvious 语气更强、口语化，evident 更正式" },
+        { "word": "evidently", "why_wrong": "evidently 是副词，此处是表语形容词" }
+      ],
+      "grading": ["是否给出 evident", "形容词词性", "与 evidence 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It is ____ that she has been working too hard.",
+      "answer": "evident",
+      "distractors": [
+        { "word": "evidence", "why_wrong": "it is 后接形容词，不用名词 evidence" },
+        { "word": "evidently", "why_wrong": "it is evidently that 语法不通" },
+        { "word": "obvious", "why_wrong": "obvious 语气更强偏口语，此处正式推断用 evident" }
+      ],
+      "grading": ["it is evident that", "形容词用法", "与 evidence 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说他的声音里明显带着疲惫，用 evident。",
+      "answer": "The strain was evident in his voice.",
+      "distractors": [],
+      "grading": ["be evident in", "明显含义", "与 evidence 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "headword": "instead of",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她没告别就直接走了（用离开代替告别）」——表替代的短语，用哪个？",
+      "answer": "instead of",
+      "distractors": [
+        { "word": "without", "why_wrong": "without 是根本没做，没有替代发生" },
+        { "word": "rather than", "why_wrong": "rather than 表偏好取舍，不强调实际替代" },
+        { "word": "instead", "why_wrong": "instead 是副词，不能直接接 saying goodbye" }
+      ],
+      "grading": ["是否给出 instead of", "替代含义", "与 without 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She left ____ saying goodbye.（用离开代替了告别）",
+      "answer": "instead of",
+      "distractors": [
+        { "word": "without", "why_wrong": "without saying goodbye 是什么都没说，不含替代" },
+        { "word": "rather than", "why_wrong": "rather than saying goodbye 表偏好，不强调已发生的替代" },
+        { "word": "instead", "why_wrong": "instead 是副词，不能直接接动名词" }
+      ],
+      "grading": ["instead of doing", "替代含义", "与 without 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说喝茶代替咖啡，用 instead of。",
+      "answer": "Have tea instead of coffee.",
+      "distractors": [],
+      "grading": ["instead of + 名词", "替代含义", "与 rather than 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

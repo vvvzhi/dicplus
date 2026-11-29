@@ -1,0 +1,41 @@
+{
+  "headword": "because of",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「比赛因为下雨取消了」——后面只接名词短语的「因为」，用哪个短语？",
+      "answer": "because of",
+      "distractors": [
+        { "word": "because", "why_wrong": "because 后面要接完整从句，不接名词短语" },
+        { "word": "due to", "why_wrong": "due to 更正式且常作表语，此处状语用 because of" },
+        { "word": "as", "why_wrong": "as 作连词也接从句，不接名词" }
+      ],
+      "grading": ["是否给出 because of", "后接名词短语", "与 because 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The match was cancelled ____ the rain.",
+      "answer": "because of",
+      "distractors": [
+        { "word": "because", "why_wrong": "the rain 是名词短语，不是从句，不能用 because" },
+        { "word": "because of it rained", "why_wrong": "because of 后不能接句子 it rained" },
+        { "word": "due to", "why_wrong": "due to 多作表语，此处状语常用 because of" }
+      ],
+      "grading": ["because of + 名词", "介词短语", "与 because 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她因为所有的工作而累了，用 because of。",
+      "answer": "She was tired because of all the work.",
+      "distractors": [],
+      "grading": ["because of + 名词短语", "原因含义", "与 because 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

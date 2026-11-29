@@ -1,0 +1,109 @@
+{
+  "headword": "inside",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌɪnˈsaɪd/",
+    "amE": "/ˌɪnˈsaɪd/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "space and passage",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "in or into a container, building, or physical space",
+      "definition_zh": "在……里面（物理空间内部）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "inside the box",
+          "inside the house",
+          "go inside",
+          "inside out"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The keys are inside the box.",
+          "zh": "钥匙在盒子里。",
+          "context": "找东西"
+        },
+        {
+          "en": "It's cold outside—let's go inside.",
+          "zh": "外面冷——我们进去吧。",
+          "context": "日常对话"
+        }
+      ],
+      "chunks": [
+        "inside the box",
+        "inside the house",
+        "go inside",
+        "inside out"
+      ],
+      "translation_type": "近义词",
+      "note": "inside 是物理上的在里面（inside the box），within 更多是抽象的「不越界」（within the law / within reach / within budget）。说「在预算内」用 within budget，说「在盒子里」用 inside the box。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个盒子，东西被四面墙围在中间。",
+    "mnemonic": {
+      "text": "inside = in（在）+ side（边），画面是「在四边之内」——纯物理空间：inside the box / inside the house。within 也是「在……之内」，但常用于抽象边界：within the law（合法范围内）、within budget（不超预算）。中文「在里面」既说盒子也说预算，英文靠 inside / within 分开。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "within",
+        "in",
+        "indoors"
+      ],
+      "antonyms": [
+        "outside"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "in（在……里）+ side（边、侧）"
+    },
+    "contrast": [
+      {
+        "with": "within",
+        "sense_id": "s1",
+        "distinction": "inside 是物理上的「在里面」（inside the box），within 更多是抽象的「不越界」（within the law / within reach / within budget）。说「在预算内」用 within budget，说「在盒子里」用 inside the box。",
+        "l1_interference": "*We must stay inside budget.* → We must stay within budget. / The keys are inside the box."
+      },
+      {
+        "with": "indoors",
+        "sense_id": "s1",
+        "distinction": "indoors 是副词，表示「在室内」（come indoors），不接名词；inside 可作介词接宾语（inside the box）。说「在盒子里」不能用 indoors。",
+        "l1_interference": "*The keys are indoors the box.* → The keys are inside the box."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+4+2+4+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

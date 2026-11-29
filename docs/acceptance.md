@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×14 = 224 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×15 = 233 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -163,6 +163,15 @@
 | 责任与归属 | `accountable` | accountable to sb for sth（向谁、为什么），*accountable of / on* 都错；比 responsible 更强调向权威解释并接受后果，常搭配 held accountable |
 
 
+扩展集（`tools/batch20.json`）补「通道、认知证据与语法搭配缺口层」。前十九批按缺得最多优先补完了实词主干、功能词、短语动词、高频辨析词、抽象名词、范围方式制度词与形态认知词，整库剩余最高缺口降到 1（passage）。本批选这九个成体系的词：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 空间与通道 | `passage` `hallway` `inside` | passage 最泛（通路或文段），aisle 只管座位货架之间，corridor 是楼内长廊，hallway 是家里口语门厅；inside 是物理内部，within 是抽象不越界（within budget 不说 inside budget） |
+| 认知与证据 | `evident` `anecdotal` `intuition` `consciousness` | evidence 名词 / evident 形容词（-ence / -ent）；anecdotal 零散见闻 vs empirical 系统测量；intuition 直觉（对错未知）vs insight 洞察；consciousness 清醒状态或整体观念 vs awareness 知道具体事 |
+| 语法与搭配 | `because of` `instead of` | because 接从句，because of 接名词短语；without doing 是没做，instead of doing 是用另一件事替代——中文「因为」「没」口语里轻，英文靠后面成分和介词切开 |
+
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -208,6 +217,7 @@ node tools/sample.js --list tools/batch16.json --min-coverage 100  # 第十六�
 node tools/sample.js --list tools/batch17.json --min-coverage 100  # 第十七批同样卡 100%
 node tools/sample.js --list tools/batch18.json --min-coverage 100  # 第十八批同样卡 100%
 node tools/sample.js --list tools/batch19.json --min-coverage 100  # 第十九批同样卡 100%
+node tools/sample.js --list tools/batch20.json --min-coverage 100  # 第二十批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -358,7 +368,7 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0

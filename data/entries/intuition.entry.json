@@ -1,0 +1,113 @@
+{
+  "headword": "intuition",
+  "pos_forms": [
+    { "form": "intuitive", "tag": "adj." }
+  ],
+  "phonetics": {
+    "brE": "/ˌɪntjuˈɪʃn/",
+    "amE": "/ˌɪntuˈɪʃn/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "evidence and cognition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the ability to know or feel something directly, without reasoning or evidence",
+      "definition_zh": "直觉（不经推理的直接感觉，对错未知）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "have an intuition",
+          "by intuition",
+          "my intuition tells me",
+          "a strong intuition"
+        ]
+      },
+      "examples": [
+        {
+          "en": "My intuition tells me something is wrong.",
+          "zh": "我的直觉告诉我有点不对劲。",
+          "context": "日常表达"
+        },
+        {
+          "en": "She knew by intuition that he was lying.",
+          "zh": "她凭直觉知道他在撒谎。",
+          "context": "描述判断"
+        }
+      ],
+      "chunks": [
+        "have an intuition",
+        "by intuition",
+        "my intuition tells me",
+        "a strong intuition"
+      ],
+      "translation_type": "等义词",
+      "note": "intuition 是不经推理的直接感觉（对错未知）；insight 是看穿结构之后的深刻理解（通常能被论证）。中文「直觉」对 intuition，「洞察」对 insight，不能互换。"
+    }
+  ],
+  "memory": {
+    "core_image": "心里直接冒出一个答案，没走推理那条路。",
+    "mnemonic": {
+      "text": "intuition 的画面是「答案直接蹦出来，中间没有推理步骤」——来得快，但对错没保障。insight 是「看穿结构后的深刻理解」，通常能讲出道理。中文「直觉/洞察」分得清，英文 intuition / insight 不能互换。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "instinct",
+        "insight",
+        "hunch"
+      ],
+      "antonyms": [
+        "reasoning"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "intuitive"
+      ],
+      "root_affix": "in-（向内）+ tuit（看、注视）+ -ion（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "insight",
+        "sense_id": "s1",
+        "distinction": "intuition 是不经推理的直接感觉（对错未知）；insight 是看穿结构之后的深刻理解（通常能被论证）。中文「直觉」对 intuition，「洞察」对 insight，不能互换。",
+        "l1_interference": "*After studying the data for weeks, she had an intuition about the cause.*（深刻理解）→ After studying the data for weeks, she had an insight into the cause."
+      },
+      {
+        "with": "instinct",
+        "sense_id": "s1",
+        "distinction": "instinct 是生物本能（ Birds build nests by instinct），不依赖经验；intuition 是凭经验积累、但说不清过程的直接判断。中文「本能/直觉」常混，英文看是天生还是会后的「说不清」。",
+        "l1_interference": "*Birds build nests by intuition.*（本能）→ Birds build nests by instinct."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+3+3+3+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

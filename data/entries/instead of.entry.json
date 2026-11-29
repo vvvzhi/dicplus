@@ -1,0 +1,111 @@
+{
+  "headword": "instead of",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪnˈsted əv/",
+    "amE": "/ɪnˈsted əv/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "causality and grammar",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "as an alternative to someone or something; in place of",
+      "definition_zh": "而不是、代替（做了另一件事来替代）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "instead of + 名词",
+          "instead of doing",
+          "instead of him",
+          "instead of going"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She left instead of saying goodbye.",
+          "zh": "她没告别就直接走了（用离开代替了告别）。",
+          "context": "谈替代行为"
+        },
+        {
+          "en": "Have tea instead of coffee.",
+          "zh": "喝茶代替咖啡。",
+          "context": "日常对话"
+        }
+      ],
+      "chunks": [
+        "instead of doing",
+        "instead of him",
+        "instead of going",
+        "instead of + 名词"
+      ],
+      "translation_type": "近义词",
+      "note": "without doing 是没做这件事，instead of doing 是做了另一件事来替代。She left without saying goodbye（什么都没说）vs She left instead of saying goodbye（用离开代替了告别）。中文「没」与「而不是」在口语里都轻，英文区分清楚。"
+    }
+  ],
+  "memory": {
+    "core_image": "岔路口：一条路没走，改走另一条——替代发生了。",
+    "mnemonic": {
+      "text": "instead of 的核心是「替代」——做了 B 来替掉 A。without 是「根本没做 A」，没有替代。She left without saying goodbye 是啥也没说，She left instead of saying goodbye 是用离开代替了告别。中文「没」和「而不是」口语里都轻，英文靠 instead of / without 分清楚。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "rather than",
+        "in place of",
+        "instead"
+      ],
+      "antonyms": [
+        "as well as"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "instead"
+      ],
+      "root_affix": "in（在）+ stead（位置、替代）+ of（介词）"
+    },
+    "contrast": [
+      {
+        "with": "without",
+        "sense_id": "s1",
+        "distinction": "without doing 是「没做这件事」，instead of doing 是「做了另一件事来替代」。She left without saying goodbye（什么都没说）vs She left instead of saying goodbye（用离开代替了告别）。中文「没」与「而不是」在口语里都轻，英文区分清楚。",
+        "l1_interference": "*She left without saying goodbye, so she said nothing.*（想说「用离开代替告别」）→ She left instead of saying goodbye."
+      },
+      {
+        "with": "rather than",
+        "sense_id": "s1",
+        "distinction": "rather than 表「而非」，强调取舍偏好，可接平行成分；instead of 表「代替」，强调 B 顶替了 A。I'd like tea rather than coffee（偏好）vs I had tea instead of coffee（实际喝茶替了咖啡）。",
+        "l1_interference": "*I'd like tea instead of coffee.*（表达偏好，还没发生）→ I'd like tea rather than coffee."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+2+3+4+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

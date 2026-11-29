@@ -1,0 +1,41 @@
+{
+  "headword": "inside",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「钥匙在盒子里」——物理空间内部，用哪个词？",
+      "answer": "inside",
+      "distractors": [
+        { "word": "within", "why_wrong": "within 偏抽象不越界（within budget），不用于盒子" },
+        { "word": "indoors", "why_wrong": "indoors 是副词在室内，不能接 the box" },
+        { "word": "in", "why_wrong": "in 也可表在里面，但此处强调内部空间用 inside" }
+      ],
+      "grading": ["是否给出 inside", "物理内部", "与 within 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The keys are ____ the box.",
+      "answer": "inside",
+      "distractors": [
+        { "word": "within", "why_wrong": "within 偏抽象边界，具体盒子用 inside" },
+        { "word": "indoors", "why_wrong": "indoors 是在室内，不能接 the box" },
+        { "word": "in", "why_wrong": "in 也可表在里面，此处强调内部用 inside" }
+      ],
+      "grading": ["inside the box", "物理内部", "与 within 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说外面冷、我们进去吧，用 inside。",
+      "answer": "It's cold outside—let's go inside.",
+      "distractors": [],
+      "grading": ["go inside", "物理内外", "与 indoors 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

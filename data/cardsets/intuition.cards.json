@@ -1,0 +1,41 @@
+{
+  "headword": "intuition",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我的直觉告诉我有点不对劲」——不经推理的直接感觉，用哪个词？",
+      "answer": "intuition",
+      "distractors": [
+        { "word": "insight", "why_wrong": "insight 是看穿结构后的深刻理解，能论证" },
+        { "word": "instinct", "why_wrong": "instinct 是生物本能，不依赖经验" },
+        { "word": "reasoning", "why_wrong": "reasoning 是推理，与直觉相反" }
+      ],
+      "grading": ["是否给出 intuition", "不经推理的感觉", "与 insight 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "My ____ tells me something is wrong.",
+      "answer": "intuition",
+      "distractors": [
+        { "word": "insight", "why_wrong": "insight 搭配 into，不说 my insight tells me" },
+        { "word": "instinct", "why_wrong": "instinct 是天生本能，此处是凭经验说不清的直接判断" },
+        { "word": "intuitive", "why_wrong": "intuitive 是形容词，此处需要名词" }
+      ],
+      "grading": ["my intuition tells me", "直觉含义", "与 insight 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说她凭直觉知道他在撒谎，用 by intuition。",
+      "answer": "She knew by intuition that he was lying.",
+      "distractors": [],
+      "grading": ["by intuition", "直觉含义", "与 insight 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

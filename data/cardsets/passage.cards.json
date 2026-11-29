@@ -1,0 +1,76 @@
+{
+  "headword": "passage",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「楼梯后面有一条窄通道」——泛指供人穿行的空间，用哪个词？",
+      "answer": "passage",
+      "distractors": [
+        { "word": "aisle", "why_wrong": "aisle 专指座位或货架之间的走道" },
+        { "word": "corridor", "why_wrong": "corridor 是建筑物内的长廊，不泛指窄通道" },
+        { "word": "hallway", "why_wrong": "hallway 偏家里的门厅过道" }
+      ],
+      "grading": ["是否给出 passage", "泛指穿行空间", "与 aisle/corridor 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There is a narrow ____ behind the stairs.",
+      "answer": "passage",
+      "distractors": [
+        { "word": "aisle", "why_wrong": "楼梯后不是座位货架区，不用 aisle" },
+        { "word": "section", "why_wrong": "section 是部分或文段，不指通道" },
+        { "word": "hallway", "why_wrong": "hallway 是家里门厅过道，此处泛指窄通道" }
+      ],
+      "grading": ["a narrow passage", "空间通道义", "与 aisle 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说地下通道连接两个月台，用 passage。",
+      "answer": "The underground passage connected the two platforms.",
+      "distractors": [],
+      "grading": ["underground passage", "通道含义", "与 corridor 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她朗读写了小说里的一段名言」——文章或乐曲的一小段，用哪个词？",
+      "answer": "passage",
+      "distractors": [
+        { "word": "paragraph", "why_wrong": "paragraph 是排版段落，passage 是文段不必按排版切" },
+        { "word": "section", "why_wrong": "section 是章节或部分，范围更大" },
+        { "word": "corridor", "why_wrong": "corridor 只指建筑通道，不指文字" }
+      ],
+      "grading": ["是否给出 passage", "文段乐段义", "与 paragraph 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She read a famous ____ from the novel aloud.",
+      "answer": "passage",
+      "distractors": [
+        { "word": "paragraph", "why_wrong": "famous passage 指名段，不强调排版段落" },
+        { "word": "chapter", "why_wrong": "chapter 是整章，比一段大得多" },
+        { "word": "corridor", "why_wrong": "corridor 不指文字" }
+      ],
+      "grading": ["a passage from", "文段义", "与 paragraph 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说这段文字描写了一次穿山旅行，用 passage。",
+      "answer": "The passage describes a journey through the mountains.",
+      "distractors": [],
+      "grading": ["passage 作主语", "文段义", "与 paragraph 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "headword": "consciousness",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「事故后他失去了意识」——清醒、有意识的生理状态，用哪个词？",
+      "answer": "consciousness",
+      "distractors": [
+        { "word": "awareness", "why_wrong": "awareness 是知道某件具体事，不是清醒状态" },
+        { "word": "perception", "why_wrong": "perception 是感官知觉，不指清醒与否" },
+        { "word": "conscience", "why_wrong": "conscience 是良心，拼写相近但意思不同" }
+      ],
+      "grading": ["是否给出 consciousness", "生理清醒状态", "与 awareness 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She regained ____ a few minutes later.",
+      "answer": "consciousness",
+      "distractors": [
+        { "word": "awareness", "why_wrong": " regain awareness 不指从昏迷中醒来" },
+        { "word": "conscience", "why_wrong": "conscience 是良心，不能 regain 表苏醒" },
+        { "word": "conscious", "why_wrong": "conscious 是形容词，此处需要名词" }
+      ],
+      "grading": ["regain consciousness", "苏醒含义", "与 awareness 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说他失去了意识，用 lose consciousness。",
+      "answer": "He lost consciousness after the accident.",
+      "distractors": [],
+      "grading": ["lose consciousness", "生理状态", "与 awareness 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这场运动提高了工人的政治意识」——整体的思想观念体系，用哪个词？",
+      "answer": "consciousness",
+      "distractors": [
+        { "word": "awareness", "why_wrong": "awareness 指知道某件具体事，不是整体观念" },
+        { "word": "conscience", "why_wrong": "conscience 是良心，不指观念体系" },
+        { "word": "perception", "why_wrong": "perception 是看法知觉，范围不同" }
+      ],
+      "grading": ["是否给出 consciousness", "整体观念体系", "与 awareness 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The movement raised political ____ among workers.",
+      "answer": "consciousness",
+      "distractors": [
+        { "word": "awareness", "why_wrong": "political awareness 指知道政治信息，不如 consciousness 表整体观念" },
+        { "word": "conscience", "why_wrong": "political conscience 不是常用搭配" },
+        { "word": "conscious", "why_wrong": "conscious 是形容词，此处需要名词" }
+      ],
+      "grading": ["political consciousness", "观念体系义", "与 awareness 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说阶级意识影响了他们看经济的方式，用 consciousness。",
+      "answer": "Class consciousness shaped how they saw the economy.",
+      "distractors": [],
+      "grading": ["class consciousness", "观念体系义", "与 awareness 区分"],
+      "conceal_until_answer": true
+    }
+  ]
+}

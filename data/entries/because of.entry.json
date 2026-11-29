@@ -1,0 +1,107 @@
+{
+  "headword": "because of",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/bɪˈkɒz əv/",
+    "amE": "/bɪˈkɔːz əv/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "causality and grammar",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "for the reason of; because something exists or happens",
+      "definition_zh": "因为、由于（后面只接名词或名词短语）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "because of + 名词",
+          "because of the fact that",
+          "because of this",
+          "because of sth doing"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The match was cancelled because of the rain.",
+          "zh": "比赛因为下雨取消了。",
+          "context": "谈原因"
+        },
+        {
+          "en": "She was tired because of all the work.",
+          "zh": "她因为所有的工作而累了。",
+          "context": "谈原因"
+        }
+      ],
+      "chunks": [
+        "because of the rain",
+        "because of this",
+        "because of the fact that",
+        "because of + 名词短语"
+      ],
+      "translation_type": "近义词",
+      "note": "because 后面接完整从句（主语 + 谓语），because of 后面只接名词或名词短语。中文「因为下雨」一个短语，英文看后面有没有主谓：有主谓用 because（because it rained），没有就用 because of（because of the rain）。"
+    }
+  ],
+  "memory": {
+    "core_image": "两扇门：一扇只让名词进，一扇让整个句子进。",
+    "mnemonic": {
+      "text": "because 与 because of 的区别是「后面跟什么」：because 后面是完整从句（because it rained，有主谓），because of 后面是名词短语（because of the rain，没主谓）。中文「因为下雨」看着像短语，英文必须判断后面有没有主谓。记住 of 是介词，介词后面只接名词性成分。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "because",
+        "due to",
+        "owing to"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "because（因为）+ of（介词）"
+    },
+    "contrast": [
+      {
+        "with": "because",
+        "sense_id": "s1",
+        "distinction": "because 后面接完整从句（主语 + 谓语），because of 后面只接名词或名词短语。中文「因为下雨」一个短语，英文看后面有没有主谓：有主谓用 because，没有就用 because of。",
+        "l1_interference": "*The match was cancelled because of it rained.* → The match was cancelled because it rained. / because of the rain."
+      },
+      {
+        "with": "due to",
+        "sense_id": "s1",
+        "distinction": "due to 与 because of 都接名词短语，但 due to 更正式，常作表语（The delay was due to traffic）；because of 作状语更常见。口语里 because of 更自然。",
+        "l1_interference": "*The delay was because of traffic.*（正式书面表语）→ The delay was due to traffic."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+2+3+4+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
