@@ -1,0 +1,71 @@
+{
+  "headword": "habit",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「每天早上手自动伸向咖啡杯」——已定型、可好可坏的行为模式是？",
+      "answer": "habit",
+      "distractors": [
+        {
+          "word": "tendency",
+          "why_wrong": "tendency 是不自觉的倾向，常带轻微负面，未要求定型"
+        },
+        {
+          "word": "routine",
+          "why_wrong": "routine 强调按固定流程走，不强调不知不觉"
+        },
+        {
+          "word": "custom",
+          "why_wrong": "custom 是群体习俗，不是个人行为模式"
+        }
+      ],
+      "grading": [
+        "是否给出 habit",
+        "是否体现已定型",
+        "是否与 tendency 的未定型区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He has a bad ____ of smoking.",
+      "answer": "habit",
+      "distractors": [
+        {
+          "word": "tendency",
+          "why_wrong": "a bad tendency of smoking 不自然；抽烟是成型的习惯，用 habit"
+        },
+        {
+          "word": "routine",
+          "why_wrong": "a bad routine of smoking 搭配不地道"
+        },
+        {
+          "word": "custom",
+          "why_wrong": "custom 指群体传统，不用于个人的抽烟行为"
+        }
+      ],
+      "grading": [
+        "a bad habit of",
+        "已定型行为",
+        "没有写成 tendency"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他有抽烟的坏习惯」，用 habit。",
+      "answer": "He has a bad habit of smoking.",
+      "distractors": [],
+      "grading": [
+        "a bad habit of",
+        "习惯义",
+        "没有写成 tendency"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

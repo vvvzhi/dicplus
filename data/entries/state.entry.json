@@ -1,0 +1,118 @@
+{
+  "headword": "state",
+  "pos_forms": [
+    {
+      "form": "stated",
+      "tag": "past"
+    },
+    {
+      "form": "stating",
+      "tag": "ing"
+    },
+    {
+      "form": "states",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/steɪt/",
+    "amE": "/steɪt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "advocacy and statement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to say or write something clearly and formally, presented as fact rather than as a contested claim",
+      "definition_zh": "陈述、说明（中性正式地说出，视为事实而非待证主张）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "state the facts",
+          "state clearly",
+          "as stated above",
+          "state that"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The report stated the facts clearly.",
+          "zh": "报告清楚地陈述了事实。",
+          "context": "报告"
+        },
+        {
+          "en": "Please state your name and address.",
+          "zh": "请说明姓名和住址。",
+          "context": "表格"
+        }
+      ],
+      "chunks": [
+        "state the facts",
+        "state clearly",
+        "as stated above",
+        "state that"
+      ],
+      "translation_type": "近义词",
+      "note": "state 是「陈述、说明」，中性且正式，不含「可能被质疑」的意味；claim 隐含「有人不信、需要证据」。"
+    }
+  ],
+  "memory": {
+    "core_image": "一份盖了章的公文，第一行写着「现说明如下」。",
+    "mnemonic": {
+      "text": "state 的画面是「公文第一行写现说明如下」——中性、正式、当事实讲。claim 是「他声称」，背后有人不信、等着要证据。中文「说」两个都盖，英文看听的人信不信。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "declare",
+        "say",
+        "set out"
+      ],
+      "antonyms": [
+        "imply"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "statement"
+      ],
+      "root_affix": "stat（站立，拉丁语 stare）→ 站得住的说法"
+    },
+    "contrast": [
+      {
+        "with": "claim",
+        "sense_id": "s1",
+        "distinction": "state 是中性、正式地陈述，当作事实讲，不含可能被质疑的意味；claim 隐含有人不信、需要证据。报告里 state the facts 是陈述事实，claim innocence 是声称清白，可能被反驳。",
+        "l1_interference": "*The report claimed the facts clearly and without dispute.*（中性陈述）→ The report stated the facts clearly and without dispute."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+2+4+3)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

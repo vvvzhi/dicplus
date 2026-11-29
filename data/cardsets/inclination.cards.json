@@ -1,0 +1,71 @@
+{
+  "headword": "inclination",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「周五晚上站在门口想着要不要出门」——此刻的意愿偏向是？",
+      "answer": "inclination",
+      "distractors": [
+        {
+          "word": "tendency",
+          "why_wrong": "tendency 是反复出现的长期模式，不是此刻的意愿"
+        },
+        {
+          "word": "habit",
+          "why_wrong": "habit 是已定型的行为，不是一念之间的兴致"
+        },
+        {
+          "word": "preference",
+          "why_wrong": "preference 偏稳定的喜好排序，不限此刻"
+        }
+      ],
+      "grading": [
+        "是否给出 inclination",
+        "是否体现当下意愿",
+        "是否与 tendency 的长期模式区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I have no ____ to go out tonight.",
+      "answer": "inclination",
+      "distractors": [
+        {
+          "word": "tendency",
+          "why_wrong": "tonight 是此刻；no tendency to go out 表示长期不倾向出门，语义不合"
+        },
+        {
+          "word": "habit",
+          "why_wrong": "no habit to go out 搭配不成立"
+        },
+        {
+          "word": "intention",
+          "why_wrong": "no intention to go 表明确决定不去，不是没兴致"
+        }
+      ],
+      "grading": [
+        "have no inclination to",
+        "当下意愿",
+        "没有写成 tendency"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我今晚没兴致出门」，用 inclination。",
+      "answer": "I have no inclination to go out tonight.",
+      "distractors": [],
+      "grading": [
+        "no inclination to",
+        "当下意愿",
+        "没有写成 tendency"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

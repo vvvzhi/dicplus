@@ -76,6 +76,7 @@ tools/batch33.json           扩展集词表（9 词 / 3 维度：约束与边�
 tools/batch34.json           扩展集词表（9 词 / 3 维度：动作与方向、变化与状态、言语与态度）
 tools/batch35.json           扩展集词表（9 词 / 3 维度：方法与实施、对抗与让步、持续与惯力）
 tools/batch36.json           扩展集词表（9 词 / 3 维度：阻止与执行、协商与传播、器物与空间）
+tools/batch37.json           扩展集词表（9 词 / 3 维度：篇章与模型、主张与陈述、倾向与个性）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -120,6 +121,7 @@ node tools/sample.js --list tools/batch33.json --min-coverage 100  # 第三十�
 node tools/sample.js --list tools/batch34.json --min-coverage 100  # 第三十四批 9 词
 node tools/sample.js --list tools/batch35.json --min-coverage 100  # 第三十五批 9 词
 node tools/sample.js --list tools/batch36.json --min-coverage 100  # 第三十六批 9 词
+node tools/sample.js --list tools/batch37.json --min-coverage 100  # 第三十七批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -131,9 +133,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三十八条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样三十九条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检、batch36 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检、batch36 抽检、batch37 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -155,7 +157,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（四十九处值得注意的地方）
+## 设计取舍（五十处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -755,6 +757,16 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
     第三条是**可数不可数决定能不能一件件数**：`device` 可数（three devices），`equipment`
     不可数（没有 equipments）；`facilities` 是成套配备与服务，`street furniture` 是不可数集合名词
     （长椅、路灯、路牌）；`entryway` 只是进门那一小块，`hallway` 是往里延伸的过道。
+
+50. **「一段」「一套」「一个说法」各有具体所指** 第三十七批补篇章与主张：`paragraph` 是排版
+    切分出的段落，`passage` 是内容上的一段文字，可以跨段；`a set of tools` 是配套使用的一套，
+    `a series of accidents` 是接连发生的一串；`model` 是能拿来算的简化表示，`paradigm` 是它背后
+    的假设框架。第二条是**站出来说和站出做不是一回事**：`champion` 真去捍卫（挡在推土机前），
+    `advocate` 主要靠说服舆论；`defence` 是法庭上针对某个案子的辩护，`advocacy` 是庭外为群体争取；
+    `state` 是中性正式地把事实说出去，`claim` 则暗示有人不信、要证据。
+    第三条是**倾向的时间尺度不同**：`habit` 是已定型、可好可坏的习惯，`tendency` 是不自觉、
+    略带贬义的模式，`inclination` 只是此刻的意愿；`individuality` 是「和别人不一样」的特质，
+    `individualism` 是「个人优先」的立场。
 
 ## 扩展方向
 

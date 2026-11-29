@@ -1,0 +1,71 @@
+{
+  "headword": "individuality",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一排白衬衫里只有一件绣着自己的花纹」——与众不同的特质本身是？",
+      "answer": "individuality",
+      "distractors": [
+        {
+          "word": "individualism",
+          "why_wrong": "individualism 是以个人优先的立场主张，不是独特之处"
+        },
+        {
+          "word": "personality",
+          "why_wrong": "personality 指人的性格整体，不突出与众不同"
+        },
+        {
+          "word": "uniqueness",
+          "why_wrong": "uniqueness 只是独一无二，少了「值得看重」的个性色彩"
+        }
+      ],
+      "grading": [
+        "是否给出 individuality",
+        "是否体现独特特质",
+        "是否与 individualism 的立场义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "School uniforms leave little room for ____.",
+      "answer": "individuality",
+      "distractors": [
+        {
+          "word": "individualism",
+          "why_wrong": "leave room for individualism 指给个人主义留空间，不合校服语境"
+        },
+        {
+          "word": "personality",
+          "why_wrong": "room for personality 不地道；固定说法是 room for individuality"
+        },
+        {
+          "word": "independence",
+          "why_wrong": "independence 是不依赖他人，与校服无关"
+        }
+      ],
+      "grading": [
+        "room for individuality",
+        "独特特质",
+        "没有写成 individualism"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这个设计很有个性」，用 individuality。",
+      "answer": "The design shows great individuality.",
+      "distractors": [],
+      "grading": [
+        "shows great individuality",
+        "独特特质",
+        "没有写成 individualism"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

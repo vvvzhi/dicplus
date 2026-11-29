@@ -1,0 +1,109 @@
+{
+  "headword": "model",
+  "pos_forms": [
+    {
+      "form": "models",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈmɒdl/",
+    "amE": "/ˈmɑːdl/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "text and structure",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a simplified representation of something, built so that it can be used to calculate or predict",
+      "definition_zh": "模型（可操作、可计算的简化表示，如回归模型、气候模型）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a statistical model",
+          "build a model",
+          "a model of",
+          "model predicts"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We built a model to predict sales.",
+          "zh": "我们建了一个预测销售额的模型。",
+          "context": "研究"
+        },
+        {
+          "en": "The climate model predicts warmer winters.",
+          "zh": "气候模型预测冬天会更暖。",
+          "context": "科学"
+        }
+      ],
+      "chunks": [
+        "a statistical model",
+        "build a model",
+        "a model of",
+        "model predicts"
+      ],
+      "translation_type": "近义词",
+      "note": "model 是具体可操作的简化表示（回归模型、气候模型）；paradigm 是模型背后的假设框架。一个范式下可以有多个模型。"
+    }
+  ],
+  "memory": {
+    "core_image": "白板上画一张流程图，箭头和方框都能代入数字。",
+    "mnemonic": {
+      "text": "model 的画面是「白板上流程图，方框能填数字」——拿来算、拿来预测。paradigm 是「这张图为什么这么画」的那套前提，一个范式底下能装好几个模型。中文「模型/范式」都像，英文一个能跑数一个只是框架。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "simulation",
+        "representation",
+        "framework"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "modelling",
+        "modeler"
+      ],
+      "root_affix": "mod（尺度、方式，拉丁语 modus）+-el（指小）→ 缩小的样式"
+    },
+    "contrast": [
+      {
+        "with": "paradigm",
+        "sense_id": "s1",
+        "distinction": "model 是具体可操作的简化表示（回归模型、气候模型）；paradigm 是模型背后的假设框架。一个范式下可以有多个模型，We built a paradigm to predict sales 是错的。",
+        "l1_interference": "*We built a paradigm to predict sales.* → We built a model to predict sales."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+1+2+3+4+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

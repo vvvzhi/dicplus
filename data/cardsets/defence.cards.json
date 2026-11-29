@@ -1,0 +1,71 @@
+{
+  "headword": "defence",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「律师站起来对着陪审团拆证据」——法庭上为被告辩护的英式名词是？",
+      "answer": "defence",
+      "distractors": [
+        {
+          "word": "advocacy",
+          "why_wrong": "advocacy 是公开为群体主张争取，不指某案的具体辩护意见"
+        },
+        {
+          "word": "prosecution",
+          "why_wrong": "prosecution 是控方，与辩方相反"
+        },
+        {
+          "word": "defendant",
+          "why_wrong": "defendant 是被告本人，不是辩护这件事"
+        }
+      ],
+      "grading": [
+        "是否给出 defence",
+        "是否体现法庭辩护",
+        "是否与 advocacy 的庭外争取区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "His ____ in court convinced the jury.",
+      "answer": "defence",
+      "distractors": [
+        {
+          "word": "advocacy",
+          "why_wrong": "advocacy in court 不指某案辩护；这里是法庭陈述，用 defence"
+        },
+        {
+          "word": "prosecution",
+          "why_wrong": "prosecution 是控方陈述，方向相反"
+        },
+        {
+          "word": "defend",
+          "why_wrong": "defend 是动词，his 后需要名词"
+        }
+      ],
+      "grading": [
+        "his defence in court",
+        "法庭辩护",
+        "没有写成 advocacy"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他在法庭上的辩护说服了陪审团」，用 defence。",
+      "answer": "His defence in court convinced the jury.",
+      "distractors": [],
+      "grading": [
+        "defence in court",
+        "具体案件辩护",
+        "没有写成 advocacy"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

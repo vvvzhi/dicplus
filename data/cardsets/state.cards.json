@@ -1,0 +1,71 @@
+{
+  "headword": "state",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「公文第一行写现说明如下」——中性正式当事实说出的动词是？",
+      "answer": "state",
+      "distractors": [
+        {
+          "word": "claim",
+          "why_wrong": "claim 隐含有人质疑、需要证据；中性陈述事实用 state"
+        },
+        {
+          "word": "suggest",
+          "why_wrong": "suggest 是暗示或提议，不确定地说"
+        },
+        {
+          "word": "argue",
+          "why_wrong": "argue 是论证争辩，不是平铺陈述"
+        }
+      ],
+      "grading": [
+        "是否给出 state",
+        "是否体现中性正式",
+        "是否与 claim 的待证义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The report ____ the facts clearly.",
+      "answer": "stated",
+      "distractors": [
+        {
+          "word": "claimed",
+          "why_wrong": "claimed the facts clearly 语义冲突；事实是陈述不是声称"
+        },
+        {
+          "word": "suggested",
+          "why_wrong": "suggested the facts 是暗示，不是清楚陈述"
+        },
+        {
+          "word": "state",
+          "why_wrong": "叙述过去一份报告，应用过去式 stated"
+        }
+      ],
+      "grading": [
+        "state the facts",
+        "过去式 stated",
+        "没有写成 claimed"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「报告清楚地陈述了事实」，用 state。",
+      "answer": "The report stated the facts clearly.",
+      "distractors": [],
+      "grading": [
+        "stated the facts",
+        "中性陈述",
+        "没有写成 claimed"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "headword": "habit",
+  "pos_forms": [
+    {
+      "form": "habits",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈhæbɪt/",
+    "amE": "/ˈhæbɪt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "inclination and character",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "something you do regularly, often without thinking, and which has already become fixed",
+      "definition_zh": "习惯（已定型的行为模式，可好可坏，中性）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a bad habit",
+          "get into the habit of",
+          "break the habit",
+          "out of habit"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He has a bad habit of smoking.",
+          "zh": "他有抽烟的坏习惯。",
+          "context": "日常"
+        },
+        {
+          "en": "She got into the habit of walking after lunch.",
+          "zh": "她养成了午饭后散步的习惯。",
+          "context": "生活"
+        }
+      ],
+      "chunks": [
+        "a bad habit",
+        "get into the habit of",
+        "break the habit",
+        "out of habit"
+      ],
+      "translation_type": "近义词",
+      "note": "habit 是中性的「习惯」，可好可坏，且行为已经固定；tendency 更多指不自觉地会那样，常带轻微负面，且不要求已经定型。"
+    }
+  ],
+  "memory": {
+    "core_image": "每天早上同一时间，手自动伸向咖啡杯。",
+    "mnemonic": {
+      "text": "habit 的画面是「每天早上手自动伸向咖啡杯」——已经定型，不用想就做，好坏都算。tendency 是「老爱打断别人」，是不自觉的倾向，可能还没成习惯，还带点贬。中文「习惯」有时也说倾向，英文看定型没定型。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "routine",
+        "custom",
+        "practice"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "habitual",
+        "habitually"
+      ],
+      "root_affix": "hab（拥有，拉丁语 habere）+-it → 一直持有的做法"
+    },
+    "contrast": [
+      {
+        "with": "tendency",
+        "sense_id": "s1",
+        "distinction": "habit 是中性的习惯，可好可坏，行为已经固定；tendency 更多指不自觉地会那样，常带轻微负面，且不要求已经定型。抽烟是成型的习惯，说 a bad tendency of smoking 不自然。",
+        "l1_interference": "*He has a bad tendency of smoking.* → He has a bad habit of smoking."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+2+4+3)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

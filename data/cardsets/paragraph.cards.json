@@ -1,0 +1,71 @@
+{
+  "headword": "paragraph",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「稿纸上空两格起头，字排成一个方块」——按换行缩进切分出的排版单位是？",
+      "answer": "paragraph",
+      "distractors": [
+        {
+          "word": "passage",
+          "why_wrong": "passage 是内容上的一段文字，可以跨好几个排版段落"
+        },
+        {
+          "word": "sentence",
+          "why_wrong": "sentence 是句子，一个段落通常含多个句子"
+        },
+        {
+          "word": "chapter",
+          "why_wrong": "chapter 是章，层级比段落大得多"
+        }
+      ],
+      "grading": [
+        "是否给出 paragraph",
+        "是否体现排版单位",
+        "是否与 passage 的内容段区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Start a new ____ here.",
+      "answer": "paragraph",
+      "distractors": [
+        {
+          "word": "passage",
+          "why_wrong": "start a new passage 表另取一段内容；排版另起一段是 start a new paragraph"
+        },
+        {
+          "word": "sentence",
+          "why_wrong": "sentence 是句子，不构成另起一段的排版指令"
+        },
+        {
+          "word": "line",
+          "why_wrong": "start a new line 只是换行，不另起段落"
+        }
+      ],
+      "grading": [
+        "start a new paragraph 的搭配",
+        "排版单位",
+        "没有写成 passage"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这里另起一段」，用 paragraph。",
+      "answer": "Start a new paragraph here.",
+      "distractors": [],
+      "grading": [
+        "a new paragraph",
+        "排版段落",
+        "没有写成 passage"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

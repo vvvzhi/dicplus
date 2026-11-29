@@ -1,0 +1,110 @@
+{
+  "headword": "inclination",
+  "pos_forms": [
+    {
+      "form": "inclinations",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌɪnklɪˈneɪʃn/",
+    "amE": "/ˌɪnklɪˈneɪʃn/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "inclination and character",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a feeling that you would like to do something at this moment; a present willingness",
+      "definition_zh": "意愿、倾向（此刻想不想做，可被一次决定改变）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "have no inclination to",
+          "an inclination for",
+          "by inclination",
+          "a natural inclination"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I have no inclination to go out tonight.",
+          "zh": "我今晚没兴致出门。",
+          "context": "日常"
+        },
+        {
+          "en": "She has a natural inclination for languages.",
+          "zh": "她天生对语言有兴趣。",
+          "context": "描述"
+        }
+      ],
+      "chunks": [
+        "have no inclination to",
+        "an inclination for",
+        "by inclination",
+        "a natural inclination"
+      ],
+      "translation_type": "近义词",
+      "note": "inclination 是当下的意愿偏向（我有意去看展），tendency 是反复出现的模式。inclination 可以被一次决定改变，tendency 不行。"
+    }
+  ],
+  "memory": {
+    "core_image": "周五晚上站在门口，想着要不要出门。",
+    "mnemonic": {
+      "text": "inclination 的画面是「周五晚上站在门口想着要不要出门」——当下这一点意愿，说变就变。tendency 是「他一贯爱迟到」，反复出现的模式，改不掉。中文「倾向」两个都能翻，英文看是这一刻还是长期。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "willingness",
+        "preference",
+        "leaning"
+      ],
+      "antonyms": [
+        "reluctance"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "incline"
+      ],
+      "root_affix": "in-（向）+ clin（倾斜）+-ation（名词后缀）→ 心往那边倒"
+    },
+    "contrast": [
+      {
+        "with": "tendency",
+        "sense_id": "s1",
+        "distinction": "inclination 是当下的意愿偏向，可以被一次决定改变；tendency 是反复出现的模式。今晚想不想出门是 inclination，一贯爱迟到是 tendency。",
+        "l1_interference": "*I have no tendency to go out tonight.* → I have no inclination to go out tonight."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+1+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

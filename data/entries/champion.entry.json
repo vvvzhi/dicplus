@@ -1,0 +1,118 @@
+{
+  "headword": "champion",
+  "pos_forms": [
+    {
+      "form": "champions",
+      "tag": "plural"
+    },
+    {
+      "form": "championed",
+      "tag": "past"
+    },
+    {
+      "form": "championing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈtʃæmpiən/",
+    "amE": "/ˈtʃæmpiən/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "advocacy and statement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a person who actively fights for a cause or for people who need support, not merely speaking about it",
+      "definition_zh": "捍卫者、斗士（为某项事业出头并实际去争的人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "a champion of",
+          "a champion for",
+          "become a champion",
+          "a champion of change"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She became a champion of free education.",
+          "zh": "她成了免费教育的捍卫者。",
+          "context": "公共"
+        },
+        {
+          "en": "He is a champion for rural schools.",
+          "zh": "他是乡村学校的捍卫者。",
+          "context": "公益"
+        }
+      ],
+      "chunks": [
+        "a champion of",
+        "a champion for",
+        "become a champion",
+        "a champion of change"
+      ],
+      "translation_type": "近义词",
+      "note": "名词 advocate 与 champion 都指为某项事业公开辩护的人，但 champion 强调 actively 捍卫、打赢的行动感，advocate 更侧重公开主张、说服舆论。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人挡在推土机前面，替整条街的住户争。",
+    "mnemonic": {
+      "text": "champion 的画面是「挡在推土机前面替住户争」——不只是说，是真去挡。advocate 是「到处演讲、写文章，说服舆论」，主张得多、动手少。中文「倡导者/捍卫者」都叫支持，英文看有没有实际去拼。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "advocate",
+        "defender",
+        "campaigner"
+      ],
+      "antonyms": [
+        "opponent"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "championship"
+      ],
+      "root_affix": "camp（战场，拉丁语 campus）+-ion → 上阵的人"
+    },
+    "contrast": [
+      {
+        "with": "advocate",
+        "sense_id": "s1",
+        "distinction": "champion 强调 actively 捍卫、打赢的行动感；advocate 更侧重公开主张、说服舆论。只是公开主张而没有捍卫行动时用 advocate。",
+        "l1_interference": "*He is a champion for free education in every speech.*（只是公开主张，无捍卫行动）→ He is an advocate for free education in every speech."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+1+3+3+4+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

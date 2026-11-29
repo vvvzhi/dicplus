@@ -1,0 +1,71 @@
+{
+  "headword": "series",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「第一册、第二册、第三册依次排开」——按顺序排的一串是？",
+      "answer": "series",
+      "distractors": [
+        {
+          "word": "set",
+          "why_wrong": "set 是配套同时使用的一套（a set of tools），不强调先后"
+        },
+        {
+          "word": "sequence",
+          "why_wrong": "sequence 偏顺序本身，不强调同类事物成串"
+        },
+        {
+          "word": "collection",
+          "why_wrong": "collection 是一批收集物，不强调同类事物依次排开"
+        }
+      ],
+      "grading": [
+        "是否给出 series",
+        "是否体现先后顺序",
+        "是否与 set 的配套义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "A ____ of accidents closed the road.",
+      "answer": "series",
+      "distractors": [
+        {
+          "word": "set",
+          "why_wrong": "a set of accidents 不地道；一连串事故是 a series of accidents"
+        },
+        {
+          "word": "number",
+          "why_wrong": "a number of accidents 只说数量多，不强调接连发生"
+        },
+        {
+          "word": "pair",
+          "why_wrong": "a pair of accidents 限两个，与一连串不符"
+        }
+      ],
+      "grading": [
+        "a series of + 复数名词",
+        "接连发生",
+        "没有写成 set"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「一连串事故封了这条路」，用 series。",
+      "answer": "A series of accidents closed the road.",
+      "distractors": [],
+      "grading": [
+        "a series of accidents",
+        "连续的一串",
+        "没有写成 a set of"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

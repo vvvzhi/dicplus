@@ -1,0 +1,71 @@
+{
+  "headword": "champion",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「挡在推土机前面替住户争」——实际去捍卫某项事业的名词是？",
+      "answer": "champion",
+      "distractors": [
+        {
+          "word": "advocate",
+          "why_wrong": "advocate 侧重公开主张、说服舆论，行动感弱于 champion"
+        },
+        {
+          "word": "supporter",
+          "why_wrong": "supporter 只是支持者，不强调站出来争夺"
+        },
+        {
+          "word": "opponent",
+          "why_wrong": "opponent 是对手，方向相反"
+        }
+      ],
+      "grading": [
+        "是否给出 champion",
+        "是否体现行动捍卫",
+        "是否与 advocate 的公开主张区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She became a ____ of free education.",
+      "answer": "champion",
+      "distractors": [
+        {
+          "word": "advocate",
+          "why_wrong": "若只是公开主张可用 advocate；此处强调实际捍卫，用 champion"
+        },
+        {
+          "word": "supporter",
+          "why_wrong": "became a supporter 语气太轻，不体现站出来争"
+        },
+        {
+          "word": "champions",
+          "why_wrong": "a 后需单数 champion"
+        }
+      ],
+      "grading": [
+        "a champion of",
+        "行动捍卫",
+        "没有写成 supporter"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她成了免费教育的捍卫者」，用 champion。",
+      "answer": "She became a champion of free education.",
+      "distractors": [],
+      "grading": [
+        "a champion of",
+        "行动捍卫",
+        "没有写成 advocate"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

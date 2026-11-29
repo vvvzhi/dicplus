@@ -1,0 +1,71 @@
+{
+  "headword": "model",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「白板上流程图，方框能填数字」——可操作、可计算的简化表示是？",
+      "answer": "model",
+      "distractors": [
+        {
+          "word": "paradigm",
+          "why_wrong": "paradigm 是模型背后的假设框架，不能拿来跑数"
+        },
+        {
+          "word": "theory",
+          "why_wrong": "theory 是成套解释，未必是可计算的简化表示"
+        },
+        {
+          "word": "pattern",
+          "why_wrong": "pattern 是重复出现的样式，不用于预测计算"
+        }
+      ],
+      "grading": [
+        "是否给出 model",
+        "是否体现可操作",
+        "是否与 paradigm 的框架义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We built a ____ to predict sales.",
+      "answer": "model",
+      "distractors": [
+        {
+          "word": "paradigm",
+          "why_wrong": "build a paradigm to predict sales 不成立；能预测的是 model"
+        },
+        {
+          "word": "theory",
+          "why_wrong": "build a theory 指建立理论，不接具体预测任务"
+        },
+        {
+          "word": "models",
+          "why_wrong": "a 后需单数 model"
+        }
+      ],
+      "grading": [
+        "build a model",
+        "可计算预测",
+        "没有写成 paradigm"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我们建了一个预测销售额的模型」，用 model。",
+      "answer": "We built a model to predict sales.",
+      "distractors": [],
+      "grading": [
+        "a model to predict",
+        "可操作简化表示",
+        "没有写成 paradigm"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
