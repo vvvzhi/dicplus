@@ -1,0 +1,40 @@
+{
+  "headword": "send",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：让东西从一处发往另一处（寄、发、派）。这个动词是？",
+      "answer": "send",
+      "distractors": [
+        { "word": "give", "why_wrong": "give 常是当面交给，不强调发往远处" },
+        { "word": "deliver", "why_wrong": "deliver 强调送达结果，不只是发出" },
+        { "word": "bring", "why_wrong": "bring 是带来，方向不同" }
+      ],
+      "grading": ["是否答出 send", "是否理解为发送/寄出", "是否与 deliver 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Could you ____ me the address by text message?",
+      "answer": "send",
+      "distractors": [
+        { "word": "give", "why_wrong": "发短信用 send 更自然" },
+        { "word": "deliver", "why_wrong": "deliver 强调送达，不用于发短信" },
+        { "word": "bring", "why_wrong": "bring 是带来，不是发消息" }
+      ],
+      "grading": ["send 搭配 message/text", "语境自然", "动词原形"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你把报告通过邮件发给了老板。用 send 写一句话。",
+      "answer": "I sent the report to my boss by email.",
+      "distractors": [],
+      "grading": ["使用 send", "send sth to sb/by email 搭配", "时态自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "headword": "damning",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：足以定罪、非常不利的（证据、报告）。这个形容词是？",
+      "answer": "damning",
+      "distractors": [
+        { "word": "damned", "why_wrong": "damned 是粗俗加强语，不是“定罪性的”" },
+        { "word": "condemning", "why_wrong": "condemning 强调谴责态度，不是证据本身定罪性" },
+        { "word": "damaging", "why_wrong": "damaging 是有害的，但不如 damning 有“定罪性”含义" }
+      ],
+      "grading": ["是否答出 damning", "是否理解为定罪性/极不利", "是否与 damned 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The journalist uncovered ____ evidence of corruption.",
+      "answer": "damning",
+      "distractors": [
+        { "word": "damned", "why_wrong": "damned evidence 是粗俗错误搭配" },
+        { "word": "damningly", "why_wrong": "这里需要形容词修饰 evidence" },
+        { "word": "condemned", "why_wrong": "condemned evidence 不自然" }
+      ],
+      "grading": ["damning evidence 搭配", "形容词用法", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：调查报告里有对该公司非常不利的发现。用 damning 写一句话。",
+      "answer": "The investigation uncovered damning findings about the company.",
+      "distractors": [],
+      "grading": ["使用 damning", "damning + evidence/report/findings 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

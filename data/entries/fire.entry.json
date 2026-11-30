@@ -1,0 +1,186 @@
+{
+  "headword": "fire",
+  "pos_forms": [
+    {
+      "form": "fired",
+      "tag": "past"
+    },
+    {
+      "form": "fired",
+      "tag": "pp"
+    },
+    {
+      "form": "fires",
+      "tag": "3sg"
+    },
+    {
+      "form": "firing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈfaɪə(r)/",
+    "amE": "/ˈfaɪər/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "work and occupation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to force someone to leave their job",
+      "definition_zh": "解雇、开除（口语常用）",
+      "register": [
+        "口语",
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "fire sb",
+          "get fired",
+          "fire sb for doing sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He was fired for missing too many deadlines.",
+          "zh": "他因为错过太多截止日期被解雇了。",
+          "context": "职场"
+        },
+        {
+          "en": "The company fired 50 workers during the restructuring.",
+          "zh": "公司在重组期间解雇了50名员工。",
+          "context": "公司新闻"
+        }
+      ],
+      "chunks": [
+        "fire sb",
+        "get fired",
+        "fire sb for sth"
+      ],
+      "translation_type": "近义词",
+      "note": "fire 是口语里最常用的“解雇”，语气直接。正式书面语常用 dismiss；lay off 强调因业务原因裁员，不一定是员工过错。get fired 是常见被动表达。",
+      "memory": {
+        "core_image": "老板指着门口说“You're fired.”"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the flames, light, and heat produced when something burns",
+      "definition_zh": "火、火焰",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "catch fire",
+          "set fire to",
+          "on fire"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The dry grass caught fire in the summer heat.",
+          "zh": "干草在夏日高温中着火了。",
+          "context": "事故"
+        },
+        {
+          "en": "Firefighters worked all night to put out the fire.",
+          "zh": "消防员整夜奋战扑灭大火。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "catch fire",
+        "set fire to",
+        "on fire",
+        "put out a fire"
+      ],
+      "translation_type": "近义词",
+      "note": "fire 作名词“火”是基本义；作动词“解雇”是隐喻用法。学习时要分清语境，职场语境里 fire sb 通常不是放火。",
+      "memory": {
+        "core_image": "篝火燃烧，火焰跳动。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一团火焰，既能取暖也能烧毁——隐喻到职场就是“把人烧掉/开除”。",
+    "mnemonic": {
+      "text": "fire 本义是火。被 fire 就像被“烧”出公司——口语里很形象。记住两个高频义：着火/解雇。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "dismiss",
+        "sack",
+        "lay off"
+      ],
+      "antonyms": [
+        "hire",
+        "employ",
+        "recruit"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "firing",
+        "firefighter"
+      ],
+      "root_affix": "古英语 fyr（火）"
+    },
+    "contrast": [
+      {
+        "with": "dismiss",
+        "sense_id": "s1",
+        "distinction": "fire 是口语常用，说法直接；dismiss 更正式，常见于合同、新闻、人事文件。意思接近，但语域不同。",
+        "l1_interference": "*He was fired in the official letter.*（口语化）→ He was dismissed in the official letter."
+      },
+      {
+        "with": "employ",
+        "sense_id": "s1",
+        "distinction": "employ 是雇用，fire 是解雇，两者是职场动作的反义。公司 employ 员工，也可能 fire 员工。",
+        "l1_interference": "*The company fired 20 new staff this month.*（想说雇用）→ The company employed/hired 20 new staff this month."
+      },
+      {
+        "with": "hire",
+        "sense_id": "s1",
+        "distinction": "hire 是雇用/聘用，fire 是解雇。hire 和 fire 常成对出现，记住方向：hire 进来，fire 出去。",
+        "l1_interference": "*They fired him last year and he just started.* → They hired him last year and he just started."
+      },
+      {
+        "with": "burn",
+        "sense_id": "s2",
+        "distinction": "fire 是名词“火、火焰”，也可作动词；burn 更常作动词“燃烧、烧伤”。说“着火”常用 catch fire，说“燃烧”常用 burn。",
+        "l1_interference": "*The house was in burn.* → The house was on fire. / The house was burning."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 1,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+4+1+2+3+4)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

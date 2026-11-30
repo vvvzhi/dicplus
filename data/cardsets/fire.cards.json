@@ -1,0 +1,75 @@
+{
+  "headword": "fire",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：老板让员工离职，不再雇用（口语常用）。这个动词是？",
+      "answer": "fire",
+      "distractors": [
+        { "word": "dismiss", "why_wrong": "dismiss 更正式，本题考口语常用词" },
+        { "word": "hire", "why_wrong": "hire 是雇用，方向相反" },
+        { "word": "resign", "why_wrong": "resign 是员工主动辞职" }
+      ],
+      "grading": ["是否答出 fire", "是否理解为解雇", "是否与 hire/resign 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She was ____ for sharing confidential information.",
+      "answer": "fired",
+      "distractors": [
+        { "word": "hired", "why_wrong": "hired 是被雇用，意思相反" },
+        { "word": "retired", "why_wrong": "retired 是退休，不是被解雇" },
+        { "word": "resigned", "why_wrong": "resign 是主动辞职，不能用 be resigned for" }
+      ],
+      "grading": ["be fired for 搭配", "被动语态", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：那名员工多次迟到后被解雇了。用 fire 写一句话。",
+      "answer": "The employee was fired after arriving late many times.",
+      "distractors": [],
+      "grading": ["使用 fire", "被动或主动表达正确", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：燃烧产生的火焰和热。这个名词是？",
+      "answer": "fire",
+      "distractors": [
+        { "word": "flame", "why_wrong": "flame 是火焰，但本题考 fire 这个常用词" },
+        { "word": "heat", "why_wrong": "heat 是热，不是火" },
+        { "word": "smoke", "why_wrong": "smoke 是烟" }
+      ],
+      "grading": ["是否答出 fire", "是否理解为火", "词性判断正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The campers quickly put out the ____ before leaving.",
+      "answer": "fire",
+      "distractors": [
+        { "word": "light", "why_wrong": "put out the light 是关灯，不是灭火" },
+        { "word": "heat", "why_wrong": "heat 不能 put out" },
+        { "word": "flame", "why_wrong": "通常说 put out the fire" }
+      ],
+      "grading": ["put out the fire 固定搭配", "语境自然", "名词用法"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：厨房里的油锅着火了。用 fire 写一句话。",
+      "answer": "The oil in the pan caught fire in the kitchen.",
+      "distractors": [],
+      "grading": ["使用 fire", "catch fire 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

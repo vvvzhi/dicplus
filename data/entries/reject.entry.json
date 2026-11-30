@@ -1,0 +1,155 @@
+{
+  "headword": "reject",
+  "pos_forms": [
+    {
+      "form": "rejected",
+      "tag": "past"
+    },
+    {
+      "form": "rejected",
+      "tag": "pp"
+    },
+    {
+      "form": "rejects",
+      "tag": "3sg"
+    },
+    {
+      "form": "rejecting",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈdʒekt/",
+    "amE": "/rɪˈdʒekt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "rejection and removal",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to refuse to accept, believe in, or agree with something",
+      "definition_zh": "拒绝接受、驳回、不采纳",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "reject an offer",
+          "reject a proposal",
+          "reject an application"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The committee rejected the proposal after a long discussion.",
+          "zh": "委员会经过长时间讨论后驳回了那份提案。",
+          "context": "会议决策"
+        },
+        {
+          "en": "She rejected the job offer because the salary was too low.",
+          "zh": "她拒绝了那份工作邀约，因为薪水太低。",
+          "context": "求职"
+        }
+      ],
+      "chunks": [
+        "reject an offer",
+        "reject a proposal",
+        "reject an application",
+        "reject a claim"
+      ],
+      "translation_type": "近义词",
+      "note": "reject 强调经过考虑后不接受、驳回，常用于申请、提案、报价、请求等。比 refuse 更正式，比 dismiss 更有“评估后否决”的含义。",
+      "memory": {
+        "core_image": "一份申请被盖上红色“驳回”章。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一只手把递来的东西推回去。",
+    "mnemonic": {
+      "text": "re-（回）+ ject（扔，来自拉丁 jacere）= 扔回去 → 拒绝接受。和 eject（弹出）、inject（注入）同根。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "refuse",
+        "decline",
+        "turn down"
+      ],
+      "antonyms": [
+        "accept",
+        "approve",
+        "admit"
+      ],
+      "hyponyms": [
+        "veto",
+        "dismiss"
+      ],
+      "derivatives": [
+        "rejection",
+        "rejected"
+      ],
+      "root_affix": "re-（回）+ ject（扔）"
+    },
+    "contrast": [
+      {
+        "with": "refuse",
+        "sense_id": "s1",
+        "distinction": "refuse 更口语，强调“不肯做/不给”；reject 更正式，强调“不接受/驳回”某个东西。拒绝帮忙常用 refuse，驳回申请常用 reject。",
+        "l1_interference": "*She refused my application.* → She rejected my application."
+      },
+      {
+        "with": "dismiss",
+        "sense_id": "s1",
+        "distinction": "dismiss 是根本不认真考虑就否掉；reject 通常是考虑或审查后正式驳回。dismiss 带轻视意味，reject 更中性正式。",
+        "l1_interference": "*The committee dismissed the proposal after careful review.* → The committee rejected the proposal after careful review."
+      },
+      {
+        "with": "accept",
+        "sense_id": "s1",
+        "distinction": "accept 是接受、认可，reject 是拒绝、驳回，两者方向相反。offer 可以被 accepted 或 rejected。",
+        "l1_interference": "*He rejected the gift happily.* → He accepted the gift happily."
+      },
+      {
+        "with": "deny",
+        "sense_id": "s1",
+        "distinction": "deny 是不承认或拒绝给予；reject 是驳回、拒绝接受提案或申请。deny charges 否认指控，reject a proposal 驳回提案。",
+        "l1_interference": "*He denied the job offer.* → He rejected the job offer."
+      },
+      {
+        "with": "offer",
+        "sense_id": "s1",
+        "distinction": "offer 是主动提出，reject 是拒绝接受。offer 在前、reject 在后，方向相反。",
+        "l1_interference": "*She rejected him a job.* → She offered him a job. / He rejected her job offer."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+2+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

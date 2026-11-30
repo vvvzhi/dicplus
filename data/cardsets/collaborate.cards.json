@@ -1,0 +1,40 @@
+{
+  "headword": "collaborate",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：一起劳动、共同完成工作或创作。这个动词是？",
+      "answer": "collaborate",
+      "distractors": [
+        { "word": "cooperate", "why_wrong": "cooperate 更泛，本题考强调共同产出的 collaborate" },
+        { "word": "compete", "why_wrong": "compete 是竞争，方向相反" },
+        { "word": "coordinate", "why_wrong": "coordinate 是协调安排，不一定共同产出" }
+      ],
+      "grading": ["是否答出 collaborate", "是否理解为协作产出", "是否与 cooperate 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The artist ____ with a musician on the new album.",
+      "answer": "collaborated",
+      "distractors": [
+        { "word": "competed", "why_wrong": "compete 语义相反" },
+        { "word": "cooperated", "why_wrong": "创作场景用 collaborate 更贴切" },
+        { "word": "combined", "why_wrong": "combine 不接 with sb on sth 表协作" }
+      ],
+      "grading": ["collaborate with sb on sth", "过去式", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：两个团队合作开发一款新应用。用 collaborate 写一句话。",
+      "answer": "The two teams collaborated to develop a new app.",
+      "distractors": [],
+      "grading": ["使用 collaborate", "collaborate to/on/with 结构合理", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

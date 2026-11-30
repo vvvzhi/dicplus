@@ -1,0 +1,96 @@
+{
+  "headword": "calculate",
+  "pos_forms": [
+    { "form": "calculated", "tag": "past" },
+    { "form": "calculated", "tag": "pp" },
+    { "form": "calculates", "tag": "3sg" },
+    { "form": "calculating", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/ˈkælkjuleɪt/",
+    "amE": "/ˈkælkjuleɪt/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "numbers and value",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to use numbers or mathematics to find out a total, amount, or result",
+      "definition_zh": "计算、核算（用数学方法得出结果）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": ["calculate the cost", "calculate how much", "calculate the total"]
+      },
+      "examples": [
+        {
+          "en": "We need to calculate the total cost before placing the order.",
+          "zh": "下单前我们需要算一下总成本。",
+          "context": "商务"
+        },
+        {
+          "en": "It's hard to calculate how long the repair will take.",
+          "zh": "很难算出修理要花多长时间。",
+          "context": "日常估计"
+        }
+      ],
+      "chunks": ["calculate the cost", "calculate the total", "calculate how much", "calculate the risk"],
+      "translation_type": "近义词",
+      "note": "calculate 强调用数字、公式或逻辑得出结果，不是逐个数。数椅子用 count，算费用用 calculate。",
+      "memory": {
+        "core_image": "计算器屏幕上数字跳动，最后得出总数。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "桌上摊开账单，手指按着计算器。",
+    "mnemonic": {
+      "text": "calc- 和 calculator 同源，看到 calculate 就想计算器：不是一个个数，而是算出结果。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["compute", "work out", "figure out"],
+      "antonyms": ["guess", "estimate"],
+      "hyponyms": ["recalculate"],
+      "derivatives": ["calculation", "calculator", "calculated"],
+      "root_affix": "拉丁 calculus（小石子、计算）"
+    },
+    "contrast": [
+      {
+        "with": "count",
+        "sense_id": "s1",
+        "distinction": "count 是逐个数数目（count the people）；calculate 是用数学方法算出结果（calculate the cost）。数多少个用 count，算多少钱/多久用 calculate。",
+        "l1_interference": "*Please calculate how many people are in the room.* → Please count how many people are in the room."
+      },
+      {
+        "with": "estimate",
+        "sense_id": "s1",
+        "distinction": "calculate 追求精确计算结果；estimate 是估计、大概算，不一定精确。账单总额要 calculate，工期大概多久可以 estimate。",
+        "l1_interference": "*I calculated it would take about two weeks.*（不精确时）→ I estimated it would take about two weeks."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+3+4+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

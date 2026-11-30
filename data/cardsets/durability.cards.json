@@ -1,0 +1,40 @@
+{
+  "headword": "durability",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：东西能长时间使用、不易损坏的品质。这个名词是？",
+      "answer": "durability",
+      "distractors": [
+        { "word": "toughness", "why_wrong": "toughness 偏抗冲击/坚韧，不是耐久寿命" },
+        { "word": "strength", "why_wrong": "strength 是强度，不是耐用时间" },
+        { "word": "stability", "why_wrong": "stability 是稳定性，不是耐用性" }
+      ],
+      "grading": ["是否答出 durability", "是否理解为耐久性", "是否与 toughness 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Customers value this brand for the ____ of its products.",
+      "answer": "durability",
+      "distractors": [
+        { "word": "toughness", "why_wrong": "产品长久耐用更常说 durability" },
+        { "word": "duration", "why_wrong": "duration 是持续时间，不是耐用品质" },
+        { "word": "endurance", "why_wrong": "endurance 多指人/生物的耐力" }
+      ],
+      "grading": ["durability of products 搭配", "名词用法", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：这种材料因耐用性强而被选中。用 durability 写一句话。",
+      "answer": "This material was chosen for its durability.",
+      "distractors": [],
+      "grading": ["使用 durability", "for its durability 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

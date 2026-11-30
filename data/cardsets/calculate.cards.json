@@ -1,0 +1,40 @@
+{
+  "headword": "calculate",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：用数字或数学方法算出结果。这个动词是？",
+      "answer": "calculate",
+      "distractors": [
+        { "word": "count", "why_wrong": "count 是逐个数，不是用公式算结果" },
+        { "word": "estimate", "why_wrong": "estimate 是估计，不一定精确计算" },
+        { "word": "measure", "why_wrong": "measure 是测量尺寸/量" }
+      ],
+      "grading": ["是否答出 calculate", "是否理解为计算得出", "是否与 count 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Can you ____ how much tax we need to pay?",
+      "answer": "calculate",
+      "distractors": [
+        { "word": "count", "why_wrong": "税费需要计算，不是逐个数" },
+        { "word": "guess", "why_wrong": "税费不能猜，要算" },
+        { "word": "number", "why_wrong": "number 不能这样表示算出金额" }
+      ],
+      "grading": ["calculate how much 搭配", "语境自然", "动词原形"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：出发前你需要算一下整个行程的费用。用 calculate 写一句话。",
+      "answer": "We need to calculate the total cost of the trip before we leave.",
+      "distractors": [],
+      "grading": ["使用 calculate", "calculate the cost/total 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

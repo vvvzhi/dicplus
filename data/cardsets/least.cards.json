@@ -1,0 +1,75 @@
+{
+  "headword": "least",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：在一组里数量或程度最低。这个限定词是？",
+      "answer": "least",
+      "distractors": [
+        { "word": "less", "why_wrong": "less 是比较级“较少”，不是最高级“最少”" },
+        { "word": "fewest", "why_wrong": "fewest 用于可数名词；least 常用于不可数名词或程度" },
+        { "word": "most", "why_wrong": "most 是最多，方向相反" }
+      ],
+      "grading": ["是否答出 least", "是否理解为最少", "是否与 less 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Of all the options, this one requires the ____ effort.",
+      "answer": "least",
+      "distractors": [
+        { "word": "less", "why_wrong": "三者以上比较应用最高级 least" },
+        { "word": "fewest", "why_wrong": "effort 不可数，用 least" },
+        { "word": "little", "why_wrong": "little 不是最高级比较" }
+      ],
+      "grading": ["the least + 不可数名词", "最高级用法", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：三个方案里，这个方案花的钱最少。用 least 写一句话。",
+      "answer": "This plan costs the least money of the three.",
+      "distractors": [],
+      "grading": ["使用 least", "最高级比较语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：程度上“最不……”。这个副词是？",
+      "answer": "least",
+      "distractors": [
+        { "word": "less", "why_wrong": "less 是较不，least 是最不" },
+        { "word": "hardly", "why_wrong": "hardly 是几乎不，不是最高级比较" },
+        { "word": "most", "why_wrong": "most 是最，方向相反" }
+      ],
+      "grading": ["是否答出 least", "是否理解为最不", "是否与 less 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "That was the ____ interesting film I've seen this year.",
+      "answer": "least",
+      "distractors": [
+        { "word": "less", "why_wrong": "今年看过的电影里比较应用最高级 least" },
+        { "word": "most", "why_wrong": "most interesting 意思相反" },
+        { "word": "very", "why_wrong": "very 不能表达最高级最低程度" }
+      ],
+      "grading": ["the least + 形容词", "最高级语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：在所有科目中，你最不担心数学。用 least 写一句话。",
+      "answer": "I'm least worried about math of all my subjects.",
+      "distractors": [],
+      "grading": ["使用 least", "least + 形容词/副词语义", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

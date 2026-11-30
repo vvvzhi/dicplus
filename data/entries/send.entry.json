@@ -1,0 +1,102 @@
+{
+  "headword": "send",
+  "pos_forms": [
+    { "form": "sent", "tag": "past" },
+    { "form": "sent", "tag": "pp" },
+    { "form": "sends", "tag": "3sg" },
+    { "form": "sending", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/send/",
+    "amE": "/send/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "transfer and giving",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to make something go or be taken to a place or person",
+      "definition_zh": "寄、发送、派去",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["send a message", "send an email", "send sb sth"]
+      },
+      "examples": [
+        {
+          "en": "I'll send you the file by email this afternoon.",
+          "zh": "我今天下午把文件发邮件给你。",
+          "context": "办公"
+        },
+        {
+          "en": "She sent a postcard from Paris.",
+          "zh": "她从巴黎寄来一张明信片。",
+          "context": "旅行"
+        }
+      ],
+      "chunks": ["send a message", "send an email", "send sb sth", "send for help"],
+      "translation_type": "近义词",
+      "note": "send 强调发出、派送，不一定保证对方收到或亲手送达；邮件、短信、包裹发出都可用 send。与 deliver 相比，deliver 更强调送达结果。",
+      "memory": {
+        "core_image": "一封信被投进邮筒，飞向远方。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "手指按下发送键，消息飞出去。",
+    "mnemonic": {
+      "text": "send 的核心是“发出去”：不管是人、信、邮件还是货物，重点在起点发出。送到没送到，是 deliver 关心的事。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["dispatch", "mail", "deliver"],
+      "antonyms": ["receive", "get"],
+      "hyponyms": ["email", "post", "ship"],
+      "derivatives": ["sender", "sending"],
+      "root_affix": "古英语 sendan（派遣）"
+    },
+    "contrast": [
+      {
+        "with": "give",
+        "sense_id": "s1",
+        "distinction": "give 常是直接交给某人，send 是发往某处或某人，不一定当面。把东西递给旁边的人用 give，把东西寄走用 send。",
+        "l1_interference": "*I gave him a message on WeChat.* → I sent him a message on WeChat."
+      },
+      {
+        "with": "deliver",
+        "sense_id": "s1",
+        "distinction": "send 强调发出，deliver 强调送达。你 send 了包裹，不代表已经 delivered；快递员 delivered，才是送到了。",
+        "l1_interference": "*The postman sent the letter to my door.* → The postman delivered the letter to my door."
+      },
+      {
+        "with": "receive",
+        "sense_id": "s1",
+        "distinction": "send 和 receive 是方向相反的动作：send 是发出，receive 是收到。不能把 send 当 receive 用。",
+        "l1_interference": "*I sent your email yesterday.*（想说收到）→ I received your email yesterday."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+4+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

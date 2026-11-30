@@ -1,0 +1,40 @@
+{
+  "headword": "reject",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：经过考虑后不接受、驳回（申请、提案等）。这个动词是？",
+      "answer": "reject",
+      "distractors": [
+        { "word": "refuse", "why_wrong": "refuse 更口语，常指拒绝做某事" },
+        { "word": "dismiss", "why_wrong": "dismiss 是不认真考虑就否掉" },
+        { "word": "deny", "why_wrong": "deny 是否认，不是驳回申请/提案" }
+      ],
+      "grading": ["是否答出 reject", "是否理解为驳回/不接受", "是否与 refuse/dismiss 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The editor ____ his manuscript because it needed major revisions.",
+      "answer": "rejected",
+      "distractors": [
+        { "word": "refused", "why_wrong": "refuse manuscript 搭配不如 reject 自然" },
+        { "word": "dismissed", "why_wrong": "dismiss 暗示没认真看，不如 reject 准确" },
+        { "word": "denied", "why_wrong": "deny 不是驳回稿件" }
+      ],
+      "grading": ["reject 过去式", "reject + proposal/manuscript 语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：公司拒绝了他的加薪请求。用 reject 写一句话。",
+      "answer": "The company rejected his request for a pay rise.",
+      "distractors": [],
+      "grading": ["使用 reject", "reject a request 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

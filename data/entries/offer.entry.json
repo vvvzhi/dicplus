@@ -1,17 +1,35 @@
 {
   "headword": "offer",
   "pos_forms": [
-    { "form": "offered", "tag": "past" },
-    { "form": "offered", "tag": "pp" },
-    { "form": "offers", "tag": "3sg" },
-    { "form": "offer", "tag": "base" },
-    { "form": "offering", "tag": "ing" }
+    {
+      "form": "offered",
+      "tag": "past"
+    },
+    {
+      "form": "offered",
+      "tag": "pp"
+    },
+    {
+      "form": "offers",
+      "tag": "3sg"
+    },
+    {
+      "form": "offer",
+      "tag": "base"
+    },
+    {
+      "form": "offering",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/ˈɒfə(r)/",
     "amE": "/ˈɔːfər/"
   },
-  "frequency": { "band": "top1000", "cefr": "B1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
   "semantic_field": "giving and proposals",
   "senses": [
     {
@@ -20,10 +38,16 @@
       "is_prototype": true,
       "definition_en": "to say that you are willing to give something or do something",
       "definition_zh": "主动提出给予、提议（做某事）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["offer sb sth", "offer to do sth", "offer a job"]
+        "colligation": [
+          "offer sb sth",
+          "offer to do sth",
+          "offer a job"
+        ]
       },
       "examples": [
         {
@@ -37,7 +61,12 @@
           "context": "帮忙修电脑"
         }
       ],
-      "chunks": ["offer sb sth", "offer to do sth", "offer a job", "offer help"],
+      "chunks": [
+        "offer sb sth",
+        "offer to do sth",
+        "offer a job",
+        "offer help"
+      ],
       "translation_type": "近义词",
       "note": "offer 的重点是「主动开口提出」，对方可以接受也可以拒绝；provide 强调实际供给已经到位。offer sb sth 也可以说 offer sth to sb。",
       "memory": {
@@ -50,10 +79,16 @@
       "is_prototype": false,
       "definition_en": "a statement in which you say you are willing to give something or do something",
       "definition_zh": "提议、报价、录用通知",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "countability": "可数",
-        "colligation": ["make an offer", "accept an offer", "a job offer"]
+        "colligation": [
+          "make an offer",
+          "accept an offer",
+          "a job offer"
+        ]
       },
       "examples": [
         {
@@ -67,7 +102,12 @@
           "context": "求职"
         }
       ],
-      "chunks": ["make an offer", "accept an offer", "a job offer", "a special offer"],
+      "chunks": [
+        "make an offer",
+        "accept an offer",
+        "a job offer",
+        "a special offer"
+      ],
       "translation_type": "近义词",
       "note": "offer 作名词可指商业报价、职位录用通知或一般提议；proposal 偏正式书面提案，quotation 专指书面报价单。",
       "memory": {
@@ -83,10 +123,26 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["propose", "present", "provide", "give"],
-      "antonyms": ["refuse", "reject", "withdraw"],
-      "hyponyms": ["bid", "quote"],
-      "derivatives": ["offered", "offering", "offerings"],
+      "synonyms": [
+        "propose",
+        "present",
+        "provide",
+        "give"
+      ],
+      "antonyms": [
+        "refuse",
+        "reject",
+        "withdraw"
+      ],
+      "hyponyms": [
+        "bid",
+        "quote"
+      ],
+      "derivatives": [
+        "offered",
+        "offering",
+        "offerings"
+      ],
       "root_affix": "拉丁 offerre：ob-（向）+ ferre（带来）"
     },
     "contrast": [
@@ -101,6 +157,18 @@
         "sense_id": "s2",
         "distinction": "proposal 是正式书面的提案或求婚，偏重内容；offer 偏重「给出的条件」，常见于报价、职位和谈判。收到工作录用说 job offer，不说 *job proposal*。",
         "l1_interference": "*She accepted his job proposal.* → She accepted his job offer."
+      },
+      {
+        "with": "give",
+        "sense_id": "s1",
+        "distinction": "offer 是主动提出愿意给，对方可以接受或拒绝；give 是实际交给。offer a job 是提出工作机会，give a job 不如 offer 正式准确。",
+        "l1_interference": "*They gave him a position but he refused.* → They offered him a position but he refused."
+      },
+      {
+        "with": "reject",
+        "sense_id": "s1",
+        "distinction": "offer 是提出、提供，reject 是拒绝接受。对方可以 reject an offer；提出方是 offer，不是 reject。",
+        "l1_interference": "*He rejected a job to me.* → He offered me a job. / I rejected his job offer."
       }
     ],
     "difficulty": {

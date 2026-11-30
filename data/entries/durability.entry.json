@@ -1,0 +1,91 @@
+{
+  "headword": "durability",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌdjʊərəˈbɪləti/",
+    "amE": "/ˌdʊrəˈbɪləti/"
+  },
+  "frequency": { "band": "top10000", "cefr": "C1" },
+  "semantic_field": "strength and endurance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the ability to last a long time without becoming damaged",
+      "definition_zh": "耐用性、耐久性（能长时间使用不损坏）",
+      "register": ["中性", "正式"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["durability of materials", "long-term durability", "improve durability"]
+      },
+      "examples": [
+        {
+          "en": "The durability of these tires makes them popular with long-distance drivers.",
+          "zh": "这些轮胎的耐用性让它们很受长途司机欢迎。",
+          "context": "产品评价"
+        },
+        {
+          "en": "We chose this fabric for its durability and easy maintenance.",
+          "zh": "我们选择这种面料是因为它耐用且易打理。",
+          "context": "采购"
+        }
+      ],
+      "chunks": ["durability of materials", "long-term durability", "durability test"],
+      "translation_type": "近义词",
+      "note": "durability 强调“经久耐用、寿命长”，常用于材料、产品、设备。与 toughness 不同：toughness 偏抗冲击、抗折腾，durability 偏抗磨损、用得久。",
+      "memory": {
+        "core_image": "一双鞋穿了很多年，鞋底还没磨坏。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一把旧锤子用了几十年，依然结实。",
+    "mnemonic": {
+      "text": "durable（耐用的）+ -ity（名词后缀）= 耐用性。dur- 和 during/endure 同源，有“持续、持久”的感觉。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["endurance", "longevity", "sturdiness"],
+      "antonyms": ["fragility", "weakness"],
+      "hyponyms": [],
+      "derivatives": ["durable", "endure", "duration"],
+      "root_affix": "dur-（持久）+ -ability"
+    },
+    "contrast": [
+      {
+        "with": "toughness",
+        "sense_id": "s1",
+        "distinction": "durability 是“能用很久、不易损耗”，偏寿命；toughness 是“受冲击、弯折也不坏”，偏抗折腾。轮胎耐磨是 durability，防弹衣抗冲击是 toughness。",
+        "l1_interference": "*The toughness of this battery lasts for years.* → The durability of this battery lasts for years."
+      },
+      {
+        "with": "strength",
+        "sense_id": "s1",
+        "distinction": "strength 是强度、力量，能承受多大力；durability 是能维持多久。材料可能很 strong 但不 durable（强但不耐久）。",
+        "l1_interference": "*The durability of the rope is 500 kg.* → The strength of the rope is 500 kg."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.56,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(4+2+3+4+3+1)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

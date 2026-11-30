@@ -1,0 +1,126 @@
+{
+  "headword": "damning",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈdæmɪŋ/",
+    "amE": "/ˈdæmɪŋ/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "judgment and evidence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "showing that someone is guilty or that something is very bad",
+      "definition_zh": "定罪性的、非常不利的（证据、报告等）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "colligation": [
+          "damning evidence",
+          "damning report",
+          "damning criticism"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The prosecutor presented damning evidence against the defendant.",
+          "zh": "检察官出示了对被告非常不利的证据。",
+          "context": "法庭"
+        },
+        {
+          "en": "The audit revealed a damning report on the company's finances.",
+          "zh": "审计揭露了一份对公司财务极为不利的报告。",
+          "context": "商业调查"
+        }
+      ],
+      "chunks": [
+        "damning evidence",
+        "damning report",
+        "damning criticism",
+        "damning indictment"
+      ],
+      "translation_type": "近义词",
+      "note": "damning 表示“足以定罪/非常不利”，常修饰 evidence、report、criticism。不要与 damned/damn（粗俗加强语）混淆：damning evidence 是定罪证据，不是“该死的证据”。",
+      "memory": {
+        "core_image": "法庭上，一份证据被重重拍在桌上，被告脸色变白。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "法官敲下法槌，证据确凿。",
+    "mnemonic": {
+      "text": "damn（谴责/定罪）+ -ing（形容词）= 定罪性的。damning evidence 让人“被定罪”，不是粗口。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "incriminating",
+        "condemning",
+        "damaging"
+      ],
+      "antonyms": [
+        "exonerating",
+        "favorable"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "damn",
+        "damned"
+      ],
+      "root_affix": "damn + -ing"
+    },
+    "contrast": [
+      {
+        "with": "damned",
+        "sense_id": "s1",
+        "distinction": "damning 是正式形容词，意思是“定罪性的、极不利的”（damning evidence）；damned/damn 作加强语时是粗俗口语（damned good）。一个是法律/评价语义，一个是情绪加强。",
+        "l1_interference": "*That was a damning good meal.* → That was a damned good meal."
+      },
+      {
+        "with": "condemning",
+        "sense_id": "s1",
+        "distinction": "condemning 强调公开谴责的态度；damning 强调证据或事实本身足以造成严重不利后果。a condemning speech 是谴责讲话，damning evidence 是定罪证据。",
+        "l1_interference": "*The lawyer gave damning remarks about the policy.* → The lawyer gave condemning remarks about the policy."
+      },
+      {
+        "with": "damn",
+        "sense_id": "s1",
+        "distinction": "damning 是“定罪性的、极不利的”正式形容词；damn 作动词是“谴责”，作粗口是加强语。damning evidence 不能理解成“该死的证据”。",
+        "l1_interference": "*The lawyer showed damn evidence.* → The lawyer showed damning evidence."
+      },
+      {
+        "with": "condemn",
+        "sense_id": "s1",
+        "distinction": "condemn 是动词“谴责”；damning 是形容词，形容证据或报告本身极不利。谴责行为用 condemn，定罪性证据用 damning。",
+        "l1_interference": "*The report was condemning for the minister.* → The report was damning for the minister."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(4+2+2+3+5+1)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

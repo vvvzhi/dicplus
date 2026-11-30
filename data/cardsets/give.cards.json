@@ -1,0 +1,75 @@
+{
+  "headword": "give",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：把自己有的东西交到别人手里。这个动词是？",
+      "answer": "give",
+      "distractors": [
+        { "word": "send", "why_wrong": "send 是发往远处，不一定当面交给" },
+        { "word": "take", "why_wrong": "take 是拿走，方向相反" },
+        { "word": "offer", "why_wrong": "offer 是主动提出，对方可拒绝" }
+      ],
+      "grading": ["是否答出 give", "是否理解为交给", "是否与 take/send 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ me a handwritten note before leaving.",
+      "answer": "gave",
+      "distractors": [
+        { "word": "sent", "why_wrong": "当面离开前递纸条用 give 更自然" },
+        { "word": "offered", "why_wrong": "offer 表示提出，对方可拒绝；这里是直接给了" },
+        { "word": "took", "why_wrong": "take 方向相反" }
+      ],
+      "grading": ["give 的过去式 gave", "give sb sth 搭配", "语境自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你生日时朋友送了你一本书。用 give 写一句话。",
+      "answer": "My friend gave me a book for my birthday.",
+      "distractors": [],
+      "grading": ["使用 give", "give sb sth 或 give sth to sb", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：提供建议、理由、演讲等抽象东西。这个动词是？",
+      "answer": "give",
+      "distractors": [
+        { "word": "deliver", "why_wrong": "deliver a speech 更正式，但通用“给出建议”用 give" },
+        { "word": "provide", "why_wrong": "provide 也可表示提供，但本题考 give 的抽象搭配" },
+        { "word": "make", "why_wrong": "make a speech 不如 give/deliver a speech 常见" }
+      ],
+      "grading": ["是否答出 give", "是否理解抽象提供", "语境判断正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The doctor ____ me some advice about sleeping better.",
+      "answer": "gave",
+      "distractors": [
+        { "word": "said", "why_wrong": "say advice 搭配不自然" },
+        { "word": "told", "why_wrong": "tell advice 不搭配" },
+        { "word": "made", "why_wrong": "make advice 不搭配" }
+      ],
+      "grading": ["give advice 固定搭配", "过去式 gave", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你在会议上做了一个简短发言。用 give 写一句话。",
+      "answer": "I gave a short speech at the meeting.",
+      "distractors": [],
+      "grading": ["使用 give", "give a speech 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

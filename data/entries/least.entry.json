@@ -1,0 +1,160 @@
+{
+  "headword": "least",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/liːst/",
+    "amE": "/liːst/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "quantity and comparison",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "the smallest amount of something; less than anything or anyone else",
+      "definition_zh": "最少的、最小的（数量或程度最低）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "the least time",
+          "the least money",
+          "the least amount"
+        ]
+      },
+      "examples": [
+        {
+          "en": "This route takes the least time, but it costs more.",
+          "zh": "这条路线花的时间最少，但费用更高。",
+          "context": "出行比较"
+        },
+        {
+          "en": "She has the least experience on the team, but she learns quickly.",
+          "zh": "她在团队里经验最少，但学得很快。",
+          "context": "工作评价"
+        }
+      ],
+      "chunks": [
+        "the least amount",
+        "the least time",
+        "at least"
+      ],
+      "translation_type": "近义词",
+      "note": "least 是 little 的最高级，表示“最少”。比较三者或以上时用 least；两者比较用 less。at least 是固定短语，意思是“至少”。",
+      "memory": {
+        "core_image": "一排杯子里，最后一杯水最少。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "to the smallest degree; less than all others",
+      "definition_zh": "最不、最少地（程度最低）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "the least expensive",
+          "least likely",
+          "the least important"
+        ]
+      },
+      "examples": [
+        {
+          "en": "This is the least expensive option on the menu.",
+          "zh": "这是菜单上最便宜的选择。",
+          "context": "点餐"
+        },
+        {
+          "en": "I was least worried about the written test.",
+          "zh": "我最不担心笔试。",
+          "context": "考试"
+        }
+      ],
+      "chunks": [
+        "the least expensive",
+        "least likely",
+        "least of all"
+      ],
+      "translation_type": "近义词",
+      "note": "least 作副词时修饰形容词或动词，表示“最不…”。注意不要和 less 混淆：less 是比较级（较不），least 是最高级（最不）。",
+      "memory": {
+        "core_image": "温度计刻度最低的那一格。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "几条柱子里最短的那一条。",
+    "mnemonic": {
+      "text": "little → less → least：原级、比较级、最高级。least 末尾 -est 是最高级标志，意思是“最少/最不”。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "minimum",
+        "slightest"
+      ],
+      "antonyms": [
+        "most"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 læst（最小）"
+    },
+    "contrast": [
+      {
+        "with": "less",
+        "sense_id": "s1",
+        "distinction": "less 是比较级，用于两者之间“较少”；least 是最高级，用于三者及以上“最少”。两个人比用 less，一群人里最少用 least。",
+        "l1_interference": "*She has the less money of all three.* → She has the least money of all three."
+      },
+      {
+        "with": "less",
+        "sense_id": "s2",
+        "distinction": "less 修饰形容词表示“较不…”（less expensive）；least 表示“最不…”（least expensive）。比较范围决定用哪个。",
+        "l1_interference": "*This is the less expensive option of all.* → This is the least expensive option of all."
+      },
+      {
+        "with": "most",
+        "sense_id": "s1",
+        "distinction": "most 表示最多/最，least 表示最少/最不，两者是最高级的反义对。most people 喜欢，least people 喜欢，方向相反。",
+        "l1_interference": "*He has the most problems of anyone — he barely has any.* → He has the least problems of anyone — he barely has any."
+      },
+      {
+        "with": "little",
+        "sense_id": "s1",
+        "distinction": "little 是原级，表示少；least 是最高级，表示最少。little time 时间少，the least time 时间最少。",
+        "l1_interference": "*I have little time of everyone here.* → I have the least time of everyone here."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+1+4+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d；取边界内值 S0=2.10, D0=3.25"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,17 +1,35 @@
 {
   "headword": "get",
   "pos_forms": [
-    { "form": "got", "tag": "past" },
-    { "form": "got", "tag": "pp" },
-    { "form": "gotten", "tag": "pp" },
-    { "form": "gets", "tag": "3sg" },
-    { "form": "getting", "tag": "ing" }
+    {
+      "form": "got",
+      "tag": "past"
+    },
+    {
+      "form": "got",
+      "tag": "pp"
+    },
+    {
+      "form": "gotten",
+      "tag": "pp"
+    },
+    {
+      "form": "gets",
+      "tag": "3sg"
+    },
+    {
+      "form": "getting",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/ɡet/",
     "amE": "/ɡet/"
   },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "obtaining and reaching",
   "senses": [
     {
@@ -20,10 +38,17 @@
       "is_prototype": true,
       "definition_en": "to obtain or receive something",
       "definition_zh": "得到、获得、收到",
-      "register": ["口语", "中性"],
+      "register": [
+        "口语",
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["get a job", "get a letter", "get permission"]
+        "colligation": [
+          "get a job",
+          "get a letter",
+          "get permission"
+        ]
       },
       "examples": [
         {
@@ -37,7 +62,12 @@
           "context": "请假"
         }
       ],
-      "chunks": ["get a job", "get a letter", "get permission", "get a chance"],
+      "chunks": [
+        "get a job",
+        "get a letter",
+        "get permission",
+        "get a chance"
+      ],
       "translation_type": "近义词",
       "note": "get 是口语里最泛的「得到」，既能指主动争取（get a job），也能指被动收到（get a letter）。receive 更正式，obtain 更书面。",
       "memory": {
@@ -50,10 +80,16 @@
       "is_prototype": false,
       "definition_en": "to become or start to be in a particular state",
       "definition_zh": "变得、开始处于（某种状态）",
-      "register": ["口语"],
+      "register": [
+        "口语"
+      ],
       "grammar": {
         "transitivity": "系动词",
-        "colligation": ["get tired", "get better", "get used to"]
+        "colligation": [
+          "get tired",
+          "get better",
+          "get used to"
+        ]
       },
       "examples": [
         {
@@ -67,7 +103,12 @@
           "context": "夜晚街道"
         }
       ],
-      "chunks": ["get tired", "get better", "get used to", "get ready"],
+      "chunks": [
+        "get tired",
+        "get better",
+        "get used to",
+        "get ready"
+      ],
       "translation_type": "近义词",
       "note": "get + 形容词表示状态变化，口语里比 become 常用；get used to 后面接名词或 -ing，不接动词原形。",
       "memory": {
@@ -80,10 +121,16 @@
       "is_prototype": false,
       "definition_en": "to arrive at or reach a place",
       "definition_zh": "到达、抵达（某地）",
-      "register": ["口语"],
+      "register": [
+        "口语"
+      ],
       "grammar": {
         "transitivity": "不及物",
-        "colligation": ["get home", "get to the station", "get there"]
+        "colligation": [
+          "get home",
+          "get to the station",
+          "get there"
+        ]
       },
       "examples": [
         {
@@ -97,7 +144,12 @@
           "context": "赶火车"
         }
       ],
-      "chunks": ["get home", "get to the station", "get there", "get back"],
+      "chunks": [
+        "get home",
+        "get to the station",
+        "get there",
+        "get back"
+      ],
       "translation_type": "近义词",
       "note": "get home / get there 不加 to；有宾语的地点才用 get to（get to the airport）。arrive 更正式，且要说 arrive at / in。",
       "memory": {
@@ -113,10 +165,28 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["obtain", "receive", "become", "arrive"],
-      "antonyms": ["lose", "give", "leave"],
-      "hyponyms": ["buy", "earn", "fetch"],
-      "derivatives": ["getting", "got", "gotten", "getaway"],
+      "synonyms": [
+        "obtain",
+        "receive",
+        "become",
+        "arrive"
+      ],
+      "antonyms": [
+        "lose",
+        "give",
+        "leave"
+      ],
+      "hyponyms": [
+        "buy",
+        "earn",
+        "fetch"
+      ],
+      "derivatives": [
+        "getting",
+        "got",
+        "gotten",
+        "getaway"
+      ],
       "root_affix": "古诺尔斯语 geta（获得）"
     },
     "contrast": [
@@ -137,6 +207,12 @@
         "sense_id": "s3",
         "distinction": "arrive 是正式用词，必须带 at / in；get 更口语，get home / get there 不加 to。日常说「到家」用 get home 最自然。",
         "l1_interference": "*I got to home at nine.* → I got home at nine."
+      },
+      {
+        "with": "give",
+        "sense_id": "s1",
+        "distinction": "get 是得到、拿到，give 是给出、交给，方向相反。get a gift 是收到礼物，give a gift 是送礼物。",
+        "l1_interference": "*She got me a book for my birthday.*（想说送我）→ She gave me a book for my birthday."
       }
     ],
     "difficulty": {

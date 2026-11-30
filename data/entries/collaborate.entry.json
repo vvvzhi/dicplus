@@ -1,0 +1,96 @@
+{
+  "headword": "collaborate",
+  "pos_forms": [
+    { "form": "collaborated", "tag": "past" },
+    { "form": "collaborated", "tag": "pp" },
+    { "form": "collaborates", "tag": "3sg" },
+    { "form": "collaborating", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/kəˈlæbəreɪt/",
+    "amE": "/kəˈlæbəreɪt/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "cooperation and competition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to work together with someone to produce or achieve something",
+      "definition_zh": "合作、协作（共同完成工作或创作）",
+      "register": ["中性", "正式"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["collaborate with sb", "collaborate on a project", "collaborate to do sth"]
+      },
+      "examples": [
+        {
+          "en": "The two universities collaborated on a climate research project.",
+          "zh": "两所大学在一个气候研究项目上展开合作。",
+          "context": "学术合作"
+        },
+        {
+          "en": "Designers and engineers need to collaborate closely to build a good product.",
+          "zh": "设计师和工程师需要紧密协作才能做出好产品。",
+          "context": "工作"
+        }
+      ],
+      "chunks": ["collaborate with sb", "collaborate on sth", "collaborate closely"],
+      "translation_type": "近义词",
+      "note": "collaborate 常用于工作、研究、艺术创作等需要共同产出的场景，语气比 cooperate 更强调“一起做出东西”。常见搭配是 collaborate with sb on sth。",
+      "memory": {
+        "core_image": "两个人并排坐在电脑前，共同编辑同一份文档。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "几个人围着同一张图纸一起工作。",
+    "mnemonic": {
+      "text": "col-（一起）+ labor（劳动）+ -ate（动词）= 一起劳动 → 协作。和 labor（劳动）同根。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["cooperate", "work together", "team up"],
+      "antonyms": ["compete", "oppose"],
+      "hyponyms": ["co-author", "co-produce"],
+      "derivatives": ["collaboration", "collaborative", "collaborator"],
+      "root_affix": "col-（一起）+ labor（劳动）+ -ate"
+    },
+    "contrast": [
+      {
+        "with": "cooperate",
+        "sense_id": "s1",
+        "distinction": "collaborate 多用于研究、设计、创作等共同产出场景，语气较正式；cooperate 更宽泛，任何配合、协助都可以说，包括执法配合。",
+        "l1_interference": "*The witness collaborated with the police investigation.* → The witness cooperated with the police investigation."
+      },
+      {
+        "with": "compete",
+        "sense_id": "s1",
+        "distinction": "collaborate 是一起合作达成目标，compete 是互相竞争争夺胜负。方向相反：合作 vs 竞争。",
+        "l1_interference": "*The two companies collaborated for the same contract.* → The two companies competed for the same contract."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+3+4+3+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
