@@ -1,0 +1,75 @@
+{
+  "headword": "degree",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：事情的深浅、多少、等级。这个名词是？",
+      "answer": "degree",
+      "distractors": [
+        { "word": "level", "why_wrong": "level 也可表示程度，但本题考 degree" },
+        { "word": "size", "why_wrong": "size 是大小" },
+        { "word": "number", "why_wrong": "number 是数字/数量，不是程度" }
+      ],
+      "grading": ["是否答出 degree", "是否理解为程度", "名词用法正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I agree with you to a certain ____.",
+      "answer": "degree",
+      "distractors": [
+        { "word": "level", "why_wrong": "to a certain level 不如 to a certain degree 常见" },
+        { "word": "point", "why_wrong": "to a certain point 也可，但本题考 degree" },
+        { "word": "size", "why_wrong": "size 不搭配" }
+      ],
+      "grading": ["to a certain degree 搭配", "名词用法", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：创业总是有一定程度的风险。用 degree 写一句话。",
+      "answer": "There is always a degree of risk in starting a new business.",
+      "distractors": [],
+      "grading": ["使用 degree", "a degree of 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：测量温度或角度的单位。这个名词是？",
+      "answer": "degree",
+      "distractors": [
+        { "word": "meter", "why_wrong": "meter 是长度单位" },
+        { "word": "level", "why_wrong": "level 不是温度/角度单位" },
+        { "word": "percent", "why_wrong": "percent 是百分比" }
+      ],
+      "grading": ["是否答出 degree", "是否理解为度数单位", "语境正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Water boils at 100 ____ Celsius.",
+      "answer": "degrees",
+      "distractors": [
+        { "word": "levels", "why_wrong": "levels 不是温度单位" },
+        { "word": "points", "why_wrong": "points 不是温度单位" },
+        { "word": "meters", "why_wrong": "meters 是长度单位" }
+      ],
+      "grading": ["degrees Celsius 搭配", "复数形式", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：把轮子向右转90度。用 degree 写一句话。",
+      "answer": "Turn the wheel 90 degrees to the right.",
+      "distractors": [],
+      "grading": ["使用 degree", "角度单位用法", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

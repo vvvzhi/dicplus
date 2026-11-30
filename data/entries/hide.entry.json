@@ -1,0 +1,183 @@
+{
+  "headword": "hide",
+  "pos_forms": [
+    {
+      "form": "hid",
+      "tag": "past"
+    },
+    {
+      "form": "hidden",
+      "tag": "pp"
+    },
+    {
+      "form": "hides",
+      "tag": "3sg"
+    },
+    {
+      "form": "hiding",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/haɪd/",
+    "amE": "/haɪd/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "perception and disclosure",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to put something or someone in a place where they cannot be seen or found",
+      "definition_zh": "藏；隐藏",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "hide sth from sb",
+          "hide behind",
+          "hide under"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She hid the key under the doormat.",
+          "zh": "她把钥匙藏在门垫下面。",
+          "context": "日常"
+        },
+        {
+          "en": "The child hid behind the curtain during the game.",
+          "zh": "游戏时孩子躲在窗帘后面。",
+          "context": "游戏"
+        }
+      ],
+      "chunks": [
+        "hide from",
+        "hide behind",
+        "hide under",
+        "hide and seek"
+      ],
+      "translation_type": "近义词",
+      "note": "hide 指把某物或自己放到看不见的地方。可以是物理隐藏，也可引申为隐藏信息、感情。",
+      "memory": {
+        "core_image": "把东西塞到看不见的角落里。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to keep a feeling, fact, or piece of information secret",
+      "definition_zh": "隐瞒；掩饰",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "hide the truth",
+          "hide your feelings",
+          "hide the fact that"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He tried to hide his disappointment, but I could see it in his eyes.",
+          "zh": "他试图掩饰失望，但我从他眼里看得出来。",
+          "context": "情绪"
+        },
+        {
+          "en": "You shouldn't hide the truth from your parents.",
+          "zh": "你不应该对父母隐瞒真相。",
+          "context": "建议"
+        }
+      ],
+      "chunks": [
+        "hide the truth",
+        "hide your feelings",
+        "hide the fact"
+      ],
+      "translation_type": "近义词",
+      "note": "hide 也可指隐瞒事实或掩饰情感。与 reveal 相反。",
+      "memory": {
+        "core_image": "把真实感情藏在面具后面。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "把东西或真相藏起来，不让别人看到。",
+    "mnemonic": {
+      "text": "hide 像“躲”起来。hide and seek（捉迷藏）是最熟悉的用法。hide the truth 与 reveal the truth 相反。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "conceal",
+        "cover",
+        "mask"
+      ],
+      "antonyms": [
+        "reveal",
+        "show",
+        "expose"
+      ],
+      "hyponyms": [
+        "bury",
+        "camouflage"
+      ],
+      "derivatives": [
+        "hidden",
+        "hiding",
+        "hideout"
+      ],
+      "root_affix": "古英语 hydan"
+    },
+    "contrast": [
+      {
+        "with": "reveal",
+        "sense_id": "s2",
+        "distinction": "hide 是隐藏、隐瞒；reveal 是揭示、透露，方向相反。hide the truth 隐瞒真相，reveal the truth 揭示真相。",
+        "l1_interference": "*She revealed her face behind the mask.*（想说藏）→ She hid her face behind the mask."
+      },
+      {
+        "with": "conceal",
+        "sense_id": "s1",
+        "distinction": "conceal 比 hide 更正式，常用于隐瞒证据、武器、意图等；hide 是日常通用词。日常躲猫猫用 hide，正式报告用 conceal。",
+        "l1_interference": "中文“隐藏”都可对应，但 conceal 语气更正式、更刻意。"
+      },
+      {
+        "with": "tell",
+        "sense_id": "s2",
+        "distinction": "hide 是隐瞒、藏起来；tell 是告诉、说出来，方向相反。hide the truth 隐瞒真相，tell the truth 说出真相。",
+        "l1_interference": "*Don't hide me the secret.* → Don't hide the secret from me. / Tell me the secret."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+4+1+4+2+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

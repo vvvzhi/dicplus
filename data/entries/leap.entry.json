@@ -1,0 +1,177 @@
+{
+  "headword": "leap",
+  "pos_forms": [
+    {
+      "form": "leapt",
+      "tag": "past"
+    },
+    {
+      "form": "leapt",
+      "tag": "pp"
+    },
+    {
+      "form": "leaps",
+      "tag": "3sg"
+    },
+    {
+      "form": "leaping",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/liːp/",
+    "amE": "/liːp/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "movement and action",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to jump high into the air or over a long distance",
+      "definition_zh": "跳跃；飞跃",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "leap over",
+          "leap into",
+          "leap from"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The deer leapt over the fence and disappeared into the forest.",
+          "zh": "那只鹿跃过栅栏，消失在森林里。",
+          "context": "描写"
+        },
+        {
+          "en": "He leapt from the boat onto the shore.",
+          "zh": "他从船上跳到岸上。",
+          "context": "动作描写"
+        }
+      ],
+      "chunks": [
+        "leap over",
+        "leap into the air",
+        "leap at the chance"
+      ],
+      "translation_type": "近义词",
+      "note": "leap 强调大幅度、有力的跳跃，比 jump 更有画面感，常见于文学或正式描写。",
+      "memory": {
+        "core_image": "一只鹿用力一蹬，优美地飞跃过障碍。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a sudden large increase or change",
+      "definition_zh": "飞跃；剧增",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a leap in",
+          "a great leap forward",
+          "a leap of faith"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The new technology represents a huge leap forward.",
+          "zh": "这项新技术代表着巨大的飞跃。",
+          "context": "科技"
+        },
+        {
+          "en": "Moving abroad was a leap of faith for her.",
+          "zh": "移居国外对她来说是一次信念的飞跃。",
+          "context": "人生决定"
+        }
+      ],
+      "chunks": [
+        "a leap forward",
+        "a leap in",
+        "a leap of faith"
+      ],
+      "translation_type": "近义词",
+      "note": "leap 作名词常用于抽象的“飞跃、剧增”，如 a leap in profits。",
+      "memory": {
+        "core_image": "台阶之间跨度很大，一步跨上去。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "身体有力地腾空，划出一道弧线。",
+    "mnemonic": {
+      "text": "leap 的元音 /iː/ 拉长，像起跳前蓄力再飞出去。leap 比 jump 更“飞”，比 hop 更大。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "jump",
+        "bound",
+        "spring"
+      ],
+      "antonyms": [
+        "fall"
+      ],
+      "hyponyms": [
+        "vault"
+      ],
+      "derivatives": [
+        "leaping"
+      ],
+      "root_affix": "古英语 hleapan"
+    },
+    "contrast": [
+      {
+        "with": "jump",
+        "sense_id": "s1",
+        "distinction": "leap 强调大幅度、有力、优美的跳跃，常带文学色彩；jump 是日常通用词，泛指跳。跨过水坑用 jump，鹿跃过栅栏用 leap 更生动。",
+        "l1_interference": "中文“跳”都可对应，但 leap 更像“飞跃/腾跃”。"
+      },
+      {
+        "with": "hop",
+        "sense_id": "s1",
+        "distinction": "hop 是单脚跳或小幅轻跳；leap 是大幅有力的跳跃。兔子 hop，鹿 leap。",
+        "l1_interference": "*The frog leapt on one leg.*（单脚轻跳）→ The frog hopped on one leg."
+      },
+      {
+        "with": "jump",
+        "sense_id": "s2",
+        "distinction": "leap 作名词表示飞跃、剧增（a leap in sales），jump 也可表示突然增长，但 leap 更强调幅度大、有突破性。a leap forward 是重大飞跃。",
+        "l1_interference": "中文“飞跃”常对应 leap，表示突破性增长。"
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+4+2+3+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

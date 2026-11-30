@@ -1,0 +1,187 @@
+{
+  "headword": "fall",
+  "pos_forms": [
+    {
+      "form": "fell",
+      "tag": "past"
+    },
+    {
+      "form": "fallen",
+      "tag": "pp"
+    },
+    {
+      "form": "falls",
+      "tag": "3sg"
+    },
+    {
+      "form": "falling",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/fɔːl/",
+    "amE": "/fɔːl/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "movement and action",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to drop down towards the ground, usually by accident",
+      "definition_zh": "落下；跌倒",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "fall off",
+          "fall down",
+          "fall to the ground"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Leaves fall from the trees in autumn.",
+          "zh": "秋天树叶从树上落下。",
+          "context": "自然现象"
+        },
+        {
+          "en": "He slipped on the ice and fell.",
+          "zh": "他在冰上滑倒了。",
+          "context": "意外"
+        }
+      ],
+      "chunks": [
+        "fall down",
+        "fall off",
+        "fall to the ground"
+      ],
+      "translation_type": "近义词",
+      "note": "fall 是最常见的“落下/跌倒”，强调因重力或失去平衡而下落。可指物体掉落，也可指人跌倒。",
+      "memory": {
+        "core_image": "树叶或人失去支撑，向下掉落。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to become lower in amount, level, or strength",
+      "definition_zh": "下降；减少",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "fall sharply",
+          "fall to",
+          "prices fall"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Temperatures fell below zero last night.",
+          "zh": "昨晚气温降到了零度以下。",
+          "context": "天气"
+        },
+        {
+          "en": "House prices have fallen sharply this year.",
+          "zh": "今年房价急剧下降。",
+          "context": "经济"
+        }
+      ],
+      "chunks": [
+        "fall sharply",
+        "fall to",
+        "fall below"
+      ],
+      "translation_type": "近义词",
+      "note": "fall 也常用于价格、温度、数量等下降。与 rise 相反。",
+      "memory": {
+        "core_image": "折线图上的线往下掉。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "东西失去支撑，一路往下掉。",
+    "mnemonic": {
+      "text": "fall 的发音像东西“啪”地掉下去。联想：秋天 fall，叶子 fall。fall down 跌倒，prices fall 下降。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "drop",
+        "decline",
+        "descend"
+      ],
+      "antonyms": [
+        "rise",
+        "climb"
+      ],
+      "hyponyms": [
+        "collapse",
+        "tumble"
+      ],
+      "derivatives": [
+        "fallen",
+        "falling",
+        "downfall"
+      ],
+      "root_affix": "古英语 feallan"
+    },
+    "contrast": [
+      {
+        "with": "drop",
+        "sense_id": "s1",
+        "distinction": "drop 可及物也可不及物，强调让某物掉下或掉落（drop a glass）；fall 通常不及物，强调自己落下（the glass fell）。",
+        "l1_interference": "*I fell my phone.* → I dropped my phone."
+      },
+      {
+        "with": "rise",
+        "sense_id": "s2",
+        "distinction": "fall 表示下降，rise 表示上升，方向相反。prices fall / prices rise。",
+        "l1_interference": "*Prices fell up last month.* → Prices rose last month."
+      },
+      {
+        "with": "jump",
+        "sense_id": "s2",
+        "distinction": "jump 表示突然上涨，fall 表示下降，方向相反。prices jump 猛涨，prices fall 下跌。",
+        "l1_interference": "*Sales jumped badly this quarter.*（想说下降）→ Sales fell badly this quarter."
+      },
+      {
+        "with": "decline",
+        "sense_id": "s2",
+        "distinction": "decline 比 fall 更正式，常用于书面语或统计（sales declined）；fall 是日常通用词。口语常说 prices fell，报告里可写 sales declined。",
+        "l1_interference": "中文“下降”都能对应，但正式报告更常用 decline。"
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+4+1+4+2+3)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

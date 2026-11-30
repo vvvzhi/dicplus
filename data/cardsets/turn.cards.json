@@ -1,0 +1,75 @@
+{
+  "headword": "turn",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：绕着中心点移动，改变朝向。这个动词是？",
+      "answer": "turn",
+      "distractors": [
+        { "word": "spin", "why_wrong": "spin 强调快速旋转，本题考一般转动 turn" },
+        { "word": "move", "why_wrong": "move 太笼统，不是转动" },
+        { "word": "roll", "why_wrong": "roll 是滚动，不是转向" }
+      ],
+      "grading": ["是否答出 turn", "是否理解为转动/转向", "语境正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ left at the traffic lights and you'll see the station.",
+      "answer": "Turn",
+      "distractors": [
+        { "word": "Spin", "why_wrong": "spin left 不自然" },
+        { "word": "Roll", "why_wrong": "roll left 语义不符" },
+        { "word": "Move", "why_wrong": "move left 不如 turn left 精确" }
+      ],
+      "grading": ["turn left 搭配", "方向指示语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：她转动钥匙打开了门。用 turn 写一句话。",
+      "answer": "She turned the key and opened the door.",
+      "distractors": [],
+      "grading": ["使用 turn", "turn the key 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：变成另一种状态或颜色。这个动词是？",
+      "answer": "turn",
+      "distractors": [
+        { "word": "become", "why_wrong": "become 更通用，本题考 turn red/cold 这类变化" },
+        { "word": "change", "why_wrong": "change 较通用，不如 turn 搭配颜色自然" },
+        { "word": "grow", "why_wrong": "grow 是生长/逐渐变，不是突然变成" }
+      ],
+      "grading": ["是否答出 turn", "是否理解为变成", "语境正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The leaves ____ yellow in autumn.",
+      "answer": "turn",
+      "distractors": [
+        { "word": "become", "why_wrong": "become yellow 也可，但 turn yellow 更自然常用" },
+        { "word": "get", "why_wrong": "get yellow 不够自然" },
+        { "word": "grow", "why_wrong": "grow yellow 不自然" }
+      ],
+      "grading": ["turn + 颜色 搭配", "系动词用法", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：毛毛虫变成了蝴蝶。用 turn 写一句话。",
+      "answer": "The caterpillar turned into a butterfly.",
+      "distractors": [],
+      "grading": ["使用 turn into", "变化语境", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

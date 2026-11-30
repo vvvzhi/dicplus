@@ -1,0 +1,40 @@
+{
+  "headword": "outdoors",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：out + doors，在门外面。这个副词是？",
+      "answer": "outdoors",
+      "distractors": [
+        { "word": "indoors", "why_wrong": "indoors 是在室内，反义" },
+        { "word": "outside", "why_wrong": "outside 可接名词，本题考只能作副词的 outdoors" },
+        { "word": "outdoor", "why_wrong": "outdoor 是形容词，不是副词" }
+      ],
+      "grading": ["是否答出 outdoors", "是否理解为在户外", "词性正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The weather was beautiful, so we decided to eat ____.",
+      "answer": "outdoors",
+      "distractors": [
+        { "word": "indoors", "why_wrong": "indoors 与 beautiful weather 语境不搭" },
+        { "word": "outdoor", "why_wrong": "outdoor 是形容词，不能作副词" },
+        { "word": "inside", "why_wrong": "inside 与语境矛盾" }
+      ],
+      "grading": ["outdoors 副词用法", "语境自然", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：孩子们应该多在户外玩。用 outdoors 写一句话。",
+      "answer": "Children should spend more time playing outdoors.",
+      "distractors": [],
+      "grading": ["使用 outdoors", "副词用法正确", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

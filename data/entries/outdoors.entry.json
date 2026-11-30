@@ -1,0 +1,90 @@
+{
+  "headword": "outdoors",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌaʊtˈdɔːz/",
+    "amE": "/ˌaʊtˈdɔːrz/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B1" },
+  "semantic_field": "location and space",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "outside, not in a building",
+      "definition_zh": "在户外；在室外",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["go outdoors", "stay outdoors", "work outdoors"]
+      },
+      "examples": [
+        {
+          "en": "The weather was nice, so we ate outdoors.",
+          "zh": "天气很好，所以我们在户外吃饭。",
+          "context": "日常"
+        },
+        {
+          "en": "Children should spend more time playing outdoors.",
+          "zh": "孩子们应该花更多时间在户外玩耍。",
+          "context": "建议"
+        }
+      ],
+      "chunks": ["go outdoors", "stay outdoors", "the great outdoors"],
+      "translation_type": "近义词",
+      "note": "outdoors 是副词，表示在室外/户外，不能接名词。与 indoors 反义。也可作名词 the outdoors。",
+      "memory": {
+        "core_image": "走出门，来到阳光和空气中。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "门外是 outdoors，门内是 indoors。",
+    "mnemonic": {
+      "text": "out + doors = 在门外面 → 在户外。与 indoors（在门里面）成对记忆。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["outside"],
+      "antonyms": ["indoors", "inside"],
+      "hyponyms": [],
+      "derivatives": ["outdoor"],
+      "root_affix": "out + door + -s"
+    },
+    "contrast": [
+      {
+        "with": "indoors",
+        "sense_id": "s1",
+        "distinction": "outdoors 在室外，indoors 在室内，方向相反。sunny day go outdoors，rainy day stay indoors。",
+        "l1_interference": "*We stayed outdoors because it was raining.* → We stayed indoors because it was raining."
+      },
+      {
+        "with": "outside",
+        "sense_id": "s1",
+        "distinction": "outside 可作介词、副词、名词、形容词，能接名词（outside the house）；outdoors 只作副词/名词，泛指户外，不接具体名词。",
+        "l1_interference": "*He is waiting outdoors the building.* → He is waiting outside the building."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 5,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+4+2+5+2+1)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

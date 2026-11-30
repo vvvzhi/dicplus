@@ -1,0 +1,159 @@
+{
+  "headword": "rigid",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈrɪdʒɪd/",
+    "amE": "/ˈrɪdʒɪd/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "qualities and evaluation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "stiff and difficult or impossible to bend",
+      "definition_zh": "僵硬的；不易弯曲的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "rigid structure",
+          "rigid frame",
+          "rigid material"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The tent has a rigid frame that keeps its shape in strong wind.",
+          "zh": "这个帐篷有坚硬的框架，在大风中也能保持形状。",
+          "context": "产品描述"
+        },
+        {
+          "en": "Unlike rubber, glass is rigid and breaks easily when bent.",
+          "zh": "与橡胶不同，玻璃很硬，弯曲时容易碎。",
+          "context": "比较"
+        }
+      ],
+      "chunks": [
+        "rigid structure",
+        "rigid frame",
+        "rigid plastic"
+      ],
+      "translation_type": "近义词",
+      "note": "rigid 描述物理上硬、不易弯曲。与 flexible 相反。",
+      "memory": {
+        "core_image": "一根铁棒，怎么掰也不弯。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not willing to change ideas, rules, or behavior",
+      "definition_zh": "死板的；严格的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "rigid rules",
+          "rigid thinking",
+          "rigid attitude"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company has rigid rules about working hours.",
+          "zh": "公司对工作时间有严格死板的规定。",
+          "context": "职场"
+        },
+        {
+          "en": "His rigid thinking made it hard for him to accept new ideas.",
+          "zh": "他僵化的思维让他很难接受新想法。",
+          "context": "评价"
+        }
+      ],
+      "chunks": [
+        "rigid rules",
+        "rigid thinking",
+        "rigid attitude"
+      ],
+      "translation_type": "近义词",
+      "note": "rigid 也可形容人或规则死板、不灵活，带轻微贬义。与 flexible/adaptable 相反。",
+      "memory": {
+        "core_image": "一条不能弯曲的直线规则。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一块硬邦邦的木板，掰不动也弯不了。",
+    "mnemonic": {
+      "text": "rigid 听起来硬邦邦的（ri-gid），像硬物敲击声。物理硬=僵硬，态度硬=死板。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "stiff",
+        "inflexible",
+        "strict"
+      ],
+      "antonyms": [
+        "flexible",
+        "adaptable",
+        "soft"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "rigidity",
+        "rigidly"
+      ],
+      "root_affix": "拉丁 rigere（僵硬）"
+    },
+    "contrast": [
+      {
+        "with": "flexible",
+        "sense_id": "s1",
+        "distinction": "rigid 是僵硬不易弯的，flexible 是柔韧易弯的，物理上反义。rigid frame，flexible tube。",
+        "l1_interference": "*This rubber band is rigid.*（想说有弹性）→ This rubber band is flexible."
+      },
+      {
+        "with": "strict",
+        "sense_id": "s2",
+        "distinction": "strict 强调规则严格、要求高，不一定负面；rigid 强调死板、不知变通，常带贬义。strict teacher 可能是好老师，rigid teacher 不懂变通。",
+        "l1_interference": "中文“严格”有时对应 strict，有时带死板意味对应 rigid。"
+      },
+      {
+        "with": "adaptable",
+        "sense_id": "s2",
+        "distinction": "rigid 死板、不愿改变；adaptable 能适应变化，反义。rigid thinking 思维僵化，adaptable person 善于适应。",
+        "l1_interference": "*She is very rigid to new situations.*（想说适应力强）→ She is very adaptable to new situations."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(4+3+2+3+2+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

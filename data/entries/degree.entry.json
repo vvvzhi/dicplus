@@ -1,0 +1,160 @@
+{
+  "headword": "degree",
+  "pos_forms": [
+    {
+      "form": "degrees",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dɪˈɡriː/",
+    "amE": "/dɪˈɡriː/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "structure and quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the amount or level of something",
+      "definition_zh": "程度；度",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "a degree of",
+          "to some degree",
+          "to a certain degree"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I agree with you to a certain degree.",
+          "zh": "我在一定程度上同意你的看法。",
+          "context": "讨论"
+        },
+        {
+          "en": "There is always a degree of risk in starting a new business.",
+          "zh": "创业总是有一定程度的风险。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "to some degree",
+        "to a certain degree",
+        "a degree of",
+        "by degrees"
+      ],
+      "translation_type": "近义词",
+      "note": "degree 表示程度、等级，常用于 to some degree / a degree of 等搭配。与 level 近义但搭配习惯不同。",
+      "memory": {
+        "core_image": "温度计上的刻度，一格一格表示程度。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a unit for measuring temperature or angles",
+      "definition_zh": "度（温度或角度单位）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "degrees Celsius",
+          "90 degrees",
+          "20 degrees"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Water boils at 100 degrees Celsius.",
+          "zh": "水在100摄氏度沸腾。",
+          "context": "科学"
+        },
+        {
+          "en": "Turn the wheel 90 degrees to the right.",
+          "zh": "把轮子向右转90度。",
+          "context": "指示"
+        }
+      ],
+      "chunks": [
+        "degrees Celsius",
+        "degrees Fahrenheit",
+        "90 degrees"
+      ],
+      "translation_type": "等义词",
+      "note": "degree 作为计量单位，表示温度或角度的“度”。",
+      "memory": {
+        "core_image": "温度计上的刻度线：20°C、30°C。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "刻度尺上的一级一级刻度。",
+    "mnemonic": {
+      "text": "degree 想成“第几格”：温度几度、角度几度、程度几分。to some degree = 在某种程度上。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "level",
+        "extent",
+        "amount"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "拉丁 gradus（步、级）"
+    },
+    "contrast": [
+      {
+        "with": "level",
+        "sense_id": "s1",
+        "distinction": "level 常用于可分级的标准或层级（level of education, noise level）；degree 常用于抽象程度（a degree of uncertainty）。level 更像“档位”，degree 更像“分量”。",
+        "l1_interference": "*There is a high level of uncertainty.*（也可，但 a degree of uncertainty 更自然）→ There is a degree of uncertainty."
+      },
+      {
+        "with": "extent",
+        "sense_id": "s1",
+        "distinction": "extent 强调范围、广度（to what extent）；degree 强调程度深浅（to what degree / to some degree）。问“到什么程度”两者有时可换，但 extent 更偏范围。",
+        "l1_interference": "中文“程度”有时对应 degree，有时对应 extent，要看是深浅还是范围。"
+      },
+      {
+        "with": "level",
+        "sense_id": "s2",
+        "distinction": "degree 作计量单位表示温度或角度的“度”（20 degrees）；level 不用于这种计量。温度用 degrees Celsius，不用 levels。",
+        "l1_interference": "*The temperature is 30 levels.* → The temperature is 30 degrees."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+2+3+3+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

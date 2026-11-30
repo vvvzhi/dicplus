@@ -1,0 +1,75 @@
+{
+  "headword": "leap",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：大幅度、有力地跳起或跃过。这个动词是？",
+      "answer": "leap",
+      "distractors": [
+        { "word": "hop", "why_wrong": "hop 是单脚小跳，幅度小" },
+        { "word": "jump", "why_wrong": "jump 是日常通用跳，本题考更有力的大跳 leap" },
+        { "word": "step", "why_wrong": "step 是迈步，不是跳跃" }
+      ],
+      "grading": ["是否答出 leap", "是否理解为大幅跳跃", "是否与 hop/jump 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The cat ____ over the wall and ran away.",
+      "answer": "leapt",
+      "distractors": [
+        { "word": "hopped", "why_wrong": "hopped 是小跳，越墙用 leap 更有力" },
+        { "word": "stepped", "why_wrong": "stepped 不能越墙" },
+        { "word": "walked", "why_wrong": "walked 语义不符" }
+      ],
+      "grading": ["leap over 搭配", "过去式 leapt/leaped", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：鹿跃过栅栏消失在森林里。用 leap 写一句话。",
+      "answer": "The deer leapt over the fence and disappeared into the forest.",
+      "distractors": [],
+      "grading": ["使用 leap", "leap over 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：突然的大幅进步或变化。这个名词是？",
+      "answer": "leap",
+      "distractors": [
+        { "word": "step", "why_wrong": "step 是一步，幅度不如 leap" },
+        { "word": "fall", "why_wrong": "fall 是下降，反义" },
+        { "word": "drop", "why_wrong": "drop 是下降，语义相反" }
+      ],
+      "grading": ["是否答出 leap", "是否理解为飞跃/剧增", "名词用法正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The new technology represents a huge ____ forward.",
+      "answer": "leap",
+      "distractors": [
+        { "word": "step", "why_wrong": "a step forward 也可，但 huge leap forward 更强调巨大飞跃" },
+        { "word": "jump", "why_wrong": "jump forward 不如 leap forward 常见" },
+        { "word": "fall", "why_wrong": "fall 语义相反" }
+      ],
+      "grading": ["a leap forward 搭配", "名词用法", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：搬到国外对她来说是一次信念的飞跃。用 leap 写一句话。",
+      "answer": "Moving abroad was a leap of faith for her.",
+      "distractors": [],
+      "grading": ["使用 leap", "a leap of faith 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

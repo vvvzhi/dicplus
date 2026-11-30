@@ -1,0 +1,40 @@
+{
+  "headword": "crucial",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：决定成败、极其重要的。这个形容词是？",
+      "answer": "crucial",
+      "distractors": [
+        { "word": "critical", "why_wrong": "critical 也可表示关键，但还有批评的意思；本题考 crucial" },
+        { "word": "minor", "why_wrong": "minor 是次要的，反义" },
+        { "word": "ordinary", "why_wrong": "ordinary 是普通的，不是关键的" }
+      ],
+      "grading": ["是否答出 crucial", "是否理解为至关重要", "语境正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Good communication is ____ to the success of any team.",
+      "answer": "crucial",
+      "distractors": [
+        { "word": "minor", "why_wrong": "minor 语义相反" },
+        { "word": "useless", "why_wrong": "useless 语义相反" },
+        { "word": "normal", "why_wrong": "normal 不是关键的意思" }
+      ],
+      "grading": ["crucial to 搭配", "关键语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：接下来几周对谈判至关重要。用 crucial 写一句话。",
+      "answer": "The next few weeks will be crucial for the negotiations.",
+      "distractors": [],
+      "grading": ["使用 crucial", "crucial for/to 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

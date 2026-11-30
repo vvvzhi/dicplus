@@ -1,0 +1,123 @@
+{
+  "headword": "crucial",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈkruːʃl/",
+    "amE": "/ˈkruːʃl/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "qualities and evaluation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "extremely important, because everything else depends on it",
+      "definition_zh": "至关重要的；关键的",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "colligation": [
+          "crucial to",
+          "crucial for",
+          "play a crucial role"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Good communication is crucial to the success of any team.",
+          "zh": "良好的沟通对任何团队的成功都至关重要。",
+          "context": "职场"
+        },
+        {
+          "en": "The next few weeks will be crucial for the negotiations.",
+          "zh": "接下来几周对谈判至关重要。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "crucial to",
+        "crucial for",
+        "play a crucial role",
+        "of crucial importance"
+      ],
+      "translation_type": "近义词",
+      "note": "crucial 强调“决定成败的关键”，语气比 important 强。常与 to/for 搭配。",
+      "memory": {
+        "core_image": "十字路口的关键一转，决定了整个方向。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "拼图中缺了就无法完成的那一块。",
+    "mnemonic": {
+      "text": "crucial 像“关键路口”：走错一步整个结果就不同。crucial = 处在决定成败的关键点上。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "critical",
+        "vital",
+        "essential"
+      ],
+      "antonyms": [
+        "unimportant",
+        "minor",
+        "trivial"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "crucially"
+      ],
+      "root_affix": "crux + -ial"
+    },
+    "contrast": [
+      {
+        "with": "critical",
+        "sense_id": "s1",
+        "distinction": "crucial 和 critical 都可表示“关键的”，很多时候可互换。critical 还有“批评的、危急的”意思，crucial 只强调极其重要、决定性。",
+        "l1_interference": "*The teacher was crucial of my essay.* → The teacher was critical of my essay."
+      },
+      {
+        "with": "important",
+        "sense_id": "s1",
+        "distinction": "important 是一般重要；crucial 强调决定成败、不可或缺，语气更强。重要会议 important meeting，决定成败的时刻 crucial moment。",
+        "l1_interference": "中文“重要”覆盖面广，英语中决定性关键时 crucial 比 important 更准确。"
+      },
+      {
+        "with": "vital",
+        "sense_id": "s1",
+        "distinction": "crucial 和 vital 都表示极其重要，常可互换；vital 有时还带“维持生命所必需”的意味（vital organs）。抽象关键用 crucial/vital 都可。",
+        "l1_interference": "中文“至关重要/关键”两个都可对应。"
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+2+3+3+3+1)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "dictionary"
+    ],
+    "uncertain_fields": []
+  }
+}

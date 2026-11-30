@@ -1,0 +1,40 @@
+{
+  "headword": "adaptable",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：adapt（适应）+ -able（能够），能适应新环境的。这个形容词是？",
+      "answer": "adaptable",
+      "distractors": [
+        { "word": "flexible", "why_wrong": "flexible 强调灵活可变，adaptable 强调适应能力" },
+        { "word": "rigid", "why_wrong": "rigid 是死板的，反义" },
+        { "word": "stable", "why_wrong": "stable 是稳定的，不是适应性强" }
+      ],
+      "grading": ["是否答出 adaptable", "是否理解为能适应的", "是否与 flexible 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Children are often more ____ than adults to new environments.",
+      "answer": "adaptable",
+      "distractors": [
+        { "word": "rigid", "why_wrong": "rigid 语义相反" },
+        { "word": "fixed", "why_wrong": "fixed 不是形容适应能力" },
+        { "word": "strict", "why_wrong": "strict 语义不符" }
+      ],
+      "grading": ["adaptable to 搭配", "语境自然", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：成功的员工需要有适应能力。用 adaptable 写一句话。",
+      "answer": "Successful employees need to be adaptable.",
+      "distractors": [],
+      "grading": ["使用 adaptable", "句子自然", "语义正确"],
+      "conceal_until_answer": true
+    }
+  ]
+}

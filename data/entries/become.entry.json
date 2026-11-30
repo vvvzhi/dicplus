@@ -1,16 +1,31 @@
 {
   "headword": "become",
   "pos_forms": [
-    { "form": "became", "tag": "past" },
-    { "form": "become", "tag": "pp" },
-    { "form": "becomes", "tag": "3sg" },
-    { "form": "becoming", "tag": "ing" }
+    {
+      "form": "became",
+      "tag": "past"
+    },
+    {
+      "form": "become",
+      "tag": "pp"
+    },
+    {
+      "form": "becomes",
+      "tag": "3sg"
+    },
+    {
+      "form": "becoming",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/bɪˈkʌm/",
     "amE": "/bɪˈkʌm/"
   },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "change and states",
   "senses": [
     {
@@ -19,10 +34,17 @@
       "is_prototype": true,
       "definition_en": "to start to be something or to have a particular quality",
       "definition_zh": "变成、成为（开始处于某种状态）",
-      "register": ["中性", "正式"],
+      "register": [
+        "中性",
+        "正式"
+      ],
       "grammar": {
         "transitivity": "系动词",
-        "colligation": ["become a doctor", "become clear", "become difficult"]
+        "colligation": [
+          "become a doctor",
+          "become clear",
+          "become difficult"
+        ]
       },
       "examples": [
         {
@@ -36,7 +58,12 @@
           "context": "项目复盘"
         }
       ],
-      "chunks": ["become a doctor", "become clear", "become difficult", "become aware of"],
+      "chunks": [
+        "become a doctor",
+        "become clear",
+        "become difficult",
+        "become aware of"
+      ],
       "translation_type": "近义词",
       "note": "become 强调状态变化，后面接名词或形容词；表示「一直是」用 be，不和时间段连用：*He became a teacher for ten years* 错。",
       "memory": {
@@ -52,10 +79,23 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["get", "turn", "grow"],
-      "antonyms": ["remain", "stay"],
-      "hyponyms": ["turn into", "grow into"],
-      "derivatives": ["becoming", "became"],
+      "synonyms": [
+        "get",
+        "turn",
+        "grow"
+      ],
+      "antonyms": [
+        "remain",
+        "stay"
+      ],
+      "hyponyms": [
+        "turn into",
+        "grow into"
+      ],
+      "derivatives": [
+        "becoming",
+        "became"
+      ],
       "root_affix": "古英语 becuman（来到、发生）"
     },
     "contrast": [
@@ -70,6 +110,12 @@
         "sense_id": "s1",
         "distinction": "turn 常接颜色或天气变化（turn red / turn cold），become 更通用；turn 作系动词时后面多接形容词，少接名词。",
         "l1_interference": "*She turned a doctor after years of study.* → She became a doctor after years of study."
+      },
+      {
+        "with": "turn",
+        "sense_id": "s1",
+        "distinction": "become 是通用的“变成”；turn 常与颜色、天气等形容词搭配（turn red, turn cold），或 turn into + 名词。become angry，但 turn pale。",
+        "l1_interference": "*She became red with embarrassment.*（也可，但 turn red 更自然）→ She turned red with embarrassment."
       }
     ],
     "difficulty": {

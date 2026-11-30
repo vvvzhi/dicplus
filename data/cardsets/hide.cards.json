@@ -1,0 +1,75 @@
+{
+  "headword": "hide",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：把自己或东西放到看不见的地方。这个动词是？",
+      "answer": "hide",
+      "distractors": [
+        { "word": "reveal", "why_wrong": "reveal 是揭示，反义" },
+        { "word": "show", "why_wrong": "show 是展示，反义" },
+        { "word": "cover", "why_wrong": "cover 是覆盖，不一定是藏起来" }
+      ],
+      "grading": ["是否答出 hide", "是否理解为隐藏", "是否与 reveal 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The children ____ behind the sofa during hide and seek.",
+      "answer": "hid",
+      "distractors": [
+        { "word": "showed", "why_wrong": "showed 是展示，反义" },
+        { "word": "revealed", "why_wrong": "revealed 是揭示，反义" },
+        { "word": "sat", "why_wrong": "sat 不表达躲藏" }
+      ],
+      "grading": ["hide behind 搭配", "过去式 hid", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：她把钥匙藏在门垫下面。用 hide 写一句话。",
+      "answer": "She hid the key under the doormat.",
+      "distractors": [],
+      "grading": ["使用 hide", "hide + 地点 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：不让别人知道真相或感受。这个动词是？",
+      "answer": "hide",
+      "distractors": [
+        { "word": "reveal", "why_wrong": "reveal 是揭示，反义" },
+        { "word": "share", "why_wrong": "share 是分享，反义" },
+        { "word": "express", "why_wrong": "express 是表达，反义" }
+      ],
+      "grading": ["是否答出 hide", "是否理解为隐瞒/掩饰", "语境正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He tried to ____ his disappointment, but his face gave him away.",
+      "answer": "hide",
+      "distractors": [
+        { "word": "reveal", "why_wrong": "reveal 语义相反" },
+        { "word": "show", "why_wrong": "show 语义相反" },
+        { "word": "share", "why_wrong": "share 语义相反" }
+      ],
+      "grading": ["hide feelings/disappointment 搭配", "语境自然", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你不应该对父母隐瞒真相。用 hide 写一句话。",
+      "answer": "You shouldn't hide the truth from your parents.",
+      "distractors": [],
+      "grading": ["使用 hide", "hide the truth from 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

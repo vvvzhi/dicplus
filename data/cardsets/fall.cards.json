@@ -1,0 +1,75 @@
+{
+  "headword": "fall",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：失去支撑，从高处往下掉。这个动词是？",
+      "answer": "fall",
+      "distractors": [
+        { "word": "rise", "why_wrong": "rise 是上升，方向相反" },
+        { "word": "jump", "why_wrong": "jump 是主动跳起，不是掉落" },
+        { "word": "drop", "why_wrong": "drop 常指让某物掉下，本题考自己落下的 fall" }
+      ],
+      "grading": ["是否答出 fall", "是否理解为落下/跌倒", "是否与 rise 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The leaves ____ from the trees in autumn.",
+      "answer": "fall",
+      "distractors": [
+        { "word": "rise", "why_wrong": "rise 方向相反" },
+        { "word": "jump", "why_wrong": "树叶不会 jump" },
+        { "word": "grow", "why_wrong": "grow 是生长，不是落下" }
+      ],
+      "grading": ["fall from 搭配", "主谓自然", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：他在冰上滑倒了。用 fall 写一句话。",
+      "answer": "He slipped on the ice and fell.",
+      "distractors": [],
+      "grading": ["使用 fall", "过去式 fell", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：数量、价格、温度变低。这个动词是？",
+      "answer": "fall",
+      "distractors": [
+        { "word": "rise", "why_wrong": "rise 是上升，反义" },
+        { "word": "jump", "why_wrong": "jump 是猛涨，反义" },
+        { "word": "grow", "why_wrong": "grow 是增长，通常不表示骤降" }
+      ],
+      "grading": ["是否答出 fall", "是否理解为下降", "语境正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "House prices have ____ sharply this year.",
+      "answer": "fallen",
+      "distractors": [
+        { "word": "risen", "why_wrong": "risen 是上升，反义" },
+        { "word": "jumped", "why_wrong": "jumped 是猛涨，反义" },
+        { "word": "grown", "why_wrong": "grown 不与 sharply 搭配表示下降" }
+      ],
+      "grading": ["fall sharply 搭配", "现在完成时 fallen", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：昨晚气温降到了零度以下。用 fall 写一句话。",
+      "answer": "Temperatures fell below zero last night.",
+      "distractors": [],
+      "grading": ["使用 fall", "fall below 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "headword": "adaptable",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/əˈdæptəbl/",
+    "amE": "/əˈdæptəbl/"
+  },
+  "frequency": { "band": "top10000", "cefr": "C1" },
+  "semantic_field": "qualities and evaluation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "able to change or be changed in order to deal successfully with new situations",
+      "definition_zh": "能适应的；适应性强的",
+      "register": ["中性", "正式"],
+      "grammar": {
+        "colligation": ["highly adaptable", "adaptable to change", "adaptable person"]
+      },
+      "examples": [
+        {
+          "en": "Children are often more adaptable than adults to new environments.",
+          "zh": "孩子们往往比成年人更能适应新环境。",
+          "context": "教育"
+        },
+        {
+          "en": "Successful employees need to be adaptable and willing to learn.",
+          "zh": "成功的员工需要有适应能力并愿意学习。",
+          "context": "职场"
+        }
+      ],
+      "chunks": ["highly adaptable", "adaptable to change", "adaptable to new situations"],
+      "translation_type": "近义词",
+      "note": "adaptable 强调面对新环境、新变化时能调整自己。常用于形容人、动物或系统。与 flexible 有重叠，但 adaptable 更强调“适应”。",
+      "memory": {
+        "core_image": "变色龙随着环境改变颜色。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "像水一样，倒进什么容器就变成什么形状。",
+    "mnemonic": {
+      "text": "adapt（适应）+ -able（能够）= 能够适应的。adaptable 强调适应环境，flexible 强调灵活可变。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["flexible", "versatile", "adjustable"],
+      "antonyms": ["inflexible", "rigid"],
+      "hyponyms": [],
+      "derivatives": ["adapt", "adaptability", "adaptation"],
+      "root_affix": "adapt + -able"
+    },
+    "contrast": [
+      {
+        "with": "flexible",
+        "sense_id": "s1",
+        "distinction": "adaptable 强调能适应新环境、新情况；flexible 强调计划、态度或材料本身可变通、可弯曲。人能适应环境用 adaptable，工作时间灵活用 flexible。",
+        "l1_interference": "*We need a flexible employee who can work in different countries.*（强调适应力时）→ We need an adaptable employee who can work in different countries."
+      },
+      {
+        "with": "rigid",
+        "sense_id": "s1",
+        "distinction": "adaptable 是能适应变化的，rigid 是僵硬死板、不愿改变的，反义。adaptable person 容易适应，rigid person 不肯变通。",
+        "l1_interference": "*He is too adaptable to accept new ideas.* → He is too rigid to accept new ideas."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 5,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.56,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(4+2+3+5+2+1)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

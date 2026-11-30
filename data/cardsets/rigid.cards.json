@@ -1,0 +1,75 @@
+{
+  "headword": "rigid",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：硬邦邦的，不容易弯曲。这个形容词是？",
+      "answer": "rigid",
+      "distractors": [
+        { "word": "flexible", "why_wrong": "flexible 是柔韧的，反义" },
+        { "word": "soft", "why_wrong": "soft 是软的，不完全等于可弯曲" },
+        { "word": "loose", "why_wrong": "loose 是松的，不是僵硬" }
+      ],
+      "grading": ["是否答出 rigid", "是否理解为僵硬的", "是否与 flexible 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The tent has a ____ frame that keeps its shape in strong wind.",
+      "answer": "rigid",
+      "distractors": [
+        { "word": "flexible", "why_wrong": "flexible 会变形，不符合 keeps its shape" },
+        { "word": "soft", "why_wrong": "soft frame 不自然" },
+        { "word": "weak", "why_wrong": "weak 与 keeps its shape 矛盾" }
+      ],
+      "grading": ["rigid frame 搭配", "物理僵硬语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：玻璃很硬，弯曲时容易碎。用 rigid 写一句话。",
+      "answer": "Glass is rigid and breaks easily when bent.",
+      "distractors": [],
+      "grading": ["使用 rigid", "物理僵硬语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：规则或态度死板，不知变通。这个形容词是？",
+      "answer": "rigid",
+      "distractors": [
+        { "word": "flexible", "why_wrong": "flexible 是灵活的，反义" },
+        { "word": "strict", "why_wrong": "strict 是严格的，但不一定死板" },
+        { "word": "kind", "why_wrong": "kind 语义无关" }
+      ],
+      "grading": ["是否答出 rigid", "是否理解为死板的", "语境正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The company has ____ rules about working hours.",
+      "answer": "rigid",
+      "distractors": [
+        { "word": "flexible", "why_wrong": "flexible 语义相反" },
+        { "word": "soft", "why_wrong": "soft rules 不自然" },
+        { "word": "open", "why_wrong": "open rules 语义不符" }
+      ],
+      "grading": ["rigid rules 搭配", "死板规则语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：他僵化的思维让他很难接受新想法。用 rigid 写一句话。",
+      "answer": "His rigid thinking made it hard for him to accept new ideas.",
+      "distractors": [],
+      "grading": ["使用 rigid", "rigid thinking 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}
