@@ -1,0 +1,90 @@
+{
+  "headword": "condemning",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/kənˈdemɪŋ/",
+    "amE": "/kənˈdemɪŋ/"
+  },
+  "frequency": { "band": "top10000", "cefr": "C1" },
+  "semantic_field": "judgment and response",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "expressing strong disapproval of something",
+      "definition_zh": "谴责的、表示强烈不赞成的",
+      "register": ["正式"],
+      "grammar": {
+        "colligation": ["a condemning statement", "condemning remarks", "in a condemning tone"]
+      },
+      "examples": [
+        {
+          "en": "The minister issued a condemning statement about the violence.",
+          "zh": "部长就这起暴力事件发表了谴责声明。",
+          "context": "新闻"
+        },
+        {
+          "en": "She gave him a condemning look when he interrupted again.",
+          "zh": "他又一次打断时，她投去谴责的一瞥。",
+          "context": "社交"
+        }
+      ],
+      "chunks": ["a condemning statement", "condemning remarks", "a condemning look"],
+      "translation_type": "近义词",
+      "note": "condemning 强调表达谴责、不赞成的态度。不要和 damning 混淆：damning 是证据/事实本身“定罪性的、极不利的”，condemning 是人的态度或言语“谴责的”。",
+      "memory": {
+        "core_image": "发言人严肃地谴责某个行为。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一根手指指向对方，语气严厉。",
+    "mnemonic": {
+      "text": "condemn（谴责）+ -ing = 表示谴责的。人发出 condemning remarks，证据才是 damning evidence。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["critical", "disapproving", "accusatory"],
+      "antonyms": ["approving", "praising"],
+      "hyponyms": [],
+      "derivatives": ["condemn", "condemnation", "condemned"],
+      "root_affix": "condemn + -ing"
+    },
+    "contrast": [
+      {
+        "with": "damning",
+        "sense_id": "s1",
+        "distinction": "condemning 是谴责性的态度或言语；damning 是定罪性的、极不利的证据或事实。condemning speech 谴责讲话，damning evidence 定罪证据。",
+        "l1_interference": "*The lawyer presented condemning evidence.* → The lawyer presented damning evidence."
+      },
+      {
+        "with": "critical",
+        "sense_id": "s1",
+        "distinction": "critical 可以是批评性的，也可以是关键性的；condemning 语气更强，是明确谴责。condemning 比 critical 更严厉。",
+        "l1_interference": "*The report was condemning but fair.*（若只是批评）→ The report was critical but fair."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.56,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(4+2+3+4+4+1)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

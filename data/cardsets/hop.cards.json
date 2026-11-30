@@ -1,0 +1,40 @@
+{
+  "headword": "hop",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：单脚跳或轻快短跳。这个动词是？",
+      "answer": "hop",
+      "distractors": [
+        { "word": "skip", "why_wrong": "skip 是双脚交替蹦跳或跳过" },
+        { "word": "jump", "why_wrong": "jump 是泛指跳，常更用力" },
+        { "word": "run", "why_wrong": "run 是跑" }
+      ],
+      "grading": ["是否答出 hop", "是否理解为单脚跳/轻跳", "是否与 skip 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The rabbit ____ across the grass and disappeared.",
+      "answer": "hopped",
+      "distractors": [
+        { "word": "skipped", "why_wrong": "兔子轻跳更常用 hop" },
+        { "word": "ran", "why_wrong": "ran 是跑，不是跳" },
+        { "word": "walked", "why_wrong": "walked 是走" }
+      ],
+      "grading": ["hop 过去式", "轻快跳跃语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：小男孩单脚跳着过马路边的线。用 hop 写一句话。",
+      "answer": "The little boy hopped on one foot along the line.",
+      "distractors": [],
+      "grading": ["使用 hop", "hop on one foot/along 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

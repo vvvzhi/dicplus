@@ -1,0 +1,40 @@
+{
+  "headword": "forgive",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：不再生气、放下责怪。这个动词是？",
+      "answer": "forgive",
+      "distractors": [
+        { "word": "overlook", "why_wrong": "overlook 是不计较，程度比 forgive 轻" },
+        { "word": "forget", "why_wrong": "forget 是忘记，不是原谅" },
+        { "word": "excuse", "why_wrong": "excuse 多用于轻微过失" }
+      ],
+      "grading": ["是否答出 forgive", "是否理解为原谅", "是否与 overlook 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I hope you can ____ me for being so rude yesterday.",
+      "answer": "forgive",
+      "distractors": [
+        { "word": "overlook", "why_wrong": "冒犯性行为更需要 forgive" },
+        { "word": "forget", "why_wrong": "forget me for 搭配不当" },
+        { "word": "skip", "why_wrong": "skip 语义无关" }
+      ],
+      "grading": ["forgive sb for sth 搭配", "语境自然", "动词原形"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：她原谅了朋友弄坏她手机的事。用 forgive 写一句话。",
+      "answer": "She forgave her friend for breaking her phone.",
+      "distractors": [],
+      "grading": ["使用 forgive", "forgive sb for sth 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

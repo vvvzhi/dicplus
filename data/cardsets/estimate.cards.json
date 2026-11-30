@@ -1,0 +1,75 @@
+{
+  "headword": "estimate",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：大致算一下，不要求精确。这个动词是？",
+      "answer": "estimate",
+      "distractors": [
+        { "word": "calculate", "why_wrong": "calculate 是精确计算" },
+        { "word": "guess", "why_wrong": "guess 可以完全没依据" },
+        { "word": "count", "why_wrong": "count 是逐个数" }
+      ],
+      "grading": ["是否答出 estimate", "是否理解为估算", "是否与 calculate 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It's hard to ____ how long the project will take.",
+      "answer": "estimate",
+      "distractors": [
+        { "word": "calculate", "why_wrong": "项目时长不确定时更适合 estimate" },
+        { "word": "count", "why_wrong": "count 不用于估算时间" },
+        { "word": "measure", "why_wrong": "measure 是测量，不是估算时长" }
+      ],
+      "grading": ["estimate how long 搭配", "语境自然", "动词原形"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你估计修理费用大约500元。用 estimate 写一句话。",
+      "answer": "I estimate the repair will cost about 500 yuan.",
+      "distractors": [],
+      "grading": ["使用 estimate", "estimate cost/that 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：一个大致的数字或估价结果。这个名词是？",
+      "answer": "estimate",
+      "distractors": [
+        { "word": "calculation", "why_wrong": "calculation 强调精确计算结果" },
+        { "word": "guess", "why_wrong": "guess 更随意，estimate 更有依据" },
+        { "word": "price", "why_wrong": "price 是价格，不一定是估价" }
+      ],
+      "grading": ["是否答出 estimate", "是否理解为估价/估计值", "名词用法正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The contractor gave us a rough ____ for the repairs.",
+      "answer": "estimate",
+      "distractors": [
+        { "word": "calculation", "why_wrong": "rough calculation 不如 rough estimate 常用" },
+        { "word": "count", "why_wrong": "count 不表示估价" },
+        { "word": "guess", "why_wrong": "正式报价语境不用 guess" }
+      ],
+      "grading": ["a rough estimate 搭配", "名词用法", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你向装修公司要了一份估价。用 estimate 写一句话。",
+      "answer": "We got an estimate from the renovation company.",
+      "distractors": [],
+      "grading": ["使用 estimate", "get an estimate 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

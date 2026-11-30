@@ -1,0 +1,75 @@
+{
+  "headword": "fun",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：让人开心、享受的乐趣。这个名词是？",
+      "answer": "fun",
+      "distractors": [
+        { "word": "funny", "why_wrong": "funny 是好笑的，不是乐趣名词" },
+        { "word": "interest", "why_wrong": "interest 是兴趣，不完全等于玩得开心" },
+        { "word": "joy", "why_wrong": "joy 是喜悦，但本题考常用词 fun" }
+      ],
+      "grading": ["是否答出 fun", "是否理解为乐趣", "词性正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The kids had so much ____ at the birthday party.",
+      "answer": "fun",
+      "distractors": [
+        { "word": "funny", "why_wrong": "have funny 不搭配" },
+        { "word": "laugh", "why_wrong": "have laugh 语法不自然" },
+        { "word": "interest", "why_wrong": "have interest 不如 have fun 自然" }
+      ],
+      "grading": ["have fun 搭配", "名词用法", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：我们周末一起打球玩得很开心。用 fun 写一句话。",
+      "answer": "We had a lot of fun playing basketball together at the weekend.",
+      "distractors": [],
+      "grading": ["使用 fun", "have fun 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：好玩的、让人愉快的（形容词）。这个词是？",
+      "answer": "fun",
+      "distractors": [
+        { "word": "funny", "why_wrong": "funny 是好笑的，不是好玩的" },
+        { "word": "interesting", "why_wrong": "interesting 是有意思的，不一定好玩" },
+        { "word": "happy", "why_wrong": "happy 描述人的心情，不直接修饰活动" }
+      ],
+      "grading": ["是否答出 fun", "是否理解为好玩的", "是否与 funny 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "That board game looks really ____.",
+      "answer": "fun",
+      "distractors": [
+        { "word": "funny", "why_wrong": "游戏好玩用 fun，不是 funny" },
+        { "word": "interest", "why_wrong": "interest 词性不对" },
+        { "word": "laugh", "why_wrong": "laugh 不能作表语形容词这样用" }
+      ],
+      "grading": ["fun 作形容词", "语境自然", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你觉得这个活动听起来很有趣好玩。用 fun 写一句话。",
+      "answer": "That activity sounds like fun.",
+      "distractors": [],
+      "grading": ["使用 fun", "sounds fun/like fun 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

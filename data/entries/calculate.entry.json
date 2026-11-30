@@ -1,16 +1,31 @@
 {
   "headword": "calculate",
   "pos_forms": [
-    { "form": "calculated", "tag": "past" },
-    { "form": "calculated", "tag": "pp" },
-    { "form": "calculates", "tag": "3sg" },
-    { "form": "calculating", "tag": "ing" }
+    {
+      "form": "calculated",
+      "tag": "past"
+    },
+    {
+      "form": "calculated",
+      "tag": "pp"
+    },
+    {
+      "form": "calculates",
+      "tag": "3sg"
+    },
+    {
+      "form": "calculating",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/ˈkælkjuleɪt/",
     "amE": "/ˈkælkjuleɪt/"
   },
-  "frequency": { "band": "top3000", "cefr": "B1" },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
   "semantic_field": "numbers and value",
   "senses": [
     {
@@ -19,10 +34,16 @@
       "is_prototype": true,
       "definition_en": "to use numbers or mathematics to find out a total, amount, or result",
       "definition_zh": "计算、核算（用数学方法得出结果）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物/不及物",
-        "colligation": ["calculate the cost", "calculate how much", "calculate the total"]
+        "colligation": [
+          "calculate the cost",
+          "calculate how much",
+          "calculate the total"
+        ]
       },
       "examples": [
         {
@@ -36,7 +57,12 @@
           "context": "日常估计"
         }
       ],
-      "chunks": ["calculate the cost", "calculate the total", "calculate how much", "calculate the risk"],
+      "chunks": [
+        "calculate the cost",
+        "calculate the total",
+        "calculate how much",
+        "calculate the risk"
+      ],
       "translation_type": "近义词",
       "note": "calculate 强调用数字、公式或逻辑得出结果，不是逐个数。数椅子用 count，算费用用 calculate。",
       "memory": {
@@ -52,10 +78,23 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["compute", "work out", "figure out"],
-      "antonyms": ["guess", "estimate"],
-      "hyponyms": ["recalculate"],
-      "derivatives": ["calculation", "calculator", "calculated"],
+      "synonyms": [
+        "compute",
+        "work out",
+        "figure out"
+      ],
+      "antonyms": [
+        "guess",
+        "estimate"
+      ],
+      "hyponyms": [
+        "recalculate"
+      ],
+      "derivatives": [
+        "calculation",
+        "calculator",
+        "calculated"
+      ],
       "root_affix": "拉丁 calculus（小石子、计算）"
     },
     "contrast": [
@@ -70,6 +109,12 @@
         "sense_id": "s1",
         "distinction": "calculate 追求精确计算结果；estimate 是估计、大概算，不一定精确。账单总额要 calculate，工期大概多久可以 estimate。",
         "l1_interference": "*I calculated it would take about two weeks.*（不精确时）→ I estimated it would take about two weeks."
+      },
+      {
+        "with": "guess",
+        "sense_id": "s1",
+        "distinction": "calculate 是用数字或规则精确计算；guess 是猜测，依据可能很弱。能算出来的不要 guess。",
+        "l1_interference": "*I guessed the total from the receipt.* → I calculated the total from the receipt."
       }
     ],
     "difficulty": {

@@ -1,0 +1,40 @@
+{
+  "headword": "condemning",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：表达强烈不赞成、谴责的（态度/言语）。这个形容词是？",
+      "answer": "condemning",
+      "distractors": [
+        { "word": "damning", "why_wrong": "damning 是定罪性的、极不利的，不是谴责态度" },
+        { "word": "critical", "why_wrong": "critical 可以批评，但语气不如 condemning 强烈明确" },
+        { "word": "blaming", "why_wrong": "blaming 是责怪，但不如 condemning 正式" }
+      ],
+      "grading": ["是否答出 condemning", "是否理解为谴责的", "是否与 damning 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The official released a ____ statement about the attack.",
+      "answer": "condemning",
+      "distractors": [
+        { "word": "damning", "why_wrong": "damning 通常修饰 evidence/report 表示定罪性" },
+        { "word": "condemned", "why_wrong": "这里需要修饰 statement 的形容词 condemning" },
+        { "word": "damned", "why_wrong": "damned 是粗俗加强语" }
+      ],
+      "grading": ["condemning statement 搭配", "形容词用法", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：她用谴责的眼神看着他。用 condemning 写一句话。",
+      "answer": "She gave him a condemning look.",
+      "distractors": [],
+      "grading": ["使用 condemning", "condemning look/remarks 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

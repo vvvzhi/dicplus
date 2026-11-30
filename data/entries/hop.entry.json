@@ -1,0 +1,96 @@
+{
+  "headword": "hop",
+  "pos_forms": [
+    { "form": "hopped", "tag": "past" },
+    { "form": "hopped", "tag": "pp" },
+    { "form": "hops", "tag": "3sg" },
+    { "form": "hopping", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/hɒp/",
+    "amE": "/hɑːp/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "movement and action",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to jump on one foot or to move by jumping lightly",
+      "definition_zh": "单脚跳、轻快地跳",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["hop on one foot", "hop over sth", "hop into"]
+      },
+      "examples": [
+        {
+          "en": "The child hopped on one foot across the playground.",
+          "zh": "孩子单脚跳着穿过操场。",
+          "context": "玩耍"
+        },
+        {
+          "en": "A rabbit hopped across the path and disappeared into the bushes.",
+          "zh": "一只兔子蹦跳着穿过小路，消失在灌木丛里。",
+          "context": "自然观察"
+        }
+      ],
+      "chunks": ["hop on one foot", "hop over", "hop in/out"],
+      "translation_type": "近义词",
+      "note": "hop 常指单脚跳，也可指小动物轻快地跳。与 skip（双脚交替轻跳）、jump（用力跳）不同。口语里 hop in/on 也可表示快速上车/上去。",
+      "memory": {
+        "core_image": "一只脚着地，轻轻蹦一下。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "兔子或小孩一蹦一蹦地跳。",
+    "mnemonic": {
+      "text": "hop 听起来短促，像轻轻一跳。单脚跳、兔子跳，都有那种短促轻快感。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["jump", "skip", "leap"],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": ["hopper"],
+      "root_affix": "拟声/日耳曼来源"
+    },
+    "contrast": [
+      {
+        "with": "skip",
+        "sense_id": "s1",
+        "distinction": "hop 常指单脚跳或小幅轻跳；skip 是双脚交替的蹦跳，也可指跳过。单脚跳用 hop，一路蹦蹦跳跳用 skip。",
+        "l1_interference": "*The kids hopped happily down the street.*（双脚交替蹦跳时）→ The kids skipped happily down the street."
+      },
+      {
+        "with": "jump",
+        "sense_id": "s1",
+        "distinction": "jump 是泛指跳，常带用力向上或跨越的感觉；hop 更轻、更小，常是单脚或小动物式的跳。",
+        "l1_interference": "*The rabbit jumped over the small hole.*（轻快小跳）→ The rabbit hopped over the small hole."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 4,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(4+4+1+4+3+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

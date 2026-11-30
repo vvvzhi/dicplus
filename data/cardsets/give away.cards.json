@@ -1,0 +1,75 @@
+{
+  "headword": "give away",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：把东西免费送出去、不要了。这个短语动词是？",
+      "answer": "give away",
+      "distractors": [
+        { "word": "give in", "why_wrong": "give in 是屈服或上交" },
+        { "word": "give up", "why_wrong": "give up 是放弃" },
+        { "word": "keep", "why_wrong": "keep 是保留，意思相反" }
+      ],
+      "grading": ["是否答出 give away", "是否理解为赠送", "是否与 give in 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "They decided to ____ their old furniture when they moved.",
+      "answer": "give away",
+      "distractors": [
+        { "word": "give in", "why_wrong": "give in 不能表示送掉家具" },
+        { "word": "give up", "why_wrong": "give up 是放弃，不是赠送" },
+        { "word": "keep away", "why_wrong": "keep away 是远离" }
+      ],
+      "grading": ["give away sth 搭配", "赠送语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：商店在免费派发样品。用 give away 写一句话。",
+      "answer": "The shop is giving away free samples.",
+      "distractors": [],
+      "grading": ["使用 give away", "give away 搭配正确", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：不小心把秘密或真相暴露出来。这个短语动词是？",
+      "answer": "give away",
+      "distractors": [
+        { "word": "give out", "why_wrong": "give out 是分发/耗尽，不是泄露秘密" },
+        { "word": "hide", "why_wrong": "hide 是隐藏，意思相反" },
+        { "word": "cover up", "why_wrong": "cover up 是掩盖，反义" }
+      ],
+      "grading": ["是否答出 give away", "是否理解为泄露/暴露", "语境判断正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "His voice ____ his nervousness during the interview.",
+      "answer": "gave away",
+      "distractors": [
+        { "word": "gave in", "why_wrong": "give in 不能表示暴露情绪" },
+        { "word": "gave up", "why_wrong": "give up 语义不符" },
+        { "word": "gave out", "why_wrong": "give out 不能表示暴露" }
+      ],
+      "grading": ["give away 过去式", "暴露情绪语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：别把惊喜派对的秘密说漏了。用 give away 写一句话。",
+      "answer": "Don't give away the secret about the surprise party.",
+      "distractors": [],
+      "grading": ["使用 give away", "give away a secret 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

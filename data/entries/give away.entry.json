@@ -1,0 +1,132 @@
+{
+  "headword": "give away",
+  "pos_forms": [
+    { "form": "gave away", "tag": "past" },
+    { "form": "given away", "tag": "pp" },
+    { "form": "gives away", "tag": "3sg" },
+    { "form": "giving away", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/ˌɡɪv əˈweɪ/",
+    "amE": "/ˌɡɪv əˈweɪ/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "transfer and giving",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to give something to someone for free",
+      "definition_zh": "赠送、免费送出",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["give sth away", "give away free samples"]
+      },
+      "examples": [
+        {
+          "en": "The store is giving away free samples of the new drink.",
+          "zh": "这家店在免费赠送新饮料的小样。",
+          "context": "促销"
+        },
+        {
+          "en": "She gave away most of her old clothes to charity.",
+          "zh": "她把大部分旧衣服捐给了慈善机构。",
+          "context": "捐赠"
+        }
+      ],
+      "chunks": ["give sth away", "give away free samples", "give away to charity"],
+      "translation_type": "近义词",
+      "note": "give away 强调白送、不收钱。和 give 不同，give away 常有“送掉、不再要了”或“免费发放”的感觉。",
+      "memory": {
+        "core_image": "把手里的东西送出去，不拿钱回来。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "to reveal a secret or show something that was hidden",
+      "definition_zh": "泄露、暴露（秘密、情绪等）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["give away a secret", "give yourself away"]
+      },
+      "examples": [
+        {
+          "en": "Don't give away the ending of the movie.",
+          "zh": "别剧透电影结局。",
+          "context": "聊天"
+        },
+        {
+          "en": "His nervous laugh gave him away.",
+          "zh": "他紧张的笑声暴露了他。",
+          "context": "观察"
+        }
+      ],
+      "chunks": ["give away a secret", "give yourself away", "give the game away"],
+      "translation_type": "近义词",
+      "note": "give away 也可表示“不小心泄露/暴露”。give yourself away 是暴露自己，give away a secret 是泄露秘密。",
+      "memory": {
+        "core_image": "本想藏住的牌，不小心露了出来。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "手一松，东西送出去了；嘴一松，秘密也出去了。",
+    "mnemonic": {
+      "text": "give（给）+ away（出去）= 给出去。东西给出去是赠送，秘密给出去是泄露。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["donate", "reveal", "disclose"],
+      "antonyms": ["keep", "hide"],
+      "hyponyms": ["donate", "leak"],
+      "derivatives": ["giveaway"],
+      "root_affix": "give + away"
+    },
+    "contrast": [
+      {
+        "with": "give in",
+        "sense_id": "s1",
+        "distinction": "give away 是送掉、赠送或泄露；give in 是屈服或上交。把旧衣服送人是 give away，把作业交上去是 give in。",
+        "l1_interference": "*I gave away my homework to the teacher.* → I gave in my homework to the teacher."
+      },
+      {
+        "with": "keep",
+        "sense_id": "s1",
+        "distinction": "keep 是保留，give away 是送出去、不要了。两者方向相反：keep it 留着，give it away 送走。",
+        "l1_interference": "*She gave away the ring because it was precious.* → She kept the ring because it was precious."
+      },
+      {
+        "with": "reveal",
+        "sense_id": "s2",
+        "distinction": "reveal 可以是有意揭示；give away 常带“不小心暴露”的意味。give yourself away 强调自己露了马脚。",
+        "l1_interference": "*He revealed himself away by smiling.* → He gave himself away by smiling."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+3+2+4+4+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

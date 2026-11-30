@@ -1,0 +1,40 @@
+{
+  "headword": "educate",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：系统地教导、培养知识或意识。这个动词是？",
+      "answer": "educate",
+      "distractors": [
+        { "word": "teach", "why_wrong": "teach 偏教授具体内容，本题考更广的 educate" },
+        { "word": "bring up", "why_wrong": "bring up 是家庭抚养" },
+        { "word": "train", "why_wrong": "train 偏技能训练" }
+      ],
+      "grading": ["是否答出 educate", "是否理解为教育/培养", "是否与 bring up 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Schools should ____ students about online safety.",
+      "answer": "educate",
+      "distractors": [
+        { "word": "bring up", "why_wrong": "bring up 是养育，不是教育某个主题" },
+        { "word": "raise", "why_wrong": "raise children 是养育，不是 educate about" },
+        { "word": "grow", "why_wrong": "grow 不能这样搭配" }
+      ],
+      "grading": ["educate sb about sth 搭配", "语境自然", "动词原形"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：这项活动旨在教育公众减少浪费。用 educate 写一句话。",
+      "answer": "The campaign aims to educate the public about reducing waste.",
+      "distractors": [],
+      "grading": ["使用 educate", "educate sb about sth 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

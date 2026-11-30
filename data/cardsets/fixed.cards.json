@@ -1,0 +1,75 @@
+{
+  "headword": "fixed",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：定好的、不变的、不能随便改。这个形容词是？",
+      "answer": "fixed",
+      "distractors": [
+        { "word": "flexible", "why_wrong": "flexible 是灵活的，意思相反" },
+        { "word": "set", "why_wrong": "set 接近，但本题考 fixed 强调不变" },
+        { "word": "stable", "why_wrong": "stable 是稳定的，不完全等于固定不变" }
+      ],
+      "grading": ["是否答出 fixed", "是否理解为固定不变", "是否与 flexible 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The rent is ____ for two years, so it won't increase.",
+      "answer": "fixed",
+      "distractors": [
+        { "word": "flexible", "why_wrong": "flexible 意味着可变，与 won't increase 矛盾" },
+        { "word": "broken", "why_wrong": "broken 语义无关" },
+        { "word": "open", "why_wrong": "open 不是固定的意思" }
+      ],
+      "grading": ["fixed 搭配 price/rent/schedule", "语境为不变", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：这份工作的上班时间是固定的。用 fixed 写一句话。",
+      "answer": "The job has fixed working hours.",
+      "distractors": [],
+      "grading": ["使用 fixed", "fixed hours/schedule 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：物理上牢牢装住、不能移动。这个形容词是？",
+      "answer": "fixed",
+      "distractors": [
+        { "word": "loose", "why_wrong": "loose 是松的，意思相反" },
+        { "word": "broken", "why_wrong": "broken 是坏的，不是固定牢的" },
+        { "word": "movable", "why_wrong": "movable 是可移动的，反义" }
+      ],
+      "grading": ["是否答出 fixed", "是否理解为装牢", "语境判断正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The mirror was firmly ____ to the wall with screws.",
+      "answer": "fixed",
+      "distractors": [
+        { "word": "placed", "why_wrong": "placed 没有牢牢装住的含义" },
+        { "word": "hung", "why_wrong": "hung 可以，但不如 fixed to 强调牢固" },
+        { "word": "set", "why_wrong": "set to the wall 不自然" }
+      ],
+      "grading": ["fixed to 搭配", "物理固定语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：爬梯子前要确保梯子固定稳。用 fixed 写一句话。",
+      "answer": "Make sure the ladder is firmly fixed before climbing it.",
+      "distractors": [],
+      "grading": ["使用 fixed", "firmly fixed/fixed in place 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

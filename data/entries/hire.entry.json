@@ -1,0 +1,187 @@
+{
+  "headword": "hire",
+  "pos_forms": [
+    {
+      "form": "hired",
+      "tag": "past"
+    },
+    {
+      "form": "hired",
+      "tag": "pp"
+    },
+    {
+      "form": "hires",
+      "tag": "3sg"
+    },
+    {
+      "form": "hiring",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈhaɪə(r)/",
+    "amE": "/ˈhaɪər/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "work and occupation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to give someone a job",
+      "definition_zh": "雇用、聘用",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "hire sb",
+          "hire staff",
+          "hire sb to do sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company plans to hire 20 new engineers this year.",
+          "zh": "公司计划今年雇用20名新工程师。",
+          "context": "招聘"
+        },
+        {
+          "en": "We need to hire someone to fix the website.",
+          "zh": "我们需要雇个人来修网站。",
+          "context": "工作"
+        }
+      ],
+      "chunks": [
+        "hire staff",
+        "hire sb to do sth",
+        "hire and fire"
+      ],
+      "translation_type": "近义词",
+      "note": "hire 是常用的“雇用”，强调雇人做事或给工作。employ 更正式；recruit 强调招募过程。hire 的反义常见是 fire 或 dismiss。",
+      "memory": {
+        "core_image": "经理握手欢迎新员工入职。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to pay money to borrow something for a short time, especially in British English",
+      "definition_zh": "租用（短期付费使用，英式常用）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "hire a car",
+          "hire a bike",
+          "for hire"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We decided to hire a car for the weekend trip.",
+          "zh": "我们决定租一辆车去周末旅行。",
+          "context": "旅行"
+        },
+        {
+          "en": "Bikes are available for hire near the park entrance.",
+          "zh": "公园入口附近有自行车可租。",
+          "context": "旅游"
+        }
+      ],
+      "chunks": [
+        "hire a car",
+        "for hire",
+        "hire out"
+      ],
+      "translation_type": "近义词",
+      "note": "hire 作“租用”在英式英语常见，美式更常用 rent。hire 通常指短期租用车辆、设备等；rent 也可指长期租房。",
+      "memory": {
+        "core_image": "在租车柜台签字拿钥匙。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一份合同递过去：要么是雇人，要么是租车。",
+    "mnemonic": {
+      "text": "hire 像“高薪聘人”或“租车开走”：核心是付钱换取人的劳动或物的使用权。记住两条线：雇人/租物。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "employ",
+        "recruit",
+        "rent"
+      ],
+      "antonyms": [
+        "fire",
+        "dismiss",
+        "lay off"
+      ],
+      "hyponyms": [
+        "recruit",
+        "headhunt"
+      ],
+      "derivatives": [
+        "hiring",
+        "hiree"
+      ],
+      "root_affix": "古英语 hyrian（雇用）"
+    },
+    "contrast": [
+      {
+        "with": "employ",
+        "sense_id": "s1",
+        "distinction": "hire 是普通用语，强调雇用动作；employ 更正式，也可指雇佣状态。日常说 hire someone，正式文件常写 employ。",
+        "l1_interference": "*The company employed a new intern yesterday.*（不算错，但偏正式）→ The company hired a new intern yesterday."
+      },
+      {
+        "with": "fire",
+        "sense_id": "s1",
+        "distinction": "hire 是雇用，fire 是解雇，方向相反。hire and fire 是常见搭配，表示雇人和开人。",
+        "l1_interference": "*They hired him because he made mistakes.* → They fired him because he made mistakes."
+      },
+      {
+        "with": "rent",
+        "sense_id": "s2",
+        "distinction": "hire 在英式英语中常指短期租车、租设备；rent 在美式更常见，也可指长期租房。英式 hire a car，美式 rent a car。",
+        "l1_interference": "*We hired an apartment in New York.* → We rented an apartment in New York."
+      },
+      {
+        "with": "dismiss",
+        "sense_id": "s1",
+        "distinction": "dismiss 是正式解雇，hire 是雇用，方向相反。HR 文件里常见 hire/dismiss 对应。",
+        "l1_interference": "*The company hired him for poor performance.* → The company dismissed him for poor performance."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+1+3+4+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

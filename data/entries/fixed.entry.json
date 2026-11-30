@@ -1,0 +1,160 @@
+{
+  "headword": "fixed",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/fɪkst/",
+    "amE": "/fɪkst/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "structure and stability",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "staying the same; not changing or able to be changed",
+      "definition_zh": "固定的、不变的、确定的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "a fixed price",
+          "a fixed schedule",
+          "fixed rules"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The hotel charges a fixed price for breakfast.",
+          "zh": "这家酒店早餐收费固定。",
+          "context": "消费"
+        },
+        {
+          "en": "We work fixed hours, from nine to five.",
+          "zh": "我们工作时间固定，从九点到五点。",
+          "context": "工作"
+        }
+      ],
+      "chunks": [
+        "a fixed price",
+        "fixed hours",
+        "a fixed idea"
+      ],
+      "translation_type": "近义词",
+      "note": "fixed 表示“定好的、不变的”，可以指价格、时间、规则等。与 set 接近，但 fixed 更强调“不能改/不变”，set 更强调“事先定好”。",
+      "memory": {
+        "core_image": "价格牌被钉在墙上，改不动。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "fastened firmly in position so that it cannot move",
+      "definition_zh": "固定牢的、装牢的（物理上不动）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "fixed to the wall",
+          "firmly fixed",
+          "fixed in place"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The shelves are firmly fixed to the wall.",
+          "zh": "架子牢牢固定在墙上。",
+          "context": "家居"
+        },
+        {
+          "en": "Make sure the ladder is fixed in place before you climb it.",
+          "zh": "爬梯子前要确保梯子固定稳了。",
+          "context": "安全提示"
+        }
+      ],
+      "chunks": [
+        "fixed to",
+        "firmly fixed",
+        "fixed in place"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项强调物理上的牢固固定。be fixed to/onto sth 是常见搭配。",
+      "memory": {
+        "core_image": "螺丝把架子拧死在墙上。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "钉子钉进木头，纹丝不动。",
+    "mnemonic": {
+      "text": "fix（固定/修理）+ -ed = 被固定好的/被修好的。fixed 有两个常见感觉：不变的、装牢的。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "set",
+        "firm",
+        "stable"
+      ],
+      "antonyms": [
+        "flexible",
+        "changeable",
+        "loose"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "fix",
+        "fixation",
+        "fixture"
+      ],
+      "root_affix": "fix + -ed"
+    },
+    "contrast": [
+      {
+        "with": "set",
+        "sense_id": "s1",
+        "distinction": "set 强调“事先安排/定好”（a set menu）；fixed 强调“不变、改不了”（a fixed price）。很多时候接近，但 fixed 更硬。",
+        "l1_interference": "*The price is set and cannot be changed.*（也可，但 fixed 更强调不可变）→ The price is fixed and cannot be changed."
+      },
+      {
+        "with": "flexible",
+        "sense_id": "s1",
+        "distinction": "fixed 是固定不变的，flexible 是灵活可变的，两者反义。fixed schedule 固定时间表，flexible schedule 灵活时间表。",
+        "l1_interference": "*My working hours are fixed, so I can come late sometimes.* → My working hours are flexible, so I can come late sometimes."
+      },
+      {
+        "with": "fix",
+        "sense_id": "s2",
+        "distinction": "fix 是动词“修理/固定”，fixed 是其形容词或过去分词形式，表示“固定好的/修好的”。",
+        "l1_interference": "*Please fixed the shelf to the wall.* → Please fix the shelf to the wall."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+2+4+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

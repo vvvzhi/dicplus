@@ -1,0 +1,143 @@
+{
+  "headword": "educate",
+  "pos_forms": [
+    {
+      "form": "educated",
+      "tag": "past"
+    },
+    {
+      "form": "educated",
+      "tag": "pp"
+    },
+    {
+      "form": "educates",
+      "tag": "3sg"
+    },
+    {
+      "form": "educating",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈedjukeɪt/",
+    "amE": "/ˈedʒukeɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "education and learning",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to teach someone, especially at a school or college, or to give them information about a particular subject",
+      "definition_zh": "教育、教导（传授知识或培养能力）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "educate children",
+          "educate sb about sth",
+          "be educated at"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The campaign aims to educate the public about the risks of smoking.",
+          "zh": "这场运动旨在教育公众了解吸烟的风险。",
+          "context": "公共宣传"
+        },
+        {
+          "en": "She was educated at a local university before moving abroad.",
+          "zh": "她出国前在当地一所大学接受教育。",
+          "context": "个人经历"
+        }
+      ],
+      "chunks": [
+        "educate sb about sth",
+        "educate children",
+        "well educated"
+      ],
+      "translation_type": "近义词",
+      "note": "educate 强调系统地培养知识、能力或意识，可指学校教育，也可指公众教育。bring up 偏家庭抚养，teach 偏教授具体知识或技能。",
+      "memory": {
+        "core_image": "老师在课堂上引导学生理解世界。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "学校里，知识像灯光一样被点亮。",
+    "mnemonic": {
+      "text": "e-（出）+ duc（引导）+ -ate = 引导出来 → 教育。教育不是灌进去，而是把能力引导出来。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "teach",
+        "instruct",
+        "train"
+      ],
+      "antonyms": [
+        "mislead",
+        "ignore"
+      ],
+      "hyponyms": [
+        "school",
+        "train"
+      ],
+      "derivatives": [
+        "education",
+        "educated",
+        "educator",
+        "educational"
+      ],
+      "root_affix": "e-（出）+ duc（引导）+ -ate"
+    },
+    "contrast": [
+      {
+        "with": "bring up",
+        "sense_id": "s1",
+        "distinction": "educate 偏学校教育或知识/意识培养；bring up 是家庭里把孩子养大、教做人。父母 bring up 孩子，学校 educate 学生。",
+        "l1_interference": "*His parents educated him very strictly at home.*（想说养育）→ His parents brought him up very strictly at home."
+      },
+      {
+        "with": "teach",
+        "sense_id": "s1",
+        "distinction": "teach 强调教授具体知识或技能（teach math）；educate 更广，指整体教育或培养意识（educate the public）。",
+        "l1_interference": "*The program teaches people about climate change.*（泛化宣传时）→ The program educates people about climate change."
+      },
+      {
+        "with": "education",
+        "sense_id": "s1",
+        "distinction": "educate 是动词“教育、培养”；education 是名词“教育”。educate sb 是动作，receive education 是名词搭配。",
+        "l1_interference": "*The school provides good educate.* → The school provides good education."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+2+4+3+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

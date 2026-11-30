@@ -1,0 +1,96 @@
+{
+  "headword": "forgive",
+  "pos_forms": [
+    { "form": "forgave", "tag": "past" },
+    { "form": "forgiven", "tag": "pp" },
+    { "form": "forgives", "tag": "3sg" },
+    { "form": "forgiving", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/fəˈɡɪv/",
+    "amE": "/fərˈɡɪv/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "judgment and response",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to stop feeling angry toward someone for something they have done wrong",
+      "definition_zh": "原谅、宽恕",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": ["forgive sb for sth", "forgive sb", "forgive and forget"]
+      },
+      "examples": [
+        {
+          "en": "She forgave him for forgetting her birthday.",
+          "zh": "她原谅了他忘记她生日的事。",
+          "context": "人际关系"
+        },
+        {
+          "en": "It's hard to forgive, but holding anger hurts you too.",
+          "zh": "原谅很难，但一直生气也会伤害自己。",
+          "context": "情感建议"
+        }
+      ],
+      "chunks": ["forgive sb for sth", "forgive and forget", "ask for forgiveness"],
+      "translation_type": "近义词",
+      "note": "forgive 强调内心不再怨恨、放下责怪，比 overlook 程度深。overlook 可以只是这次不计较，forgive 是真正原谅。",
+      "memory": {
+        "core_image": "两人握手，之前的阴影散开。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "把一块重石从心里放下。",
+    "mnemonic": {
+      "text": "for-（完全）+ give（给）= 完全给出去、放下 → 原谅。原谅就是把怨恨交出去，不再抱着。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["pardon", "excuse"],
+      "antonyms": ["blame", "resent", "punish"],
+      "hyponyms": [],
+      "derivatives": ["forgiveness", "forgiving", "forgave", "forgiven"],
+      "root_affix": "for- + give"
+    },
+    "contrast": [
+      {
+        "with": "overlook",
+        "sense_id": "s1",
+        "distinction": "forgive 是真心原谅、放下怨恨；overlook 是选择不计较、睁一只眼闭一只眼。严重伤害需要 forgive，小过错可以 overlook。",
+        "l1_interference": "*I'll forgive your being late this time.*（小事偏重）→ I'll overlook your being late this time."
+      },
+      {
+        "with": "excuse",
+        "sense_id": "s1",
+        "distinction": "excuse 常用于轻微过失或礼貌场合（excuse me）；forgive 用于较严重的冒犯或伤害。迟到可以 excuse，背叛需要 forgive。",
+        "l1_interference": "*Please excuse me for breaking your trust.*（太轻）→ Please forgive me for breaking your trust."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+2+3+3+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

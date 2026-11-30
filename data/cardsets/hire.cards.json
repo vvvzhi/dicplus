@@ -1,0 +1,75 @@
+{
+  "headword": "hire",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：给某人一份工作、把人招进来。这个动词是？",
+      "answer": "hire",
+      "distractors": [
+        { "word": "fire", "why_wrong": "fire 是解雇，方向相反" },
+        { "word": "employ", "why_wrong": "employ 更正式，本题考常用词 hire" },
+        { "word": "rent", "why_wrong": "rent 通常指租物，不是雇人" }
+      ],
+      "grading": ["是否答出 hire", "是否理解为雇用", "是否与 fire 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The startup decided to ____ two developers to build the app.",
+      "answer": "hire",
+      "distractors": [
+        { "word": "fire", "why_wrong": "fire 是解雇，语义相反" },
+        { "word": "rent", "why_wrong": "rent 不能用于雇人" },
+        { "word": "dismiss", "why_wrong": "dismiss 是解雇/不予考虑" }
+      ],
+      "grading": ["hire sb 搭配", "语境为招聘", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：公司需要雇一位新设计师。用 hire 写一句话。",
+      "answer": "The company needs to hire a new designer.",
+      "distractors": [],
+      "grading": ["使用 hire", "hire sb 搭配正确", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：短期付钱使用车辆或设备（英式常见）。这个动词是？",
+      "answer": "hire",
+      "distractors": [
+        { "word": "rent", "why_wrong": "rent 在美式更常见，本题考英式常用 hire" },
+        { "word": "buy", "why_wrong": "buy 是购买，不是短期租用" },
+        { "word": "borrow", "why_wrong": "borrow 是借，不强调付费租用" }
+      ],
+      "grading": ["是否答出 hire", "是否理解为租用", "语境判断正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We can ____ a bike near the station and ride along the river.",
+      "answer": "hire",
+      "distractors": [
+        { "word": "employ", "why_wrong": "employ 不能用于租自行车" },
+        { "word": "buy", "why_wrong": "买车不符合短期使用语境" },
+        { "word": "fire", "why_wrong": "fire 语义无关" }
+      ],
+      "grading": ["hire a bike 搭配", "短期租用语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你们在英国旅行，决定租一辆车。用 hire 写一句话。",
+      "answer": "We decided to hire a car for our trip in the UK.",
+      "distractors": [],
+      "grading": ["使用 hire", "hire a car 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}
