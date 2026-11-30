@@ -1,0 +1,135 @@
+{
+  "headword": "fasten",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：用扣子、夹子或螺丝把东西扣紧固定——是哪个词？",
+      "answer": "fasten",
+      "distractors": [
+        {
+          "word": "tie",
+          "why_wrong": "tie 特指用绳打结，不是扣件固定"
+        },
+        {
+          "word": "fix",
+          "why_wrong": "fix 更泛，常指修好"
+        },
+        {
+          "word": "open",
+          "why_wrong": "open 是打开，方向相反"
+        }
+      ],
+      "grading": [
+        "是否给出 fasten",
+        "是否体现「扣紧固定」",
+        "是否与 tie 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Please ____ your seat belt.",
+      "answer": "fasten",
+      "distractors": [
+        {
+          "word": "tie",
+          "why_wrong": "tie 用于绳子鞋带，不用于安全带"
+        },
+        {
+          "word": "fasten on",
+          "why_wrong": "fasten 是及物动词，不需要 on"
+        },
+        {
+          "word": "close",
+          "why_wrong": "close 不能搭配 seat belt"
+        }
+      ],
+      "grading": [
+        "fasten + 宾语",
+        "意思是「系好安全带」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句提醒乘客系好安全带，用 fasten。",
+      "answer": "Please fasten your seat belt.",
+      "distractors": [],
+      "grading": [
+        "fasten 作及物动词",
+        "意思是「系好」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词短语：把 A 固定到 B 上——是哪个词？",
+      "answer": "fasten",
+      "distractors": [
+        {
+          "word": "tie",
+          "why_wrong": "tie 强调用绳子打结，工具受限"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place 只是放置，不强调固定"
+        },
+        {
+          "word": "attach",
+          "why_wrong": "attach 也可，但 fasten 更强调扣紧"
+        }
+      ],
+      "grading": [
+        "是否给出 fasten",
+        "是否体现 A to B 结构",
+        "是否与 tie 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ the shelf to the wall.",
+      "answer": "fastened",
+      "distractors": [
+        {
+          "word": "tied",
+          "why_wrong": "tie 强调用绳子打结，装架子通常用螺丝固定"
+        },
+        {
+          "word": "put",
+          "why_wrong": "put 只是放置，不强调牢牢固定"
+        },
+        {
+          "word": "fixed on",
+          "why_wrong": "fixed on 不能接 to the wall 构成固定结构"
+        }
+      ],
+      "grading": [
+        "fasten A to B",
+        "意思是「把架子固定在墙上」",
+        "介词用 to"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「他把架子固定在墙上」，用 fasten。",
+      "answer": "He fastened the shelf to the wall.",
+      "distractors": [],
+      "grading": [
+        "用 fasten A to B",
+        "意思是「固定到墙上」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

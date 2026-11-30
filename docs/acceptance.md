@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×44 = 494 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×45 = 503 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -422,6 +422,16 @@
 | 相配与竞赛 | `match` `contest` `sprint` | match 是两件并列的东西彼此相配（领带配衬衫），另一义是一场球赛 vs fit 单件吻合、suit 适合人；contest 有规则有评委打分（演讲、烘焙）vs competition 最泛还能指市场争夺、race 只比谁快；sprint 只是比赛里那一段全速冲刺，the final sprint decided the race 主宾不能对调 |
 | 速度与动作 | `pace` `wander` `tie` | pace 是可控的步速节奏（set the pace）vs speed 是客观数值；动词 pace 是焦躁踱步 vs walk 中性步行；wander 漫无目的、会走岔（wander off）vs stroll 路线明确的悠闲散步；tie 三义：打平 / 用绳拴住 / 领带与平局，draw 只在平局义上同义 |
 | 承认与判断 | `confess` `deny` `acknowledge` | acknowledge 最中性、可指确认收到与公开致谢 vs admit 常带不情愿 vs confess 专认自己的错事、语气最重；deny 是整条线的反方向（否认事实、拒绝给予），后接动名词不加 to |
+
+
+扩展集（`tools/batch50.json`）补「确定与忽略、内外与程度、系结与听辨、拒绝与接续缺口层」。前四十九批后整库缺口最高分为 8，本批按被引用却查不到的次数排序，选这九个成体系的词：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 确定与忽略 | `certainly` `ignore` | certainly 是副词「无疑」，certain 是形容词，surely 带「按理说果然」的语气；中文「肯定」不分词性。ignore 是看见后故意不理，overlook 是无意漏看——中文「忽略」一个词盖住两种意图，英文必须按是否故意分 |
+| 内外与程度 | `outside` `most` | outside 介词/形容词按后面有无名词分词性，与 inside、within、out of 的空间方向不同；most 是限定词「大多数」兼最高级标记，与 mostly（副词「主要地」）、almost（「几乎」）、many（「很多」）四个词形近义远 |
+| 系结与听辨 | `fasten` `eavesdrop` | fasten 用扣子、夹子、螺丝固定，tie 必须用绳打结——中文「系」按工具分；fasten A to B 的 to 不能换。eavesdrop 是刻意偷听、接 on，overhear 是无意听见、直接接宾语，listen 是有意听、接 to |
+| 拒绝与接续 | `refuse` `as well as` `continue` | refuse to do 是不肯做、refuse sb sth 是不肯给，deny 与 decline 分别管正式给予与委婉拒绝。as well as 的重点在 A、谓语跟 A，and 是平等并列；continue 中性继续，carry on 带坚持，go on to do 换下一件事，与 pause/quit/stop 的停止程度不同 |
 
 
 ## 二、评分 rubric（1–5 分，5 项）

@@ -1,0 +1,70 @@
+{
+  "headword": "eavesdrop",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：刻意躲在暗处偷听别人的私谈话，常接 on——是哪个词？",
+      "answer": "eavesdrop",
+      "distractors": [
+        {
+          "word": "overhear",
+          "why_wrong": "overhear 是无意中听见，中性"
+        },
+        {
+          "word": "listen",
+          "why_wrong": "listen 是有意听，但不秘密"
+        },
+        {
+          "word": "hear",
+          "why_wrong": "hear 只是声音进耳朵，最中性"
+        }
+      ],
+      "grading": [
+        "是否给出 eavesdrop",
+        "是否体现「刻意偷听」",
+        "是否与 overhear 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ their conversation.",
+      "answer": "eavesdropped on",
+      "distractors": [
+        {
+          "word": "overheard on",
+          "why_wrong": "overhear 不接 on"
+        },
+        {
+          "word": "listened",
+          "why_wrong": "listened 少了 to，且没有「偷听」义"
+        },
+        {
+          "word": "eavesdropped",
+          "why_wrong": "eavesdrop 后接宾语要加 on"
+        }
+      ],
+      "grading": [
+        "eavesdrop on + 名词",
+        "意思是「偷听谈话」",
+        "介词用 on"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他偷听了他们的谈话」，用 eavesdrop。",
+      "answer": "He eavesdropped on their conversation.",
+      "distractors": [],
+      "grading": [
+        "用 eavesdrop on",
+        "意思是「偷听」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

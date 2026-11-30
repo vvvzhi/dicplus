@@ -1,0 +1,135 @@
+{
+  "headword": "certainly",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "副词，表示「无疑地、肯定地」，把握接近 100%——是哪个词？",
+      "answer": "certainly",
+      "distractors": [
+        {
+          "word": "probably",
+          "why_wrong": "probably 只是「很可能」，留有余地"
+        },
+        {
+          "word": "perhaps",
+          "why_wrong": "perhaps 是「也许」，把握更低"
+        },
+        {
+          "word": "surely",
+          "why_wrong": "surely 带「按理说果然」的预期语气"
+        }
+      ],
+      "grading": [
+        "是否给出 certainly",
+        "是否与 probably 的「可能」区分",
+        "是否说明它是副词"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ knows the answer.",
+      "answer": "certainly",
+      "distractors": [
+        {
+          "word": "certain",
+          "why_wrong": "certain 是形容词，不能修饰动词 knows"
+        },
+        {
+          "word": "surely",
+          "why_wrong": "surely 带预期语气，这句只是强调把握"
+        },
+        {
+          "word": "probably",
+          "why_wrong": "probably 把「肯定」降成「很可能」"
+        }
+      ],
+      "grading": [
+        "certainly 修饰动词",
+        "意思仍是「肯定」",
+        "没有误用形容词 certain"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句强调「我肯定没说过那话」，用 certainly。",
+      "answer": "I certainly did not say that.",
+      "distractors": [],
+      "grading": [
+        "certainly 放在助动词 did not 前",
+        "意思是「肯定没」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "对请求作礼貌肯定的单独回答「当然可以」——哪个词？",
+      "answer": "certainly",
+      "distractors": [
+        {
+          "word": "certain",
+          "why_wrong": "certain 是形容词，不能单独作答"
+        },
+        {
+          "word": "of course",
+          "why_wrong": "of course 也可作答，但语气更随意，有时像敷衍"
+        },
+        {
+          "word": "surely",
+          "why_wrong": "surely 不用于答应请求"
+        }
+      ],
+      "grading": [
+        "是否给出 certainly",
+        "是否体现「作为回答」",
+        "是否与 certain 的词性区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Could you help me? ____.",
+      "answer": "Certainly",
+      "distractors": [
+        {
+          "word": "Certainly not",
+          "why_wrong": "Certainly not 是否定回答，与请求矛盾"
+        },
+        {
+          "word": "Probably",
+          "why_wrong": "Probably 不能作答请求"
+        },
+        {
+          "word": "Surely",
+          "why_wrong": "Surely 不作答应请求的回答"
+        }
+      ],
+      "grading": [
+        "用肯定回答",
+        "语气礼貌",
+        "没有误加 not"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：同事问能不能坐这儿，写一句「当然」。",
+      "answer": "Certainly.",
+      "distractors": [],
+      "grading": [
+        "单独成句",
+        "礼貌肯定",
+        "没有误用 certain"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "headword": "eavesdrop",
+  "pos_forms": [
+    {
+      "form": "eavesdropped",
+      "tag": "past"
+    },
+    {
+      "form": "eavesdropped",
+      "tag": "pp"
+    },
+    {
+      "form": "eavesdrops",
+      "tag": "3sg"
+    },
+    {
+      "form": "eavesdropping",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈiːvzdrɒp/",
+    "amE": "/ˈiːvzdrɑːp/"
+  },
+  "frequency": {
+    "band": "beyond",
+    "cefr": "C1"
+  },
+  "semantic_field": "listening and secrecy",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to listen secretly to a private conversation of others",
+      "definition_zh": "偷听、窃听（刻意躲在暗处听别人的私下谈话，带贬义）",
+      "register": [
+        "中性",
+        "贬"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "eavesdrop on a conversation",
+          "eavesdrop on neighbours",
+          "eavesdrop at the door"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He eavesdropped on their conversation.",
+          "zh": "他偷听了他们的谈话。",
+          "context": "邻里"
+        },
+        {
+          "en": "She stood outside the door, eavesdropping.",
+          "zh": "她站在门外偷听。",
+          "context": "戏剧"
+        }
+      ],
+      "chunks": [
+        "eavesdrop on a conversation",
+        "eavesdrop on neighbours",
+        "eavesdrop at the door"
+      ],
+      "translation_type": "近义词",
+      "note": "eavesdrop 一定是刻意的、秘密的，通常带 on（eavesdrop on sth）。overhear 是无意中听见，中性词，直接接宾语（overhear a conversation），不接 on。中文「偷听」偏刻意，「无意中听到」是另一回事，英文分得很清。",
+      "memory": {
+        "core_image": "躲在门后贴耳偷听——专门来听，不是路过。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "躲在门后贴耳偷听——专门来听，不是路过。",
+    "mnemonic": {
+      "text": "eaves 是屋檐（滴水檐），drop 是「落下」——古人躲在屋檐下偷听屋内说话。所以 eavesdrop 自带「躲在暗处、刻意偷听」的画面，与 overhear 的「碰巧入耳」正好相反。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "overhear",
+        "listen in",
+        "spy"
+      ],
+      "antonyms": [
+        "ignore"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "eavesdropper",
+        "eavesdropping"
+      ],
+      "root_affix": "eaves（屋檐）+ drop（落下）：躲在屋檐下偷听"
+    },
+    "contrast": [
+      {
+        "with": "listen",
+        "sense_id": "s1",
+        "distinction": "listen 是有意把注意力转向声音，不一定秘密，常带 to（listen to music）；eavesdrop 是秘密听别人的私话，带 on（eavesdrop on them）。一个公开，一个偷偷摸摸。",
+        "l1_interference": "He eavesdropped to music on the radio. → He listened to music on the radio."
+      },
+      {
+        "with": "overhear",
+        "sense_id": "s1",
+        "distinction": "overhear 是无意中听到，中性；eavesdrop 是刻意偷听，带贬义。I overheard their argument（碰巧听见）与 I eavesdropped on their argument（故意偷听）动机完全不同。",
+        "l1_interference": "He overheard on the neighbours argument. → He eavesdropped on the neighbours argument."
+      },
+      {
+        "with": "hear",
+        "sense_id": "s1",
+        "distinction": "hear 是声音传进耳朵，最中性，常无意；eavesdrop 需要主动躲起来听。I heard them talking 不说明意图，I eavesdropped on them 明确是偷听。",
+        "l1_interference": "I heard on their private talk deliberately. → I eavesdropped on their private talk."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(4+3+4+3+4+1)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "Oxford Learner’s Dictionaries: eavesdrop, from eaves + drop"
+    ],
+    "uncertain_fields": []
+  }
+}

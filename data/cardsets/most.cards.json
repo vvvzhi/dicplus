@@ -1,0 +1,135 @@
+{
+  "headword": "most",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "限定词：大多数、绝大部分，直接修饰名词——是哪个词？",
+      "answer": "most",
+      "distractors": [
+        {
+          "word": "almost",
+          "why_wrong": "almost 是副词「几乎」，不能修饰名词"
+        },
+        {
+          "word": "mostly",
+          "why_wrong": "mostly 是副词「主要地」，不是限定词"
+        },
+        {
+          "word": "many",
+          "why_wrong": "many 只是「许多」，不表示超过半数"
+        }
+      ],
+      "grading": [
+        "是否给出 most",
+        "是否体现「大多数」",
+        "是否与 almost 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ students passed the exam.",
+      "answer": "Most",
+      "distractors": [
+        {
+          "word": "Almost",
+          "why_wrong": "Almost 不能直接修饰名词 students"
+        },
+        {
+          "word": "Mostly",
+          "why_wrong": "Mostly 是副词，不能作限定词"
+        },
+        {
+          "word": "Much",
+          "why_wrong": "Much 接不可数名词，不接 students"
+        }
+      ],
+      "grading": [
+        "most + 名词",
+        "意思是「大多数」",
+        "首字母大写"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「大多数学生通过了考试」，用 most。",
+      "answer": "Most students passed the exam.",
+      "distractors": [],
+      "grading": [
+        "most 作限定词",
+        "意思是「大多数」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "副词：构成长形容词的最高级，the ____ expensive——是哪个词？",
+      "answer": "most",
+      "distractors": [
+        {
+          "word": "more",
+          "why_wrong": "more 构成比较级，不是最高级"
+        },
+        {
+          "word": "much",
+          "why_wrong": "much 修饰比较级，不构成最高级"
+        },
+        {
+          "word": "almost",
+          "why_wrong": "almost 是「几乎」，与最高级无关"
+        }
+      ],
+      "grading": [
+        "是否给出 most",
+        "是否体现「最高级」",
+        "是否与 more 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "This is the ____ expensive option.",
+      "answer": "most",
+      "distractors": [
+        {
+          "word": "more",
+          "why_wrong": "the more expensive 是比较级，不能与 the 表最高级"
+        },
+        {
+          "word": "much",
+          "why_wrong": "much 不能构成最高级"
+        },
+        {
+          "word": "best",
+          "why_wrong": "best 本身就是最高级，不能再修饰 expensive"
+        }
+      ],
+      "grading": [
+        "the most + 形容词原级",
+        "意思是「最贵的」",
+        "没有双重最高级"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「这是最贵的选项」，用 most。",
+      "answer": "This is the most expensive option.",
+      "distractors": [],
+      "grading": [
+        "用 the most expensive",
+        "意思是「最贵的」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

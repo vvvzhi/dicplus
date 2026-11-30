@@ -1,0 +1,135 @@
+{
+  "headword": "continue",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：中性「继续」，不说明态度或情绪——是哪个词？",
+      "answer": "continue",
+      "distractors": [
+        {
+          "word": "carry on",
+          "why_wrong": "carry on 偏困难中坚持，带情绪"
+        },
+        {
+          "word": "go on",
+          "why_wrong": "go on 可指换下一件事"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "stop 是停止，意思相反"
+        }
+      ],
+      "grading": [
+        "是否给出 continue",
+        "是否体现「中性继续」",
+        "是否与 carry on 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Please ____ reading.",
+      "answer": "continue",
+      "distractors": [
+        {
+          "word": "carry on",
+          "why_wrong": "carry on 也可，但这里要中性继续"
+        },
+        {
+          "word": "continue to",
+          "why_wrong": "continue to 后接动词原形，不是 reading"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "stop 意思相反"
+        }
+      ],
+      "grading": [
+        "continue doing 结构",
+        "意思是「继续读」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「请继续读」，用 continue。",
+      "answer": "Please continue reading.",
+      "distractors": [],
+      "grading": [
+        "用 continue doing",
+        "意思是「继续读」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：保持、持续处于某种身份或状态——是哪个词？",
+      "answer": "continue",
+      "distractors": [
+        {
+          "word": "keep",
+          "why_wrong": "keep 也可，但 continue to be 更正式"
+        },
+        {
+          "word": "remain",
+          "why_wrong": "remain 也可，但这里考 continue"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "stop 意思相反"
+        }
+      ],
+      "grading": [
+        "是否给出 continue",
+        "是否体现「状态持续」",
+        "是否与动作持续区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ the manager.",
+      "answer": "continued to be",
+      "distractors": [
+        {
+          "word": "continued",
+          "why_wrong": "continue the manager 语义不通，缺 to be"
+        },
+        {
+          "word": "kept to be",
+          "why_wrong": "keep 不能接 to be 表示「继续担任」"
+        },
+        {
+          "word": "remained to be",
+          "why_wrong": "remain 作系动词直接接名词，不加 to be"
+        }
+      ],
+      "grading": [
+        "continue to be 结构",
+        "意思是「继续担任」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「这个传统延续至今」，用 continue。",
+      "answer": "The tradition continues today.",
+      "distractors": [],
+      "grading": [
+        "continue 作不及物动词",
+        "意思是「延续」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

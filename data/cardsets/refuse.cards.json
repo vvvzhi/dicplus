@@ -1,0 +1,135 @@
+{
+  "headword": "refuse",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：明确说不肯做某事、不接受某物——是哪个词？",
+      "answer": "refuse",
+      "distractors": [
+        {
+          "word": "accept",
+          "why_wrong": "accept 是接受，意思相反"
+        },
+        {
+          "word": "decline",
+          "why_wrong": "decline 更委婉正式，不是最直接的说法"
+        },
+        {
+          "word": "deny",
+          "why_wrong": "deny 是否认事实或拒绝给，结构不同"
+        }
+      ],
+      "grading": [
+        "是否给出 refuse",
+        "是否体现「不肯/不接受」",
+        "是否与 decline 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ answer the question.",
+      "answer": "refused to",
+      "distractors": [
+        {
+          "word": "refused",
+          "why_wrong": "refuse 后接动词要用 to do"
+        },
+        {
+          "word": "denied to",
+          "why_wrong": "deny 后不接 to do"
+        },
+        {
+          "word": "accepted to",
+          "why_wrong": "accept 不接 to do，且意思相反"
+        }
+      ],
+      "grading": [
+        "refuse to do 结构",
+        "意思是「拒绝回答」",
+        "用 to"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他拒绝回答那个问题」，用 refuse。",
+      "answer": "He refused to answer the question.",
+      "distractors": [],
+      "grading": [
+        "用 refuse to do",
+        "意思是「拒绝做」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：不肯把某物给某人，可说 ____ sb sth——是哪个词？",
+      "answer": "refuse",
+      "distractors": [
+        {
+          "word": "deny",
+          "why_wrong": "deny 也能，但正式给予义更常用 deny"
+        },
+        {
+          "word": "accept",
+          "why_wrong": "accept 是接受，方向相反"
+        },
+        {
+          "word": "allow",
+          "why_wrong": "allow 是允许，方向相反"
+        }
+      ],
+      "grading": [
+        "是否给出 refuse",
+        "是否体现「拒绝给」",
+        "是否与 deny 的正式度区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "They ____ him access to the building.",
+      "answer": "refused",
+      "distractors": [
+        {
+          "word": "admitted",
+          "why_wrong": "admitted 是准许进入，与「拒绝给予」相反"
+        },
+        {
+          "word": "accepted",
+          "why_wrong": "accepted 是接受，与句意相反"
+        },
+        {
+          "word": "allowed",
+          "why_wrong": "allowed 是允许，与 refused 方向相反"
+        }
+      ],
+      "grading": [
+        "refuse sb sth 结构",
+        "意思是「拒绝给予」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「她被拒签了」，用 refuse。",
+      "answer": "She was refused a visa.",
+      "distractors": [],
+      "grading": [
+        "用被动式 be refused",
+        "意思是「被拒绝给予」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

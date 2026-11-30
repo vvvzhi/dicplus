@@ -1,0 +1,135 @@
+{
+  "headword": "as well as",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "短语：以及、还，A ____ B 的重点在 A，谓语跟 A 一致——是哪个短语？",
+      "answer": "as well as",
+      "distractors": [
+        {
+          "word": "and",
+          "why_wrong": "and 是平等并列，谓语用复数"
+        },
+        {
+          "word": "besides",
+          "why_wrong": "besides 是介词，常放句首"
+        },
+        {
+          "word": "instead of",
+          "why_wrong": "instead of 是代替，与追加相反"
+        }
+      ],
+      "grading": [
+        "是否给出 as well as",
+        "是否体现「追加」",
+        "是否与 and 的主谓一致区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The teacher ____ the students is here.",
+      "answer": "as well as",
+      "distractors": [
+        {
+          "word": "and",
+          "why_wrong": "and 作并列主语时谓语要用 are，不能用 is"
+        },
+        {
+          "word": "besides",
+          "why_wrong": "besides 是介词，不能这样连接两个并列主语"
+        },
+        {
+          "word": "with",
+          "why_wrong": "with 只表伴随，不表达「A 加上 B」的追加关系"
+        }
+      ],
+      "grading": [
+        "as well as 连接两个名词",
+        "意思是「还会法语」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「老师和学生们都在这儿」，用 as well as。",
+      "answer": "The teacher as well as the students is here.",
+      "distractors": [],
+      "grading": [
+        "谓语与 A（the teacher）一致",
+        "用 as well as",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "短语：连接两个并列的形容词或动词，要求前后形式对称——是哪个短语？",
+      "answer": "as well as",
+      "distractors": [
+        {
+          "word": "as well",
+          "why_wrong": "as well 是副词短语，单独放句末"
+        },
+        {
+          "word": "besides",
+          "why_wrong": "besides 是介词，不连接形容词"
+        },
+        {
+          "word": "and",
+          "why_wrong": "and 也连接并列成分，但这里强调对称结构"
+        }
+      ],
+      "grading": [
+        "是否给出 as well as",
+        "是否体现「对称并列」",
+        "是否与 as well 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The plan is practical ____ cheap.",
+      "answer": "as well as",
+      "distractors": [
+        {
+          "word": "besides",
+          "why_wrong": "besides 不能连接两个形容词"
+        },
+        {
+          "word": "as well",
+          "why_wrong": "as well 放在句末，不连接成分"
+        },
+        {
+          "word": "in addition to",
+          "why_wrong": "in addition to 后接名词，不接形容词 cheap"
+        }
+      ],
+      "grading": [
+        "as well as 连接两个形容词",
+        "意思是「既实用又便宜」",
+        "前后对称"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「他既唱歌又弹钢琴」，用 as well as。",
+      "answer": "He sings as well as plays the piano.",
+      "distractors": [],
+      "grading": [
+        "用 as well as 连接两个动词",
+        "前后形式对称",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

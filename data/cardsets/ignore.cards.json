@@ -1,0 +1,135 @@
+{
+  "headword": "ignore",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "及物动词：看见了却故意不理会——是哪个词？",
+      "answer": "ignore",
+      "distractors": [
+        {
+          "word": "notice",
+          "why_wrong": "notice 是注意到，与 ignore 相反"
+        },
+        {
+          "word": "acknowledge",
+          "why_wrong": "acknowledge 是承认收到，与 ignore 相反"
+        },
+        {
+          "word": "overlook",
+          "why_wrong": "overlook 多指无意漏看，不强调故意"
+        }
+      ],
+      "grading": [
+        "是否给出 ignore",
+        "是否体现「故意」",
+        "是否与 overlook 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ my warning and went out.",
+      "answer": "ignored",
+      "distractors": [
+        {
+          "word": "acknowledged",
+          "why_wrong": "acknowledged 表示注意到，与句意相反"
+        },
+        {
+          "word": "listened to",
+          "why_wrong": "listened to 是听从，与句意相反"
+        },
+        {
+          "word": "overlooked",
+          "why_wrong": "overlooked 是无意漏掉，这里是有意不理"
+        }
+      ],
+      "grading": [
+        "ignore + 名词",
+        "时态与 went 一致",
+        "意思是「不理会」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他不理会我的警告就出门了」，用 ignore。",
+      "answer": "He ignored my warning and went out.",
+      "distractors": [],
+      "grading": [
+        "ignore 用过去式",
+        "意思是「不理会」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词短语：不考虑某个事实、把它排除在思考外——是哪个词？",
+      "answer": "ignore",
+      "distractors": [
+        {
+          "word": "consider",
+          "why_wrong": "consider 是考虑，与 ignore 相反"
+        },
+        {
+          "word": "deal with",
+          "why_wrong": "deal with 是着手处理，不是排除"
+        },
+        {
+          "word": "accept",
+          "why_wrong": "accept 是接受，方向不同"
+        }
+      ],
+      "grading": [
+        "是否给出 ignore",
+        "是否体现「不予考虑」",
+        "是否与 consider 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We cannot ____ the fact that prices are rising.",
+      "answer": "ignore",
+      "distractors": [
+        {
+          "word": "accept",
+          "why_wrong": "accept the fact 是接受事实，不是「不能不考虑」"
+        },
+        {
+          "word": "notice",
+          "why_wrong": "notice the fact 只是注意到，语气太弱"
+        },
+        {
+          "word": "overlook",
+          "why_wrong": "overlook 是无意漏看，这里强调有意纳入考虑"
+        }
+      ],
+      "grading": [
+        "ignore the fact that 结构",
+        "意思是「不能无视」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「这个模型不考虑个体差异」，用 ignore。",
+      "answer": "The model ignores individual differences.",
+      "distractors": [],
+      "grading": [
+        "ignore 用第三人称单数",
+        "意思是「不考虑」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

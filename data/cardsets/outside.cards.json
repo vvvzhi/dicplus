@@ -1,0 +1,135 @@
+{
+  "headword": "outside",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "介词：不在某物边界之内，站在门框之外——是哪个词？",
+      "answer": "outside",
+      "distractors": [
+        {
+          "word": "inside",
+          "why_wrong": "inside 是在边界内，意思相反"
+        },
+        {
+          "word": "within",
+          "why_wrong": "within 是在范围以内，意思相反"
+        },
+        {
+          "word": "out of",
+          "why_wrong": "out of 强调从里面出来的动作，不是状态"
+        }
+      ],
+      "grading": [
+        "是否给出 outside",
+        "是否体现「在边界外」",
+        "是否与 out of 的动作义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He was waiting ____ the door.",
+      "answer": "outside",
+      "distractors": [
+        {
+          "word": "inside",
+          "why_wrong": "inside the door 不符合「在门外等」的常识"
+        },
+        {
+          "word": "within",
+          "why_wrong": "within the door 语义不通"
+        },
+        {
+          "word": "out of",
+          "why_wrong": "out of the door 表示从门里出来，不是等待的位置"
+        }
+      ],
+      "grading": [
+        "outside + 名词",
+        "意思是「在门外」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他在门外等着」，用 outside。",
+      "answer": "He was waiting outside the door.",
+      "distractors": [],
+      "grading": [
+        "outside 作介词",
+        "意思是「在门外」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "形容词：外侧的，修饰 wall、surface 这类名词——是哪个词？",
+      "answer": "outside",
+      "distractors": [
+        {
+          "word": "inside",
+          "why_wrong": "inside 是内侧的，方向相反"
+        },
+        {
+          "word": "external",
+          "why_wrong": "external 更正式，但这里常用 outside"
+        },
+        {
+          "word": "outdoor",
+          "why_wrong": "outdoor 是户外的，不指物体的外层"
+        }
+      ],
+      "grading": [
+        "是否给出 outside",
+        "是否体现「外侧的」",
+        "是否与 outdoor 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ____ wall needs painting.",
+      "answer": "outside",
+      "distractors": [
+        {
+          "word": "inside",
+          "why_wrong": "inside wall 是内墙，与刷外墙的常识不符"
+        },
+        {
+          "word": "outdoor",
+          "why_wrong": "outdoor 不能修饰 wall 表示「外墙」"
+        },
+        {
+          "word": "out of",
+          "why_wrong": "out of 是介词，不能作定语"
+        }
+      ],
+      "grading": [
+        "outside 作形容词",
+        "意思是「外墙」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「下雨的可能性很小」，用 outside chance。",
+      "answer": "There is an outside chance of rain.",
+      "distractors": [],
+      "grading": [
+        "用 outside chance",
+        "意思是「可能性很小」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
