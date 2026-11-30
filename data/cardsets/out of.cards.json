@@ -1,0 +1,75 @@
+{
+  "headword": "out of",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "从某处里面到外面——这个强调「由内到外」的介词短语是？",
+      "answer": "out of",
+      "distractors": [
+        { "word": "from", "why_wrong": "from 只标起点，不强调从里面出来" },
+        { "word": "into", "why_wrong": "into 是由外到内，方向相反" },
+        { "word": "within", "why_wrong": "within 表示在范围内部，不表示移动" }
+      ],
+      "grading": ["是否给出 out of", "是否体现「由内到外」", "是否与 from 的起点义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She walked ____ the office without saying a word.",
+      "answer": "out of",
+      "distractors": [
+        { "word": "from", "why_wrong": "walked from the office 只是从办公室那边走过来" },
+        { "word": "into", "why_wrong": "into 是走进去，方向相反" },
+        { "word": "inside", "why_wrong": "inside 作介词表示在……里面，不表示出来" }
+      ],
+      "grading": ["walk out of 的搭配", "由内到外的方向", "没有漏掉 of"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他把钥匙从口袋里拿出来」，用 out of。",
+      "answer": "He took the keys out of his pocket.",
+      "distractors": [],
+      "grading": ["out of the pocket 的结构", "由内到外的方向", "没有写成 *out his pocket*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「牛奶喝完了」「出于好奇」里都有的短语是哪个？",
+      "answer": "out of",
+      "distractors": [
+        { "word": "lack", "why_wrong": "lack 是动词，不带出「曾经有、现在空了」的含义" },
+        { "word": "from", "why_wrong": "from 不表示用完或原因" },
+        { "word": "without", "why_wrong": "without 表没有，但强调不带有，不是用完" }
+      ],
+      "grading": ["是否给出 out of", "是否体现「用完/出于原因」", "是否与 lack 的静态缺区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We're ____ milk again.",
+      "answer": "out of",
+      "distractors": [
+        { "word": "lack", "why_wrong": "lack 是动词，这里需要介词短语" },
+        { "word": "without", "why_wrong": "without 不能放在 be 后表示用完" },
+        { "word": "from", "why_wrong": "from milk 语义不通" }
+      ],
+      "grading": ["out of + 物品表示用完", "be out of 的固定结构", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「我出于好奇才问的」，用 out of。",
+      "answer": "I asked out of curiosity, not to criticize.",
+      "distractors": [],
+      "grading": ["out of curiosity 的搭配", "表示动机", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

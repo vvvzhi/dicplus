@@ -1,0 +1,40 @@
+{
+  "headword": "signify",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "作为符号或迹象「表示、意味着」，比 mean 更正式——是哪个动词？",
+      "answer": "signify",
+      "distractors": [
+        { "word": "mean", "why_wrong": "mean 是日常说法，不强调符号或学术色彩" },
+        { "word": "indicate", "why_wrong": "indicate 偏指出、显示数据或迹象，少用于词义" },
+        { "word": "symbolize", "why_wrong": "symbolize 强调象征，常指具体物件代表抽象概念" }
+      ],
+      "grading": ["是否给出 signify", "是否体现「正式/符号」", "是否与 mean 的日常性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "A red light ____ danger on this machine.",
+      "answer": "signifies",
+      "distractors": [
+        { "word": "signify", "why_wrong": "主语 A red light 是第三人称单数，需要 signifies" },
+        { "word": "means", "why_wrong": "语法正确但日常色彩，与正式标识语体不符" },
+        { "word": "signifying", "why_wrong": "这里需要限定动词，不是分词" }
+      ],
+      "grading": ["signify sth 的句型", "第三人称单数 -s", "没有误用 mean"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这次投票意味着与过去的明确决裂」，用 signify。",
+      "answer": "The vote signified a clear break with the past.",
+      "distractors": [],
+      "grading": ["signify sth 的搭配", "过去式 signified", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

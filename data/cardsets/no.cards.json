@@ -1,0 +1,75 @@
+{
+  "headword": "no",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "限定词，直接放在名词前，表示一个也没有——是哪个词？",
+      "answer": "no",
+      "distractors": [
+        { "word": "not", "why_wrong": "not 是否定动词的副词，不能直接修饰名词" },
+        { "word": "none", "why_wrong": "none 是代词，后面不直接跟名词" },
+        { "word": "without", "why_wrong": "without 是介词，必须依附另一个动词或名词" }
+      ],
+      "grading": ["是否给出 no", "是否体现「直接修饰名词」", "是否与 not 的动词否定区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There is ____ milk left in the fridge.",
+      "answer": "no",
+      "distractors": [
+        { "word": "not", "why_wrong": "not 不能直接修饰名词，要说 not any milk" },
+        { "word": "none", "why_wrong": "none 是代词，不能放在 milk 前" },
+        { "word": "without", "why_wrong": "without 是介词，这里句子结构不成立" }
+      ],
+      "grading": ["no + 名词", "没有写成 not any 的混杂结构", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我没有时间」，用 no。",
+      "answer": "I have no time.",
+      "distractors": [],
+      "grading": ["no + 名词", "没有写成 I don't have no time", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "放在比较级前，表示「一点也不更……」——哪个副词？",
+      "answer": "no",
+      "distractors": [
+        { "word": "not", "why_wrong": "not 只是普通否定，没有「一点也不更」的强语气" },
+        { "word": "never", "why_wrong": "never 表频率「从不」，不修饰比较级" },
+        { "word": "none", "why_wrong": "none 常见的是代词或 none the + 比较级结构" }
+      ],
+      "grading": ["是否给出 no", "是否体现「与比较级连用」", "是否与 not 的普通否定区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The weather is ____ better than it was yesterday.",
+      "answer": "no",
+      "distractors": [
+        { "word": "not", "why_wrong": "not better 只是不比……好，no better 是一样差" },
+        { "word": "never", "why_wrong": "never 不能这样修饰比较级" },
+        { "word": "none", "why_wrong": "none 要构成 none the better 才成立" }
+      ],
+      "grading": ["no + 比较级", "意思是一样差", "没有误用 not"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「她已经不在这里工作了」，用 no longer。",
+      "answer": "She is no longer working here.",
+      "distractors": [],
+      "grading": ["no longer 的位置在 be 后", "现在进行时表达当前状态", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "headword": "force",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "施加或撞击的那股「力」，回答「撞得有多狠」——是哪个名词？",
+      "answer": "force",
+      "distractors": [
+        {
+          "word": "momentum",
+          "why_wrong": "momentum 是运动物体带着的量，回答「为什么停不下来」"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "strength 是能扛多大力而不断，不是撞击的力"
+        },
+        {
+          "word": "power",
+          "why_wrong": "power 更泛指能力、权力或功率"
+        }
+      ],
+      "grading": [
+        "是否给出 force",
+        "是否体现「施加/撞击」",
+        "是否与 momentum 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Engineers measured the ____ on the bridge.",
+      "answer": "force",
+      "distractors": [
+        {
+          "word": "momentum",
+          "why_wrong": "桥受的是力，不是运动物体带着的动量"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "strength 是材料属性，不与 measure the 搭配"
+        },
+        {
+          "word": "forces",
+          "why_wrong": "the 后这里用单数抽象名词更自然"
+        }
+      ],
+      "grading": [
+        "the force on sth 的搭配",
+        "单数抽象名词",
+        "没有误用 momentum"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「那一击的力把他打退了」，用 force。",
+      "answer": "The force of the blow knocked him back.",
+      "distractors": [],
+      "grading": [
+        "the force of 的搭配",
+        "表示撞击的力",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

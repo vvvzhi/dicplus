@@ -1,0 +1,152 @@
+{
+  "headword": "out of",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈaʊt əv/",
+    "amE": "/ˈaʊt əv/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "space and movement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "from inside a place or container to the outside of it",
+      "definition_zh": "从……里面出来（强调由内到外的移动）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "walk out of the room",
+          "get out of the car",
+          "out of the box",
+          "out of here"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She walked out of the office without saying a word.",
+          "zh": "她一句话没说就走出了办公室。",
+          "context": "职场"
+        },
+        {
+          "en": "Take the keys out of your pocket.",
+          "zh": "把钥匙从口袋里拿出来。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "walk out of the room",
+        "get out of the car",
+        "out of the box"
+      ],
+      "translation_type": "近义词",
+      "note": "out of 强调「从里面出来」，from 只标起点、不管内外：She came from the office 只说从办公室那边过来，She came out of the office 才是从办公室里走出来。中文「从」两种情况都用一个字，英文看有没有跨出那道边界。"
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "used to show that something is used up, no longer available, or the reason for a state",
+      "definition_zh": "用完、缺乏；出于（某原因）（如 out of milk / out of habit）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "out of milk",
+          "out of time",
+          "out of habit",
+          "out of curiosity"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We're out of milk again.",
+          "zh": "我们牛奶又喝完了。",
+          "context": "厨房"
+        },
+        {
+          "en": "I asked out of curiosity, not to criticize.",
+          "zh": "我是出于好奇才问的，不是要批评。",
+          "context": "对话"
+        }
+      ],
+      "chunks": [
+        "out of milk",
+        "out of time",
+        "out of habit",
+        "out of curiosity"
+      ],
+      "translation_type": "无对应词",
+      "note": "out of + 名词还能表示「用完了、没有了」（out of milk / out of time），以及「出于某种动机」（out of curiosity / out of habit）。中文这两层分别说「没牛奶了」「出于好奇」，英文共用 out of，靠后面接的是物品还是抽象动机判断。"
+    }
+  ],
+  "memory": {
+    "core_image": "一个人从门里跨出来，脚落在门外。",
+    "mnemonic": {
+      "text": "out of 的画面是「跨出门槛」：out 已经指明外面，of 补上「从哪个容器里」。所以它专管「由内到外」这一动作，而 from 只画一个起点，人在门里门外它不管。牛奶喝完了也说 out of，因为罐子空了——同样是「里面没有了」。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "from",
+        "outside"
+      ],
+      "antonyms": [
+        "into"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "out（在外）＋ of（从属、来源）"
+    },
+    "contrast": [
+      {
+        "with": "from",
+        "sense_id": "s1",
+        "distinction": "out of 强调「从里面出来」，from 只标起点位置、不管内外。She came from the office（从办公室那边过来）/ She came out of the office（从办公室里走出来）。中文「从」两种情况都用，英文看是否跨出边界。",
+        "l1_interference": "*He walked from the room when he heard the news.* → He walked out of the room when he heard the news."
+      },
+      {
+        "with": "into",
+        "sense_id": "s1",
+        "distinction": "out of 是由内到外，into 是由外到内，方向正好相反：walk out of the room / walk into the room。中文「出」与「进」分得清，但介词常被省掉，写成 *walk out the room*。",
+        "l1_interference": "*He walked out the room.* → He walked out of the room."
+      },
+      {
+        "with": "lack",
+        "sense_id": "s2",
+        "distinction": "out of milk 是「牛奶用完了」，强调曾经有、现在空了；lack milk 是「缺少牛奶」，只陈述不足，不涉及用完的过程。中文「缺」两义通吃，广告宣传里用 out of 才表示售罄。",
+        "l1_interference": "*We are lack of milk again.* → We are out of milk again."
+      }
+    ],
+    "difficulty": {
+      "frequency": 0,
+      "concreteness": 3,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(0+3+1+3+5+3)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d，因双义项与介词脱落高频取 1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

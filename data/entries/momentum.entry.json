@@ -5,7 +5,10 @@
     "brE": "/məˈmen.təm/",
     "amE": "/moʊˈmen.təm/"
   },
-  "frequency": { "band": "top6000", "cefr": "B2" },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
   "semantic_field": "movement and force",
   "senses": [
     {
@@ -14,10 +17,17 @@
       "is_prototype": true,
       "definition_en": "the force that keeps an object moving once it has started, and the difficulty of stopping it",
       "definition_zh": "（物理）动量——物体一旦动起来就带着的、难以停下的冲力",
-      "register": ["术语"],
+      "register": [
+        "术语"
+      ],
       "grammar": {
         "countability": "不可数",
-        "colligation": ["gain momentum", "lose momentum", "the momentum of a moving object", "conservation of momentum"]
+        "colligation": [
+          "gain momentum",
+          "lose momentum",
+          "the momentum of a moving object",
+          "conservation of momentum"
+        ]
       },
       "examples": [
         {
@@ -31,7 +41,12 @@
           "context": "物理实验"
         }
       ],
-      "chunks": ["gain momentum", "lose momentum", "conservation of momentum", "carry momentum"],
+      "chunks": [
+        "gain momentum",
+        "lose momentum",
+        "conservation of momentum",
+        "carry momentum"
+      ],
       "translation_type": "近义词",
       "note": "物理义不可数，不能说 *a momentum*。中文「惯性」在物理上另有一个词 inertia（物体抵抗速度改变的性质），与 momentum（物体带着的运动量）不是一回事，中学物理常混。"
     },
@@ -41,10 +56,18 @@
       "is_prototype": false,
       "definition_en": "the increasing strength of a process or movement that makes it hard to stop and easier to keep going",
       "definition_zh": "（事情的）势头——越推越顺、越来越难停下来",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "countability": "不可数",
-        "colligation": ["gain momentum", "build momentum", "gather momentum", "lose momentum", "keep the momentum going"]
+        "colligation": [
+          "gain momentum",
+          "build momentum",
+          "gather momentum",
+          "lose momentum",
+          "keep the momentum going"
+        ]
       },
       "examples": [
         {
@@ -58,7 +81,13 @@
           "context": "销售例会"
         }
       ],
-      "chunks": ["gain momentum", "build momentum", "gather momentum", "keep the momentum going", "lose momentum"],
+      "chunks": [
+        "gain momentum",
+        "build momentum",
+        "gather momentum",
+        "keep the momentum going",
+        "lose momentum"
+      ],
       "translation_type": "近义词",
       "note": "引申义同样不可数。中文说「有势头」「势头很猛」都是谓语形容，英文这里必须是动宾结构：gain / build / gather momentum，或 keep the momentum going。*The project is very momentum* 是把不可数名词当形容词用了。另有一个常用框架 add / give momentum to sth，不能说 *add momentum on sth*。"
     }
@@ -71,10 +100,22 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["impetus", "drive", "thrust"],
-      "antonyms": ["inertia", "stagnation"],
-      "hyponyms": ["angular momentum", "political momentum"],
-      "derivatives": ["momentous"],
+      "synonyms": [
+        "impetus",
+        "drive",
+        "thrust"
+      ],
+      "antonyms": [
+        "inertia",
+        "stagnation"
+      ],
+      "hyponyms": [
+        "angular momentum",
+        "political momentum"
+      ],
+      "derivatives": [
+        "momentous"
+      ],
       "root_affix": "mov（拉丁 movere「移动」）+ -mentum（名词后缀）"
     },
     "contrast": [
@@ -87,8 +128,8 @@
       {
         "with": "impetus",
         "sense_id": "s2",
-        "distinction": "impetus 是「启动的那一下推力」（give an impetus to），momentum 是「启动之后持续积累的速度」。impetus 常指一次外部推动，momentum 是自己滚起来的。",
-        "l1_interference": "*The new policy gave momentum to the reform.* （若指启动它）→ The new policy gave impetus to the reform."
+        "distinction": "impetus 是启动的那一下外部推力（give an impetus to），momentum 是启动之后持续积累的速度。",
+        "l1_interference": "*The new policy gave momentum to the reform.*（指启动）→ gave impetus to the reform."
       },
       {
         "with": "speed",
@@ -105,8 +146,8 @@
       {
         "with": "force",
         "sense_id": "s1",
-        "distinction": "force 是「施加或撞击的那股力」，momentum 是运动中的物体带着的量，等于质量乘速度。问「撞得有多狠」用 force，说「停不下来、越滚越难拦」用 momentum。中文「冲力」把两者混成了一个词。",
-        "l1_interference": "*The heavier lorry is harder to stop because it has more force.* → The heavier lorry is harder to stop because it has more momentum."
+        "distinction": "force 是施加或撞击的那股力，momentum 是运动物体带着的量（质量×速度）。问撞得有多狠用 force，说越滚越难拦用 momentum。",
+        "l1_interference": "*The heavier lorry is harder to stop because it has more force.* → ...more momentum."
       }
     ],
     "difficulty": {
@@ -119,7 +160,7 @@
     },
     "srs_seed": {
       "initial_stability": 1.55,
-      "initial_difficulty": 4.0,
+      "initial_difficulty": 4,
       "derivation": "mean=(3+4+3+3+4+3)/6=3.33 → D0=1+0.9×3.33=4.0；S0=2.5×e^(-0.35×(3.33-2))=1.55d"
     }
   },

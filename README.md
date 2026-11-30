@@ -88,6 +88,7 @@ tools/batch45.json           扩展集词表（9 词 / 3 维度：运动与竞�
 tools/batch46.json           扩展集词表（9 词 / 3 维度：接受与获得、听说与学习、适合与速度）
 tools/batch47.json           扩展集词表（9 词 / 3 维度：认知与了解、交往与制度、搭配边界）
 tools/batch48.json           扩展集词表（9 词 / 3 维度：相配与竞赛、速度与动作、承认与判断）
+tools/batch49.json           扩展集词表（9 词 / 3 维度：否定、边界与条件、关联与判读、推力与动作）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -144,6 +145,7 @@ node tools/sample.js --list tools/batch45.json --min-coverage 100  # 第四十�
 node tools/sample.js --list tools/batch46.json --min-coverage 100  # 第四十六批 9 词
 node tools/sample.js --list tools/batch47.json --min-coverage 100  # 第四十七批 9 词
 node tools/sample.js --list tools/batch48.json --min-coverage 100  # 第四十八批 9 词
+node tools/sample.js --list tools/batch49.json --min-coverage 100  # 第四十九批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -155,9 +157,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样五十条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样五十一条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检、batch36 抽检、batch37 抽检、batch38 抽检、batch39 抽检、batch40 抽检、batch41 抽检、batch42 抽检、batch43 抽检、batch44 抽检、batch45 抽检、batch46 抽检、batch47 抽检、batch48 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检、batch36 抽检、batch37 抽检、batch38 抽检、batch39 抽检、batch40 抽检、batch41 抽检、batch42 抽检、batch43 抽检、batch44 抽检、batch45 抽检、batch46 抽检、batch47 抽检、batch48 抽检、batch49 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -179,7 +181,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（六十一处值得注意的地方）
+## 设计取舍（六十二处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -956,6 +958,12 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
      `tie` 的三个义项分别是平局、拴系、领带/绳结/平局，各配一条负迁移。
      只写一条通用辨析，答案页就会把「领带」的提示发到「打平」的卡上。
 
+
+62. **否定、边界、关联与「力」的四组分界线** 第四十九批补否定、边界与条件、关联与判读、推力与动作。这批仍按「被引用却查不到」挑：
+`no` 被 `all/every/some/without` 引用，`out of` 被 `from/into` 引用，`whether` 与 `if` 互为辨析两端，`relate` 被 `correlate/link/tell` 三处引用，`signify` 与 `mean` 互为正式与日常的两端，`noteworthy` 与 `interesting` 互为客观与主观的两端，`force`/`drive`/`impetus` 分别被 `momentum`/`strength`/`take`/`walk` 引用。
+本批第一次让 `no` 与 `not` 分家：`no` 是限定词，直接贴在名词前，句子里不再挂 `not`；`not` 否定动词，要挂在助动词上。第一次让「从」分家：`from` 只标起点，`out of` 必须真的从里面跨出来——`came from the office` 只是从那边过来，`came out of the office` 才是从办公室里走出来。第一次让「是否」分家：`whether` 比 `if` 挑位置——句首主语从句、介词后、紧接 `or not` 三处只有它能站。
+关联组里 `relate to` 是宽泛关联或共鸣，`correlate with` 才要求可测数据；`signify` 是符号性的正式表示，日常问词义只用 `mean`；`noteworthy` 客观冷静地「值得记一笔」，`interesting` 一定带主观关注。推力组让三种「力」各归其位：`force` 是施加或撞击的那股力，`momentum` 是运动物体带着的量，`impetus` 是启动的那一下外部推力；`drive` 是自己握方向盘，`take` 是搭乘。
+多义词照样配多组辨析：`no` 的限定词义与 `not`/`without` 相对，副词义与 `none` 相对；`out of` 的空间义与 `from`/`into` 相对，用尽义与 `lack` 相对；`whether` 的疑问义与让步义各配一条 `if` 的负迁移。`relate` 的新辨析也补齐了 `link`/`tell` 的双向回指，整库对称性保持零警告。
 
 ## 扩展方向
 

@@ -1,0 +1,155 @@
+{
+  "headword": "no",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/nəʊ/",
+    "amE": "/noʊ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "negation and quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "used before a noun to mean not any or not one",
+      "definition_zh": "没有、无（直接修饰名词，表示一个也没有）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "no money",
+          "no students",
+          "no reason to do sth",
+          "there is no need to ..."
+        ]
+      },
+      "examples": [
+        {
+          "en": "There is no milk left in the fridge.",
+          "zh": "冰箱里没有牛奶了。",
+          "context": "厨房"
+        },
+        {
+          "en": "No students came to the extra class.",
+          "zh": "没有学生来上那节加课。",
+          "context": "学校"
+        }
+      ],
+      "chunks": [
+        "no money",
+        "no need to",
+        "no reason to",
+        "no time"
+      ],
+      "translation_type": "近义词",
+      "note": "no 是限定词，直接贴在名词前（no money / no students），句子里不再出现 not：*I don't have no money* 是双重否定。not any 与 no 意思相同，但 not 要挂在动词上（I don't have any money）。without 是介词，后面也接名词，但必须依附另一个动词或名词（I left without money），不能单独成句。"
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used before a comparative word to mean not at all, or before an adjective to stress the opposite",
+      "definition_zh": "并不、一点也不（放在比较级或形容词前，强调相反）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "no better",
+          "no longer",
+          "no good",
+          "no different"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The weather is no better than it was yesterday.",
+          "zh": "天气并不比昨天好。",
+          "context": "闲聊"
+        },
+        {
+          "en": "She is no longer working here.",
+          "zh": "她已经不在这里工作了。",
+          "context": "人事"
+        }
+      ],
+      "chunks": [
+        "no better",
+        "no longer",
+        "no good",
+        "no different"
+      ],
+      "translation_type": "近义词",
+      "note": "no + 比较级是「一点也不更……」：no better than 是「一样差」，不是「更好」。not + 比较级只是普通否定（not better than 不比……好），两者语气差别很大。no longer 是「不再」，位置在 be 后、实义动词前。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只空碗倒扣过来，里面一粒米也没有。",
+    "mnemonic": {
+      "text": "no 的画面是「倒扣的空碗」：碗在（名词在），里面什么都没有（数量为零）。所以它必须贴着名词站，不能跑去挂在动词上——挂动词是 not 的活儿。no better 是「一样差」，因为它把「更好」这层整个扣掉了。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "not any",
+        "none",
+        "zero"
+      ],
+      "antonyms": [
+        "some",
+        "all",
+        "every"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "none",
+        "nobody",
+        "nothing",
+        "never"
+      ],
+      "root_affix": "古英语 nān：ne（不）＋ān（一），本义「一个也不」"
+    },
+    "contrast": [
+      {
+        "with": "without",
+        "sense_id": "s1",
+        "distinction": "no 是限定词，直接修饰名词（no money）；without 是介词，后面接名词但必须依附另一个动词或名词（I left without money）。*I have without money* 不成立，要么 I have no money，要么 I'm without money。",
+        "l1_interference": "*I have without money this week.* → I have no money this week."
+      },
+      {
+        "with": "none",
+        "sense_id": "s2",
+        "distinction": "no 后面必须跟名词（no time）；none 是代词，单独使用或接 of（none of them），后面不再直接跟名词。*I have no of them* 不成立。",
+        "l1_interference": "*No of the students passed.* → None of the students passed."
+      }
+    ],
+    "difficulty": {
+      "frequency": 0,
+      "concreteness": 4,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(0+4+1+4+5+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

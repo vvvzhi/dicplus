@@ -168,3 +168,6 @@ jobs:
 
       - name: 扩展集抽检（batch48，覆盖率 100%，0 否决）
         run: node tools/sample.js --list tools/batch48.json --min-coverage 100
+
+      - name: 扩展集抽检（batch49，覆盖率 100%，0 否决）
+        run: node tools/sample.js --list tools/batch49.json --min-coverage 100

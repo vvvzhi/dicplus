@@ -1,0 +1,127 @@
+{
+  "headword": "drive",
+  "pos_forms": [
+    {
+      "form": "drove",
+      "tag": "past"
+    },
+    {
+      "form": "driven",
+      "tag": "pp"
+    },
+    {
+      "form": "driving",
+      "tag": "ing"
+    },
+    {
+      "form": "drives",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/draɪv/",
+    "amE": "/draɪv/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "movement and force",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to operate and control a vehicle so that it moves",
+      "definition_zh": "开车、驾驶（自己掌控车辆）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "drive a car",
+          "drive to work",
+          "drive sb home",
+          "drive fast"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I drive to work every day.",
+          "zh": "我每天开车上班。",
+          "context": "通勤"
+        },
+        {
+          "en": "She drove me home after the party.",
+          "zh": "聚会结束后她开车送我回家。",
+          "context": "社交"
+        }
+      ],
+      "chunks": [
+        "drive to work",
+        "drive sb home",
+        "drive a car"
+      ],
+      "translation_type": "近义词",
+      "note": "drive 是「自己开车」，take 是「搭乘」（take a bus / take the train）。中文「坐车」两义通吃，看是不是自己在握方向盘。过去式 drove、过去分词 driven 不规则。"
+    }
+  ],
+  "memory": {
+    "core_image": "双手握方向盘，车向前开",
+    "mnemonic": {
+      "text": "drive 的画面是「手握方向盘」：人在掌控车。take a bus 则是人坐上去、别人开。中文「开车去」常把「坐车」也盖住，英文靠有没有方向盘分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "momentum",
+        "steer",
+        "ride"
+      ],
+      "antonyms": [
+        "walk"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "driver"
+      ],
+      "root_affix": "古英语 drīfan「驱赶、推动」"
+    },
+    "contrast": [
+      {
+        "with": "take",
+        "sense_id": "s1",
+        "distinction": "take 是「搭乘、乘坐」别人的车或公共交通（take a bus），drive 是「自己开车」。中文「坐车」两义通吃，看是不是自己握方向盘。",
+        "l1_interference": "*I drove the bus to work every day.*（乘客）→ I took the bus to work every day."
+      },
+      {
+        "with": "walk",
+        "sense_id": "s1",
+        "distinction": "walk 是用脚走，drive 是开车。中文「走一趟」可以指开车去，英文不能混：walk to work（步行）/ drive to work（开车）。",
+        "l1_interference": "*I walked to the office because the car was fast.* → I drove to the office because..."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+4+2+3+4+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

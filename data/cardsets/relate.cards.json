@@ -1,0 +1,75 @@
+{
+  "headword": "relate",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「与……有关、涉及」，范围很宽、不要求可测——用哪个动词？",
+      "answer": "relate",
+      "distractors": [
+        { "word": "correlate", "why_wrong": "correlate 是统计意义上的一起变化，要求可测数据" },
+        { "word": "connect", "why_wrong": "connect 偏具体连接或联系" },
+        { "word": "refer", "why_wrong": "refer to 是提及或参考，不是「与……有关」" }
+      ],
+      "grading": ["是否给出 relate", "是否体现「宽泛的关联」", "是否与 correlate 的统计义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This question ____ to the budget, not to staffing.",
+      "answer": "relates",
+      "distractors": [
+        { "word": "correlates", "why_wrong": "correlate 要求可测的数据，问题和预算不是统计变量" },
+        { "word": "relate", "why_wrong": "主语 This question 是第三人称单数，需要 relates" },
+        { "word": "connects", "why_wrong": "connect 的搭配与语感不同，不用 connect to 表「与……有关」" }
+      ],
+      "grading": ["relate to 的搭配", "第三人称单数 -s", "没有误用 correlate"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这个问题与预算有关」，用 relate to。",
+      "answer": "This question relates to the budget.",
+      "distractors": [],
+      "grading": ["relate to 的搭配", "第三人称单数", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我懂你」「对人物产生共鸣」——这个动词是？",
+      "answer": "relate",
+      "distractors": [
+        { "word": "connect", "why_wrong": "connect 可以表示建立联系，但不表示情感共鸣" },
+        { "word": "understand", "why_wrong": "understand 是理解事实或意思，不带代入感" },
+        { "word": "correlate", "why_wrong": "correlate 只用于统计上的相关" }
+      ],
+      "grading": ["是否给出 relate", "是否体现「共鸣、代入」", "是否与 understand 的纯理解区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Many readers ____ to the main character.",
+      "answer": "relate",
+      "distractors": [
+        { "word": "correlate", "why_wrong": "correlate 不表示共鸣" },
+        { "word": "relates", "why_wrong": "主语 Many readers 是复数，动词原形" },
+        { "word": "connect", "why_wrong": "connect to 不表示对人物产生共鸣" }
+      ],
+      "grading": ["relate to sb 的搭配", "主语复数用动词原形", "没有误用 correlate"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「我能理解你正在经历的事」，用 relate to。",
+      "answer": "I can relate to what you are going through.",
+      "distractors": [],
+      "grading": ["relate to 的搭配", "接人或有情感的对象", "没有写成 *relate with*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

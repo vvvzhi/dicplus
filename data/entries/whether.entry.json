@@ -1,0 +1,141 @@
+{
+  "headword": "whether",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈweð.ə/",
+    "amE": "/ˈweð.ɚ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "condition and choice",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conj.",
+      "is_prototype": true,
+      "definition_en": "used to introduce a question about two or more possibilities",
+      "definition_zh": "是否、是不是（引出两种可能性）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "whether ... or ...",
+          "whether or not",
+          "I wonder whether ...",
+          "whether to do sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I don't know whether he will come.",
+          "zh": "我不知道他会不会来。",
+          "context": "日常"
+        },
+        {
+          "en": "We haven't decided whether to sell the house.",
+          "zh": "我们还没决定要不要卖房子。",
+          "context": "家庭决策"
+        }
+      ],
+      "chunks": [
+        "whether or not",
+        "whether to do sth",
+        "I wonder whether"
+      ],
+      "translation_type": "近义词",
+      "note": "whether 与 if 在间接疑问里常可互换，但句首主语从句、介词后、紧接 or not 只能用 whether。中文「是否」一个词，英文要看位置选。"
+    },
+    {
+      "id": "s2",
+      "pos": "conj.",
+      "is_prototype": false,
+      "definition_en": "used to say that a statement is true in either of two situations",
+      "definition_zh": "不管……还是……（两种情形结论都一样）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "whether ... or ...",
+          "whether you like it or not",
+          "whether by chance or design"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Whether you like it or not, the rule applies to everyone.",
+          "zh": "不管你喜不喜欢，这条规定对所有人都适用。",
+          "context": "制度"
+        },
+        {
+          "en": "Whether by chance or design, the two arrived together.",
+          "zh": "不知是碰巧还是有意，两人同时到了。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "whether you like it or not",
+        "whether by chance or design"
+      ],
+      "translation_type": "近义词",
+      "note": "whether ... or ... 还能作让步，意思是「不管是哪一种，结论都一样」，此时不能用 if 替换。语气偏硬，正式场合少用。"
+    }
+  ],
+  "memory": {
+    "core_image": "岔路口立着牌子，两条路都可能",
+    "mnemonic": {
+      "text": "whether 是「二选一的岔路牌」：两条路都还开着，所以是「是否」。它比 if 更挑位置——句首、介词后、紧接 or not 三处只有它能站。两条路通向同一结论时，就变成让步。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "if",
+        "either"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 hwæþer「两者之中的哪一个」"
+    },
+    "contrast": [
+      {
+        "with": "if",
+        "sense_id": "s1",
+        "distinction": "两者在间接疑问里都可用，但句首主语从句、介词后、紧接 or not 只能用 whether：Whether he agrees matters / about whether to go / whether or not。",
+        "l1_interference": "*If or not he comes, we will start at nine.* → Whether or not he comes, we will start at nine."
+      },
+      {
+        "with": "if",
+        "sense_id": "s2",
+        "distinction": "作让步的「不管是……还是……」只能用 whether ... or ...，if 没有这个用法。",
+        "l1_interference": "*If you like it or not, the rule applies.* → Whether you like it or not, the rule applies."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(1+4+3+3+5+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

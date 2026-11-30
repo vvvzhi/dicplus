@@ -1,0 +1,70 @@
+{
+  "headword": "impetus",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "启动一件事的那一下「外部推力」——是哪个名词？",
+      "answer": "impetus",
+      "distractors": [
+        {
+          "word": "momentum",
+          "why_wrong": "momentum 是启动之后持续积累的势头"
+        },
+        {
+          "word": "force",
+          "why_wrong": "force 是施加或撞击的力，不强调启动"
+        },
+        {
+          "word": "thrust",
+          "why_wrong": "thrust 偏物理上的推挤动作"
+        }
+      ],
+      "grading": [
+        "是否给出 impetus",
+        "是否体现「启动的推力」",
+        "是否与 momentum 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The new policy gave an ____ to the reform.",
+      "answer": "impetus",
+      "distractors": [
+        {
+          "word": "momentum",
+          "why_wrong": "give momentum to 虽可说，但这里强调启动，标准搭配是 give an impetus to"
+        },
+        {
+          "word": "force",
+          "why_wrong": "give an force 冠词搭配错误"
+        },
+        {
+          "word": "impetuses",
+          "why_wrong": "an 后需要单数"
+        }
+      ],
+      "grading": [
+        "give an impetus to 的搭配",
+        "单数名词",
+        "没有误用 momentum"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这份报告推动了后续研究」，用 impetus。",
+      "answer": "The report provided the impetus for further research.",
+      "distractors": [],
+      "grading": [
+        "provide the impetus for 的搭配",
+        "表示启动的推动力",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

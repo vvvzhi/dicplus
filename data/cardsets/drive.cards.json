@@ -1,0 +1,70 @@
+{
+  "headword": "drive",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "自己掌控车辆让它前进——用哪个动词？",
+      "answer": "drive",
+      "distractors": [
+        {
+          "word": "take",
+          "why_wrong": "take 是搭乘别人的车或公共交通"
+        },
+        {
+          "word": "walk",
+          "why_wrong": "walk 是用脚走"
+        },
+        {
+          "word": "ride",
+          "why_wrong": "ride 是骑乘或坐在车里，不强调自己驾驶"
+        }
+      ],
+      "grading": [
+        "是否给出 drive",
+        "是否体现「自己驾驶」",
+        "是否与 take 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ to work every day.",
+      "answer": "drive",
+      "distractors": [
+        {
+          "word": "take",
+          "why_wrong": "take to work 要接 a bus / the train，不能直接接 to work"
+        },
+        {
+          "word": "walk",
+          "why_wrong": "walk 是步行，与「开车」情境不合"
+        },
+        {
+          "word": "drove",
+          "why_wrong": "every day 表示习惯，用一般现在时"
+        }
+      ],
+      "grading": [
+        "drive to work 的搭配",
+        "一般现在时",
+        "没有误用 take"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「聚会后她开车送我回家」，用 drive。",
+      "answer": "She drove me home after the party.",
+      "distractors": [],
+      "grading": [
+        "drive sb home 的搭配",
+        "不规则过去式 drove",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

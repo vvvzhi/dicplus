@@ -1,0 +1,40 @@
+{
+  "headword": "noteworthy",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "客观冷静的「值得记一笔」，书面、不带主观情绪——是哪个形容词？",
+      "answer": "noteworthy",
+      "distractors": [
+        { "word": "interesting", "why_wrong": "interesting 一定带说话人的主观关注甚至情绪" },
+        { "word": "remarkable", "why_wrong": "remarkable 强调非凡、惊人，语气比 noteworthy 强" },
+        { "word": "notable", "why_wrong": "notable 与 noteworthy 接近，但 noteworthy 更强调值得记录" }
+      ],
+      "grading": ["是否给出 noteworthy", "是否体现「客观、书面」", "是否与 interesting 的主观性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It is ____ that none of the studies measured long-term effects.",
+      "answer": "noteworthy",
+      "distractors": [
+        { "word": "interesting", "why_wrong": "interesting 带主观评价，学术报告里过重" },
+        { "word": "notably", "why_wrong": "notably 是副词，不能作 is 的表语" },
+        { "word": "noted", "why_wrong": "noted 是「著名的」，语义不合" }
+      ],
+      "grading": ["it is noteworthy that ... 的句型", "保持客观语气", "词性正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这一年因两项改革而值得记上一笔」，用 noteworthy。",
+      "answer": "The year was noteworthy for two major reforms.",
+      "distractors": [],
+      "grading": ["noteworthy for sth 的搭配", "客观书面语气", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

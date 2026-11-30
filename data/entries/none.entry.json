@@ -4,7 +4,10 @@
     "brE": "/nʌn/",
     "amE": "/nʌn/"
   },
-  "frequency": { "band": "top3000", "cefr": "B1" },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
   "semantic_field": "quantifier polarity",
   "senses": [
     {
@@ -13,9 +16,15 @@
       "is_prototype": true,
       "definition_en": "not any of a group of three or more people or things, used alone or with 'of'",
       "definition_zh": "一个也没有、都不（三者以上或不可数，作代词）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["none of + 复数/不可数", "none of them", "none at all"]
+        "colligation": [
+          "none of + 复数/不可数",
+          "none of them",
+          "none at all"
+        ]
       },
       "examples": [
         {
@@ -29,7 +38,12 @@
           "context": "买菜"
         }
       ],
-      "chunks": ["none of them", "none of the", "none at all", "none left"],
+      "chunks": [
+        "none of them",
+        "none of the",
+        "none at all",
+        "none left"
+      ],
       "translation_type": "近义词",
       "note": "none 是**代词**，不能直接修饰名词：*none students* 错，要说 none of the students。数目上用于三个以上或不可数，两个用 neither。谓语单复数都有人用（None of them is / are），正式书面偏单数，口语偏复数——考试里按「不可数用单数、复数名词两者皆可」处理最稳。"
     },
@@ -39,9 +53,15 @@
       "is_prototype": false,
       "definition_en": "used before 'the' and a comparative to mean 'not at all' or 'in no way'",
       "definition_zh": "一点也不（none the + 比较级）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["none the + 比较级", "none the worse", "none the wiser"]
+        "colligation": [
+          "none the + 比较级",
+          "none the worse",
+          "none the wiser"
+        ]
       },
       "examples": [
         {
@@ -55,7 +75,11 @@
           "context": "项目"
         }
       ],
-      "chunks": ["none the wiser", "none the worse", "none the better"],
+      "chunks": [
+        "none the wiser",
+        "none the worse",
+        "none the better"
+      ],
       "translation_type": "无对应词",
       "note": "none the + 比较级 是固定结构，意思是「一点也不更……」——none the wiser 是「仍然不明白」，不是「更聪明」。中文没有这个结构，只能整块记。这个义项常被当成 none 的代词义误读，其实是副词用法。"
     }
@@ -68,10 +92,19 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["not any", "not one"],
-      "antonyms": ["all", "some"],
+      "synonyms": [
+        "not any",
+        "not one"
+      ],
+      "antonyms": [
+        "all",
+        "some"
+      ],
       "hyponyms": [],
-      "derivatives": ["nonetheless", "nonevent"],
+      "derivatives": [
+        "nonetheless",
+        "nonevent"
+      ],
       "root_affix": "古英语 nān = ne（不）+ ān（一个）"
     },
     "contrast": [
@@ -92,6 +125,12 @@
         "sense_id": "s2",
         "distinction": "none the wiser 是「仍然不明白」，不是「更聪明」；换成 any the wiser 只出现在疑问与否定里（Are you any the wiser?）。none 在这里是副词，不能按代词义理解。",
         "l1_interference": "*After the explanation, I was any the wiser.* → After the explanation, I was none the wiser."
+      },
+      {
+        "with": "no",
+        "sense_id": "s1",
+        "distinction": "no 是限定词，后面必须紧跟名词（no money）；none 是代词，单独用或接 of（none of them），后面不直接跟名词。中文「没有」两义通吃，看后面有没有名词。",
+        "l1_interference": "*None students came to the class.* → No students came to the class."
       }
     ],
     "difficulty": {

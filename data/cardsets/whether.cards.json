@@ -1,0 +1,135 @@
+{
+  "headword": "whether",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "引出两种可能性的「是否」——用哪个连词？",
+      "answer": "whether",
+      "distractors": [
+        {
+          "word": "if",
+          "why_wrong": "if 虽可用于间接疑问，但句首、介词后和 or not 前不能用"
+        },
+        {
+          "word": "unless",
+          "why_wrong": "unless 是「除非」，表示条件而非两种可能性"
+        },
+        {
+          "word": "either",
+          "why_wrong": "either 是代词或形容词，不引导从句"
+        }
+      ],
+      "grading": [
+        "是否给出 whether",
+        "是否体现「两种可能性」",
+        "是否与 unless 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I don't know ____ he will come.",
+      "answer": "whether",
+      "distractors": [
+        {
+          "word": "if",
+          "why_wrong": "这里 if 也能用，但本卡要练 whether 的标准间接疑问"
+        },
+        {
+          "word": "that",
+          "why_wrong": "that 引导陈述从句，不表示「是否」"
+        },
+        {
+          "word": "unless",
+          "why_wrong": "unless 语义是「除非」，不通"
+        }
+      ],
+      "grading": [
+        "whether 引导间接疑问",
+        "从句语序正确",
+        "没有误用 that"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我不知道他会不会来」，用 whether。",
+      "answer": "I don't know whether he will come.",
+      "distractors": [],
+      "grading": [
+        "whether 引导宾语从句",
+        "从句用陈述语序",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「不管……还是……」，两种情形结论都一样——用哪个连词？",
+      "answer": "whether",
+      "distractors": [
+        {
+          "word": "if",
+          "why_wrong": "if 没有「不管是……还是……」的让步用法"
+        },
+        {
+          "word": "although",
+          "why_wrong": "although 是「虽然」，只引出一种情形"
+        },
+        {
+          "word": "whatever",
+          "why_wrong": "whatever 是「无论什么」，不接 or 结构"
+        }
+      ],
+      "grading": [
+        "是否给出 whether",
+        "是否体现「让步」",
+        "是否与 although 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ you like it or not, the rule applies to everyone.",
+      "answer": "Whether",
+      "distractors": [
+        {
+          "word": "If",
+          "why_wrong": "if 不能与 or not 组成让步结构"
+        },
+        {
+          "word": "Although",
+          "why_wrong": "although 后面不能接 or not"
+        },
+        {
+          "word": "Whatever",
+          "why_wrong": "whatever 后面不接 you like it or not 这种结构"
+        }
+      ],
+      "grading": [
+        "whether ... or not 的让步结构",
+        "句首大写",
+        "没有误用 if"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「不管你喜不喜欢，规定对大家都适用」，用 whether。",
+      "answer": "Whether you like it or not, the rule applies to everyone.",
+      "distractors": [],
+      "grading": [
+        "whether ... or not 的让步结构",
+        "主句语序正确",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

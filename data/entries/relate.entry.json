@@ -1,0 +1,176 @@
+{
+  "headword": "relate",
+  "pos_forms": [
+    {
+      "form": "related",
+      "tag": "past"
+    },
+    {
+      "form": "related",
+      "tag": "pp"
+    },
+    {
+      "form": "relating",
+      "tag": "ing"
+    },
+    {
+      "form": "relates",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈleɪt/",
+    "amE": "/rɪˈleɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "causality and grammar",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to be connected with something, or to show how two things are connected",
+      "definition_zh": "与……有关、涉及（范围很宽的关联，不要求可测）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "relate to sth",
+          "be related to sth",
+          "relating to sth",
+          "relate A to B"
+        ]
+      },
+      "examples": [
+        {
+          "en": "This question relates to the budget, not to staffing.",
+          "zh": "这个问题与预算有关，与人手无关。",
+          "context": "会议"
+        },
+        {
+          "en": "The report relates the rise in costs to poor planning.",
+          "zh": "报告把成本上升归因于规划不力。",
+          "context": "分析"
+        }
+      ],
+      "chunks": [
+        "relate to sth",
+        "be related to sth",
+        "relating to sth"
+      ],
+      "translation_type": "近义词",
+      "note": "relate to 是「与……有关、涉及」，范围很宽，任何程度的关系都能用；correlate with 是统计意义上的「一起变化」，要求可测的数据。说「这个问题与预算有关」用 relate to，说「身高与体重相关」用 correlate with。介词只能是 to / with，不说 *relate with*。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to feel that you understand someone's situation or feelings",
+      "definition_zh": "产生共鸣、能理解（对别人的处境有同感）",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "relate to sb",
+          "relate to a character",
+          "I can relate"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Many readers relate to the main character.",
+          "zh": "很多读者对主人公产生共鸣。",
+          "context": "书评"
+        },
+        {
+          "en": "I can relate to what you're going through.",
+          "zh": "我能理解你正在经历的事。",
+          "context": "安慰"
+        }
+      ],
+      "chunks": [
+        "relate to sb",
+        "relate to a character",
+        "I can relate"
+      ],
+      "translation_type": "无对应词",
+      "note": "relate to sb 的第二个意思是「有共鸣、能代入」，口语常用 I can relate（我懂）。这里的 to 后面接的是人或有情感的对象，不是抽象议题——接议题时是「与……有关」，接人时是「对……有共鸣」。"
+    }
+  ],
+  "memory": {
+    "core_image": "两根线从不同方向伸过来，在中间打了一个结。",
+    "mnemonic": {
+      "text": "relate 的画面是「两根线在中间打结」：结打得松（只是有关）还是紧（可测的同变），由后面接什么决定——接议题是松结 relate to，接数据是紧结 correlate with。接人时这个结变成「我懂你」，因为你的经历和我的经历打上了结。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "correlate",
+        "link",
+        "connect",
+        "tell"
+      ],
+      "antonyms": [
+        "separate",
+        "detach"
+      ],
+      "hyponyms": [
+        "correlate"
+      ],
+      "derivatives": [
+        "relation",
+        "relationship",
+        "relative"
+      ],
+      "root_affix": "拉丁语 referre 的过去分词 relatus：re-（回）＋ latus（带），「带回来」→ 建立联系"
+    },
+    "contrast": [
+      {
+        "with": "correlate",
+        "sense_id": "s1",
+        "distinction": "relate to 是「与……有关、涉及」，范围很宽；correlate with 是统计意义上的「一起变化」，要求可测的数据。说「这个问题与预算有关」用 relate to，说「身高与体重相关」用 correlate with。",
+        "l1_interference": "*Height relates with weight in this dataset.*（想说统计相关）→ Height correlates with weight in this dataset."
+      },
+      {
+        "with": "tell",
+        "sense_id": "s1",
+        "distinction": "tell 是「告诉」，relate 的及物用法 relate A to B 是「把 A 与 B 联系起来讲」，也可以 relate a story（讲述）。relate the facts to the jury 是向陪审团陈述事实，不是 tell 的日常告知。",
+        "l1_interference": "*He related me the news.* → He told me the news."
+      },
+      {
+        "with": "link",
+        "sense_id": "s2",
+        "distinction": "relate to sb 的「共鸣」只对人或可代入的对象说（I can relate to your experience）；link to 是「链接、连接到」，用于物品、系统或网页。中文「联系」两义通吃，看后面是不是人。",
+        "l1_interference": "*I can link to what you are going through.* → I can relate to what you are going through."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+3+2+2+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d，因与 correlate 易混取 2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

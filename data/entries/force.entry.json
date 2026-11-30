@@ -1,0 +1,116 @@
+{
+  "headword": "force",
+  "pos_forms": [
+    {
+      "form": "forces",
+      "tag": "plural"
+    }
+  ],
+  "phonetics": {
+    "brE": "/fɔːs/",
+    "amE": "/fɔːrs/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "movement and force",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "physical pressure or strength applied to move or change something",
+      "definition_zh": "力、力量（施加或撞击的那股力）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数/不可数",
+        "colligation": [
+          "the force of",
+          "apply force",
+          "by force",
+          "force on sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The force of the blow knocked him back.",
+          "zh": "那一击的力把他打退了。",
+          "context": "叙述"
+        },
+        {
+          "en": "Engineers measured the force on the bridge.",
+          "zh": "工程师测量了桥所受的力。",
+          "context": "工程"
+        }
+      ],
+      "chunks": [
+        "the force of",
+        "apply force",
+        "by force"
+      ],
+      "translation_type": "近义词",
+      "note": "force 是「施加或撞击的那股力」，回答「撞得有多狠」；momentum 是运动物体带着的量，回答「为什么停不下来」。中文「冲力」把两者混成了一个词。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只手推箱子，箭头指向箱子",
+    "mnemonic": {
+      "text": "force 的画面是「一只手在推」：力从外面加上去，作用在某个东西上。momentum 是东西自己滚起来了，越滚越难拦；strength 是柱子压不断。三种「力」靠画面分。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "strength",
+        "power",
+        "pressure"
+      ],
+      "antonyms": [
+        "weakness"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "forceful"
+      ],
+      "root_affix": "拉丁语 fortis「强壮」"
+    },
+    "contrast": [
+      {
+        "with": "momentum",
+        "sense_id": "s1",
+        "distinction": "force 是施加或撞击的那股力，momentum 是运动物体带着的量（质量×速度）。问撞得有多狠用 force，说越滚越难拦用 momentum。",
+        "l1_interference": "*The heavier lorry is harder to stop because it has more force.* → ...more momentum."
+      },
+      {
+        "with": "strength",
+        "sense_id": "s1",
+        "distinction": "strength 是单一指标：能扛多大力而不断；force 是实际施加或撞击的那股力。举得重用 strength，撞得多狠用 force。",
+        "l1_interference": "*The box needed a lot of force to lift.*（指臂力）→ ...a lot of strength to lift."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+4+2+3+4+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,16 +1,31 @@
 {
   "headword": "tell",
   "pos_forms": [
-    { "form": "told", "tag": "past" },
-    { "form": "told", "tag": "pp" },
-    { "form": "tells", "tag": "3sg" },
-    { "form": "telling", "tag": "ing" }
+    {
+      "form": "told",
+      "tag": "past"
+    },
+    {
+      "form": "told",
+      "tag": "pp"
+    },
+    {
+      "form": "tells",
+      "tag": "3sg"
+    },
+    {
+      "form": "telling",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/tel/",
     "amE": "/tel/"
   },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "speaking and reporting",
   "senses": [
     {
@@ -19,10 +34,17 @@
       "is_prototype": true,
       "definition_en": "to give someone information by speaking to them",
       "definition_zh": "告诉（把信息说给人听）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["tell sb sth", "tell sb about sth", "tell sb that ...", "tell sb to do sth"]
+        "colligation": [
+          "tell sb sth",
+          "tell sb about sth",
+          "tell sb that ...",
+          "tell sb to do sth"
+        ]
       },
       "examples": [
         {
@@ -36,7 +58,12 @@
           "context": "改稿"
         }
       ],
-      "chunks": ["tell sb sth", "tell sb about sth", "tell sb to do sth", "tell the truth"],
+      "chunks": [
+        "tell sb sth",
+        "tell sb about sth",
+        "tell sb to do sth",
+        "tell the truth"
+      ],
       "translation_type": "近义词",
       "note": "必须是「告知对象 + 内容」的结构：tell sb sth 双宾语，或 tell sb about sth。所以 I told him the news 对，*I told the news* 错——缺了听的人。这一点与 say 正好相反。"
     },
@@ -46,10 +73,16 @@
       "is_prototype": false,
       "definition_en": "to recognize or know something from what you see or hear",
       "definition_zh": "辨别出、看得出（凭外观或声音认出来）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["can tell the difference", "tell A from B", "you can tell that ..."]
+        "colligation": [
+          "can tell the difference",
+          "tell A from B",
+          "you can tell that ..."
+        ]
       },
       "examples": [
         {
@@ -63,7 +96,12 @@
           "context": "健身房"
         }
       ],
-      "chunks": ["tell the difference", "tell A from B", "tell the twins apart", "you can tell that"],
+      "chunks": [
+        "tell the difference",
+        "tell A from B",
+        "tell the twins apart",
+        "you can tell that"
+      ],
       "translation_type": "近义词",
       "note": "这个义项几乎总带 can 或 could：you can tell / I can't tell。中文「分得清 / 看得出」都是可能性的判断，英文用 tell 时也相应加上情态动词。"
     },
@@ -73,10 +111,16 @@
       "is_prototype": false,
       "definition_en": "to order or advise someone to do something",
       "definition_zh": "吩咐、让（某人做某事）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["tell sb to do sth", "tell sb not to do sth", "do as you are told"]
+        "colligation": [
+          "tell sb to do sth",
+          "tell sb not to do sth",
+          "do as you are told"
+        ]
       },
       "examples": [
         {
@@ -90,7 +134,11 @@
           "context": "家里"
         }
       ],
-      "chunks": ["tell sb to do sth", "tell sb not to do sth", "do as you are told"],
+      "chunks": [
+        "tell sb to do sth",
+        "tell sb not to do sth",
+        "do as you are told"
+      ],
       "translation_type": "近义词",
       "note": "否定式必须是否定不定式：tell sb not to do，不能说 *tell sb to not do* 之外的形式，也不能 *tell sb don't do*——后者结构直接不成立。"
     }
@@ -103,10 +151,23 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["inform", "notify", "relate"],
-      "antonyms": ["hide", "conceal"],
-      "hyponyms": ["tell off", "tell apart"],
-      "derivatives": ["telling", "teller"],
+      "synonyms": [
+        "inform",
+        "notify",
+        "relate"
+      ],
+      "antonyms": [
+        "hide",
+        "conceal"
+      ],
+      "hyponyms": [
+        "tell off",
+        "tell apart"
+      ],
+      "derivatives": [
+        "telling",
+        "teller"
+      ],
       "root_affix": "古英语 tellan「计数、叙述」，与 tale 同源"
     },
     "contrast": [
@@ -139,6 +200,12 @@
         "sense_id": "s3",
         "distinction": "tell sb to do 是吩咐，对方没有选择；ask sb to do 是请求，语气客气。对上级或客户用 tell 会显得冒犯。",
         "l1_interference": "*I told my manager to send me the file.* （对上级不妥）→ I asked my manager to send me the file."
+      },
+      {
+        "with": "relate",
+        "sense_id": "s1",
+        "distinction": "tell 是「告诉」，必须有听的人作宾语（tell sb sth）；relate 的及物用法 relate A to B 是「把 A 与 B 联系起来讲」，也可以 relate a story。relate the facts to the jury 是向陪审团陈述事实。",
+        "l1_interference": "*He related me the news.* → He told me the news."
       }
     ],
     "difficulty": {

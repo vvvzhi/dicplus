@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×43 = 485 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×44 = 494 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -498,6 +498,15 @@ node tools/sample.js --list tools/batch45.json --min-coverage 100  # 第四十�
 node tools/sample.js --list tools/batch46.json --min-coverage 100  # 第四十六批同样卡 100%
 node tools/sample.js --list tools/batch47.json --min-coverage 100  # 第四十七批同样卡 100%
 node tools/sample.js --list tools/batch48.json --min-coverage 100  # 第四十八批同样卡 100%
+扩展集（`tools/batch49.json`）补「否定、边界与条件、关联与判读、推力与动作缺口层」。前四十八批后整库所有缺口均为 1。本批按「被引用却查不到」的次数排序，选九个成体系的词：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 否定、边界与条件 | `no` `out of` `whether` | no 是限定词直接修饰名词（no money），not 否定动词要挂助动词，none 是代词接 of；out of 强调由内到外（came out of the office），from 只标起点，还能表示用完与出于原因；whether 比 if 挑位置，句首主语从句、介词后、or not 前只能用 whether，whether ... or ... 还能作让步 |
+| 关联与判读 | `relate` `signify` `noteworthy` | relate to 是宽泛关联或对人有共鸣，correlate with 才要求可测数据，relate a story 是讲述；signify 是正式、符号性的表示，日常问词义用 mean，mean to do 的意图义 signify 没有；noteworthy 是客观冷静的「值得记一笔」，interesting 一定带主观关注 |
+| 推力与动作 | `force` `drive` `impetus` | force 是施加或撞击的那股力（the force of the blow），momentum 是运动物体带着的量、越滚越难拦；impetus 是启动的那一下外部推力（give an impetus to）；drive 是自己握方向盘，take 是搭乘（take a bus） |
+
+node tools/sample.js --list tools/batch49.json --min-coverage 100  # 第四十九批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -648,14 +657,14 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`、`tools/batch22.json`、`tools/batch23.json`、`tools/batch24.json`、`tools/batch25.json`、`tools/batch26.json`、`tools/batch27.json`、`tools/batch28.json`、`tools/batch29.json`、`tools/batch30.json`、`tools/batch31.json`、`tools/batch32.json`、`tools/batch33.json`、`tools/batch34.json`、`tools/batch35.json`、`tools/batch36.json`、`tools/batch37.json`、`tools/batch38.json`、`tools/batch39.json`、`tools/batch40.json`、`tools/batch41.json`、`tools/batch42.json`、`tools/batch43.json`、`tools/batch44.json`、`tools/batch45.json`、`tools/batch46.json`、`tools/batch47.json`、`tools/batch48.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`、`tools/batch22.json`、`tools/batch23.json`、`tools/batch24.json`、`tools/batch25.json`、`tools/batch26.json`、`tools/batch27.json`、`tools/batch28.json`、`tools/batch29.json`、`tools/batch30.json`、`tools/batch31.json`、`tools/batch32.json`、`tools/batch33.json`、`tools/batch34.json`、`tools/batch35.json`、`tools/batch36.json`、`tools/batch37.json`、`tools/batch38.json`、`tools/batch39.json`、`tools/batch40.json`、`tools/batch41.json`、`tools/batch42.json`、`tools/batch43.json`、`tools/batch44.json`、`tools/batch45.json`、`tools/batch46.json`、`tools/batch47.json`、`tools/batch48.json`、`tools/batch49.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0
 - [ ] `srs_seed` 与 `difficulty` 推导偏离 warning = 0
 - [ ] 近义组辨析双向对称：`validate` 无「辨析不对称」告警
 - [ ] 多义词每个义项都有专属负迁移提示：无「没有专属的负迁移提示」告警
-- [ ] 每份词表单独抽检 100%：验收集、`batch2.json`～`batch48.json` 全部通过
+- [ ] 每份词表单独抽检 100%：验收集、`batch2.json`～`batch49.json` 全部通过
 
 ### 多义词的易错提示必须按义项分开
 
