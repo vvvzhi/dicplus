@@ -1,0 +1,162 @@
+{
+  "headword": "miss",
+  "pos_forms": [
+    { "form": "missed", "tag": "past" },
+    { "form": "missed", "tag": "pp" },
+    { "form": "misses", "tag": "3sg" },
+    { "form": "missing", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/mɪs/",
+    "amE": "/mɪs/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "failure and absence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to fail to catch, hit, or reach something",
+      "definition_zh": "没接住、没打中、错过（车、机会等）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["miss the ball", "miss the target", "miss the train"]
+      },
+      "examples": [
+        {
+          "en": "He jumped for the ball but missed it by a few centimetres.",
+          "zh": "他跳起来接球，但差几厘米没接住。",
+          "context": "球赛"
+        },
+        {
+          "en": "We missed the last train and had to walk home.",
+          "zh": "我们错过了末班车，只好走回家。",
+          "context": "赶车失败"
+        }
+      ],
+      "chunks": ["miss the ball", "miss the target", "miss the train", "miss a chance"],
+      "translation_type": "近义词",
+      "note": "miss 的核心是「没够到」：没接住球、没打中靶、没赶上车。错过的反面是 catch（赶上车）或 hit（打中）。",
+      "memory": {
+        "core_image": "球从指尖擦过，扑了个空。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to feel sad because someone or something is not with you",
+      "definition_zh": "想念、思念（不在身边的人或地方）",
+      "register": ["中性", "口语"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["miss sb", "miss home", "miss doing sth"]
+      },
+      "examples": [
+        {
+          "en": "I miss my family most on Sunday evenings.",
+          "zh": "周日晚上我最想家。",
+          "context": "离家在外"
+        },
+        {
+          "en": "She misses walking by the river after work.",
+          "zh": "她怀念下班后沿河散步的日子。",
+          "context": "搬家之后"
+        }
+      ],
+      "chunks": ["miss sb", "miss home", "miss doing sth", "miss you"],
+      "translation_type": "近义词",
+      "note": "miss 后面接人、地方或动名词：miss my friends / miss home / miss living there。不能说 *miss to live there*。",
+      "memory": {
+        "core_image": "翻到旧照片，手指停在那个人的脸上。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to not notice, hear, or understand something",
+      "definition_zh": "没注意到、没听见、没理解到",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["miss the point", "miss what sb said", "miss a detail"]
+      },
+      "examples": [
+        {
+          "en": "Sorry, I missed your name when you introduced yourself.",
+          "zh": "抱歉，你自我介绍时我没听清你的名字。",
+          "context": "初次见面"
+        },
+        {
+          "en": "The report misses the main point of the study.",
+          "zh": "这份报告没有抓住研究的重点。",
+          "context": "审稿意见"
+        }
+      ],
+      "chunks": ["miss the point", "miss what sb said", "miss a detail"],
+      "translation_type": "近义词",
+      "note": "没听清对方的话常说 I missed that / I didn't catch that；miss the point 是「没抓住重点」，不是「没看见重点」。",
+      "memory": {
+        "core_image": "一句话从耳边飘过去，没接住。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "手伸出去，却和飞来的东西差了一寸。",
+    "mnemonic": {
+      "text": "miss 的画面是「差一点够到」：球没接住、车没赶上、话没听清；连不在身边的人也像「够不到」，于是引申出想念。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["lose", "overlook", "long for"],
+      "antonyms": ["catch", "hit", "find", "attend"],
+      "hyponyms": ["skip", "overhear"],
+      "derivatives": ["missed", "missing", "misses"],
+      "root_affix": "古英语 missan（未击中）"
+    },
+    "contrast": [
+      {
+        "with": "catch",
+        "sense_id": "s1",
+        "distinction": "catch 是接住、赶上，miss 是没接住、没赶上，方向相反。赶不上车说 miss the train，不是 *lose the train*。",
+        "l1_interference": "*I lost the last bus.* → I missed the last bus."
+      },
+      {
+        "with": "long for",
+        "sense_id": "s2",
+        "distinction": "long for 更书面、更强烈，常带「渴望」的意味；miss 是日常的想念，程度可轻可重。口语里 I miss you 最自然。",
+        "l1_interference": "*I very miss you.* → I miss you very much."
+      },
+      {
+        "with": "skip",
+        "sense_id": "s3",
+        "distinction": "skip 是故意跳过、省略；miss 是无意没注意到、没听到。漏看了一行字是 missed a line，故意不读是 skipped a line。",
+        "l1_interference": "*I skipped his name when he introduced himself.*（无意漏听）→ I missed his name when he introduced himself."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+2+2+3+4+4)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

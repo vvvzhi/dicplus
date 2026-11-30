@@ -1,0 +1,119 @@
+{
+  "headword": "more",
+  "phonetics": {
+    "brE": "/mɔː(r)/",
+    "amE": "/mɔːr/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "comparison and quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "a larger amount or number of something",
+      "definition_zh": "更多的（人或物）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": ["more time", "more people", "more of sth"]
+      },
+      "examples": [
+        {
+          "en": "We need more time to finish the report.",
+          "zh": "我们需要更多时间来完成报告。",
+          "context": "项目会议"
+        },
+        {
+          "en": "More people came than we expected.",
+          "zh": "来的人比我们预想的多。",
+          "context": "活动签到"
+        }
+      ],
+      "chunks": ["more time", "more people", "more of sth", "no more"],
+      "translation_type": "近义词",
+      "note": "more 是 much / many 的比较级，可数不可数都能修饰：more books / more water。说「更多的人」直接 more people，不说 *more of people*。",
+      "memory": {
+        "core_image": "天平一端又加了一块砝码，沉下去。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used before an adjective or adverb to form a comparison",
+      "definition_zh": "更（用于构成形容词或副词的比较级）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["more expensive", "more slowly", "more and more"]
+      },
+      "examples": [
+        {
+          "en": "This flat is more expensive than the other one.",
+          "zh": "这套公寓比另一套贵。",
+          "context": "看房"
+        },
+        {
+          "en": "Could you speak more slowly, please?",
+          "zh": "请你说慢一点好吗？",
+          "context": "听力课堂"
+        }
+      ],
+      "chunks": ["more expensive", "more slowly", "more and more", "more importantly"],
+      "translation_type": "近义词",
+      "note": "长形容词和 -ly 副词用 more 构成比较级；短词直接加 -er。两者不能叠加：*more cheaper* 错，cheaper / much cheaper 才对。",
+      "memory": {
+        "core_image": "温度计的水银柱又往上爬了一格。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "天平一端不断加砝码，越来越沉。",
+    "mnemonic": {
+      "text": "more 是 much / many 的不规则比较级：much → more → most。看到 more 就想「天平又往一边加了一块」，不管是东西更多还是程度更高。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["extra", "additional", "greater"],
+      "antonyms": ["less", "fewer"],
+      "hyponyms": ["most"],
+      "derivatives": ["moreover", "more and more"],
+      "root_affix": "古英语 māra（更大）"
+    },
+    "contrast": [
+      {
+        "with": "fewer",
+        "sense_id": "s1",
+        "distinction": "more 是「更多」，fewer 是「更少」，都修饰可数名词；less 修饰不可数。书的数量变多说 more books，变少说 fewer books，不说 *less books*。",
+        "l1_interference": "*I have less books than you.* → I have fewer books than you."
+      },
+      {
+        "with": "than",
+        "sense_id": "s2",
+        "distinction": "more + 形容词 + than 构成比较级；than 前面必须是比较级，不能再用 more 叠在 -er 上。短词加 -er，长词用 more，二选一。",
+        "l1_interference": "*This one is more cheaper.* → This one is cheaper. / This one is much cheaper."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+1+2+3+4+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

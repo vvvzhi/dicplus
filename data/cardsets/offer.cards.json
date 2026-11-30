@@ -1,0 +1,75 @@
+{
+  "headword": "offer",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：主动提出给某人东西，或主动提出帮忙——是哪个词？",
+      "answer": "offer",
+      "distractors": [
+        { "word": "provide", "why_wrong": "provide 强调实际供给，不是开口提出" },
+        { "word": "give", "why_wrong": "give 是直接给，缺少「提出、等对方接受」" },
+        { "word": "propose", "why_wrong": "propose 多指正式提议或求婚，范围更窄" }
+      ],
+      "grading": ["是否给出 offer", "是否体现「主动提出」", "是否与 provide 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ me a lift to the airport.",
+      "answer": "offered",
+      "distractors": [
+        { "word": "provided", "why_wrong": "provide 要用 provide sb with sth，不能接双宾语" },
+        { "word": "supplied", "why_wrong": "supply 要用 supply sb with sth，结构不对" },
+        { "word": "delivered", "why_wrong": "deliver 是递送物品，不用于搭车" }
+      ],
+      "grading": ["用 offer 的过去式", "offer sb sth 双宾语结构", "意思是「主动提出送」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他主动提出免费帮我修电脑」。",
+      "answer": "He offered to fix my laptop for free.",
+      "distractors": [],
+      "grading": ["offer to do sth 结构", "用过去式 offered", "意思是「主动提出帮忙」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "名词：商业谈判中的报价，或求职时的录用通知——是哪个词？",
+      "answer": "offer",
+      "distractors": [
+        { "word": "proposal", "why_wrong": "proposal 偏正式书面提案，不是录用通知" },
+        { "word": "quotation", "why_wrong": "quotation 专指书面报价单，范围更窄" },
+        { "word": "suggestion", "why_wrong": "suggestion 只是建议，没有报价或录用含义" }
+      ],
+      "grading": ["是否给出 offer", "是否理解为可数名词", "是否与 proposal 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She accepted the job ____ the same day.",
+      "answer": "offer",
+      "distractors": [
+        { "word": "proposal", "why_wrong": "job offer 是固定说法，job proposal 不自然" },
+        { "word": "quotation", "why_wrong": "quotation 用于报价单，不用于职位" },
+        { "word": "suggestion", "why_wrong": "suggestion 没有正式录用的含义" }
+      ],
+      "grading": ["job offer 固定搭配", "offer 作名词", "意思是「录用通知」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「他们就这套公寓给了我一个报价」。",
+      "answer": "They made me an offer on the flat.",
+      "distractors": [],
+      "grading": ["make sb an offer 结构", "介词用 on", "意思是「给出报价」"],
+      "conceal_until_answer": true
+    }
+  ]
+}

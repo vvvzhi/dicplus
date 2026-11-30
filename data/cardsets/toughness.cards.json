@@ -1,0 +1,75 @@
+{
+  "headword": "toughness",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "名词：材料抗磨损、反复弯折也不易损坏的韧性——是哪个词？",
+      "answer": "toughness",
+      "distractors": [
+        { "word": "strength", "why_wrong": "strength 偏力量或抗拉强度，不强调抗折腾" },
+        { "word": "durability", "why_wrong": "durability 偏使用寿命，不强调受冲击不坏" },
+        { "word": "hardness", "why_wrong": "hardness 是硬度，硬材料反而可能更脆" }
+      ],
+      "grading": ["是否给出 toughness", "是否理解为材料韧性", "是否与 strength 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ of the leather makes these boots last for years.",
+      "answer": "toughness",
+      "distractors": [
+        { "word": "strength", "why_wrong": "strength 多指力量或抗拉强度，不用于皮革耐穿" },
+        { "word": "hardness", "why_wrong": "hardness 是硬度，皮革强调的是韧性" },
+        { "word": "weight", "why_wrong": "weight 是重量，与耐穿无关" }
+      ],
+      "grading": ["toughness of + 材料", "不可数名词用法", "意思是「韧性」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「士兵们要接受数周的体能韧性训练」。",
+      "answer": "Soldiers go through weeks of physical toughness training.",
+      "distractors": [],
+      "grading": ["physical toughness 搭配", "toughness 作定语", "go through 表示经历"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "名词：人面对困难能扛住、不轻易垮的坚强——是哪个词？",
+      "answer": "toughness",
+      "distractors": [
+        { "word": "courage", "why_wrong": "courage 是面对恐惧仍去做，偏一时选择" },
+        { "word": "resilience", "why_wrong": "resilience 是受挫后恢复，不是硬扛不垮" },
+        { "word": "patience", "why_wrong": "patience 是耐心，不表示承受压力的韧劲" }
+      ],
+      "grading": ["是否给出 toughness", "是否理解为人的坚强", "是否与 resilience 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Her ____ helped the team through the worst months.",
+      "answer": "toughness",
+      "distractors": [
+        { "word": "courage", "why_wrong": "courage 偏面对恐惧的勇气，不是持续硬扛" },
+        { "word": "patience", "why_wrong": "patience 是耐心，不能帮团队熬过低谷" },
+        { "word": "luck", "why_wrong": "luck 是运气，与个人品质无关" }
+      ],
+      "grading": ["toughness 作主语", "物主代词 Her", "意思是「坚强」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「他佩服病房护士那种安静的坚强」。",
+      "answer": "He admired the quiet toughness of the nurses on the ward.",
+      "distractors": [],
+      "grading": ["quiet toughness 搭配", "of the nurses 所属结构", "用过去式 admired"],
+      "conceal_until_answer": true
+    }
+  ]
+}

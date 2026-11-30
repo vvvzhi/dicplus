@@ -1,0 +1,120 @@
+{
+  "headword": "toughness",
+  "phonetics": {
+    "brE": "/ˈtʌfnəs/",
+    "amE": "/ˈtʌfnəs/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "strength and endurance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the quality of being strong and not easily damaged or broken",
+      "definition_zh": "坚韧、耐磨损（材料或身体不易损坏）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["the toughness of the material", "physical toughness", "toughness training"]
+      },
+      "examples": [
+        {
+          "en": "The toughness of the leather makes these boots last for years.",
+          "zh": "这种皮革的韧性让这双靴子能穿好多年。",
+          "context": "皮靴广告"
+        },
+        {
+          "en": "Soldiers go through weeks of physical toughness training.",
+          "zh": "士兵们要接受数周的体能韧性训练。",
+          "context": "军事训练"
+        }
+      ],
+      "chunks": ["the toughness of the material", "physical toughness", "toughness training"],
+      "translation_type": "近义词",
+      "note": "toughness 强调抗磨损、抗折腾、不容易坏；strength 更偏「力量、强度」，能承受多大力。材料测试里 tensile strength 是抗拉强度，toughness 是韧性。",
+      "memory": {
+        "core_image": "一块皮革被反复弯折，表面仍不裂。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the quality of being determined and able to deal with difficult situations",
+      "definition_zh": "坚强、能扛事（面对困难不垮）",
+      "register": ["中性", "褒"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["mental toughness", "emotional toughness", "the toughness to do sth"]
+      },
+      "examples": [
+        {
+          "en": "Her toughness helped the team through the worst months.",
+          "zh": "她的坚强帮团队熬过了最难的几个月。",
+          "context": "团队低谷"
+        },
+        {
+          "en": "He admired the quiet toughness of the nurses on the ward.",
+          "zh": "他佩服病房护士那种安静的坚强。",
+          "context": "医院观察"
+        }
+      ],
+      "chunks": ["mental toughness", "emotional toughness", "the toughness to do sth"],
+      "translation_type": "近义词",
+      "note": "toughness 是「扛得住、不轻易垮」，偏耐力；courage 是面对恐惧仍去做，resilience 是受挫之后能恢复。",
+      "memory": {
+        "core_image": "肩膀顶着门，门后是整支队伍。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "皮革被反复弯折，松手后只留下浅浅的痕。",
+    "mnemonic": {
+      "text": "tough（坚韧的）+ -ness（名词后缀）→ 韧劲。tough 本义就与「咬得动、折不断」有关，所以 toughness 既能说材料，也能说人扛事。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["strength", "resilience", "durability", "grit"],
+      "antonyms": ["fragility", "weakness"],
+      "hyponyms": ["mental toughness", "physical toughness"],
+      "derivatives": ["tough", "toughen", "toughly"],
+      "root_affix": "tough（坚韧的）+ -ness（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "durability",
+        "sense_id": "s1",
+        "distinction": "durability 是「能用很久、不易损耗」，偏寿命；toughness 是「受冲击、弯折也不坏」，偏抗折腾。鞋底耐磨说 durability，鞋面抗刮说 toughness。",
+        "l1_interference": "*The toughness of these tyres is measured in kilometres.* → The durability of these tyres is measured in kilometres."
+      },
+      {
+        "with": "resilience",
+        "sense_id": "s2",
+        "distinction": "toughness 是扛住压力不垮，resilience 是垮了之后能弹回来。有人极能忍却始终走不出来，有人当场崩溃但恢复很快：前者 tough，后者 resilient。",
+        "l1_interference": "*She is very resilient—she never shows any pain.*（强调硬扛）→ She is very tough—she never shows any pain."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(3+2+2+2+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

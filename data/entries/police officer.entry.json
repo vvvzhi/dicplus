@@ -1,0 +1,93 @@
+{
+  "headword": "police officer",
+  "pos_forms": [
+    { "form": "police officers", "tag": "pl" }
+  ],
+  "phonetics": {
+    "brE": "/pəˈliːs ˌɒfɪsə(r)/",
+    "amE": "/pəˈliːs ˌɔːfɪsər/"
+  },
+  "frequency": { "band": "top3000", "cefr": "A2" },
+  "semantic_field": "people and professions",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a member of the police force",
+      "definition_zh": "警察（队伍中的一名成员）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["a police officer", "two police officers", "a retired police officer"]
+      },
+      "examples": [
+        {
+          "en": "A police officer waved us through the checkpoint.",
+          "zh": "一名警察挥手让我们通过检查站。",
+          "context": "路口检查"
+        },
+        {
+          "en": "She became a police officer after ten years in the army.",
+          "zh": "她在军队待了十年后成了一名警察。",
+          "context": "职业转行"
+        }
+      ],
+      "chunks": ["a police officer", "two police officers", "a retired police officer", "a senior police officer"],
+      "translation_type": "近义词",
+      "note": "police 是整支队伍（不可数、配复数谓语），police officer 是可数的个人。说「一个警察」必须用 a police officer，不能说 *a police*；「两名警察」是 two police officers。",
+      "memory": {
+        "core_image": "一名制服警察站在路口，胸前别着警号。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "队伍里走出一个人，肩章和警号清清楚楚。",
+    "mnemonic": {
+      "text": "police（警队）+ officer（官员、成员）→ 队伍里的单个成员。中文「警察」可数，英文里可数的说法就是 police officer。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["policeman", "cop", "constable"],
+      "antonyms": [],
+      "hyponyms": ["detective", "traffic officer"],
+      "derivatives": ["police officers"],
+      "root_affix": "police（警队）+ officer（成员）"
+    },
+    "contrast": [
+      {
+        "with": "police",
+        "sense_id": "s1",
+        "distinction": "police 是整支队伍，不可数、谓语用复数；police officer 是可数的个人。The police are here 是「警方到了」，A police officer is here 是「一名警察到了」。",
+        "l1_interference": "*A police stopped me on the way home.* → A police officer stopped me on the way home."
+      },
+      {
+        "with": "policeman",
+        "sense_id": "s1",
+        "distinction": "policeman 传统上指男性警察，正式文件与新闻更倾向中性的 police officer；女性对应 policewoman，但统称仍用 police officer。",
+        "l1_interference": "*The policewoman officer helped us.* → The police officer helped us."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+4+3+2+4+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

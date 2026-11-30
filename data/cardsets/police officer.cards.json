@@ -1,0 +1,40 @@
+{
+  "headword": "police officer",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "名词：警队里的一名成员（可数，指个人）——是哪个词？",
+      "answer": "police officer",
+      "distractors": [
+        { "word": "police", "why_wrong": "police 是不可数的整支队伍，不能指一个人" },
+        { "word": "policeman", "why_wrong": "policeman 偏男性，正式场合更常用中性说法" },
+        { "word": "officer", "why_wrong": "officer 太泛，也可以是军官或公司高管" }
+      ],
+      "grading": ["是否给出 police officer", "是否理解为可数个人", "是否与 police 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "A police ____ waved us through the checkpoint.",
+      "answer": "officer",
+      "distractors": [
+        { "word": "police", "why_wrong": "a police 不成立，police 不能这样指个人" },
+        { "word": "officers", "why_wrong": "前面是 a，不能用复数 officers" },
+        { "word": "policeman", "why_wrong": "police policeman 语义重复" }
+      ],
+      "grading": ["police officer 固定搭配", "a 后接单数", "意思是「一名警察」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她在军队待了十年后成了一名警察」。",
+      "answer": "She became a police officer after ten years in the army.",
+      "distractors": [],
+      "grading": ["用 police officer 单数", "冠词 a 正确", "after + 时间段 结构自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

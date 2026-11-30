@@ -1,0 +1,40 @@
+{
+  "headword": "unfasten",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：把扣紧的安全带、鞋扣或系带解开——是哪个词？",
+      "answer": "unfasten",
+      "distractors": [
+        { "word": "fasten", "why_wrong": "fasten 是扣上、系紧，方向相反" },
+        { "word": "tie", "why_wrong": "tie 是系上、打结，也是反方向" },
+        { "word": "loosen", "why_wrong": "loosen 只把紧度调松，扣件还连着" }
+      ],
+      "grading": ["是否给出 unfasten", "是否体现「完全解开扣件」", "是否与 fasten 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Please ____ your seat belt once the plane has stopped.",
+      "answer": "unfasten",
+      "distractors": [
+        { "word": "fasten", "why_wrong": "fasten 是系上，飞机停稳后应解开" },
+        { "word": "tighten", "why_wrong": "tighten 是拉紧，方向相反" },
+        { "word": "button", "why_wrong": "button 是扣扣子，不能接 seat belt" }
+      ],
+      "grading": ["unfasten + seat belt", "意思是「解开安全带」", "句子符合语境"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她解开了外套的扣子」。",
+      "answer": "She unfastened the buttons of her coat.",
+      "distractors": [],
+      "grading": ["用 unfasten 的过去式", "宾语是 buttons", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

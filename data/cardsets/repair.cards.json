@@ -1,0 +1,75 @@
+{
+  "headword": "repair",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：把损坏的车、机器或屋顶弄好，比 fix 正式——是哪个词？",
+      "answer": "repair",
+      "distractors": [
+        { "word": "break", "why_wrong": "break 是弄坏，方向相反" },
+        { "word": "damage", "why_wrong": "damage 是造成损坏，不是修好" },
+        { "word": "ruin", "why_wrong": "ruin 是彻底毁掉，方向相反" }
+      ],
+      "grading": ["是否给出 repair", "是否体现「修好损坏之物」", "是否与 break 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The garage ____ the brakes in one afternoon.",
+      "answer": "repaired",
+      "distractors": [
+        { "word": "broke", "why_wrong": "broke 是弄坏，与修车语境矛盾" },
+        { "word": "damaged", "why_wrong": "damaged 是损坏，方向相反" },
+        { "word": "ruined", "why_wrong": "ruined 是毁掉，与「修好」相反" }
+      ],
+      "grading": ["用 repair 的过去式", "意思是「修好了刹车」", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「修车厂昨天修好了我的车」。",
+      "answer": "The garage repaired my car yesterday.",
+      "distractors": [],
+      "grading": ["用 repair 的过去式", "有明确宾语 my car", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "名词：东西坏了以后进行的修理工作，常见说法是 under ____——是哪个词？",
+      "answer": "repair",
+      "distractors": [
+        { "word": "maintenance", "why_wrong": "maintenance 是定期保养，不是坏了以后修" },
+        { "word": "damage", "why_wrong": "damage 是损坏本身，不是修理工作" },
+        { "word": "construction", "why_wrong": "construction 是新建施工，不是维修" }
+      ],
+      "grading": ["是否给出 repair", "是否理解为名词「维修」", "是否与 maintenance 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The bridge is under ____ until Friday.",
+      "answer": "repair",
+      "distractors": [
+        { "word": "repairing", "why_wrong": "under repair 是固定短语，不用动名词" },
+        { "word": "repaired", "why_wrong": "过去分词不能作 under 的宾语" },
+        { "word": "repairs", "why_wrong": "固定短语 under repair 用单数" }
+      ],
+      "grading": ["under repair 固定搭配", "repair 作名词", "介词用 under"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「这些维修花了三个月」。",
+      "answer": "The repairs took three months.",
+      "distractors": [],
+      "grading": ["用 repair 的复数名词 repairs", "谓语用 took", "意思是「维修花了三个月」"],
+      "conceal_until_answer": true
+    }
+  ]
+}

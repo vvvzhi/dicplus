@@ -1,0 +1,75 @@
+{
+  "headword": "more",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "限定词：表示「更多的」人或物，是 much / many 的比较级——是哪个词？",
+      "answer": "more",
+      "distractors": [
+        { "word": "most", "why_wrong": "most 是最高级，用于三者以上的比较" },
+        { "word": "much", "why_wrong": "much 是原级，不表示比较" },
+        { "word": "many", "why_wrong": "many 是原级，且只修饰可数名词" }
+      ],
+      "grading": ["是否给出 more", "是否理解为比较级", "是否与 most 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We need ____ time to finish the report.",
+      "answer": "more",
+      "distractors": [
+        { "word": "most", "why_wrong": "most 是最高级，句中没有三者比较" },
+        { "word": "many", "why_wrong": "many 不能修饰不可数名词 time" },
+        { "word": "fewer", "why_wrong": "fewer 是更少，与「需要时间完成」矛盾" }
+      ],
+      "grading": ["more + 不可数名词", "表示「更多时间」", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「来的人比我们预想的多」。",
+      "answer": "More people came than we expected.",
+      "distractors": [],
+      "grading": ["more 修饰可数复数 people", "more ... than 结构", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "副词：放在长形容词或 -ly 副词前，构成比较级——是哪个词？",
+      "answer": "more",
+      "distractors": [
+        { "word": "most", "why_wrong": "most 构成最高级，不是比较级" },
+        { "word": "much", "why_wrong": "much 用来修饰比较级，不能直接构成比较级" },
+        { "word": "very", "why_wrong": "very 只加强程度，不表示比较" }
+      ],
+      "grading": ["是否给出 more", "是否知道用于长词比较级", "是否与 most 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "This flat is ____ expensive than the other one.",
+      "answer": "more",
+      "distractors": [
+        { "word": "most", "why_wrong": "most 是最高级，不能与 than 搭配" },
+        { "word": "much", "why_wrong": "much 不能直接构成 expensive 的比较级" },
+        { "word": "very", "why_wrong": "very 不表示比较，不能接 than" }
+      ],
+      "grading": ["more + 长形容词", "与 than 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「请你说慢一点」。",
+      "answer": "Could you speak more slowly, please?",
+      "distractors": [],
+      "grading": ["more + 副词 slowly", "比较级结构", "礼貌请求语气"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "headword": "repair",
+  "pos_forms": [
+    { "form": "repaired", "tag": "past" },
+    { "form": "repaired", "tag": "pp" },
+    { "form": "repairs", "tag": "3sg" },
+    { "form": "repairs", "tag": "pl" },
+    { "form": "repairing", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈpeə(r)/",
+    "amE": "/rɪˈper/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "repair and maintenance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to fix something that is damaged or broken so that it works again",
+      "definition_zh": "修理、修复（把损坏的东西弄好）",
+      "register": ["中性", "正式"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["repair a car", "repair the damage", "repair a relationship"]
+      },
+      "examples": [
+        {
+          "en": "The garage repaired the brakes in one afternoon.",
+          "zh": "修车厂一个下午就修好了刹车。",
+          "context": "修车"
+        },
+        {
+          "en": "It will cost a lot to repair the roof after the storm.",
+          "zh": "暴风雨过后修屋顶要花不少钱。",
+          "context": "房屋维修"
+        }
+      ],
+      "chunks": ["repair a car", "repair the damage", "beyond repair"],
+      "translation_type": "近义词",
+      "note": "repair 比 fix 正式，常用于车辆、机器、建筑和抽象损害（repair the damage / a relationship）。beyond repair 是「无法修复」。",
+      "memory": {
+        "core_image": "把裂开的木桌夹紧，补上一条新木条。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "work that is done to fix something damaged or broken",
+      "definition_zh": "修理工作、维修（可数或不可数）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": ["under repair", "car repairs", "repair work"]
+      },
+      "examples": [
+        {
+          "en": "The bridge is closed for repair until Friday.",
+          "zh": "这座桥封闭维修，周五才开放。",
+          "context": "市政通知"
+        },
+        {
+          "en": "The repairs to the old house took three months.",
+          "zh": "老房子的维修花了三个月。",
+          "context": "房屋翻新"
+        }
+      ],
+      "chunks": ["under repair", "car repairs", "repair work"],
+      "translation_type": "近义词",
+      "note": "英式常用 under repair 表示「维修中」；具体一次次维修常用复数 repairs（car repairs / make repairs）。",
+      "memory": {
+        "core_image": "门口挂着「维修中」的牌子，工具箱摊在地上。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "螺丝刀、胶水和夹子一起把坏掉的东西复原。",
+    "mnemonic": {
+      "text": "re-（重新）+ parare（准备，同 prepare）→ 重新把东西弄到能用的状态，就是修理。记住 repair 比 fix 正式，常出现在维修单和新闻里。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["fix", "mend", "restore"],
+      "antonyms": ["break", "damage", "ruin"],
+      "hyponyms": ["service", "overhaul"],
+      "derivatives": ["repaired", "repairing", "repairs", "reparable"],
+      "root_affix": "re-（再）+ 拉丁 parare（准备）"
+    },
+    "contrast": [
+      {
+        "with": "fix",
+        "sense_id": "s1",
+        "distinction": "fix 是日常口语的「修好」，repair 更正式、更常出现在书面与专业场景；修车、修机器、修建筑都可以用 repair，聊天里说 fix 更自然。",
+        "l1_interference": "*The mechanic fixed the engine with great care.*（书面报告里不自然）→ The mechanic repaired the engine with great care."
+      },
+      {
+        "with": "maintenance",
+        "sense_id": "s2",
+        "distinction": "maintenance 是定期保养、让东西不出故障；repair 是坏了以后的修理。汽车每五千公里做 maintenance，刹车坏了才做 repair。",
+        "l1_interference": "*The car is in repair.* → The car is under repair."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+3+2+3+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

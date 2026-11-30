@@ -1,0 +1,110 @@
+{
+  "headword": "get",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：得到、收到（口语里最常用）——是哪个词？",
+      "answer": "get",
+      "distractors": [
+        { "word": "receive", "why_wrong": "receive 更正式，口语里不如 get 常用" },
+        { "word": "catch", "why_wrong": "catch 是接住或染上，不表示一般「得到」" },
+        { "word": "earn", "why_wrong": "earn 强调靠劳动挣得，范围更窄" }
+      ],
+      "grading": ["是否给出 get", "是否理解为「得到、收到」", "是否与 receive 的语域区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ a text from Maya just before the meeting.",
+      "answer": "got",
+      "distractors": [
+        { "word": "caught", "why_wrong": "caught 不能接 a text 表示收到短信" },
+        { "word": "earned", "why_wrong": "earned 强调挣得，短信不是挣来的" },
+        { "word": "won", "why_wrong": "won 是赢得奖品或比赛，不用于短信" }
+      ],
+      "grading": ["用 get 的过去式 got", "get a text 表示收到短信", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他去年找到了一份新工作」。",
+      "answer": "He got a new job last year.",
+      "distractors": [],
+      "grading": ["用 get 的过去式", "get a job 表示找到工作", "时间状语 last year"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：变得（后面接形容词，口语常用）——是哪个词？",
+      "answer": "get",
+      "distractors": [
+        { "word": "become", "why_wrong": "become 更正式，口语里不如 get 自然" },
+        { "word": "turn", "why_wrong": "turn 多接颜色或天气变化，范围更窄" },
+        { "word": "grow", "why_wrong": "grow 接形容词时偏书面，强调逐渐" }
+      ],
+      "grading": ["是否给出 get", "是否理解为「变得」", "是否知道后接形容词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The streets ____ very quiet after ten.",
+      "answer": "get",
+      "distractors": [
+        { "word": "become", "why_wrong": "become 语法可通，但口语此句常用 get" },
+        { "word": "turn", "why_wrong": "turn 多接颜色变化，不接 quiet" },
+        { "word": "grow", "why_wrong": "grow 接 quiet 偏书面，且强调逐渐" }
+      ],
+      "grading": ["get + 形容词", "表示状态变化", "主语 streets 用复数"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「冬天我累得更早」。",
+      "answer": "I get tired earlier in winter.",
+      "distractors": [],
+      "grading": ["get + tired", "用一般现在时", "比较级 earlier 使用正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "动词：到达、抵达（口语，home 前不加 to）——是哪个词？",
+      "answer": "get",
+      "distractors": [
+        { "word": "arrive", "why_wrong": "arrive 必须带 at / in，且更正式" },
+        { "word": "reach", "why_wrong": "reach 是及物动词，不能直接接 home 前的介词结构" },
+        { "word": "come", "why_wrong": "come 强调朝说话人方向来，不一定是到达" }
+      ],
+      "grading": ["是否给出 get", "是否理解为「到达」", "是否知道 get home 不加 to"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "What time did you ____ home last night?",
+      "answer": "get",
+      "distractors": [
+        { "word": "arrive", "why_wrong": "arrive 后面要加 at，不能直接接 home" },
+        { "word": "reach", "why_wrong": "reach 是及物动词，此句结构不成立" },
+        { "word": "come", "why_wrong": "come home 表示回来，与询问到达时间不完全对应" }
+      ],
+      "grading": ["get home 固定搭配", "不加 to", "用一般过去时"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说「我们刚到车站，火车就进站了」。",
+      "answer": "We got to the station just as the train pulled in.",
+      "distractors": [],
+      "grading": ["get to + 地点", "用过去式 got", "just as 引导时间从句"],
+      "conceal_until_answer": true
+    }
+  ]
+}

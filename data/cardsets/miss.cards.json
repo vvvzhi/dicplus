@@ -1,0 +1,110 @@
+{
+  "headword": "miss",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：没接住球、没打中靶、没赶上车——是哪个词？",
+      "answer": "miss",
+      "distractors": [
+        { "word": "catch", "why_wrong": "catch 是接住、赶上，方向相反" },
+        { "word": "lose", "why_wrong": "lose 是丢失，不表示没赶上" },
+        { "word": "drop", "why_wrong": "drop 是让东西掉落，不是没接住" }
+      ],
+      "grading": ["是否给出 miss", "是否体现「没够到」", "是否与 catch 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We ____ the last train and had to walk home.",
+      "answer": "missed",
+      "distractors": [
+        { "word": "caught", "why_wrong": "caught 是赶上了，与不得不走路回家矛盾" },
+        { "word": "lost", "why_wrong": "lose the train 不是「没赶上」的习惯说法" },
+        { "word": "dropped", "why_wrong": "dropped 是掉落，不能接 the train" }
+      ],
+      "grading": ["用 miss 的过去式", "miss the train 表示没赶上", "句子逻辑一致"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他跳起来接球，但差几厘米没接住」。",
+      "answer": "He jumped for the ball but missed it by a few centimetres.",
+      "distractors": [],
+      "grading": ["用 miss 的过去式", "miss sth by + 距离", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：因为某人不在身边而感到难过——是哪个词？",
+      "answer": "miss",
+      "distractors": [
+        { "word": "remember", "why_wrong": "remember 只是记得，不表示想念的难过" },
+        { "word": "want", "why_wrong": "want 是想要，不表示对不在身边者的思念" },
+        { "word": "need", "why_wrong": "need 是需要，程度和情感都不同" }
+      ],
+      "grading": ["是否给出 miss", "是否理解为「想念」", "是否与 remember 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I ____ my family most on Sunday evenings.",
+      "answer": "miss",
+      "distractors": [
+        { "word": "remember", "why_wrong": "remember 是记得，不表达想家的难过" },
+        { "word": "want", "why_wrong": "want my family 是想要家人，不是想念" },
+        { "word": "need", "why_wrong": "need 是需要，不表达情感上的思念" }
+      ],
+      "grading": ["miss + 人", "用一般现在时", "意思是「想念家人」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「她怀念下班后沿河散步的日子」。",
+      "answer": "She misses walking by the river after work.",
+      "distractors": [],
+      "grading": ["miss + 动名词", "用第三人称单数 misses", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "动词：没听清对方的话，或没注意到某个细节——是哪个词？",
+      "answer": "miss",
+      "distractors": [
+        { "word": "skip", "why_wrong": "skip 是故意跳过，不是无意没听到" },
+        { "word": "ignore", "why_wrong": "ignore 是故意不理，带有主观选择" },
+        { "word": "overlook", "why_wrong": "overlook 多指漏看或宽恕，不强调没听见" }
+      ],
+      "grading": ["是否给出 miss", "是否理解为「没听到、没注意到」", "是否与 skip 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Sorry, I ____ your name when you introduced yourself.",
+      "answer": "missed",
+      "distractors": [
+        { "word": "skipped", "why_wrong": "skipped 是故意跳过，不是没听清" },
+        { "word": "ignored", "why_wrong": "ignored 是故意不理，语气不礼貌" },
+        { "word": "overlooked", "why_wrong": "overlooked 多用于漏看文字或宽恕过错" }
+      ],
+      "grading": ["用 miss 的过去式", "miss sb's name 表示没听清", "句子符合道歉语境"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说「这份报告没有抓住研究的重点」。",
+      "answer": "The report misses the main point of the study.",
+      "distractors": [],
+      "grading": ["miss the point 搭配", "用第三人称单数 misses", "意思是「没抓住重点」"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "headword": "more than",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "短语：表示数量「超过、多于」某个数字——是哪个短语？",
+      "answer": "more than",
+      "distractors": [
+        { "word": "most of", "why_wrong": "most of 表示「大多数」，不是超过某个数字" },
+        { "word": "much than", "why_wrong": "much 不能直接与 than 构成数量短语" },
+        { "word": "above", "why_wrong": "above 不用于一般数量，除非是刻度" }
+      ],
+      "grading": ["是否给出 more than", "是否理解为数量超过", "是否与 most of 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ two hundred people signed the petition.",
+      "answer": "More than",
+      "distractors": [
+        { "word": "Most of", "why_wrong": "most of 后面要接限定范围，且不表示超过" },
+        { "word": "Much than", "why_wrong": "much 不能直接修饰 than 构成数量短语" },
+        { "word": "Above", "why_wrong": "above 不用于一般人数，除非是刻度" }
+      ],
+      "grading": ["more than + 数字", "表示「超过两百人」", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他这个月迟到不止一次」。",
+      "answer": "He has been late more than once this month.",
+      "distractors": [],
+      "grading": ["more than once 固定表达", "用现在完成时", "意思是「不止一次」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "短语：表示「不只是、不仅仅是」，强调更高层次——是哪个短语？",
+      "answer": "more than",
+      "distractors": [
+        { "word": "rather than", "why_wrong": "rather than 是「而不是」，逻辑相反" },
+        { "word": "less than", "why_wrong": "less than 是「少于」，方向相反" },
+        { "word": "more of", "why_wrong": "more of 表示「更多的」，不能表示「不止是」" }
+      ],
+      "grading": ["是否给出 more than", "是否理解为「不止是」", "是否与 rather than 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She is ____ a teacher to those children.",
+      "answer": "more than",
+      "distractors": [
+        { "word": "rather than", "why_wrong": "rather than 是「而不是」，与句意相反" },
+        { "word": "less than", "why_wrong": "less than 是「少于」，贬低了她" },
+        { "word": "most of", "why_wrong": "most of 表示「大多数」，结构不成立" }
+      ],
+      "grading": ["more than + 名词", "表示「不止是老师」", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「我非常乐意帮忙」。",
+      "answer": "I am more than happy to help.",
+      "distractors": [],
+      "grading": ["more than + 形容词", "表示「非常乐意」", "不定式 to help 正确"],
+      "conceal_until_answer": true
+    }
+  ]
+}

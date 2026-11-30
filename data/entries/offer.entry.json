@@ -1,0 +1,127 @@
+{
+  "headword": "offer",
+  "pos_forms": [
+    { "form": "offered", "tag": "past" },
+    { "form": "offered", "tag": "pp" },
+    { "form": "offers", "tag": "3sg" },
+    { "form": "offer", "tag": "base" },
+    { "form": "offering", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/ˈɒfə(r)/",
+    "amE": "/ˈɔːfər/"
+  },
+  "frequency": { "band": "top1000", "cefr": "B1" },
+  "semantic_field": "giving and proposals",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to say that you are willing to give something or do something",
+      "definition_zh": "主动提出给予、提议（做某事）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["offer sb sth", "offer to do sth", "offer a job"]
+      },
+      "examples": [
+        {
+          "en": "She offered me a lift to the airport.",
+          "zh": "她主动提出送我去机场。",
+          "context": "同事搭车"
+        },
+        {
+          "en": "He offered to fix my laptop for free.",
+          "zh": "他主动提出免费帮我修笔记本电脑。",
+          "context": "帮忙修电脑"
+        }
+      ],
+      "chunks": ["offer sb sth", "offer to do sth", "offer a job", "offer help"],
+      "translation_type": "近义词",
+      "note": "offer 的重点是「主动开口提出」，对方可以接受也可以拒绝；provide 强调实际供给已经到位。offer sb sth 也可以说 offer sth to sb。",
+      "memory": {
+        "core_image": "双手把一杯水递到对方面前，等对方接。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a statement in which you say you are willing to give something or do something",
+      "definition_zh": "提议、报价、录用通知",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["make an offer", "accept an offer", "a job offer"]
+      },
+      "examples": [
+        {
+          "en": "They made me an offer on the flat.",
+          "zh": "他们就这套公寓给了我一个报价。",
+          "context": "买房议价"
+        },
+        {
+          "en": "She accepted the job offer the same day.",
+          "zh": "她当天就接受了那份录用通知。",
+          "context": "求职"
+        }
+      ],
+      "chunks": ["make an offer", "accept an offer", "a job offer", "a special offer"],
+      "translation_type": "近义词",
+      "note": "offer 作名词可指商业报价、职位录用通知或一般提议；proposal 偏正式书面提案，quotation 专指书面报价单。",
+      "memory": {
+        "core_image": "桌上摊开一份写着数字的报价单。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "把东西递出去，等对方点头。",
+    "mnemonic": {
+      "text": "of-（向）+ fer（带来，同 transfer / refer）→ 把东西带到别人面前，主动提出给他。offer 的画面永远是「递出去、等回应」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["propose", "present", "provide", "give"],
+      "antonyms": ["refuse", "reject", "withdraw"],
+      "hyponyms": ["bid", "quote"],
+      "derivatives": ["offered", "offering", "offerings"],
+      "root_affix": "拉丁 offerre：ob-（向）+ ferre（带来）"
+    },
+    "contrast": [
+      {
+        "with": "provide",
+        "sense_id": "s1",
+        "distinction": "offer 是主动提出、可被拒绝；provide 是实际供给、通常已经到位。提供职位是 offer a job，提供住宿是 provide accommodation。",
+        "l1_interference": "*The company provided him a job, but he turned it down.* → The company offered him a job, but he turned it down."
+      },
+      {
+        "with": "proposal",
+        "sense_id": "s2",
+        "distinction": "proposal 是正式书面的提案或求婚，偏重内容；offer 偏重「给出的条件」，常见于报价、职位和谈判。收到工作录用说 job offer，不说 *job proposal*。",
+        "l1_interference": "*She accepted his job proposal.* → She accepted his job offer."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+2+3+3+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
