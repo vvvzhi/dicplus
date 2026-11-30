@@ -1,0 +1,89 @@
+{
+  "headword": "bloody well",
+  "phonetics": {
+    "brE": "/ˌblʌdi ˈwel/",
+    "amE": "/ˌblʌdi ˈwel/"
+  },
+  "frequency": { "band": "top10000", "cefr": "C2" },
+  "semantic_field": "emphasis and register",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to emphasize an order or a strong statement, especially in an angry way",
+      "definition_zh": "（英式粗俗强调）务必、就得、非要",
+      "register": ["口语", "俚", "禁忌"],
+      "grammar": {
+        "colligation": ["bloody well do sth", "bloody well better", "not bloody well"]
+      },
+      "examples": [
+        {
+          "en": "You bloody well do it now!",
+          "zh": "你现在就给我做！",
+          "context": "英式口语，带火气"
+        },
+        {
+          "en": "I'm not going to bloody well apologize for telling the truth.",
+          "zh": "我才不会为了说真话去道歉。",
+          "context": "争执"
+        }
+      ],
+      "chunks": ["bloody well do sth", "bloody well better", "not bloody well"],
+      "translation_type": "无对应词",
+      "note": "英式口语里夹在动词前加强命令或不满，语气粗鲁，正式场合和客户面前避免使用；美式英语更常说 damn well。中文没有完全对应的副词，翻译时通常省略或译成「就给我」。",
+      "memory": {
+        "core_image": "一只手拍在桌上，杯子里水都震出来。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一句话中间塞进一截烧红的铁。",
+    "mnemonic": {
+      "text": "bloody（英式粗俗强调）+ well（好）→ 夹在动词前，把一句话的火气顶上去。它只作状语，不能像 bloody 那样修饰名词。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["damn well", "blinking well"],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "bloody（英式粗俗强调）+ well"
+    },
+    "contrast": [
+      {
+        "with": "bloody",
+        "sense_id": "s1",
+        "distinction": "bloody 可以修饰名词或形容词（bloody fool / bloody good），bloody well 只作状语，放在动词前加强命令或不满。不能说 *a bloody well fool*。",
+        "l1_interference": "*You bloody do it now!* → You bloody well do it now!"
+      },
+      {
+        "with": "damn well",
+        "sense_id": "s1",
+        "distinction": "damn well 是美式对应说法，bloody well 是英式标志；写美式对白用 damn well 更自然。两者语气都粗，正式场合都要避免。",
+        "l1_interference": "*（美式角色）You bloody well do it now!* → You damn well do it now!"
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(3+1+3+2+4+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

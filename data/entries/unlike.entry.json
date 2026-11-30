@@ -1,0 +1,118 @@
+{
+  "headword": "unlike",
+  "phonetics": {
+    "brE": "/ˌʌnˈlaɪk/",
+    "amE": "/ˌʌnˈlaɪk/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "comparison and difference",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "different from someone or something",
+      "definition_zh": "不像、与…不同",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["unlike me", "unlike most people", "quite unlike"]
+      },
+      "examples": [
+        {
+          "en": "Unlike me, she enjoys getting up early.",
+          "zh": "她和我不同，喜欢早起。",
+          "context": "对比习惯"
+        },
+        {
+          "en": "The new building is quite unlike anything else in the town.",
+          "zh": "这座新建筑和镇上其他任何建筑都很不一样。",
+          "context": "城市建筑"
+        }
+      ],
+      "chunks": ["unlike me", "unlike most people", "quite unlike"],
+      "translation_type": "近义词",
+      "note": "unlike 是介词，后面直接接名词或代词：unlike me / unlike the old one。不能说 *unlike to me*。",
+      "memory": {
+        "core_image": "两张并排的照片，一张明亮一张阴沉。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "not typical of someone or something",
+      "definition_zh": "不符合…一贯的特点",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["it is unlike sb to do sth", "be unlike sb"]
+      },
+      "examples": [
+        {
+          "en": "It's unlike her to be late without calling.",
+          "zh": "她一向不会不打电话就迟到。",
+          "context": "同事迟到"
+        },
+        {
+          "en": "That kind of rude reply is unlike him.",
+          "zh": "那种粗鲁的回答不像他一贯的作风。",
+          "context": "评价态度"
+        }
+      ],
+      "chunks": ["it is unlike sb to do sth", "be unlike sb"],
+      "translation_type": "近义词",
+      "note": "It is unlike sb to do sth 是固定句型，意思是「某人一向不这样」；不能说 *It is unlike for sb to do sth*。",
+      "memory": {
+        "core_image": "平时整洁的桌面，今天堆满了杂物。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一条直线旁边画了一条完全不同的曲线。",
+    "mnemonic": {
+      "text": "un-（不）+ like（像）→ 不像、与…不同。看到 unlike 就先把 like 的「像」翻成否定，再判断是比较还是「不符合一贯作风」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["different from", "not like"],
+      "antonyms": ["like", "similar to"],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "un-（不）+ like（像）"
+    },
+    "contrast": [
+      {
+        "with": "like",
+        "sense_id": "s1",
+        "distinction": "like 是「像」，unlike 是「不像」，方向相反。Unlike me, she... 是「她和我不同」；Like me, she... 是「她和我一样」。",
+        "l1_interference": "*Unlike to me, she enjoys getting up early.* → Unlike me, she enjoys getting up early."
+      },
+      {
+        "with": "like",
+        "sense_id": "s2",
+        "distinction": "like 也可表示「符合…的特点」；unlike 是「不符合」。It is like her to help 是「她一向乐于助人」，It is unlike her to refuse 是「她一向不会拒绝」。",
+        "l1_interference": "*It is unlike for her to be late.* → It is unlike her to be late."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+2+2+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

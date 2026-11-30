@@ -1,0 +1,40 @@
+{
+  "headword": "become",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：开始变成某种状态或身份，比 get 正式——是哪个词？",
+      "answer": "become",
+      "distractors": [
+        { "word": "get", "why_wrong": "get 更口语，且多接形容词" },
+        { "word": "turn", "why_wrong": "turn 多接颜色或天气变化" },
+        { "word": "be", "why_wrong": "be 表示持续状态，不表示变化" }
+      ],
+      "grading": ["是否给出 become", "是否理解为状态变化", "是否与 get 的语域区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ a doctor after years of study.",
+      "answer": "became",
+      "distractors": [
+        { "word": "got", "why_wrong": "got a doctor 不能表示成为医生" },
+        { "word": "turned", "why_wrong": "turned a doctor 不自然，turn 多接形容词" },
+        { "word": "was", "why_wrong": "was 表示当时已经是，不表示变化过程" }
+      ],
+      "grading": ["用 become 的过去式", "become + 名词", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「很明显我们需要更多时间」。",
+      "answer": "It became clear that we needed more time.",
+      "distractors": [],
+      "grading": ["become + 形容词 clear", "用过去式 became", "that 从句结构正确"],
+      "conceal_until_answer": true
+    }
+  ]
+}

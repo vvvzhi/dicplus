@@ -1,0 +1,96 @@
+{
+  "headword": "become",
+  "pos_forms": [
+    { "form": "became", "tag": "past" },
+    { "form": "become", "tag": "pp" },
+    { "form": "becomes", "tag": "3sg" },
+    { "form": "becoming", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/bɪˈkʌm/",
+    "amE": "/bɪˈkʌm/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A2" },
+  "semantic_field": "change and states",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to start to be something or to have a particular quality",
+      "definition_zh": "变成、成为（开始处于某种状态）",
+      "register": ["中性", "正式"],
+      "grammar": {
+        "transitivity": "系动词",
+        "colligation": ["become a doctor", "become clear", "become difficult"]
+      },
+      "examples": [
+        {
+          "en": "She became a doctor after years of study.",
+          "zh": "她学了多年之后成了一名医生。",
+          "context": "职业"
+        },
+        {
+          "en": "It became clear that we needed more time.",
+          "zh": "很明显我们需要更多时间。",
+          "context": "项目复盘"
+        }
+      ],
+      "chunks": ["become a doctor", "become clear", "become difficult", "become aware of"],
+      "translation_type": "近义词",
+      "note": "become 强调状态变化，后面接名词或形容词；表示「一直是」用 be，不和时间段连用：*He became a teacher for ten years* 错。",
+      "memory": {
+        "core_image": "毛毛虫在枝头化成蝴蝶。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一颗种子顶开泥土，长成小苗。",
+    "mnemonic": {
+      "text": "be（是）+ come（来）→ 走到「是」的状态，就是变成。become 只描述变化的那一刻，不描述变化之后持续多久。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["get", "turn", "grow"],
+      "antonyms": ["remain", "stay"],
+      "hyponyms": ["turn into", "grow into"],
+      "derivatives": ["becoming", "became"],
+      "root_affix": "古英语 becuman（来到、发生）"
+    },
+    "contrast": [
+      {
+        "with": "get",
+        "sense_id": "s1",
+        "distinction": "get 更口语，后面多接形容词；become 更正式，名词、形容词都能接。日常说 get tired，正式写 become aware。两者都是变化动词，不能接 for + 时间段。",
+        "l1_interference": "*He became a teacher for ten years.* → He was a teacher for ten years."
+      },
+      {
+        "with": "turn",
+        "sense_id": "s1",
+        "distinction": "turn 常接颜色或天气变化（turn red / turn cold），become 更通用；turn 作系动词时后面多接形容词，少接名词。",
+        "l1_interference": "*She turned a doctor after years of study.* → She became a doctor after years of study."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+3+2+3+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

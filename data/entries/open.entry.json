@@ -1,0 +1,166 @@
+{
+  "headword": "open",
+  "pos_forms": [
+    { "form": "opened", "tag": "past" },
+    { "form": "opened", "tag": "pp" },
+    { "form": "opens", "tag": "3sg" },
+    { "form": "opening", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/ˈəʊpən/",
+    "amE": "/ˈoʊpən/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "openness and access",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "not closed, so that people or things can go in or out",
+      "definition_zh": "开着的、营业的（门、窗、店铺）",
+      "register": ["中性"],
+      "grammar": {
+        "colligation": ["an open door", "leave the window open", "open to the public"]
+      },
+      "examples": [
+        {
+          "en": "The bakery is open until eight on weekdays.",
+          "zh": "这家面包店工作日开到八点。",
+          "context": "店铺营业"
+        },
+        {
+          "en": "She left the window open to let in some air.",
+          "zh": "她让窗户开着，好透点气。",
+          "context": "通风"
+        }
+      ],
+      "chunks": ["an open door", "leave sth open", "open to the public", "open for business"],
+      "translation_type": "近义词",
+      "note": "open 作形容词表示「开着的、营业的」；表示动作完成用 opened，营业状态用 is open，不用 *is opened*。",
+      "memory": {
+        "core_image": "店门大敞，灯亮着，谁都能进。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to move something so that it is no longer closed",
+      "definition_zh": "打开、开启",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["open a door", "open a bottle", "open your eyes"]
+      },
+      "examples": [
+        {
+          "en": "He opened the door and let us in.",
+          "zh": "他打开门让我们进去。",
+          "context": "进门"
+        },
+        {
+          "en": "Could you open the window? It's hot in here.",
+          "zh": "你能开一下窗吗？这里很热。",
+          "context": "请求开窗"
+        }
+      ],
+      "chunks": ["open a door", "open a bottle", "open your eyes", "open up"],
+      "translation_type": "近义词",
+      "note": "open 是通用「打开」；unlock 专指用钥匙开锁，unpack 是打开行李取出东西。",
+      "memory": {
+        "core_image": "手握住门把，往里一推。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "willing to listen to or accept new ideas",
+      "definition_zh": "开放的、开明的（愿意接受新观念）",
+      "register": ["中性", "褒"],
+      "grammar": {
+        "colligation": ["open to new ideas", "an open mind", "be open to suggestions"]
+      },
+      "examples": [
+        {
+          "en": "The team is open to suggestions from new members.",
+          "zh": "团队愿意听取新成员的建议。",
+          "context": "团队会议"
+        },
+        {
+          "en": "She has an open mind about how the project should run.",
+          "zh": "她对项目该怎么运作持开放态度。",
+          "context": "项目讨论"
+        }
+      ],
+      "chunks": ["open to new ideas", "an open mind", "be open to suggestions"],
+      "translation_type": "近义词",
+      "note": "open to + 名词表示「愿意接受」；open-minded 是形容词「开明的」，不能说 *an open mind person*。",
+      "memory": {
+        "core_image": "窗户推开，外面的风灌进来。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一扇门从里面被推开，光透了进来。",
+    "mnemonic": {
+      "text": "open 的核心是「不再关着」：门开着、店营业、心愿意接受新东西。三条线共用一个画面——把封闭的东西打开。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["unlocked", "accessible", "receptive"],
+      "antonyms": ["closed", "shut", "narrow-minded"],
+      "hyponyms": ["open-minded", "open-air"],
+      "derivatives": ["opened", "opening", "openly", "openness"],
+      "root_affix": "古英语 open（开放的）"
+    },
+    "contrast": [
+      {
+        "with": "opened",
+        "sense_id": "s1",
+        "distinction": "open 是形容词，表示状态；opened 是动词 open 的过去分词，表示动作完成。The shop is open 是「店开着」，The shop was opened in 1990 是「店在 1990 年开张」。",
+        "l1_interference": "*The shop is opened until eight.*（想说营业中）→ The shop is open until eight."
+      },
+      {
+        "with": "unlock",
+        "sense_id": "s2",
+        "distinction": "unlock 专指用钥匙或密码开锁，open 是通用打开。开门是 open the door，开锁是 unlock the door；开了锁之后还要推开门，才是 open。",
+        "l1_interference": "*Please open the lock for me.* → Please unlock the door for me."
+      },
+      {
+        "with": "hold",
+        "sense_id": "s2",
+        "distinction": "open a meeting 是「开幕、开始会议」，hold a meeting 是「举行整场会议」。中文说「明天开会」用 hold a meeting，不能说 *open a meeting*；opening ceremony 才是开幕式的固定说法。",
+        "l1_interference": "*We will open a meeting tomorrow.* → We will hold a meeting tomorrow."
+      },
+      {
+        "with": "open-minded",
+        "sense_id": "s3",
+        "distinction": "open 作形容词时不能直接修饰人表示「开明」；说某人开明用 open-minded，或说 be open to new ideas。*an open person* 多指「坦率、不隐瞒」，不是「思想开放」。",
+        "l1_interference": "*He is a very open person and accepts new ideas.*（想说不排斥新观念）→ He is very open-minded and accepts new ideas."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+2+1+4+4+4)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

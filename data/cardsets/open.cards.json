@@ -1,0 +1,110 @@
+{
+  "headword": "open",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "形容词：门或店铺处于「开着、营业中」的状态——是哪个词？",
+      "answer": "open",
+      "distractors": [
+        { "word": "opened", "why_wrong": "opened 是动作完成，不表示持续营业的状态" },
+        { "word": "closed", "why_wrong": "closed 是关着的，方向相反" },
+        { "word": "close", "why_wrong": "close 是动词「关闭」或形容词「接近的」，不表示营业" }
+      ],
+      "grading": ["是否给出 open", "是否理解为状态形容词", "是否与 opened 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The bakery is ____ until eight on weekdays.",
+      "answer": "open",
+      "distractors": [
+        { "word": "opened", "why_wrong": "is opened 表示被打开的动作，不表示营业状态" },
+        { "word": "closing", "why_wrong": "closing 是正在关门，与 until eight 矛盾" },
+        { "word": "closed", "why_wrong": "closed 是关着，方向相反" }
+      ],
+      "grading": ["is open 表示营业状态", "until eight 时间范围", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她让窗户开着，好透点气」。",
+      "answer": "She left the window open to let in some air.",
+      "distractors": [],
+      "grading": ["leave sth open 结构", "open 作宾语补足语", "不定式表目的"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：把门、瓶子或眼睛从关闭状态打开——是哪个词？",
+      "answer": "open",
+      "distractors": [
+        { "word": "unlock", "why_wrong": "unlock 专指开锁，不适用于瓶子或眼睛" },
+        { "word": "close", "why_wrong": "close 是关闭，方向相反" },
+        { "word": "shut", "why_wrong": "shut 是关上，方向相反" }
+      ],
+      "grading": ["是否给出 open", "是否理解为动作动词", "是否与 unlock 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Could you ____ the window? It's hot in here.",
+      "answer": "open",
+      "distractors": [
+        { "word": "unlock", "why_wrong": "窗户通常不用钥匙开锁，语境是通风" },
+        { "word": "close", "why_wrong": "close 是关上，与「这里很热」矛盾" },
+        { "word": "shut", "why_wrong": "shut 是关上，方向相反" }
+      ],
+      "grading": ["open the window 搭配", "请求语气", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「他打开门让我们进去」。",
+      "answer": "He opened the door and let us in.",
+      "distractors": [],
+      "grading": ["用 open 的过去式", "let us in 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "形容词：be ____ to new ideas，表示愿意听取并接受新观念——是哪个词？",
+      "answer": "open",
+      "distractors": [
+        { "word": "closed", "why_wrong": "closed to new ideas 是拒绝新观念，方向相反" },
+        { "word": "strict", "why_wrong": "strict 是严格，不表示愿意接受" },
+        { "word": "opposed", "why_wrong": "opposed 是反对，方向相反" }
+      ],
+      "grading": ["是否给出 open", "open to 表示愿意接受", "是否与 closed 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The team is ____ to suggestions from new members.",
+      "answer": "open",
+      "distractors": [
+        { "word": "closed", "why_wrong": "closed to suggestions 是拒绝建议" },
+        { "word": "opposed", "why_wrong": "opposed to 是反对，与接纳新成员建议矛盾" },
+        { "word": "strict", "why_wrong": "strict 不能与 to suggestions 构成这个意思" }
+      ],
+      "grading": ["be open to 搭配", "表示愿意接受", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说「她对项目该怎么运作持开放态度」。",
+      "answer": "She has an open mind about how the project should run.",
+      "distractors": [],
+      "grading": ["an open mind 搭配", "about + 名词从句", "意思是「持开放态度」"],
+      "conceal_until_answer": true
+    }
+  ]
+}

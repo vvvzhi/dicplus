@@ -1,0 +1,75 @@
+{
+  "headword": "arrive",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：到达某地，正式用语，接小地点用 at——是哪个词？",
+      "answer": "arrive",
+      "distractors": [
+        { "word": "get", "why_wrong": "get 更口语，get to 结构也不同" },
+        { "word": "reach", "why_wrong": "reach 是及物动词，直接接地点，不加 at" },
+        { "word": "leave", "why_wrong": "leave 是离开，方向相反" }
+      ],
+      "grading": ["是否给出 arrive", "是否知道接 at / in", "是否与 reach 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We ____ at the station ten minutes before the train left.",
+      "answer": "arrived",
+      "distractors": [
+        { "word": "reached", "why_wrong": "reach 是及物动词，不能接 at" },
+        { "word": "got", "why_wrong": "get 要用 get to the station，不能直接接 at" },
+        { "word": "left", "why_wrong": "left 是离开，与提前到站矛盾" }
+      ],
+      "grading": ["用 arrive 的过去式", "arrive at + 小地点", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他们在一个下雨的傍晚抵达东京」。",
+      "answer": "They arrived in Tokyo on a rainy evening.",
+      "distractors": [],
+      "grading": ["arrive in + 大地方", "用过去式 arrived", "时间状语自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：包裹或消息「送到、传来」，物品作主语——是哪个词？",
+      "answer": "arrive",
+      "distractors": [
+        { "word": "deliver", "why_wrong": "deliver 需要送的人作主语，或用被动" },
+        { "word": "send", "why_wrong": "send 需要寄送的人作主语" },
+        { "word": "reach", "why_wrong": "reach 是及物动词，要直接接宾语" }
+      ],
+      "grading": ["是否给出 arrive", "是否知道物品可作主语", "是否与 deliver 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The parcel ____ this morning while you were out.",
+      "answer": "arrived",
+      "distractors": [
+        { "word": "delivered", "why_wrong": "delivered 需要被动 be delivered，或由人作主语" },
+        { "word": "reached", "why_wrong": "reached 后面必须接宾语" },
+        { "word": "sent", "why_wrong": "sent 需要寄送的人作主语" }
+      ],
+      "grading": ["用 arrive 的过去式", "物品作主语", "不用被动语态"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「决定的消息在午饭前刚传来」。",
+      "answer": "News of the decision arrived just before lunch.",
+      "distractors": [],
+      "grading": ["news 作主语", "用过去式 arrived", "just before lunch 时间状语"],
+      "conceal_until_answer": true
+    }
+  ]
+}

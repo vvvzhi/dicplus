@@ -1,0 +1,126 @@
+{
+  "headword": "loosen",
+  "pos_forms": [
+    { "form": "loosened", "tag": "past" },
+    { "form": "loosened", "tag": "pp" },
+    { "form": "loosens", "tag": "3sg" },
+    { "form": "loosening", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/ˈluːsn/",
+    "amE": "/ˈluːsn/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "tightness and control",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to make something less tight or less firmly fixed",
+      "definition_zh": "松开、放松（把紧度调小）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": ["loosen your tie", "loosen the screws", "loosen your grip"]
+      },
+      "examples": [
+        {
+          "en": "He loosened his tie as soon as the meeting ended.",
+          "zh": "会议一结束他就把领带松开了。",
+          "context": "下班放松"
+        },
+        {
+          "en": "Loosen the screws before you move the shelf.",
+          "zh": "移动架子之前先把螺丝拧松。",
+          "context": "安装家具"
+        }
+      ],
+      "chunks": ["loosen your tie", "loosen the screws", "loosen your grip"],
+      "translation_type": "近义词",
+      "note": "loosen 只把紧度调松，东西还连着；完全解开扣件用 unfasten。反义是 tighten。",
+      "memory": {
+        "core_image": "把勒紧的领带结往下拉松一点。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to make a rule or system less strict",
+      "definition_zh": "放宽（规定、限制或控制）",
+      "register": ["中性", "正式"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["loosen the rules", "loosen controls", "loosen restrictions"]
+      },
+      "examples": [
+        {
+          "en": "The government loosened the rules for small businesses.",
+          "zh": "政府放宽了针对小企业的规定。",
+          "context": "政策新闻"
+        },
+        {
+          "en": "Critics say the city has loosened controls on building height.",
+          "zh": "批评者说市政府放宽了对建筑高度的控制。",
+          "context": "城市规划"
+        }
+      ],
+      "chunks": ["loosen the rules", "loosen controls", "loosen restrictions"],
+      "translation_type": "近义词",
+      "note": "抽象义常接 rules / controls / restrictions；反义 tighten 是收紧规定，不是物理上的拉紧。",
+      "memory": {
+        "core_image": "拧得过紧的阀门被往回松了半圈。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "把绷紧的绳子往回松一格。",
+    "mnemonic": {
+      "text": "loose（松的）+ -en（使动后缀）→ 使变松；反义 tighten。物理上松领带、松螺丝，抽象上松规定，都是把「紧」调小。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["slacken", "relax", "ease"],
+      "antonyms": ["tighten", "fasten"],
+      "hyponyms": [],
+      "derivatives": ["loosened", "loosening", "loose"],
+      "root_affix": "loose（松的）+ -en（使动后缀）"
+    },
+    "contrast": [
+      {
+        "with": "unfasten",
+        "sense_id": "s1",
+        "distinction": "loosen 只是调松紧度，扣件还连着；unfasten 是完全解开。领带松一点是 loosen your tie，把领带解下来是 unfasten / take off your tie。",
+        "l1_interference": "*He unfastened his tie a little.*（只想调松）→ He loosened his tie a little."
+      },
+      {
+        "with": "tighten",
+        "sense_id": "s2",
+        "distinction": "tighten 是收紧规定或限制，loosen 是放宽，方向相反。loosen the rules 是放宽规定，tighten the rules 是收紧规定。",
+        "l1_interference": "*The government tightened the rules to allow more small shops.*（想说放宽）→ The government loosened the rules to allow more small shops."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+2+2+2+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

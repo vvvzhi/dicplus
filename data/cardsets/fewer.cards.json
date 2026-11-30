@@ -1,0 +1,40 @@
+{
+  "headword": "fewer",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "限定词：修饰可数复数，表示「更少」——是哪个词？",
+      "answer": "fewer",
+      "distractors": [
+        { "word": "less", "why_wrong": "less 修饰不可数名词，不修饰可数复数" },
+        { "word": "few", "why_wrong": "few 是原级，不表示比较" },
+        { "word": "little", "why_wrong": "little 修饰不可数名词，且是原级" }
+      ],
+      "grading": ["是否给出 fewer", "是否理解为比较级", "是否知道只修饰可数复数"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There are ____ than ten tickets left.",
+      "answer": "fewer",
+      "distractors": [
+        { "word": "less", "why_wrong": "less 修饰不可数，tickets 是可数复数" },
+        { "word": "few", "why_wrong": "few than 结构不成立，比较级才接 than" },
+        { "word": "little", "why_wrong": "little 修饰不可数，且不能接 than" }
+      ],
+      "grading": ["fewer than 比较结构", "tickets 是可数复数", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「今年报名晚班的学生更少」。",
+      "answer": "Fewer students signed up for the evening class this year.",
+      "distractors": [],
+      "grading": ["fewer 修饰可数复数 students", "用一般过去时", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

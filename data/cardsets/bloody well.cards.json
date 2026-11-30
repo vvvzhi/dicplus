@@ -1,0 +1,40 @@
+{
+  "headword": "bloody well",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "副词短语：英式口语里夹在动词前，加强命令或不满，语气粗鲁——是哪个短语？",
+      "answer": "bloody well",
+      "distractors": [
+        { "word": "bloody", "why_wrong": "bloody 可修饰名词或形容词，不能单独放在动词前" },
+        { "word": "damn well", "why_wrong": "damn well 是美式对应说法，不是英式原句" },
+        { "word": "very well", "why_wrong": "very well 语气礼貌，没有粗鲁的强调" }
+      ],
+      "grading": ["是否给出 bloody well", "是否理解为状语强调", "是否与 bloody 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "You ____ do it now!",
+      "answer": "bloody well",
+      "distractors": [
+        { "word": "bloody", "why_wrong": "bloody 后面缺 well，不能直接接 do" },
+        { "word": "very well", "why_wrong": "very well 语气太礼貌，与感叹号的火气不符" },
+        { "word": "damn good", "why_wrong": "damn good 是形容词短语，不能修饰 do" }
+      ],
+      "grading": ["bloody well + 动词", "加强命令语气", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我才不会为了说真话去道歉」。",
+      "answer": "I'm not going to bloody well apologize for telling the truth.",
+      "distractors": [],
+      "grading": ["bloody well 放在动词前", "not going to 结构", "意思是「才不会」"],
+      "conceal_until_answer": true
+    }
+  ]
+}

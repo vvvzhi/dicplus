@@ -1,0 +1,75 @@
+{
+  "headword": "unlike",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "介词：表示「与…不同、不像」——是哪个词？",
+      "answer": "unlike",
+      "distractors": [
+        { "word": "like", "why_wrong": "like 是「像」，方向相反" },
+        { "word": "alike", "why_wrong": "alike 是形容词或副词，不能作介词接宾语" },
+        { "word": "different", "why_wrong": "different 是形容词，后面还要接 from" }
+      ],
+      "grading": ["是否给出 unlike", "是否理解为介词", "是否与 like 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ me, she enjoys getting up early.",
+      "answer": "Unlike",
+      "distractors": [
+        { "word": "Like", "why_wrong": "Like me 是「和我一样」，与后半句的对比矛盾" },
+        { "word": "Alike", "why_wrong": "alike 不能放在句首作介词" },
+        { "word": "Different", "why_wrong": "different 后面需要 from，不能直接接 me" }
+      ],
+      "grading": ["Unlike + 代词", "表示对比", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「这座新建筑和镇上其他任何建筑都很不一样」。",
+      "answer": "The new building is quite unlike anything else in the town.",
+      "distractors": [],
+      "grading": ["unlike + 名词短语", "quite 修饰", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "介词：用于 It is ____ her to be late，表示「不符合她一贯作风」——是哪个词？",
+      "answer": "unlike",
+      "distractors": [
+        { "word": "like", "why_wrong": "It is like her 是「符合她一贯作风」，意思相反" },
+        { "word": "alike", "why_wrong": "alike 不能用于这个句型" },
+        { "word": "unlikely", "why_wrong": "unlikely 是形容词「不太可能」，句型不同" }
+      ],
+      "grading": ["是否给出 unlike", "it is unlike sb to do sth 句型", "是否与 like 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "It's ____ her to be late without calling.",
+      "answer": "unlike",
+      "distractors": [
+        { "word": "like", "why_wrong": "like her 表示「符合她的作风」，与语境相反" },
+        { "word": "alike", "why_wrong": "alike 不能接 her 构成这个句型" },
+        { "word": "unlikely", "why_wrong": "unlikely 是「不太可能」，不能接 her to be" }
+      ],
+      "grading": ["It is unlike sb to do sth", "表示「不符合一贯作风」", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「那种粗鲁的回答不像他一贯的作风」。",
+      "answer": "That kind of rude reply is unlike him.",
+      "distractors": [],
+      "grading": ["unlike + 人", "is unlike him 表示不符合作风", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

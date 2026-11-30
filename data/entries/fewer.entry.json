@@ -1,0 +1,90 @@
+{
+  "headword": "fewer",
+  "phonetics": {
+    "brE": "/ˈfjuːə(r)/",
+    "amE": "/ˈfjuːər/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "quantity and comparison",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "a smaller number of people or things",
+      "definition_zh": "更少的（只修饰可数复数）",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "可数",
+        "colligation": ["fewer people", "fewer than ten", "no fewer than"]
+      },
+      "examples": [
+        {
+          "en": "Fewer students signed up for the evening class this year.",
+          "zh": "今年报名晚班的学生更少。",
+          "context": "报名统计"
+        },
+        {
+          "en": "There are fewer than ten tickets left.",
+          "zh": "剩下的票不到十张。",
+          "context": "售票窗口"
+        }
+      ],
+      "chunks": ["fewer people", "fewer than ten", "no fewer than", "fewer and fewer"],
+      "translation_type": "近义词",
+      "note": "fewer 只修饰可数复数，less 修饰不可数；口语里 less 常被误用到可数名词前，正式写作要分开。",
+      "memory": {
+        "core_image": "本来坐满的椅子，空出了好几把。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "本来坐满的椅子，空出了好几把。",
+    "mnemonic": {
+      "text": "few（少）+ -er（比较级）→ 更少；和 more 一样只用于可数复数，和 less 的分工是「可数 vs 不可数」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["not as many", "a smaller number of"],
+      "antonyms": ["more", "additional"],
+      "hyponyms": [],
+      "derivatives": ["few", "fewest"],
+      "root_affix": "few（少）+ -er（比较级后缀）"
+    },
+    "contrast": [
+      {
+        "with": "more",
+        "sense_id": "s1",
+        "distinction": "more 是更多，fewer 是更少，都修饰可数复数；less 修饰不可数。书变多说 more books，变少说 fewer books，不说 *less books*。",
+        "l1_interference": "*I have less books than you.* → I have fewer books than you."
+      },
+      {
+        "with": "less",
+        "sense_id": "s1",
+        "distinction": "less 修饰不可数名词（less water / less time），fewer 修饰可数复数（fewer books / fewer people）。中文「更少」一个词盖住两类，英文必须看名词可数性。",
+        "l1_interference": "*There is fewer water in the bottle.* → There is less water in the bottle."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+2+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

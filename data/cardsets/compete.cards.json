@@ -1,0 +1,40 @@
+{
+  "headword": "compete",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：努力胜过对手，常接 with / for / in——是哪个词？",
+      "answer": "compete",
+      "distractors": [
+        { "word": "contest", "why_wrong": "contest 是及物动词，直接接宾语" },
+        { "word": "cooperate", "why_wrong": "cooperate 是合作，方向相反" },
+        { "word": "win", "why_wrong": "win 是赢得，不表示参与竞争的过程" }
+      ],
+      "grading": ["是否给出 compete", "是否知道接 with / for / in", "是否与 contest 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Small shops find it hard to ____ with supermarkets on price.",
+      "answer": "compete",
+      "distractors": [
+        { "word": "contest", "why_wrong": "contest 是及物动词，不能接 with" },
+        { "word": "cooperate", "why_wrong": "cooperate 是合作，与价格竞争矛盾" },
+        { "word": "win", "why_wrong": "win with 不表示与对手竞争" }
+      ],
+      "grading": ["compete with sb 搭配", "不定式结构", "意思是「竞争」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她将参加周六的决赛」。",
+      "answer": "She will compete in the final on Saturday.",
+      "distractors": [],
+      "grading": ["compete in + 比赛", "一般将来时", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

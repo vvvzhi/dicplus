@@ -1,0 +1,75 @@
+{
+  "headword": "skip",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：故意不做本该做的事，或跳过一章书——是哪个词？",
+      "answer": "skip",
+      "distractors": [
+        { "word": "miss", "why_wrong": "miss 是无意没赶上、没注意到" },
+        { "word": "omit", "why_wrong": "omit 更正式，多用于书面省略" },
+        { "word": "attend", "why_wrong": "attend 是出席，方向相反" }
+      ],
+      "grading": ["是否给出 skip", "是否体现「故意跳过」", "是否与 miss 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ breakfast because I was late.",
+      "answer": "skipped",
+      "distractors": [
+        { "word": "missed", "why_wrong": "missed 偏无意没赶上，此句是主动没吃" },
+        { "word": "omitted", "why_wrong": "omitted 太书面，不用于吃饭" },
+        { "word": "attended", "why_wrong": "attended 是出席，不能接 breakfast" }
+      ],
+      "grading": ["用 skip 的过去式", "skip breakfast 表示不吃早饭", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「时间不够的话可以跳过最后两道题」。",
+      "answer": "You can skip the last two questions if you're short of time.",
+      "distractors": [],
+      "grading": ["skip + 宾语", "if 条件从句", "意思是「跳过题目」"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：双脚交替、轻快地往前小跳——是哪个词？",
+      "answer": "skip",
+      "distractors": [
+        { "word": "hop", "why_wrong": "hop 多指单脚跳" },
+        { "word": "jump", "why_wrong": "jump 更强调用力向上跳" },
+        { "word": "run", "why_wrong": "run 是跑，不含小跳的动作" }
+      ],
+      "grading": ["是否给出 skip", "是否理解为轻快小跳", "是否与 hop 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The children ____ along the path, singing.",
+      "answer": "skipped",
+      "distractors": [
+        { "word": "hopped", "why_wrong": "hopped 多指单脚跳，与孩子一路欢快蹦跳的画面不同" },
+        { "word": "jumped", "why_wrong": "jumped 强调向上用力，不表示沿路轻跳" },
+        { "word": "ran", "why_wrong": "ran 是跑，缺少轻快小跳的意思" }
+      ],
+      "grading": ["用 skip 的过去式", "skip along 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「她放学后和朋友们跳绳」。",
+      "answer": "She skipped rope with her friends after school.",
+      "distractors": [],
+      "grading": ["skip rope 搭配", "用过去式 skipped", "with her friends 结构"],
+      "conceal_until_answer": true
+    }
+  ]
+}

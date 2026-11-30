@@ -1,0 +1,96 @@
+{
+  "headword": "compete",
+  "pos_forms": [
+    { "form": "competed", "tag": "past" },
+    { "form": "competed", "tag": "pp" },
+    { "form": "competes", "tag": "3sg" },
+    { "form": "competing", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/kəmˈpiːt/",
+    "amE": "/kəmˈpiːt/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "competition and effort",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to try to be more successful than other people or groups",
+      "definition_zh": "竞争、参赛（争取胜过对手）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["compete with sb", "compete for sth", "compete in a race"]
+      },
+      "examples": [
+        {
+          "en": "Small shops find it hard to compete with supermarkets on price.",
+          "zh": "小商店发现很难在价格上与超市竞争。",
+          "context": "商业竞争"
+        },
+        {
+          "en": "She will compete in the final on Saturday.",
+          "zh": "她将参加周六的决赛。",
+          "context": "体育比赛"
+        }
+      ],
+      "chunks": ["compete with sb", "compete for sth", "compete in a race", "compete against"],
+      "translation_type": "近义词",
+      "note": "compete 是不及物动词，常接 with / against（对手）、for（目标）、in（比赛）。不能直接接宾语：*compete the market* 错。",
+      "memory": {
+        "core_image": "两条跑道上的选手同时冲出去。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "几个人同时伸手去够同一块奖牌。",
+    "mnemonic": {
+      "text": "com-（一起）+ pete（追求，同 appetite 的 pet-）→ 大家一起追求同一个目标，就是竞争。目标前用 for，对手前用 with / against。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["contend", "vie", "take part"],
+      "antonyms": ["cooperate", "withdraw"],
+      "hyponyms": ["race", "bid"],
+      "derivatives": ["competition", "competitive", "competitor"],
+      "root_affix": "拉丁 competere：com-（一起）+ petere（追求）"
+    },
+    "contrast": [
+      {
+        "with": "contest",
+        "sense_id": "s1",
+        "distinction": "contest 作动词是及物，直接接宾语：contest a decision（质疑裁决）、contest a seat（争夺席位）；compete 是不及物，要接 with / for / in。质疑结果用 contest，争取胜过对手用 compete。",
+        "l1_interference": "*He competed the result in court.* → He contested the result in court."
+      },
+      {
+        "with": "cooperate",
+        "sense_id": "s1",
+        "distinction": "compete 是争胜，cooperate 是合作，方向相反；商业语境里两者可以并存，但单词本身对立。",
+        "l1_interference": "*The two teams competed with each other to finish the project.*（想表达合作完成）→ The two teams cooperated to finish the project."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+2+3+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

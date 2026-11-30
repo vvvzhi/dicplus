@@ -1,0 +1,75 @@
+{
+  "headword": "loosen",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：把领带、螺丝的紧度调小，但扣件还连着——是哪个词？",
+      "answer": "loosen",
+      "distractors": [
+        { "word": "unfasten", "why_wrong": "unfasten 是完全解开扣件，不只是调松" },
+        { "word": "tighten", "why_wrong": "tighten 是拉紧，方向相反" },
+        { "word": "fasten", "why_wrong": "fasten 是扣上、系紧，方向相反" }
+      ],
+      "grading": ["是否给出 loosen", "是否体现「只调松紧度」", "是否与 unfasten 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ his tie as soon as the meeting ended.",
+      "answer": "loosened",
+      "distractors": [
+        { "word": "unfastened", "why_wrong": "unfastened 会把领带完全解开，不只是调松" },
+        { "word": "tightened", "why_wrong": "tightened 是拉紧，与下班放松矛盾" },
+        { "word": "fastened", "why_wrong": "fastened 是系紧，方向相反" }
+      ],
+      "grading": ["用 loosen 的过去式", "意思是「把领带松开一点」", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「移动架子之前先把螺丝拧松」。",
+      "answer": "Loosen the screws before you move the shelf.",
+      "distractors": [],
+      "grading": ["用 loosen 的祈使句", "宾语是 screws", "before 引导时间状语"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：把规定、限制或控制放宽——是哪个词？",
+      "answer": "loosen",
+      "distractors": [
+        { "word": "tighten", "why_wrong": "tighten 是收紧规定，方向相反" },
+        { "word": "restrict", "why_wrong": "restrict 是限制，不是放宽" },
+        { "word": "fasten", "why_wrong": "fasten 是扣紧，不能用于抽象规定" }
+      ],
+      "grading": ["是否给出 loosen", "是否理解为「放宽」", "是否与 tighten 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The government ____ the rules for small businesses.",
+      "answer": "loosened",
+      "distractors": [
+        { "word": "tightened", "why_wrong": "tightened 是收紧，与帮助小企业的语境矛盾" },
+        { "word": "restricted", "why_wrong": "restricted 是限制，不是放宽" },
+        { "word": "fastened", "why_wrong": "fastened 不能用于 rules" }
+      ],
+      "grading": ["用 loosen 的过去式", "loosen the rules 表示放宽规定", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「市政府放宽了对建筑高度的控制」。",
+      "answer": "The city loosened controls on building height.",
+      "distractors": [],
+      "grading": ["用 loosen 的过去式", "loosen controls on 搭配", "意思是「放宽控制」"],
+      "conceal_until_answer": true
+    }
+  ]
+}

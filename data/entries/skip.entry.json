@@ -1,0 +1,126 @@
+{
+  "headword": "skip",
+  "pos_forms": [
+    { "form": "skipped", "tag": "past" },
+    { "form": "skipped", "tag": "pp" },
+    { "form": "skips", "tag": "3sg" },
+    { "form": "skipping", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/skɪp/",
+    "amE": "/skɪp/"
+  },
+  "frequency": { "band": "top3000", "cefr": "A2" },
+  "semantic_field": "omission and light movement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to not do something that you usually do, or to leave something out",
+      "definition_zh": "跳过、省略、不做（本该做的事）",
+      "register": ["中性", "口语"],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": ["skip breakfast", "skip a class", "skip a chapter"]
+      },
+      "examples": [
+        {
+          "en": "I skipped breakfast because I was late.",
+          "zh": "我因为迟到没吃早饭。",
+          "context": "早晨赶时间"
+        },
+        {
+          "en": "You can skip the last two questions if you're short of time.",
+          "zh": "时间不够的话可以跳过最后两道题。",
+          "context": "考试说明"
+        }
+      ],
+      "chunks": ["skip breakfast", "skip a class", "skip a chapter", "skip ahead"],
+      "translation_type": "近义词",
+      "note": "skip 是主动跳过、省略；miss 是无意没赶上、没注意到。故意不吃饭是 skip breakfast，没赶上早饭是 miss breakfast。",
+      "memory": {
+        "core_image": "脚下一抬，跨过地上的水洼。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to move forward with quick light steps and small jumps",
+      "definition_zh": "轻快地跳、蹦跳",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["skip along", "skip down the path", "skip rope"]
+      },
+      "examples": [
+        {
+          "en": "The children skipped along the path, singing.",
+          "zh": "孩子们沿着小路蹦蹦跳跳，一边唱。",
+          "context": "放学路上"
+        },
+        {
+          "en": "She skipped rope with her friends after school.",
+          "zh": "她放学后和朋友们跳绳。",
+          "context": "操场活动"
+        }
+      ],
+      "chunks": ["skip along", "skip down the path", "skip rope"],
+      "translation_type": "近义词",
+      "note": "skip 是双脚交替、轻快小跳，常带欢快感；hop 多指单脚跳，jump 是更用力的向上跳。",
+      "memory": {
+        "core_image": "小女孩踩着格子，一蹦一蹦往前走。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "脚尖点地，轻快地跨过一道水洼。",
+    "mnemonic": {
+      "text": "skip 的核心是「越过」：跨过水洼、跳过一顿饭、跳过一章，都是「不经过中间那一段」。动作轻，决定也轻。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["omit", "leave out", "hop"],
+      "antonyms": ["include", "attend"],
+      "hyponyms": ["skip rope", "skip class"],
+      "derivatives": ["skipped", "skipping"],
+      "root_affix": "中古英语 skippen（轻跳）"
+    },
+    "contrast": [
+      {
+        "with": "miss",
+        "sense_id": "s1",
+        "distinction": "skip 是故意跳过、省略；miss 是无意没注意到、没赶上。漏听名字是 missed his name，故意不读是 skipped that chapter。",
+        "l1_interference": "*I missed the last chapter on purpose.* → I skipped the last chapter."
+      },
+      {
+        "with": "hop",
+        "sense_id": "s2",
+        "distinction": "hop 多指单脚跳，skip 是双脚交替的轻快小跳；jump 更强调用力向上。孩子一路蹦蹦跳跳用 skip along，单脚跳用 hop。",
+        "l1_interference": "*The children hopped along the path, singing.*（想表达双脚交替轻跳）→ The children skipped along the path, singing."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+2+2+3+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
