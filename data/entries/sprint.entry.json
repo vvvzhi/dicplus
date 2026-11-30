@@ -1,0 +1,90 @@
+{
+  "headword": "sprint",
+  "pos_forms": [
+    { "form": "sprints", "tag": "plural" },
+    { "form": "sprinted", "tag": "past" },
+    { "form": "sprinted", "tag": "pp" },
+    { "form": "sprinting", "tag": "ing" },
+    { "form": "sprints", "tag": "3sg" }
+  ],
+  "phonetics": { "brE": "/sprɪnt/", "amE": "/sprɪnt/" },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "movement and force",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to run as fast as possible for a short distance or a short time",
+      "definition_zh": "冲刺、全速短跑（短时间或短距离内用最快速度跑）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["sprint to the finish", "sprint down the track", "sprint for the bus", "sprint the last 100 metres"]
+      },
+      "examples": [
+        { "en": "He sprinted to the finish line and won the race.", "zh": "他冲刺到终点线，赢了比赛。", "context": "田径" },
+        { "en": "We sprinted for the bus but still missed it.", "zh": "我们狂奔去赶公交，还是没赶上。", "context": "街头" }
+      ],
+      "chunks": ["sprint to the finish", "sprint for the bus", "sprint the last 100 metres"],
+      "translation_type": "近义词",
+      "note": "sprint 是短时间全力冲刺，速度最快但不持久；jog 是为锻炼的慢跑，速度慢且节奏稳；run 是中性的「跑」，可快可慢。中文一个「跑」盖住三件事，英文按目的与速度分。"
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a short period of running at one's fastest speed",
+      "definition_zh": "短跑、冲刺（一段全速奔跑；也比喻短时间内的密集发力）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": ["a sprint", "the final sprint", "a sprint to the finish", "a coding sprint"]
+      },
+      "examples": [
+        { "en": "The final sprint decided the race.", "zh": "最后冲刺决定了比赛结果。", "context": "田径" },
+        { "en": "The team did a two-week coding sprint before the launch.", "zh": "团队在发布前做了两周的密集开发。", "context": "工作" }
+      ],
+      "chunks": ["the final sprint", "a sprint to the finish", "a coding sprint"],
+      "translation_type": "近义词",
+      "note": "名词 sprint 既指田径里的短跑冲刺，也被项目管理借去指「短时密集攻坚」（a coding sprint）。race 是有对手、有名次的整场比赛，sprint 只是其中拼速度的那一小段。"
+    }
+  ],
+  "memory": {
+    "core_image": "跑道上最后十米，运动员身体前倾、全力冲过终点线。",
+    "mnemonic": {
+      "text": "sprint 的画面是「最后十米身体前倾、把余力全倒出去」：只拼这一下，不能一直保持。jog 是匀速慢跑能跑半小时，run 只是中性地说在跑。名词 a coding sprint 借的就是「短时间集中爆发」这层意思。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["dash", "run fast", "burst"],
+      "antonyms": ["jog", "stroll"],
+      "hyponyms": [],
+      "derivatives": ["sprinter", "sprinting"],
+      "root_affix": "中古英语 sprinten「跳跃、疾跑」，与 spring 同源"
+    },
+    "contrast": [
+      {
+        "with": "jog",
+        "sense_id": "s1",
+        "distinction": "sprint 是全力冲刺、短时间跑得最快；jog 是慢而稳的晨练。一个拼速度，一个拼耐力，中文「跑」字都盖住了。",
+        "l1_interference": "*He jogged to the finish line and won.*（想说冲刺）→ He sprinted to the finish line and won."
+      },
+      {
+        "with": "race",
+        "sense_id": "s2",
+        "distinction": "sprint 只是一段全速冲刺，可以没有对手；race 是有人比、有名次的整场比赛。最后那段冲刺决定 race 的结果，但两者不是一个层级。",
+        "l1_interference": "*The final race decided the sprint.*（说反了）→ The final sprint decided the race."
+      }
+    ],
+    "difficulty": { "frequency": 2, "concreteness": 2, "spelling": 2, "semantic_transparency": 3, "interference": 3, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+2+3+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

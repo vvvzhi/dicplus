@@ -1,18 +1,17 @@
 {
   "headword": "admit",
-  "sense_id": "s1",
   "cards": [
     {
       "type": "recall",
       "sense_id": "s1",
-      "prompt": "不情愿地说出自己犯的错，或点头准许别人进来——这个动词是？",
+      "prompt": "明明是自己忘了开会，被问起时勉强点头说「是我忘了」——这个「不情愿地承认」的动词是？",
       "answer": "admit",
       "distractors": [
-        { "word": "accept", "why_wrong": "accept 是接下别人给的东西或同意提议，不认事实" },
-        { "word": "confess", "why_wrong": "confess 是坦白罪行，语气更重、常带法律宗教色彩" },
-        { "word": "allow", "why_wrong": "allow 是允许，不含「承认事实」这一义项" }
+        { "word": "accept", "why_wrong": "accept 是接下别人给的东西或同意提议，不表示认下事实" },
+        { "word": "confess", "why_wrong": "confess 是坦白罪行，语气重得多，忘个会用它太夸张" },
+        { "word": "deny", "why_wrong": "deny 是否认，方向正好相反" }
       ],
-      "grading": ["是否给出 admit", "是否体现「承认事实／准许进入」", "是否与 accept 的收下义区分"],
+      "grading": ["是否给出 admit", "是否体现「不情愿地承认」", "是否与 deny 的反向义区分"],
       "conceal_until_answer": true
     },
     {
@@ -22,8 +21,8 @@
       "answer": "admitted",
       "distractors": [
         { "word": "accepted", "why_wrong": "accept a mistake 不表示承认错误" },
-        { "word": "confessed", "why_wrong": "confess 语气过重，普通认错用 admit" },
-        { "word": "admit", "why_wrong": "叙述过去的事，需要过去式 admitted" }
+        { "word": "admit", "why_wrong": "叙述过去的事，需要过去式 admitted" },
+        { "word": "confessed", "why_wrong": "普通认错用 admit，confess 语气过重" }
       ],
       "grading": ["admit a mistake 的搭配", "过去式 admitted 双写 t", "没有误用 accepted"],
       "conceal_until_answer": true
@@ -31,6 +30,41 @@
     {
       "type": "production",
       "sense_id": "s1",
+      "prompt": "情境：写一句说「他承认自己拿了那笔钱」，用 admit to doing。",
+      "answer": "He admitted to taking the money.",
+      "distractors": [],
+      "grading": ["admit to doing 的结构", "to 后接动名词 taking", "过去式 admitted 双写 t"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "胸口疼被送进医院、由院方安排住下——表示「被收治入院」用哪个动词？",
+      "answer": "admit",
+      "distractors": [
+        { "word": "enter", "why_wrong": "enter 是自己走进去，不需要谁批准" },
+        { "word": "accept", "why_wrong": "accept 是收下东西，医院收治不用 accept sb to hospital" },
+        { "word": "allow", "why_wrong": "allow 只表示允许，不含机构正式收下的意思" }
+      ],
+      "grading": ["是否给出 admit", "是否体现「机构点头放人进去」", "是否与 enter 的自己走进去区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He was ____ to hospital with chest pains.",
+      "answer": "admitted",
+      "distractors": [
+        { "word": "entered", "why_wrong": "enter 是主动走进去，不用 be entered to" },
+        { "word": "admitting", "why_wrong": "be 后需要过去分词构成被动" },
+        { "word": "admit", "why_wrong": "was 后需要过去分词 admitted" }
+      ],
+      "grading": ["be admitted to hospital 的被动结构", "过去分词 admitted 双写 t", "介词用 to"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
       "prompt": "情境：写一句说「只有会员才能进入俱乐部」，用 be admitted to。",
       "answer": "Only members are admitted to the club.",
       "distractors": [],

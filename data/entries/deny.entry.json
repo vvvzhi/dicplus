@@ -1,0 +1,186 @@
+{
+  "headword": "deny",
+  "pos_forms": [
+    {
+      "form": "denied",
+      "tag": "past"
+    },
+    {
+      "form": "denied",
+      "tag": "pp"
+    },
+    {
+      "form": "denying",
+      "tag": "ing"
+    },
+    {
+      "form": "denies",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dɪˈnaɪ/",
+    "amE": "/dɪˈnaɪ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B2"
+  },
+  "semantic_field": "admission and refusal",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to say that something is not true or that you did not do it",
+      "definition_zh": "否认（说某事不真实，或说自己没做过）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "deny a claim",
+          "deny doing sth",
+          "deny that ...",
+          "deny the accusation"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She denied that she had seen the email.",
+          "zh": "她否认看到过那封邮件。",
+          "context": "职场"
+        },
+        {
+          "en": "He denied taking the money.",
+          "zh": "他否认拿了那笔钱。",
+          "context": "调查"
+        }
+      ],
+      "chunks": [
+        "deny a claim",
+        "deny doing sth",
+        "deny that ..."
+      ],
+      "translation_type": "近义词",
+      "note": "deny 后接动名词或 that 从句：deny taking the money，不说 *deny to take*。否定的是过去做过的事时，deny doing 与 claim not to do 语气不同：前者是「我没做过」，后者是「我声称没做」，后者未必被接受。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to refuse to give someone something that they want or need",
+      "definition_zh": "拒绝给予（不给某人想要或需要的东西）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "deny sb sth",
+          "be denied access",
+          "deny a request",
+          "be denied justice"
+        ]
+      },
+      "examples": [
+        {
+          "en": "They were denied access to the building.",
+          "zh": "他们被拒绝进入那栋楼。",
+          "context": "安保"
+        },
+        {
+          "en": "The court denied his request for a new trial.",
+          "zh": "法院驳回了他重审的请求。",
+          "context": "法律"
+        }
+      ],
+      "chunks": [
+        "deny sb sth",
+        "be denied access",
+        "deny a request"
+      ],
+      "translation_type": "无对应词",
+      "note": "deny 的第二义是「拒绝给予」：deny sb sth（给某人某物被拒），常用于 be denied access / justice。它和 refuse 不同：refuse 直接接不定式或名词（refuse to answer），deny 要两个宾语或被动。"
+    }
+  ],
+  "memory": {
+    "core_image": "一只手把递过来的文件推回去，同时摇头说「不」。",
+    "mnemonic": {
+      "text": "deny 的画面是「伸手把东西推回去，同时摇头说没有」：推回去是「拒绝给」，摇头是「否认事实」。admit 的画面正相反——点头把事实收进来。一个往里收，一个往外推，正好成对。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "refuse",
+        "reject",
+        "contradict"
+      ],
+      "antonyms": [
+        "admit",
+        "confess",
+        "grant"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "denial",
+        "deniable"
+      ],
+      "root_affix": "拉丁语 denegare：de-（否定）＋negare（否认）"
+    },
+    "contrast": [
+      {
+        "with": "admit",
+        "sense_id": "s1",
+        "distinction": "admit 是点头承认事实，deny 是否认事实：He admitted the error 与 He denied the error 正好相反。admit to doing 与 deny doing 后的 to 有无也是常错点——deny 后不加 to。",
+        "l1_interference": "*He denied to take the money.* → He denied taking the money."
+      },
+      {
+        "with": "claim",
+        "sense_id": "s1",
+        "distinction": "claim 是不带证据地说某事是真的（可能被质疑），deny 是说某事不是真的。He claimed he was there 与 He denied he was there 方向相反。两者都不自带证据，只表达说话立场。",
+        "l1_interference": "*He claimed that he was not there.*（想说否认）→ He denied that he was there."
+      },
+      {
+        "with": "refuse",
+        "sense_id": "s2",
+        "distinction": "deny 是「拒绝给」，结构是 deny sb sth 或 be denied sth；refuse 是「拒绝做/不接受」，结构是 refuse to do 或 refuse sth。They denied him access 与 He refused to answer 的句型不能互换。",
+        "l1_interference": "*They refused him access to the building.*（正式「拒绝给予」用 deny）→ They denied him access to the building."
+      },
+      {
+        "with": "acknowledge",
+        "sense_id": "s1",
+        "distinction": "acknowledge 承认某事为真，deny 否认某事为真：The report acknowledges that the data are incomplete 与 The report denies that the data are incomplete 意思正好相反。",
+        "l1_interference": "*The report denied that the data were incomplete.*（想说承认不完整）→ The report acknowledged that the data were incomplete."
+      },
+      {
+        "with": "confess",
+        "sense_id": "s1",
+        "distinction": "confess 是把做过的事说出来（confess to the crime），deny 是矢口否认（deny the crime）。两者方向相反，且 deny 后接动名词不加 to。",
+        "l1_interference": "*He denied to the crime.* → He denied the crime. / He confessed to the crime."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+3+2+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

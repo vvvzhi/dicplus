@@ -1,0 +1,75 @@
+{
+  "headword": "pace",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "跑步时手腕上那个「每公里几分钟」的读数，可以自己快一档慢一档——这个「配速、节奏」的名词是？",
+      "answer": "pace",
+      "distractors": [
+        { "word": "speed", "why_wrong": "speed 是客观测出的快慢数值，不由人调节" },
+        { "word": "race", "why_wrong": "race 是比赛，不是速度节奏" },
+        { "word": "sprint", "why_wrong": "sprint 是那一段全速冲刺，不是可控的节奏" }
+      ],
+      "grading": ["是否给出 pace", "是否体现「可控的节奏」", "是否与 speed 的客观数值义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Run at your own ____ and don't worry about the others.",
+      "answer": "pace",
+      "distractors": [
+        { "word": "speed", "why_wrong": "at your own speed 不是这个固定说法，配速说 pace" },
+        { "word": "pacing", "why_wrong": "your own 后需要名词 pace" },
+        { "word": "paces", "why_wrong": "at your own pace 用单数" }
+      ],
+      "grading": ["at your own pace 的固定搭配", "单数名词", "没有误用 speed"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「领跑者定下很快的节奏，其余人吃力跟上」，用 set the pace。",
+      "answer": "The leader set a fast pace and the rest struggled.",
+      "distractors": [],
+      "grading": ["set the pace 的搭配", "set 的过去式同形", "没有写成 *set a fast speed*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "等面试结果时在走廊里来回走、坐不下来——这个「焦躁踱步」的动词是？",
+      "answer": "pace",
+      "distractors": [
+        { "word": "walk", "why_wrong": "walk 是中性步行，不含焦躁来回走的意思" },
+        { "word": "wander", "why_wrong": "wander 是漫无目的地游走，常带走岔" },
+        { "word": "stroll", "why_wrong": "stroll 是悠闲散步，心情正相反" }
+      ],
+      "grading": ["是否给出 pace", "是否体现「焦躁来回走」", "是否与 walk 的中性义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ up and down while waiting for the results.",
+      "answer": "paced",
+      "distractors": [
+        { "word": "walked", "why_wrong": "walked up and down 只说走动，不含焦躁" },
+        { "word": "pace", "why_wrong": "叙述过去的事，需要过去式 paced" },
+        { "word": "pacing", "why_wrong": "这里需要限定动词，不是分词" }
+      ],
+      "grading": ["pace up and down 的搭配", "过去式 paced", "没有误用 walked"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「面试前她在房间里踱来踱去」，用 pace the room。",
+      "answer": "She paced the room before the interview.",
+      "distractors": [],
+      "grading": ["pace the room 的及物用法", "过去式 paced", "没有写成 *walked the room*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

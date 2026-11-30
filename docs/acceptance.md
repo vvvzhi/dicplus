@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×42 = 476 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×43 = 485 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -415,6 +415,15 @@
 | 搭配边界 | `get used to` `come up to` `fit` | get used to doing 是正在变习惯 vs be used to doing 已习惯、used to do 过去常做；come up to 走近或达到标准 vs come up with 想出、come up 问题出现；fit 尺寸形状合身 vs suit 颜色款式适合、match 两件相配 |
 
 
+扩展集（`tools/batch48.json`）补「相配与竞赛、速度与动作、承认与判断缺口层」。前四十七批后整库所有缺口均为 1。本批按「被引用却查不到」的次数排序，选九个成体系的词：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 相配与竞赛 | `match` `contest` `sprint` | match 是两件并列的东西彼此相配（领带配衬衫），另一义是一场球赛 vs fit 单件吻合、suit 适合人；contest 有规则有评委打分（演讲、烘焙）vs competition 最泛还能指市场争夺、race 只比谁快；sprint 只是比赛里那一段全速冲刺，the final sprint decided the race 主宾不能对调 |
+| 速度与动作 | `pace` `wander` `tie` | pace 是可控的步速节奏（set the pace）vs speed 是客观数值；动词 pace 是焦躁踱步 vs walk 中性步行；wander 漫无目的、会走岔（wander off）vs stroll 路线明确的悠闲散步；tie 三义：打平 / 用绳拴住 / 领带与平局，draw 只在平局义上同义 |
+| 承认与判断 | `confess` `deny` `acknowledge` | acknowledge 最中性、可指确认收到与公开致谢 vs admit 常带不情愿 vs confess 专认自己的错事、语气最重；deny 是整条线的反方向（否认事实、拒绝给予），后接动名词不加 to |
+
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -488,6 +497,7 @@ node tools/sample.js --list tools/batch44.json --min-coverage 100  # 第四十�
 node tools/sample.js --list tools/batch45.json --min-coverage 100  # 第四十五批同样卡 100%
 node tools/sample.js --list tools/batch46.json --min-coverage 100  # 第四十六批同样卡 100%
 node tools/sample.js --list tools/batch47.json --min-coverage 100  # 第四十七批同样卡 100%
+node tools/sample.js --list tools/batch48.json --min-coverage 100  # 第四十八批同样卡 100%
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -638,14 +648,14 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`、`tools/batch22.json`、`tools/batch23.json`、`tools/batch24.json`、`tools/batch25.json`、`tools/batch26.json`、`tools/batch27.json`、`tools/batch28.json`、`tools/batch29.json`、`tools/batch30.json`、`tools/batch31.json`、`tools/batch32.json`、`tools/batch33.json`、`tools/batch34.json`、`tools/batch35.json`、`tools/batch36.json`、`tools/batch37.json`、`tools/batch38.json`、`tools/batch39.json`、`tools/batch40.json`、`tools/batch41.json`、`tools/batch42.json`、`tools/batch43.json`、`tools/batch44.json`、`tools/batch45.json`、`tools/batch46.json`、`tools/batch47.json`）
+- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`、`tools/batch22.json`、`tools/batch23.json`、`tools/batch24.json`、`tools/batch25.json`、`tools/batch26.json`、`tools/batch27.json`、`tools/batch28.json`、`tools/batch29.json`、`tools/batch30.json`、`tools/batch31.json`、`tools/batch32.json`、`tools/batch33.json`、`tools/batch34.json`、`tools/batch35.json`、`tools/batch36.json`、`tools/batch37.json`、`tools/batch38.json`、`tools/batch39.json`、`tools/batch40.json`、`tools/batch41.json`、`tools/batch42.json`、`tools/batch43.json`、`tools/batch44.json`、`tools/batch45.json`、`tools/batch46.json`、`tools/batch47.json`、`tools/batch48.json`）
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0
 - [ ] `srs_seed` 与 `difficulty` 推导偏离 warning = 0
 - [ ] 近义组辨析双向对称：`validate` 无「辨析不对称」告警
 - [ ] 多义词每个义项都有专属负迁移提示：无「没有专属的负迁移提示」告警
-- [ ] 每份词表单独抽检 100%：验收集、`batch2.json`～`batch47.json` 全部通过
+- [ ] 每份词表单独抽检 100%：验收集、`batch2.json`～`batch48.json` 全部通过
 
 ### 多义词的易错提示必须按义项分开
 

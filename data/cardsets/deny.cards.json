@@ -1,0 +1,75 @@
+{
+  "headword": "deny",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "被问到那封邮件时摇头说「我没看过」——这个「否认事实」的动词是？",
+      "answer": "deny",
+      "distractors": [
+        { "word": "admit", "why_wrong": "admit 是承认，方向正好相反" },
+        { "word": "confess", "why_wrong": "confess 是坦白自己的错，方向相反" },
+        { "word": "refuse", "why_wrong": "refuse 是拒绝做某事，不是否认一个事实" }
+      ],
+      "grading": ["是否给出 deny", "是否体现「否认事实」", "是否与 admit 的反向义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ taking the money.",
+      "answer": "denied",
+      "distractors": [
+        { "word": "deny", "why_wrong": "叙述过去的事，需要过去式 denied" },
+        { "word": "denying", "why_wrong": "这里需要限定动词，不是分词" },
+        { "word": "refused", "why_wrong": "refuse 要接 to do，不接动名词表示否认" }
+      ],
+      "grading": ["deny doing sth 的结构", "过去式 denied", "没有写成 *denied to take*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她否认看到过那封邮件」，用 deny that 从句。",
+      "answer": "She denied that she had seen the email.",
+      "distractors": [],
+      "grading": ["deny that 从句", "从句用过去完成时", "没有写成 *denied to see*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "法院驳回重审请求，或保安把来客拦在门外——这种「拒绝给予」用哪个动词？",
+      "answer": "deny",
+      "distractors": [
+        { "word": "refuse", "why_wrong": "refuse 是拒绝做某事，结构是 refuse to do" },
+        { "word": "decline", "why_wrong": "decline 是婉拒邀请或提议，不能带双宾语表示拒绝给予" },
+        { "word": "admit", "why_wrong": "admit 是准许进入，方向正好相反" }
+      ],
+      "grading": ["是否给出 deny", "是否体现「拒绝给予」", "是否与 refuse 的句型区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "They were ____ access to the building.",
+      "answer": "denied",
+      "distractors": [
+        { "word": "refused", "why_wrong": "refuse sb sth 口语能说，正式「拒绝给予」用 be denied sth" },
+        { "word": "deny", "why_wrong": "were 后需要过去分词 denied" },
+        { "word": "denying", "why_wrong": "这里需要过去分词构成被动" }
+      ],
+      "grading": ["be denied sth 的被动结构", "过去分词 denied", "没有误用 refused"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「法院驳回了他重审的请求」，用 deny a request。",
+      "answer": "The court denied his request for a new trial.",
+      "distractors": [],
+      "grading": ["deny a request 的搭配", "过去式 denied", "没有写成 *refused his request*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

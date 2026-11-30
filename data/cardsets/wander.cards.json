@@ -1,0 +1,75 @@
+{
+  "headword": "wander",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "没看地图就在老城里随便挑路走，最后连回旅馆的路都找不着——这个动词是？",
+      "answer": "wander",
+      "distractors": [
+        { "word": "stroll", "why_wrong": "stroll 是路线清楚、心情放松的散步，不会走丢" },
+        { "word": "walk", "why_wrong": "walk 是中性步行，不含漫无目的的意思" },
+        { "word": "pace", "why_wrong": "pace 是焦躁地来回踱步，不是探索" }
+      ],
+      "grading": ["是否给出 wander", "是否体现「没有固定路线、可能走岔」", "是否与 stroll 的路线明确义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We ____ around the old town for hours and lost our way.",
+      "answer": "wandered",
+      "distractors": [
+        { "word": "strolled", "why_wrong": "stroll 是路线清楚、心情放松的散步，不会走丢" },
+        { "word": "wander", "why_wrong": "叙述过去的事，需要过去式 wandered" },
+        { "word": "wandering", "why_wrong": "这里需要限定动词，不是分词" }
+      ],
+      "grading": ["wander around 的搭配", "过去式 wandered", "与 stroll 的语义差别"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「那孩子走开去，结果迷路了」，用 wander off。",
+      "answer": "The child wandered off and got lost.",
+      "distractors": [],
+      "grading": ["wander off 的搭配", "过去式 wandered", "没有写成 *walked off and got lost*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "开会时你盯着投影却在想晚饭，回过神来发现漏了一页——描述这种「走神」的动词是？",
+      "answer": "wander",
+      "distractors": [
+        { "word": "walk", "why_wrong": "walk 只说用脚步行，不能写心思走神" },
+        { "word": "pace", "why_wrong": "pace 是身体来回走，不是心思跑开" },
+        { "word": "stroll", "why_wrong": "stroll 是散步，不能描述注意力" }
+      ],
+      "grading": ["是否给出 wander", "是否体现「注意力离开话题」", "是否知道主语可以是 mind"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Sorry, my mind ____ for a moment.",
+      "answer": "wandered",
+      "distractors": [
+        { "word": "walked", "why_wrong": "my mind walked 不成立，心思走神用 wandered" },
+        { "word": "wander", "why_wrong": "叙述刚才的事，需要过去式 wandered" },
+        { "word": "wandering", "why_wrong": "这里需要限定动词，不是分词" }
+      ],
+      "grading": ["my mind wandered 的固定说法", "过去式 wandered", "没有误用 walked"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「讨论跑题了」，用 wander off the topic。",
+      "answer": "The discussion wandered off the topic.",
+      "distractors": [],
+      "grading": ["wander off the topic 的搭配", "过去式 wandered", "没有写成 *walked off the topic*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

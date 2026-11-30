@@ -1,0 +1,179 @@
+{
+  "headword": "acknowledge",
+  "pos_forms": [
+    {
+      "form": "acknowledged",
+      "tag": "past"
+    },
+    {
+      "form": "acknowledged",
+      "tag": "pp"
+    },
+    {
+      "form": "acknowledging",
+      "tag": "ing"
+    },
+    {
+      "form": "acknowledges",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əkˈnɒl.ɪdʒ/",
+    "amE": "/əkˈnɑː.lɪdʒ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "admission and acknowledgement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to accept or admit that a fact, situation, or person's claim is true",
+      "definition_zh": "承认（中性地认可某件事是真的或某人的说法成立）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "acknowledge a fact",
+          "acknowledge that ...",
+          "be acknowledged as",
+          "widely acknowledged"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The report acknowledges that the data are incomplete.",
+          "zh": "报告承认数据不完整。",
+          "context": "学术"
+        },
+        {
+          "en": "She is widely acknowledged as an expert in the field.",
+          "zh": "她被公认为该领域的专家。",
+          "context": "评价"
+        }
+      ],
+      "chunks": [
+        "acknowledge a fact",
+        "acknowledge that ...",
+        "be acknowledged as"
+      ],
+      "translation_type": "近义词",
+      "note": "acknowledge 是中性、常带书面语色彩地「承认某件事是真的」，不带不情愿，也不要求认错。admit 常有不情愿的意味，confess 专认自己的错事。The report acknowledges that the data are incomplete 只是指出事实。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to tell someone that you have received or noticed something",
+      "definition_zh": "确认收到、致谢（告知对方已收到或注意到）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "acknowledge receipt",
+          "acknowledge an email",
+          "acknowledge a gift",
+          "acknowledge sb's help"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please acknowledge receipt of this email.",
+          "zh": "请确认收到这封邮件。",
+          "context": "邮件"
+        },
+        {
+          "en": "He acknowledged her help in the preface.",
+          "zh": "他在序言里对她的帮助致谢。",
+          "context": "出版"
+        }
+      ],
+      "chunks": [
+        "acknowledge receipt",
+        "acknowledge an email",
+        "acknowledge sb's help"
+      ],
+      "translation_type": "无对应词",
+      "note": "acknowledge 的第二义是「确认收到」或「公开致谢」，常见于邮件与学术论文。acknowledge receipt 是固定说法；中文「确认收到」不写「承认收到」。它不带 admit 的不情愿，也不带 confess 的认错。"
+    }
+  ],
+  "memory": {
+    "core_image": "邮件里点一下「已读回执」。",
+    "mnemonic": {
+      "text": "acknowledge 的画面是「点已读回执」：把收到的东西登记下来，于是有了「确认收到」和「公开致谢」；再往前一步，把一件事登记为「真的」，就是中性承认。admit 是点头但不情愿，confess 是低头认错——acknowledge 只是平静地签字画押。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "admit",
+        "recognise",
+        "confirm"
+      ],
+      "antonyms": [
+        "deny",
+        "ignore"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "acknowledgement",
+        "acknowledged"
+      ],
+      "root_affix": "acknowledge = ac-（加强）＋knowledge（知道），「使知道」→ 认可、确认"
+    },
+    "contrast": [
+      {
+        "with": "admit",
+        "sense_id": "s1",
+        "distinction": "acknowledge 是中性、常带书面语色彩地承认事实（acknowledge that the data are incomplete）；admit 常带不情愿的语气（admit a mistake）。认错两者都行，承认一个中性事实更常用 acknowledge。",
+        "l1_interference": "*He confessed that he had never been there.*（中性承认事实，语气过重）→ He acknowledged that he had never been there."
+      },
+      {
+        "with": "confess",
+        "sense_id": "s1",
+        "distinction": "confess 专指坦白自己做过的错事、语气重（confess to a crime）；acknowledge 只是承认一个说法成立，可以是别人的成果（be acknowledged as an expert）。说自己犯罪用 confess，说别人公认用 acknowledge。",
+        "l1_interference": "*She is confessed as an expert in the field.* → She is widely acknowledged as an expert in the field."
+      },
+      {
+        "with": "deny",
+        "sense_id": "s1",
+        "distinction": "acknowledge 承认某事为真，deny 否认某事为真：The report acknowledges that the data are incomplete 与 The report denies that the data are incomplete 意思正好相反。",
+        "l1_interference": "*The report denied that the data were incomplete.*（想说承认不完整）→ The report acknowledged that the data were incomplete."
+      },
+      {
+        "with": "admit",
+        "sense_id": "s2",
+        "distinction": "acknowledge 的第二义是「确认收到」或「公开致谢」（acknowledge receipt / acknowledge sb's help）；admit 只表示承认事实，不能用来写邮件回执或论文致谢。",
+        "l1_interference": "*Please admit receipt of this email.* → Please acknowledge receipt of this email."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+4+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d，因拼写长取 2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

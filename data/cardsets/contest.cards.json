@@ -1,0 +1,75 @@
+{
+  "headword": "contest",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "三位选手站在讲台上，评委举牌打分，按规则评出名次——这个「比赛」的名词是？",
+      "answer": "contest",
+      "distractors": [
+        { "word": "race", "why_wrong": "race 只比谁更快或先到" },
+        { "word": "match", "why_wrong": "match 多指双方在场地里的体育较量" },
+        { "word": "competition", "why_wrong": "competition 更泛指，评委打分这一场用 contest 更准" }
+      ],
+      "grading": ["是否给出 contest", "是否体现「有评委按规则打分」", "是否与 race 的速度义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She entered a speech ____ at school.",
+      "answer": "contest",
+      "distractors": [
+        { "word": "race", "why_wrong": "演讲不是比速度，不能用 race" },
+        { "word": "match", "why_wrong": "match 指双方对打的体育比赛" },
+        { "word": "contests", "why_wrong": "a 后需要单数名词" }
+      ],
+      "grading": ["a speech contest 的搭配", "单数名词", "没有误用 race"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「那场烘焙比赛由三位厨师评审」，用 contest 作名词。",
+      "answer": "The baking contest was judged by three chefs.",
+      "distractors": [],
+      "grading": ["contest 作名词", "be judged by 的被动结构", "没有写成 *baking competition was judged*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "律师对一份已经下来的裁决正式提出异议，要求在法庭上重新审——这个动词是？",
+      "answer": "contest",
+      "distractors": [
+        { "word": "compete", "why_wrong": "compete 是不及物的竞争，不能带 decision 作宾语" },
+        { "word": "deny", "why_wrong": "deny 是否认事实，不是对裁决正式提异议" },
+        { "word": "refuse", "why_wrong": "refuse 是拒绝做某事，不接 a decision 表示质疑" }
+      ],
+      "grading": ["是否给出 contest", "是否体现「正式提出异议」", "是否知道它是及物动词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The lawyer ____ the decision in court.",
+      "answer": "contested",
+      "distractors": [
+        { "word": "competed", "why_wrong": "compete 不及物，要加 with 或 for" },
+        { "word": "contest", "why_wrong": "叙述过去的事，需要过去式 contested" },
+        { "word": "contesting", "why_wrong": "这里需要限定动词，不是分词" }
+      ],
+      "grading": ["contest a decision 的搭配", "过去式 contested", "没有误用 compete"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「三支队伍争夺冠军」，用 contest 的动词义。",
+      "answer": "Three teams contested the championship.",
+      "distractors": [],
+      "grading": ["contest 直接接宾语", "过去式 contested", "没有写成 *contested for the championship*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

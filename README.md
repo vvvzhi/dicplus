@@ -87,6 +87,7 @@ tools/batch44.json           扩展集词表（9 词 / 3 维度：拼写与书�
 tools/batch45.json           扩展集词表（9 词 / 3 维度：运动与竞速、词性转换、认知与相遇）
 tools/batch46.json           扩展集词表（9 词 / 3 维度：接受与获得、听说与学习、适合与速度）
 tools/batch47.json           扩展集词表（9 词 / 3 维度：认知与了解、交往与制度、搭配边界）
+tools/batch48.json           扩展集词表（9 词 / 3 维度：相配与竞赛、速度与动作、承认与判断）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -142,6 +143,7 @@ node tools/sample.js --list tools/batch44.json --min-coverage 100  # 第四十�
 node tools/sample.js --list tools/batch45.json --min-coverage 100  # 第四十五批 9 词
 node tools/sample.js --list tools/batch46.json --min-coverage 100  # 第四十六批 9 词
 node tools/sample.js --list tools/batch47.json --min-coverage 100  # 第四十七批 9 词
+node tools/sample.js --list tools/batch48.json --min-coverage 100  # 第四十八批 9 词
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
@@ -153,9 +155,9 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样四十九条：`npm test`、
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样五十条：`npm test`、
 `npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检、batch36 抽检、batch37 抽检、batch38 抽检、batch39 抽检、batch40 抽检、batch41 抽检、batch42 抽检、batch43 抽检、batch44 抽检、batch45 抽检、batch46 抽检、batch47 抽检。每份词表各自卡 100%——第一份
+batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检、batch36 抽检、batch37 抽检、batch38 抽检、batch39 抽检、batch40 抽检、batch41 抽检、batch42 抽检、batch43 抽检、batch44 抽检、batch45 抽检、batch46 抽检、batch47 抽检、batch48 抽检。每份词表各自卡 100%——第一份
 写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 记忆原理 → 实现映射
@@ -177,7 +179,7 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 | 提取强度 | 保留率只用「毕业后」的作答计算 | `stats.js: isRetrievalAttempt` |
 | 遗忘诊断 | `lapses ≥ 4` 进顽固名单，回指记忆策略 | `stats.js: collectLeeches` |
 
-## 设计取舍（六十处值得注意的地方）
+## 设计取舍（六十一处值得注意的地方）
 
 1. **schema 是结构的唯一事实源。** `src/schema.js` 是一个百余行的 JSON Schema 子集校验器，
    而 `validate.js` 不再手写结构判断。之前两边各写一份，结果 `queue.js` 已经在读
@@ -927,6 +929,32 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
      `A stranger came up to me ...` 仍被判「答案没出现词头」，因为校验器只看实词 `come`
      与 `up`（`to` 是功能词）；改成将来时的 `will come up to you` 让整条短语原形出现在
      答案里才过关。**答案里带出词头，卡才真的属于这个词。**
+
+
+61. **「配」「比」「认」三组词各有一道分界线** 第四十八批补相配与竞赛、速度与动作、
+     承认与判断。这批是从「被引用却查不到」的缺口里按次数排出来的：`match` 被
+     `fit` / `suit` / `complement` 五处引用却一直没建档，`sprint` 被 `jog` / `run` / `race`
+     引用四次，`confess` / `deny` / `acknowledge` 则是 `admit` / `claim` 的正反两端。
+     第一条是**「配」要看主语是几件东西**：`match` 是两件并列的东西彼此相配（领带配衬衫），
+     主语与宾语都是物；`fit` 是一件东西和人或者孔位吻合（鞋合脚、钥匙开锁）；
+     `suit` 是一件东西配不配得上某个人（颜色适合你）。三条都译成「合适」，
+     但主语的个数与性质完全不同，这是本组最容易被中文「合适」抹平的地方。
+     第二条是**「比」要看有没有评委和有没有对手**：`contest` 是有规则、有评委打分的比赛
+     （演讲、烘焙），`match` 是双方在场地里对打的一场球赛，`race` 只比谁更快或先到，
+     `competition` 最泛、还能指市场上无形的争夺。`sprint` 则根本不是一个层级的词——
+     它只是比赛里那一段全速冲刺，所以「最后冲刺决定比赛」是 The final sprint decided
+     the race，主宾绝不能对调。第三条是**「承认」是一个光谱，从轻到重排开**：
+     `acknowledge` 最中性、常带书面语色彩，只是把一件事登记为真（The report
+     acknowledges that the data are incomplete），还能引申为「确认收到」与「公开致谢」；
+     `admit` 常带不情愿（admit a mistake）；`confess` 最重，专指坦白自己做的错事
+     （confess to a crime）；`deny` 则站在整条线的反方向，是否认。**同一批里
+     `admit` 被拆成「承认」与「准许进入」两个义项**——它的第二个义项几乎只活在
+     `be admitted to hospital / university` 这个被动结构里，中文「入院」「录取」
+     是两个词，英文共用一个动词，靠 `to` 后面的场所判断。第四条是**多义项必须配多组辨析**：
+     `contest` 的名词义对 `competition` / `race`，动词义对 `compete`（及物 vs 不及物）；
+     `pace` 的名词义对 `speed`（可控节奏 vs 客观数值），动词义对 `walk`（焦躁踱步 vs 中性步行）；
+     `tie` 的三个义项分别是平局、拴系、领带/绳结/平局，各配一条负迁移。
+     只写一条通用辨析，答案页就会把「领带」的提示发到「打平」的卡上。
 
 
 ## 扩展方向

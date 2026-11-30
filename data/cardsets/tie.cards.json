@@ -1,0 +1,110 @@
+{
+  "headword": "tie",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "终场哨响，记分牌上两个数字一模一样，谁也没赢——这个表示「打平」的动词是？",
+      "answer": "tie",
+      "distractors": [
+        { "word": "match", "why_wrong": "match 是「相配」或「一场比赛」，不表示分数相同" },
+        { "word": "win", "why_wrong": "win 是有胜负，与打平正相反" },
+        { "word": "lose", "why_wrong": "lose 是输，同分时谁也没输" }
+      ],
+      "grading": ["是否给出 tie", "是否体现「双方同分」", "是否知道 draw 是英式同义词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The two teams ____ 2–2 in the final.",
+      "answer": "tied",
+      "distractors": [
+        { "word": "won", "why_wrong": "2–2 是双方同分，不能说 won" },
+        { "word": "tie", "why_wrong": "叙述过去的事，需要过去式 tied" },
+        { "word": "tying", "why_wrong": "这里需要限定动词，不是分词" }
+      ],
+      "grading": ["tie 2–2 的比分搭配", "过去式 tied", "没有误用 won"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「两人并列第一，所以都拿了金牌」，用 tie for first place。",
+      "answer": "They tied for first place, so both got gold.",
+      "distractors": [],
+      "grading": ["tie for first place 的搭配", "过去式 tied", "没有写成 *tied first place*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "上岸前用绳子把船固定在树上，打了个结——这个「系、拴」的动词是？",
+      "answer": "tie",
+      "distractors": [
+        { "word": "fasten", "why_wrong": "fasten 泛指固定，可以用扣子夹子，不一定是打结" },
+        { "word": "hold", "why_wrong": "hold 是此刻攥着，不是用绳固定" },
+        { "word": "keep", "why_wrong": "keep 是持续留存，不表示拴住" }
+      ],
+      "grading": ["是否给出 tie", "是否体现「用绳打结固定」", "是否与 fasten 的泛指固定区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ the boat to the tree before getting in.",
+      "answer": "tied",
+      "distractors": [
+        { "word": "tie", "why_wrong": "叙述过去的事，需要过去式 tied" },
+        { "word": "tying", "why_wrong": "这里需要限定动词，不是分词" },
+        { "word": "fastened", "why_wrong": "拴船用绳打结，用 tied 更准" }
+      ],
+      "grading": ["tie sth to sth 的搭配", "过去式 tied", "介词用 to"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「跑之前把鞋带系好」，用 tie your shoelaces。",
+      "answer": "Tie your shoelaces before you run.",
+      "distractors": [],
+      "grading": ["tie your shoelaces 的搭配", "祈使句用原形", "没有写成 *fasten your shoelaces*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "面试那天脖子上那条蓝色布条，或者比赛记分牌上相同的两个数字——这个名词是？",
+      "answer": "tie",
+      "distractors": [
+        { "word": "fasten", "why_wrong": "fasten 只有动词，不能作名词" },
+        { "word": "draw", "why_wrong": "draw 的平局义偏英式，领带义它没有" },
+        { "word": "match", "why_wrong": "match 是比赛本身，不是领带或同分结果" }
+      ],
+      "grading": ["是否给出 tie", "是否知道名词横跨领带与平局", "是否与 fasten 的词性区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He wore a blue ____ to the interview.",
+      "answer": "tie",
+      "distractors": [
+        { "word": "tied", "why_wrong": "tied 是动词过去式或分词，不是名词" },
+        { "word": "tying", "why_wrong": "tying 是动名词，不指领带" },
+        { "word": "fasten", "why_wrong": "fasten 是动词，不能作名词" }
+      ],
+      "grading": ["wear a tie 的搭配", "名词单数", "没有把动词形式当名词用"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说「比赛以平局收场」，用 end in a tie。",
+      "answer": "The game ended in a tie.",
+      "distractors": [],
+      "grading": ["end in a tie 的固定搭配", "过去式 ended", "没有写成 *ended in a draw*（英式说法，本题练 tie）"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "headword": "confess",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "审讯室里低头把做过的错事一件件说出来，语气比「承认」重——这个动词是？",
+      "answer": "confess",
+      "distractors": [
+        { "word": "admit", "why_wrong": "admit 是中性承认，可以只是承认一个事实" },
+        { "word": "acknowledge", "why_wrong": "acknowledge 中性且书面，不带认罪的重量" },
+        { "word": "deny", "why_wrong": "deny 是否认，方向正好相反" }
+      ],
+      "grading": ["是否给出 confess", "是否体现「坦白自己的错事」", "是否与 admit 的中性义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ to the crime after two hours of questioning.",
+      "answer": "confessed",
+      "distractors": [
+        { "word": "denied", "why_wrong": "deny 是否认，且不接 to：deny the crime，不是 *deny to the crime*" },
+        { "word": "confess", "why_wrong": "叙述过去的事，需要过去式 confessed" },
+        { "word": "confessing", "why_wrong": "这里需要限定动词，不是分词" }
+      ],
+      "grading": ["confess to sth 的搭配", "过去式 confessed", "to 是介词"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我得坦白，我把你生日忘了」，用 confess that。",
+      "answer": "I have to confess that I forgot your birthday.",
+      "distractors": [],
+      "grading": ["confess that 从句", "have to 后接原形", "没有写成 *confess to forget*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

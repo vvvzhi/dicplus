@@ -1,0 +1,175 @@
+{
+  "headword": "contest",
+  "pos_forms": [
+    {
+      "form": "contests",
+      "tag": "plural"
+    },
+    {
+      "form": "contested",
+      "tag": "past"
+    },
+    {
+      "form": "contested",
+      "tag": "pp"
+    },
+    {
+      "form": "contesting",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈkɒn.test/",
+    "amE": "/ˈkɑː.test/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "contests and rivalry",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a competition in which people are judged by rules, often with scores or prizes",
+      "definition_zh": "比赛、竞赛（有明确规则、常由评委打分或颁奖的活动）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": [
+          "enter a contest",
+          "win a contest",
+          "a speech contest",
+          "a contests judge"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She entered a speech contest at school.",
+          "zh": "她参加了学校的演讲比赛。",
+          "context": "校园"
+        },
+        {
+          "en": "The baking contest was judged by three chefs.",
+          "zh": "那场烘焙比赛由三位厨师评审。",
+          "context": "活动"
+        }
+      ],
+      "chunks": [
+        "enter a contest",
+        "win a contest",
+        "a speech contest"
+      ],
+      "translation_type": "近义词",
+      "note": "contest 常指有规则、有评委打分的比赛（演讲、歌唱、烘焙）；competition 更通用，还能指市场上无形的竞争（fierce competition for customers）。商业争夺不能用 contest。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to compete for something or to challenge a decision or claim",
+      "definition_zh": "争夺、质疑（争取某物；或正式反对一项决定、说法）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "contest a title",
+          "contest a decision",
+          "contest an election",
+          "contest the claim"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Three teams contested the championship.",
+          "zh": "三支队伍争夺冠军。",
+          "context": "体育"
+        },
+        {
+          "en": "The lawyer contested the decision in court.",
+          "zh": "律师在法庭上质疑那项裁决。",
+          "context": "法律"
+        }
+      ],
+      "chunks": [
+        "contest a title",
+        "contest a decision",
+        "contest an election"
+      ],
+      "translation_type": "近义词",
+      "note": "动词 contest 直接接宾语：contest a decision 是正式提出异议，不加 against（*contest against a decision* 错）。作「争夺」讲时主语是参赛者或竞选人，语气比 compete 更正式。"
+    }
+  ],
+  "memory": {
+    "core_image": "讲台上三位选手对着打分牌，评委举起写着分数的牌子。",
+    "mnemonic": {
+      "text": "contest 的画面是「有评委举牌打分的比赛」：con-（一起）＋test（检验），大家在同一套规则下被检验。competition 没有评委也行——市场上的竞争没人打分，所以只能用 competition。动词 contest a decision 是「把裁决拿来重新检验」。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "competition",
+        "tournament",
+        "challenge"
+      ],
+      "antonyms": [
+        "cooperation"
+      ],
+      "hyponyms": [
+        "race"
+      ],
+      "derivatives": [
+        "contestant",
+        "contested"
+      ],
+      "root_affix": "拉丁语 contestari：con-（一起）＋testari（作证、检验）"
+    },
+    "contrast": [
+      {
+        "with": "competition",
+        "sense_id": "s1",
+        "distinction": "contest 常指有规则、有评委打分的活动（a singing contest）；competition 更通用，还可指市场上无形的争夺（fierce competition for customers）。商业竞争只能用 competition。",
+        "l1_interference": "*There is fierce contest for customers.* → There is fierce competition for customers."
+      },
+      {
+        "with": "race",
+        "sense_id": "s1",
+        "distinction": "contest 是评委按规则打分的比赛（演讲、歌唱）；race 只比速度或谁先到。演讲比赛用 contest 或 competition，不用 race。",
+        "l1_interference": "*She won the speech race.* → She won the speech contest."
+      },
+      {
+        "with": "compete",
+        "sense_id": "s2",
+        "distinction": "contest 作动词是及物的：contest a decision / contest a title，直接接宾语；compete 是不及物的，只能 compete with sb / compete for sth。想说「和三队争夺冠军」用 compete with three teams for the title，不用 *contest with*。",
+        "l1_interference": "*Three teams contested with each other for the championship.* → Three teams competed with each other for the championship."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+3+2+3+3)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d，因名词动词重音不同取 2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

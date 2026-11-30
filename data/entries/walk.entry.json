@@ -1,13 +1,31 @@
 {
   "headword": "walk",
   "pos_forms": [
-    { "form": "walked", "tag": "past" },
-    { "form": "walked", "tag": "pp" },
-    { "form": "walks", "tag": "3sg" },
-    { "form": "walking", "tag": "ing" }
+    {
+      "form": "walked",
+      "tag": "past"
+    },
+    {
+      "form": "walked",
+      "tag": "pp"
+    },
+    {
+      "form": "walks",
+      "tag": "3sg"
+    },
+    {
+      "form": "walking",
+      "tag": "ing"
+    }
   ],
-  "phonetics": { "brE": "/wɔːk/", "amE": "/wɔːk/" },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "phonetics": {
+    "brE": "/wɔːk/",
+    "amE": "/wɔːk/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "movement and force",
   "senses": [
     {
@@ -16,16 +34,36 @@
       "is_prototype": true,
       "definition_en": "to move on foot at a moderate pace, with at least one foot always on the ground",
       "definition_zh": "走、步行（双脚交替，始终有一只脚着地）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "不及物",
-        "colligation": ["walk to work", "walk fast", "walk the dog", "go for a walk"]
+        "colligation": [
+          "walk to work",
+          "walk fast",
+          "walk the dog",
+          "go for a walk"
+        ]
       },
       "examples": [
-        { "en": "I walked fast to catch the train, but didn't run.", "zh": "我快步走去赶火车，但没跑。", "context": "出行" },
-        { "en": "We walked the dog around the park.", "zh": "我们牵着狗在公园里遛了一圈。", "context": "日常" }
+        {
+          "en": "I walked fast to catch the train, but didn't run.",
+          "zh": "我快步走去赶火车，但没跑。",
+          "context": "出行"
+        },
+        {
+          "en": "We walked the dog around the park.",
+          "zh": "我们牵着狗在公园里遛了一圈。",
+          "context": "日常"
+        }
       ],
-      "chunks": ["walk to work", "walk fast", "walk the dog", "go for a walk"],
+      "chunks": [
+        "walk to work",
+        "walk fast",
+        "walk the dog",
+        "go for a walk"
+      ],
       "translation_type": "近义词",
       "note": "walk 始终有一只脚着地；run 在每一步之间双脚同时离地。这是定义上的分界，不是快慢问题——走得再快也不算 run。"
     }
@@ -38,10 +76,23 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["stroll", "pace", "step"],
-      "antonyms": ["run", "drive"],
-      "hyponyms": ["stroll", "march"],
-      "derivatives": ["walker", "walking"],
+      "synonyms": [
+        "stroll",
+        "pace",
+        "step"
+      ],
+      "antonyms": [
+        "run",
+        "drive"
+      ],
+      "hyponyms": [
+        "stroll",
+        "march"
+      ],
+      "derivatives": [
+        "walker",
+        "walking"
+      ],
       "root_affix": "walk（走，古英语 wealcan）"
     },
     "contrast": [
@@ -56,14 +107,39 @@
         "sense_id": "s1",
         "distinction": "stroll 是悠闲地散步、没有目的地；walk 是中性的「走」，可以赶路。赶时间快走用 walk fast，不能用 stroll。",
         "l1_interference": "*We strolled fast to catch the train.* → We walked fast to catch the train."
+      },
+      {
+        "with": "pace",
+        "sense_id": "s1",
+        "distinction": "pace 作名词报的是「走或跑得多快」这个数值（set the pace），walk 是「步行」这个动作本身。说「快走」是 walk fast，不能说 pace fast。",
+        "l1_interference": "*We paced fast to catch the train.* → We walked fast to catch the train."
+      },
+      {
+        "with": "wander",
+        "sense_id": "s1",
+        "distinction": "wander 的名词义走神或走路义「漫游」都含「偏离路线」的意思；walk 只是中性步行。my mind wandered 是走神，不能写成 *my mind walked*。",
+        "l1_interference": "*Sorry, my mind walked for a moment.* → Sorry, my mind wandered for a moment."
       }
     ],
-    "difficulty": { "frequency": 1, "concreteness": 1, "spelling": 1, "semantic_transparency": 2, "interference": 4, "polysemy": 3 },
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 1,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
     "srs_seed": {
       "initial_stability": 2.5,
       "initial_difficulty": 2.8,
       "derivation": "mean=(1+1+1+2+4+3)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
     }
   },
-  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
 }

@@ -1,0 +1,134 @@
+{
+  "headword": "confess",
+  "pos_forms": [
+    {
+      "form": "confessed",
+      "tag": "past"
+    },
+    {
+      "form": "confessed",
+      "tag": "pp"
+    },
+    {
+      "form": "confessing",
+      "tag": "ing"
+    },
+    {
+      "form": "confesses",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kənˈfes/",
+    "amE": "/kənˈfes/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "admission and confession",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to admit that you have done something wrong, especially a crime or a serious fault",
+      "definition_zh": "坦白、供认（承认自己做过的错事，语气较重）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "confess a crime",
+          "confess to doing sth",
+          "confess that ...",
+          "confess to the police"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He confessed to the crime after two hours of questioning.",
+          "zh": "讯问两小时后他供认了罪行。",
+          "context": "司法"
+        },
+        {
+          "en": "I have to confess that I forgot your birthday.",
+          "zh": "我得坦白，我把你生日忘了。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "confess a crime",
+        "confess to doing sth",
+        "confess that ..."
+      ],
+      "translation_type": "近义词",
+      "note": "confess 是坦白自己做错的事，语气比 admit 重、常带宗教或法律色彩；confess to doing sth 的 to 是介词，后接动名词（*confess to do* 错）。承认一个中性事实（如「我没去过那儿」）只能用 admit，不用 confess。"
+    }
+  ],
+  "memory": {
+    "core_image": "审讯室里，嫌疑人低下头，把做过的事一件件说出来。",
+    "mnemonic": {
+      "text": "confess 的画面是「认罪现场」：说话人把自己做过的错事交出去，所以语气重、常配警方或教堂。admit 的画面只是「点头认一个事实」，可以是天气错报这样的小事。中文「承认」两义通吃，英文看是不是认自己的错。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "admit",
+        "own up",
+        "acknowledge"
+      ],
+      "antonyms": [
+        "deny"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "confession",
+        "confessor"
+      ],
+      "root_affix": "拉丁语 confiteri：con-（完全）＋fateri（说、承认）"
+    },
+    "contrast": [
+      {
+        "with": "admit",
+        "sense_id": "s1",
+        "distinction": "confess 是坦白自己做错的事，语气更重、常带宗教或法律色彩；admit 是中性承认，可以只是承认一个事实。认错两者都行，承认「我没去过」这种事实只能用 admit。",
+        "l1_interference": "*He confessed that he had never been there.*（语气过重）→ He admitted that he had never been there."
+      },
+      {
+        "with": "deny",
+        "sense_id": "s1",
+        "distinction": "confess 是把做过的事说出来，deny 是矢口否认做过：He confessed to the crime 与 He denied the crime 正好相反。deny doing sth 的 deny 后接动名词，不加 to。",
+        "l1_interference": "*He denied to the crime.* → He denied the crime. / He confessed to the crime."
+      },
+      {
+        "with": "acknowledge",
+        "sense_id": "s1",
+        "distinction": "confess 专指坦白自己做过的错事、语气重；acknowledge 只是承认一个说法成立，可以是别人的成果（be acknowledged as an expert）。说自己犯罪用 confess，说别人公认用 acknowledge。",
+        "l1_interference": "*She is confessed as an expert in the field.* → She is widely acknowledged as an expert in the field."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+3+2+4+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

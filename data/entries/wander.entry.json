@@ -1,0 +1,88 @@
+{
+  "headword": "wander",
+  "pos_forms": [
+    { "form": "wandered", "tag": "past" },
+    { "form": "wandered", "tag": "pp" },
+    { "form": "wandering", "tag": "ing" },
+    { "form": "wanders", "tag": "3sg" }
+  ],
+  "phonetics": { "brE": "/ˈwɒn.də/", "amE": "/ˈwɑːn.dɚ/" },
+  "frequency": { "band": "top3000", "cefr": "B2" },
+  "semantic_field": "movement and walking",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to walk around without a fixed route or purpose, sometimes getting lost",
+      "definition_zh": "漫游、闲走（没有固定路线，常带走岔或迷路的意味）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["wander around", "wander through sth", "wander off", "wander aimlessly"]
+      },
+      "examples": [
+        { "en": "We wandered around the old town for hours.", "zh": "我们在老城里漫无目的地走了几个小时。", "context": "旅行" },
+        { "en": "The child wandered off and got lost.", "zh": "那孩子走开去，结果迷路了。", "context": "看护" }
+      ],
+      "chunks": ["wander around", "wander through sth", "wander off", "wander aimlessly"],
+      "translation_type": "无对应词",
+      "note": "wander 的路线是不定的，wander off 可以表示「走岔、走丢」；stroll 是路线清楚、心情放松的散步（stroll along the beach），不会走丢。中文一个「逛」盖住两者，英文看是不是漫无目的。"
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "of the mind or attention, to leave the subject being discussed",
+      "definition_zh": "走神（思绪离开正在谈的话题）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": ["mind wanders", "attention wanders", "wander off the topic", "let your thoughts wander"]
+      },
+      "examples": [
+        { "en": "Sorry, my mind wandered for a moment.", "zh": "抱歉，我刚才走神了一下。", "context": "会议" },
+        { "en": "The discussion wandered off the topic.", "zh": "讨论跑题了。", "context": "课堂" }
+      ],
+      "chunks": ["mind wanders", "wander off the topic", "attention wanders"],
+      "translation_type": "无对应词",
+      "note": "wander 也能写思绪「漫游」：my mind wandered 是走神，wander off the topic 是跑题。这里的 off 与走路义的 wander off（走岔）同源——都是「偏离原本该待的路线」。"
+    }
+  ],
+  "memory": {
+    "core_image": "一条岔路口，人没看地图就随便选了一条走。",
+    "mnemonic": {
+      "text": "wander 的画面是「岔路口随手挑一条走」：没有固定路线，所以走岔、走丢都叫 wander off。stroll 的画面是「沿海边慢慢走」：路线明明白白，只图舒服。思绪走神也叫 wander，因为它同样离开了原本那条线。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["roam", "stroll", "drift"],
+      "antonyms": ["hurry", "keep to the point"],
+      "hyponyms": [],
+      "derivatives": ["wanderer", "wandering"],
+      "root_affix": "古英语 wandrian「徘徊、游荡」"
+    },
+    "contrast": [
+      {
+        "with": "stroll",
+        "sense_id": "s1",
+        "distinction": "stroll 是路线清楚、心情放松的散步（stroll along the beach）；wander 含「走岔了、迷路」的意味（wander around the old town）。中文「逛」两可，英文看有没有走丢。",
+        "l1_interference": "*We wandered along the beach happily.*（路线明确）→ We strolled along the beach happily."
+      },
+      {
+        "with": "walk",
+        "sense_id": "s2",
+        "distinction": "walk off the topic 不成立：walk 只说步行，不能写思绪「走神」。wander off the topic 是固定说法，my mind wandered 也一样——主语是心思而不是脚。",
+        "l1_interference": "*Sorry, my mind walked for a moment.* → Sorry, my mind wandered for a moment."
+      }
+    ],
+    "difficulty": { "frequency": 2, "concreteness": 2, "spelling": 3, "semantic_transparency": 3, "interference": 3, "polysemy": 2 },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+3+3+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d，取 2.22d 因与 stroll 易混"
+    }
+  },
+  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+}

@@ -1,0 +1,75 @@
+{
+  "headword": "sprint",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "最后十米，运动员把余力全倒出去、用最快速度冲过终点——这个动词是？",
+      "answer": "sprint",
+      "distractors": [
+        { "word": "jog", "why_wrong": "jog 是慢而稳的晨练，速度慢得多" },
+        { "word": "walk", "why_wrong": "walk 始终有一只脚着地，比跑慢" },
+        { "word": "stroll", "why_wrong": "stroll 是悠闲散步，与全力冲刺正相反" }
+      ],
+      "grading": ["是否给出 sprint", "是否体现「短时间全速」", "是否与 jog 的慢跑义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ to the finish line and won the race.",
+      "answer": "sprinted",
+      "distractors": [
+        { "word": "jogged", "why_wrong": "慢跑赢不了比赛，这里是全力冲刺" },
+        { "word": "sprint", "why_wrong": "叙述过去的事，需要过去式 sprinted" },
+        { "word": "sprinting", "why_wrong": "这里需要限定动词，不是分词" }
+      ],
+      "grading": ["sprint to the finish 的搭配", "过去式 sprinted", "没有误用 jogged"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「我们狂奔去赶公交，还是没赶上」，用 sprint for。",
+      "answer": "We sprinted for the bus but still missed it.",
+      "distractors": [],
+      "grading": ["sprint for sth 的搭配", "过去式 sprinted", "没有写成 *jogged for the bus*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "田径赛里最后那一段全速奔跑，也借指团队短时间集中攻坚——这个名词是？",
+      "answer": "sprint",
+      "distractors": [
+        { "word": "race", "why_wrong": "race 是整场比赛，sprint 只是其中拼速度的一段" },
+        { "word": "pace", "why_wrong": "pace 是可控的步速节奏，不是那一段冲刺" },
+        { "word": "jog", "why_wrong": "jog 是慢跑锻炼，速度方向相反" }
+      ],
+      "grading": ["是否给出 sprint", "是否体现「一段全速冲刺」", "是否与 race 的整场义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The final ____ decided the race.",
+      "answer": "sprint",
+      "distractors": [
+        { "word": "race", "why_wrong": "the final race decided the race 语义重复" },
+        { "word": "sprints", "why_wrong": "此处指那一段冲刺，用单数" },
+        { "word": "sprinting", "why_wrong": "the final 后需要名词 sprint" }
+      ],
+      "grading": ["the final sprint 的搭配", "单数名词", "没有把 race 放进空格"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「团队在发布前做了两周的密集开发」，用 a coding sprint。",
+      "answer": "The team did a two-week coding sprint before the launch.",
+      "distractors": [],
+      "grading": ["a coding sprint 的搭配", "two-week 作定语的连字符", "没有写成 *a two weeks sprint*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

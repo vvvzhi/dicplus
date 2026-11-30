@@ -1,0 +1,75 @@
+{
+  "headword": "acknowledge",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "报告里平静地写一句「数据并不完整」，既不认错也不推脱——这种中性承认事实用哪个动词？",
+      "answer": "acknowledge",
+      "distractors": [
+        { "word": "admit", "why_wrong": "admit 常带不情愿的语气，认错意味更重" },
+        { "word": "confess", "why_wrong": "confess 是坦白自己的错事，语气重得多" },
+        { "word": "deny", "why_wrong": "deny 是否认，方向正好相反" }
+      ],
+      "grading": ["是否给出 acknowledge", "是否体现「中性承认事实」", "是否与 admit 的不情愿义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The report ____ that the data are incomplete.",
+      "answer": "acknowledges",
+      "distractors": [
+        { "word": "acknowledge", "why_wrong": "主语 The report 是第三人称单数，需要 acknowledges" },
+        { "word": "confesses", "why_wrong": "报告不会「认罪」，中性承认用 acknowledge" },
+        { "word": "denies", "why_wrong": "denies 是否认，与后面的内容矛盾" }
+      ],
+      "grading": ["acknowledge that 从句", "第三人称单数 acknowledges", "没有误用 confess"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她被公认为该领域的专家」，用 be acknowledged as。",
+      "answer": "She is widely acknowledged as an expert in the field.",
+      "distractors": [],
+      "grading": ["be acknowledged as 的被动结构", "过去分词 acknowledged", "没有写成 *is confessed as*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "收到合作方邮件后回一句「已收到，谢谢」，或论文末尾写一段感谢——这个动词是？",
+      "answer": "acknowledge",
+      "distractors": [
+        { "word": "admit", "why_wrong": "admit 只表示承认事实，不能写回执或致谢" },
+        { "word": "receive", "why_wrong": "receive 是客观收到，不含回一句确认的动作" },
+        { "word": "accept", "why_wrong": "accept 是主观接受，不是确认收到" }
+      ],
+      "grading": ["是否给出 acknowledge", "是否体现「确认收到或致谢」", "是否与 receive 的客观义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Please ____ receipt of this email.",
+      "answer": "acknowledge",
+      "distractors": [
+        { "word": "admit", "why_wrong": "admit receipt 不是固定说法，回执用 acknowledge" },
+        { "word": "acknowledges", "why_wrong": "Please 后需要动词原形" },
+        { "word": "acknowledging", "why_wrong": "祈使句用原形，不用分词" }
+      ],
+      "grading": ["acknowledge receipt 的固定搭配", "祈使句用原形", "没有误用 admit"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「他在序言里对她的帮助致谢」，用 acknowledge sb's help。",
+      "answer": "He acknowledged her help in the preface.",
+      "distractors": [],
+      "grading": ["acknowledge sb's help 的搭配", "过去式 acknowledged", "没有写成 *admitted her help*"],
+      "conceal_until_answer": true
+    }
+  ]
+}

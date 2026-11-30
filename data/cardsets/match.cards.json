@@ -1,0 +1,75 @@
+{
+  "headword": "match",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "领带和衬衫摆在一起，颜色款式刚好成一对——表示两件东西「彼此相配」的动词是？",
+      "answer": "match",
+      "distractors": [
+        { "word": "fit", "why_wrong": "fit 是一件东西和人或者孔位吻合，不是两件东西彼此相配" },
+        { "word": "suit", "why_wrong": "suit 是一件东西配不配得上某个人" },
+        { "word": "complement", "why_wrong": "complement 强调互相增色、补足，语气比单纯相配更强" }
+      ],
+      "grading": ["是否给出 match", "是否体现「两件东西彼此相配」", "是否与 fit 的单件吻合义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Your tie ____ your shirt perfectly.",
+      "answer": "matches",
+      "distractors": [
+        { "word": "fits", "why_wrong": "fits 是尺寸吻合，领带和衬衫之间说的是相配" },
+        { "word": "suits", "why_wrong": "suit 要接人作宾语，不接衬衫" },
+        { "word": "match", "why_wrong": "主语 Your tie 是第三人称单数，需要 matches" }
+      ],
+      "grading": ["sth matches sth 的句型", "第三人称单数 matches", "没有误用 fit"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「没有两枚指纹完全相同」，用 match。",
+      "answer": "No two fingerprints match exactly.",
+      "distractors": [],
+      "grading": ["sth matches sth 的句型", "match 在这里是不及物的相合", "没有写成 *fit exactly*"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "周六下午球场上一场九十分钟的较量，双方各十一人——这个「比赛」的名词是？",
+      "answer": "match",
+      "distractors": [
+        { "word": "race", "why_wrong": "race 只比谁更快或先到，不指球赛" },
+        { "word": "competition", "why_wrong": "competition 更泛指任何领域的竞赛，球赛这一场用 match 更准" },
+        { "word": "contest", "why_wrong": "contest 偏有评委打分的比赛" }
+      ],
+      "grading": ["是否给出 match", "是否体现「一场球赛」", "是否与 race 的速度义区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We have a ____ against the local team on Saturday.",
+      "answer": "match",
+      "distractors": [
+        { "word": "race", "why_wrong": "和本地队的球赛不是赛跑" },
+        { "word": "matches", "why_wrong": "a 后需要单数名词" },
+        { "word": "matching", "why_wrong": "matching 是形容词或动名词，不能作这里的名词" }
+      ],
+      "grading": ["a match against sb 的搭配", "单数名词", "没有误用 race"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「她在决赛里终于遇上了势均力敌的对手」，用 meet your match。",
+      "answer": "She finally met her match in the final.",
+      "distractors": [],
+      "grading": ["meet your match 的固定说法", "物主代词随主语变 her", "没有写成 *met her competition*"],
+      "conceal_until_answer": true
+    }
+  ]
+}
