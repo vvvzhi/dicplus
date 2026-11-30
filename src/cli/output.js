@@ -3,32 +3,14 @@
  *
  * 这些原本散在 cli.js 顶部，被 validate / stats / coverage / export 各用一遍。
  * 拆出来之后各命令只关心「打印什么」，不再各自复制一份 ANSI 转义序列。
+ * 色板与宽度的实现在 src/terminal.js，与学习界面 ui.js 共用。
  */
 
-export const C = {
-  red: (s) => `\x1b[31m${s}\x1b[0m`,
-  green: (s) => `\x1b[32m${s}\x1b[0m`,
-  yellow: (s) => `\x1b[33m${s}\x1b[0m`,
-  cyan: (s) => `\x1b[36m${s}\x1b[0m`,
-  dim: (s) => `\x1b[2m${s}\x1b[0m`,
-  bold: (s) => `\x1b[1m${s}\x1b[0m`,
-};
+import { C, displayWidth, padEndW } from '../terminal.js';
+
+export { C, displayWidth, padEndW };
 
 export const GRADE_NAME = { 1: 'Again', 2: 'Hard', 3: 'Good', 4: 'Easy' };
-
-/**
- * 终端显示宽度：CJK 与全角字符占 2 列。
- * 用 `.length` 对齐中文表格会错位，所以列宽一律按这个算。
- */
-export const displayWidth = (s) =>
-  [...String(s)].reduce(
-    (w, ch) =>
-      w + (/[\u1100-\u115F\u2E80-\uA4CF\uAC00-\uD7A3\uF900-\uFAFF\uFE30-\uFE6F\uFF00-\uFF60\uFFE0-\uFFE6]/.test(ch) ? 2 : 1),
-    0,
-  );
-
-/** 按显示宽度右填充 */
-export const padEndW = (s, width) => String(s) + ' '.repeat(Math.max(0, width - displayWidth(s)));
 
 /** 日期显示：学习步骤是分钟级，同一天内必须能区分 */
 export const fmtDate = (d, withTime = false) =>

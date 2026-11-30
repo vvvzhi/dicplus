@@ -4,6 +4,7 @@ import { writeFile } from 'node:fs/promises';
 import { buildApkg, buildNotes, summarizeApkg } from '../../anki/apkg.js';
 import { validateEntry } from '../../validate.js';
 import { loadEntries, loadCardSets, loadState, loadHistory } from '../../deck.js';
+import { CARD_TYPES } from '../../core/cardTypes.js';
 import { parseFlags, str } from '../args.js';
 import { C, siblingHistoryDir } from '../output.js';
 import { loadJson, printResult } from '../common.js';
@@ -114,9 +115,9 @@ export async function cmdExport(args) {
     );
     for (const n of s.notes.slice(0, 20)) {
       const [, , prompt, answer] = n.flds.split('\x1f');
-      const tag = n.tags.includes('dp::recall')
-        ? 'recall'
-        : n.tags.includes('dp::collocation')
+      const tag = n.tags.includes(`dp::${CARD_TYPES[0]}`)
+        ? CARD_TYPES[0]
+        : n.tags.includes(`dp::${CARD_TYPES[1]}`)
           ? 'colloc'
           : 'prod';
       const prog = n.type === 2 ? `ivl=${s.cards.find((c) => c.nid === n.nid)?.ivl ?? '?'}d` : '新卡';

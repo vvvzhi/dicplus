@@ -18,6 +18,7 @@
 import { readFile, readdir, writeFile, mkdir, appendFile } from 'node:fs/promises';
 import { join, basename } from 'node:path';
 import { readJsonDir, stripBom } from './core/corpus.js';
+import { CARD_TYPES } from './core/cardTypes.js';
 
 /** 状态键：词头 + 义项 + 题型 */
 export function cardKey(headword, senseId, type) {
@@ -141,7 +142,7 @@ export function joinDeck(entries, cardSets, state) {
 
     for (const questionCard of cards) {
       const senseId = questionCard.sense_id ?? defaultSense;
-      const type = questionCard.type ?? 'recall';
+      const type = questionCard.type ?? CARD_TYPES[0];
       const key = cardKey(entry.headword, senseId, type);
       items.push({
         entry,

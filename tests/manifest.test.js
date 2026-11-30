@@ -57,8 +57,8 @@ test('manifest：currentBatch 等于最大批次，批次号从 1 连续', async
 const goodManifest = {
   currentBatch: 2,
   lists: [
-    { id: 'sample50', file: 'tools/sample50.json', kind: 'acceptance', batch: 1, words: 1 },
-    { id: 'batch2', file: 'tools/batch2.json', kind: 'extension', batch: 2, words: 1 },
+    { id: 'sample50', file: 'tools/sample50.json', kind: 'acceptance', batch: 1, words: 1, dimensions: ['d'] },
+    { id: 'batch2', file: 'tools/batch2.json', kind: 'extension', batch: 2, words: 1, dimensions: ['d'] },
   ],
 };
 
@@ -92,6 +92,20 @@ test('checkManifest：词数与清单记录不一致（清单过期）', () => {
   docs.set('batch2.json', list(['borrow', 'lend']));
   const problems = checkManifest(goodManifest, docs);
   assert.ok(problems.some((p) => p.kind === 'stale-count' && p.msg.includes('batch2')));
+});
+
+test('checkManifest：维度与清单记录不一致（清单过期）', () => {
+  const docs = goodDocs();
+  docs.set('batch2.json', { words: [{ word: 'borrow', dimension: '新维度', note: 'n' }] });
+  const problems = checkManifest(goodManifest, docs);
+  assert.ok(problems.some((p) => p.kind === 'stale-dimensions' && p.msg.includes('新维度')));
+});
+
+test('checkManifest：清单缺 dimensions 登记', () => {
+  const manifest = structuredClone(goodManifest);
+  delete manifest.lists[0].dimensions;
+  const problems = checkManifest(manifest, goodDocs());
+  assert.ok(problems.some((p) => p.kind === 'missing-dimensions' && p.msg.includes('sample50')));
 });
 
 test('checkManifest：同一个词出现在两份词表', () => {
@@ -180,6 +194,11 @@ test('sample-all CLI：--only 只跑指定词表', async () => {
 test('sample-all CLI：--only 匹配不到时退出 1', async () => {
   const r = await run('tools/sample-all.js', ['--only', 'batch999']);
   assert.equal(r.code, 1);
+});
+
+test('批次维度表：生成结果与词表/manifest 同步', async () => {
+  const r = await run('tools/gen-batch-table.js', ['--check']);
+  assert.equal(r.code, 0, r.out);
 });
 
 test('sample-all 与 sample 单份结果一致（同一套规则）', async () => {

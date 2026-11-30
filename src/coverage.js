@@ -9,7 +9,7 @@
  * 三格的缺口，能排序、能对比批次，但不阻断任何流程。什么时候补，由报告说了算。
  */
 
-const TYPES = ['recall', 'collocation', 'production'];
+import { CARD_TYPES as TYPES } from './core/cardTypes.js';
 
 /**
  * 单个词条的覆盖情况。

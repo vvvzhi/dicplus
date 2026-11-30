@@ -28,6 +28,10 @@ jobs:
       - name: 批次清单一致性
         run: node tools/check-manifest.js
 
+      # 批次维度索引由词表生成；有人改了 dimension 却忘了更新文档时会失败。
+      - name: 批次维度索引同步
+        run: node tools/gen-batch-table.js --check
+
       # 每份词表各自卡 100%。门槛的价值来自「会失败」：第一份写满后
       # --min-coverage 100 就永远通过，扩词必须新增一份词表并登记进 manifest，
       # 先列词、再逐词写完，CI 才会转绿。

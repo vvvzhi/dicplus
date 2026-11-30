@@ -8,7 +8,7 @@
  * 检查项：
  *  1. 清单里每份词表都存在，且 id 与文件名一致；
  *  2. `tools/` 下每份带 words 的词表都在清单里（没有漏登记）；
- *  3. 每份词表的词数、维度数与清单记录一致（记录不能过期）；
+ *  3. 每份词表的词数、维度列表与清单记录一致（记录不能过期）；
  *  4. 批次号连续无空洞、无重复，currentBatch 等于最大批次；
  *  5. 全部词表之间没有重复词（同一个词属于两批，会重复出卡）。
  *
@@ -19,15 +19,10 @@
 
 import { readFile, readdir } from 'node:fs/promises';
 import { basename, join, resolve } from 'node:path';
+import { C as sharedC } from '../src/terminal.js';
 import { fileURLToPath } from 'node:url';
 
-const C = {
-  red: (s) => `\x1b[31m${s}\x1b[0m`,
-  green: (s) => `\x1b[32m${s}\x1b[0m`,
-  yellow: (s) => `\x1b[33m${s}\x1b[0m`,
-  dim: (s) => `\x1b[2m${s}\x1b[0m`,
-  bold: (s) => `\x1b[1m${s}\x1b[0m`,
-};
+const C = sharedC;
 
 const readJson = async (file) => {
   const text = (await readFile(file, 'utf8')).replace(/^\uFEFF/, '');
@@ -110,6 +105,21 @@ export function checkManifest(manifest, docs) {
         kind: 'stale-count',
         msg: `${id} 清单记 ${item.words} 词，实际 ${doc.words.length} 词（词表改过但清单没更新）`,
       });
+    }
+
+    // 维度列表登记在 manifest：README/docs 的批次表从它生成，
+    // 词表改了 dimension 却没同步登记时，文档会静默过期。
+    const actualDims = [...new Set(doc.words.map((w) => String(w?.dimension ?? '').trim()).filter(Boolean))];
+    if (Array.isArray(item.dimensions)) {
+      const listed = item.dimensions.map((d) => String(d).trim());
+      if (listed.length !== actualDims.length || listed.some((d, i) => d !== actualDims[i])) {
+        problems.push({
+          kind: 'stale-dimensions',
+          msg: `${id} 清单记维度 [${listed.join('、')}]，实际 [${actualDims.join('、')}]（词表改过但清单没更新）`,
+        });
+      }
+    } else {
+      problems.push({ kind: 'missing-dimensions', msg: `${id} 缺 dimensions 登记` });
     }
 
     for (const w of doc.words) {

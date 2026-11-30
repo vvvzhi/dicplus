@@ -15,21 +15,7 @@
 
 import { readFile } from 'node:fs/promises';
 import { loadWordList, loadEntryDocs, evaluateList, reportPassed } from './sample.js';
-
-const C = {
-  red: (s) => `\x1b[31m${s}\x1b[0m`,
-  green: (s) => `\x1b[32m${s}\x1b[0m`,
-  yellow: (s) => `\x1b[33m${s}\x1b[0m`,
-  dim: (s) => `\x1b[2m${s}\x1b[0m`,
-  bold: (s) => `\x1b[1m${s}\x1b[0m`,
-};
-
-const displayWidth = (s) =>
-  [...String(s)].reduce(
-    (w, ch) => w + (/[\u1100-\u115F\u2E80-\uA4CF\uAC00-\uD7A3\uF900-\uFAFF\uFE30-\uFE6F\uFF00-\uFF60\uFFE0-\uFFE6]/.test(ch) ? 2 : 1),
-    0,
-  );
-const padEndW = (s, width) => String(s) + ' '.repeat(Math.max(0, width - displayWidth(s)));
+import { C, displayWidth, padEndW } from '../src/terminal.js';
 
 function parseArgs(argv) {
   const flags = new Map();

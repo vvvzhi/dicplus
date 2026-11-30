@@ -8,6 +8,7 @@
  */
 
 import { entrySchema, cardsSchema, validateAgainstSchema } from './schema.js';
+import { CARD_TYPES } from './core/cardTypes.js';
 
 const DIFFICULTY_KEYS = ['frequency', 'concreteness', 'spelling', 'semantic_transparency', 'interference', 'polysemy'];
 
@@ -540,7 +541,7 @@ export function checkContrastSymmetry(entries) {
 // ---------------------------------------------------------------- 题库
 
 /** 需要语义近邻干扰项的题型 */
-const NEEDS_DISTRACTORS = ['recall', 'collocation'];
+const NEEDS_DISTRACTORS = CARD_TYPES.slice(0, 2);
 
 /**
  * 词条声明的屈折形式（`pos_forms`），供「答案是否用到词头」的比对使用。

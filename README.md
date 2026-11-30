@@ -48,71 +48,25 @@ docs/cards.md                题库说明（结构、校验规则、干扰项做
 docs/study.md                学习会话说明（目录、交互、学习步骤、解锁门槛、统计）
 .github/workflows/ci.yml     CI：测试 + 校验 + 抽检覆盖率
 tools/verify_apkg.py         独立校验 .apkg（Python 标准库）
-tools/manifest.json          批次注册中心（当前所有词表 + currentBatch）
+tools/manifest.json          批次注册中心（词表 + 词数 + dimensions + currentBatch）
 tools/sample.js              单份抽检（规则复用 src/core/acceptance.js）
 tools/sample-all.js          清单驱动的全库抽检（每份词表各自 100%）
-tools/check-manifest.js      清单一致性：漏登记 / 批次空洞 / 重复词 / 过期
+tools/check-manifest.js      清单一致性：漏登记 / 批次空洞 / 重复词 / 词数与维度过期
+tools/gen-batch-table.js     从词表生成 docs/batch-table.md（--check 校验是否同步）
+tools/batch-table.tpl.md     批次维度表的模板
 tools/gaps.js                缺口扫描与下一批候选（--suggest / --write-batch）
-tools/sample50.json          验收集词表（50 词 / 10 维度）
-tools/batch2.json            扩展集词表（12 词 / 3 维度：方向、言说、让步）
-tools/batch3.json            扩展集词表（12 词 / 3 维度：数量、程度、时体）
-tools/batch4.json            扩展集词表（12 词 / 3 维度：情态、推测、条件）
-tools/batch5.json            扩展集词表（12 词 / 3 维度：转折递进、因果推论、话语标记）
-tools/batch6.json            扩展集词表（9 词 / 3 维度：穿越与路径、位置与范围、方向与端点）
-tools/batch7.json            扩展集词表（9 词 / 2 维度：补语时间线、过去习惯）
-tools/batch8.json            扩展集词表（9 词 / 3 维度：逐一与整体、两者与多者、极性与量）
-tools/batch9.json            扩展集词表（9 词 / 3 维度：因果与来源、组成与包含、依赖与坚持）
-tools/batch10.json           扩展集词表（9 词 / 3 维度：边界与时长、段内与贯穿、顺序与即时）
-tools/batch11.json           扩展集词表（9 词 / 3 维度：强度与搭配、接近与差一点、焦点与位置）
-tools/batch12.json           扩展集词表（9 词 / 3 维度：建议与消息、装备与证据、集体成员）
-tools/batch13.json           扩展集词表（9 词 / 3 维度：并列与转折、因果与承接、时间与比较）
-tools/batch14.json           扩展集词表（9 词 / 4 维度：地点基点、方向与两端、伴随与有无、相似与排除）
-tools/batch15.json           扩展集词表（9 词 / 4 维度：放弃与坚持、产出与出现、建立与承受、成长与查找）
-tools/batch16.json           扩展集词表（9 词 / 4 维度：数量表达、看与找、说话与传达、程度与推测）
-tools/batch17.json           扩展集词表（9 词 / 4 维度：状态与结果、方式与研究、因果与影响、规则与走向）
-tools/batch18.json           扩展集词表（9 词 / 4 维度：范围与容纳、方式与模式、情感与传达、社会与制度）
-tools/batch19.json           扩展集词表（9 词 / 4 维度：形态与词性、空间与陈设、认知与论证、责任与归属）
-tools/batch20.json           扩展集词表（9 词 / 3 维度：空间与通道、认知与证据、语法与搭配）
-tools/batch21.json           扩展集词表（9 词 / 3 维度：证据与责任名词、词形与词性、让步与条件功能词）
-tools/batch22.json           扩展集词表（9 词 / 3 维度：责任与证明、词形与词性、身心状态）
-tools/batch23.json           扩展集词表（9 词 / 3 维度：证据链与因果、词形与搭配、情绪与关系）
-tools/batch24.json           扩展集词表（9 词 / 3 维度：结果与追加、取舍与举例、条件与比拟）
-tools/batch25.json           扩展集词表（9 词 / 3 维度：优势与原因、言说与要求、时间与并列副词）
-tools/batch26.json           扩展集词表（9 词 / 3 维度：时间参照、确定与可能、能力与价值）
-tools/batch27.json           扩展集词表（9 词 / 3 维度：空间与位置、程度与限定、认知与传达）
-tools/batch28.json           扩展集词表（9 词 / 3 维度：频率与概括、言语与关系、行为与应对）
-tools/batch29.json           扩展集词表（9 词 / 3 维度：性格与目标、物品与凭证、表达与感受）
-tools/batch30.json           扩展集词表（9 词 / 3 维度：到达与取得、借还与金融、偏好与情绪）
-tools/batch31.json           扩展集词表（9 词 / 3 维度：知识与判断、转述与假装、坚持与推迟）
-tools/batch32.json           扩展集词表（9 词 / 3 维度：花费与收入、感知与理解、评价与性格）
-tools/batch33.json           扩展集词表（9 词 / 3 维度：约束与边界、数据与凭据、看法与效能）
-tools/batch34.json           扩展集词表（9 词 / 3 维度：动作与方向、变化与状态、言语与态度）
-tools/batch35.json           扩展集词表（9 词 / 3 维度：方法与实施、对抗与让步、持续与惯力）
-tools/batch36.json           扩展集词表（9 词 / 3 维度：阻止与执行、协商与传播、器物与空间）
-tools/batch37.json           扩展集词表（9 词 / 3 维度：篇章与模型、主张与陈述、倾向与个性）
-tools/batch38.json           扩展集词表（9 词 / 3 维度：探究与意图、构成与互补、价值与立场）
-tools/batch39.json           扩展集词表（9 词 / 3 维度：显隐与保有、破坏与抓取、影响与器物）
-tools/batch40.json           扩展集词表（9 词 / 3 维度：停与放、减与分、私与独）
-tools/batch41.json           扩展集词表（9 词 / 3 维度：损伤与强度、整体与人员、可能与依据）
-tools/batch42.json           扩展集词表（9 词 / 3 维度：行李与器物、处理与举例、制度与关系）
-tools/batch43.json           扩展集词表（9 词 / 3 维度：语气层级、依赖与因果、制度词汇）
-tools/batch44.json           扩展集词表（9 词 / 3 维度：拼写与书写、短语边界、语篇与语用）
-tools/batch45.json           扩展集词表（9 词 / 3 维度：运动与竞速、词性转换、认知与相遇）
-tools/batch46.json           扩展集词表（9 词 / 3 维度：接受与获得、听说与学习、适合与速度）
-tools/batch47.json           扩展集词表（9 词 / 3 维度：认知与了解、交往与制度、搭配边界）
-tools/batch48.json           扩展集词表（9 词 / 3 维度：相配与竞赛、速度与动作、承认与判断）
-tools/batch49.json           扩展集词表（9 词 / 3 维度：否定、边界与条件、关联与判读、推力与动作）
-tools/batch50.json           扩展集词表（9 词 / 4 维度：确定与忽略、内外与程度、系结与听辨、拒绝与接续）
-tools/batch51.json           扩展集词表（9 词 / 4 维度：注意与宽恕、可能性与确定语气、修复与变化、数量与器物）
+docs/batch-table.md          批次维度索引（生成文件，不手改）
+
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
 ## 快速开始
 
 ```bash
-npm test                                       # 全部测试（375 项）
+npm test                                       # 全部测试
 npm run validate                               # 词条 + 题库：0 error
-node tools/check-manifest.js                   # 清单一致性：漏登记 / 批次空洞 / 重复词
+node tools/check-manifest.js                   # 清单一致性：漏登记 / 空洞 / 重复词 / 维度过期
+node tools/gen-batch-table.js --check          # 批次维度索引是否与词表同步
 node tools/sample-all.js --min-coverage 100    # 清单里每份词表各自 100%
 
 # 只想查某一批：
@@ -121,7 +75,7 @@ node tools/sample.js --list tools/batch49.json --min-coverage 100    # 第四十
 node tools/sample.js --list tools/batch50.json --min-coverage 100    # 第五十批 9 词
 node tools/sample.js --list tools/batch51.json --min-coverage 100    # 第五十一批 9 词
 
-# 下一批选词：按「被引用却缺档」排序，contrast 权重 3 / network 权重 1
+# 下一批选词：硬缺口优先（contrast 次数降序），score 只作展示
 node tools/gaps.js --top 14 --suggest 9
 node tools/gaps.js --write-batch 52             # 生成 tools/batch52.json 骨架
 
@@ -136,19 +90,20 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑四步：
-`npm test` → `npm run validate` → `node tools/check-manifest.js` → `node tools/sample-all.js --min-coverage 100`。
-清单是批次的唯一注册中心：新词表必须登记进 `tools/manifest.json`，
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑五步：
+`npm test` → `npm run validate` → `node tools/check-manifest.js` → `node tools/gen-batch-table.js --check` → `node tools/sample-all.js --min-coverage 100`。
+清单是批次的唯一注册中心：新词表必须登记进 `tools/manifest.json`（含词数和 `dimensions`），
 `sample-all` 才会抽检它，并卡住这一份词表自己的 100%。
+批次维度索引由 `docs/batch-table.md` 统一呈现，新增批次后运行 `node tools/gen-batch-table.js` 重新生成。
 第一份写满后门槛不会自动放松——扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
 
 ## 扩展流程
 
 - 用 `node tools/gaps.js --suggest 9` 选下一批：它扫 `contrast` / `network` 引用，
-  只输出真正缺档的英文词头（中文概念不算），按引用权重降序。
+  只输出真正缺档的英文词头（中文概念不算），按 contrast 引用次数优先排序。
 - `--write-batch N` 生成词表骨架；已存在的批次会被拒绝，不会覆盖。
-- 词条写好后登记 `tools/manifest.json`，`check-manifest` 会查漏登记、批次空洞、
-  重复词和清单过期。
+- 词条写好后登记 `tools/manifest.json`（`words` 与 `dimensions`），`check-manifest` 会查漏登记、
+  批次空洞、重复词和清单过期；最后运行 `node tools/gen-batch-table.js` 更新批次维度索引。
 
 ## 记忆原理 → 实现映射
 

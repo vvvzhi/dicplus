@@ -23,6 +23,7 @@ import { extname, isAbsolute, join } from 'node:path';
 import { readFile, rm } from 'node:fs/promises';
 import { zipSync, unzipSync } from './zip.js';
 import { cardKey } from '../deck.js';
+import { CARD_TYPES, TYPE_LABEL } from '../core/cardTypes.js';
 import { interferenceTextFor } from '../core/contrast.js';
 
 const DEFAULT_DECK_ID = 1721000000001;
@@ -30,8 +31,9 @@ const DEFAULT_MODEL_ID = 1721000000002;
 const FIELD_SEP = '\x1f';
 const DAY = 86400000;
 
-/** 题型顺序即模板/模型顺序，ord 由此确定 */
-export const CARD_TYPES = Object.freeze(['recall', 'collocation', 'production']);
+// CARD_TYPES 定义在 core/cardTypes.js：Anki 的 ord、stats 的图例、coverage 的
+// 三态都按同一顺序，禁止在此再写一份。
+export { CARD_TYPES };
 
 const sha1 = (s) => createHash('sha1').update(s, 'utf8').digest('hex');
 const stripHtml = (s) => String(s ?? '').replace(/<[^>]*>/g, '');
@@ -52,8 +54,6 @@ const escapeHtml = (s) =>
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
-
-const TYPE_LABEL = { recall: '主动回忆', collocation: '搭配填空', production: '产出造句' };
 
 // ---------------------------------------------------------------- 模型定义
 
@@ -319,7 +319,7 @@ function renderGrading(card) {
  */
 export function noteFromCard(entry, card) {
   const senseId = card.sense_id ?? entry.senses?.[0]?.id ?? 's1';
-  const type = card.type ?? 'recall';
+  const type = card.type ?? CARD_TYPES[0];
   if (!CARD_TYPES.includes(type)) throw new RangeError(`未知题型：${type}`);
 
   const fields = [];

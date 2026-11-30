@@ -20,7 +20,7 @@ const DAY = 86400000;
  */
 export const DEFAULT_LEECH_THRESHOLD = 4;
 
-const TYPE_ORDER = ['recall', 'collocation', 'production'];
+import { TYPE_ORDER } from './core/cardTypes.js';
 
 /** 这张卡是否已进入顽固名单 */
 export function isLeech(card, threshold = DEFAULT_LEECH_THRESHOLD) {

@@ -434,7 +434,7 @@
 | 拒绝与接续 | `refuse` `as well as` `continue` | refuse to do 是不肯做、refuse sb sth 是不肯给，deny 与 decline 分别管正式给予与委婉拒绝。as well as 的重点在 A、谓语跟 A，and 是平等并列；continue 中性继续，carry on 带坚持，go on to do 换下一件事，与 pause/quit/stop 的停止程度不同 |
 
 
-扩展集（`tools/batch51.json`）补「注意与宽恕、可能性与确定语气、修复与变化、数量与器物缺口层」。前五十批后整库最高缺口为 8，本批按被引用却查不到的次数排序，选这九个成体系的词：
+扩展集（`tools/batch51.json`）补「注意与宽恕、修复与变化、可能性与确定语气、数量与器物缺口层」。前五十批后整库最高缺口为 8，本批按硬缺口优先选这九个成体系的词：
 
 | 维度 | 示例 | 考察点 |
 |---|---|---|
@@ -442,6 +442,7 @@
 | 可能性与确定语气 | `possibly` `surely` | possibly 表「可能」，把握低于 probably、常与 may/might 连用；surely 除「肯定」外常带句首「按理说、果然」的预期语气，与 certainly 的干脆打包票不同 |
 | 修复与变化 | `fix` `drop` | fix 是口语「修好、固定」，与 repair（正式）、break（弄坏）、fasten（扣紧）形成闭环；drop 是「往下掉/降低/放弃」，与 rise/hold/catch/give up 的反义链 |
 | 数量与器物 | `plenty of` `bookshelf` | plenty of 可数不可数通吃且带「绰绰有余」的正面语气，与 a lot of、enough、many/much 区分；bookshelf 是整件开放层架，shelf 只是一层板，bookcase 常带侧板或柜门 |
+| 言说与拒绝 | `decline` | decline 是正式委婉地谢绝邀请或提议，语气比 refuse 软；同一词还表数量下降，与 drop 的「下降」共享一条义链 |
 
 
 ## 二、评分 rubric（1–5 分，5 项）
@@ -471,9 +472,10 @@
 ## 四、自动化门槛
 
 ```bash
-npm test                                       # 全部测试（375 项）
+npm test                                       # 全部测试
 npm run validate                               # 0 error（data/entries + data/cardsets）
-node tools/check-manifest.js                   # 清单一致性：漏登记 / 批次空洞 / 重复词
+node tools/check-manifest.js                   # 清单一致性：漏登记 / 空洞 / 重复词 / 维度过期
+node tools/gen-batch-table.js --check          # 批次维度索引是否同步
 node tools/sample-all.js --min-coverage 100    # 清单里每份词表各自 100%
 
 # 单份抽检（看某一批的细节时用；CI 不再逐个手写 step）
@@ -495,7 +497,7 @@ node tools/sample.js --list tools/batch51.json --min-coverage 100
 扩词不再靠翻词表，而是先跑缺口扫描：
 
 ```bash
-node tools/gaps.js --top 14 --suggest 9        # 按引用权重排序（contrast 3 / network 1）
+node tools/gaps.js --top 14 --suggest 9        # 硬缺口优先（contrast 次数降序），score 只作展示
 node tools/gaps.js --write-batch 52            # 生成词表骨架，已有批次会被拒绝
 ```
 

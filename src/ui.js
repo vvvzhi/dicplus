@@ -12,16 +12,9 @@
 
 import { createInterface } from 'node:readline';
 import { stdin as input, stdout as output } from 'node:process';
+import { C } from './terminal.js';
+import { TYPE_LABEL } from './core/cardTypes.js';
 import { interferenceTextFor } from './core/contrast.js';
-
-const C = {
-  red: (s) => `\x1b[31m${s}\x1b[0m`,
-  green: (s) => `\x1b[32m${s}\x1b[0m`,
-  yellow: (s) => `\x1b[33m${s}\x1b[0m`,
-  cyan: (s) => `\x1b[36m${s}\x1b[0m`,
-  dim: (s) => `\x1b[2m${s}\x1b[0m`,
-  bold: (s) => `\x1b[1m${s}\x1b[0m`,
-};
 
 const isNonEmptyStr = (v) => typeof v === 'string' && v.trim().length > 0;
 
@@ -32,8 +25,6 @@ export class EOFError extends Error {
     this.name = 'EOFError';
   }
 }
-
-const TYPE_LABEL = { recall: '主动回忆', collocation: '搭配填空', production: '产出造句' };
 
 const htmlToText = (s) =>
   String(s ?? '')
