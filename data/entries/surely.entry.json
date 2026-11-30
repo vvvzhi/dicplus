@@ -1,0 +1,163 @@
+{
+  "headword": "surely",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈʃʊəli/",
+    "amE": "/ˈʃʊrli/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "epistemic certainty",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to show that the speaker believes something is almost certain",
+      "definition_zh": "肯定、无疑（说话人很有把握）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "surely not",
+          "surely will",
+          "surely hope"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He will surely arrive on time.",
+          "zh": "他肯定会准时到。",
+          "context": "约定"
+        },
+        {
+          "en": "I surely hope she gets the job.",
+          "zh": "我真心希望她拿到那份工作。",
+          "context": "祝福"
+        }
+      ],
+      "chunks": [
+        "surely not",
+        "surely will",
+        "surely hope"
+      ],
+      "translation_type": "近义词",
+      "note": "surely 作副词表示「肯定」，与 certainly 接近，但 more 常带一层「按理说」的预期。sure 是形容词，不能修饰动词。",
+      "memory": {
+        "core_image": "印章落下，结论已经确定。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used to show that something is what you expected or should be true",
+      "definition_zh": "按理说、果然（带预期或惊讶的语气）",
+      "register": [
+        "中性",
+        "口语"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "Surely you know",
+          "surely by now",
+          "surely there is"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Surely you are not leaving already?",
+          "zh": "你不会这就走了吧？",
+          "context": "惊讶"
+        },
+        {
+          "en": "Surely there must be a better way.",
+          "zh": "按理说总会有更好的办法。",
+          "context": "讨论"
+        }
+      ],
+      "chunks": [
+        "Surely you know",
+        "surely by now",
+        "surely there is"
+      ],
+      "translation_type": "近义词",
+      "note": "句首 surely 常不是在打包票，而是在说「按理说该如此」，常带惊讶或不以为然；回答请求时不说 Surely 而说 Certainly。",
+      "memory": {
+        "core_image": "本来就知道，果然是这样。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "印章落下，又带一点果然如此。",
+    "mnemonic": {
+      "text": "sure（确定的）+ -ly → 副词。两个用法共用一个词：一是「肯定」，二是句首的「按理说果然」。要答应别人的请求，用 Certainly，不用 Surely。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "certainly",
+        "definitely",
+        "of course"
+      ],
+      "antonyms": [
+        "perhaps",
+        "maybe",
+        "possibly"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "sure",
+        "sureness",
+        "assure"
+      ],
+      "root_affix": "sure（确定）+ -ly（副词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "certainly",
+        "sense_id": "s1",
+        "distinction": "certainly 是干脆的「肯定、无疑」；surely 除了肯定，还常带一层「按理说」的预期。答应请求只用 Certainly，不说 Surely。",
+        "l1_interference": "Could you help me? Surely. → Could you help me? Certainly."
+      },
+      {
+        "with": "certainly",
+        "sense_id": "s2",
+        "distinction": "句首 surely 表达「你居然不知道？」这类预期或惊讶，certainly 不带这种情绪。Surely you know him 不是在确认事实，而是在表达意外。",
+        "l1_interference": "Certainly you know him! → Surely you know him!"
+      },
+      {
+        "with": "sure",
+        "sense_id": "s1",
+        "distinction": "sure 是形容词，作表语或定语（I am sure / a sure sign）；surely 是副词，修饰动词或整句。中文「肯定」不分词性，英文按位置分。",
+        "l1_interference": "I am surely that he is right. → I am sure that he is right."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+1+2+3+5+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

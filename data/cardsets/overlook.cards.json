@@ -1,0 +1,135 @@
+{
+  "headword": "overlook",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：无意中没看见，把细节漏掉——是哪个词？",
+      "answer": "overlook",
+      "distractors": [
+        {
+          "word": "notice",
+          "why_wrong": "notice 是注意到，与漏看相反"
+        },
+        {
+          "word": "ignore",
+          "why_wrong": "ignore 是故意不理，不是无意"
+        },
+        {
+          "word": "observe",
+          "why_wrong": "observe 是仔细观察，方向相反"
+        }
+      ],
+      "grading": [
+        "是否给出 overlook",
+        "是否体现「无意」",
+        "是否与 ignore 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ a spelling mistake in the report.",
+      "answer": "overlooked",
+      "distractors": [
+        {
+          "word": "noticed",
+          "why_wrong": "noticed 是注意到，与漏看相反"
+        },
+        {
+          "word": "ignored",
+          "why_wrong": "ignored 是故意不理，不是无意漏掉"
+        },
+        {
+          "word": "reviewed",
+          "why_wrong": "reviewed 是审阅，不表示漏看"
+        }
+      ],
+      "grading": [
+        "overlook + 宾语",
+        "意思是「漏掉拼写错误」",
+        "时态与上下文一致"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他漏掉了报告里的一个拼写错误」。",
+      "answer": "He overlooked a spelling mistake in the report.",
+      "distractors": [],
+      "grading": [
+        "用 overlook 的过去式",
+        "意思是「无意漏掉」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：宽恕别人的过错、这次不再追究——是哪个词？",
+      "answer": "overlook",
+      "distractors": [
+        {
+          "word": "forgive",
+          "why_wrong": "forgive 语气更正式、更重"
+        },
+        {
+          "word": "punish",
+          "why_wrong": "punish 是惩罚，方向相反"
+        },
+        {
+          "word": "blame",
+          "why_wrong": "blame 是责备，与不计较相反"
+        }
+      ],
+      "grading": [
+        "是否给出 overlook",
+        "是否体现「不计较」",
+        "是否与 forgive 的语气区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We will ____ his rudeness this once.",
+      "answer": "overlook",
+      "distractors": [
+        {
+          "word": "punish",
+          "why_wrong": "punish 是惩罚，与 this once 的宽容语气矛盾"
+        },
+        {
+          "word": "blame",
+          "why_wrong": "blame 是责备，方向相反"
+        },
+        {
+          "word": "resent",
+          "why_wrong": "resent 是怨恨，与不计较相反"
+        }
+      ],
+      "grading": [
+        "overlook + 过错名词",
+        "意思是「这次不计较」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「他们这次没计较他的无礼」。",
+      "answer": "They overlooked his rude remark this time.",
+      "distractors": [],
+      "grading": [
+        "用 overlook 的过去式",
+        "意思是「不计较」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

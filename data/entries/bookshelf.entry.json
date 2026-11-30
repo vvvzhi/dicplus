@@ -1,0 +1,118 @@
+{
+  "headword": "bookshelf",
+  "pos_forms": [
+    {
+      "form": "bookshelves",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈbʊkʃelf/",
+    "amE": "/ˈbʊkʃelf/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "furniture and storage",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a piece of furniture with shelves for storing books",
+      "definition_zh": "书架（整件放书的架子，常为开放式层架）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a wooden bookshelf",
+          "on the bookshelf",
+          "fill a bookshelf",
+          "bookshelves"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I bought a new bookshelf for my novels.",
+          "zh": "我给小说买了一个新书架。",
+          "context": "搬家"
+        },
+        {
+          "en": "The bookshelf by the window holds all my dictionaries.",
+          "zh": "窗边的书架放着我所有的词典。",
+          "context": "书房"
+        }
+      ],
+      "chunks": [
+        "a wooden bookshelf",
+        "on the bookshelf",
+        "fill a bookshelf",
+        "bookshelves"
+      ],
+      "translation_type": "近义词",
+      "note": "bookshelf 是整件家具，shelf 只是其中一层板，bookcase 常指带侧板或柜门的整件书架。中文「书架」通常对应 bookshelf / bookcase。",
+      "memory": {
+        "core_image": "一整排层板上站满了书。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一整排层板上站满了书。",
+    "mnemonic": {
+      "text": "book（书）+ shelf（搁板）→ 专门放书的架子。shelf 只是一层板，bookshelf 是整件家具；bookcase 更像带侧板或柜门的版本。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "bookcase",
+        "shelving"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "shelf"
+      ],
+      "derivatives": [
+        "bookshelves"
+      ],
+      "root_affix": "book（书）+ shelf（搁板）"
+    },
+    "contrast": [
+      {
+        "with": "shelf",
+        "sense_id": "s1",
+        "distinction": "shelf 是其中一层平板，bookshelf 是整件家具。说「每层能放二十本书」要用 shelf，不能说 bookshelf。",
+        "l1_interference": "Each bookshelf of the cabinet holds twenty books. → Each shelf of the cabinet holds twenty books."
+      },
+      {
+        "with": "bookcase",
+        "sense_id": "s1",
+        "distinction": "两者常可互换，但 bookshelf 偏开放式层架，bookcase 常带侧板甚至柜门。想强调「敞开看得见」用 bookshelf。",
+        "l1_interference": "We put the enclosed bookshelf in the study. → We put the enclosed bookcase in the study."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(2+4+2+2+2+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

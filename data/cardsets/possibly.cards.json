@@ -1,0 +1,70 @@
+{
+  "headword": "possibly",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "副词：表示「也许、可能」，说话人把握不大——是哪个词？",
+      "answer": "possibly",
+      "distractors": [
+        {
+          "word": "probably",
+          "why_wrong": "probably 是「很可能」，把握更高"
+        },
+        {
+          "word": "certainly",
+          "why_wrong": "certainly 是「肯定」，把握满格"
+        },
+        {
+          "word": "perhaps",
+          "why_wrong": "perhaps 同义但更书面，语气不同"
+        }
+      ],
+      "grading": [
+        "是否给出 possibly",
+        "是否体现「把握不大」",
+        "是否与 probably 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It will ____ rain later this afternoon.",
+      "answer": "possibly",
+      "distractors": [
+        {
+          "word": "probably",
+          "why_wrong": "probably 把握更高，与天气预报的不确定语气不符"
+        },
+        {
+          "word": "certainly",
+          "why_wrong": "certainly 过于肯定"
+        },
+        {
+          "word": "surely",
+          "why_wrong": "surely 带预期语气，不适合天气预报"
+        }
+      ],
+      "grading": [
+        "possibly 修饰动词",
+        "意思是「可能会下雨」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他可能已经走了」。",
+      "answer": "He has possibly already left.",
+      "distractors": [],
+      "grading": [
+        "用 possibly",
+        "意思是「可能」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

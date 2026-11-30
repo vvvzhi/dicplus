@@ -1,0 +1,135 @@
+{
+  "headword": "surely",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "副词：表示「肯定、无疑」，说话人很有把握——是哪个词？",
+      "answer": "surely",
+      "distractors": [
+        {
+          "word": "certainly",
+          "why_wrong": "certainly 语气更干脆，不带预期"
+        },
+        {
+          "word": "probably",
+          "why_wrong": "probably 只是很可能，语气不同"
+        },
+        {
+          "word": "perhaps",
+          "why_wrong": "perhaps 是「也许」，把握低"
+        }
+      ],
+      "grading": [
+        "是否给出 surely",
+        "是否体现「肯定」",
+        "是否与 certainly 的语气区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ hope you are right.",
+      "answer": "surely",
+      "distractors": [
+        {
+          "word": "certainly",
+          "why_wrong": "certainly 一般不修饰 hope"
+        },
+        {
+          "word": "probably",
+          "why_wrong": "probably 表达推测，与 hope 冲突"
+        },
+        {
+          "word": "maybe",
+          "why_wrong": "maybe 通常放句首"
+        }
+      ],
+      "grading": [
+        "surely 修饰动词",
+        "意思是「真心希望」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他肯定会准时到」。",
+      "answer": "He will surely arrive on time.",
+      "distractors": [],
+      "grading": [
+        "用 surely",
+        "意思是「肯定」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "副词：放在句首表示「按理说、果然」，常带惊讶——是哪个词？",
+      "answer": "surely",
+      "distractors": [
+        {
+          "word": "certainly",
+          "why_wrong": "certainly 不带惊讶或预期"
+        },
+        {
+          "word": "actually",
+          "why_wrong": "actually 表示与预期相反"
+        },
+        {
+          "word": "probably",
+          "why_wrong": "probably 只表推测"
+        }
+      ],
+      "grading": [
+        "是否给出 surely",
+        "是否体现「按理说」",
+        "是否与 certainly 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ you know the answer!",
+      "answer": "Surely",
+      "distractors": [
+        {
+          "word": "Certainly",
+          "why_wrong": "Certainly 不用于表达惊讶"
+        },
+        {
+          "word": "Probably",
+          "why_wrong": "Probably 不能这样放句首表意外"
+        },
+        {
+          "word": "Perhaps",
+          "why_wrong": "Perhaps 是「也许」，没有惊讶语气"
+        }
+      ],
+      "grading": [
+        "句首用 Surely",
+        "意思是「你居然不知道」",
+        "语气自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「你不会这就走了吧？」",
+      "answer": "Surely you are not leaving already?",
+      "distractors": [],
+      "grading": [
+        "句首用 Surely",
+        "意思是「按理说不会」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

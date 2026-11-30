@@ -1,0 +1,190 @@
+{
+  "headword": "fix",
+  "pos_forms": [
+    {
+      "form": "fixed",
+      "tag": "past"
+    },
+    {
+      "form": "fixed",
+      "tag": "pp"
+    },
+    {
+      "form": "fixes",
+      "tag": "3sg"
+    },
+    {
+      "form": "fixing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/fɪks/",
+    "amE": "/fɪks/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "repair and attachment",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to repair something that is broken or is not working",
+      "definition_zh": "修理、修好（把坏掉的东西弄好）",
+      "register": [
+        "口语",
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "fix a bike",
+          "fix a problem",
+          "fix the roof"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Can you fix my bike before Monday?",
+          "zh": "你能在周一前把我的自行车修好吗？",
+          "context": "求助"
+        },
+        {
+          "en": "The engineer fixed the leak in minutes.",
+          "zh": "工程师几分钟就修好了漏水处。",
+          "context": "维修"
+        }
+      ],
+      "chunks": [
+        "fix a bike",
+        "fix a problem",
+        "fix the roof"
+      ],
+      "translation_type": "近义词",
+      "note": "fix 是口语里最常用的「修好」，repair 更正式。fix a problem 也能指「解决问题」，不只是修东西。",
+      "memory": {
+        "core_image": "拧上松掉的螺丝，机器又转了。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to attach something firmly in a particular place",
+      "definition_zh": "固定、把某物牢牢装在某处",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "fix A to B",
+          "fix a shelf to the wall",
+          "fixed firmly"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He fixed the shelf to the wall.",
+          "zh": "他把架子固定到墙上。",
+          "context": "安装"
+        },
+        {
+          "en": "Fix the notice to the door, please.",
+          "zh": "请把通知钉到门上。",
+          "context": "办公室"
+        }
+      ],
+      "chunks": [
+        "fix A to B",
+        "fix a shelf to the wall",
+        "fixed firmly"
+      ],
+      "translation_type": "近义词",
+      "note": "fix A to B 强调用螺丝、胶水等把 A 牢牢装到 B 上；fasten 更强调扣紧扣件，attach 只是「附上」，不一定牢固。",
+      "memory": {
+        "core_image": "把牌子牢牢钉在墙上。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "螺丝刀拧紧，坏东西又能用了。",
+    "mnemonic": {
+      "text": "fix 的本义是「钉牢、固定」，东西松了才坏，所以先拧紧、固定住，自然就引申出「修好」。中文「修」和「固定」在英文里是同一个词的两条线。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "repair",
+        "fasten",
+        "attach",
+        "mend"
+      ],
+      "antonyms": [
+        "break",
+        "loosen",
+        "ruin"
+      ],
+      "hyponyms": [
+        "mend",
+        "patch"
+      ],
+      "derivatives": [
+        "fixed",
+        "fixture",
+        "repair"
+      ],
+      "root_affix": "拉丁 figere：固定、钉住"
+    },
+    "contrast": [
+      {
+        "with": "break",
+        "sense_id": "s1",
+        "distinction": "break 是把东西弄坏，fix 是把它修好，方向相反。break 也可能只是「折断」，fix 一定以恢复可用为目标。",
+        "l1_interference": "He fixed the cup yesterday. → He broke the cup yesterday."
+      },
+      {
+        "with": "repair",
+        "sense_id": "s1",
+        "distinction": "repair 更正式，常用于车辆、机器、合同修复；fix 是日常口语，也能修抽象问题（fix a problem）。对客户写报告用 repair，聊天用 fix。",
+        "l1_interference": "The technician fixed the engine with great care. → The technician repaired the engine with great care."
+      },
+      {
+        "with": "fasten",
+        "sense_id": "s2",
+        "distinction": "fasten 强调用扣子、夹子、卡扣把东西扣紧；fix 不限工具，常用螺丝、胶水把东西固定到另一物上。安全带用 fasten，架子用 fix。",
+        "l1_interference": "Please fix your seat belt. → Please fasten your seat belt."
+      },
+      {
+        "with": "fixture",
+        "sense_id": "s1",
+        "distinction": "fixture 是固定在墙上搬不走的装置（名词），fix 是动词「固定、修理」。词性不同，中文「固定的」不能混。",
+        "l1_interference": "The fix in the kitchen is broken. → The fixture in the kitchen is broken."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+3+2+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

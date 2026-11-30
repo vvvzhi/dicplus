@@ -103,6 +103,7 @@ tools/batch47.json           扩展集词表（9 词 / 3 维度：认知与了�
 tools/batch48.json           扩展集词表（9 词 / 3 维度：相配与竞赛、速度与动作、承认与判断）
 tools/batch49.json           扩展集词表（9 词 / 3 维度：否定、边界与条件、关联与判读、推力与动作）
 tools/batch50.json           扩展集词表（9 词 / 4 维度：确定与忽略、内外与程度、系结与听辨、拒绝与接续）
+tools/batch51.json           扩展集词表（9 词 / 4 维度：注意与宽恕、可能性与确定语气、修复与变化、数量与器物）
 tests/                       单元测试（Node 内置 runner，零依赖）
 ```
 
@@ -118,10 +119,11 @@ node tools/sample-all.js --min-coverage 100    # 清单里每份词表各自 100
 node tools/sample.js --list tools/sample50.json --min-coverage 100   # 验收集 50 词
 node tools/sample.js --list tools/batch49.json --min-coverage 100    # 第四十九批 9 词
 node tools/sample.js --list tools/batch50.json --min-coverage 100    # 第五十批 9 词
+node tools/sample.js --list tools/batch51.json --min-coverage 100    # 第五十一批 9 词
 
 # 下一批选词：按「被引用却缺档」排序，contrast 权重 3 / network 权重 1
 node tools/gaps.js --top 14 --suggest 9
-node tools/gaps.js --write-batch 51             # 生成 tools/batch51.json 骨架
+node tools/gaps.js --write-batch 52             # 生成 tools/batch52.json 骨架
 
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
 node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片（含义级画面）

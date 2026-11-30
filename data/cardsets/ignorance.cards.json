@@ -1,0 +1,70 @@
+{
+  "headword": "ignorance",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "名词：缺乏知识或信息，常接 of / about——是哪个词？",
+      "answer": "ignorance",
+      "distractors": [
+        {
+          "word": "knowledge",
+          "why_wrong": "knowledge 是已有的知识，方向相反"
+        },
+        {
+          "word": "awareness",
+          "why_wrong": "awareness 是察觉，方向相反"
+        },
+        {
+          "word": "ignoring",
+          "why_wrong": "ignoring 是动名词，不表示无知状态"
+        }
+      ],
+      "grading": [
+        "是否给出 ignorance",
+        "是否体现「不知道」",
+        "是否与 ignore 区分词性"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "His ____ of the law was no excuse.",
+      "answer": "ignorance",
+      "distractors": [
+        {
+          "word": "knowledge",
+          "why_wrong": "knowledge 与 no excuse 语义矛盾"
+        },
+        {
+          "word": "awareness",
+          "why_wrong": "awareness 与句意相反"
+        },
+        {
+          "word": "ignore",
+          "why_wrong": "ignore 是动词，不能放在这里"
+        }
+      ],
+      "grading": [
+        "ignorance of 结构",
+        "意思是「不懂法律」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「她完全不知道那个计划」。",
+      "answer": "She was in complete ignorance of the plan.",
+      "distractors": [],
+      "grading": [
+        "用 in complete ignorance of",
+        "意思是「完全不知道」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

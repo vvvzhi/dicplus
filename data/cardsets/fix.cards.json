@@ -1,0 +1,135 @@
+{
+  "headword": "fix",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：把坏掉的东西修好，日常口语最常用——是哪个词？",
+      "answer": "fix",
+      "distractors": [
+        {
+          "word": "break",
+          "why_wrong": "break 是弄坏，方向相反"
+        },
+        {
+          "word": "repair",
+          "why_wrong": "repair 同义但更正式"
+        },
+        {
+          "word": "ruin",
+          "why_wrong": "ruin 是彻底毁掉，方向相反"
+        }
+      ],
+      "grading": [
+        "是否给出 fix",
+        "是否体现「修好」",
+        "是否与 break 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Can you ____ my bike before Monday?",
+      "answer": "fix",
+      "distractors": [
+        {
+          "word": "break",
+          "why_wrong": "break 是弄坏，与求助语境矛盾"
+        },
+        {
+          "word": "damage",
+          "why_wrong": "damage 是损坏，方向相反"
+        },
+        {
+          "word": "ruin",
+          "why_wrong": "ruin 是毁掉，方向相反"
+        }
+      ],
+      "grading": [
+        "fix + 宾语",
+        "意思是「修自行车」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他很快修好了漏水处」。",
+      "answer": "He fixed the leak quickly.",
+      "distractors": [],
+      "grading": [
+        "用 fix 的过去式",
+        "意思是「修好」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：把某物牢牢装到另一物上，A ____ A to B——是哪个词？",
+      "answer": "fix",
+      "distractors": [
+        {
+          "word": "fasten",
+          "why_wrong": "fasten 更强调扣紧扣件"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place 只是放置，不强调牢固"
+        },
+        {
+          "word": "loosen",
+          "why_wrong": "loosen 是松开，方向相反"
+        }
+      ],
+      "grading": [
+        "是否给出 fix",
+        "是否体现 A to B 结构",
+        "是否与 fasten 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ the shelf to the wall.",
+      "answer": "fixed",
+      "distractors": [
+        {
+          "word": "broke",
+          "why_wrong": "broke 是弄坏，与安装语境矛盾"
+        },
+        {
+          "word": "placed",
+          "why_wrong": "placed 只是放置，不表示固定"
+        },
+        {
+          "word": "loosened",
+          "why_wrong": "loosened 是松开，方向相反"
+        }
+      ],
+      "grading": [
+        "fix A to B 结构",
+        "意思是「固定在墙上」",
+        "介词用 to"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「她把通知钉到了门上」。",
+      "answer": "She fixed the notice to the door.",
+      "distractors": [],
+      "grading": [
+        "用 fix A to B",
+        "意思是「固定到门上」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

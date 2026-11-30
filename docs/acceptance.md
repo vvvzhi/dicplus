@@ -2,7 +2,7 @@
 
 提示词也要被测试。跑不过验收，就不算「专业」。
 
-## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×45 = 503 词）
+## 一、抽词集（验收集 50 + 扩展集 12×4 + 9×46 = 512 词）
 
 验收集覆盖「词的种类」，缺一不可：
 
@@ -434,6 +434,16 @@
 | 拒绝与接续 | `refuse` `as well as` `continue` | refuse to do 是不肯做、refuse sb sth 是不肯给，deny 与 decline 分别管正式给予与委婉拒绝。as well as 的重点在 A、谓语跟 A，and 是平等并列；continue 中性继续，carry on 带坚持，go on to do 换下一件事，与 pause/quit/stop 的停止程度不同 |
 
 
+扩展集（`tools/batch51.json`）补「注意与宽恕、可能性与确定语气、修复与变化、数量与器物缺口层」。前五十批后整库最高缺口为 8，本批按被引用却查不到的次数排序，选这九个成体系的词：
+
+| 维度 | 示例 | 考察点 |
+|---|---|---|
+| 注意与宽恕 | `overlook` `ignorance` | overlook 是无意漏看或「这次不计较」，与 ignore（故意不理）相对；ignorance 是不可数名词「不知情」，与 ignore 的动词、knowledge/awareness 的对立 |
+| 可能性与确定语气 | `possibly` `surely` | possibly 表「可能」，把握低于 probably、常与 may/might 连用；surely 除「肯定」外常带句首「按理说、果然」的预期语气，与 certainly 的干脆打包票不同 |
+| 修复与变化 | `fix` `drop` | fix 是口语「修好、固定」，与 repair（正式）、break（弄坏）、fasten（扣紧）形成闭环；drop 是「往下掉/降低/放弃」，与 rise/hold/catch/give up 的反义链 |
+| 数量与器物 | `plenty of` `bookshelf` | plenty of 可数不可数通吃且带「绰绰有余」的正面语气，与 a lot of、enough、many/much 区分；bookshelf 是整件开放层架，shelf 只是一层板，bookcase 常带侧板或柜门 |
+
+
 ## 二、评分 rubric（1–5 分，5 项）
 
 | 维度 | 5 分 | 3 分 | 1 分 |
@@ -469,6 +479,7 @@ node tools/sample-all.js --min-coverage 100    # 清单里每份词表各自 100
 # 单份抽检（看某一批的细节时用；CI 不再逐个手写 step）
 node tools/sample.js --list tools/sample50.json --min-coverage 100
 node tools/sample.js --list tools/batch49.json --min-coverage 100
+node tools/sample.js --list tools/batch51.json --min-coverage 100
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
@@ -485,7 +496,7 @@ node tools/sample.js --list tools/batch49.json --min-coverage 100
 
 ```bash
 node tools/gaps.js --top 14 --suggest 9        # 按引用权重排序（contrast 3 / network 1）
-node tools/gaps.js --write-batch 50            # 生成词表骨架，已有批次会被拒绝
+node tools/gaps.js --write-batch 52            # 生成词表骨架，已有批次会被拒绝
 ```
 
 纯函数在 `src/core/gaps.js`：读语料走 `src/core/corpus.js`（剥 BOM、带文件名报错、

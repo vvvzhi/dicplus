@@ -1,0 +1,185 @@
+{
+  "headword": "decline",
+  "pos_forms": [
+    {
+      "form": "declined",
+      "tag": "past"
+    },
+    {
+      "form": "declined",
+      "tag": "pp"
+    },
+    {
+      "form": "declines",
+      "tag": "3sg"
+    },
+    {
+      "form": "declining",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dɪˈklaɪn/",
+    "amE": "/dɪˈklaɪn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "refusal and decrease",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to politely say no to an invitation or an offer",
+      "definition_zh": "委婉谢绝、婉拒（礼貌地说不）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "decline an invitation",
+          "decline an offer",
+          "decline politely",
+          "decline to do"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She declined the invitation politely.",
+          "zh": "她礼貌地谢绝了邀请。",
+          "context": "社交"
+        },
+        {
+          "en": "He declined to comment on the report.",
+          "zh": "他拒绝就该报告发表评论。",
+          "context": "媒体"
+        }
+      ],
+      "chunks": [
+        "decline an invitation",
+        "decline an offer",
+        "decline politely",
+        "decline to do"
+      ],
+      "translation_type": "近义词",
+      "note": "decline 是正式的婉拒，常用于邀请、提议；refuse 更直接。decline to do 也可表示「婉拒做某事」。",
+      "memory": {
+        "core_image": "双手递回请柬，语气很轻。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to become smaller, weaker or lower in amount",
+      "definition_zh": "下降、衰退（数量或状况往下走）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "prices decline",
+          "decline sharply",
+          "a declining industry",
+          "decline by 10%"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Sales declined by 10% last month.",
+          "zh": "上月销售额下降了 10%。",
+          "context": "财报"
+        },
+        {
+          "en": "The number of visitors declined steadily.",
+          "zh": "访客数量稳步下降。",
+          "context": "统计"
+        }
+      ],
+      "chunks": [
+        "prices decline",
+        "decline sharply",
+        "a declining industry",
+        "decline by 10%"
+      ],
+      "translation_type": "近义词",
+      "note": "decline 作「下降」时是不及物动词，不能直接接宾语；reduce 是及物动词，宾语是被调低的东西。",
+      "memory": {
+        "core_image": "表格上的曲线一路往下。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "礼貌推回请柬，曲线同时向下。",
+    "mnemonic": {
+      "text": "de-（向下）+ cline（倾斜）→ 往下倾斜：一是把邀请轻轻压回去，二是数量往下滑。两条义项共用一个「向下」的画面。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "refuse",
+        "decrease",
+        "fall"
+      ],
+      "antonyms": [
+        "accept",
+        "rise",
+        "increase"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "declined",
+        "declining",
+        "decline"
+      ],
+      "root_affix": "拉丁 declinare：de-（离开）+ clinare（倾斜）"
+    },
+    "contrast": [
+      {
+        "with": "refuse",
+        "sense_id": "s1",
+        "distinction": "refuse 是直接拒绝，语气更硬；decline 是正式委婉的谢绝，常用于邀请与提议。对客户说 decline，对不合理要求用 refuse。",
+        "l1_interference": "He refused the invitation politely. → He declined the invitation politely."
+      },
+      {
+        "with": "accept",
+        "sense_id": "s1",
+        "distinction": "accept 是接受邀请或提议，decline 是谢绝，方向相反。中文「谢绝」不能直接写成 accept 的否定式。",
+        "l1_interference": "He accepted the invitation with thanks. → He declined the invitation with thanks."
+      },
+      {
+        "with": "reduce",
+        "sense_id": "s2",
+        "distinction": "decline 是不及物动词，价格或数量自己下降；reduce 是及物动词，某人把某物调低。sales declined 与 reduce sales 的主宾不同。",
+        "l1_interference": "The company declined sales by 10%. → The company reduced sales by 10%."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+3+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

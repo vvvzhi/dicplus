@@ -1,0 +1,200 @@
+{
+  "headword": "drop",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：东西从高处往下落，价格自行往下降——是哪个词？",
+      "answer": "drop",
+      "distractors": [
+        {
+          "word": "rise",
+          "why_wrong": "rise 是往上升，方向相反"
+        },
+        {
+          "word": "hold",
+          "why_wrong": "hold 是托住不动"
+        },
+        {
+          "word": "catch",
+          "why_wrong": "catch 是接住，方向相反"
+        }
+      ],
+      "grading": [
+        "是否给出 drop",
+        "是否体现「往下」",
+        "是否与 rise 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ her phone on the floor.",
+      "answer": "dropped",
+      "distractors": [
+        {
+          "word": "rose",
+          "why_wrong": "rose 是不及物的上升，不能接宾语"
+        },
+        {
+          "word": "held",
+          "why_wrong": "held 是握住，与掉地上矛盾"
+        },
+        {
+          "word": "caught",
+          "why_wrong": "caught 是接住，与掉地上矛盾"
+        }
+      ],
+      "grading": [
+        "drop + 宾语",
+        "意思是「把手机掉在地上」",
+        "过去式正确"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「夜间气温骤降」。",
+      "answer": "Temperatures drop sharply at night.",
+      "distractors": [],
+      "grading": [
+        "用 drop 作不及物动词",
+        "意思是「下降」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：把数量或位置主动调低、往下放——是哪个词？",
+      "answer": "drop",
+      "distractors": [
+        {
+          "word": "hold",
+          "why_wrong": "hold 是保持不动"
+        },
+        {
+          "word": "rise",
+          "why_wrong": "rise 是上升，方向相反"
+        },
+        {
+          "word": "raise",
+          "why_wrong": "raise 是提高，方向相反"
+        }
+      ],
+      "grading": [
+        "是否给出 drop",
+        "是否体现「主动调低」",
+        "是否与 raise 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The shop ____ the price by 20%.",
+      "answer": "dropped",
+      "distractors": [
+        {
+          "word": "rose",
+          "why_wrong": "rose 是不及物动词，不能接宾语"
+        },
+        {
+          "word": "held",
+          "why_wrong": "held 是保持原价，与降价相反"
+        },
+        {
+          "word": "raised",
+          "why_wrong": "raised 是提价，方向相反"
+        }
+      ],
+      "grading": [
+        "drop the price 结构",
+        "意思是「降价两成」",
+        "过去式正确"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「他压低声音，没人听见」。",
+      "answer": "He dropped his voice so no one heard.",
+      "distractors": [],
+      "grading": [
+        "用 drop 的过去式",
+        "意思是「压低」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "动词：中途放弃计划或退出课程——是哪个词？",
+      "answer": "drop",
+      "distractors": [
+        {
+          "word": "give up",
+          "why_wrong": "give up 语气更决绝，常指彻底不干"
+        },
+        {
+          "word": "keep",
+          "why_wrong": "keep 是坚持，方向相反"
+        },
+        {
+          "word": "continue",
+          "why_wrong": "continue 是继续，方向相反"
+        }
+      ],
+      "grading": [
+        "是否给出 drop",
+        "是否体现「中途放弃」",
+        "是否与 give up 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "They ____ the plan for lack of money.",
+      "answer": "dropped",
+      "distractors": [
+        {
+          "word": "kept",
+          "why_wrong": "kept 是保留，与放弃相反"
+        },
+        {
+          "word": "continued",
+          "why_wrong": "continued 是继续，方向相反"
+        },
+        {
+          "word": "gave",
+          "why_wrong": "give 不直接接 plan 表放弃"
+        }
+      ],
+      "grading": [
+        "drop the plan 搭配",
+        "意思是「放弃计划」",
+        "过去式正确"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说「他读了一年大学就退学了」。",
+      "answer": "He dropped out of university after one year.",
+      "distractors": [],
+      "grading": [
+        "用 drop out of",
+        "意思是「退学」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

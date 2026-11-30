@@ -1,0 +1,70 @@
+{
+  "headword": "bookshelf",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "名词：放书的整件家具，常为开放式层架——是哪个词？",
+      "answer": "bookshelf",
+      "distractors": [
+        {
+          "word": "shelf",
+          "why_wrong": "shelf 只是一层板，不是整件家具"
+        },
+        {
+          "word": "bookcase",
+          "why_wrong": "bookcase 常带侧板或柜门"
+        },
+        {
+          "word": "rack",
+          "why_wrong": "rack 是挂钩或格子支架"
+        }
+      ],
+      "grading": [
+        "是否给出 bookshelf",
+        "是否体现「整件家具」",
+        "是否与 shelf 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I bought a new ____ for my novels.",
+      "answer": "bookshelf",
+      "distractors": [
+        {
+          "word": "shelf",
+          "why_wrong": "shelf 只是一层板，不能单独当整件家具买"
+        },
+        {
+          "word": "rack",
+          "why_wrong": "rack 是挂钩格子架，不专门放书"
+        },
+        {
+          "word": "furniture",
+          "why_wrong": "furniture 不可数，不能与 a 连用"
+        }
+      ],
+      "grading": [
+        "bookshelf 作可数名词",
+        "意思是「买了一个书架」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「窗边的书架放着我所有的词典」。",
+      "answer": "The bookshelf by the window holds all my dictionaries.",
+      "distractors": [],
+      "grading": [
+        "用 bookshelf",
+        "意思是「书架」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "headword": "decline",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：礼貌地谢绝邀请或提议——是哪个词？",
+      "answer": "decline",
+      "distractors": [
+        {
+          "word": "refuse",
+          "why_wrong": "refuse 语气更直接强硬"
+        },
+        {
+          "word": "accept",
+          "why_wrong": "accept 是接受，方向相反"
+        },
+        {
+          "word": "ignore",
+          "why_wrong": "ignore 是不理会，不表示婉拒"
+        }
+      ],
+      "grading": [
+        "是否给出 decline",
+        "是否体现「礼貌谢绝」",
+        "是否与 refuse 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ the invitation politely.",
+      "answer": "declined",
+      "distractors": [
+        {
+          "word": "accepted",
+          "why_wrong": "accepted 是接受，与婉拒相反"
+        },
+        {
+          "word": "refused",
+          "why_wrong": "refused 语气太硬，与 politely 不搭"
+        },
+        {
+          "word": "ignored",
+          "why_wrong": "ignored 是不理会，不是婉拒"
+        }
+      ],
+      "grading": [
+        "decline + 宾语",
+        "意思是「谢绝邀请」",
+        "过去式正确"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「他婉拒就该报告发表评论」。",
+      "answer": "He declined to comment on the report.",
+      "distractors": [],
+      "grading": [
+        "用 decline to do",
+        "意思是「婉拒做某事」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：数量或状况自己往下走、下降——是哪个词？",
+      "answer": "decline",
+      "distractors": [
+        {
+          "word": "rise",
+          "why_wrong": "rise 是上升，方向相反"
+        },
+        {
+          "word": "reduce",
+          "why_wrong": "reduce 是及物动词，宾语被调低"
+        },
+        {
+          "word": "increase",
+          "why_wrong": "increase 是增加，方向相反"
+        }
+      ],
+      "grading": [
+        "是否给出 decline",
+        "是否体现「自行下降」",
+        "是否与 reduce 的及物性区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Sales ____ by 10% last month.",
+      "answer": "declined",
+      "distractors": [
+        {
+          "word": "rose",
+          "why_wrong": "rose 是上升，方向相反"
+        },
+        {
+          "word": "increased",
+          "why_wrong": "increased 是增加，方向相反"
+        },
+        {
+          "word": "grew",
+          "why_wrong": "grew 是增长，方向相反"
+        }
+      ],
+      "grading": [
+        "decline by + 幅度",
+        "意思是「下降 10%」",
+        "过去式正确"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说「访客数量稳步下降」。",
+      "answer": "The number of visitors declined steadily.",
+      "distractors": [],
+      "grading": [
+        "用 decline 作不及物动词",
+        "意思是「下降」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

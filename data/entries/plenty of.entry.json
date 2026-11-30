@@ -1,0 +1,135 @@
+{
+  "headword": "plenty of",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈplenti əv/",
+    "amE": "/ˈplenti əv/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "quantity and sufficiency",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to say that there is a large enough amount or number of something",
+      "definition_zh": "充足的、大量的（可数和不可数都能接）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "plenty of time",
+          "plenty of water",
+          "plenty of books",
+          "plenty of chairs"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We have plenty of time before the train.",
+          "zh": "火车开来之前我们有充足的时间。",
+          "context": "赶车"
+        },
+        {
+          "en": "There is plenty of food in the fridge.",
+          "zh": "冰箱里有充足的食物。",
+          "context": "居家"
+        }
+      ],
+      "chunks": [
+        "plenty of time",
+        "plenty of water",
+        "plenty of books",
+        "plenty of chairs"
+      ],
+      "translation_type": "近义词",
+      "note": "plenty of 可数不可数通吃，语气是「绰绰有余」；a lot of 只是「很多」，enough 只够用，many / much 各有可数性限制。",
+      "memory": {
+        "core_image": "桌上堆着吃不完的东西，还有多余。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "桌上堆着吃不完的东西，还有多余。",
+    "mnemonic": {
+      "text": "plenty 是「富余、充足」，of 后面可数和不可数都装得下。比 a lot of 多一层正面评价，比 enough 多一层「用不完」。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "a lot of",
+        "lots of",
+        "enough"
+      ],
+      "antonyms": [
+        "little",
+        "few",
+        "not enough"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "plentiful",
+        "plenty"
+      ],
+      "root_affix": "古法语 plente（充足）+ of"
+    },
+    "contrast": [
+      {
+        "with": "a lot of",
+        "sense_id": "s1",
+        "distinction": "plenty of 是「绰绰有余」，带正面评价；a lot of 只客观说「很多」。想说时间够用，用 plenty of time 更自然。",
+        "l1_interference": "We have a lot of time, so there is no hurry. → We have plenty of time, so there is no hurry."
+      },
+      {
+        "with": "enough",
+        "sense_id": "s1",
+        "distinction": "enough 只是「刚好够」，plenty of 是「多到有余」。I have enough money 是够花，I have plenty of money 是花不完。",
+        "l1_interference": "I have enough money to last a month. → I have plenty of money to last a month."
+      },
+      {
+        "with": "many",
+        "sense_id": "s1",
+        "distinction": "many 只接复数可数名词，且主要用于否定与疑问；plenty of 可数不可数都能接，肯定句更自然。",
+        "l1_interference": "We have many water in the bottle. → We have plenty of water in the bottle."
+      },
+      {
+        "with": "few",
+        "sense_id": "s1",
+        "distinction": "few 是「几乎没有」，语气消极；plenty of 是「充足有余」，语气积极。中文「少/多」在英文里分可数与数量感。",
+        "l1_interference": "We have few time before the train. → We have plenty of time before the train."
+      },
+      {
+        "with": "much",
+        "sense_id": "s1",
+        "distinction": "much 接不可数名词且主要用于否定与疑问；plenty of 肯定句更自然，可数不可数都能接。",
+        "l1_interference": "We have much books on the desk. → We have plenty of books on the desk."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+3+3+3+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

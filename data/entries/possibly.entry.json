@@ -1,0 +1,142 @@
+{
+  "headword": "possibly",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈpɒsəbli/",
+    "amE": "/ˈpɑːsəbli/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "epistemic possibility",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to say that something may be true, but that the speaker is not certain",
+      "definition_zh": "可能、也许（说话人把握不大）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "possibly true",
+          "possibly the best",
+          "may possibly",
+          "cannot possibly"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He has possibly already left the office.",
+          "zh": "他可能已经离开办公室了。",
+          "context": "找人"
+        },
+        {
+          "en": "It will possibly rain later this afternoon.",
+          "zh": "今天下午晚些时候可能会下雨。",
+          "context": "天气预报"
+        }
+      ],
+      "chunks": [
+        "possibly true",
+        "may possibly",
+        "cannot possibly"
+      ],
+      "translation_type": "近义词",
+      "note": "possibly 是「有可能」，把握低于 probably、高于 maybe 的随意；常与 may / might 连用，cannot possibly 是「无论如何不可能」。",
+      "memory": {
+        "core_image": "门开了一条缝，答案还没露全。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "门开了一条缝，答案还没露全。",
+    "mnemonic": {
+      "text": "possible（可能的）+ -ly → 副词「可能地」。与 probably（很可能）差一档，与 maybe 同义但更正式；记住 cannot possibly 是固定强调「绝不可能」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "maybe",
+        "perhaps",
+        "possibly"
+      ],
+      "antonyms": [
+        "certainly",
+        "definitely",
+        "impossibly"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "possible",
+        "possibility",
+        "impossible"
+      ],
+      "root_affix": "possible（可能）+ -ly（副词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "maybe",
+        "sense_id": "s1",
+        "distinction": "possibly 与 maybe 都表示「可能」，但 possibly 更正式，常放句中；maybe 更口语，常放句首。中文「也许」不分词序，英文位置有偏好。",
+        "l1_interference": "Maybe he has possibly forgotten. → Maybe he has forgotten."
+      },
+      {
+        "with": "probably",
+        "sense_id": "s1",
+        "distinction": "possibly 把握较低，只是「有可能」；probably 是「很可能」，把握明显更高。中文「可能」一个词盖住两档，英文按把握程度选。",
+        "l1_interference": "He will possibly pass—he studied hard. → He will probably pass."
+      },
+      {
+        "with": "certainly",
+        "sense_id": "s1",
+        "distinction": "possibly 留有余地，certainly 是「肯定、无疑」，两者在把握程度上几乎两极。cannot possibly 是「绝不可能」，不能写成 cannot certainly。",
+        "l1_interference": "He possibly is the best candidate—I am sure. → He certainly is the best candidate."
+      },
+      {
+        "with": "may",
+        "sense_id": "s1",
+        "distinction": "may 是情态动词，后接动词原形；possibly 是副词，修饰动词或整句。may possibly 可叠加，中文「可能」不分词性。",
+        "l1_interference": "He possibly be right. → He may be right."
+      },
+      {
+        "with": "might",
+        "sense_id": "s1",
+        "distinction": "might 是 may 的过去式或更弱推测，后接原形；possibly 是副词。might possibly 语气很弱。",
+        "l1_interference": "He possibly be wrong. → He might be wrong."
+      },
+      {
+        "with": "perhaps",
+        "sense_id": "s1",
+        "distinction": "perhaps 更书面、常放句首，possibly 常与 may / might 连用。两者把握程度都低于 probably。",
+        "l1_interference": "Perhaps he will come. → Possibly he will come."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+3+3+4+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "headword": "plenty of",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "短语：充足的、大量的，可数和不可数都能接——是哪个短语？",
+      "answer": "plenty of",
+      "distractors": [
+        {
+          "word": "a lot of",
+          "why_wrong": "a lot of 只说「很多」，没有富余感"
+        },
+        {
+          "word": "enough",
+          "why_wrong": "enough 只是刚好够"
+        },
+        {
+          "word": "many",
+          "why_wrong": "many 只接复数可数名词"
+        }
+      ],
+      "grading": [
+        "是否给出 plenty of",
+        "是否体现「充足有余」",
+        "是否说明可数不可数通吃"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We have ____ time before the train.",
+      "answer": "plenty of",
+      "distractors": [
+        {
+          "word": "many",
+          "why_wrong": "many 不能修饰不可数名词 time"
+        },
+        {
+          "word": "few",
+          "why_wrong": "few 修饰可数复数，且意思相反"
+        },
+        {
+          "word": "a few",
+          "why_wrong": "a few 修饰可数复数，不能接 time"
+        }
+      ],
+      "grading": [
+        "plenty of + 不可数名词",
+        "意思是「时间充足」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说「冰箱里有充足的食物」。",
+      "answer": "There is plenty of food in the fridge.",
+      "distractors": [],
+      "grading": [
+        "用 plenty of",
+        "意思是「充足」",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
