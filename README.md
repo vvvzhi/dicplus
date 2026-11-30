@@ -27,7 +27,16 @@ src/
   anki/
     apkg.js                  .apkg 生成（SQLite + 牌组/模型/卡片）
     zip.js                   ZIP 读写 + CRC32
-  cli.js                     命令行
+  cli.js                     命令行入口（仅派发，70 行）
+  cli/
+    args.js                  参数解析（--flag 值 / 布尔开关 / 位置参数）
+    output.js                颜色、CJK 对齐、日期与表格
+    common.js                JSON 读取（剥 BOM）、结果打印、目录展开
+    commands/*.js            各命令实现：validate/show/plan/stats/coverage/study/export
+  core/
+    acceptance.js            验收规则唯一实现（一票否决 + checklist）
+    corpus.js                语料读取与索引（剥 BOM、带文件名报错、按文件名排序）
+    gaps.js                  缺口扫描纯函数（contrast 权重 3，network 权重 1）
 schema/entry.schema.json     词条 JSON Schema（字段顺序即呈现顺序）
 schema/cards.schema.json     题库 JSON Schema（三类题 + 干扰项）
 examples/
@@ -39,7 +48,11 @@ docs/cards.md                题库说明（结构、校验规则、干扰项做
 docs/study.md                学习会话说明（目录、交互、学习步骤、解锁门槛、统计）
 .github/workflows/ci.yml     CI：测试 + 校验 + 抽检覆盖率
 tools/verify_apkg.py         独立校验 .apkg（Python 标准库）
-tools/sample.js              抽检：维度覆盖率 + 一票否决（--list 换词表）
+tools/manifest.json          批次注册中心（当前所有词表 + currentBatch）
+tools/sample.js              单份抽检（规则复用 src/core/acceptance.js）
+tools/sample-all.js          清单驱动的全库抽检（每份词表各自 100%）
+tools/check-manifest.js      清单一致性：漏登记 / 批次空洞 / 重复词 / 过期
+tools/gaps.js                缺口扫描与下一批候选（--suggest / --write-batch）
 tools/sample50.json          验收集词表（50 词 / 10 维度）
 tools/batch2.json            扩展集词表（12 词 / 3 维度：方向、言说、让步）
 tools/batch3.json            扩展集词表（12 词 / 3 维度：数量、程度、时体）
@@ -95,59 +108,21 @@ tests/                       单元测试（Node 内置 runner，零依赖）
 ## 快速开始
 
 ```bash
-npm test                                       # 全部测试
+npm test                                       # 全部测试（375 项）
 npm run validate                               # 词条 + 题库：0 error
-npm run sample -- --min-coverage 100           # 验收集 50 词：覆盖率 100% + 0 否决
-node tools/sample.js --list tools/batch2.json --min-coverage 100   # 扩展集 12 词
-node tools/sample.js --list tools/batch3.json --min-coverage 100   # 第三批 12 词
-node tools/sample.js --list tools/batch4.json --min-coverage 100   # 第四批 12 词
-node tools/sample.js --list tools/batch5.json --min-coverage 100   # 第五批 12 词
-node tools/sample.js --list tools/batch6.json --min-coverage 100   # 第六批 9 词
-node tools/sample.js --list tools/batch7.json --min-coverage 100   # 第七批 9 词
-node tools/sample.js --list tools/batch8.json --min-coverage 100   # 第八批 9 词
-node tools/sample.js --list tools/batch9.json --min-coverage 100   # 第九批 9 词
-node tools/sample.js --list tools/batch10.json --min-coverage 100  # 第十批 9 词
-node tools/sample.js --list tools/batch11.json --min-coverage 100  # 第十一批 9 词
-node tools/sample.js --list tools/batch12.json --min-coverage 100  # 第十二批 9 词
-node tools/sample.js --list tools/batch13.json --min-coverage 100  # 第十三批 9 词
-node tools/sample.js --list tools/batch14.json --min-coverage 100  # 第十四批 9 词
-node tools/sample.js --list tools/batch15.json --min-coverage 100  # 第十五批 9 词
-node tools/sample.js --list tools/batch16.json --min-coverage 100  # 第十六批 9 词
-node tools/sample.js --list tools/batch17.json --min-coverage 100  # 第十七批 9 词
-node tools/sample.js --list tools/batch18.json --min-coverage 100  # 第十八批 9 词
-node tools/sample.js --list tools/batch19.json --min-coverage 100  # 第十九批 9 词
-node tools/sample.js --list tools/batch20.json --min-coverage 100  # 第二十批 9 词
-node tools/sample.js --list tools/batch21.json --min-coverage 100  # 第二十一批 9 词
-node tools/sample.js --list tools/batch22.json --min-coverage 100  # 第二十二批 9 词
-node tools/sample.js --list tools/batch23.json --min-coverage 100  # 第二十三批 9 词
-node tools/sample.js --list tools/batch24.json --min-coverage 100  # 第二十四批 9 词
-node tools/sample.js --list tools/batch25.json --min-coverage 100  # 第二十五批 9 词
-node tools/sample.js --list tools/batch26.json --min-coverage 100  # 第二十六批 9 词
-node tools/sample.js --list tools/batch27.json --min-coverage 100  # 第二十七批 9 词
-node tools/sample.js --list tools/batch28.json --min-coverage 100  # 第二十八批 9 词
-node tools/sample.js --list tools/batch29.json --min-coverage 100  # 第二十九批 9 词
-node tools/sample.js --list tools/batch30.json --min-coverage 100  # 第三十批 9 词
-node tools/sample.js --list tools/batch31.json --min-coverage 100  # 第三十一批 9 词
-node tools/sample.js --list tools/batch32.json --min-coverage 100  # 第三十二批 9 词
-node tools/sample.js --list tools/batch33.json --min-coverage 100  # 第三十三批 9 词
-node tools/sample.js --list tools/batch34.json --min-coverage 100  # 第三十四批 9 词
-node tools/sample.js --list tools/batch35.json --min-coverage 100  # 第三十五批 9 词
-node tools/sample.js --list tools/batch36.json --min-coverage 100  # 第三十六批 9 词
-node tools/sample.js --list tools/batch37.json --min-coverage 100  # 第三十七批 9 词
-node tools/sample.js --list tools/batch38.json --min-coverage 100  # 第三十八批 9 词
-node tools/sample.js --list tools/batch39.json --min-coverage 100  # 第三十九批 9 词
-node tools/sample.js --list tools/batch40.json --min-coverage 100  # 第四十批 9 词
-node tools/sample.js --list tools/batch41.json --min-coverage 100  # 第四十一批 9 词
-node tools/sample.js --list tools/batch42.json --min-coverage 100  # 第四十二批 9 词
-node tools/sample.js --list tools/batch43.json --min-coverage 100  # 第四十三批 9 词
-node tools/sample.js --list tools/batch44.json --min-coverage 100  # 第四十四批 9 词
-node tools/sample.js --list tools/batch45.json --min-coverage 100  # 第四十五批 9 词
-node tools/sample.js --list tools/batch46.json --min-coverage 100  # 第四十六批 9 词
-node tools/sample.js --list tools/batch47.json --min-coverage 100  # 第四十七批 9 词
-node tools/sample.js --list tools/batch48.json --min-coverage 100  # 第四十八批 9 词
-node tools/sample.js --list tools/batch49.json --min-coverage 100  # 第四十九批 9 词
+node tools/check-manifest.js                   # 清单一致性：漏登记 / 批次空洞 / 重复词
+node tools/sample-all.js --min-coverage 100    # 清单里每份词表各自 100%
+
+# 只想查某一批：
+node tools/sample.js --list tools/sample50.json --min-coverage 100   # 验收集 50 词
+node tools/sample.js --list tools/batch49.json --min-coverage 100    # 第四十九批 9 词
+
+# 下一批选词：按「被引用却缺档」排序，contrast 权重 3 / network 权重 1
+node tools/gaps.js --top 14 --suggest 9
+node tools/gaps.js --write-batch 50             # 生成 tools/batch50.json 骨架
+
 node src/cli.js study --all-new --dry-run      # 今日队列，不设新卡上限
-node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片
+node src/cli.js show  examples/bargain.entry.json    # 三层折叠卡片（含义级画面）
 node src/cli.js plan  examples/bargain.entry.json --grades 3,3,3,1,3
 node src/cli.js study --dry-run                       # 今日队列（不交互）
 node src/cli.js study                                 # 正式学习（先回忆后揭示）
@@ -157,10 +132,19 @@ python tools/verify_apkg.py bargain.apkg             # 独立复核
 node src/cli.js demo                                 # FSRS 间隔演示
 ```
 
-CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑同样五十一条：`npm test`、
-`npm run validate`、验收集抽检、batch2 抽检、batch3 抽检、batch4 抽检、batch5 抽检、
-batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检、batch11 抽检、batch12 抽检、batch13 抽检、batch14 抽检、batch15 抽检、batch16 抽检、batch17 抽检、batch18 抽检、batch19 抽检、batch20 抽检、batch21 抽检、batch22 抽检、batch23 抽检、batch24 抽检、batch25 抽检、batch26 抽检、batch27 抽检、batch28 抽检、batch29 抽检、batch30 抽检、batch31 抽检、batch32 抽检、batch33 抽检、batch34 抽检、batch35 抽检、batch36 抽检、batch37 抽检、batch38 抽检、batch39 抽检、batch40 抽检、batch41 抽检、batch42 抽检、batch43 抽检、batch44 抽检、batch45 抽检、batch46 抽检、batch47 抽检、batch48 抽检、batch49 抽检。每份词表各自卡 100%——第一份
-写满后门槛就不会再失败了，扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
+CI（`.github/workflows/ci.yml`）在 push 与 PR 上跑四步：
+`npm test` → `npm run validate` → `node tools/check-manifest.js` → `node tools/sample-all.js --min-coverage 100`。
+清单是批次的唯一注册中心：新词表必须登记进 `tools/manifest.json`，
+`sample-all` 才会抽检它，并卡住这一份词表自己的 100%。
+第一份写满后门槛不会自动放松——扩词必须新增词表，让「还没写完」继续能被 CI 挡住。
+
+## 扩展流程
+
+- 用 `node tools/gaps.js --suggest 9` 选下一批：它扫 `contrast` / `network` 引用，
+  只输出真正缺档的英文词头（中文概念不算），按引用权重降序。
+- `--write-batch N` 生成词表骨架；已存在的批次会被拒绝，不会覆盖。
+- 词条写好后登记 `tools/manifest.json`，`check-manifest` 会查漏登记、批次空洞、
+  重复词和清单过期。
 
 ## 记忆原理 → 实现映射
 
@@ -964,6 +948,23 @@ batch6 抽检、batch7 抽检、batch8 抽检、batch9 抽检、batch10 抽检�
 本批第一次让 `no` 与 `not` 分家：`no` 是限定词，直接贴在名词前，句子里不再挂 `not`；`not` 否定动词，要挂在助动词上。第一次让「从」分家：`from` 只标起点，`out of` 必须真的从里面跨出来——`came from the office` 只是从那边过来，`came out of the office` 才是从办公室里走出来。第一次让「是否」分家：`whether` 比 `if` 挑位置——句首主语从句、介词后、紧接 `or not` 三处只有它能站。
 关联组里 `relate to` 是宽泛关联或共鸣，`correlate with` 才要求可测数据；`signify` 是符号性的正式表示，日常问词义只用 `mean`；`noteworthy` 客观冷静地「值得记一笔」，`interesting` 一定带主观关注。推力组让三种「力」各归其位：`force` 是施加或撞击的那股力，`momentum` 是运动物体带着的量，`impetus` 是启动的那一下外部推力；`drive` 是自己握方向盘，`take` 是搭乘。
 多义词照样配多组辨析：`no` 的限定词义与 `not`/`without` 相对，副词义与 `none` 相对；`out of` 的空间义与 `from`/`into` 相对，用尽义与 `lack` 相对；`whether` 的疑问义与让步义各配一条 `if` 的负迁移。`relate` 的新辨析也补齐了 `link`/`tell` 的双向回指，整库对称性保持零警告。
+
+
+63. **架构收口：把重复的规则和参数收进唯一实现。** 前六十二处讲的是词条里的分界线，
+    这一处讲的是工程里的分界线。批次注册从 CI 里 48 个手写 step 收进 `tools/manifest.json`：
+    新增词表先登记，`sample-all` 才会按清单逐份抽检；`check-manifest` 查漏登记、批次空洞、
+    重复词和清单过期。验收规则从 `tools/sample.js` 抽到 `src/core/acceptance.js`，
+    单份抽检与全量抽检共用同一套一票否决和 checklist，不再各写一份。
+    语料读取统一到 `src/core/corpus.js`：剥 BOM、带文件名报错、按文件名排序、建索引。
+    缺口扫描产品化为 `src/core/gaps.js` + `tools/gaps.js`，
+    `contrast` 引用权重 3、`network` 权重 1，中文概念不算待建英文词头。
+    多义词每条义项都能挂自己的画面 `senses[].memory`：全不写保持旧行为，
+    写了一半给 warning，画面超 25 字给 warning，谐音可靠度非「低」直接 error；
+    渲染优先用义级画面，答案页不会再给「打平」的卡发「领带」的提示。
+    会话改成逐题落盘：`recordAnswer()` 只追加未写历史，`loggedThrough` 防重复，
+    结束时 `persistSession()` 兜底关账——中途关窗口不再丢几十分钟的作答。
+    CLI 从 858 行单文件拆成 70 行入口 + `src/cli/args.js` / `output.js` /
+    `common.js` / `commands/*.js`，行为不变（375 项测试全过）。
 
 ## 扩展方向
 

@@ -441,6 +441,39 @@ export function validateEntry(entry) {
   ].filter(isNonEmptyStr);
   if (l1Blocks.length > 7) warn('$', `L1 首屏信息块 ${l1Blocks.length} 个，建议 ≤7`);
 
+  // ---------- 义项级记忆锚 ----------
+  //
+  // 多义词的义项跨度大时（如 match 的「相配 / 比赛」），只靠一个词条级
+  // core_image 会让每个义项都看到同一张画面——学到「比赛」还在想「配对」。
+  //
+  // 只报「写了一半」的情况：现有几百个词条一条都没写过，若对「全都没写」
+  // 也报 warning，整库会立刻变成几百条提示，`0 warning` 门槛当场失效。
+  // 所以规则是：要么都不写（旧数据，回退词条级画面），要么每个义项都写全。
+  {
+    const realSenses = senses.filter(isObj);
+    const withOwn = realSenses.filter((s) => isNonEmptyStr(s?.memory?.core_image));
+    if (withOwn.length > 0 && withOwn.length < realSenses.length) {
+      const missing = realSenses
+        .filter((s) => !isNonEmptyStr(s?.memory?.core_image))
+        .map((s) => s.id)
+        .filter(isNonEmptyStr);
+      warn(
+        'senses[].memory',
+        `义项 ${missing.join('、')} 缺自己的 core_image，会回退到词条级画面；义项级记忆锚要么都写，要么都不写`,
+      );
+    }
+    for (const [i, s] of realSenses.entries()) {
+      const img = s?.memory?.core_image;
+      if (isNonEmptyStr(img) && [...img].length > 25) {
+        warn(`senses[${i}].memory.core_image`, '义项画面建议 ≤25 字');
+      }
+      const m = s?.memory?.mnemonic;
+      if (isObj(m) && m.strategy === '谐音' && m.reliability !== '低') {
+        err(`senses[${i}].memory.mnemonic.reliability`, '谐音策略必须标为「低」可靠');
+      }
+    }
+  }
+
   return { ok: errors.length === 0, headword: entry.headword ?? null, errors, warnings };
 }
 

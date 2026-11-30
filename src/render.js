@@ -8,6 +8,22 @@
 
 const esc = (s) => String(s ?? '').replace(/\|/g, '\\|');
 
+const isStr = (v) => typeof v === 'string' && v.trim().length > 0;
+
+/**
+ * 义项自己的记忆锚，缺省回退到词条级。
+ *
+ * 多义词共用一个词条级画面时，学习者查「比赛」义项看到的是「相配」的画面。
+ * 写了 `senses[].memory` 就用它，没写保持旧行为——旧数据不必迁移。
+ */
+export function anchorOf(entry, sense) {
+  if (isStr(sense?.memory?.core_image)) return sense.memory;
+  return {
+    core_image: isStr(entry?.memory?.core_image) ? entry.memory.core_image : null,
+    mnemonic: entry?.memory?.mnemonic,
+  };
+}
+
 /** L1：首屏。返回的行数即「信息块」的可见载体，便于校验认知负荷。 */
 export function renderL1(entry) {
   const s = entry.senses?.[0];
@@ -22,7 +38,8 @@ export function renderL1(entry) {
     if (s.examples?.[0]) lines.push(`> ${s.examples[0].en}\n> ${s.examples[0].zh}`);
     if (s.chunks?.[0]) lines.push(`搭配：\`${s.chunks[0]}\``);
   }
-  if (entry.memory?.core_image) lines.push(`画面：${entry.memory.core_image}`);
+  const anchor = anchorOf(entry, s);
+  if (anchor.core_image) lines.push(`画面：${anchor.core_image}`);
   return lines.join('\n\n');
 }
 
@@ -38,6 +55,11 @@ export function renderL2(entry) {
     out.push(head);
     out.push(`- 英：${s.definition_en}`);
     out.push(`- 中：${s.definition_zh}`);
+    const senseAnchor = anchorOf(entry, s);
+    if (isStr(s?.memory?.core_image)) {
+      // 只标义项自己的画面：词条级画面已在 L1 出现过，这里重复一遍没有信息量
+      out.push(`- 画面：${senseAnchor.core_image}`);
+    }
     if (s.translation_type) out.push(`- 对译：${s.translation_type}${s.note ? `（${s.note}）` : ''}`);
     for (const ex of s.examples ?? []) {
       out.push(`- 例：${ex.en}${ex.context ? ` 〔${ex.context}〕` : ''}  \n  ${ex.zh}`);

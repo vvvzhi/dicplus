@@ -1,5 +1,5 @@
 /**
- * 50 词抽检（docs/acceptance.md 的执行器）
+ * 单份词表抽检（docs/acceptance.md 的执行器）
  *
  * 两类输出，用途完全不同：
  *  1. **覆盖率**：哪些维度还是空白、下一个该写哪个词。库很小时这个最重要。
@@ -15,12 +15,17 @@
  * 为什么要有 --list：验收集（sample50）写满之后，`--min-coverage 100` 就永远通过，
  * 门槛从此不会再失败——一个不会失败的检查等于没有检查。扩词时新增一份词表、
  * 各自卡 100%，门槛才继续有效；每一批都是「先列词，再逐词写完才允许合入」。
+ *
+ * 判定逻辑（evaluateList / vetoes / checklist）是导出的纯函数：
+ * `tools/sample-all.js` 一次读入全库词条后逐份词表复用同一套规则，
+ * 不允许第二个实现——规则漂移比漏检更难发现。
  */
 
-import { readFile, readdir } from 'node:fs/promises';
-import { join, dirname, basename } from 'node:path';
+import { join, dirname, basename, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validateEntry, detectCircular } from '../src/validate.js';
+import { vetoes, checklist, accept } from '../src/core/acceptance.js';
+import { readJsonDir, readJsonFile } from '../src/core/corpus.js';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 
@@ -41,7 +46,7 @@ const padEndW = (s, width) => String(s) + ' '.repeat(Math.max(0, width - display
 
 // ---------------------------------------------------------------- 参数
 
-function parseArgs(argv) {
+export function parseArgs(argv) {
   const flags = new Map();
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
@@ -58,90 +63,97 @@ function parseArgs(argv) {
 
 // ---------------------------------------------------------------- 读取
 
-async function loadSample(list) {
+/**
+ * 读一份词表。`list` 可以是相对 cwd 的路径，也可以是裸文件名（按 tools/ 找）。
+ * @returns {Promise<{words: object[], path: string}>}
+ */
+export async function loadWordList(list) {
   const file = list ?? join(HERE, 'sample50.json');
-  // --list 可以给相对 cwd 的路径，也可以给裸文件名（此时按 tools/ 找）
+  // 先按 cwd 解析，找不到再按 tools/ 找（裸文件名 `batch2.json` 的用法）
+  let doc = await readJsonFile(file, { missingOk: true });
   let path = file;
-  try {
-    await readFile(path, 'utf8');
-  } catch {
+  if (doc === null) {
     path = join(HERE, file);
+    doc = await readJsonFile(path);
   }
-  const doc = JSON.parse(await readFile(path, 'utf8'));
   if (!Array.isArray(doc?.words) || doc.words.length === 0) {
     throw new Error(`${path} 里没有 words 数组`);
   }
   return { ...doc, path };
 }
 
-async function loadEntries(dir) {
-  let files;
-  try {
-    files = await readdir(dir);
-  } catch (e) {
-    if (e.code === 'ENOENT') return [];
-    throw e;
-  }
-  const out = [];
-  for (const f of files) {
-    if (!f.endsWith('.json')) continue;
-    const doc = JSON.parse(await readFile(join(dir, f), 'utf8'));
-    if (doc && typeof doc.headword === 'string' && Array.isArray(doc.senses)) out.push({ file: f, doc });
-  }
-  return out;
+/** 读目录下全部词条；不存在时返回空数组（首次使用/空目录不该崩）。 */
+export async function loadEntryDocs(dir) {
+  const docs = await readJsonDir(dir);
+  return docs.filter(({ doc }) => doc && typeof doc.headword === 'string' && Array.isArray(doc.senses))
+    .map(({ file, doc }) => ({ file, doc }));
 }
 
 // ---------------------------------------------------------------- 判定
 
+// 一票否决与体检指标定义在 src/core/acceptance.js：
+// 这是「验收」而非「入库」规则，工具只是调用方。这里重新导出，
+// 保持 tools/sample.js 的旧 import 路径可用（tests/sample.test.js 等）。
+export { vetoes, checklist };
+
 /**
- * 一票否决（docs/acceptance.md 第三节）。
- * 这三类命中即判不通过，与其余维度得分无关。
+ * 评估一份词表。
+ *
+ * @param {object} opts
+ * @param {{words: object[], path: string}} opts.list  词表
+ * @param {Array<{file: string, doc: object}>} opts.entries  全库词条（一次读入，多份词表复用）
+ * @returns {{
+ *   total: number, list: string, written: number, coverage: number,
+ *   byDimension: Record<string, {total: number, done: number, missing: string[]}>,
+ *   veto: number, errors: number,
+ *   details: Array<{word: string, veto: object[], errors: number, warnings: number,
+ *                   l1Blocks: number, l1Over: boolean, seedDrift: boolean,
+ *                   missingL1Interference: boolean}>,
+ *   next: string[],
+ *   rows: Array<object>,
+ * }}
  */
-function vetoes(entry) {
-  const hits = [];
+export function evaluateList({ list, entries }) {
+  const byHeadword = new Map(entries.map((e) => [e.doc.headword.trim().toLowerCase(), e]));
 
-  // 1. 循环释义（schema 允许，验收不允许）
-  for (const [i, s] of (entry.senses ?? []).entries()) {
-    const hit = detectCircular(s?.definition_en, entry.headword);
-    if (hit) hits.push({ kind: '循环释义', detail: `senses[${i}] 释义含「${hit}」` });
+  const rows = list.words.map((w) => {
+    const hit = byHeadword.get(String(w.word).toLowerCase());
+    return { ...w, done: Boolean(hit), file: hit?.file ?? null };
+  });
+
+  const written = rows.filter((r) => r.done);
+  const details = written.map((r) => {
+    const entry = byHeadword.get(String(r.word).toLowerCase()).doc;
+    return { word: r.word, ...accept(entry) };
+  });
+
+  const byDimension = {};
+  for (const r of rows) {
+    byDimension[r.dimension] ??= { total: 0, done: 0, missing: [] };
+    byDimension[r.dimension].total++;
+    if (r.done) byDimension[r.dimension].done++;
+    else byDimension[r.dimension].missing.push(r.word);
   }
-
-  // 2. 假对等：标「等义词」却没有说明适用边界
-  for (const [i, s] of (entry.senses ?? []).entries()) {
-    if (s?.translation_type === '等义词' && !String(s?.note ?? '').trim()) {
-      hits.push({ kind: '假对等', detail: `senses[${i}] 标为等义词但无 note 说明边界` });
-    }
-  }
-
-  // 3. 伪数据：词源类锚点但无可核对来源
-  const m = entry.memory?.mnemonic;
-  if (m?.strategy === '词源理据' && !(entry.meta?.sources?.length > 0)) {
-    hits.push({ kind: '伪数据', detail: '用「词源理据」但 meta.sources 为空' });
-  }
-
-  return hits;
-}
-
-/** 回归清单里的量化指标（acceptance.md 第五节） */
-function checklist(entry, result) {
-  const first = entry.senses?.[0];
-  const l1Blocks = [
-    entry.headword,
-    entry.phonetics?.brE,
-    first?.definition_zh,
-    first?.examples?.[0]?.en,
-    first?.chunks?.[0],
-    entry.memory?.core_image,
-  ].filter((v) => typeof v === 'string' && v.trim());
 
   return {
-    errors: result.errors.length,
-    warnings: result.warnings.length,
-    l1Blocks: l1Blocks.length,
-    l1Over: l1Blocks.length > 7,
-    seedDrift: result.warnings.some((w) => /偏离较大/.test(w.msg)),
-    missingL1Interference: result.warnings.some((w) => /l1_interference/.test(w.msg)),
+    total: rows.length,
+    list: basename(list.path),
+    written: written.length,
+    coverage: rows.length === 0 ? 0 : Number(((written.length / rows.length) * 100).toFixed(1)),
+    byDimension,
+    veto: details.reduce((n, d) => n + d.veto.length, 0),
+    errors: details.reduce((n, d) => n + d.errors, 0),
+    details: details.map(({ word, ...rest }) => ({ word, ...rest })),
+    next: rows.filter((r) => !r.done).slice(0, 10).map((r) => r.word),
+    rows,
   };
+}
+
+/** 报告是否通过：否决、错误、覆盖率门槛任一不满足即失败。 */
+export function reportPassed(report, minCoverage = null) {
+  if (report.veto > 0 || report.errors > 0) return false;
+  if (minCoverage !== null && report.coverage < minCoverage) return false;
+  return true;
 }
 
 // ---------------------------------------------------------------- 输出
@@ -189,20 +201,18 @@ function reportChecks(details) {
   let errorCount = 0;
 
   for (const d of details) {
-    const bad = d.veto.length > 0 || d.check.errors > 0;
-    const mark = d.veto.length > 0 ? C.red('✘ 否决') : d.check.errors > 0 ? C.red('✘ 错误') : C.green('✔');
-    console.log(`${mark} ${C.bold(d.word)}${d.check.warnings ? C.dim(`  ${d.check.warnings} 条提示`) : ''}`);
+    const mark = d.veto.length > 0 ? C.red('✘ 否决') : d.errors > 0 ? C.red('✘ 错误') : C.green('✔');
+    console.log(`${mark} ${C.bold(d.word)}${d.warnings ? C.dim(`  ${d.warnings} 条提示`) : ''}`);
 
     for (const v of d.veto) {
       vetoCount++;
       console.log(`   ${C.red('一票否决')} ${C.dim(v.kind)} ${v.detail}`);
     }
-    if (d.check.errors > 0) errorCount += d.check.errors;
+    if (d.errors > 0) errorCount += d.errors;
 
-    if (d.check.l1Over) console.log(`   ${C.yellow('warn')} L1 首屏 ${d.check.l1Blocks} 块（应 ≤7）`);
-    if (d.check.seedDrift) console.log(`   ${C.yellow('warn')} srs_seed 与 difficulty 偏离较大`);
-    if (d.check.missingL1Interference) console.log(`   ${C.yellow('warn')} 缺中文负迁移（本词典核心价值）`);
-    void bad;
+    if (d.l1Over) console.log(`   ${C.yellow('warn')} L1 首屏 ${d.l1Blocks} 块（应 ≤7）`);
+    if (d.seedDrift) console.log(`   ${C.yellow('warn')} srs_seed 与 difficulty 偏离较大`);
+    if (d.missingL1Interference) console.log(`   ${C.yellow('warn')} 缺中文负迁移（本词典核心价值）`);
   }
 
   return { veto: vetoCount, errors: errorCount };
@@ -212,71 +222,41 @@ function reportChecks(details) {
 
 async function main() {
   const args = parseArgs(process.argv.slice(2));
-  const sample = await loadSample(args.list);
-  const entries = await loadEntries(args.entriesDir);
-  const listName = basename(sample.path);
-
-  const byHeadword = new Map(entries.map((e) => [e.doc.headword.trim().toLowerCase(), e]));
-
-  const rows = sample.words.map((w) => {
-    const hit = byHeadword.get(w.word.toLowerCase());
-    return { ...w, done: Boolean(hit), file: hit?.file ?? null };
-  });
-
-  const written = rows.filter((r) => r.done);
-  const details = written.map((r) => {
-    const entry = byHeadword.get(r.word.toLowerCase()).doc;
-    const result = validateEntry(entry);
-    return { word: r.word, veto: vetoes(entry), check: checklist(entry, result) };
-  });
-
-  const coverage = rows.length === 0 ? 0 : (written.length / rows.length) * 100;
+  const sample = await loadWordList(args.list);
+  const entries = await loadEntryDocs(args.entriesDir);
+  const report = evaluateList({ list: sample, entries });
 
   if (args.json) {
-    const detailsJson = details.map((d) => ({ word: d.word, veto: d.veto, ...d.check }));
-    const checks =
-      details.length === 0 ? { veto: 0, errors: 0 } : {
-        veto: details.reduce((n, d) => n + d.veto.length, 0),
-        errors: details.reduce((n, d) => n + d.check.errors, 0),
-      };
-    const byDim = {};
-    for (const r of rows) {
-      byDim[r.dimension] ??= { total: 0, done: 0, missing: [] };
-      byDim[r.dimension].total++;
-      if (r.done) byDim[r.dimension].done++;
-      else byDim[r.dimension].missing.push(r.word);
-    }
     console.log(
       JSON.stringify(
         {
-          total: rows.length,
-          list: listName,
-          written: written.length,
-          coverage: Number(coverage.toFixed(1)),
-          byDimension: byDim,
-          veto: checks.veto,
-          errors: checks.errors,
-          details: detailsJson,
-          next: rows.filter((r) => !r.done).slice(0, 10).map((r) => r.word),
+          total: report.total,
+          list: report.list,
+          written: report.written,
+          coverage: report.coverage,
+          byDimension: report.byDimension,
+          veto: report.veto,
+          errors: report.errors,
+          details: report.details,
+          next: report.next,
         },
         null,
         2,
       ),
     );
-    if (checks.veto > 0 || checks.errors > 0) return 1;
-    if (args.minCoverage !== null && coverage < args.minCoverage) return 1;
-    return 0;
+    return reportPassed(report, args.minCoverage) ? 0 : 1;
   }
 
-  console.log(C.bold(`\n${listName} 抽检`));
+  console.log(C.bold(`\n${report.list} 抽检`));
   console.log(
-    `  已写 ${C.bold(String(written.length))} / ${rows.length}` +
-      `　覆盖率 ${coverage >= 100 ? C.green(`${coverage.toFixed(0)}%`) : `${coverage.toFixed(0)}%`}`,
+    `  已写 ${C.bold(String(report.written))} / ${report.total}` +
+      `　覆盖率 ${report.coverage >= 100 ? C.green(`${report.coverage.toFixed(0)}%`) : `${report.coverage.toFixed(0)}%`}`,
   );
 
-  reportCoverage(rows);
-  reportSuggestions(rows);
+  reportCoverage(report.rows);
+  reportSuggestions(report.rows);
 
+  const details = report.details;
   const checks = details.length === 0 ? { veto: 0, errors: 0 } : reportChecks(details);
   if (details.length === 0) {
     console.log(C.dim('\n目录里还没有抽检词条，先写一个再跑。'));
@@ -287,16 +267,20 @@ async function main() {
     console.log(C.red(`\n不通过：否决 ${checks.veto}，错误 ${checks.errors}`));
     return 1;
   }
-  if (args.minCoverage !== null && coverage < args.minCoverage) {
-    console.log(C.red(`\n覆盖率 ${coverage.toFixed(0)}% 低于阈值 ${args.minCoverage}%`));
+  if (args.minCoverage !== null && report.coverage < args.minCoverage) {
+    console.log(C.red(`\n覆盖率 ${report.coverage.toFixed(0)}% 低于阈值 ${args.minCoverage}%`));
     return 1;
   }
   return 0;
 }
 
-main()
-  .then((code) => process.exit(code))
-  .catch((e) => {
-    console.error(C.red(`错误: ${e.message}`));
-    process.exit(1);
-  });
+const invokedDirectly = process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1]);
+
+if (invokedDirectly) {
+  main()
+    .then((code) => process.exit(code))
+    .catch((e) => {
+      console.error(C.red(`错误: ${e.message}`));
+      process.exit(1);
+    });
+}

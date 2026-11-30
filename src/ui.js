@@ -46,6 +46,26 @@ const htmlToText = (s) =>
     .replace(/\n{3,}/g, '\n\n')
     .trim();
 
+/**
+ * 取某个义项该用的记忆锚。
+ *
+ * 义项级 `senses[].memory` 优先，缺省回退到词条级 `memory`。
+ * 两条来源都为空时返回空对象，调用方按空处理。
+ *
+ * @param {object} entry
+ * @param {object} [sense]
+ * @returns {{core_image?: string, mnemonic?: object}}
+ */
+export function memoryAnchor(entry, sense) {
+  const own = sense?.memory;
+  if (isNonEmptyStr(own?.core_image)) return own;
+  const shared = entry?.memory;
+  return {
+    core_image: isNonEmptyStr(shared?.core_image) ? shared.core_image : undefined,
+    mnemonic: shared?.mnemonic,
+  };
+}
+
 /** 渲染一张卡的正面（只有题目） */
 export function renderPrompt(item) {
   const { entry, questionCard, type } = item;
@@ -62,11 +82,14 @@ export function renderPrompt(item) {
   return lines.join('\n');
 }
 
-/** 渲染一张卡的背面（答案 + 解析 + 评分提示） */
-export function renderAnswer(item) {
+/** 渲染一张卡的背面（答案 + 解析 + 评分提示） */export function renderAnswer(item) {
   const { entry, questionCard, type } = item;
   const senseId = item.sense_id ?? entry.senses?.[0]?.id;
   const sense = entry.senses?.find((s) => s.id === senseId) ?? entry.senses?.[0];
+
+  // 义项级记忆锚优先：多义词的「相配」与「比赛」若共用词条级画面，
+  // 学当前义项时看到的是别的义项的画面。没写就回退到词条级，旧数据照常可用。
+  const anchor = memoryAnchor(entry, sense);
 
   const lines = [];
   lines.push(C.green(C.bold(htmlToText(questionCard.answer))));
@@ -82,6 +105,12 @@ export function renderAnswer(item) {
     if (sense.chunks?.length) {
       lines.push(`搭配  ${sense.chunks.slice(0, 3).join(' / ')}`);
     }
+  }
+
+  // 画面放在释义之后、辨析之前：先建立「这个义项长什么样」，再纠错。
+  if (anchor.core_image) {
+    lines.push('');
+    lines.push(C.cyan('画面  ') + anchor.core_image);
   }
 
   if (type === 'recall') {

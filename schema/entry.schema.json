@@ -123,7 +123,30 @@
             "enum": ["等义词", "近义词", "无对应词"],
             "description": "与中文对应词的对译关系。"
           },
-          "note": { "type": "string", "description": "必要补充，如无对应词时的使用场景。" }
+          "note": { "type": "string", "description": "必要补充，如无对应词时的使用场景。" },
+          "memory": {
+            "type": "object",
+            "additionalProperties": false,
+            "description": "义项级记忆锚（可选）。多义词的「相配」与「比赛」共用一张核心画面时，学习者查到当前义项看到的却是别的义项的画面。填了这里，答案页优先用它，缺省才回退到词条级 memory。",
+            "required": ["core_image"],
+            "properties": {
+              "core_image": {
+                "type": "string",
+                "maxLength": 60,
+                "description": "≤25 字，一句可成像、只属于这个义项的画面。"
+              },
+              "mnemonic": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["text", "strategy", "reliability"],
+                "properties": {
+                  "text": { "type": "string", "minLength": 4 },
+                  "strategy": { "type": "string", "enum": ["词源理据", "构词分析", "语义联想", "谐音"] },
+                  "reliability": { "type": "string", "enum": ["高", "中", "低"] }
+                }
+              }
+            }
+          }
         }
       }
     },

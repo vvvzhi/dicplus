@@ -8,6 +8,7 @@ import {
   current,
   answer,
   persistSession,
+  recordAnswer,
   summary,
   ensureState,
   remaining,
@@ -199,6 +200,112 @@ test('persistSession：多张卡分别落盘', async () => {
     for (const type of ['recall', 'collocation', 'production']) {
       assert.equal(state.get(cardKey('bargain', 's1', type)).state, 'review');
     }
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
+// ---------------------------------------------------------------- 逐题落盘
+
+test('recordAnswer：每答一张就落盘，历史不重复', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'dicplus-rec-'));
+  try {
+    let s = startSession([item('recall')], { now: NOW });
+    s = answer(s, 3, { now: NOW });
+    const r1 = await recordAnswer(s, dir, { historyDir: dir });
+    s = r1.session;
+    assert.equal(r1.history, 1);
+    assert.equal(r1.keys.length, 1);
+
+    // 同一 key 的分钟级重练：历史要再加一行，状态仍是同一张卡
+    const due = s.queue[1].repeatAt;
+    s = answer(s, 3, { now: due });
+    const r2 = await recordAnswer(s, dir, { historyDir: dir });
+    s = r2.session;
+    assert.equal(r2.history, 1);
+
+    const rows = (await readFile(join(dir, keyToHistoryFilename(cardKey('bargain', 's1', 'recall'))), 'utf8'))
+      .trim()
+      .split('\n')
+      .map((l) => JSON.parse(l));
+    assert.equal(rows.length, 2, '两次作答应有两行历史');
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
+test('recordAnswer：没有新作答时不写任何东西', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'dicplus-rec-'));
+  try {
+    let s = startSession([item('recall')], { now: NOW });
+    s = answer(s, 3, { now: NOW });
+    s = (await recordAnswer(s, dir, { historyDir: dir })).session;
+
+    const again = await recordAnswer(s, dir, { historyDir: dir });
+    assert.equal(again.history, 0);
+    assert.equal(again.keys.length, 0);
+    const rows = (await readFile(join(dir, keyToHistoryFilename(cardKey('bargain', 's1', 'recall'))), 'utf8'))
+      .trim()
+      .split('\n');
+    assert.equal(rows.length, 1, '重复调用不能重复追加');
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
+test('崩溃恢复：逐题落盘后中途停止，已完成的部分仍在盘上', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'dicplus-crash-'));
+  try {
+    let s = startSession([item('recall'), item('collocation')], { now: NOW });
+    s = answer(s, 3, { now: NOW });
+    s = (await recordAnswer(s, dir, { historyDir: dir })).session;
+
+    // 模拟「第二题答完但进程被杀」：只落盘第一题的状态与历史
+    const state = await loadState(dir);
+    assert.equal(state.size, 1, '第一题的状态应已写盘');
+    assert.equal(state.get(cardKey('bargain', 's1', 'recall')).reps, 1);
+
+    // 重启后重新读盘，能接着上次的进度
+    const resumed = await loadState(dir);
+    assert.ok(resumed.has(cardKey('bargain', 's1', 'recall')));
+    assert.ok(!resumed.has(cardKey('bargain', 's1', 'collocation')));
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
+test('persistSession：逐题落盘之后再兜底，不会重复写历史', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'dicplus-dup-'));
+  try {
+    let s = startSession([item('recall')], { now: NOW });
+    s = answer(s, 3, { now: NOW });
+    s = (await recordAnswer(s, dir, { historyDir: dir })).session;
+    const due = s.queue[1].repeatAt;
+    s = answer(s, 3, { now: due });
+    s = (await recordAnswer(s, dir, { historyDir: dir })).session;
+
+    const tail = await persistSession(s, dir, { historyDir: dir });
+    assert.equal(tail.history, 0, '结束时不该把已落盘的历史再写一遍');
+
+    const rows = (await readFile(join(dir, keyToHistoryFilename(cardKey('bargain', 's1', 'recall'))), 'utf8'))
+      .trim()
+      .split('\n');
+    assert.equal(rows.length, 2);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
+test('persistSession：没有逐题落盘的调用方仍能一次写全', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'dicplus-batch-'));
+  try {
+    let s = startSession([item('recall')], { now: NOW });
+    s = answer(s, 3, { now: NOW });
+    const due = s.queue[1].repeatAt;
+    s = answer(s, 3, { now: due });
+
+    const { history } = await persistSession(s, dir, { historyDir: dir });
+    assert.equal(history, 2, '整体落盘要补齐所有未写的作答');
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

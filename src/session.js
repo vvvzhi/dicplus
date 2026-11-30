@@ -149,6 +149,8 @@ export function startSession(items, opts = {}) {
     /** 未解锁卡的原始 item，会话中途解锁时需要重新入队 */
     lockedItems: new Map(locked.map((l) => [l.key, items.find((it) => it.key === l.key)])),
     log: [],
+    /** 已落盘到第几条 `log`；逐题落盘用它避免重复追加历史 */
+    loggedThrough: 0,
     cursor: 0,
     /** key → 最新 SRS 状态，供持久化使用 */
     states: new Map(),
@@ -269,11 +271,96 @@ export function answer(session, grade, opts = {}) {
 }
 
 /**
- * 把会话中的最新状态写入存储，并把本次每一次作答追加进历史。
+ * 一条作答记录 → 历史行（写进 `data/history/<key>.jsonl` 的形状）。
  *
- * 状态：同一 key 多次作答时以最后状态为准（学习步骤会重复出现），
- * 所以必须取 session.states 而非队列里的第一条。
- * 历史：每一次作答都要留一行，包括同一张卡的分钟级重练。
+ * 单独抽出来是因为它有两个调用方：会话结束时的整体落盘，以及逐题落盘。
+ * 两处字段必须完全一致，否则同一个 `revlog` 在崩溃恢复前后会长得不一样。
+ */
+export function historyRecordOf(e) {
+  return {
+    at: e.at instanceof Date ? e.at.toISOString() : e.at,
+    headword: e.headword,
+    type: e.type,
+    sense_id: e.sense_id,
+    grade: e.grade,
+    stateBefore: e.stateBefore ?? null,
+    state: e.state,
+    newBefore: e.newBefore ?? false,
+    relearnBefore: e.relearnBefore ?? false,
+    stabilityBefore: e.stabilityBefore ?? null,
+    lapsesBefore: e.lapsesBefore ?? 0,
+    lapses: e.lapses ?? 0,
+    stability: e.stability,
+    difficulty: e.difficulty,
+    prevIntervalDays: e.prevIntervalDays ?? 0,
+    prevIntervalMinutes: e.prevIntervalMinutes ?? 0,
+    intervalDays: e.intervalDays,
+    intervalMinutes: e.intervalMinutes ?? null,
+    due: e.due instanceof Date ? e.due.toISOString() : e.due,
+    graduated: e.graduated ?? false,
+    relearning: e.relearning ?? false,
+    elapsedMs: e.elapsedMs ?? null,
+  };
+}
+
+/**
+ * 逐题落盘：只写「上一次落盘之后新增的那几条」。
+ *
+ * 为什么不能只在会话结束时写一次：学习会话动辄几十分钟，中途关窗口、断网、
+ * 笔记本没电都很常见。整体落盘意味着这些作答**全部**丢失——既没进状态，
+ * 也没进历史。而历史是 append-only 的既有承诺（见 deck.js），承诺的前提是
+ * 每答完一张就已经落盘。
+ *
+ * 状态写可以重复（同一 key 以最后一次为准，写多遍结果相同），
+ * 历史不能重复（每行都是一次真实作答，重复追加会让 revlog 与保留率失真）。
+ * 所以用 `loggedThrough` 记「已落盘到第几条」，只追加后面的。
+ *
+ * @param {object} session
+ * @param {string} stateDir
+ * @param {{historyDir?: string|null}} [opts]
+ * @returns {Promise<{session: object, keys: string[], history: number}>}
+ *   返回新的 session（`loggedThrough` 推进）：调用方必须接住它，否则下一次
+ *   会重复写历史。
+ */
+export async function recordAnswer(session, stateDir, opts = {}) {
+  const { historyDir = null } = opts;
+  const through = Number(session.loggedThrough ?? 0);
+  const fresh = session.log.slice(through);
+  if (fresh.length === 0) return { session, keys: [], history: 0 };
+
+  // 同一 key 在这一批里可能被答多次（学习步骤），状态只写最终值：
+  // 从后往前取第一条即可，因为 session.states 存的就是最新卡。
+  const keys = [];
+  const seen = new Set();
+  for (const e of fresh) {
+    if (seen.has(e.key)) continue;
+    seen.add(e.key);
+    const card = session.states.get(e.key);
+    if (!card) continue;
+    await saveState(stateDir, e.key, card, {
+      headword: e.headword,
+      type: e.type,
+      sense_id: e.sense_id,
+    });
+    keys.push(e.key);
+  }
+
+  let history = 0;
+  if (historyDir) {
+    for (const e of fresh) {
+      await appendHistory(historyDir, e.key, historyRecordOf(e));
+      history++;
+    }
+  }
+
+  return { session: { ...session, loggedThrough: session.log.length }, keys, history };
+}
+
+/**
+ * 把会话中的最新状态写入存储，并把尚未落盘的作答追加进历史。
+ *
+ * 会话结束时的兜底调用：正常情况下每答一张就已经 `recordAnswer` 过，
+ * 这里只会补上「最后几张还没落盘」的（例如调用方没有逐题落盘的脚本）。
  *
  * @param {object} session
  * @param {string} stateDir
@@ -282,9 +369,13 @@ export function answer(session, grade, opts = {}) {
  */
 export async function persistSession(session, stateDir, opts = {}) {
   const { historyDir = null } = opts;
+  const through = Number(session.loggedThrough ?? 0);
+  const pending = session.log.slice(through);
+
+  // 状态：把所有已知的最新卡都写一遍（幂等），这样即便逐题落盘被跳过，
+  // 会话结束时状态也不会缺。
   const written = [];
   for (const [key, card] of session.states) {
-    // 从任意一条同 key 的队列记录取词条/题型元信息
     const item = session.queue.find((q) => q.key === key);
     if (!item) continue;
     await saveState(stateDir, key, card, {
@@ -297,31 +388,8 @@ export async function persistSession(session, stateDir, opts = {}) {
 
   let historyCount = 0;
   if (historyDir) {
-    for (const e of session.log) {
-      await appendHistory(historyDir, e.key, {
-        at: e.at instanceof Date ? e.at.toISOString() : e.at,
-        headword: e.headword,
-        type: e.type,
-        sense_id: e.sense_id,
-        grade: e.grade,
-        stateBefore: e.stateBefore ?? null,
-        state: e.state,
-        newBefore: e.newBefore ?? false,
-        relearnBefore: e.relearnBefore ?? false,
-        stabilityBefore: e.stabilityBefore ?? null,
-        lapsesBefore: e.lapsesBefore ?? 0,
-        lapses: e.lapses ?? 0,
-        stability: e.stability,
-        difficulty: e.difficulty,
-        prevIntervalDays: e.prevIntervalDays ?? 0,
-        prevIntervalMinutes: e.prevIntervalMinutes ?? 0,
-        intervalDays: e.intervalDays,
-        intervalMinutes: e.intervalMinutes ?? null,
-        due: e.due instanceof Date ? e.due.toISOString() : e.due,
-        graduated: e.graduated ?? false,
-        relearning: e.relearning ?? false,
-        elapsedMs: e.elapsedMs ?? null,
-      });
+    for (const e of pending) {
+      await appendHistory(historyDir, e.key, historyRecordOf(e));
       historyCount++;
     }
   }

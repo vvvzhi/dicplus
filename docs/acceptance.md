@@ -444,75 +444,61 @@
 
 命中任一 → 该词条判不通过，无论其他维度多高。
 
+三类否决与 checklist 的唯一实现在 `src/core/acceptance.js`（`vetoes` / `checklist` /
+`accept` / `summarize` / `passes`）。`tools/sample.js` 的单份抽检与
+`tools/sample-all.js` 的清单抽检都调用它，规则只改一处。
+
 ## 四、自动化门槛
 
 ```bash
-npm test                                  # 全绿
-npm run validate                          # 0 error（data/entries + data/cardsets）
-npm run sample                            # 验收集抽检：0 否决
-node tools/sample.js --min-coverage 100   # 覆盖率不足直接失败
-node tools/sample.js --list tools/batch2.json --min-coverage 100   # 扩展集同样卡 100%
-node tools/sample.js --list tools/batch3.json --min-coverage 100   # 第三批同样卡 100%
-node tools/sample.js --list tools/batch4.json --min-coverage 100   # 第四批同样卡 100%
-node tools/sample.js --list tools/batch5.json --min-coverage 100   # 第五批同样卡 100%
-node tools/sample.js --list tools/batch6.json --min-coverage 100   # 第六批同样卡 100%
-node tools/sample.js --list tools/batch7.json --min-coverage 100   # 第七批同样卡 100%
-node tools/sample.js --list tools/batch8.json --min-coverage 100   # 第八批同样卡 100%
-node tools/sample.js --list tools/batch9.json --min-coverage 100   # 第九批同样卡 100%
-node tools/sample.js --list tools/batch10.json --min-coverage 100  # 第十批同样卡 100%
-node tools/sample.js --list tools/batch11.json --min-coverage 100  # 第十一批同样卡 100%
-node tools/sample.js --list tools/batch12.json --min-coverage 100  # 第十二批同样卡 100%
-node tools/sample.js --list tools/batch13.json --min-coverage 100  # 第十三批同样卡 100%
-node tools/sample.js --list tools/batch14.json --min-coverage 100  # 第十四批同样卡 100%
-node tools/sample.js --list tools/batch15.json --min-coverage 100  # 第十五批同样卡 100%
-node tools/sample.js --list tools/batch16.json --min-coverage 100  # 第十六批同样卡 100%
-node tools/sample.js --list tools/batch17.json --min-coverage 100  # 第十七批同样卡 100%
-node tools/sample.js --list tools/batch18.json --min-coverage 100  # 第十八批同样卡 100%
-node tools/sample.js --list tools/batch19.json --min-coverage 100  # 第十九批同样卡 100%
-node tools/sample.js --list tools/batch20.json --min-coverage 100  # 第二十批同样卡 100%
-node tools/sample.js --list tools/batch21.json --min-coverage 100  # 第二十一批同样卡 100%
-node tools/sample.js --list tools/batch22.json --min-coverage 100  # 第二十二批同样卡 100%
-node tools/sample.js --list tools/batch23.json --min-coverage 100  # 第二十三批同样卡 100%
-node tools/sample.js --list tools/batch24.json --min-coverage 100  # 第二十四批同样卡 100%
-node tools/sample.js --list tools/batch25.json --min-coverage 100  # 第二十五批同样卡 100%
-node tools/sample.js --list tools/batch26.json --min-coverage 100  # 第二十六批同样卡 100%
-node tools/sample.js --list tools/batch27.json --min-coverage 100  # 第二十七批同样卡 100%
-node tools/sample.js --list tools/batch28.json --min-coverage 100  # 第二十八批同样卡 100%
-node tools/sample.js --list tools/batch29.json --min-coverage 100  # 第二十九批同样卡 100%
-node tools/sample.js --list tools/batch30.json --min-coverage 100  # 第三十批同样卡 100%
-node tools/sample.js --list tools/batch31.json --min-coverage 100  # 第三十一批同样卡 100%
-node tools/sample.js --list tools/batch32.json --min-coverage 100  # 第三十二批同样卡 100%
-node tools/sample.js --list tools/batch33.json --min-coverage 100  # 第三十三批同样卡 100%
-node tools/sample.js --list tools/batch34.json --min-coverage 100  # 第三十四批同样卡 100%
-node tools/sample.js --list tools/batch35.json --min-coverage 100  # 第三十五批同样卡 100%
-node tools/sample.js --list tools/batch36.json --min-coverage 100  # 第三十六批同样卡 100%
-node tools/sample.js --list tools/batch37.json --min-coverage 100  # 第三十七批同样卡 100%
-node tools/sample.js --list tools/batch38.json --min-coverage 100  # 第三十八批同样卡 100%
-node tools/sample.js --list tools/batch39.json --min-coverage 100  # 第三十九批同样卡 100%
-node tools/sample.js --list tools/batch40.json --min-coverage 100  # 第四十批同样卡 100%
-node tools/sample.js --list tools/batch41.json --min-coverage 100  # 第四十一批同样卡 100%
-node tools/sample.js --list tools/batch42.json --min-coverage 100  # 第四十二批同样卡 100%
-node tools/sample.js --list tools/batch43.json --min-coverage 100  # 第四十三批同样卡 100%
-node tools/sample.js --list tools/batch44.json --min-coverage 100  # 第四十四批同样卡 100%
-node tools/sample.js --list tools/batch45.json --min-coverage 100  # 第四十五批同样卡 100%
-node tools/sample.js --list tools/batch46.json --min-coverage 100  # 第四十六批同样卡 100%
-node tools/sample.js --list tools/batch47.json --min-coverage 100  # 第四十七批同样卡 100%
-node tools/sample.js --list tools/batch48.json --min-coverage 100  # 第四十八批同样卡 100%
-扩展集（`tools/batch49.json`）补「否定、边界与条件、关联与判读、推力与动作缺口层」。前四十八批后整库所有缺口均为 1。本批按「被引用却查不到」的次数排序，选九个成体系的词：
+npm test                                       # 全部测试（375 项）
+npm run validate                               # 0 error（data/entries + data/cardsets）
+node tools/check-manifest.js                   # 清单一致性：漏登记 / 批次空洞 / 重复词
+node tools/sample-all.js --min-coverage 100    # 清单里每份词表各自 100%
 
-| 维度 | 示例 | 考察点 |
-|---|---|---|
-| 否定、边界与条件 | `no` `out of` `whether` | no 是限定词直接修饰名词（no money），not 否定动词要挂助动词，none 是代词接 of；out of 强调由内到外（came out of the office），from 只标起点，还能表示用完与出于原因；whether 比 if 挑位置，句首主语从句、介词后、or not 前只能用 whether，whether ... or ... 还能作让步 |
-| 关联与判读 | `relate` `signify` `noteworthy` | relate to 是宽泛关联或对人有共鸣，correlate with 才要求可测数据，relate a story 是讲述；signify 是正式、符号性的表示，日常问词义用 mean，mean to do 的意图义 signify 没有；noteworthy 是客观冷静的「值得记一笔」，interesting 一定带主观关注 |
-| 推力与动作 | `force` `drive` `impetus` | force 是施加或撞击的那股力（the force of the blow），momentum 是运动物体带着的量、越滚越难拦；impetus 是启动的那一下外部推力（give an impetus to）；drive 是自己握方向盘，take 是搭乘（take a bus） |
-
-node tools/sample.js --list tools/batch49.json --min-coverage 100  # 第四十九批同样卡 100%
+# 单份抽检（看某一批的细节时用；CI 不再逐个手写 step）
+node tools/sample.js --list tools/sample50.json --min-coverage 100
+node tools/sample.js --list tools/batch49.json --min-coverage 100
 ```
 
 - 新增词条必须 0 error；warning 需人工确认。
 - 修改 `prompts/` 中任何硬约束 → 必须同步修改 `src/validate.js` 与对应测试。
 - 这几条已写进 `.github/workflows/ci.yml`，push 到 `main` 与 PR 时自动跑。
   工作流里**没有 `npm install`**——项目零依赖，哪天需要装东西了，这一步会立刻暴露出来。
+
+一票否决与 checklist 的唯一实现在 `src/core/acceptance.js`；`tools/sample.js`
+与 `tools/sample-all.js` 都调它，不会出现「单份抽检过、全量抽检挂」的规则漂移。
+
+### 下一批怎么选词
+
+扩词不再靠翻词表，而是先跑缺口扫描：
+
+```bash
+node tools/gaps.js --top 14 --suggest 9        # 按引用权重排序（contrast 3 / network 1）
+node tools/gaps.js --write-batch 50            # 生成词表骨架，已有批次会被拒绝
+```
+
+纯函数在 `src/core/gaps.js`：读语料走 `src/core/corpus.js`（剥 BOM、带文件名报错、
+按文件名排序建索引）。中文概念不算待建英文词头，只有真正缺档的英文词才进候选。
+
+### 义项级记忆锚
+
+`schema/entry.schema.json` 允许每个义项带一个可选 `senses[].memory`，
+对应 `core_image` / `mnemonic` 的义项级专属画面。规则：
+
+- 全不写 → 保持旧行为，渲染退回词条级画面；
+- 写了义项级却漏写别的义项 → warning；
+- 画面超 25 字 → warning（首屏认知负荷）；
+- 义项级谐音可靠度非「低」→ error。
+
+多义词（如 `match` 的比赛义与配对义）应为每个义项写不同画面，
+答案页才不会把「领带」的提示发到「打平」的卡上。
+
+### 会话逐题持久化
+
+`src/session.js` 的 `recordAnswer()` 在每答一张后立刻写状态与历史，
+`loggedThrough` 保证重复调用不会重复追加；`persistSession()` 在会话结束时兜底关账。
+中途关窗口不会丢掉已经作答的部分，重开后能接着上次的进度。
 
 ### 每批词表各自卡 100%
 
@@ -657,14 +643,15 @@ node tools/sample.js --entries data/entries --min-coverage 100
 
 ## 五、回归清单（每次改提示词后）
 
-- [ ] 每份词表抽检，一票否决项为 0（`tools/sample50.json`、`tools/batch2.json`、`tools/batch3.json`、`tools/batch4.json`、`tools/batch5.json`、`tools/batch6.json`、`tools/batch7.json`、`tools/batch8.json`、`tools/batch9.json`、`tools/batch10.json`、`tools/batch11.json`、`tools/batch12.json`、`tools/batch13.json`、`tools/batch14.json`、`tools/batch15.json`、`tools/batch16.json`、`tools/batch17.json`、`tools/batch18.json`、`tools/batch19.json`、`tools/batch20.json`、`tools/batch21.json`、`tools/batch22.json`、`tools/batch23.json`、`tools/batch24.json`、`tools/batch25.json`、`tools/batch26.json`、`tools/batch27.json`、`tools/batch28.json`、`tools/batch29.json`、`tools/batch30.json`、`tools/batch31.json`、`tools/batch32.json`、`tools/batch33.json`、`tools/batch34.json`、`tools/batch35.json`、`tools/batch36.json`、`tools/batch37.json`、`tools/batch38.json`、`tools/batch39.json`、`tools/batch40.json`、`tools/batch41.json`、`tools/batch42.json`、`tools/batch43.json`、`tools/batch44.json`、`tools/batch45.json`、`tools/batch46.json`、`tools/batch47.json`、`tools/batch48.json`、`tools/batch49.json`）
+- [ ] `node tools/check-manifest.js` 通过：词表无漏登记、无批次空洞、无重复词、清单未过期
+- [ ] `node tools/sample-all.js --min-coverage 100` 通过：清单里每份词表各自 100%，一票否决项为 0
 - [ ] `accuracy` 均分 ≥4.2
 - [ ] 干扰项抽检 30 个，语义近邻率 100%
 - [ ] L1 信息块超标词条 = 0
 - [ ] `srs_seed` 与 `difficulty` 推导偏离 warning = 0
 - [ ] 近义组辨析双向对称：`validate` 无「辨析不对称」告警
 - [ ] 多义词每个义项都有专属负迁移提示：无「没有专属的负迁移提示」告警
-- [ ] 每份词表单独抽检 100%：验收集、`batch2.json`～`batch49.json` 全部通过
+- [ ] 每份词表单独抽检 100%：`tools/manifest.json` 登记的全部词表（由 `sample-all` 逐份执行）
 
 ### 多义词的易错提示必须按义项分开
 

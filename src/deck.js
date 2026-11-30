@@ -17,6 +17,7 @@
 
 import { readFile, readdir, writeFile, mkdir, appendFile } from 'node:fs/promises';
 import { join, basename } from 'node:path';
+import { readJsonDir, stripBom } from './core/corpus.js';
 
 /** 状态键：词头 + 义项 + 题型 */
 export function cardKey(headword, senseId, type) {
@@ -28,49 +29,21 @@ export function keyToFilename(key) {
   return `${key.replace(/::/g, '__').replace(/[\\/:*?"<>|]/g, '_')}.json`;
 }
 
-/**
- * 去掉 UTF-8 BOM。
- *
- * Windows 上 PowerShell 的 `Out-File -Encoding utf8`、记事本「UTF-8 带 BOM」
- * 都会在文件开头写 EF BB BF，而 JSON.parse 不认它，报的错是
- * `Unexpected token '\uFEFF'` —— 看起来像内容坏了，其实是编码头。
- * 词条与状态文件都可能被人手工编辑，所以读取时统一剥掉。
- */
-const stripBom = (text) => (text.charCodeAt(0) === 0xfeff ? text.slice(1) : text);
-
-async function readJsonDir(dir) {
-  let files;
-  try {
-    files = await readdir(dir);
-  } catch (e) {
-    if (e.code === 'ENOENT') return [];
-    throw e;
-  }
-  const out = [];
-  for (const f of files.filter((n) => n.endsWith('.json'))) {
-    const text = stripBom(await readFile(join(dir, f), 'utf8'));
-    try {
-      out.push(JSON.parse(text));
-    } catch (e) {
-      // 带上文件名：目录里有几十个文件时，光报 JSON 语法错没法定位
-      throw new Error(`${join(dir, f)} 不是合法 JSON：${e.message}`);
-    }
-  }
-  return out;
-}
+// 读取与 BOM 处理统一在 src/core/corpus.js：读目录、剥 BOM、带文件名的
+// JSON 报错、按文件名排序，这些细节在 CLI / 工具 / 测试里必须完全一致。
 
 export async function loadEntries(dir) {
   const docs = await readJsonDir(dir);
-  return docs.filter((d) => d && typeof d.headword === 'string' && Array.isArray(d.senses));
+  return docs.map(({ doc }) => doc).filter((d) => d && typeof d.headword === 'string' && Array.isArray(d.senses));
 }
 
 export async function loadCardSets(dir) {
   const docs = await readJsonDir(dir);
   const map = new Map();
-  for (const d of docs) {
+  for (const { doc } of docs) {
     // 只认真正带 cards 数组的文件：同目录下可能同时放着 *.entry.json，
     // 若只按 headword 判断，词条会静默覆盖掉同名词库。
-    if (d?.headword && Array.isArray(d.cards)) map.set(d.headword, d);
+    if (doc?.headword && Array.isArray(doc.cards)) map.set(doc.headword, doc);
   }
   return map;
 }
@@ -83,7 +56,7 @@ export async function loadCardSets(dir) {
 export async function loadState(dir) {
   const docs = await readJsonDir(dir);
   const map = new Map();
-  for (const d of docs) {
+  for (const { doc: d } of docs) {
     if (d?.key && d.card) {
       map.set(d.key, d.card);
     } else if (d?.headword && d.card) {
