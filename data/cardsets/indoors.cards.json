@@ -1,0 +1,40 @@
+{
+  "headword": "indoors",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：in + doors，在门里面。这个副词是？",
+      "answer": "indoors",
+      "distractors": [
+        { "word": "outdoors", "why_wrong": "outdoors 是在室外，反义" },
+        { "word": "inside", "why_wrong": "inside 可以接名词，本题考只能作副词的 indoors" },
+        { "word": "indoor", "why_wrong": "indoor 是形容词，不是副词" }
+      ],
+      "grading": ["是否答出 indoors", "是否理解为在室内", "词性正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It was too cold to play outside, so the kids stayed ____.",
+      "answer": "indoors",
+      "distractors": [
+        { "word": "outdoors", "why_wrong": "outdoors 与 too cold to play outside 矛盾" },
+        { "word": "indoor", "why_wrong": "indoor 是形容词，不能作副词" },
+        { "word": "outside", "why_wrong": "outside 与语境矛盾" }
+      ],
+      "grading": ["stay indoors 搭配", "副词用法", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：下雨了，我们进屋里去吧。用 indoors 写一句话。",
+      "answer": "It's raining, so let's go indoors.",
+      "distractors": [],
+      "grading": ["使用 indoors", "go indoors 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

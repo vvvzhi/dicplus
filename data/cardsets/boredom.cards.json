@@ -1,0 +1,40 @@
+{
+  "headword": "boredom",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：bore（使厌烦）+ -dom（状态）= 一种无聊厌倦的状态。这个名词是？",
+      "answer": "boredom",
+      "distractors": [
+        { "word": "fun", "why_wrong": "fun 是乐趣，意思相反" },
+        { "word": "interest", "why_wrong": "interest 是兴趣，反义" },
+        { "word": "boring", "why_wrong": "boring 是形容词，不是状态名词" }
+      ],
+      "grading": ["是否答出 boredom", "是否理解为无聊状态", "词性正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ate the whole bag of chips out of sheer ____.",
+      "answer": "boredom",
+      "distractors": [
+        { "word": "fun", "why_wrong": "out of fun 不自然，且语义相反" },
+        { "word": "hunger", "why_wrong": "hunger 可能，但搭配 out of sheer boredom 是固定表达" },
+        { "word": "interest", "why_wrong": "interest 语义相反" }
+      ],
+      "grading": ["out of sheer boredom 搭配", "名词用法", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：漫长的等待让她感到无聊。用 boredom 写一句话。",
+      "answer": "The long wait filled her with boredom.",
+      "distractors": [],
+      "grading": ["使用 boredom", "名词用法正确", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

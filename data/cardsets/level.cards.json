@@ -1,0 +1,75 @@
+{
+  "headword": "level",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：程度、等级、标准的高低。这个名词是？",
+      "answer": "level",
+      "distractors": [
+        { "word": "degree", "why_wrong": "degree 也可表示程度，但本题考 level" },
+        { "word": "size", "why_wrong": "size 是大小，不是水平" },
+        { "word": "floor", "why_wrong": "floor 是地板/楼层，不是水平等级" }
+      ],
+      "grading": ["是否答出 level", "是否理解为水平/级别", "名词用法正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The water ____ in the river rose after heavy rain.",
+      "answer": "level",
+      "distractors": [
+        { "word": "degree", "why_wrong": "water degree 不搭配" },
+        { "word": "height", "why_wrong": "height 可用，但 water level 更常见" },
+        { "word": "size", "why_wrong": "size 不搭配" }
+      ],
+      "grading": ["water level 搭配", "名词用法", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：他英语水平很高。用 level 写一句话。",
+      "answer": "He has a high level of English.",
+      "distractors": [],
+      "grading": ["使用 level", "a high level of 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：表面平整、没有倾斜。这个形容词是？",
+      "answer": "level",
+      "distractors": [
+        { "word": "uneven", "why_wrong": "uneven 是不平的，反义" },
+        { "word": "sloping", "why_wrong": "sloping 是倾斜的，反义" },
+        { "word": "rough", "why_wrong": "rough 是粗糙的，不完全等于不平" }
+      ],
+      "grading": ["是否答出 level", "是否理解为平的/水平的", "形容词用法正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Make sure the table is ____ before you put the glass on it.",
+      "answer": "level",
+      "distractors": [
+        { "word": "even", "why_wrong": "even 可用，但 level 在测量平整时更常见" },
+        { "word": "flat", "why_wrong": "flat 可用，但 level 强调水平不倾斜" },
+        { "word": "stable", "why_wrong": "stable 是稳的，不完全等于水平" }
+      ],
+      "grading": ["level 形容词用法", "物理平整语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：安装架子前要确保它是水平的。用 level 写一句话。",
+      "answer": "Make sure the shelf is level before you fix it to the wall.",
+      "distractors": [],
+      "grading": ["使用 level", "水平/平整语境", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

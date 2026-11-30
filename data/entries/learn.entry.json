@@ -1,15 +1,39 @@
 {
   "headword": "learn",
   "pos_forms": [
-    { "form": "learned", "tag": "past" },
-    { "form": "learnt", "tag": "past" },
-    { "form": "learned", "tag": "pp" },
-    { "form": "learnt", "tag": "pp" },
-    { "form": "learns", "tag": "3sg" },
-    { "form": "learning", "tag": "ing" }
+    {
+      "form": "learned",
+      "tag": "past"
+    },
+    {
+      "form": "learnt",
+      "tag": "past"
+    },
+    {
+      "form": "learned",
+      "tag": "pp"
+    },
+    {
+      "form": "learnt",
+      "tag": "pp"
+    },
+    {
+      "form": "learns",
+      "tag": "3sg"
+    },
+    {
+      "form": "learning",
+      "tag": "ing"
+    }
   ],
-  "phonetics": { "brE": "/lɜːn/", "amE": "/lɝːn/" },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "phonetics": {
+    "brE": "/lɜːn/",
+    "amE": "/lɝːn/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "cognition and acquisition",
   "senses": [
     {
@@ -18,16 +42,37 @@
       "is_prototype": true,
       "definition_en": "to gain knowledge or a skill by study, experience, or being told",
       "definition_zh": "学习、学会、得知（原来不会、不知，后来会了、知道了）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物/不及物",
-        "colligation": ["learn English", "learn to drive", "learn about sth", "learn from sb", "learn that ..."]
+        "colligation": [
+          "learn English",
+          "learn to drive",
+          "learn about sth",
+          "learn from sb",
+          "learn that ..."
+        ]
       },
       "examples": [
-        { "en": "I learned about the change only yesterday.", "zh": "我昨天才知道这个变动。", "context": "得知消息" },
-        { "en": "She learned to swim when she was six.", "zh": "她六岁时学会了游泳。", "context": "学技能" }
+        {
+          "en": "I learned about the change only yesterday.",
+          "zh": "我昨天才知道这个变动。",
+          "context": "得知消息"
+        },
+        {
+          "en": "She learned to swim when she was six.",
+          "zh": "她六岁时学会了游泳。",
+          "context": "学技能"
+        }
       ],
-      "chunks": ["learn English", "learn to do sth", "learn about sth", "learn from sb"],
+      "chunks": [
+        "learn English",
+        "learn to do sth",
+        "learn about sth",
+        "learn from sb"
+      ],
       "translation_type": "近义词",
       "note": "learn 强调「从不会到会、从不知到知」的变化过程；know 是已经掌握的状态。说「我昨天才知道」必须是 learned about it only yesterday，不能用 knew——knew 表示昨天就已经掌握了。"
     }
@@ -40,10 +85,23 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["study", "acquire", "find out"],
-      "antonyms": ["forget", "teach"],
-      "hyponyms": ["study", "memorize"],
-      "derivatives": ["learning", "learner"],
+      "synonyms": [
+        "study",
+        "acquire",
+        "find out"
+      ],
+      "antonyms": [
+        "forget",
+        "teach"
+      ],
+      "hyponyms": [
+        "study",
+        "memorize"
+      ],
+      "derivatives": [
+        "learning",
+        "learner"
+      ],
       "root_affix": "古英语 leornian「获得知识」"
     },
     "contrast": [
@@ -58,14 +116,39 @@
         "sense_id": "s1",
         "distinction": "study 是花时间钻研的过程，不保证学会；learn 是结果——得到了知识或技能。I studied English for years 只说学了多年，I learned English 说真的学会了。",
         "l1_interference": "*I studied to swim last summer.*（想说学会了）→ I learned to swim last summer."
+      },
+      {
+        "with": "teach",
+        "sense_id": "s1",
+        "distinction": "learn 是学，teach 是教，方向相反。学生 learn，老师 teach。learn knowledge from sb / teach sb knowledge。",
+        "l1_interference": "*My teacher learned me English.* → My teacher taught me English."
+      },
+      {
+        "with": "reveal",
+        "sense_id": "s1",
+        "distinction": "learn 是自己学到、得知；reveal 是揭示给别人看。你 learn the truth（自己了解到），报告 reveal the truth（揭示给别人）。",
+        "l1_interference": "*The investigation learned the truth.* → The investigation revealed the truth."
       }
     ],
-    "difficulty": { "frequency": 1, "concreteness": 2, "spelling": 2, "semantic_transparency": 3, "interference": 4, "polysemy": 2 },
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
     "srs_seed": {
       "initial_stability": 2.22,
       "initial_difficulty": 3.1,
       "derivation": "mean=(1+2+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
     }
   },
-  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
 }

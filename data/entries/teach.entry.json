@@ -1,0 +1,96 @@
+{
+  "headword": "teach",
+  "pos_forms": [
+    { "form": "taught", "tag": "past" },
+    { "form": "taught", "tag": "pp" },
+    { "form": "teaches", "tag": "3sg" },
+    { "form": "teaching", "tag": "ing" }
+  ],
+  "phonetics": {
+    "brE": "/tiːtʃ/",
+    "amE": "/tiːtʃ/"
+  },
+  "frequency": { "band": "top1000", "cefr": "A1" },
+  "semantic_field": "education and learning",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to give lessons in a subject or skill to someone",
+      "definition_zh": "教、教授（知识或技能）",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": ["teach sb sth", "teach sth to sb", "teach English/math"]
+      },
+      "examples": [
+        {
+          "en": "She teaches math at a local high school.",
+          "zh": "她在当地一所高中教数学。",
+          "context": "职业"
+        },
+        {
+          "en": "My father taught me how to ride a bike.",
+          "zh": "我父亲教我骑自行车。",
+          "context": "家庭"
+        }
+      ],
+      "chunks": ["teach sb sth", "teach sb how to do sth", "teach a class"],
+      "translation_type": "近义词",
+      "note": "teach 强调把知识或技能传授给别人，可以是学校教学，也可以是教某个具体技能。与 learn 方向相反：老师 teach，学生 learn。",
+      "memory": {
+        "core_image": "老师在黑板前讲解，学生听着记笔记。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个人把自己会的东西一步步传给另一个人。",
+    "mnemonic": {
+      "text": "teach 和 teacher 一起记：老师 teach，学生 learn。teach 的过去式 taught 不规则，要单独记。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["instruct", "educate", "train"],
+      "antonyms": ["learn"],
+      "hyponyms": ["tutor", "coach", "lecture"],
+      "derivatives": ["teacher", "teaching"],
+      "root_affix": "古英语 tæcan（指示、教）"
+    },
+    "contrast": [
+      {
+        "with": "learn",
+        "sense_id": "s1",
+        "distinction": "teach 是教，learn 是学，方向相反。老师 teach students，students learn from teachers。",
+        "l1_interference": "*He taught English very well at university.*（想说学得好）→ He learned English very well at university."
+      },
+      {
+        "with": "educate",
+        "sense_id": "s1",
+        "distinction": "teach 偏教授具体知识或技能（teach math, teach swimming）；educate 更广，指整体教育、培养能力或意识（educate children, educate the public）。",
+        "l1_interference": "*The campaign teaches people about climate change.*（公众意识培养时）→ The campaign educates people about climate change."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+3+2+4+3+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

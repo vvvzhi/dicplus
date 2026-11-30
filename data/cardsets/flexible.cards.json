@@ -1,0 +1,75 @@
+{
+  "headword": "flexible",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：能适应变化、不死板、可变通。这个形容词是？",
+      "answer": "flexible",
+      "distractors": [
+        { "word": "fixed", "why_wrong": "fixed 是固定的，意思相反" },
+        { "word": "rigid", "why_wrong": "rigid 是僵硬的，反义" },
+        { "word": "strict", "why_wrong": "strict 是严格的，不是灵活的" }
+      ],
+      "grading": ["是否答出 flexible", "是否理解为灵活的", "是否与 fixed 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company offers ____ working hours to its employees.",
+      "answer": "flexible",
+      "distractors": [
+        { "word": "fixed", "why_wrong": "fixed 意思相反" },
+        { "word": "hard", "why_wrong": "hard hours 不自然" },
+        { "word": "long", "why_wrong": "long hours 不是灵活的意思" }
+      ],
+      "grading": ["flexible hours 搭配", "语境自然", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：我们的计划需要灵活一些。用 flexible 写一句话。",
+      "answer": "Our plan needs to be flexible.",
+      "distractors": [],
+      "grading": ["使用 flexible", "句子自然", "语义正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：材料容易弯曲、不易折断。这个形容词是？",
+      "answer": "flexible",
+      "distractors": [
+        { "word": "stiff", "why_wrong": "stiff 是僵硬的，反义" },
+        { "word": "hard", "why_wrong": "hard 是硬的，不是柔韧的" },
+        { "word": "broken", "why_wrong": "broken 是坏的，语义无关" }
+      ],
+      "grading": ["是否答出 flexible", "是否理解为柔韧的", "物理语境正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The tube is made of ____ plastic that bends easily.",
+      "answer": "flexible",
+      "distractors": [
+        { "word": "rigid", "why_wrong": "rigid 与 bends easily 矛盾" },
+        { "word": "heavy", "why_wrong": "heavy 不是柔韧" },
+        { "word": "thick", "why_wrong": "thick 不等于柔韧" }
+      ],
+      "grading": ["flexible material/plastic 搭配", "物理柔韧语境", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：橡胶比玻璃更柔韧。用 flexible 写一句话。",
+      "answer": "Rubber is more flexible than glass.",
+      "distractors": [],
+      "grading": ["使用 flexible", "比较句自然", "语义正确"],
+      "conceal_until_answer": true
+    }
+  ]
+}

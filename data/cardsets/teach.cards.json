@@ -1,0 +1,40 @@
+{
+  "headword": "teach",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：把知识或技能传授给别人。这个动词是？",
+      "answer": "teach",
+      "distractors": [
+        { "word": "learn", "why_wrong": "learn 是学习，方向相反" },
+        { "word": "study", "why_wrong": "study 是学习/研究，不是教授" },
+        { "word": "educate", "why_wrong": "educate 更广，本题考教授具体内容的 teach" }
+      ],
+      "grading": ["是否答出 teach", "是否理解为教", "是否与 learn 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "My grandmother ____ me how to cook when I was young.",
+      "answer": "taught",
+      "distractors": [
+        { "word": "learned", "why_wrong": "learned 是学，方向相反" },
+        { "word": "studied", "why_wrong": "studied 不搭配 sb how to" },
+        { "word": "educated", "why_wrong": "educate sb how to cook 不自然" }
+      ],
+      "grading": ["teach sb how to 搭配", "过去式 taught", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：她在一所小学教英语。用 teach 写一句话。",
+      "answer": "She teaches English at a primary school.",
+      "distractors": [],
+      "grading": ["使用 teach", "teach + 科目/对象搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

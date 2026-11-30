@@ -1,0 +1,174 @@
+{
+  "headword": "excuse",
+  "pos_forms": [
+    {
+      "form": "excused",
+      "tag": "past"
+    },
+    {
+      "form": "excused",
+      "tag": "pp"
+    },
+    {
+      "form": "excuses",
+      "tag": "3sg"
+    },
+    {
+      "form": "excusing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪkˈskjuːz/",
+    "amE": "/ɪkˈskjuːz/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "judgment and response",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to forgive someone for a minor fault or offence",
+      "definition_zh": "原谅、宽恕（轻微过失）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "excuse sb for sth",
+          "excuse sb",
+          "excuse my..."
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please excuse me for arriving late.",
+          "zh": "请原谅我迟到了。",
+          "context": "礼貌道歉"
+        },
+        {
+          "en": "Excuse my messy handwriting.",
+          "zh": "请原谅我字写得潦草。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "excuse me",
+        "excuse sb for sth",
+        "excuse my..."
+      ],
+      "translation_type": "近义词",
+      "note": "excuse 常用于轻微过失或礼貌场合。excuse me 是极常用的礼貌用语。比 forgive 程度轻，forgive 用于更严重的伤害。",
+      "memory": {
+        "core_image": "轻轻点头示意：小事一桩，没关系。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a reason that you give to explain why you did something wrong",
+      "definition_zh": "借口、理由",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "make an excuse",
+          "an excuse for sth",
+          "a poor excuse"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He always has an excuse for being late.",
+          "zh": "他迟到总有借口。",
+          "context": "抱怨"
+        },
+        {
+          "en": "There's no excuse for such rude behavior.",
+          "zh": "这种粗鲁行为没有任何借口。",
+          "context": "批评"
+        }
+      ],
+      "chunks": [
+        "make an excuse",
+        "an excuse for",
+        "no excuse for"
+      ],
+      "translation_type": "近义词",
+      "note": "作名词时 excuse 常指为错误找的理由，有时带贬义（借口）。make excuses 是“找借口”。",
+      "memory": {
+        "core_image": "一个人摊开手，急着解释为什么没做到。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "挥挥手说“没事”，或者拿出一个理由挡在前面。",
+    "mnemonic": {
+      "text": "ex-(出) + cuse(=cause 原因) = 给出原因 → 借口/原谅。给个原因请求原谅，就是 excuse。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "pardon",
+        "justify",
+        "reason"
+      ],
+      "antonyms": [
+        "blame",
+        "accuse"
+      ],
+      "hyponyms": [
+        "alibi",
+        "pretext"
+      ],
+      "derivatives": [
+        "excusable",
+        "inexcusable"
+      ],
+      "root_affix": "ex- + causa（原因）"
+    },
+    "contrast": [
+      {
+        "with": "forgive",
+        "sense_id": "s1",
+        "distinction": "excuse 用于轻微过失、礼貌场合（excuse me, excuse my lateness）；forgive 用于较严重的冒犯或伤害，需要内心真正放下。迟到用 excuse，背叛用 forgive。",
+        "l1_interference": "*Please excuse me for lying to you all these years.*（严重伤害）→ Please forgive me for lying to you all these years."
+      },
+      {
+        "with": "reason",
+        "sense_id": "s2",
+        "distinction": "reason 是中性的原因；excuse 常带“借口、推脱”的负面色彩。合理的原因是 reason，站不住脚的理由是 excuse。",
+        "l1_interference": "*He gave a good excuse for his absence.*（中性原因时）→ He gave a good reason for his absence."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+3+3+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

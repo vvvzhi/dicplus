@@ -1,0 +1,75 @@
+{
+  "headword": "critical",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：对某事指出问题、表示不赞成。这个形容词是？",
+      "answer": "critical",
+      "distractors": [
+        { "word": "condemning", "why_wrong": "condemning 语气更强，是谴责性的" },
+        { "word": "positive", "why_wrong": "positive 是正面的，意思相反" },
+        { "word": "careful", "why_wrong": "careful 是小心的，不是批评的" }
+      ],
+      "grading": ["是否答出 critical", "是否理解为批评的", "是否与 condemning 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Many teachers were ____ of the new exam policy.",
+      "answer": "critical",
+      "distractors": [
+        { "word": "condemning", "why_wrong": "批评政策用 critical of 更常见" },
+        { "word": "happy", "why_wrong": "happy 语义相反" },
+        { "word": "sure", "why_wrong": "sure 不搭配 of 表示批评" }
+      ],
+      "grading": ["be critical of 搭配", "语境自然", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：他对这个计划提出了很多批评。用 critical 写一句话。",
+      "answer": "He was very critical of the plan.",
+      "distractors": [],
+      "grading": ["使用 critical", "be critical of 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：极其重要、决定成败的。这个形容词是？",
+      "answer": "critical",
+      "distractors": [
+        { "word": "minor", "why_wrong": "minor 是次要的，意思相反" },
+        { "word": "normal", "why_wrong": "normal 不是关键的意思" },
+        { "word": "useless", "why_wrong": "useless 语义相反" }
+      ],
+      "grading": ["是否答出 critical", "是否理解为关键的", "语境判断正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Good communication is ____ to the success of any team.",
+      "answer": "critical",
+      "distractors": [
+        { "word": "useless", "why_wrong": "useless 语义相反" },
+        { "word": "minor", "why_wrong": "minor 与 success 语境矛盾" },
+        { "word": "boring", "why_wrong": "boring 语义无关" }
+      ],
+      "grading": ["critical to 搭配", "关键意义", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：接下来几小时对病人很关键。用 critical 写一句话。",
+      "answer": "The next few hours are critical for the patient.",
+      "distractors": [],
+      "grading": ["使用 critical", "关键时刻语境", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

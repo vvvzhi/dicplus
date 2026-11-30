@@ -1,0 +1,91 @@
+{
+  "headword": "boredom",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈbɔːdəm/",
+    "amE": "/ˈbɔːrdəm/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B2" },
+  "semantic_field": "feeling and attitude",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the state of feeling bored and uninterested",
+      "definition_zh": "无聊、厌倦",
+      "register": ["中性"],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": ["relieve boredom", "out of boredom", "sheer boredom"]
+      },
+      "examples": [
+        {
+          "en": "He started scrolling through his phone out of sheer boredom.",
+          "zh": "他纯粹因为无聊开始刷手机。",
+          "context": "日常"
+        },
+        {
+          "en": "The long wait at the airport filled him with boredom.",
+          "zh": "在机场漫长的等待让他感到无聊。",
+          "context": "旅行"
+        }
+      ],
+      "chunks": ["out of boredom", "relieve boredom", "sheer boredom"],
+      "translation_type": "近义词",
+      "note": "boredom 是不可数名词，表示无聊的状态。out of boredom 是常见搭配，表示“因为无聊才……”。与 fun/interest 形成反义关系。",
+      "memory": {
+        "core_image": "一个人盯着时钟发呆，什么都不想做。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "空荡荡的房间里，时间慢得像停住了。",
+    "mnemonic": {
+      "text": "bore（使厌烦）+ -dom（状态）= 厌烦的状态 → 无聊。bored 是人感到无聊，boring 是事物令人无聊，boredom 是无聊这种状态。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["tedium", "monotony"],
+      "antonyms": ["fun", "excitement", "interest"],
+      "hyponyms": [],
+      "derivatives": ["bore", "bored", "boring"],
+      "root_affix": "bore + -dom"
+    },
+    "contrast": [
+      {
+        "with": "fun",
+        "sense_id": "s1",
+        "distinction": "fun 是乐趣、开心，boredom 是无聊、厌倦，两者是反义。have fun 玩得开心，die of boredom 无聊死了。",
+        "l1_interference": "*The party was full of boredom.*（想说很有趣）→ The party was full of fun."
+      },
+      {
+        "with": "interest",
+        "sense_id": "s1",
+        "distinction": "interest 是兴趣、关注，boredom 是缺乏兴趣的无聊状态。lose interest 可能导致 boredom。",
+        "l1_interference": "*He felt great boredom in the subject.* → He felt great interest in the subject. / He felt bored by the subject."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(4+2+3+4+2+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "headword": "excuse",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：原谅轻微过失，常用于礼貌场合。这个动词是？",
+      "answer": "excuse",
+      "distractors": [
+        { "word": "forgive", "why_wrong": "forgive 用于更严重的伤害，本题考轻微过失的 excuse" },
+        { "word": "blame", "why_wrong": "blame 是责怪，意思相反" },
+        { "word": "punish", "why_wrong": "punish 是惩罚，反义" }
+      ],
+      "grading": ["是否答出 excuse", "是否理解为原谅轻微过失", "是否与 forgive 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Please ____ me for interrupting.",
+      "answer": "excuse",
+      "distractors": [
+        { "word": "forgive", "why_wrong": "打断别人是轻微过失，用 excuse 更自然" },
+        { "word": "blame", "why_wrong": "blame 语义相反" },
+        { "word": "punish", "why_wrong": "punish 语义不符" }
+      ],
+      "grading": ["excuse sb for 搭配", "礼貌场合", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你想礼貌地请别人原谅你先离开。用 excuse 写一句话。",
+      "answer": "Please excuse me for leaving early.",
+      "distractors": [],
+      "grading": ["使用 excuse", "excuse sb for 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：为错误行为给出的理由，有时是借口。这个名词是？",
+      "answer": "excuse",
+      "distractors": [
+        { "word": "reason", "why_wrong": "reason 是中性原因，excuse 常带借口意味" },
+        { "word": "apology", "why_wrong": "apology 是道歉，不是理由" },
+        { "word": "lie", "why_wrong": "lie 是谎言，不完全等于借口" }
+      ],
+      "grading": ["是否答出 excuse", "是否理解为借口/理由", "名词用法正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He made an ____ for not finishing his homework.",
+      "answer": "excuse",
+      "distractors": [
+        { "word": "apology", "why_wrong": "make an apology 是道歉，不是找理由" },
+        { "word": "reason", "why_wrong": "make a reason 不搭配" },
+        { "word": "story", "why_wrong": "make a story 不如 make an excuse 自然" }
+      ],
+      "grading": ["make an excuse 搭配", "名词用法", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：迟到没有任何借口。用 excuse 写一句话。",
+      "answer": "There is no excuse for being late.",
+      "distractors": [],
+      "grading": ["使用 excuse", "no excuse for 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

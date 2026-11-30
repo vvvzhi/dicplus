@@ -1,0 +1,160 @@
+{
+  "headword": "flexible",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈfleksəbl/",
+    "amE": "/ˈfleksəbl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "structure and stability",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "able to change or be changed easily to suit different situations",
+      "definition_zh": "灵活的、可变通的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "flexible hours",
+          "flexible schedule",
+          "be flexible about sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "My job has flexible hours, so I can pick up my kids from school.",
+          "zh": "我的工作时间灵活，所以我可以去学校接孩子。",
+          "context": "工作"
+        },
+        {
+          "en": "We need to be flexible about the deadline.",
+          "zh": "我们需要在截止日期上灵活一些。",
+          "context": "项目讨论"
+        }
+      ],
+      "chunks": [
+        "flexible hours",
+        "flexible schedule",
+        "be flexible about"
+      ],
+      "translation_type": "近义词",
+      "note": "flexible 强调能适应变化、不死板。可指时间安排、计划、态度等。与 fixed 反义。",
+      "memory": {
+        "core_image": "一根柳枝随风弯曲，但不会折断。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "able to bend easily without breaking",
+      "definition_zh": "柔韧的、易弯曲的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "flexible material",
+          "flexible plastic",
+          "flexible tube"
+        ]
+      },
+      "examples": [
+        {
+          "en": "This yoga mat is made of flexible material that rolls up easily.",
+          "zh": "这张瑜伽垫由柔韧的材料制成，很容易卷起来。",
+          "context": "产品描述"
+        },
+        {
+          "en": "Rubber is more flexible than glass.",
+          "zh": "橡胶比玻璃更柔韧。",
+          "context": "比较"
+        }
+      ],
+      "chunks": [
+        "flexible material",
+        "flexible and strong",
+        "highly flexible"
+      ],
+      "translation_type": "近义词",
+      "note": "物理意义上的柔韧、可弯曲。与 stiff/rigid 相对。",
+      "memory": {
+        "core_image": "橡胶管可以弯成各种形状。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "竹子在风中弯而不折。",
+    "mnemonic": {
+      "text": "flex（弯曲）+ -ible（能够）= 能够弯曲的 → 灵活的/柔韧的。flexible 既可以说计划灵活，也可以说材料柔韧。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "adaptable",
+        "adjustable",
+        "elastic"
+      ],
+      "antonyms": [
+        "fixed",
+        "rigid",
+        "inflexible"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "flexibility",
+        "flexibly",
+        "inflexible"
+      ],
+      "root_affix": "flex + -ible"
+    },
+    "contrast": [
+      {
+        "with": "fixed",
+        "sense_id": "s1",
+        "distinction": "fixed 是固定不变的，flexible 是灵活可变的，两者反义。fixed schedule 不能改，flexible schedule 可以调整。",
+        "l1_interference": "*The working hours are flexible, so you must arrive at 9.* → The working hours are fixed, so you must arrive at 9."
+      },
+      {
+        "with": "adaptable",
+        "sense_id": "s1",
+        "distinction": "adaptable 强调人或事物能适应新环境；flexible 强调安排、态度或材料本身可变通/可弯曲。人 adaptable，计划 flexible。",
+        "l1_interference": "*She is very flexible to new environments.* → She is very adaptable to new environments."
+      },
+      {
+        "with": "rigid",
+        "sense_id": "s2",
+        "distinction": "flexible 是柔韧易弯的，rigid 是僵硬不易弯的，反义。橡胶 flexible，金属棒可能 rigid。",
+        "l1_interference": "*The plastic pipe is rigid, so you can bend it easily.* → The plastic pipe is flexible, so you can bend it easily."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+3+4+2+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "headword": "indoors",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌɪnˈdɔːz/",
+    "amE": "/ˌɪnˈdɔːrz/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B1"
+  },
+  "semantic_field": "location and space",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "into or inside a building",
+      "definition_zh": "在室内、往室内",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "go indoors",
+          "stay indoors",
+          "come indoors"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It started raining, so we went indoors.",
+          "zh": "开始下雨了，所以我们进屋里去了。",
+          "context": "天气变化"
+        },
+        {
+          "en": "The children stayed indoors because of the heat.",
+          "zh": "因为太热，孩子们待在室内。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "go indoors",
+        "stay indoors",
+        "come indoors"
+      ],
+      "translation_type": "近义词",
+      "note": "indoors 是副词，只表示“在室内/往室内”，不能接名词。不能说 *indoors the house，要说 inside the house。反义词是 outdoors。",
+      "memory": {
+        "core_image": "从外面走进房门，来到屋内。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "门内是 indoors，门外是 outdoors。",
+    "mnemonic": {
+      "text": "in + doors = 在门里面 → 在室内。对比 outdoors（在门外面）。indoors 是副词，后面不接名词。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "inside"
+      ],
+      "antonyms": [
+        "outdoors",
+        "outside"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "indoor"
+      ],
+      "root_affix": "in + door + -s"
+    },
+    "contrast": [
+      {
+        "with": "inside",
+        "sense_id": "s1",
+        "distinction": "indoors 只能作副词，指在建筑物室内（stay indoors）；inside 可以作介词、副词、名词、形容词，能接名词（inside the box）。说“在盒子里”只能用 inside。",
+        "l1_interference": "*The cat is indoors the box.* → The cat is inside the box."
+      },
+      {
+        "with": "outdoors",
+        "sense_id": "s1",
+        "distinction": "indoors 在室内，outdoors 在室外，方向相反。rainy day stay indoors，sunny day go outdoors。",
+        "l1_interference": "*We played indoors in the park.* → We played outdoors in the park."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 5,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+4+2+5+3+1)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

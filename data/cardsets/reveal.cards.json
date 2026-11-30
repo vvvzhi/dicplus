@@ -1,0 +1,75 @@
+{
+  "headword": "reveal",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：把遮住的面纱拿开，让隐藏的信息被知道。这个动词是？",
+      "answer": "reveal",
+      "distractors": [
+        { "word": "hide", "why_wrong": "hide 是隐藏，意思相反" },
+        { "word": "give away", "why_wrong": "give away 常指不小心泄露，本题考有意揭示 reveal" },
+        { "word": "cover", "why_wrong": "cover 是遮盖，反义" }
+      ],
+      "grading": ["是否答出 reveal", "是否理解为揭示/透露", "是否与 hide 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The report ____ that the company had lost millions of dollars.",
+      "answer": "revealed",
+      "distractors": [
+        { "word": "hid", "why_wrong": "hid 是隐藏，语义相反" },
+        { "word": "covered", "why_wrong": "covered 不能表示揭示事实" },
+        { "word": "gave away", "why_wrong": "正式报告揭示用 reveal 更合适" }
+      ],
+      "grading": ["reveal that 搭配", "过去式形式", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：调查揭露了真相。用 reveal 写一句话。",
+      "answer": "The investigation revealed the truth.",
+      "distractors": [],
+      "grading": ["使用 reveal", "reveal the truth 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：让原本看不见的东西显露出来。这个动词是？",
+      "answer": "reveal",
+      "distractors": [
+        { "word": "conceal", "why_wrong": "conceal 是隐藏，反义" },
+        { "word": "cover", "why_wrong": "cover 是遮盖" },
+        { "word": "block", "why_wrong": "block 是阻挡/遮挡" }
+      ],
+      "grading": ["是否答出 reveal", "是否理解为显露", "语境判断正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "When the curtain was lifted, it ____ a beautiful garden behind the wall.",
+      "answer": "revealed",
+      "distractors": [
+        { "word": "hid", "why_wrong": "hid 是隐藏，语义相反" },
+        { "word": "locked", "why_wrong": "locked 语义不符" },
+        { "word": "covered", "why_wrong": "covered 是遮盖" }
+      ],
+      "grading": ["reveal 物理显露用法", "过去式", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：X光检查显示骨头有裂缝。用 reveal 写一句话。",
+      "answer": "The X-ray revealed a crack in the bone.",
+      "distractors": [],
+      "grading": ["使用 reveal", "显露/显示语境", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "headword": "jump",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "词根提示：双脚用力蹬地腾空。这个动词是？",
+      "answer": "jump",
+      "distractors": [
+        { "word": "hop", "why_wrong": "hop 是单脚跳或轻跳" },
+        { "word": "run", "why_wrong": "run 是跑" },
+        { "word": "walk", "why_wrong": "walk 是走" }
+      ],
+      "grading": ["是否答出 jump", "是否理解为跳跃", "是否与 hop 混淆"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The dog ____ over the fence to chase the ball.",
+      "answer": "jumped",
+      "distractors": [
+        { "word": "hopped", "why_wrong": "狗跨越栅栏通常用 jump，更有力" },
+        { "word": "ran", "why_wrong": "ran over 是跑过去，不是跳过" },
+        { "word": "climbed", "why_wrong": "climbed 是爬，不是跳" }
+      ],
+      "grading": ["jump over 搭配", "过去式", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：孩子们兴奋得跳上跳下。用 jump 写一句话。",
+      "answer": "The children jumped up and down with excitement.",
+      "distractors": [],
+      "grading": ["使用 jump", "jump up and down 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "词根提示：数字或价格突然大幅上升。这个动词是？",
+      "answer": "jump",
+      "distractors": [
+        { "word": "fall", "why_wrong": "fall 是下降，反义" },
+        { "word": "drop", "why_wrong": "drop 是下降，反义" },
+        { "word": "grow", "why_wrong": "grow 是增长，但不强调突然猛增" }
+      ],
+      "grading": ["是否答出 jump", "是否理解为突然上涨", "语境判断正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "House prices ____ by 15% last year.",
+      "answer": "jumped",
+      "distractors": [
+        { "word": "fell", "why_wrong": "fell 是下降，反义" },
+        { "word": "walked", "why_wrong": "walked 不能用于价格" },
+        { "word": "slept", "why_wrong": "语义无关" }
+      ],
+      "grading": ["jump by 搭配", "价格上涨语境", "过去式"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：油价一夜之间猛涨。用 jump 写一句话。",
+      "answer": "Oil prices jumped overnight.",
+      "distractors": [],
+      "grading": ["使用 jump", "价格猛增语境", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}
