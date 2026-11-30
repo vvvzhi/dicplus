@@ -1,0 +1,75 @@
+{
+  "headword": "damned",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "形容词：粗俗地表示“该死的、讨厌的”，用于抱怨——是哪个词？",
+      "answer": "damned",
+      "distractors": [
+        { "word": "damning", "why_wrong": "damning 是“定罪的、非常不利的”，不是粗俗强调" },
+        { "word": "blessed", "why_wrong": "blessed 意思相反" },
+        { "word": "damn", "why_wrong": "damn 可作强调，但本题目标词是 damned" }
+      ],
+      "grading": ["是否给出 damned", "是否理解为粗俗抱怨", "是否与 damning 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I can't get this ____ printer to work.",
+      "answer": "damned",
+      "distractors": [
+        { "word": "damning", "why_wrong": "damning 不能用来强调恼火" },
+        { "word": "blessed", "why_wrong": "blessed 与抱怨语气矛盾" },
+        { "word": "damnedly", "why_wrong": "这里需要形容词修饰 printer" }
+      ],
+      "grading": ["damned 修饰名词", "抱怨语气", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说“那该死的钥匙在哪儿？”（口语抱怨）",
+      "answer": "Where's the damned key?",
+      "distractors": [],
+      "grading": ["使用 damned", "抱怨语气明确", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "副词：粗俗地强调程度，相当于“非常、极其”——是哪个词？",
+      "answer": "damned",
+      "distractors": [
+        { "word": "damning", "why_wrong": "damning 不是程度副词，意思是定罪的" },
+        { "word": "damn", "why_wrong": "damn 也可，但本题目标词是 damned" },
+        { "word": "very", "why_wrong": "very 是中性副词，没有粗俗语气" }
+      ],
+      "grading": ["是否给出 damned", "是否理解为程度强调", "是否与 damning 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "That was a ____ good meal.",
+      "answer": "damned",
+      "distractors": [
+        { "word": "damning", "why_wrong": "damning good 是错误搭配，damning 不作加强语" },
+        { "word": "damn well", "why_wrong": "damn well 通常修饰动词，不修饰形容词 good" },
+        { "word": "blessed", "why_wrong": "blessed good 不自然" }
+      ],
+      "grading": ["damned + 形容词", "加强语气", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说“他拼了命才按时完成”。（口语强调）",
+      "answer": "He worked damned hard to finish on time.",
+      "distractors": [],
+      "grading": ["使用 damned 修饰 hard", "表达强烈程度", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -4,7 +4,10 @@
     "brE": "/kənˈsɪst/",
     "amE": "/kənˈsɪst/"
   },
-  "frequency": { "band": "top3000", "cefr": "B1" },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
   "semantic_field": "composition and parts",
   "senses": [
     {
@@ -13,10 +16,16 @@
       "is_prototype": true,
       "definition_en": "to be made up of particular parts or things, so that together they form the whole",
       "definition_zh": "由……组成（consist of / be composed of）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "不及物",
-        "colligation": ["consist of + 名词", "consist mainly of + 名词", "the group consists of five people"]
+        "colligation": [
+          "consist of + 名词",
+          "consist mainly of + 名词",
+          "the group consists of five people"
+        ]
       },
       "examples": [
         {
@@ -30,7 +39,12 @@
           "context": "饮食习惯"
         }
       ],
-      "chunks": ["consist of", "consist mainly of", "consist entirely of", "be made up of"],
+      "chunks": [
+        "consist of",
+        "consist mainly of",
+        "consist entirely of",
+        "be made up of"
+      ],
       "translation_type": "近义词",
       "note": "consist of 只能用于**主动语态**，并且 of 不能省：*The team consists five people* 与 *The team is consisted of five people* 都错，后者是把 consist 当成了及物动词去变被动。同类还有 be composed of 与 be made up of——那两个必须用被动，consist 必须不用被动，三条公式的语态正好互补。"
     },
@@ -40,10 +54,15 @@
       "is_prototype": false,
       "definition_en": "to have something as the most important or essential feature",
       "definition_zh": "在于、主要是（consist in + 抽象名词）",
-      "register": ["正式"],
+      "register": [
+        "正式"
+      ],
       "grammar": {
         "transitivity": "不及物",
-        "colligation": ["consist in + 动名词/名词", "happiness consists in..."]
+        "colligation": [
+          "consist in + 动名词/名词",
+          "happiness consists in..."
+        ]
       },
       "examples": [
         {
@@ -57,7 +76,11 @@
           "context": "课程介绍"
         }
       ],
-      "chunks": ["consist in", "consist in doing sth", "the beauty consists in"],
+      "chunks": [
+        "consist in",
+        "consist in doing sth",
+        "the beauty consists in"
+      ],
       "translation_type": "近义词",
       "note": "consist in 是「在于」，后面接抽象的东西（价值、幸福、难点），不是部分的清单。consist of 回答「由哪些部分组成」，consist in 回答「本质在哪」，同一动词两个介词，用法完全不同。中文「在于」与「由……组成」差得远，靠中文不会混，但英文里两个都是 consist，学生常把 in 与 of 互换。"
     }
@@ -70,10 +93,20 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["be made up of", "be composed of", "comprise"],
-      "antonyms": ["exclude"],
+      "synonyms": [
+        "be made up of",
+        "be composed of",
+        "comprise"
+      ],
+      "antonyms": [
+        "exclude"
+      ],
       "hyponyms": [],
-      "derivatives": ["consistent", "consistency", "consistently"],
+      "derivatives": [
+        "consistent",
+        "consistency",
+        "consistently"
+      ],
       "root_affix": "拉丁 consistere「站在一起」，con- + sistere「站立」"
     },
     "contrast": [
@@ -91,9 +124,15 @@
       },
       {
         "with": "consist of",
+        "sense_id": "s1",
+        "distinction": "consist of 列出整体由哪些部分组成（The team consists of five people）；consist in 说明本质在于什么（Happiness consists in helping others）。介词不同，语义方向也不同。",
+        "l1_interference": "*The team consists in five people.* → The team consists of five people."
+      },
+      {
+        "with": "comprise",
         "sense_id": "s2",
-        "distinction": "consist in 用于抽象本质（value / happiness / difficulty consists in...），consist of 用于具体构成。写成 *Happiness consists of helping others* 会被读成「幸福由帮助他人拼成」，语义走偏。",
-        "l1_interference": "*The charm of the town consists of its narrow streets.* → The charm of the town consists in its narrow streets."
+        "distinction": "consist in 说本质在于什么，comprise 说整体由什么组成；两者结构和语义都不同，不能互换。",
+        "l1_interference": "*The problem comprises in poor communication.* → The problem consists in poor communication."
       }
     ],
     "difficulty": {

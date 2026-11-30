@@ -1,8 +1,14 @@
 {
   "headword": "openness",
   "pos_forms": [],
-  "phonetics": { "brE": "/ˈəʊ.pən.nəs/", "amE": "/ˈoʊ.pən.nəs/" },
-  "frequency": { "band": "top6000", "cefr": "B2" },
+  "phonetics": {
+    "brE": "/ˈəʊ.pən.nəs/",
+    "amE": "/ˈoʊ.pən.nəs/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
   "semantic_field": "responsibility and governance",
   "senses": [
     {
@@ -11,16 +17,36 @@
       "is_prototype": true,
       "definition_en": "the quality of being willing to listen, consider new ideas or share information",
       "definition_zh": "开放、坦率（愿意听、愿意接受新想法，也可指信息公开）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "countability": "不可数",
-        "colligation": ["openness to new ideas", "openness with sb", "intellectual openness", "a culture of openness"]
+        "colligation": [
+          "openness to new ideas",
+          "openness with sb",
+          "intellectual openness",
+          "a culture of openness"
+        ]
       },
       "examples": [
-        { "en": "Her openness to new ideas is refreshing.", "zh": "她对新想法的开放态度让人耳目一新。", "context": "团队评价" },
-        { "en": "The company promised a culture of openness.", "zh": "公司承诺建立公开透明的文化。", "context": "内部信" }
+        {
+          "en": "Her openness to new ideas is refreshing.",
+          "zh": "她对新想法的开放态度让人耳目一新。",
+          "context": "团队评价"
+        },
+        {
+          "en": "The company promised a culture of openness.",
+          "zh": "公司承诺建立公开透明的文化。",
+          "context": "内部信"
+        }
       ],
-      "chunks": ["openness to new ideas", "openness with sb", "intellectual openness", "a culture of openness"],
+      "chunks": [
+        "openness to new ideas",
+        "openness with sb",
+        "intellectual openness",
+        "a culture of openness"
+      ],
       "translation_type": "近义词",
       "note": "openness 更口语、更宽泛，可指态度开放、愿意交流；transparency 更正式，特指制度上可查、信息可得。说一个人 open-minded 可以，说 transparency of mind 就不对。"
     }
@@ -33,10 +59,23 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["transparency", "candour", "receptiveness"],
-      "antonyms": ["closed-mindedness", "secrecy"],
-      "hyponyms": ["intellectual openness"],
-      "derivatives": ["open", "openly", "open-minded"],
+      "synonyms": [
+        "transparency",
+        "candour",
+        "receptiveness"
+      ],
+      "antonyms": [
+        "closed-mindedness",
+        "secrecy"
+      ],
+      "hyponyms": [
+        "intellectual openness"
+      ],
+      "derivatives": [
+        "open",
+        "openly",
+        "open-minded"
+      ],
       "root_affix": "open（开，古英语 open）+ -ness（名词后缀）"
     },
     "contrast": [
@@ -51,14 +90,33 @@
         "sense_id": "s1",
         "distinction": "honesty 是「说实话、不骗人」，管的是真话；openness 是「愿意听、愿意敞开」，管的是姿态。一个人可以诚实但封闭（只说自己想说的），也可以开放但不全说。",
         "l1_interference": "*Her honesty to new ideas is refreshing.*（想说态度开放）→ Her openness to new ideas is refreshing."
+      },
+      {
+        "with": "open-minded",
+        "sense_id": "s1",
+        "distinction": "open-minded 是形容词，描述人愿意听取不同意见；openness 是名词，指开放、坦诚的品质或状态。说“她很开明”用 open-minded，说“她的开明”用 openness / open-mindedness。",
+        "l1_interference": "*Her open-minded to new ideas is refreshing.* → Her openness to new ideas is refreshing."
       }
     ],
-    "difficulty": { "frequency": 4, "concreteness": 5, "spelling": 4, "semantic_transparency": 3, "interference": 4, "polysemy": 2 },
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 5,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
     "srs_seed": {
       "initial_stability": 1.4,
       "initial_difficulty": 4.3,
       "derivation": "mean=(4+5+4+3+4+2)/6=3.67 → D0=1+0.9×3.67=4.30；S0=2.5×e^(-0.35×1.67)=1.40d"
     }
   },
-  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
 }

@@ -1,16 +1,31 @@
 {
   "headword": "bring",
   "pos_forms": [
-    { "form": "brought", "tag": "past" },
-    { "form": "brought", "tag": "pp" },
-    { "form": "brings", "tag": "3sg" },
-    { "form": "bringing", "tag": "ing" }
+    {
+      "form": "brought",
+      "tag": "past"
+    },
+    {
+      "form": "brought",
+      "tag": "pp"
+    },
+    {
+      "form": "brings",
+      "tag": "3sg"
+    },
+    {
+      "form": "bringing",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/brɪŋ/",
     "amE": "/brɪŋ/"
   },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "movement and direction",
   "senses": [
     {
@@ -19,10 +34,16 @@
       "is_prototype": true,
       "definition_en": "to carry or lead someone or something to the place where the speaker is",
       "definition_zh": "带来、拿来（朝说话人所在的地方移动）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["bring sb sth", "bring sth to sb", "bring sth with you"]
+        "colligation": [
+          "bring sb sth",
+          "bring sth to sb",
+          "bring sth with you"
+        ]
       },
       "examples": [
         {
@@ -36,7 +57,12 @@
           "context": "聚会"
         }
       ],
-      "chunks": ["bring sb sth", "bring sth with you", "bring sth to sb", "bring a friend along"],
+      "chunks": [
+        "bring sb sth",
+        "bring sth with you",
+        "bring sth to sb",
+        "bring a friend along"
+      ],
       "translation_type": "近义词",
       "note": "方向是关键词：bring 朝说话人（或听话人）所在处移动，take 是离开所在处往别处去。中文「带」两个方向都管，所以「带伞去学校」要说 take an umbrella to school，不能因为「带」就用 bring。"
     },
@@ -46,10 +72,17 @@
       "is_prototype": false,
       "definition_en": "to cause a situation, feeling, or result to happen",
       "definition_zh": "带来（某种结果、变化或感受）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["bring changes", "bring sb joy", "bring sth to an end", "bring about"]
+        "colligation": [
+          "bring changes",
+          "bring sb joy",
+          "bring sth to an end",
+          "bring about"
+        ]
       },
       "examples": [
         {
@@ -63,7 +96,12 @@
           "context": "天气预报"
         }
       ],
-      "chunks": ["bring changes", "bring relief", "bring sth to an end", "bring about change"],
+      "chunks": [
+        "bring changes",
+        "bring relief",
+        "bring sth to an end",
+        "bring about change"
+      ],
       "translation_type": "近义词",
       "note": "表示「导致」时多接抽象宾语（change / relief / trouble）。要强调「促成」这个动作本身，常用短语 bring about；只说 bring 时宾语就是结果本身。"
     }
@@ -76,10 +114,23 @@
       "reliability": "低"
     },
     "network": {
-      "synonyms": ["carry", "fetch", "deliver"],
-      "antonyms": ["take", "remove"],
-      "hyponyms": ["bring up", "bring about", "bring in"],
-      "derivatives": ["bringer"],
+      "synonyms": [
+        "carry",
+        "fetch",
+        "deliver"
+      ],
+      "antonyms": [
+        "take",
+        "remove"
+      ],
+      "hyponyms": [
+        "bring up",
+        "bring about",
+        "bring in"
+      ],
+      "derivatives": [
+        "bringer"
+      ],
       "root_affix": "古英语 bringan「带来」"
     },
     "contrast": [
@@ -100,6 +151,12 @@
         "sense_id": "s2",
         "distinction": "cause 直接接结果，语气偏正式、偏中性偏负面（cause damage / cause problems）；bring 更宽，可褒可贬（bring joy / bring trouble），且更口语。",
         "l1_interference": "*The rain caused some relief.* → The rain brought some relief."
+      },
+      {
+        "with": "deliver",
+        "sense_id": "s1",
+        "distinction": "bring 强调把人或物带到说话人所在或关注的地方，方向随语境而定；deliver 强调按预期送达收件人或目的地，常用于快递、配送、正式递交。",
+        "l1_interference": "*The courier brought the parcel to my door.*（正式配送语境）→ The courier delivered the parcel to my door."
       }
     ],
     "difficulty": {

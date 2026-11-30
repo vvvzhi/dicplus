@@ -1,0 +1,40 @@
+{
+  "headword": "damn well",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "副词短语：粗俗地加强语气，表示“当然、明明、就是要”，常带愤怒——是哪个短语？",
+      "answer": "damn well",
+      "distractors": [
+        { "word": "bloody well", "why_wrong": "bloody well 意思接近，但更偏英式；本题目标是更偏美式的 damn well" },
+        { "word": "very well", "why_wrong": "very well 语气礼貌，没有粗俗强调" },
+        { "word": "damn", "why_wrong": "damn 单独不能构成这个副词短语搭配" }
+      ],
+      "grading": ["是否给出 damn well", "是否理解为粗俗强调", "是否与 very well 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "You ____ know I'm right.",
+      "answer": "damn well",
+      "distractors": [
+        { "word": "very well", "why_wrong": "very well 语气太弱，不符合愤怒强调" },
+        { "word": "bloody well", "why_wrong": "bloody well 也可，但此处目标搭配是 damn well" },
+        { "word": "damn good", "why_wrong": "damn good 是形容词短语，不能修饰 know" }
+      ],
+      "grading": ["damn well + 动词", "强调语气", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说“他最好准时到”。（口语，语气很强硬）",
+      "answer": "He damn well better be here on time.",
+      "distractors": [],
+      "grading": ["使用 damn well", "damn well better 搭配", "语气强硬但句子完整"],
+      "conceal_until_answer": true
+    }
+  ]
+}

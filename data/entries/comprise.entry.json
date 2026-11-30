@@ -4,7 +4,10 @@
     "brE": "/kəmˈpraɪz/",
     "amE": "/kəmˈpraɪz/"
   },
-  "frequency": { "band": "top10000", "cefr": "C1" },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
   "semantic_field": "composition and parts",
   "senses": [
     {
@@ -13,10 +16,16 @@
       "is_prototype": true,
       "definition_en": "to consist of particular parts or members, or to form a particular whole",
       "definition_zh": "由……组成、包括（及物，直接接成分表）",
-      "register": ["正式"],
+      "register": [
+        "正式"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["comprise + 复数名词", "be comprised of + 复数名词", "comprise 30% of the total"]
+        "colligation": [
+          "comprise + 复数名词",
+          "be comprised of + 复数名词",
+          "comprise 30% of the total"
+        ]
       },
       "examples": [
         {
@@ -30,7 +39,12 @@
           "context": "人力报告"
         }
       ],
-      "chunks": ["comprise", "be comprised of", "comprise the majority of", "comprise about 30% of"],
+      "chunks": [
+        "comprise",
+        "be comprised of",
+        "comprise the majority of",
+        "comprise about 30% of"
+      ],
       "translation_type": "近义词",
       "note": "本词最大的坑是 of：comprise **直接接宾语**，不加 of——*comprises of* 是国内最典型的中式错，因为同义的 consist 必须带 of，学生把两条公式焊在了一起。另一条路是 be comprised of（被动 + of），也合法但多为较正式的写法；写作时最稳的是主动、不带 of。另外主宾可互换：The team comprises five people / Five people comprise the team。"
     }
@@ -43,10 +57,19 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["consist of", "be made up of", "be composed of", "constitute"],
-      "antonyms": ["exclude"],
+      "synonyms": [
+        "consist of",
+        "be made up of",
+        "be composed of",
+        "constitute"
+      ],
+      "antonyms": [
+        "exclude"
+      ],
       "hyponyms": [],
-      "derivatives": ["comprised"],
+      "derivatives": [
+        "comprised"
+      ],
       "root_affix": "法语 comprendre「包含」，源自拉丁 comprehendere「抓住」"
     },
     "contrast": [
@@ -67,6 +90,12 @@
         "sense_id": "s1",
         "distinction": "comprise 从「整体」出发报成分（The course comprises twelve lectures）；constitute 从「部分」出发说明它们组成了什么（Twelve lectures constitute the course）。主语和宾语的位置正好相反，两者常被互换而主语搞错。",
         "l1_interference": "*Twelve lectures comprise the whole course.*（可以，但更常见）→ Twelve lectures constitute the whole course."
+      },
+      {
+        "with": "consist of",
+        "sense_id": "s1",
+        "distinction": "consist of 必须带 of，整体作主语（The team consists of five people）；comprise 直接接部分，不加 of（The team comprises five people）。*comprise of* 是常见错误。",
+        "l1_interference": "*The team comprises of five people.* → The team comprises five people. / The team consists of five people."
       }
     ],
     "difficulty": {
@@ -79,7 +108,7 @@
     },
     "srs_seed": {
       "initial_stability": 1.57,
-      "initial_difficulty": 4.00,
+      "initial_difficulty": 4,
       "derivation": "mean=(3+4+3+2+5+3)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
     }
   },

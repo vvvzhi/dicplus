@@ -1,0 +1,171 @@
+{
+  "headword": "damned",
+  "pos_forms": [
+    {
+      "form": "damned",
+      "tag": "past"
+    },
+    {
+      "form": "damned",
+      "tag": "pp"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dæmd/",
+    "amE": "/dæmd/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "swearing and strong language",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "used to emphasize anger or annoyance about something",
+      "definition_zh": "该死的、讨厌的（粗俗强调）",
+      "register": [
+        "口语",
+        "俚",
+        "禁忌"
+      ],
+      "grammar": {
+        "colligation": [
+          "that damned thing",
+          "a damned nuisance",
+          "damned if I know"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I can't get this damned printer to work.",
+          "zh": "这该死的打印机就是不好使。",
+          "context": "抱怨，口语"
+        },
+        {
+          "en": "Where's the damned key?",
+          "zh": "那该死的钥匙在哪儿？",
+          "context": "恼火，口语"
+        }
+      ],
+      "chunks": [
+        "that damned thing",
+        "a damned nuisance",
+        "damned if I know"
+      ],
+      "translation_type": "近义词",
+      "note": "damned 作强调形容词时语气粗鲁，常见于口语抱怨；正式场合、书面邮件、对长辈或客户应避免。可与 damn 互换，但 damned 听起来略老派或更强调。",
+      "memory": {
+        "core_image": "一个人盯着坏掉的机器，咬牙吐出一个词。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used to emphasize an adjective or adverb",
+      "definition_zh": "非常、极其（粗俗强调）",
+      "register": [
+        "口语",
+        "俚",
+        "禁忌"
+      ],
+      "grammar": {
+        "colligation": [
+          "damned good",
+          "damned hard",
+          "damned well"
+        ]
+      },
+      "examples": [
+        {
+          "en": "That was a damned good meal.",
+          "zh": "那顿饭真是好极了。",
+          "context": "口语赞叹，非正式"
+        },
+        {
+          "en": "He worked damned hard to finish on time.",
+          "zh": "他拼了命才按时完成。",
+          "context": "口语强调"
+        }
+      ],
+      "chunks": [
+        "damned good",
+        "damned hard",
+        "damned right"
+      ],
+      "translation_type": "无对应词",
+      "note": "damned 作副词加强语气时常见于口语抱怨或赞叹，语气粗鲁，正式场合应避免；不要与 damning（定罪的、证据确凿的）混淆：*a damning good idea* 是错的。",
+      "memory": {
+        "core_image": "拇指用力竖起，但嘴里带着粗口的力度。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个红色的「该死」标签贴在让人恼火的东西上。",
+    "mnemonic": {
+      "text": "damned 是 damn 的过去分词形式，用作形容词或副词时带粗俗强调。记住：damning 是「定罪的」，不是加强语。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "damn",
+        "bloody",
+        "cursed"
+      ],
+      "antonyms": [
+        "blessed"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "damn",
+        "damning",
+        "damnation"
+      ],
+      "root_affix": "damn（诅咒）+ -ed"
+    },
+    "contrast": [
+      {
+        "with": "damn",
+        "sense_id": "s1",
+        "distinction": "damn 和 damned 作强调语时意思很近；damned 在书面或口语里都常见，略显老派，damn 更短促。damn 还能作动词和感叹词，damned 不能。",
+        "l1_interference": "*He damned hard worked.* → He worked damned hard."
+      },
+      {
+        "with": "damning",
+        "sense_id": "s2",
+        "distinction": "damning 意思是「定罪的、非常不利的」（damning evidence），不是粗俗强调；damned/damn 才是加强语气。两者形近但语义完全不同。",
+        "l1_interference": "*That was a damning good performance.* → That was a damned good performance."
+      },
+      {
+        "with": "bloody",
+        "sense_id": "s1",
+        "distinction": "bloody 是英式粗俗强调，damned 在英美都用；两者语气都粗鲁，正式场合都应避免。写美式对白时 damned/damn 更自然。",
+        "l1_interference": "*（美式抱怨）Where's the bloody key?* → Where's the damned key?"
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+2+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

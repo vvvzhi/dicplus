@@ -1,7 +1,7 @@
 {
   "description": "批次注册中心。tools/ 下每份词表都必须在这里登记；CI 与 sample-all 只认这份清单，新增一批 = 加一行 + 加一份词表文件，不再手改 ci.yml。",
   "version": 1,
-  "currentBatch": 53,
+  "currentBatch": 54,
   "lists": [
     {
       "id": "sample50",
@@ -654,6 +654,19 @@
         "数量与比较",
         "选择与到达",
         "程度与竞争"
+      ]
+    },
+    {
+      "id": "batch54",
+      "file": "tools/batch54.json",
+      "kind": "extension",
+      "batch": 54,
+      "words": 9,
+      "dimensions": [
+        "数量与开放",
+        "构成与合作",
+        "计数与送达",
+        "强调与处置"
       ]
     }
   ]

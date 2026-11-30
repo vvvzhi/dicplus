@@ -1,0 +1,75 @@
+{
+  "headword": "less",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "限定词：修饰不可数名词，表示数量“更少”——是哪个词？",
+      "answer": "less",
+      "distractors": [
+        { "word": "fewer", "why_wrong": "fewer 修饰可数复数名词，不修饰不可数名词" },
+        { "word": "little", "why_wrong": "little 是原级，且常带“几乎没有”的否定色彩" },
+        { "word": "more", "why_wrong": "more 表示“更多”，方向相反" }
+      ],
+      "grading": ["是否给出 less", "是否理解为修饰不可数名词", "是否与 fewer 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There is ____ water in the bottle than before.",
+      "answer": "less",
+      "distractors": [
+        { "word": "fewer", "why_wrong": "water 是不可数名词，不能用 fewer" },
+        { "word": "few", "why_wrong": "few 修饰可数复数，且不是比较级" },
+        { "word": "little", "why_wrong": "little 不是比较级，不能直接接 than" }
+      ],
+      "grading": ["less + 不可数名词", "than 比较结构", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说“这些天我读书的时间少了”。",
+      "answer": "I have less time for reading these days.",
+      "distractors": [],
+      "grading": ["less 修饰不可数名词 time", "表达“比以前少”", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "副词：修饰形容词或副词，表示程度“较低、不那么”——是哪个词？",
+      "answer": "less",
+      "distractors": [
+        { "word": "least", "why_wrong": "least 是最高级“最少”，不是比较级" },
+        { "word": "more", "why_wrong": "more 表示“更”，方向相反" },
+        { "word": "lower", "why_wrong": "lower 多用于位置或数值降低，不是通用副词比较级" }
+      ],
+      "grading": ["是否给出 less", "是否理解为副词比较级", "是否与 least 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "This option is ____ expensive than the first one.",
+      "answer": "less",
+      "distractors": [
+        { "word": "least", "why_wrong": "least 是最高级，句子是两者比较" },
+        { "word": "fewer", "why_wrong": "fewer 修饰可数名词，不能修饰形容词" },
+        { "word": "more", "why_wrong": "more expensive 意思相反" }
+      ],
+      "grading": ["less + 形容词构成比较级", "than 比较结构", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说“他现在回去看父母的次数少了”。",
+      "answer": "He visits his parents less often now.",
+      "distractors": [],
+      "grading": ["less often 修饰频率", "意思是“次数更少”", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,16 +1,31 @@
 {
   "headword": "discount",
   "pos_forms": [
-    { "form": "discounted", "tag": "past" },
-    { "form": "discounted", "tag": "pp" },
-    { "form": "discounts", "tag": "3sg" },
-    { "form": "discounting", "tag": "ing" }
+    {
+      "form": "discounted",
+      "tag": "past"
+    },
+    {
+      "form": "discounted",
+      "tag": "pp"
+    },
+    {
+      "form": "discounts",
+      "tag": "3sg"
+    },
+    {
+      "form": "discounting",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/ˈdɪs.kaʊnt/",
     "amE": "/ˈdɪs.kaʊnt/"
   },
-  "frequency": { "band": "top3000", "cefr": "B1" },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
   "semantic_field": "money and trade",
   "senses": [
     {
@@ -19,8 +34,17 @@
       "is_prototype": true,
       "definition_en": "an amount taken off the usual price of something",
       "definition_zh": "折扣；从原价里减掉的金额（比例或数额）",
-      "register": ["中性"],
-      "grammar": { "countability": "可数", "colligation": ["a 10% discount", "at a discount", "give sb a discount"] },
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a 10% discount",
+          "at a discount",
+          "give sb a discount"
+        ]
+      },
       "examples": [
         {
           "en": "Students get a 20% discount on all books in the store.",
@@ -33,7 +57,12 @@
           "context": "清仓处理"
         }
       ],
-      "chunks": ["a 20% discount", "at a discount", "give sb a discount", "student discount"],
+      "chunks": [
+        "a 20% discount",
+        "at a discount",
+        "give sb a discount",
+        "student discount"
+      ],
       "translation_type": "近义词",
       "note": "这里的数字是「减掉的部分」，不是「实付比例」：a 20% discount 是中文的「八折」，不是「两折」。中文说「打几折」，英文说减掉百分之几，方向正好相反。"
     },
@@ -42,8 +71,17 @@
       "pos": "v.",
       "definition_en": "to reduce the price of something for sale",
       "definition_zh": "打折出售；把（商品）降价",
-      "register": ["中性", "术语"],
-      "grammar": { "transitivity": "及物", "colligation": ["~ sth (by 10%)", "heavily discounted"] },
+      "register": [
+        "中性",
+        "术语"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "~ sth (by 10%)",
+          "heavily discounted"
+        ]
+      },
       "examples": [
         {
           "en": "The shop discounts all winter coats in January.",
@@ -51,7 +89,11 @@
           "context": "季末促销"
         }
       ],
-      "chunks": ["heavily discounted", "discounted price", "discount sth by 10%"],
+      "chunks": [
+        "heavily discounted",
+        "discounted price",
+        "discount sth by 10%"
+      ],
       "translation_type": "近义词",
       "note": "名词重音在前 /ˈdɪs.kaʊnt/，动词重音在后 /dɪsˈkaʊnt/——这是这个词唯一需要靠重音区分词性的地方。"
     },
@@ -60,8 +102,15 @@
       "pos": "v.",
       "definition_en": "to think that something is probably not true or not worth considering",
       "definition_zh": "认为（说法、传闻）不可信、不必当真",
-      "register": ["正式"],
-      "grammar": { "transitivity": "及物", "colligation": ["~ a claim/theory/rumour"] },
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "~ a claim/theory/rumour"
+        ]
+      },
       "examples": [
         {
           "en": "Analysts discounted the rumour as market noise.",
@@ -69,7 +118,11 @@
           "context": "财经评论"
         }
       ],
-      "chunks": ["discount a claim", "discount the possibility", "be discounted as"],
+      "chunks": [
+        "discount a claim",
+        "discount the possibility",
+        "be discounted as"
+      ],
       "translation_type": "无对应词",
       "note": "中文没有单词对应。「打折扣地看待」只是意译，且带贬义；discount 在此是中性的判断动作，不必含「瞧不起」。"
     }
@@ -82,10 +135,19 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["reduction", "deduction"],
-      "antonyms": ["markup", "surcharge"],
+      "synonyms": [
+        "reduction",
+        "deduction"
+      ],
+      "antonyms": [
+        "markup",
+        "surcharge"
+      ],
       "hyponyms": [],
-      "derivatives": ["discounted", "discounter"],
+      "derivatives": [
+        "discounted",
+        "discounter"
+      ],
       "root_affix": "dis-（去除）+ count（计算）"
     },
     "contrast": [
@@ -122,8 +184,8 @@
       {
         "with": "dismiss",
         "sense_id": "s3",
-        "distinction": "dismiss 是「不采纳、一口否掉」，带明显的态度；discount 是「在判断时把某个因素的分量调低」，可以仍部分采信。中文「不把这当回事」两词都能译，但 discount 不含「看不起」的意思。",
-        "l1_interference": "*You should not discount him just because he is young.* （想表达轻视）→ You should not dismiss him just because he is young."
+        "distinction": "discount 是把某个因素的分量调低，仍可能部分考虑；dismiss 是直接不考虑、一口否掉。discount 偏判断权重，dismiss 偏态度决绝。",
+        "l1_interference": "*The manager discounted the suggestion without reading it.* → The manager dismissed the suggestion without reading it."
       }
     ],
     "difficulty": {

@@ -1,0 +1,110 @@
+{
+  "headword": "deliver",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：把包裹、货物送到某人或某地——是哪个词？",
+      "answer": "deliver",
+      "distractors": [
+        { "word": "arrive", "why_wrong": "arrive 是到达，主语是到达的人或物" },
+        { "word": "bring", "why_wrong": "bring 是带来，不强调配送送达流程" },
+        { "word": "send", "why_wrong": "send 强调发出，不一定送到手中" }
+      ],
+      "grading": ["是否给出 deliver", "是否理解为送达", "是否与 arrive 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The courier ____ the package to my office this morning.",
+      "answer": "delivered",
+      "distractors": [
+        { "word": "arrived", "why_wrong": "arrive 不能接 package 作宾语，且主语应是包裹" },
+        { "word": "brought", "why_wrong": "brought 不如 delivered 贴合快递配送语境" },
+        { "word": "sent", "why_wrong": "sent 强调寄出，不强调送到办公室" }
+      ],
+      "grading": ["deliver 过去式", "deliver + 货物 + to + 地点", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说“这家超市对超过五十美元的订单免费送货上门”。",
+      "answer": "The supermarket delivers groceries for free on orders over fifty dollars.",
+      "distractors": [],
+      "grading": ["使用 deliver 表示送货", "语境清楚", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：正式发表演讲或讲座——是哪个词？",
+      "answer": "deliver",
+      "distractors": [
+        { "word": "give", "why_wrong": "give a speech 也可以，但本题目标词是更正式的 deliver" },
+        { "word": "speak", "why_wrong": "speak 是说话，不是固定搭配“发表演讲”" },
+        { "word": "announce", "why_wrong": "announce 是宣布消息，不是发表演讲" }
+      ],
+      "grading": ["是否给出 deliver", "是否理解为发表演讲", "搭配意识正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ a powerful speech at the graduation ceremony.",
+      "answer": "delivered",
+      "distractors": [
+        { "word": "spoke", "why_wrong": "spoke a speech 搭配不成立" },
+        { "word": "announced", "why_wrong": "announce 不能接 speech 表示发表演讲" },
+        { "word": "brought", "why_wrong": "bring 不能与 speech 搭配表示发表" }
+      ],
+      "grading": ["deliver a speech 搭配", "过去式", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说“教授做了一场关于气候变化的讲座”。",
+      "answer": "The professor delivered a lecture on climate change.",
+      "distractors": [],
+      "grading": ["deliver a lecture 搭配", "主题表达清楚", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "动词：兑现承诺、拿出成果——是哪个词？",
+      "answer": "deliver",
+      "distractors": [
+        { "word": "promise", "why_wrong": "promise 是承诺，不是兑现承诺" },
+        { "word": "achieve", "why_wrong": "achieve 是达成，不强调兑现预期的搭配" },
+        { "word": "provide", "why_wrong": "provide 是提供，不等于 deliver on a promise" }
+      ],
+      "grading": ["是否给出 deliver", "是否理解为兑现/实现", "语境判断正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The team failed to ____ on their promise to finish by Friday.",
+      "answer": "deliver",
+      "distractors": [
+        { "word": "arrive", "why_wrong": "arrive on a promise 不成立" },
+        { "word": "give", "why_wrong": "give on a promise 不成立" },
+        { "word": "keep", "why_wrong": "keep a promise 可以，但这里考查 deliver on" }
+      ],
+      "grading": ["deliver on a promise 搭配", "表达未兑现", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说“新经理只用了三个月就拿出了实实在在的成果”。",
+      "answer": "The new manager has delivered real results in just three months.",
+      "distractors": [],
+      "grading": ["deliver results 搭配", "完成时或过去时自然", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "headword": "consist of",
+  "phonetics": {
+    "brE": "/kənˈsɪst əv/",
+    "amE": "/kənˈsɪst əv/"
+  },
+  "frequency": { "band": "top3000", "cefr": "B1" },
+  "semantic_field": "composition and parts",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to be made of particular parts or members",
+      "definition_zh": "由……组成、由……构成",
+      "register": ["中性"],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": ["consist of + 名词", "consist mainly of", "consist entirely of"]
+      },
+      "examples": [
+        {
+          "en": "The team consists of five engineers and two designers.",
+          "zh": "这个团队由五名工程师和两名设计师组成。",
+          "context": "团队介绍"
+        },
+        {
+          "en": "The breakfast consists mainly of bread, eggs, and fruit.",
+          "zh": "早餐主要由面包、鸡蛋和水果组成。",
+          "context": "日常饮食"
+        }
+      ],
+      "chunks": ["consist of", "consist mainly of", "consist entirely of", "consist largely of"],
+      "translation_type": "近义词",
+      "note": "consist of 的主语是整体，of 后面是组成部分；不能用被动语态 *be consisted of*。也不能写成 *consist in* 表示具体组成。",
+      "memory": {
+        "core_image": "几个零件摆在桌上，拼成一个完整的机器。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一盒拼图散开，每一块都是整体的一部分。",
+    "mnemonic": {
+      "text": "consist（站在一起）+ of（的）→ 各部分站在一起组成整体。记住：整体 consist of 部分，不能反过来，也不能用被动。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["be made up of", "be composed of", "comprise"],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": ["consist", "consistent", "composition"],
+      "root_affix": "con-（一起）+ sist（站立）+ of"
+    },
+    "contrast": [
+      {
+        "with": "consist",
+        "sense_id": "s1",
+        "distinction": "consist of 是固定短语，表示「由……组成」；consist 单独出现时常见于 consist in（在于）或 consist of 本身。consist in 讲本质，consist of 列组成部分，两者介词不能互换。",
+        "l1_interference": "*The beauty of the city consists of its history.* → The beauty of the city consists in its history."
+      },
+      {
+        "with": "comprise",
+        "sense_id": "s1",
+        "distinction": "comprise 是及物动词，整体直接 comprise 部分（The team comprises five people）；consist of 要加 of（The team consists of five people）。*comprise of* 在正式写作中通常被视为错误。",
+        "l1_interference": "*The team is comprised of five people.* → The team consists of five people. / The team comprises five people."
+      },
+      {
+        "with": "make up",
+        "sense_id": "s1",
+        "distinction": "make up 可以表示「组成」，但主语方向相反：部分 make up 整体（Five people make up the team），整体 consist of 部分（The team consists of five people）。",
+        "l1_interference": "*Five people consist of the team.* → Five people make up the team."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+3+2+3+4+1)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

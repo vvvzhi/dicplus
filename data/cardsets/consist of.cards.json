@@ -1,0 +1,40 @@
+{
+  "headword": "consist of",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "短语动词：表示“由……组成”，整体作主语，后面接组成部分——是哪个短语？",
+      "answer": "consist of",
+      "distractors": [
+        { "word": "consist in", "why_wrong": "consist in 表示“在于”，强调本质，不是列组成部分" },
+        { "word": "comprise", "why_wrong": "comprise 也表示组成，但它不接 of" },
+        { "word": "make up", "why_wrong": "make up 表示组成时主语方向相反，是部分组成整体" }
+      ],
+      "grading": ["是否给出 consist of", "是否理解为整体由部分组成", "是否与 consist in 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The team ____ five engineers and two designers.",
+      "answer": "consists of",
+      "distractors": [
+        { "word": "consists in", "why_wrong": "consists in 表示本质在于，不用于列举成员" },
+        { "word": "is consisted of", "why_wrong": "consist of 不能用被动语态" },
+        { "word": "comprises of", "why_wrong": "comprise 不接 of，这是常见错误" }
+      ],
+      "grading": ["consist of 主谓一致", "不能用被动", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说“早餐主要由面包、鸡蛋和水果组成”。",
+      "answer": "The breakfast consists mainly of bread, eggs, and fruit.",
+      "distractors": [],
+      "grading": ["使用 consist of", "consist mainly of 搭配自然", "主语是整体"],
+      "conceal_until_answer": true
+    }
+  ]
+}

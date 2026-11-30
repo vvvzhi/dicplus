@@ -1,0 +1,89 @@
+{
+  "headword": "open-minded",
+  "phonetics": {
+    "brE": "/ˌəʊpən ˈmaɪndɪd/",
+    "amE": "/ˌoʊpən ˈmaɪndɪd/"
+  },
+  "frequency": { "band": "top6000", "cefr": "B1" },
+  "semantic_field": "attitudes and openness",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "willing to listen to and consider new ideas or opinions",
+      "definition_zh": "开明的、愿意听取不同意见的",
+      "register": ["中性", "褒"],
+      "grammar": {
+        "colligation": ["an open-minded person", "be open-minded about sth", "open-minded attitude"]
+      },
+      "examples": [
+        {
+          "en": "She's open-minded about trying food from other countries.",
+          "zh": "她乐于尝试其他国家的食物。",
+          "context": "日常交流"
+        },
+        {
+          "en": "A good manager should be open-minded and listen to different opinions.",
+          "zh": "一个好经理应该开明，愿意听取不同意见。",
+          "context": "职场讨论"
+        }
+      ],
+      "chunks": ["an open-minded person", "be open-minded about sth", "open-minded attitude", "keep an open mind"],
+      "translation_type": "近义词",
+      "note": "open-minded 修饰人或态度，表示愿意考虑不同观点；不要写成 *an open person* 来表达「开明」。名词形式是 openness 或 open-mindedness。",
+      "memory": {
+        "core_image": "脑门像窗户一样打开，新想法像风一样吹进来。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个人的头顶打开一扇窗，各种想法飞进飞出。",
+    "mnemonic": {
+      "text": "open（打开）+ minded（有…头脑的）= 思想打开的、开明的。和 open-minded 相反的是 narrow-minded（心胸狭窄的）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": ["receptive", "broad-minded", "tolerant"],
+      "antonyms": ["narrow-minded", "closed-minded"],
+      "hyponyms": [],
+      "derivatives": ["open-mindedness"],
+      "root_affix": "open（开放）+ mind（头脑）+ -ed（形容词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "open",
+        "sense_id": "s1",
+        "distinction": "open 可以表示「愿意接受」（be open to suggestions），但不能单独用 *an open person* 表示开明；open-minded 是固定形容词，直接修饰人或态度。",
+        "l1_interference": "*He is a very open person about new ideas.* → He is very open-minded about new ideas."
+      },
+      {
+        "with": "openness",
+        "sense_id": "s1",
+        "distinction": "openness 是名词，指开放、坦诚的品质或状态；open-minded 是形容词，描述人的态度。说「她的开明」用 her openness / her open-mindedness，说「她很开明」用 she is open-minded。",
+        "l1_interference": "*She has a lot of open-minded to new ideas.* → She is very open-minded about new ideas."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+2+2+4+3+1)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

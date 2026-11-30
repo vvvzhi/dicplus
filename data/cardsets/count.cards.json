@@ -1,0 +1,110 @@
+{
+  "headword": "count",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：逐个数出数量，或从一数到十——是哪个词？",
+      "answer": "count",
+      "distractors": [
+        { "word": "calculate", "why_wrong": "calculate 是用数学方法计算，不是逐个数" },
+        { "word": "count on", "why_wrong": "count on 是指望、依赖，不是数数" },
+        { "word": "measure", "why_wrong": "measure 是测量大小或量，不是数个数" }
+      ],
+      "grading": ["是否给出 count", "是否理解为数数", "是否与 calculate 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ the coins twice to make sure the amount was right.",
+      "answer": "counted",
+      "distractors": [
+        { "word": "calculated", "why_wrong": "硬币数量是逐个数出来的，不是复杂计算" },
+        { "word": "counted on", "why_wrong": "count on 是依赖，不能接 coins" },
+        { "word": "measured", "why_wrong": "measure 不用于数硬币个数" }
+      ],
+      "grading": ["count 的过去式", "count + 物品表示数数", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说“老师让孩子们从一数到二十”。",
+      "answer": "The teacher asked the children to count from one to twenty.",
+      "distractors": [],
+      "grading": ["使用 count", "count from...to... 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：表示某事“算数、有价值、重要”——是哪个词？",
+      "answer": "count",
+      "distractors": [
+        { "word": "matter", "why_wrong": "matter 也表示重要，但本题目标词是 count" },
+        { "word": "depend", "why_wrong": "depend 表示依赖或取决于，不是算数" },
+        { "word": "include", "why_wrong": "include 是包括，不是有价值" }
+      ],
+      "grading": ["是否给出 count", "是否理解为“算数/重要”", "语境判断正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Every vote ____ in a close election.",
+      "answer": "counts",
+      "distractors": [
+        { "word": "depends", "why_wrong": "depends 需要 on，且意思是取决于" },
+        { "word": "calculates", "why_wrong": "calculate 不能表示“重要”" },
+        { "word": "numbers", "why_wrong": "number 作动词不表达“算数”" }
+      ],
+      "grading": ["count 第三人称单数", "表示“重要、算数”", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说“你的努力是算数的，即使结果不完美”。",
+      "answer": "Your effort counts, even if the result isn't perfect.",
+      "distractors": [],
+      "grading": ["使用 count 表示算数", "让步从句自然", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "动词：把某人或某物“算作、视为”某一类——是哪个词？",
+      "answer": "count",
+      "distractors": [
+        { "word": "consider", "why_wrong": "consider 也可表示认为，但不常用 count as 的规则语境" },
+        { "word": "call", "why_wrong": "call 是称呼，不是规则认定" },
+        { "word": "count on", "why_wrong": "count on 是依赖，不是算作" }
+      ],
+      "grading": ["是否给出 count", "是否理解为“算作/视为”", "是否与 count on 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Do online classes ____ as attendance?",
+      "answer": "count",
+      "distractors": [
+        { "word": "count on", "why_wrong": "count on 是依赖，不能表示算作出勤" },
+        { "word": "depend", "why_wrong": "depend 需要 on，意思也不同" },
+        { "word": "calculate", "why_wrong": "calculate 不能表示归类认定" }
+      ],
+      "grading": ["count as 搭配", "表示规则认定", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说“我觉得自己很幸运，有这么支持我的朋友”。",
+      "answer": "I count myself lucky to have such supportive friends.",
+      "distractors": [],
+      "grading": ["count myself lucky 搭配", "表达自我认定", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

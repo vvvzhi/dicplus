@@ -1,0 +1,173 @@
+{
+  "headword": "less",
+  "pos_forms": [
+    {
+      "form": "least",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/les/",
+    "amE": "/les/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "quantity and comparison",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "a smaller amount of something, or not as much",
+      "definition_zh": "更少的、较少的（修饰不可数名词）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "less water",
+          "less time",
+          "less than half"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There is less water in the bottle than before.",
+          "zh": "瓶子里的水比以前少了。",
+          "context": "日常观察"
+        },
+        {
+          "en": "I have less time for reading these days.",
+          "zh": "这些天我读书的时间少了。",
+          "context": "日常交流"
+        }
+      ],
+      "chunks": [
+        "less time",
+        "less than half",
+        "less and less",
+        "no less than"
+      ],
+      "translation_type": "近义词",
+      "note": "less 修饰不可数名词（less water / less time）；可数复数要用 fewer（fewer books）。口语里 less 偶尔也修饰可数名词，但正式写作应区分。",
+      "memory": {
+        "core_image": "杯子里的水一口一口变少，杯壁露出来。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "to a smaller degree; not as much",
+      "definition_zh": "较少地、不那么（修饰形容词或副词）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "less expensive",
+          "less often",
+          "less likely"
+        ]
+      },
+      "examples": [
+        {
+          "en": "This option is less expensive than the first one.",
+          "zh": "这个选项比第一个便宜。",
+          "context": "比较选择"
+        },
+        {
+          "en": "He visits his parents less often now that he lives abroad.",
+          "zh": "他住在国外后，回去看父母的次数少了。",
+          "context": "生活变化"
+        }
+      ],
+      "chunks": [
+        "less expensive",
+        "less often",
+        "less likely",
+        "more or less"
+      ],
+      "translation_type": "近义词",
+      "note": "less 作副词时可修饰多数形容词和副词构成比较级（less expensive）；但短形容词通常用 -er（cheaper，不说 *less cheap* 除非有特殊对比）。",
+      "memory": {
+        "core_image": "音量旋钮往左拧，声音一点点变小。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一堆沙子被风吹走一部分，剩下的更少了。",
+    "mnemonic": {
+      "text": "less 是 little 的比较级，核心就是「更少」。记住分工：不可数用 less，可数用 fewer；中文「更少」一个词，英文要先看名词能不能数。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "smaller amount",
+        "not as much"
+      ],
+      "antonyms": [
+        "more"
+      ],
+      "hyponyms": [
+        "least"
+      ],
+      "derivatives": [
+        "lessen",
+        "lesser",
+        "least"
+      ],
+      "root_affix": "古英语 læs（更少）"
+    },
+    "contrast": [
+      {
+        "with": "fewer",
+        "sense_id": "s1",
+        "distinction": "less 修饰不可数名词（less water / less time），fewer 修饰可数复数（fewer books / fewer people）。中文「更少」不分可数不可数，英文正式写作必须分。",
+        "l1_interference": "*I have less books than you.* → I have fewer books than you."
+      },
+      {
+        "with": "more",
+        "sense_id": "s1",
+        "distinction": "more 是「更多」，less 是「更少」，方向相反；more 可同时修饰可数和不可数名词，less 正式场合只修饰不可数名词。",
+        "l1_interference": "*We need less chairs for the meeting.* → We need fewer chairs for the meeting."
+      },
+      {
+        "with": "little",
+        "sense_id": "s1",
+        "distinction": "little 是原级，带「几乎没有」的否定色彩；less 是比较级，表示「比…少」，不一定少到没有。little time 是时间很少，less time 是时间比原来少。",
+        "l1_interference": "*I have little time than before.* → I have less time than before."
+      },
+      {
+        "with": "least",
+        "sense_id": "s2",
+        "distinction": "less 是比较级，表示“较少地、不那么”；least 是最高级，表示“最少地、最不”。两者比较范围不同。",
+        "l1_interference": "*This is the less expensive option of all.* → This is the least expensive option of all."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+1+3+4+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

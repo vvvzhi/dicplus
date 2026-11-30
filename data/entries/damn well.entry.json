@@ -1,0 +1,89 @@
+{
+  "headword": "damn well",
+  "phonetics": {
+    "brE": "/ˌdæm ˈwel/",
+    "amE": "/ˌdæm ˈwel/"
+  },
+  "frequency": { "band": "top10000", "cefr": "C1" },
+  "semantic_field": "emphasis and register",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "used to emphasize that something is definitely true or that someone should do something",
+      "definition_zh": "（粗俗强调）当然、明明、就是要",
+      "register": ["口语", "俚", "禁忌"],
+      "grammar": {
+        "colligation": ["damn well know", "damn well better", "damn well do sth"]
+      },
+      "examples": [
+        {
+          "en": "You damn well know I'm right.",
+          "zh": "你心里清楚得很，我是对的。",
+          "context": "争吵，语气粗鲁"
+        },
+        {
+          "en": "He damn well better be here on time.",
+          "zh": "他最好准时到。",
+          "context": "愤怒警告，口语"
+        }
+      ],
+      "chunks": ["damn well know", "damn well better", "damn well do sth"],
+      "translation_type": "无对应词",
+      "note": "damn well 是粗俗强调副词短语，用在动词前加强语气，常带愤怒或强硬态度；正式场合、工作邮件、对陌生人应避免。美式英语比 bloody well 更常用。",
+      "memory": {
+        "core_image": "说话的人一拳砸在桌上，把每个字都钉死。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一句普通的话被加了一把火，语气立刻变硬。",
+    "mnemonic": {
+      "text": "damn（该死的强调）+ well（完全地）= 强硬地强调「就是这样」。和 bloody well 意思接近，但 damn well 更偏美式。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": ["bloody well", "definitely"],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "damn + well"
+    },
+    "contrast": [
+      {
+        "with": "bloody well",
+        "sense_id": "s1",
+        "distinction": "bloody well 是英式粗俗强调，damn well 更常见于美式英语；意思和语气强度接近，但地域色彩不同。",
+        "l1_interference": "*（英式角色）You damn well do it now!* → You bloody well do it now!"
+      },
+      {
+        "with": "damn",
+        "sense_id": "s1",
+        "distinction": "damn 可以单独作感叹词、形容词或动词；damn well 是固定副词短语，只放在动词前作强调，不能修饰名词。",
+        "l1_interference": "*That's a damn well idea.* → That's a damn good idea."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(4+1+2+3+3+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

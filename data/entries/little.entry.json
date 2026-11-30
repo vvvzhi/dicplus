@@ -1,14 +1,23 @@
 {
   "headword": "little",
   "pos_forms": [
-    { "form": "less", "tag": "comp" },
-    { "form": "least", "tag": "sup" }
+    {
+      "form": "less",
+      "tag": "comp"
+    },
+    {
+      "form": "least",
+      "tag": "sup"
+    }
   ],
   "phonetics": {
     "brE": "/ˈlɪt.əl/",
     "amE": "/ˈlɪt̬.əl/"
   },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "quantity and countability",
   "senses": [
     {
@@ -17,10 +26,17 @@
       "is_prototype": true,
       "definition_en": "used with uncountable nouns to say the amount is smaller than you would expect or want",
       "definition_zh": "很少、几乎没有（接不可数名词，带否定色彩）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "countability": "不可数",
-        "colligation": ["little + 不可数名词", "very little", "little of the + 不可数", "little hope"]
+        "colligation": [
+          "little + 不可数名词",
+          "very little",
+          "little of the + 不可数",
+          "little hope"
+        ]
       },
       "examples": [
         {
@@ -34,7 +50,12 @@
           "context": "面试前"
         }
       ],
-      "chunks": ["very little", "little hope", "little time", "little of the"],
+      "chunks": [
+        "very little",
+        "little hope",
+        "little time",
+        "little of the"
+      ],
       "translation_type": "近义词",
       "note": "little 不带 a 时是否定（几乎没有），a little 是肯定（有一点）。另外 little 修饰不可数名词，可数复数要用 few——中文「很少的钱」和「很少的人」都用「很少」，英文必须分成 little money / few people。"
     },
@@ -44,10 +65,16 @@
       "is_prototype": false,
       "definition_en": "used with a to mean a small amount, seen as enough or more than nothing",
       "definition_zh": "一点、少量（a little，肯定语气）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "countability": "不可数",
-        "colligation": ["a little + 不可数名词", "a little of the + 不可数", "just a little"]
+        "colligation": [
+          "a little + 不可数名词",
+          "a little of the + 不可数",
+          "just a little"
+        ]
       },
       "examples": [
         {
@@ -61,7 +88,12 @@
           "context": "厨房"
         }
       ],
-      "chunks": ["a little salt", "just a little", "a little of the", "a little bit of"],
+      "chunks": [
+        "a little salt",
+        "just a little",
+        "a little of the",
+        "a little bit of"
+      ],
       "translation_type": "近义词",
       "note": "a little 也能修饰形容词表示程度（a little tired 有点累），此时不涉及可数性。中文「有点累」的「点」与「一点盐」的「点」同形，英文一个是副词用法、一个是限定词用法，但都用 a little。"
     },
@@ -71,9 +103,15 @@
       "is_prototype": false,
       "definition_en": "small in size",
       "definition_zh": "小的（指尺寸，多带感情色彩）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["a little house", "little hands", "a little girl"]
+        "colligation": [
+          "a little house",
+          "little hands",
+          "a little girl"
+        ]
       },
       "examples": [
         {
@@ -82,7 +120,12 @@
           "context": "介绍住处"
         }
       ],
-      "chunks": ["a little house", "little hands", "a little town", "poor little thing"],
+      "chunks": [
+        "a little house",
+        "little hands",
+        "a little town",
+        "poor little thing"
+      ],
       "translation_type": "近义词",
       "note": "作形容词时 little 常带主观感情（小而可爱、可怜），中性客观地说「小」用 small。*a little problem* 听起来像「有点问题」，容易被误读成程度；说「小问题」用 a small problem 更清楚。"
     }
@@ -95,10 +138,22 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["not much", "hardly any", "small"],
-      "antonyms": ["much", "a lot of", "large"],
+      "synonyms": [
+        "not much",
+        "hardly any",
+        "small"
+      ],
+      "antonyms": [
+        "much",
+        "a lot of",
+        "large"
+      ],
       "hyponyms": [],
-      "derivatives": ["less", "least", "littleness"],
+      "derivatives": [
+        "less",
+        "least",
+        "littleness"
+      ],
       "root_affix": "古英语 lȳtel「小」"
     },
     "contrast": [
@@ -125,6 +180,12 @@
         "sense_id": "s3",
         "distinction": "small 是中性客观的尺寸描述；little 带主观感情，且不能用于比较级（用 smaller，不说 *littler*）。正式描述用 small 更稳妥。",
         "l1_interference": "*This shirt is too little for me.* → This shirt is too small for me."
+      },
+      {
+        "with": "less",
+        "sense_id": "s1",
+        "distinction": "little 是原级，带“几乎没有”的否定色彩；less 是 little 的比较级，表示“比…少”，不一定少到没有。little water 是几乎没水，less water 是水比原来少。",
+        "l1_interference": "*I have little water than yesterday.* → I have less water than yesterday."
       }
     ],
     "difficulty": {

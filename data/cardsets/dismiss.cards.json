@@ -1,0 +1,110 @@
+{
+  "headword": "dismiss",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：认为某事不值得考虑，直接否掉——是哪个词？",
+      "answer": "dismiss",
+      "distractors": [
+        { "word": "discount", "why_wrong": "discount 是降低权重，不是完全不考虑" },
+        { "word": "discuss", "why_wrong": "discuss 是讨论，意思不同" },
+        { "word": "accept", "why_wrong": "accept 是接受，方向相反" }
+      ],
+      "grading": ["是否给出 dismiss", "是否理解为不予考虑", "是否与 discount 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The manager ____ the suggestion without reading the report.",
+      "answer": "dismissed",
+      "distractors": [
+        { "word": "discounted", "why_wrong": "discounted 意味着还部分考虑，语气不如 dismissed 决绝" },
+        { "word": "discussed", "why_wrong": "discussed 是讨论了，与 without reading the report 矛盾" },
+        { "word": "accepted", "why_wrong": "accepted 是接受，方向相反" }
+      ],
+      "grading": ["dismiss 过去式", "dismiss a suggestion 搭配", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说“把他的担心当成想太多很容易，但这些担心可能有道理”。",
+      "answer": "It's easy to dismiss his worries as overthinking, but they may be valid.",
+      "distractors": [],
+      "grading": ["使用 dismiss ... as ...", "表达不予认真考虑", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "动词：正式地把员工解雇、开除——是哪个词？",
+      "answer": "dismiss",
+      "distractors": [
+        { "word": "employ", "why_wrong": "employ 是雇用，方向相反" },
+        { "word": "fire", "why_wrong": "fire 也表示解雇，但更口语；本题目标词是更正式的 dismiss" },
+        { "word": "retire", "why_wrong": "retire 是退休，不是被解雇" }
+      ],
+      "grading": ["是否给出 dismiss", "是否理解为解雇", "是否与 employ 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He was ____ for repeatedly arriving late.",
+      "answer": "dismissed",
+      "distractors": [
+        { "word": "employed", "why_wrong": "employed 是被雇用，方向相反" },
+        { "word": "retired", "why_wrong": "retired 是退休，不是因迟到被处理" },
+        { "word": "resigned", "why_wrong": "resigned 是主动辞职，不是被解雇" }
+      ],
+      "grading": ["be dismissed for 搭配", "被动语态", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "情境：写一句说“调查后公司解雇了三名员工”。",
+      "answer": "The company dismissed three employees after the investigation.",
+      "distractors": [],
+      "grading": ["使用 dismiss 表示解雇", "宾语是员工", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "动词：让学生下课、让会议人员离开——是哪个词？",
+      "answer": "dismiss",
+      "distractors": [
+        { "word": "release", "why_wrong": "release 可以表示释放，但 dismiss the class 是更固定的搭配" },
+        { "word": "cancel", "why_wrong": "cancel 是取消，不是让人离开" },
+        { "word": "gather", "why_wrong": "gather 是集合，方向相反" }
+      ],
+      "grading": ["是否给出 dismiss", "是否理解为遣散/让离开", "语境判断正确"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The teacher ____ the class five minutes early.",
+      "answer": "dismissed",
+      "distractors": [
+        { "word": "cancelled", "why_wrong": "cancelled 是取消课程，不是提前下课" },
+        { "word": "gathered", "why_wrong": "gathered 是集合，方向相反" },
+        { "word": "started", "why_wrong": "started 是开始，方向相反" }
+      ],
+      "grading": ["dismiss the class 搭配", "过去式", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "情境：写一句说“宣读判决后，法官让陪审团离开了”。",
+      "answer": "The judge dismissed the jury after the verdict was read.",
+      "distractors": [],
+      "grading": ["使用 dismiss 表示让离开", "法庭语境自然", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

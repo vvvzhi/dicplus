@@ -1,16 +1,31 @@
 {
   "headword": "arrive",
   "pos_forms": [
-    { "form": "arrived", "tag": "past" },
-    { "form": "arrived", "tag": "pp" },
-    { "form": "arrives", "tag": "3sg" },
-    { "form": "arriving", "tag": "ing" }
+    {
+      "form": "arrived",
+      "tag": "past"
+    },
+    {
+      "form": "arrived",
+      "tag": "pp"
+    },
+    {
+      "form": "arrives",
+      "tag": "3sg"
+    },
+    {
+      "form": "arriving",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/əˈraɪv/",
     "amE": "/əˈraɪv/"
   },
-  "frequency": { "band": "top3000", "cefr": "A2" },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
   "semantic_field": "travel and arrival",
   "senses": [
     {
@@ -19,10 +34,17 @@
       "is_prototype": true,
       "definition_en": "to reach a place, especially at the end of a journey",
       "definition_zh": "到达、抵达（尤指旅程终点）",
-      "register": ["中性", "正式"],
+      "register": [
+        "中性",
+        "正式"
+      ],
       "grammar": {
         "transitivity": "不及物",
-        "colligation": ["arrive at the station", "arrive in London", "arrive home"]
+        "colligation": [
+          "arrive at the station",
+          "arrive in London",
+          "arrive home"
+        ]
       },
       "examples": [
         {
@@ -36,7 +58,12 @@
           "context": "旅行"
         }
       ],
-      "chunks": ["arrive at the station", "arrive in London", "arrive home", "arrive on time"],
+      "chunks": [
+        "arrive at the station",
+        "arrive in London",
+        "arrive home",
+        "arrive on time"
+      ],
       "translation_type": "近义词",
       "note": "arrive 是不及物动词：大地方用 in（arrive in London），小地点用 at（arrive at the station），home 前不加介词。",
       "memory": {
@@ -49,10 +76,16 @@
       "is_prototype": false,
       "definition_en": "to be brought or delivered to a place",
       "definition_zh": "（物品、消息）送到、到来",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "不及物",
-        "colligation": ["the parcel arrived", "a letter arrived", "arrive by post"]
+        "colligation": [
+          "the parcel arrived",
+          "a letter arrived",
+          "arrive by post"
+        ]
       },
       "examples": [
         {
@@ -66,7 +99,11 @@
           "context": "办公室消息"
         }
       ],
-      "chunks": ["the parcel arrived", "a letter arrived", "arrive by post"],
+      "chunks": [
+        "the parcel arrived",
+        "a letter arrived",
+        "arrive by post"
+      ],
       "translation_type": "近义词",
       "note": "物品作主语时 arrive 表示「被送到」，不用被动语态：The parcel arrived，不说 *The parcel was arrived*。",
       "memory": {
@@ -82,10 +119,24 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["reach", "get to", "turn up"],
-      "antonyms": ["leave", "depart"],
-      "hyponyms": ["land", "pull in"],
-      "derivatives": ["arrival", "arrived", "arriving"],
+      "synonyms": [
+        "reach",
+        "get to",
+        "turn up"
+      ],
+      "antonyms": [
+        "leave",
+        "depart"
+      ],
+      "hyponyms": [
+        "land",
+        "pull in"
+      ],
+      "derivatives": [
+        "arrival",
+        "arrived",
+        "arriving"
+      ],
       "root_affix": "拉丁 ad ripam（到岸边）"
     },
     "contrast": [
@@ -98,8 +149,8 @@
       {
         "with": "deliver",
         "sense_id": "s2",
-        "distinction": "deliver 是「把东西送到」，需要送的人作主语；arrive 是「东西到了」，物品作主语。快递员把包裹送到是 The courier delivered the parcel，包裹到了是 The parcel arrived。",
-        "l1_interference": "*The parcel was arrived this morning.* → The parcel arrived this morning."
+        "distinction": "deliver 的主语是送东西的人或公司，arrive 的主语是到达的人或物。快递员送包裹是 deliver，包裹到了是 arrive；不能说 *The package was arrived*。",
+        "l1_interference": "*The package was arrived yesterday.* → The package arrived yesterday."
       }
     ],
     "difficulty": {

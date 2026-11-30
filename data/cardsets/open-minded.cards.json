@@ -1,0 +1,40 @@
+{
+  "headword": "open-minded",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "形容词：形容一个人愿意听取不同意见、思想开明——是哪个词？",
+      "answer": "open-minded",
+      "distractors": [
+        { "word": "open", "why_wrong": "open 单独修饰人时多指坦率，不固定表示“思想开明”" },
+        { "word": "narrow-minded", "why_wrong": "narrow-minded 是心胸狭窄，意思相反" },
+        { "word": "honest", "why_wrong": "honest 是诚实，不是愿意接受不同观点" }
+      ],
+      "grading": ["是否给出 open-minded", "是否理解为开明态度", "是否与 open 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "A good manager should be ____ and listen to different opinions.",
+      "answer": "open-minded",
+      "distractors": [
+        { "word": "open", "why_wrong": "这里需要固定形容词 open-minded 表示开明" },
+        { "word": "narrow-minded", "why_wrong": "narrow-minded 与听取不同意见矛盾" },
+        { "word": "opened", "why_wrong": "opened 是打开的过去分词，不能形容人的态度" }
+      ],
+      "grading": ["open-minded 修饰人", "语境是听取不同意见", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说“她乐于尝试其他国家的食物”。",
+      "answer": "She's open-minded about trying food from other countries.",
+      "distractors": [],
+      "grading": ["使用 open-minded", "open-minded about 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "headword": "cooperate",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "动词：为共同目标一起工作、协作——是哪个词？",
+      "answer": "cooperate",
+      "distractors": [
+        { "word": "compete", "why_wrong": "compete 是竞争，方向相反" },
+        { "word": "operate", "why_wrong": "operate 是操作、运转，不表示合作" },
+        { "word": "coordinate", "why_wrong": "coordinate 是协调安排，不完全等同于协作" }
+      ],
+      "grading": ["是否给出 cooperate", "是否理解为协作", "是否与 compete 区分"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The two companies agreed to ____ on the new project.",
+      "answer": "cooperate",
+      "distractors": [
+        { "word": "compete", "why_wrong": "compete on 语义不自然，且与共同项目矛盾" },
+        { "word": "cooperate with", "why_wrong": "这里已经有 on the new project，缺少 with 的宾语结构不对" },
+        { "word": "operate", "why_wrong": "operate on 通常指手术或操作，不是合作" }
+      ],
+      "grading": ["cooperate on 搭配", "语境是共同项目", "句子自然"],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "情境：写一句说“调查期间，当地居民配合了警方”。",
+      "answer": "Local residents cooperated with the police during the investigation.",
+      "distractors": [],
+      "grading": ["使用 cooperate", "cooperate with 搭配", "句子自然"],
+      "conceal_until_answer": true
+    }
+  ]
+}
