@@ -144,6 +144,38 @@ test('gaps：contrast 权重高于 network（硬缺口优先）', () => {
   assert.equal(g.missing[0].word, 'hard', 'contrast 引用应排在 network 前面');
 });
 
+test('gaps：一次 contrast 引用压过任意多次 network 引用', () => {
+  // 旧实现按加权分排序（contrast 3 / network 1），6 次 network 引用得 6 分，
+  // 会压过「1 次 contrast + 3 次 network」（也是 6 分）。
+  // 结果就是软缺口被一批批选走，断了辨析链的硬缺口一直排在后面。
+  const entries = [
+    entry('a', { contrast: [{ with: 'needed' }], network: { synonyms: ['needed'] } }),
+    entry('b', { network: { synonyms: ['needed'] } }),
+    entry('c', { network: { synonyms: ['needed'] } }),
+    entry('d', { network: { synonyms: ['popular'] } }),
+    entry('e', { network: { synonyms: ['popular'] } }),
+    entry('f', { network: { synonyms: ['popular'] } }),
+    entry('g', { network: { synonyms: ['popular'] } }),
+    entry('h', { network: { synonyms: ['popular'] } }),
+    entry('i', { network: { synonyms: ['popular'] } }),
+  ];
+  const g = scanGaps(fakeCorpus(entries));
+  const order = g.missing.map((m) => m.word);
+  assert.deepEqual(order, ['needed', 'popular'], '硬缺口必须永远排在软缺口前，与引用次数无关');
+
+  // 加权分仍然保留，但它只用来展示「这个词有多重」，不再是排序依据。
+  // 这里恰好同分：needed = 1×3 + 3×1 = 6，popular = 6×1 = 6，
+  // 旧排序在同分时比总引用次数（6 > 4），于是 popular 反而排到了前面。
+  const needed = g.missing.find((m) => m.word === 'needed');
+  const popular = g.missing.find((m) => m.word === 'popular');
+  assert.equal(needed.score, 6);
+  assert.equal(popular.score, 6, '两者同分，旧排序只能靠总次数分出高下');
+  assert.equal(needed.sources.contrast, 1);
+  assert.equal(needed.sources.network, 3);
+  assert.equal(needed.count, 4);
+  assert.equal(popular.count, 6, 'popular 引用次数更多，旧排序会把它排在前面');
+});
+
 test('gaps：同一词多处引用累计次数与来源', () => {
   const entries = [
     entry('a', { contrast: [{ with: 'target' }], network: { synonyms: ['target'] } }),

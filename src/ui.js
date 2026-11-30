@@ -12,6 +12,7 @@
 
 import { createInterface } from 'node:readline';
 import { stdin as input, stdout as output } from 'node:process';
+import { interferenceTextFor } from './core/contrast.js';
 
 const C = {
   red: (s) => `\x1b[31m${s}\x1b[0m`,
@@ -116,13 +117,11 @@ export function renderPrompt(item) {
   if (type === 'recall') {
     // 只取本义项的易错提示。辨析可以标 sense_id（单义项专属），也可以不标（对该词所有义项都成立）。
     // 不按义项过滤的话，「搬出去」那张卡会挂上「执行」义项的错误，学生看到的是别人的错。
-    const senseIdOf = (c) => (isNonEmptyStr(c?.sense_id) ? c.sense_id : null);
-    const reflect =
-      entry.memory?.contrast?.find((c) => isNonEmptyStr(c?.l1_interference) && senseIdOf(c) === senseId) ??
-      entry.memory?.contrast?.find((c) => isNonEmptyStr(c?.l1_interference) && senseIdOf(c) === null);
-    if (reflect?.l1_interference) {
+    // 选取顺序收在 src/core/contrast.js：Anki 导出用的是同一条规则，两边不能各写一份。
+    const reflects = interferenceTextFor(entry, senseId);
+    if (reflects) {
       lines.push('');
-      lines.push(C.yellow('易错  ') + reflect.l1_interference);
+      lines.push(C.yellow('易错  ') + reflects);
     }
   }
 

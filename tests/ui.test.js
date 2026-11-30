@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { groupLocked, renderAnswer } from '../src/ui.js';
+import { noteFromCard, MODEL_FIELDS } from '../src/anki/apkg.js';
 
 const locked = (headword, type, sense_id, reason = '需先学完同义项的 recall 卡') => ({
   headword,
@@ -110,4 +111,31 @@ test('renderAnswer：易错提示与义项全无关联时不乱挂（宁可不�
 test('renderAnswer：非 recall 卡不显示易错提示', () => {
   const entry = entryWith([{ with: 'x', distinction: 'd', l1_interference: '*错误*' }]);
   assert.ok(!answerFor(entry, 's1', 'production').includes('易错'));
+});
+
+test('renderAnswer：通用兜底排在专属前面时，专属仍然优先', () => {
+  // 旧规则 find(c => !c.sense_id || c.sense_id === senseId) 会先命中通用条目，
+  // 正是 apkg.js 曾经的顺序错误。这里固定两边共用的正确顺序。
+  const entry = entryWith([
+    { with: 'generic', distinction: 'd', l1_interference: '*通用错误*' },
+    { with: 'specific', sense_id: 's2', distinction: 'd', l1_interference: '*s2 专属错误*' },
+  ]);
+  const s2 = answerFor(entry, 's2');
+  assert.ok(s2.includes('*s2 专属错误*'));
+  assert.ok(!s2.includes('*通用错误*'));
+});
+
+test('终端与 Anki 导出对同一义项给出同一条易错提示', () => {
+  const entry = entryWith([
+    { with: 'generic', distinction: 'd', l1_interference: '*通用错误*' },
+    { with: 'specific', sense_id: 's2', distinction: 'd', l1_interference: '*s2 专属错误*' },
+  ]);
+  for (const sid of ['s1', 's2']) {
+    const terminal = answerFor(entry, sid);
+    const anki = noteFromCard(entry, { type: 'recall', prompt: 'p', answer: 'a', sense_id: sid })
+      .fields[MODEL_FIELDS.indexOf('Detail')];
+    const text = sid === 's2' ? '*s2 专属错误*' : '*通用错误*';
+    assert.ok(terminal.includes(text), `终端 ${sid}：${terminal}`);
+    assert.ok(anki.includes(text), `Anki ${sid}：${anki}`);
+  }
 });

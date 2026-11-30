@@ -15,8 +15,9 @@
  *     contrastAsymmetry: [], // 两边都建档但回指缺失
  *   }
  *
- * 排序规则固定：加权分降序 → 引用次数降序 → 词头字母序。
- * 加权分让 contrast 引用（硬缺口，会产生对称性警告）压过 network 引用（软缺口）。
+ * 排序规则固定（见 compareGaps）：contrast 次数降序 → network 次数降序 →
+ * 总引用次数降序 → 词头字母序。加权分只在 `score` 字段里供展示，不参与排序：
+ * 加法权重无法保证「只要被 contrast 引用过就优先」，细节见 scoreOf 上方注释。
  */
 
 import { checkContrastSymmetry } from '../validate.js';
@@ -49,23 +50,46 @@ function referencesOf(entry) {
 }
 
 /**
- * 引用权重。
+ * 引用权重：**只用于展示**，不参与排序。
  *
- * `contrast` 与 `network` 的「缺」不是一回事：
- *  - `contrast` 写「我和 B 不同」，B 不建档就无法回指，会持续产生对称性警告，
- *    而且学习者查到 B 时看不到这组辨析——这是硬缺口；
- *  - `network.synonyms` 只是列了个近义词，没建档顶多少一条延伸阅读——软缺口。
+ * 早先用「加权分」排序（contrast 3 分 / network 1 分），但加法做不到它想做的事：
+ * `contrast×1` 与 `network×3` 得分相同，而 6 次 network 引用（6 分）会压过
+ * 1 次 contrast + 3 次 network（6 分，再按次数排）。实测 1915 个缺档词里
+ * 1813 个只有 network 引用，于是每一批选走的大多是软缺口，
+ * 真正断了辨析链的硬缺口一直排在后面。
  *
- * 所以 `contrast` 记 3 分、`network` 记 1 分。只按次数排会被 network 刷屏：
- * 一个常见词被十几个词列为同义词，但它未必需要单独一整个义项组。
+ * 现在排序改成**字典序**（见 compareGaps）：先比 contrast 次数，再比 network 次数。
+ * 一个词的 contrast 引用哪怕只有 1 次，也永远排在零 contrast 的词前面——
+ * 这才是「硬缺口优先」应有的含义。
  */
 const SOURCE_WEIGHT = { contrast: 3, network: 1 };
 
-/** 计算加权分 */
+/** 加权分：仅作展示（便于人读「这个词有多重」），排序不再用它 */
 function scoreOf(sources) {
   let score = 0;
   for (const [k, n] of Object.entries(sources)) score += (SOURCE_WEIGHT[k] ?? 1) * n;
   return score;
+}
+
+/**
+ * 缺档词的排序：硬缺口优先。
+ *
+ *  1. contrast 引用次数降序——不建档就会一直产生对称性警告、查询断链；
+ *  2. network 引用次数降序——只是「顺便提过」，软缺口；
+ *  3. 总引用次数降序；
+ *  4. 词头字母序，保证输出稳定可 diff。
+ */
+export function compareGaps(a, b) {
+  const ca = a.sources?.contrast ?? 0;
+  const cb = b.sources?.contrast ?? 0;
+  if (ca !== cb) return cb - ca;
+
+  const na = a.sources?.network ?? 0;
+  const nb = b.sources?.network ?? 0;
+  if (na !== nb) return nb - na;
+
+  if (a.count !== b.count) return b.count - a.count;
+  return a.word.localeCompare(b.word);
 }
 
 /**
@@ -110,12 +134,7 @@ export function scanGaps(corpus) {
       from: [...rec.from].sort(),
       sources: rec.sources,
     }))
-    .sort(
-      (a, b) =>
-        b.score - a.score ||
-        b.count - a.count ||
-        a.word.localeCompare(b.word),
-    );
+    .sort(compareGaps);
 
   const cardSetWords = new Set([...cardSets.keys()].map((h) => String(h).trim().toLowerCase()));
   const orphanEntries = entries

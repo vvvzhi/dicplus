@@ -89,6 +89,23 @@ test('易错提示按义项取，不会串到别的义项', () => {
   assert.match(html, /s2 专属提示/);
 });
 
+test('易错提示：专属优先于通用兜底，且不会串到别的义项', () => {
+  const multi = structuredClone(entry);
+  multi.senses.push({ ...multi.senses[0], id: 's2' });
+  multi.memory.contrast = [
+    { with: 'generic', distinction: '通用', l1_interference: '*通用错误*' },
+    { with: 'deal', sense_id: 's2', distinction: '协议', l1_interference: '*s2 专属错误*' },
+  ];
+  const detail = (sid) =>
+    noteFromCard(multi, { type: 'recall', prompt: 'p', answer: 'a', sense_id: sid }).fields[
+      MODEL_FIELDS.indexOf('Detail')
+    ];
+  assert.match(detail('s2'), /s2 专属错误/);
+  assert.ok(!detail('s2').includes('通用错误'), '专属条目存在时不该显示兜底');
+  assert.match(detail('s1'), /通用错误/);
+  assert.ok(!detail('s1').includes('s2 专属错误'), 's1 不该看到 s2 的错');
+});
+
 test('标签包含题型与 CEFR', () => {
   const tags = buildNotes(entry, cardsDoc).flatMap((n) => n.tags);
   assert.ok(tags.includes('DicPlus'));
