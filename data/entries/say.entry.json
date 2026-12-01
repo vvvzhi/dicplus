@@ -1,16 +1,31 @@
 {
   "headword": "say",
   "pos_forms": [
-    { "form": "said", "tag": "past" },
-    { "form": "said", "tag": "pp" },
-    { "form": "says", "tag": "3sg" },
-    { "form": "saying", "tag": "ing" }
+    {
+      "form": "said",
+      "tag": "past"
+    },
+    {
+      "form": "said",
+      "tag": "pp"
+    },
+    {
+      "form": "says",
+      "tag": "3sg"
+    },
+    {
+      "form": "saying",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/seɪ/",
     "amE": "/seɪ/"
   },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "speaking and reporting",
   "senses": [
     {
@@ -19,10 +34,17 @@
       "is_prototype": true,
       "definition_en": "to express something in words, especially in order to give information",
       "definition_zh": "说、讲（用话把内容表达出来）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["say sth", "say sth to sb", "say that ...", "say hello"]
+        "colligation": [
+          "say sth",
+          "say sth to sb",
+          "say that ...",
+          "say hello"
+        ]
       },
       "examples": [
         {
@@ -36,7 +58,12 @@
           "context": "看诊后"
         }
       ],
-      "chunks": ["say sth to sb", "say that ...", "say hello", "say a few words"],
+      "chunks": [
+        "say sth to sb",
+        "say that ...",
+        "say hello",
+        "say a few words"
+      ],
       "translation_type": "近义词",
       "note": "说不出「对谁说」这件事本身：say 的内容是直接宾语，人必须用 to 引出（say something to me）。想把人放在前面当宾语，就得换成 tell。所以 *say me* 是错的，*say me the truth* 也是错的。"
     },
@@ -46,10 +73,16 @@
       "is_prototype": false,
       "definition_en": "to give information in written form, as a sign or notice does",
       "definition_zh": "（牌子、书、告示上）写着、显示",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["the sign says ...", "the letter says that ...", "it says here that ..."]
+        "colligation": [
+          "the sign says ...",
+          "the letter says that ...",
+          "it says here that ..."
+        ]
       },
       "examples": [
         {
@@ -63,7 +96,11 @@
           "context": "车站看板"
         }
       ],
-      "chunks": ["the sign says", "it says here that", "the instructions say"],
+      "chunks": [
+        "the sign says",
+        "it says here that",
+        "the instructions say"
+      ],
       "translation_type": "近义词",
       "note": "指书面内容时用 say 而不用 write，这是英文的固定说法：the letter says，不说 *the letter writes*。中文「信上写着」直译成 writes 是最常见的错之一。"
     }
@@ -76,10 +113,23 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["state", "utter", "mention"],
-      "antonyms": ["keep quiet", "withhold"],
-      "hyponyms": ["say out loud", "say again"],
-      "derivatives": ["saying", "said"],
+      "synonyms": [
+        "state",
+        "utter",
+        "mention"
+      ],
+      "antonyms": [
+        "keep quiet",
+        "withhold"
+      ],
+      "hyponyms": [
+        "say out loud",
+        "say again"
+      ],
+      "derivatives": [
+        "saying",
+        "said"
+      ],
       "root_affix": "古英语 secgan「说」"
     },
     "contrast": [
@@ -100,6 +150,12 @@
         "sense_id": "s2",
         "distinction": "书面材料上「写着」用 say，不用 write。write 的主语必须是人，物作主语时是 write 不成立的。",
         "l1_interference": "*The letter writes that he is coming.* → The letter says that he is coming."
+      },
+      {
+        "with": "regard",
+        "sense_id": "s1",
+        "distinction": "say hello 是当场打招呼、说出口；give my regards 是托人转达问候，人不一定在场。见面说 hello，写信请人代问好用 regards。",
+        "l1_interference": "*Please say my hello to your parents.* → Please give my regards to your parents."
       }
     ],
     "difficulty": {

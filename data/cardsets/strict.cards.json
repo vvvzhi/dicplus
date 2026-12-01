@@ -1,0 +1,136 @@
+{
+  "headword": "strict",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我小时候父母对作业要求很严，一点不让通融。这里「严格的」用哪个形容词？",
+      "answer": "strict",
+      "distractors": [
+        {
+          "word": "rigid",
+          "why_wrong": "rigid 是「死板不弯」，带贬义，也说物理僵硬"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe 多形容惩罚重、天气恶劣、病情严重"
+        },
+        {
+          "word": "serious",
+          "why_wrong": "serious 是「严肃、认真」，不表示要求严"
+        }
+      ],
+      "grading": [
+        "是否答出 strict",
+        "是否理解为「要求高不通融」",
+        "是否与 rigid（死板）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The school has ____ rules about mobile phones.",
+      "answer": "strict",
+      "distractors": [
+        {
+          "word": "rigid",
+          "why_wrong": "rigid rules 也能说，但偏「僵化」的批评意味，本题是中性的校规"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe rules 少见，severe 多用于惩罚与天气"
+        },
+        {
+          "word": "hard",
+          "why_wrong": "hard rules 不是地道搭配"
+        }
+      ],
+      "grading": [
+        "strict rules 搭配",
+        "形容词位置",
+        "语义中性"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：介绍一位对学生要求严格但很公平的老师。用 strict 写一句英文。",
+      "answer": "She is a strict teacher, but her students know she is fair.",
+      "distractors": [],
+      "grading": [
+        "使用 strict",
+        "strict + 人",
+        "与 fair 形成对照"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「严格来说，番茄是水果。」这里的「严格（意义上的）」用哪个形容词或副词？",
+      "answer": "strict",
+      "distractors": [
+        {
+          "word": "rigid",
+          "why_wrong": "rigid 指死板不弯，不用于「严格意义上」"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe 表示严厉或严重，与定义精确无关"
+        },
+        {
+          "word": "exact",
+          "why_wrong": "exact 是「精确的」，但「严格来说」固定说 strictly speaking"
+        }
+      ],
+      "grading": [
+        "是否答出 strict/strictly",
+        "是否知道 strictly speaking 固定说法",
+        "是否与 rigid 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ speaking, the contract expired last month.",
+      "answer": "Strictly",
+      "distractors": [
+        {
+          "word": "Rigidly",
+          "why_wrong": "rigidly speaking 不是英语说法"
+        },
+        {
+          "word": "Severely",
+          "why_wrong": "severely speaking 不成立"
+        },
+        {
+          "word": "Exactly",
+          "why_wrong": "exactly speaking 不成立，应为 exactly 单独用或 to be exact"
+        }
+      ],
+      "grading": [
+        "strictly speaking 固定说法",
+        "句首大写",
+        "副词形式"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：写科普，说明按植物学定义番茄属于水果。用 strict 写一句英文。",
+      "answer": "In the strict sense, a tomato is a fruit.",
+      "distractors": [],
+      "grading": [
+        "使用 strict",
+        "in the strict sense 搭配",
+        "句子表达「按严格定义」"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

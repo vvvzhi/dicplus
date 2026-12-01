@@ -1,0 +1,136 @@
+{
+  "headword": "fatal",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他的车冲出路面，他受了「致命伤」。这里「导致死亡的」用哪个形容词？",
+      "answer": "fatal",
+      "distractors": [
+        {
+          "word": "vital",
+          "why_wrong": "vital 是「维持生命所必需的」，方向相反"
+        },
+        {
+          "word": "critical",
+          "why_wrong": "critical 指伤情危急、结果未定，不表示已经致死"
+        },
+        {
+          "word": "serious",
+          "why_wrong": "serious 只是「严重」，不保证致命"
+        }
+      ],
+      "grading": [
+        "是否答出 fatal",
+        "是否理解为「导致死亡」",
+        "是否与 vital（维持生命）反义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He suffered ____ injuries when his car left the road.",
+      "answer": "fatal",
+      "distractors": [
+        {
+          "word": "vital",
+          "why_wrong": "vital injuries 不是英语说法，vital 修饰 organs/signs"
+        },
+        {
+          "word": "deadly",
+          "why_wrong": "deadly 多修饰毒物、武器，injuries 固定用 fatal"
+        },
+        {
+          "word": "dangerous",
+          "why_wrong": "dangerous 是「危险的」，不表示已经致死"
+        }
+      ],
+      "grading": [
+        "fatal injuries 搭配",
+        "形容词位置",
+        "语义是「致死」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写事故通报，说明一名司机因伤势过重死亡。用 fatal 写一句英文。",
+      "answer": "The driver suffered fatal injuries and was pronounced dead at the scene.",
+      "distractors": [],
+      "grading": [
+        "使用 fatal",
+        "fatal injuries 搭配",
+        "语义明确指向死亡"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "一个「致命失误」让他们丢掉了冠军。这里「导致彻底失败的」用哪个形容词？",
+      "answer": "fatal",
+      "distractors": [
+        {
+          "word": "vital",
+          "why_wrong": "vital 是「至关重要」，褒义，不表示导致失败"
+        },
+        {
+          "word": "serious",
+          "why_wrong": "serious 只是「严重」，不含「彻底完蛋」"
+        },
+        {
+          "word": "deadly",
+          "why_wrong": "deadly 用于能致死的东西，修饰 mistake 不地道"
+        }
+      ],
+      "grading": [
+        "是否答出 fatal",
+        "是否理解为比喻义的「毁灭性」",
+        "是否与 vital 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The design had a ____ flaw that no one noticed until launch.",
+      "answer": "fatal",
+      "distractors": [
+        {
+          "word": "vital",
+          "why_wrong": "vital flaw 不表示「致命缺陷」，vital 是正面必需"
+        },
+        {
+          "word": "deadly",
+          "why_wrong": "deadly flaw 不是固定搭配，deadly 偏「能致死」"
+        },
+        {
+          "word": "strict",
+          "why_wrong": "strict 修饰规则或人，不修饰 flaw"
+        }
+      ],
+      "grading": [
+        "fatal flaw 搭配",
+        "形容词位置",
+        "语义是「导致失败」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：复盘一次失败的项目，指出那个让整件事无法挽回的决定。用 fatal 写一句英文。",
+      "answer": "Choosing the cheapest supplier turned out to be a fatal decision.",
+      "distractors": [],
+      "grading": [
+        "使用 fatal",
+        "fatal + 名词",
+        "句子表达「不可挽回」"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

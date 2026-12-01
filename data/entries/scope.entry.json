@@ -1,0 +1,162 @@
+{
+  "headword": "scope",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/skəʊp/",
+    "amE": "/skoʊp/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "structure and quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the range of things that an activity, subject, or rule deals with",
+      "definition_zh": "范围（活动、研究、权限覆盖的界限）",
+      "register": [
+        "中性",
+        "术语"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "the scope of the study",
+          "beyond the scope of",
+          "within the scope of",
+          "widen the scope"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Security questions are beyond the scope of this report.",
+          "zh": "安全问题不在本报告的范围内。",
+          "context": "报告前言"
+        },
+        {
+          "en": "The court limited the scope of its ruling to the two companies involved.",
+          "zh": "法院把裁决范围限定在涉事的两家公司。",
+          "context": "法律"
+        }
+      ],
+      "chunks": [
+        "the scope of",
+        "beyond the scope of",
+        "within the scope of",
+        "widen the scope"
+      ],
+      "translation_type": "近义词",
+      "note": "scope 是人为划定的边界：一份报告、一项研究、一条规则管到哪儿为止。所以在项目、法律、学术语境里几乎固定用 scope；物理铺开的面积用 extent。",
+      "memory": {
+        "core_image": "地上画一个圈，圈内的才归这个项目管。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the opportunity or freedom to do something",
+      "definition_zh": "余地、空间（做某事的机会）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "scope for improvement",
+          "scope to do sth",
+          "leave scope for"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There is still plenty of scope for improvement in the design.",
+          "zh": "这个设计还有很大的改进空间。",
+          "context": "产品评审"
+        },
+        {
+          "en": "The new rules leave little scope for local decision-making.",
+          "zh": "新规定几乎没有给地方决策留余地。",
+          "context": "政策"
+        }
+      ],
+      "chunks": [
+        "scope for improvement",
+        "scope to do sth",
+        "leave scope for"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项几乎只出现在 scope for / scope to do 里，表示「还有余量可以发挥」。中文「空间」在这里不是物理空间，不能说 *a big scope*。",
+      "memory": {
+        "core_image": "一块留白，还没被填满，可以继续往里画。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "地面上一圈画好的界线：界内是本分，界外不归我管。",
+    "mnemonic": {
+      "text": "scope 的画面永远是「一个圈」：圈住职责范围（the scope of the study），圈里还空着一块（scope for improvement）。记住圈，就不会跟 extent（铺开多大）混。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "range",
+        "extent",
+        "reach",
+        "room"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "-scope",
+        "microscope",
+        "telescope"
+      ],
+      "root_affix": "希腊 skopos（目标、观察）"
+    },
+    "contrast": [
+      {
+        "with": "extent",
+        "sense_id": "s1",
+        "distinction": "scope 是人为划定的界限（研究、职责、规则管到哪儿），extent 是实际铺开的规模（损失、洪水波及多大）。超出项目范围用 beyond the scope，损失范围用 the extent of the damage。",
+        "l1_interference": "*This is outside the extent of our project.* → This is outside the scope of our project."
+      },
+      {
+        "with": "range",
+        "sense_id": "s1",
+        "distinction": "range 强调「从下限到上限的跨度」，常与数值、品类连用（a wide range of products, price range）；scope 强调「管到哪儿为止」的边界。产品品类用 range，职责权限用 scope。",
+        "l1_interference": "*The scope of our products includes tools and toys.* → Our range of products includes tools and toys."
+      },
+      {
+        "with": "level",
+        "sense_id": "s2",
+        "distinction": "scope for improvement 是「还有改进的余地」，level 是「已经到了哪个水平」。说「还有空间」用 scope，「水平不高」用 level。",
+        "l1_interference": "*There is a lot of level for improvement.* → There is a lot of scope for improvement."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+2+3+3+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

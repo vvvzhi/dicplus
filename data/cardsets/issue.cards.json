@@ -1,0 +1,201 @@
+{
+  "headword": "issue",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "气候变化是这一代人面临的最大「议题」，需要公开讨论和解决。这里用哪个名词？",
+      "answer": "issue",
+      "distractors": [
+        {
+          "word": "matter",
+          "why_wrong": "matter 更偏私人、日常的事，公共议题用 issue"
+        },
+        {
+          "word": "problem",
+          "why_wrong": "problem 一定带「出了故障要修」的意思，issue 可以中性"
+        },
+        {
+          "word": "question",
+          "why_wrong": "question 指需要回答的具体疑问，不是需要长期应对的议题"
+        }
+      ],
+      "grading": [
+        "是否答出 issue",
+        "是否理解为「公共议题」",
+        "是否与 matter（私事）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She raised an important ____ about data privacy.",
+      "answer": "issue",
+      "distractors": [
+        {
+          "word": "problem",
+          "why_wrong": "raise a problem 不地道，且 problem 强调故障"
+        },
+        {
+          "word": "matter",
+          "why_wrong": "raise a matter 可说，但 data privacy 是公共议题，issue 更贴切"
+        },
+        {
+          "word": "question",
+          "why_wrong": "raise a question 是「提出疑问」，与「提出议题」不同"
+        }
+      ],
+      "grading": [
+        "raise an issue 搭配",
+        "名词位置",
+        "语义是「把议题摆上桌」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：开会时你提出一个尚未解决的重要议题，请团队讨论。用 issue 写一句英文。",
+      "answer": "I want to raise an issue about how we handle customer data.",
+      "distractors": [],
+      "grading": [
+        "使用 issue",
+        "raise an issue 搭配",
+        "句子表达「提出议题」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她的文章登在杂志三月号上。这里「（期刊的）期号」用哪个名词？",
+      "answer": "issue",
+      "distractors": [
+        {
+          "word": "edition",
+          "why_wrong": "edition 指版本（第二版、精装版），不指定期出版物的期号"
+        },
+        {
+          "word": "version",
+          "why_wrong": "version 是「版本、说法」，不用于杂志期号"
+        },
+        {
+          "word": "copy",
+          "why_wrong": "copy 是「一本、一份」的实物，不指示哪一期"
+        }
+      ],
+      "grading": [
+        "是否答出 issue",
+        "是否理解为「按期出版的一期」",
+        "是否与 edition（版本）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Her article appeared in the March ____ of the magazine.",
+      "answer": "issue",
+      "distractors": [
+        {
+          "word": "edition",
+          "why_wrong": "the March edition 会被理解为「三月版」，杂志按月出的是 issue"
+        },
+        {
+          "word": "version",
+          "why_wrong": "version 不用于期刊期号"
+        },
+        {
+          "word": "part",
+          "why_wrong": "part 是「部分」，不表示独立的一期"
+        }
+      ],
+      "grading": [
+        "the March issue 搭配",
+        "名词位置",
+        "期刊语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：告诉同事新一期杂志上有你要找的那篇文章。用 issue 写一句英文。",
+      "answer": "The article you mentioned is in the latest issue of the magazine.",
+      "distractors": [],
+      "grading": [
+        "使用 issue",
+        "the latest issue 搭配",
+        "期刊语境正确"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "大使馆一周内给他「签发」了一本新护照。这里「官方发放」用哪个动词？",
+      "answer": "issue",
+      "distractors": [
+        {
+          "word": "give",
+          "why_wrong": "give 太笼统，护照这类官方文件固定用 issue"
+        },
+        {
+          "word": "send",
+          "why_wrong": "send 是寄送，强调运输，不含「正式签发」"
+        },
+        {
+          "word": "print",
+          "why_wrong": "print 只是印刷，不等于正式发放"
+        }
+      ],
+      "grading": [
+        "是否答出 issue",
+        "是否理解为「机构正式发放」",
+        "是否与 give（一般给予）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The company ____ a statement denying the rumours.",
+      "answer": "issued",
+      "distractors": [
+        {
+          "word": "gave",
+          "why_wrong": "gave a statement 也能说，但正式声明更常用 issue"
+        },
+        {
+          "word": "said",
+          "why_wrong": "said a statement 结构不成立"
+        },
+        {
+          "word": "printed",
+          "why_wrong": "printed 只表示印刷，不含对外发布"
+        }
+      ],
+      "grading": [
+        "issue a statement 搭配",
+        "过去式 issued",
+        "主语是机构"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：写通知，说人事部门下周开始给新员工发放工牌。用 issue 写一句英文。",
+      "answer": "HR will issue ID badges to all new employees next week.",
+      "distractors": [],
+      "grading": [
+        "使用 issue",
+        "issue sth to sb 结构",
+        "主语是官方部门"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

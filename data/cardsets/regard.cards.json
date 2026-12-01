@@ -1,0 +1,201 @@
+{
+  "headword": "regard",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "很多影评人「认为」这部片子是他最好的作品。这里「视为」用哪个正式动词（直接接宾语加 as）？",
+      "answer": "regard",
+      "distractors": [
+        {
+          "word": "look at",
+          "why_wrong": "look at 必须先有 at 才能接 as，且语气不够正式"
+        },
+        {
+          "word": "think",
+          "why_wrong": "think 需要接 of 或 that 从句，不能直接 think sth as sth"
+        },
+        {
+          "word": "say",
+          "why_wrong": "say 是「说」，不表示「认为」"
+        }
+      ],
+      "grading": [
+        "是否答出 regard",
+        "是否知道 regard sb/sth as sth 结构",
+        "是否与 look at 的 at 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Many critics ____ the film as his best work.",
+      "answer": "regard",
+      "distractors": [
+        {
+          "word": "look",
+          "why_wrong": "look 接宾语要加 at，look the film as 不成立"
+        },
+        {
+          "word": "think",
+          "why_wrong": "think the film as 结构不成立，需要 think of"
+        },
+        {
+          "word": "say",
+          "why_wrong": "say the film as 结构不成立"
+        }
+      ],
+      "grading": [
+        "regard sth as sth 结构",
+        "一般现在时复数",
+        "主语是评论者"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写城市介绍，说这个街区被普遍认为是全市最安全的地区之一。用 regard 写一句英文。",
+      "answer": "The neighbourhood is widely regarded as one of the safest in the city.",
+      "distractors": [],
+      "grading": [
+        "使用 regard",
+        "be regarded as 被动结构",
+        "widely 修饰"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她深受同事敬重。「敬重」用哪个名词（固定框架 hold sb in high ____）？",
+      "answer": "regard",
+      "distractors": [
+        {
+          "word": "respect",
+          "why_wrong": "respect 是日常说法，本题考的是 hold sb in high regard 这个固定框架"
+        },
+        {
+          "word": "regards",
+          "why_wrong": "regards 是问候，hold sb in high regards 不成立"
+        },
+        {
+          "word": "praise",
+          "why_wrong": "praise 是赞扬的话，不用于这个框架"
+        }
+      ],
+      "grading": [
+        "是否答出 regard（单数）",
+        "是否知道 hold sb in high regard",
+        "是否与 regards（问候）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She is held in high ____ by her colleagues.",
+      "answer": "regard",
+      "distractors": [
+        {
+          "word": "regards",
+          "why_wrong": "regards 是问候，这个框架里用单数 regard"
+        },
+        {
+          "word": "respect",
+          "why_wrong": "in high respect 不是固定说法"
+        },
+        {
+          "word": "praise",
+          "why_wrong": "in high praise 不成立"
+        }
+      ],
+      "grading": [
+        "hold sb in high regard 固定框架",
+        "单数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：写人物简介，说这位老医生在同行中备受敬重。用 regard 写一句英文。",
+      "answer": "The old doctor is held in high regard among his peers.",
+      "distractors": [],
+      "grading": [
+        "使用 regard",
+        "be held in high regard",
+        "among 表范围"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "邮件结尾写「此致」，或请人代问好。这里「问候」用哪个复数名词？",
+      "answer": "regards",
+      "distractors": [
+        {
+          "word": "regard",
+          "why_wrong": "单数 regard 是「尊重」，问候必须用复数 regards"
+        },
+        {
+          "word": "wishes",
+          "why_wrong": "best wishes 也能用于落款，但「代我问好」固定说 give my regards"
+        },
+        {
+          "word": "greetings",
+          "why_wrong": "greetings 是见面时的招呼，不用于转达问候"
+        }
+      ],
+      "grading": [
+        "是否答出 regards",
+        "是否知道必须用复数",
+        "是否与单数 regard（尊重）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Please give my ____ to your parents.",
+      "answer": "regards",
+      "distractors": [
+        {
+          "word": "regard",
+          "why_wrong": "give my regard 不成立，问候用复数"
+        },
+        {
+          "word": "respect",
+          "why_wrong": "give my respect to 不表示「代我问好」"
+        },
+        {
+          "word": "praise",
+          "why_wrong": "give my praise to 不成立"
+        }
+      ],
+      "grading": [
+        "give my regards to sb 固定说法",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：给客户写邮件，结尾用规范的英文落款表示敬意。用 regards 写一句英文。",
+      "answer": "Kind regards, David Chen",
+      "distractors": [],
+      "grading": [
+        "使用 regards",
+        "Kind regards 落款",
+        "首字母大写"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

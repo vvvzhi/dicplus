@@ -1,0 +1,179 @@
+{
+  "headword": "invent",
+  "pos_forms": [
+    {
+      "form": "invented",
+      "tag": "past"
+    },
+    {
+      "form": "invented",
+      "tag": "pp"
+    },
+    {
+      "form": "invents",
+      "tag": "3sg"
+    },
+    {
+      "form": "inventing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪnˈvent/",
+    "amE": "/ɪnˈvent/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "creation and design",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to design and make something that did not exist before",
+      "definition_zh": "发明（前所未有之物）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "invent a machine",
+          "invent the telephone",
+          "be invented by"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Alexander Graham Bell invented the telephone in 1876.",
+          "zh": "亚历山大·格拉汉姆·贝尔于 1876 年发明了电话。",
+          "context": "历史"
+        },
+        {
+          "en": "Nobody knows who invented the wheel.",
+          "zh": "没人知道轮子是谁发明的。",
+          "context": "科普"
+        }
+      ],
+      "chunks": [
+        "invent a machine",
+        "be invented by",
+        "invent sth from scratch"
+      ],
+      "translation_type": "近义词",
+      "note": "宾语必须是此前不存在的实物或方法。中文「发明」与「发现」常混：发现规律、星球用 discover，造出新产品用 invent。",
+      "memory": {
+        "core_image": "一个从没出现过的装置，第一次被装上电池转起来。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to make up a story or an excuse that is not true",
+      "definition_zh": "编造（说法、借口）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "invent an excuse",
+          "invent a story",
+          "a made-up story"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He invented an excuse about missing the bus.",
+          "zh": "他编了个没赶上车之类的借口。",
+          "context": "迟到"
+        },
+        {
+          "en": "The witness invented details that were never in the report.",
+          "zh": "证人编造了报告里根本没有的细节。",
+          "context": "法庭"
+        }
+      ],
+      "chunks": [
+        "invent an excuse",
+        "invent a story",
+        "invent details"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项与 make up 同义，但 invent 更正式、更书面，常见于法律、新闻语境（invent details）。口语里说编个借口，用 make up 更自然。",
+      "memory": {
+        "core_image": "证人在作证时把一段根本不存在的情节讲得绘声绘色。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "空桌子上忽然摆出一件从没见过的东西。",
+    "mnemonic": {
+      "text": "in-（进入）+ vent（来，同 advent）：让一个东西「来到世上」——从无到有造出来是发明，凭空造出一段话就是编造。两个义项都围绕「无中生有」。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "create",
+        "devise",
+        "make up",
+        "fabricate"
+      ],
+      "antonyms": [
+        "discover",
+        "copy"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "invention",
+        "inventive",
+        "inventor"
+      ],
+      "root_affix": "in-（向内）+ venire（来）"
+    },
+    "contrast": [
+      {
+        "with": "discover",
+        "sense_id": "s1",
+        "distinction": "discover 是发现原本就存在的东西（discover a planet, discover a rule）；invent 是造出原本不存在的东西（invent a machine）。中文「发明」和「发现」只差一个字，英文差的是「有没有造出来」。",
+        "l1_interference": "*Newton invented gravity.* → Newton discovered gravity."
+      },
+      {
+        "with": "make up",
+        "sense_id": "s2",
+        "distinction": "make up 更口语，多接 story、excuse；invent 更正式，常用于细节、数据、证据这类可被查证的编造（invent details）。朋友闲聊编借口用 make up，法庭上说伪造细节用 invent。",
+        "l1_interference": "*The witness made up details in court.*（可以，但正式程度不够）→ The witness invented details in court."
+      },
+      {
+        "with": "come up with",
+        "sense_id": "s2",
+        "distinction": "come up with 是「想出（点子、办法）」，是中性褒义，成果可能真实可行；invent 的编造义一定是假的。想出解决方案用 come up with a solution，编造借口用 invent an excuse。",
+        "l1_interference": "*She invented a good solution to the problem.* → She came up with a good solution to the problem."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+2+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

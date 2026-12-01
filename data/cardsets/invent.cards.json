@@ -1,0 +1,136 @@
+{
+  "headword": "invent",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "贝尔在 1876 年造出了世界上第一部电话。这里「发明（前所未有之物）」用哪个动词？",
+      "answer": "invent",
+      "distractors": [
+        {
+          "word": "discover",
+          "why_wrong": "discover 是发现本来就存在的事物（如引力、行星），电话是人造出来的"
+        },
+        {
+          "word": "find",
+          "why_wrong": "find 是找到已有的东西，不含「从无到有造出来」"
+        },
+        {
+          "word": "design",
+          "why_wrong": "design 是设计外形或方案，不保证真的造出成品"
+        }
+      ],
+      "grading": [
+        "是否答出 invent",
+        "是否理解为「造出原本不存在的东西」",
+        "是否与 discover 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Nobody knows who ____ the wheel.",
+      "answer": "invented",
+      "distractors": [
+        {
+          "word": "discovered",
+          "why_wrong": "discovered 是发现已有的东西，轮子是人造出来的"
+        },
+        {
+          "word": "found",
+          "why_wrong": "found 是找到，轮子不是捡来的"
+        },
+        {
+          "word": "designed",
+          "why_wrong": "designed 只强调设计，弱化了「第一次造出来」"
+        }
+      ],
+      "grading": [
+        "invent 过去式 invented",
+        "宾语是新造物（the wheel）",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写科普短文，介绍某位工程师造出了第一台可用的机器。用 invent 写一句英文。",
+      "answer": "An engineer invented the first working model of the machine.",
+      "distractors": [],
+      "grading": [
+        "使用 invent",
+        "过去式 invented",
+        "宾语是前所未有的实物"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "证人编造了调查报告里根本没有的细节。「编造（虚假内容）」用哪个正式动词？",
+      "answer": "invent",
+      "distractors": [
+        {
+          "word": "discover",
+          "why_wrong": "discover 是发现真实存在的东西，方向相反"
+        },
+        {
+          "word": "come up with",
+          "why_wrong": "come up with 是中性褒义地「想出办法」，不表示虚假"
+        },
+        {
+          "word": "find",
+          "why_wrong": "find 是找到已有的东西，不表示凭空捏造"
+        }
+      ],
+      "grading": [
+        "是否答出 invent",
+        "是否理解为「编造虚假内容」",
+        "是否与 make up（更口语）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ an excuse about missing the bus.",
+      "answer": "invented",
+      "distractors": [
+        {
+          "word": "discovered",
+          "why_wrong": "discovered 是发现，借口不是被发现的实物"
+        },
+        {
+          "word": "found",
+          "why_wrong": "found an excuse 是「找到一个借口」，不含凭空捏造"
+        },
+        {
+          "word": "designed",
+          "why_wrong": "designed 用于设计产品，不接 excuse 表示编造"
+        }
+      ],
+      "grading": [
+        "invent an excuse 搭配",
+        "过去式 invented",
+        "语义是「编造」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：写新闻，说某公司为了脱责编造了一份从不存在的数据报表。用 invent 写一句英文。",
+      "answer": "The company invented a data report that never existed.",
+      "distractors": [],
+      "grading": [
+        "使用 invent",
+        "过去式 invented",
+        "宾语是被捏造的内容"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

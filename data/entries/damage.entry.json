@@ -1,13 +1,31 @@
 {
   "headword": "damage",
   "pos_forms": [
-    { "form": "damaged", "tag": "past" },
-    { "form": "damaged", "tag": "pp" },
-    { "form": "damages", "tag": "3sg" },
-    { "form": "damaging", "tag": "ing" }
+    {
+      "form": "damaged",
+      "tag": "past"
+    },
+    {
+      "form": "damaged",
+      "tag": "pp"
+    },
+    {
+      "form": "damages",
+      "tag": "3sg"
+    },
+    {
+      "form": "damaging",
+      "tag": "ing"
+    }
   ],
-  "phonetics": { "brE": "/ˈdæm.ɪdʒ/", "amE": "/ˈdæm.ɪdʒ/" },
-  "frequency": { "band": "top1000", "cefr": "B1" },
+  "phonetics": {
+    "brE": "/ˈdæm.ɪdʒ/",
+    "amE": "/ˈdæm.ɪdʒ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
   "semantic_field": "damage and influence",
   "senses": [
     {
@@ -16,10 +34,17 @@
       "is_prototype": true,
       "definition_en": "harm done to something so that it is broken, marked or made less good",
       "definition_zh": "损坏、损伤（东西被弄坏后留下的损失，不可数）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "countability": "不可数",
-        "colligation": ["damage to sth", "cause damage", "serious damage", "do damage to sth"]
+        "colligation": [
+          "damage to sth",
+          "cause damage",
+          "serious damage",
+          "do damage to sth"
+        ]
       },
       "examples": [
         {
@@ -33,7 +58,12 @@
           "context": "保险条款"
         }
       ],
-      "chunks": ["damage to sth", "cause damage", "serious damage", "do damage to sth"],
+      "chunks": [
+        "damage to sth",
+        "cause damage",
+        "serious damage",
+        "do damage to sth"
+      ],
       "translation_type": "近义词",
       "note": "这一义项不可数：不能说 *a damage* 或 *two damages*。复数 damages 在法律文本里专指「损害赔偿金」，是另一个意思，不是「几处损坏」。"
     },
@@ -42,10 +72,17 @@
       "pos": "v.",
       "definition_en": "to harm something so that it is broken, marked or less good, but usually still usable",
       "definition_zh": "损坏、弄坏（使其受损，但通常还能用）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["damage sth", "be damaged by", "badly damaged", "damage sb's reputation"]
+        "colligation": [
+          "damage sth",
+          "be damaged by",
+          "badly damaged",
+          "damage sb's reputation"
+        ]
       },
       "examples": [
         {
@@ -59,7 +96,11 @@
           "context": "职场"
         }
       ],
-      "chunks": ["be badly damaged", "damage sb's reputation", "damage the environment"],
+      "chunks": [
+        "be badly damaged",
+        "damage sb's reputation",
+        "damage the environment"
+      ],
       "translation_type": "近义词",
       "note": "这一义项是「受损但还能用」：刮花、进水、轻度变形都是 damage。断成几块、彻底不能运转才是 break。"
     }
@@ -72,10 +113,23 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["harm", "injury", "destruction"],
-      "antonyms": ["repair", "restoration"],
-      "hyponyms": ["water damage", "frost damage"],
-      "derivatives": ["damaged", "damaging"],
+      "synonyms": [
+        "harm",
+        "injury",
+        "destruction"
+      ],
+      "antonyms": [
+        "repair",
+        "restoration"
+      ],
+      "hyponyms": [
+        "water damage",
+        "frost damage"
+      ],
+      "derivatives": [
+        "damaged",
+        "damaging"
+      ],
       "root_affix": "damn（损失，拉丁 damnum）→ damage"
     },
     "contrast": [
@@ -90,6 +144,12 @@
         "sense_id": "s2",
         "distinction": "damage 是受损但仍可用（车被刮花是 damaged）；break 是断成几块或彻底不能运转。所以屋顶被掀掉几片瓦是 damaged，房梁断了才是 broken。",
         "l1_interference": "*The storm breaked the roof.* → The storm damaged the roof."
+      },
+      {
+        "with": "mess up",
+        "sense_id": "s2",
+        "distinction": "damage 是「造成损坏」，结果是坏掉、不能正常用（damage the car）；mess up 是「弄乱」，结果是乱，功能通常还在（mess up the room）。车撞坏了用 damage，房间被弄乱用 mess up。",
+        "l1_interference": "*The kids damaged the living room while playing.*（想说要乱）→ The kids messed up the living room while playing."
       }
     ],
     "difficulty": {

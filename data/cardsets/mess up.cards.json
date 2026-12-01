@@ -1,0 +1,136 @@
+{
+  "headword": "mess up",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我打电话时，孩子们把厨房弄得一团乱。「弄乱（地方）」用哪个短语？",
+      "answer": "mess up",
+      "distractors": [
+        {
+          "word": "screw up",
+          "why_wrong": "screw up 偏「搞砸事情」，形容房间被弄乱不自然"
+        },
+        {
+          "word": "clean up",
+          "why_wrong": "clean up 是收拾干净，方向相反"
+        },
+        {
+          "word": "tidy up",
+          "why_wrong": "tidy up 也是整理干净，不是弄乱"
+        }
+      ],
+      "grading": [
+        "是否答出 mess up",
+        "是否理解为「变乱而非变坏」",
+        "是否与 clean up / tidy up 反义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Don't ____ my hair — I just fixed it.",
+      "answer": "mess up",
+      "distractors": [
+        {
+          "word": "screw up",
+          "why_wrong": "screw up 不用于把头发弄乱这类日常场景"
+        },
+        {
+          "word": "break up",
+          "why_wrong": "break up 是分手、解散、信号断续，与头发无关"
+        },
+        {
+          "word": "give up",
+          "why_wrong": "give up 是放弃，语义完全不合"
+        }
+      ],
+      "grading": [
+        "mess up sth 搭配",
+        "祈使句否定式",
+        "宾语是可被弄乱的东西"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：室友刚收拾完客厅，你提醒他别把沙发上的东西弄乱。用 mess up 写一句英文。",
+      "answer": "Please don't mess up the living room — I just tidied it.",
+      "distractors": [],
+      "grading": [
+        "使用 mess up",
+        "don't mess up 结构",
+        "宾语是空间"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他迟到二十分钟，把唯一一次面试机会办坏了。「搞砸（事情）」用哪个口语短语？",
+      "answer": "mess up",
+      "distractors": [
+        {
+          "word": "ruin",
+          "why_wrong": "ruin 是彻底毁掉、无法挽回，语气过重"
+        },
+        {
+          "word": "break up",
+          "why_wrong": "break up 是分手或解散，不能表示搞砸面试"
+        },
+        {
+          "word": "clean up",
+          "why_wrong": "clean up 是清理干净，方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 mess up",
+        "是否理解为「因疏忽办坏」",
+        "是否与 ruin（彻底毁掉）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He had one chance and he ____ it up.",
+      "answer": "messed",
+      "distractors": [
+        {
+          "word": "broke",
+          "why_wrong": "broke it up 是把它拆散/散开，不表示搞砸"
+        },
+        {
+          "word": "cleaned",
+          "why_wrong": "cleaned it up 是清理干净，方向相反"
+        },
+        {
+          "word": "gave",
+          "why_wrong": "gave it up 是放弃，不是搞砸"
+        }
+      ],
+      "grading": [
+        "mess sth up 结构",
+        "过去式 messed",
+        "代词夹在中间"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：朋友懊恼地说自己把准备很久的演讲讲砸了。用 mess up 写一句英文。",
+      "answer": "I messed up the presentation I had prepared for weeks.",
+      "distractors": [],
+      "grading": [
+        "使用 mess up",
+        "过去式 messed up",
+        "宾语是抽象的事"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

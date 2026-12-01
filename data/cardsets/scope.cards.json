@@ -1,0 +1,136 @@
+{
+  "headword": "scope",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "安全问题不在本报告讨论的范围之内。这里「（报告）覆盖的界限」用哪个名词？",
+      "answer": "scope",
+      "distractors": [
+        {
+          "word": "extent",
+          "why_wrong": "extent 指实际铺开的规模（损失、洪水），不指人为划定的讨论边界"
+        },
+        {
+          "word": "range",
+          "why_wrong": "range 强调从下限到上限的跨度，多用于数值或品类"
+        },
+        {
+          "word": "level",
+          "why_wrong": "level 是水平、档位，与讨论边界无关"
+        }
+      ],
+      "grading": [
+        "是否答出 scope",
+        "是否理解为「人为划定的界限」",
+        "是否与 extent（铺开规模）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Security questions are ____ the scope of this report.",
+      "answer": "beyond",
+      "distractors": [
+        {
+          "word": "outside",
+          "why_wrong": "outside the scope 也能说，但固定搭配更常用 beyond the scope of"
+        },
+        {
+          "word": "over",
+          "why_wrong": "over the scope 不成立"
+        },
+        {
+          "word": "above",
+          "why_wrong": "above the scope 不成立"
+        }
+      ],
+      "grading": [
+        "beyond the scope of 固定搭配",
+        "介词选择",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写项目说明，声明支付问题不归这个项目管。用 scope 写一句英文。",
+      "answer": "Payment issues fall outside the scope of this project.",
+      "distractors": [],
+      "grading": [
+        "使用 scope",
+        "outside / beyond the scope of",
+        "句子表达「不归本项目管」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这个设计还有很大的改进余地。这里「余地、空间」用哪个名词？",
+      "answer": "scope",
+      "distractors": [
+        {
+          "word": "level",
+          "why_wrong": "level 是水平、档位，不能表示「还有改进余地」"
+        },
+        {
+          "word": "extent",
+          "why_wrong": "extent 用于 to ... extent 表程度，不表示「余地」"
+        },
+        {
+          "word": "amount",
+          "why_wrong": "amount 指数量，不能接 for improvement 表余地"
+        }
+      ],
+      "grading": [
+        "是否答出 scope",
+        "是否知道 scope for improvement 搭配",
+        "是否与 level 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "There is still plenty of ____ for improvement in the design.",
+      "answer": "scope",
+      "distractors": [
+        {
+          "word": "level",
+          "why_wrong": "plenty of level for improvement 不成立"
+        },
+        {
+          "word": "extent",
+          "why_wrong": "extent 不与 for improvement 这样搭配"
+        },
+        {
+          "word": "degree",
+          "why_wrong": "degree 表示程度，不表示「余地」"
+        }
+      ],
+      "grading": [
+        "scope for improvement 固定搭配",
+        "不可数用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：评审会上你说流程还能优化，还有不小空间。用 scope 写一句英文。",
+      "answer": "There is considerable scope for simplifying the approval process.",
+      "distractors": [],
+      "grading": [
+        "使用 scope",
+        "scope for doing sth 结构",
+        "句子表达「有余地」"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

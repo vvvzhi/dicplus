@@ -1,0 +1,136 @@
+{
+  "headword": "proposal",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "委员会表决否决了修建新停车场的正式方案。这里「提交待批的方案」用哪个名词？",
+      "answer": "proposal",
+      "distractors": [
+        {
+          "word": "suggestion",
+          "why_wrong": "suggestion 是随口建议，不需要文本、不必表决"
+        },
+        {
+          "word": "advice",
+          "why_wrong": "advice 是不可数名词，指劝告，不能「被否决」"
+        },
+        {
+          "word": "opinion",
+          "why_wrong": "opinion 是看法，不是可执行的方案"
+        }
+      ],
+      "grading": [
+        "是否答出 proposal",
+        "是否理解为「有文本待表决」",
+        "是否与 suggestion（随口建议）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Please ____ your research proposal by Friday.",
+      "answer": "submit",
+      "distractors": [
+        {
+          "word": "make",
+          "why_wrong": "make a proposal 可用于求婚，但提交研究计划书固定说 submit"
+        },
+        {
+          "word": "say",
+          "why_wrong": "say 不能接 proposal 表示提交"
+        },
+        {
+          "word": "tell",
+          "why_wrong": "tell 后要接人，不能这样用"
+        }
+      ],
+      "grading": [
+        "submit a proposal 搭配",
+        "动词原形（please 后）",
+        "学术语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：会上你建议公司改用一个更省钱的方案，需要会后正式提交。用 proposal 写一句英文。",
+      "answer": "We will submit a proposal to switch to a cheaper supplier.",
+      "distractors": [],
+      "grading": [
+        "使用 proposal",
+        "a proposal to do sth 结构",
+        "搭配 submit"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "日落时她在海滩上接受了他的求婚。这里「求婚」用哪个名词？",
+      "answer": "proposal",
+      "distractors": [
+        {
+          "word": "offer",
+          "why_wrong": "offer 是提供帮助或工作机会，不表示求婚"
+        },
+        {
+          "word": "suggestion",
+          "why_wrong": "suggestion 是建议，与婚姻无关"
+        },
+        {
+          "word": "question",
+          "why_wrong": "question 单独不表示求婚（虽然 pop the question 是习语）"
+        }
+      ],
+      "grading": [
+        "是否答出 proposal",
+        "是否知道 marriage proposal",
+        "是否与 offer（工作邀约）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She accepted his ____ on the beach at sunset.",
+      "answer": "proposal",
+      "distractors": [
+        {
+          "word": "offer",
+          "why_wrong": "accepted his offer 指接受报价或帮助，不是答应求婚"
+        },
+        {
+          "word": "advice",
+          "why_wrong": "advice 不可数，且不能「接受」成婚约"
+        },
+        {
+          "word": "plan",
+          "why_wrong": "plan 是计划，与求婚无关"
+        }
+      ],
+      "grading": [
+        "accept a proposal 搭配",
+        "名词位置",
+        "语义是「求婚」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：朋友说他打算在纪念日那天向女友求婚。用 proposal 写一句英文。",
+      "answer": "He is planning a marriage proposal on their anniversary.",
+      "distractors": [],
+      "grading": [
+        "使用 proposal",
+        "marriage proposal 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

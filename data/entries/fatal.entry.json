@@ -1,0 +1,166 @@
+{
+  "headword": "fatal",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈfeɪtl/",
+    "amE": "/ˈfeɪtl/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "qualities and evaluation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "causing someone to die",
+      "definition_zh": "致命的（导致死亡）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "colligation": [
+          "a fatal accident",
+          "a fatal injury",
+          "fatal to sb"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He suffered fatal injuries when his car left the road.",
+          "zh": "他的车冲出路面，他受了致命伤。",
+          "context": "交通事故"
+        },
+        {
+          "en": "The disease is fatal in about one case in five.",
+          "zh": "这种病大约五个病例中有一个是致命的。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "a fatal accident",
+        "fatal injuries",
+        "fatal to sb"
+      ],
+      "translation_type": "近义词",
+      "note": "fatal 只用于「导致死亡」的结果，不能形容病情严重但可治（那是 serious / critical）。中文「致命」有时是夸张说法（致命一击），英文 fatal 通常是真的致死。",
+      "memory": {
+        "core_image": "仪表盘上亮起红灯，一切到此为止。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "destroying the success of something",
+      "definition_zh": "毁灭性的（导致彻底失败）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "a fatal mistake",
+          "a fatal flaw",
+          "be fatal to sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "One fatal mistake cost them the championship.",
+          "zh": "一个致命失误让他们丢掉了冠军。",
+          "context": "体育"
+        },
+        {
+          "en": "The design had a fatal flaw that no one noticed until launch.",
+          "zh": "这个设计有一个致命缺陷，直到发布才被发现。",
+          "context": "产品"
+        }
+      ],
+      "chunks": [
+        "a fatal mistake",
+        "a fatal flaw",
+        "be fatal to"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项是比喻用法：不致死，但让事情彻底失败，常与 mistake、flaw、error 搭配。中文「致命」正好对应这个引申义。",
+      "memory": {
+        "core_image": "棋盘上一步走错，整盘棋立刻没了。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一条红线被剪断，后面的事全部作废。",
+    "mnemonic": {
+      "text": "fat- 与 fate（命运）同源：fatal 就是「命运到此为止」。用在人身上是致死，用在事情上是彻底完蛋。所以它永远指向「结束」，不是「严重」。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "deadly",
+        "lethal",
+        "disastrous",
+        "ruinous"
+      ],
+      "antonyms": [
+        "vital",
+        "harmless"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "fatally",
+        "fatality"
+      ],
+      "root_affix": "拉丁 fatum（命运）"
+    },
+    "contrast": [
+      {
+        "with": "vital",
+        "sense_id": "s1",
+        "distinction": "vital 是「维持生命所必需的」，是正面、要保住的（vital organs）；fatal 是「夺命的」，是负面、要避免的（fatal injuries）。两个词都跟生死有关，方向却相反。",
+        "l1_interference": "*The crash caused vital injuries.* → The crash caused fatal injuries."
+      },
+      {
+        "with": "deadly",
+        "sense_id": "s1",
+        "distinction": "deadly 可以修饰能致死的东西或物质（a deadly poison, a deadly weapon），也可夸张表示「极度」（deadly boring）；fatal 只修饰已经造成死亡的结果（a fatal accident）。毒药是 deadly poison，事故致死是 fatal accident。",
+        "l1_interference": "*He was hurt in a deadly accident.*（想说要命的事故）→ He was hurt in a fatal accident."
+      },
+      {
+        "with": "critical",
+        "sense_id": "s1",
+        "distinction": "critical 指伤情、病情「危急」，还在抢救、结果未定（in critical condition）；fatal 是已经确定致死。送进 ICU 是 critical，抢救无效是 fatal。",
+        "l1_interference": "*He is in fatal condition after the crash.* → He is in critical condition after the crash."
+      },
+      {
+        "with": "ruin",
+        "sense_id": "s2",
+        "distinction": "fatal 修饰 mistake、flaw 时指「直接导致彻底失败」，强度最高；ruin 是动词「毁掉」，也能说 ruin the plan，但描述的是结果而非性质。一个致命的缺陷叫 a fatal flaw，把计划搞垮叫 ruin the plan。",
+        "l1_interference": "*That flaw ruined the whole design.*（弱）→ That was a fatal flaw in the design."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+2+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
