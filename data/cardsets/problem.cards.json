@@ -1,0 +1,136 @@
+{
+  "headword": "problem",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我们的供暖系统「出了问题」，需要修。这里「故障、难题」用哪个名词？",
+      "answer": "problem",
+      "distractors": [
+        {
+          "word": "issue",
+          "why_wrong": "issue 偏中性、待讨论的议题，设备故障用 problem"
+        },
+        {
+          "word": "matter",
+          "why_wrong": "matter 是「要处理的事」，不带「出故障」的意思"
+        },
+        {
+          "word": "question",
+          "why_wrong": "question 是需要回答的疑问，不表示设备故障"
+        }
+      ],
+      "grading": [
+        "是否答出 problem",
+        "是否理解为「出毛病要修」",
+        "是否与 issue（中性议题）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We have a ____ with the heating system.",
+      "answer": "problem",
+      "distractors": [
+        {
+          "word": "issue",
+          "why_wrong": "have an issue with 也能说，但设备故障更常用 problem"
+        },
+        {
+          "word": "matter",
+          "why_wrong": "have a matter with 不成立"
+        },
+        {
+          "word": "question",
+          "why_wrong": "have a question with 不表示故障"
+        }
+      ],
+      "grading": [
+        "have a problem with 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：向物业报修，说楼道灯一直闪。用 problem 写一句英文。",
+      "answer": "There is a problem with the lights in the corridor — they keep flashing.",
+      "distractors": [],
+      "grading": [
+        "使用 problem",
+        "a problem with 结构",
+        "句子表达「设备故障」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "考试最后一道「题」我没做出来。这里「待解的题」用哪个名词？",
+      "answer": "problem",
+      "distractors": [
+        {
+          "word": "issue",
+          "why_wrong": "issue 是待讨论的议题，不指考试题目"
+        },
+        {
+          "word": "matter",
+          "why_wrong": "matter 是事情，不指习题"
+        },
+        {
+          "word": "trouble",
+          "why_wrong": "trouble 是麻烦，不能指具体的题"
+        }
+      ],
+      "grading": [
+        "是否答出 problem",
+        "是否理解为「待解的题」",
+        "是否与 issue 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I could not work out the last ____ on the test.",
+      "answer": "problem",
+      "distractors": [
+        {
+          "word": "issue",
+          "why_wrong": "the last issue 会被理解为「最后一期」，不是最后一题"
+        },
+        {
+          "word": "matter",
+          "why_wrong": "the last matter 不表示题目"
+        },
+        {
+          "word": "trouble",
+          "why_wrong": "the last trouble 不成立"
+        }
+      ],
+      "grading": [
+        "work out a problem 搭配",
+        "名词位置",
+        "考试语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：跟同学说这本教材每章后面都有习题。用 problem 写一句英文。",
+      "answer": "Each chapter ends with a set of problems to practise.",
+      "distractors": [],
+      "grading": [
+        "使用 problem",
+        "a set of problems 搭配",
+        "教学语境"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

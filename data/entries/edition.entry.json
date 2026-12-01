@@ -1,0 +1,165 @@
+{
+  "headword": "edition",
+  "pos_forms": [
+    {
+      "form": "editions",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪˈdɪʃn/",
+    "amE": "/ɪˈdɪʃn/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "media and publishing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "one of the forms in which a book is published, such as a revised or special one",
+      "definition_zh": "版本、版次（书的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "the second edition",
+          "a revised edition",
+          "a paperback edition",
+          "the first edition"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The second edition of the dictionary came out last year.",
+          "zh": "这本词典的第二版去年出版了。",
+          "context": "出版"
+        },
+        {
+          "en": "First editions of the novel now sell for thousands.",
+          "zh": "这部小说的初版如今能卖到几千块。",
+          "context": "收藏"
+        }
+      ],
+      "chunks": [
+        "the second edition",
+        "a revised edition",
+        "a paperback edition",
+        "the first edition"
+      ],
+      "translation_type": "近义词",
+      "note": "edition 指一本书的「版本」，强调内容或装帧上有改动：second edition、revised edition。定期出版物的期号用 issue，不用 edition。",
+      "memory": {
+        "core_image": "同一本书摆在书架上，封面写着「第二版」。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a particular version of a television or radio programme, or of an event",
+      "definition_zh": "（节目、活动的）某一期、某一版",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "tonight's edition",
+          "a special edition",
+          "the morning edition"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Tonight's edition of the show features three young chefs.",
+          "zh": "今晚这期节目请来三位年轻厨师。",
+          "context": "电视"
+        },
+        {
+          "en": "The festival is holding a smaller edition this year.",
+          "zh": "今年的音乐节规模缩小了一版。",
+          "context": "活动"
+        }
+      ],
+      "chunks": [
+        "tonight's edition",
+        "a special edition",
+        "the morning edition"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项把 edition 用在节目、活动上，表示「这一版、这一场」，常带修饰语（tonight's, special, morning）。中文「这期节目」译 tonight's edition。",
+      "memory": {
+        "core_image": "演播厅门口挂着牌子：今晚这一场。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "同一个内容，换一版重新印出来。",
+    "mnemonic": {
+      "text": "e-（出）+ dit（给，同 edit/datum）：把内容「给出去」一次就是一版。书换内容叫 edition，杂志按期出叫 issue——一个看「改动」，一个看「日期」。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "version",
+        "printing",
+        "issue"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "edit",
+        "editor",
+        "editorial"
+      ],
+      "root_affix": "拉丁 edere（出版、给出）"
+    },
+    "contrast": [
+      {
+        "with": "issue",
+        "sense_id": "s1",
+        "distinction": "edition 指书或报纸的「版本」，强调内容或装帧改动（second edition, hardback edition）；issue 指定期出版物按日期出的「期号」（the May issue）。书的新版用 edition，杂志的五月号用 issue。",
+        "l1_interference": "*I bought the May edition of the magazine.* → I bought the May issue of the magazine."
+      },
+      {
+        "with": "version",
+        "sense_id": "s1",
+        "distinction": "version 是「版本、说法」的通用词，可用于软件、故事、说法（the latest version of the app, his version of events）；edition 专用于出版物。软件升级用 version，词典改版用 edition。",
+        "l1_interference": "*Please install the new edition of the software.* → Please install the new version of the software."
+      },
+      {
+        "with": "copy",
+        "sense_id": "s2",
+        "distinction": "copy 是「一本、一份」的实物（I bought two copies）；edition 是「哪一版」的版次。说数量用 copy，说版次用 edition。",
+        "l1_interference": "*I bought three editions of the same book for my friends.* → I bought three copies of the same book for my friends."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+3+3+3+4+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

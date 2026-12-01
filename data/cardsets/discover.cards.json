@@ -1,0 +1,136 @@
+{
+  "headword": "discover",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "科学家在森林里「发现」了一个此前从未被记录过的蛙类物种。这里用哪个动词？",
+      "answer": "discover",
+      "distractors": [
+        {
+          "word": "invent",
+          "why_wrong": "invent 是造出原本不存在的东西，蛙类物种本来就存在"
+        },
+        {
+          "word": "find",
+          "why_wrong": "find 太日常，科研语境里首次记录新物种用 discover"
+        },
+        {
+          "word": "make",
+          "why_wrong": "make 是制造，不能表示发现"
+        }
+      ],
+      "grading": [
+        "是否答出 discover",
+        "是否理解为「原本就存在」",
+        "是否与 invent 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Gold was ____ in the region in the 1850s.",
+      "answer": "discovered",
+      "distractors": [
+        {
+          "word": "invented",
+          "why_wrong": "invented 是发明，金子不是人造出来的"
+        },
+        {
+          "word": "made",
+          "why_wrong": "made 是制造，与「发现矿藏」不符"
+        },
+        {
+          "word": "found out",
+          "why_wrong": "found out 用于得知消息，不用于发现矿藏"
+        }
+      ],
+      "grading": [
+        "discover 被动语态",
+        "过去分词 discovered",
+        "语义是「首次发现」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写科普，说天文学家第一次观测到一颗此前未知的行星。用 discover 写一句英文。",
+      "answer": "Astronomers discovered a planet that had never been seen before.",
+      "distractors": [],
+      "grading": [
+        "使用 discover",
+        "过去式 discovered",
+        "宾语是原本存在的天体"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她「发现」钱不见了，大吃一惊。这里「得知某个事实」用哪个动词？",
+      "answer": "discover",
+      "distractors": [
+        {
+          "word": "invent",
+          "why_wrong": "invent 是发明或编造，方向完全不对"
+        },
+        {
+          "word": "find",
+          "why_wrong": "find 用于找到实物，得知事实更常用 discover 或 find out"
+        },
+        {
+          "word": "look",
+          "why_wrong": "look 是看，不表示得知"
+        }
+      ],
+      "grading": [
+        "是否答出 discover",
+        "是否理解为「第一次知道某事实」",
+        "是否与 find（找到实物）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We later ____ that the email had never been sent.",
+      "answer": "discovered",
+      "distractors": [
+        {
+          "word": "invented",
+          "why_wrong": "invented 是编造，与「得知事实」相反"
+        },
+        {
+          "word": "found",
+          "why_wrong": "found that 也能说，但书面复盘更常用 discovered"
+        },
+        {
+          "word": "looked",
+          "why_wrong": "looked that 结构不成立"
+        }
+      ],
+      "grading": [
+        "discover that 从句",
+        "过去式 discovered",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：写事故复盘，说团队后来才知道备份从来没成功过。用 discover 写一句英文。",
+      "answer": "The team later discovered that the backups had never worked.",
+      "distractors": [],
+      "grading": [
+        "使用 discover",
+        "discover that 从句",
+        "句子表达「事后得知」"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

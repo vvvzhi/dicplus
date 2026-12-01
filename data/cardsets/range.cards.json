@@ -1,0 +1,136 @@
+{
+  "headword": "range",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这家店出售「各种各样的」工具和园艺设备。这里「同类的一整组、品类」用哪个名词？",
+      "answer": "range",
+      "distractors": [
+        {
+          "word": "scope",
+          "why_wrong": "scope 是「管到哪儿为止」的界限，不指商品品类"
+        },
+        {
+          "word": "extent",
+          "why_wrong": "extent 是铺开的规模或程度，不指同类的一组商品"
+        },
+        {
+          "word": "level",
+          "why_wrong": "level 是档位或水平，不能表示品类"
+        }
+      ],
+      "grading": [
+        "是否答出 range",
+        "是否知道 a wide range of 框架",
+        "是否与 scope 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The shop sells a wide ____ of tools and garden equipment.",
+      "answer": "range",
+      "distractors": [
+        {
+          "word": "scope",
+          "why_wrong": "a wide scope of tools 不地道，scope 不用于商品品类"
+        },
+        {
+          "word": "extent",
+          "why_wrong": "a wide extent of tools 不成立"
+        },
+        {
+          "word": "level",
+          "why_wrong": "a wide level of tools 不成立"
+        }
+      ],
+      "grading": [
+        "a wide range of 固定框架",
+        "of 后接复数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：介绍公司产品线，说提供从入门到专业的各类设备。用 range 写一句英文。",
+      "answer": "We offer a full range of equipment, from entry-level to professional.",
+      "distractors": [],
+      "grading": [
+        "使用 range",
+        "a full range of 搭配",
+        "句子表达「品类齐全」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这里大多数公寓都在我们的「价格区间」内。这里「上下限之间的跨度」用哪个名词？",
+      "answer": "range",
+      "distractors": [
+        {
+          "word": "scope",
+          "why_wrong": "scope 是职责或研究的边界，不表示价格上下限"
+        },
+        {
+          "word": "extent",
+          "why_wrong": "extent 表示程度或波及规模，不表示价格区间"
+        },
+        {
+          "word": "level",
+          "why_wrong": "level 是一个具体档位，不是一段区间"
+        }
+      ],
+      "grading": [
+        "是否答出 range",
+        "是否理解为「上下限之间」",
+        "是否与 level（单一档位）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Most flats here fall within our price ____.",
+      "answer": "range",
+      "distractors": [
+        {
+          "word": "scope",
+          "why_wrong": "price scope 不是英语说法"
+        },
+        {
+          "word": "extent",
+          "why_wrong": "price extent 不成立"
+        },
+        {
+          "word": "level",
+          "why_wrong": "price level 指整体物价水平，不是个人预算区间"
+        }
+      ],
+      "grading": [
+        "price range 固定搭配",
+        "within 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：跟中介说预算在八千到一万二之间。用 range 写一句英文。",
+      "answer": "Our budget is in the range of 8,000 to 12,000 yuan a month.",
+      "distractors": [],
+      "grading": [
+        "使用 range",
+        "in the range of 结构",
+        "数值端点清楚"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

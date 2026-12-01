@@ -1,0 +1,179 @@
+{
+  "headword": "consider",
+  "pos_forms": [
+    {
+      "form": "considered",
+      "tag": "past"
+    },
+    {
+      "form": "considered",
+      "tag": "pp"
+    },
+    {
+      "form": "considers",
+      "tag": "3sg"
+    },
+    {
+      "form": "considering",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kənˈsɪdə/",
+    "amE": "/kənˈsɪdər/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "cognition and memory",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to think about something carefully before deciding",
+      "definition_zh": "考虑（要不要做）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "consider doing sth",
+          "consider an offer",
+          "seriously consider"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We are considering moving the office to a cheaper area.",
+          "zh": "我们正在考虑把办公室搬到租金更低的区域。",
+          "context": "经营"
+        },
+        {
+          "en": "She is seriously considering the job offer.",
+          "zh": "她正在认真考虑这个工作机会。",
+          "context": "求职"
+        }
+      ],
+      "chunks": [
+        "consider doing sth",
+        "consider an offer",
+        "seriously consider"
+      ],
+      "translation_type": "近义词",
+      "note": "后接动作时必须用动名词：consider moving，不能写 *consider to move*。这是中国学习者最常见的错误之一。",
+      "memory": {
+        "core_image": "桌上摊开两份方案，手指在两者之间来回点。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to have a particular opinion about someone or something",
+      "definition_zh": "认为、视为",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "consider sb/sth (as) sth",
+          "be considered a success",
+          "consider it necessary"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Most people consider him the best player of his generation.",
+          "zh": "多数人认为他是他那一代最好的球员。",
+          "context": "体育"
+        },
+        {
+          "en": "The court considered the evidence unreliable.",
+          "zh": "法庭认为这些证据不可靠。",
+          "context": "法律"
+        }
+      ],
+      "chunks": [
+        "consider sb/sth sth",
+        "be considered as",
+        "consider it necessary"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项的 as 可以省略（consider it a success），这一点与 regard 不同——regard 的 as 一般不能省。代词宾语后常接形容词或名词作补足语。",
+      "memory": {
+        "core_image": "评委在评分表上给出一个等级。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "把一件事放在手里反复翻看，再下判断。",
+    "mnemonic": {
+      "text": "con-（一起）+ sider（星，同 sidereal）：古人观星象来推断吉凶——把各种迹象放在一起看，就是「考虑」，看完给出判断就是「认为」。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "think about",
+        "regard",
+        "deem",
+        "weigh"
+      ],
+      "antonyms": [
+        "ignore",
+        "dismiss"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "consideration",
+        "considerable",
+        "considerate"
+      ],
+      "root_affix": "con-（一起）+ sidus（星）"
+    },
+    "contrast": [
+      {
+        "with": "regard",
+        "sense_id": "s2",
+        "distinction": "consider 的 as 可省略（consider it a success），regard 的 as 一般不能省（regard it as a success）；而且 consider 还有「考虑」义，regard 没有。",
+        "l1_interference": "*We regard it a success.* → We regard it as a success. / We consider it a success."
+      },
+      {
+        "with": "think",
+        "sense_id": "s1",
+        "distinction": "think 是最通用的「想、认为」，口语里说 think about doing；consider 更正式、更强调「权衡利弊」。日常闲聊用 think，会议记录里用 consider。",
+        "l1_interference": "*I am considering to change my job.* → I am considering changing my job."
+      },
+      {
+        "with": "count",
+        "sense_id": "s2",
+        "distinction": "count 表「视为」时用 count sb/sth as，多用于规则、资格的判定（count as attendance）；consider 表「认为」时语气更主观、更正式。按规定算不算用 count as，评价好坏用 consider。",
+        "l1_interference": "*Do online classes consider as attendance?* → Do online classes count as attendance?"
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+2+3+3+4+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

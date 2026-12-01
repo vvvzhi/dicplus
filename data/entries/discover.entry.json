@@ -1,0 +1,179 @@
+{
+  "headword": "discover",
+  "pos_forms": [
+    {
+      "form": "discovered",
+      "tag": "past"
+    },
+    {
+      "form": "discovered",
+      "tag": "pp"
+    },
+    {
+      "form": "discovers",
+      "tag": "3sg"
+    },
+    {
+      "form": "discovering",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dɪˈskʌvə/",
+    "amE": "/dɪˈskʌvər/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "finding and knowledge",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to find something that existed before but was not known",
+      "definition_zh": "发现（原本就存在的事物）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "discover a planet",
+          "discover a new species",
+          "be discovered by"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Scientists discovered a new species of frog in the forest.",
+          "zh": "科学家在森林里发现了一个新的蛙类物种。",
+          "context": "科研"
+        },
+        {
+          "en": "Gold was discovered in the region in the 1850s.",
+          "zh": "十九世纪五十年代，这个地区发现了黄金。",
+          "context": "历史"
+        }
+      ],
+      "chunks": [
+        "discover a new species",
+        "be discovered by",
+        "discover a planet"
+      ],
+      "translation_type": "近义词",
+      "note": "宾语一定在发现之前就存在，只是没人知道。中文「发明」和「发现」只差一个字，英文差的是「原本有没有」：原本有 → discover，原本没有 → invent。",
+      "memory": {
+        "core_image": "拨开草丛，看见一只从没被记录过的蛙。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to learn about a fact or situation for the first time",
+      "definition_zh": "发觉、得知（某个事实）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "discover that ...",
+          "discover the truth",
+          "be shocked to discover"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She was shocked to discover that the money was gone.",
+          "zh": "她发现钱不见了，大吃一惊。",
+          "context": "意外"
+        },
+        {
+          "en": "We later discovered that the email had never been sent.",
+          "zh": "我们后来才发现那封邮件根本没发出去。",
+          "context": "复盘"
+        }
+      ],
+      "chunks": [
+        "discover that ...",
+        "discover the truth",
+        "be shocked to discover"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项的对象是事实、真相，不一定是实物，常接 that 从句。中文「发现」在这里等于「才知道」，与 find out 近义，但 discover 更书面。",
+      "memory": {
+        "core_image": "打开账本，才发现余额是零。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一层遮盖被揭开，底下原来一直有东西。",
+    "mnemonic": {
+      "text": "dis-（去掉）+ cover（盖）：把盖揭开 → 看见底下原本就在的东西。所以 discover 的对象一定是「早就存在、只是被盖住」，跟 invent（造出原本没有的）正好相反。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "find",
+        "find out",
+        "uncover",
+        "detect"
+      ],
+      "antonyms": [
+        "invent",
+        "conceal",
+        "miss"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "discovery",
+        "discoverer"
+      ],
+      "root_affix": "dis-（去掉）+ cover（覆盖）"
+    },
+    "contrast": [
+      {
+        "with": "invent",
+        "sense_id": "s1",
+        "distinction": "discover 是发现原本就存在的东西（discover a planet, discover a rule）；invent 是造出原本不存在的东西（invent a machine）。牛顿发现引力是 discover，贝尔造出电话是 invent。",
+        "l1_interference": "*Newton invented gravity.* → Newton discovered gravity."
+      },
+      {
+        "with": "find",
+        "sense_id": "s2",
+        "distinction": "find 是「找到」，对象可以是丢的东西，语气日常（find my keys）；discover 更正式，强调「第一次知道某个此前不为人知的事实」。找钥匙用 find，发现真相用 discover。",
+        "l1_interference": "*I discovered my keys under the sofa.*（过重）→ I found my keys under the sofa."
+      },
+      {
+        "with": "find out",
+        "sense_id": "s2",
+        "distinction": "find out 强调「通过打听、调查而得知」，口语常用（find out what happened）；discover 更书面，可以是偶然发现。打听消息用 find out，科研、新闻里用 discover。",
+        "l1_interference": "*I will discover what time the meeting starts.* → I will find out what time the meeting starts."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+2+3+4+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

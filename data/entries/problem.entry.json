@@ -1,0 +1,166 @@
+{
+  "headword": "problem",
+  "pos_forms": [
+    {
+      "form": "problems",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈprɒbləm/",
+    "amE": "/ˈprɑːbləm/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "difficulty and solution",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a situation that causes difficulty and needs to be fixed",
+      "definition_zh": "问题、故障（出了毛病要解决）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "have a problem with",
+          "solve a problem",
+          "a serious problem",
+          "no problem"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We have a problem with the heating system.",
+          "zh": "我们的供暖系统出了问题。",
+          "context": "物业"
+        },
+        {
+          "en": "The main problem is that nobody has time to check the figures.",
+          "zh": "主要问题是没人有时间核对数据。",
+          "context": "会议"
+        }
+      ],
+      "chunks": [
+        "have a problem with",
+        "solve a problem",
+        "a serious problem",
+        "no problem"
+      ],
+      "translation_type": "近义词",
+      "note": "problem 一定带负面：出了毛病、有困难、要修。中性的话题、有争议的议题用 issue。中文「问题」两义都覆盖，英文必须分开。",
+      "memory": {
+        "core_image": "机器冒烟了，红灯不停闪。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a question in a test or a book that you must answer",
+      "definition_zh": "题目、习题",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "maths problems",
+          "work out a problem",
+          "problem set"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I could not work out the last problem on the test.",
+          "zh": "考试最后一道题我没做出来。",
+          "context": "学校"
+        },
+        {
+          "en": "The textbook has a problem set at the end of each chapter.",
+          "zh": "这本教材每章末尾都有一组习题。",
+          "context": "教学"
+        }
+      ],
+      "chunks": [
+        "maths problems",
+        "work out a problem",
+        "problem set"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项是「待解的题」，数学、物理题都叫 problem。中文「题目」在考试语境里用 problem 或 question，计算类更常用 problem。",
+      "memory": {
+        "core_image": "黑板上写着一道待解的算式。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "路上横着一块石头，不搬走就过不去。",
+    "mnemonic": {
+      "text": "problem 的画面是「挡路的东西」：现实里挡路是难题，纸上挡路是习题。两者都要「解决」。所以它永远带负面或待解，不像 issue 可以中性。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "difficulty",
+        "trouble",
+        "issue",
+        "exercise"
+      ],
+      "antonyms": [
+        "solution"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "problematic"
+      ],
+      "root_affix": "希腊 problema（摆在前面的事）"
+    },
+    "contrast": [
+      {
+        "with": "issue",
+        "sense_id": "s1",
+        "distinction": "problem 一定带「出了毛病、要修」的负面意思（the printer has a problem）；issue 是「有不同看法、要讨论」，可以中性（the issue of free speech）。中性话题用 issue，明确故障用 problem。",
+        "l1_interference": "*Climate change is a big problem for all of us to discuss.*（想说要讨论的议题）→ Climate change is a big issue for all of us to discuss."
+      },
+      {
+        "with": "matter",
+        "sense_id": "s1",
+        "distinction": "matter 是「要处理的事」，可中性可私人（a private matter）；problem 一定是有困难、有故障。私人事务用 matter，出故障用 problem。",
+        "l1_interference": "*What's the problem with you today?*（关心语气）→ What's the matter with you today?"
+      },
+      {
+        "with": "question",
+        "sense_id": "s2",
+        "distinction": "question 是「需要回答的疑问」，答案通常是口头的；problem 是「需要运算或推理的题」。问答题用 question，计算题用 problem。",
+        "l1_interference": "*The teacher asked us a maths question to solve.* → The teacher gave us a maths problem to solve."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+4+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "headword": "range",
+  "pos_forms": [
+    {
+      "form": "ranges",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/reɪndʒ/",
+    "amE": "/reɪndʒ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "structure and quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a set of similar products or things of the same type",
+      "definition_zh": "系列、品类（同类的一组）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a wide range of",
+          "a full range of",
+          "product range"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The shop sells a wide range of tools and garden equipment.",
+          "zh": "这家店出售各种工具和园艺设备。",
+          "context": "购物"
+        },
+        {
+          "en": "We are expanding our range of vegetarian dishes.",
+          "zh": "我们正在扩充素食菜品的品类。",
+          "context": "餐饮"
+        }
+      ],
+      "chunks": [
+        "a wide range of",
+        "a full range of",
+        "product range"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项是「同类东西的一整组」，最常用框架是 a wide range of + 复数名词。中文「各种各样的」常译成 a wide range of，比 *all kinds of* 正式。",
+      "memory": {
+        "core_image": "货架上一整排同类商品，从便宜到贵排开。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the limits between the lowest and highest possible amounts",
+      "definition_zh": "幅度、区间（上下限之间）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "price range",
+          "in the range of",
+          "age range",
+          "out of range"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Most flats here fall within our price range.",
+          "zh": "这里大多数公寓都在我们的价格区间内。",
+          "context": "租房"
+        },
+        {
+          "en": "The temperature stayed in the range of 20 to 25 degrees.",
+          "zh": "气温一直保持在 20 到 25 度之间。",
+          "context": "天气"
+        }
+      ],
+      "chunks": [
+        "price range",
+        "in the range of",
+        "age range",
+        "out of range"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项强调「下限到上限」的跨度，常与价格、年龄、温度连用。中文「区间」「幅度」都对应 range；表示「管到哪儿为止」的界限用 scope。",
+      "memory": {
+        "core_image": "一条数轴上标出两个端点，中间那段就是 range。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一排东西从这头排到那头，两头之间就是它的范围。",
+    "mnemonic": {
+      "text": "range 的画面是「一排、一段」：一排同类商品 → 品类；数轴上的一段 → 区间。两者都是「从一头到另一头」，所以永远跟范围、跨度有关。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "selection",
+        "variety",
+        "span",
+        "scope"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "ranging",
+        "arrange",
+        "arrangement"
+      ],
+      "root_affix": "古法语 range（一排、行列）"
+    },
+    "contrast": [
+      {
+        "with": "scope",
+        "sense_id": "s1",
+        "distinction": "range 强调「从下限到上限的跨度」或「同类品类的集合」，多与数值、商品连用（a wide range of products, price range）；scope 强调「管到哪儿为止」的边界（the scope of the study）。产品品类用 range，职责权限用 scope。",
+        "l1_interference": "*The scope of our products includes tools and toys.* → Our range of products includes tools and toys."
+      },
+      {
+        "with": "extent",
+        "sense_id": "s2",
+        "distinction": "extent 指实际铺开的规模或程度（the extent of the damage, to some extent）；range 指两个数值端点之间的跨度（in the range of 20 to 25）。说「波及多大」用 extent，说「在多少到多少之间」用 range。",
+        "l1_interference": "*The temperature stayed in the extent of 20 to 25 degrees.* → The temperature stayed in the range of 20 to 25 degrees."
+      },
+      {
+        "with": "level",
+        "sense_id": "s2",
+        "distinction": "range 是「一段区间」，level 是「一个具体档位」。工资给的是一个 range（8000–12000），噪音测出的是一个 level（65 decibels）。",
+        "l1_interference": "*The salary level for this post is 8,000 to 12,000.* → The salary range for this post is 8,000 to 12,000."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+3+2+3+4+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

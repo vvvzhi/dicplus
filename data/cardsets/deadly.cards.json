@@ -1,0 +1,136 @@
+{
+  "headword": "deadly",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "警方在厨房柜子里发现一种「致命的」毒药。这里「具有致死能力的」用哪个形容词？",
+      "answer": "deadly",
+      "distractors": [
+        {
+          "word": "fatal",
+          "why_wrong": "fatal 修饰已经造成死亡的结果（fatal accident），不修饰毒物本身"
+        },
+        {
+          "word": "vital",
+          "why_wrong": "vital 是「维持生命所必需」，方向相反"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe 是「严重」，不表示能致死"
+        }
+      ],
+      "grading": [
+        "是否答出 deadly",
+        "是否理解为「有致死能力」",
+        "是否与 fatal（已致死结果）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Police found a ____ poison in the kitchen cupboard.",
+      "answer": "deadly",
+      "distractors": [
+        {
+          "word": "fatal",
+          "why_wrong": "fatal poison 不是地道搭配，fatal 修饰事故、伤势这类结果"
+        },
+        {
+          "word": "vital",
+          "why_wrong": "vital poison 语义相反，vital 是维持生命"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe poison 不成立"
+        }
+      ],
+      "grading": [
+        "deadly poison 搭配",
+        "形容词位置",
+        "语义是「有致死能力」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写科普，说明这种蘑菇含有能致人死亡的毒素。用 deadly 写一句英文。",
+      "answer": "This mushroom contains a deadly toxin that attacks the liver.",
+      "distractors": [],
+      "grading": [
+        "使用 deadly",
+        "deadly + 名词（toxin）",
+        "句子表达「有致死能力」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "那堂课「无聊得要命」，半个班都睡着了。这里口语强调「极度」用哪个形容词？",
+      "answer": "deadly",
+      "distractors": [
+        {
+          "word": "fatal",
+          "why_wrong": "fatal 只表示致死或彻底失败，不用于「无聊到极点」"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe 是正式词，不修饰 boring 这类口语搭配"
+        },
+        {
+          "word": "strict",
+          "why_wrong": "strict 是「严格」，与无聊无关"
+        }
+      ],
+      "grading": [
+        "是否答出 deadly",
+        "是否知道 deadly boring 搭配",
+        "是否理解为口语强调"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The lecture was ____ boring and half the class fell asleep.",
+      "answer": "deadly",
+      "distractors": [
+        {
+          "word": "fatal",
+          "why_wrong": "fatal boring 不是英语说法"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe boring 不成立"
+        },
+        {
+          "word": "dead",
+          "why_wrong": "dead boring 是英式口语，本题考的是 deadly boring 这一常用搭配"
+        }
+      ],
+      "grading": [
+        "deadly boring 搭配",
+        "副词位置",
+        "口语强调用法"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：跟朋友说那场会议无聊到极点。用 deadly 写一句英文。",
+      "answer": "The meeting was deadly boring — nothing was decided.",
+      "distractors": [],
+      "grading": [
+        "使用 deadly",
+        "deadly boring 搭配",
+        "口语语域"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

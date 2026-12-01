@@ -1,0 +1,136 @@
+{
+  "headword": "consider",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我们正在「考虑」把办公室搬到租金更低的地方。这里用哪个动词（后接动名词）？",
+      "answer": "consider",
+      "distractors": [
+        {
+          "word": "think",
+          "why_wrong": "think 需要接 about 才能带宾语，think moving 不成立"
+        },
+        {
+          "word": "regard",
+          "why_wrong": "regard 是「视为」，不表示「考虑要不要做」"
+        },
+        {
+          "word": "count",
+          "why_wrong": "count 是数数或算作，与考虑无关"
+        }
+      ],
+      "grading": [
+        "是否答出 consider",
+        "是否知道后接动名词",
+        "是否与 think about 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We are ____ moving the office to a cheaper area.",
+      "answer": "considering",
+      "distractors": [
+        {
+          "word": "thinking",
+          "why_wrong": "thinking moving 不成立，think 要接 about"
+        },
+        {
+          "word": "regarding",
+          "why_wrong": "regarding 是「关于」，不能接动名词表示考虑"
+        },
+        {
+          "word": "counting",
+          "why_wrong": "counting moving 语义不通"
+        }
+      ],
+      "grading": [
+        "consider doing sth 结构",
+        "进行时 considering",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：HR 问你有没有兴趣换岗，你说还在认真权衡。用 consider 写一句英文。",
+      "answer": "I am still considering whether to take the new role.",
+      "distractors": [],
+      "grading": [
+        "使用 consider",
+        "consider whether to do 结构",
+        "句子表达「权衡中」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "多数人「认为」他是那一代最好的球员。「认为、视为」用哪个动词（as 可省略）？",
+      "answer": "consider",
+      "distractors": [
+        {
+          "word": "regard",
+          "why_wrong": "regard 也能说，但它的 as 不能省略，本题考的是可省 as 的 consider"
+        },
+        {
+          "word": "think",
+          "why_wrong": "think 需要接 of 或 that 从句，不能直接 think him the best player"
+        },
+        {
+          "word": "count",
+          "why_wrong": "count 表「算作」多用于规则判定，不用于主观评价"
+        }
+      ],
+      "grading": [
+        "是否答出 consider",
+        "是否知道 as 可省略",
+        "是否与 regard（as 不可省）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Most people ____ him the best player of his generation.",
+      "answer": "consider",
+      "distractors": [
+        {
+          "word": "regard",
+          "why_wrong": "regard him the best player 缺 as，不合规范"
+        },
+        {
+          "word": "think",
+          "why_wrong": "think him the best player 结构不成立"
+        },
+        {
+          "word": "say",
+          "why_wrong": "say him the best player 结构不成立"
+        }
+      ],
+      "grading": [
+        "consider sb sth 双宾语结构",
+        "一般现在时复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：写评审意见，说专家认为这份证据不可靠。用 consider 写一句英文。",
+      "answer": "The experts considered the evidence unreliable.",
+      "distractors": [],
+      "grading": [
+        "使用 consider",
+        "consider sth + 形容词",
+        "过去式 considered"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

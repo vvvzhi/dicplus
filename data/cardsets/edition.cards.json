@@ -1,0 +1,136 @@
+{
+  "headword": "edition",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这本词典的「第二版」去年出版了。这里「书的版次」用哪个名词？",
+      "answer": "edition",
+      "distractors": [
+        {
+          "word": "issue",
+          "why_wrong": "issue 用于定期出版物的期号，书的新版用 edition"
+        },
+        {
+          "word": "version",
+          "why_wrong": "version 多用于软件或说法，出版物的版次固定用 edition"
+        },
+        {
+          "word": "copy",
+          "why_wrong": "copy 是「一本」的实物数量，不是版次"
+        }
+      ],
+      "grading": [
+        "是否答出 edition",
+        "是否理解为「书的版次」",
+        "是否与 issue（期刊期号）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The second ____ of the dictionary came out last year.",
+      "answer": "edition",
+      "distractors": [
+        {
+          "word": "issue",
+          "why_wrong": "the second issue 指第二期，不是第二版"
+        },
+        {
+          "word": "version",
+          "why_wrong": "the second version 多用于软件或方案，词典出版说 edition"
+        },
+        {
+          "word": "copy",
+          "why_wrong": "the second copy 是「第二本」，不是版次"
+        }
+      ],
+      "grading": [
+        "the second edition 搭配",
+        "名词位置",
+        "出版语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写书讯，说这本教材出了修订版。用 edition 写一句英文。",
+      "answer": "A revised edition of the textbook will be available in September.",
+      "distractors": [],
+      "grading": [
+        "使用 edition",
+        "revised edition 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「今晚这期节目」请来三位年轻厨师。这里「（节目的）某一期」用哪个名词？",
+      "answer": "edition",
+      "distractors": [
+        {
+          "word": "issue",
+          "why_wrong": "issue 用于报刊杂志，电视节目用 edition"
+        },
+        {
+          "word": "copy",
+          "why_wrong": "copy 是一份实物，不指节目的一期"
+        },
+        {
+          "word": "version",
+          "why_wrong": "version 强调改动后的版本，不指按场次播出的一期"
+        }
+      ],
+      "grading": [
+        "是否答出 edition",
+        "是否知道 tonight's edition",
+        "是否与 issue 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Tonight's ____ of the show features three young chefs.",
+      "answer": "edition",
+      "distractors": [
+        {
+          "word": "issue",
+          "why_wrong": "tonight's issue 用于报纸或杂志，不用来说明电视节目"
+        },
+        {
+          "word": "copy",
+          "why_wrong": "tonight's copy 不成立"
+        },
+        {
+          "word": "part",
+          "why_wrong": "tonight's part 指「今晚的部分」，不是完整一期"
+        }
+      ],
+      "grading": [
+        "tonight's edition 搭配",
+        "名词位置",
+        "节目语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：写节目预告，说这档节目推出了一个特别版。用 edition 写一句英文。",
+      "answer": "The show is producing a special edition for its tenth anniversary.",
+      "distractors": [],
+      "grading": [
+        "使用 edition",
+        "special edition 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

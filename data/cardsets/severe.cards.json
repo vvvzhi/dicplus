@@ -1,0 +1,136 @@
+{
+  "headword": "severe",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "风暴给沿海村庄造成了「严重的」破坏。这里「程度剧烈」用哪个形容词？",
+      "answer": "severe",
+      "distractors": [
+        {
+          "word": "strict",
+          "why_wrong": "strict 用于要求严、守规矩，不修饰天气和破坏"
+        },
+        {
+          "word": "rigid",
+          "why_wrong": "rigid 是「死板、不弯」，不能形容破坏程度"
+        },
+        {
+          "word": "fatal",
+          "why_wrong": "fatal 是「致死的」，破坏严重不等于有人死亡"
+        }
+      ],
+      "grading": [
+        "是否答出 severe",
+        "是否理解为「程度剧烈」",
+        "是否与 strict（要求严）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The storm caused ____ damage to the coastal villages.",
+      "answer": "severe",
+      "distractors": [
+        {
+          "word": "strict",
+          "why_wrong": "strict damage 不是英语搭配，strict 用于规则和人"
+        },
+        {
+          "word": "rigid",
+          "why_wrong": "rigid 是「死板不弯」，不能修饰破坏程度"
+        },
+        {
+          "word": "adaptable",
+          "why_wrong": "adaptable 是「能适应」，与灾害程度无关"
+        }
+      ],
+      "grading": [
+        "severe damage 搭配",
+        "形容词位置",
+        "灾害语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写医疗记录，说病人有剧烈腹痛。用 severe 写一句英文。",
+      "answer": "The patient complained of severe abdominal pain.",
+      "distractors": [],
+      "grading": [
+        "使用 severe",
+        "severe pain 搭配",
+        "医疗语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "法官对诈骗案作出了「严厉的」判决。这里「惩罚很重」用哪个形容词？",
+      "answer": "severe",
+      "distractors": [
+        {
+          "word": "strict",
+          "why_wrong": "strict 是「要求守规矩」，不修饰判决的轻重"
+        },
+        {
+          "word": "rigid",
+          "why_wrong": "rigid 是「死板」，批评的是不肯变通，不是罚得重"
+        },
+        {
+          "word": "serious",
+          "why_wrong": "serious 表示「严重」，程度低于 severe，也不突出「下手重」"
+        }
+      ],
+      "grading": [
+        "是否答出 severe",
+        "是否理解为「惩罚下手重」",
+        "是否与 strict 分工区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The report drew ____ criticism from environmental groups.",
+      "answer": "severe",
+      "distractors": [
+        {
+          "word": "strict",
+          "why_wrong": "strict criticism 不是地道搭配，strict 用于规则和人"
+        },
+        {
+          "word": "rigid",
+          "why_wrong": "rigid criticism 不成立"
+        },
+        {
+          "word": "adaptable",
+          "why_wrong": "adaptable 是「能适应」，语义完全不合"
+        }
+      ],
+      "grading": [
+        "severe criticism 搭配",
+        "形容词位置",
+        "语义是「批评得狠」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：写新闻，说监管机构对违规公司开出重罚。用 severe 写一句英文。",
+      "answer": "The regulator imposed severe penalties on the company.",
+      "distractors": [],
+      "grading": [
+        "使用 severe",
+        "severe penalties 搭配",
+        "句子表达「处罚重」"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

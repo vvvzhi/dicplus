@@ -1,0 +1,171 @@
+{
+  "headword": "severe",
+  "pos_forms": [
+    {
+      "form": "severer",
+      "tag": "comp"
+    },
+    {
+      "form": "severest",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/sɪˈvɪə/",
+    "amE": "/sɪˈvɪr/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "qualities and evaluation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "very bad or very strong, used of weather, illness, or damage",
+      "definition_zh": "严重的、剧烈的（天气、病情、损伤）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "colligation": [
+          "severe weather",
+          "severe injuries",
+          "severe pain",
+          "severe damage"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The storm caused severe damage to the coastal villages.",
+          "zh": "风暴给沿海村庄造成了严重破坏。",
+          "context": "灾害"
+        },
+        {
+          "en": "He was taken to hospital with severe chest pain.",
+          "zh": "他因剧烈胸痛被送往医院。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "severe weather",
+        "severe injuries",
+        "severe pain",
+        "severe damage"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项修饰天气、病情、损伤这类「程度剧烈」的东西，是客观描述严重程度，不带「故意为难」的意思。中文「严重」正对应。",
+      "memory": {
+        "core_image": "风暴过后，屋顶被掀掉一半，树连根拔起。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "punishing people very strictly, or treating them harshly",
+      "definition_zh": "严厉的（惩罚、批评、人）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "colligation": [
+          "severe punishment",
+          "severe criticism",
+          "be severe with sb"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The judge handed down a severe punishment for the fraud.",
+          "zh": "法官对诈骗案作出了严厉的判决。",
+          "context": "法庭"
+        },
+        {
+          "en": "The report drew severe criticism from environmental groups.",
+          "zh": "这份报告招致环保团体的严厉批评。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "severe punishment",
+        "severe criticism",
+        "be severe with sb"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项强调「下手重、不留情」，常修饰 punishment、criticism、measures。与 strict 的分工：strict 是「要求照规矩」，severe 是「惩罚或批评很重」。",
+      "memory": {
+        "core_image": "法槌重重落下，判决书上写着一个很长的刑期。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一把刀砍下来，又重又深。",
+    "mnemonic": {
+      "text": "severe 的核心是「重」：天气重、病情重、惩罚重。它描述的是程度和力度，不是「有没有规矩」。所以夸老师严格用 strict，说惩罚重才用 severe。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "harsh",
+        "serious",
+        "extreme",
+        "strict"
+      ],
+      "antonyms": [
+        "mild",
+        "lenient",
+        "slight"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "severely",
+        "severity"
+      ],
+      "root_affix": "拉丁 severus（严肃、严厉）"
+    },
+    "contrast": [
+      {
+        "with": "strict",
+        "sense_id": "s2",
+        "distinction": "strict 是「要求高、照规矩、不放水」，规则本身可以合理（strict but fair）；severe 是「惩罚、批评、措施很重」，带压迫感。说老师要求严用 strict，说判决重、批评狠用 severe。",
+        "l1_interference": "*We had strict weather last week.* → We had severe weather last week."
+      },
+      {
+        "with": "serious",
+        "sense_id": "s1",
+        "distinction": "serious 是「严重、不容忽视」，程度可轻可重；severe 程度更高，接近「剧烈、极端」。轻伤说 a serious injury 也行，重伤、剧痛固定用 severe。",
+        "l1_interference": "*He suffers from serious pain in his back.*（可懂，但程度更重时）→ He suffers from severe pain in his back."
+      },
+      {
+        "with": "rigid",
+        "sense_id": "s2",
+        "distinction": "rigid 是「死板、不肯变通」，批评规则本身僵化；severe 是「惩罚或要求重」，批评力度大。规则不合理用 rigid，罚得太狠用 severe。",
+        "l1_interference": "*The punishment was rigid.*（想说罚得重）→ The punishment was severe."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+3+2+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,13 +1,31 @@
 {
   "headword": "think",
   "pos_forms": [
-    { "form": "thought", "tag": "past" },
-    { "form": "thought", "tag": "pp" },
-    { "form": "thinks", "tag": "3sg" },
-    { "form": "thinking", "tag": "ing" }
+    {
+      "form": "thought",
+      "tag": "past"
+    },
+    {
+      "form": "thought",
+      "tag": "pp"
+    },
+    {
+      "form": "thinks",
+      "tag": "3sg"
+    },
+    {
+      "form": "thinking",
+      "tag": "ing"
+    }
   ],
-  "phonetics": { "brE": "/θɪŋk/", "amE": "/θɪŋk/" },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "phonetics": {
+    "brE": "/θɪŋk/",
+    "amE": "/θɪŋk/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "cognition and judgement",
   "senses": [
     {
@@ -16,16 +34,36 @@
       "is_prototype": true,
       "definition_en": "to use your mind to consider something or to form an opinion about it",
       "definition_zh": "想、认为（经过思考形成看法，也可指思考这个动作）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物/不及物",
-        "colligation": ["think about sth", "think of sth", "think that ...", "I think so"]
+        "colligation": [
+          "think about sth",
+          "think of sth",
+          "think that ...",
+          "I think so"
+        ]
       },
       "examples": [
-        { "en": "I think this plan will work.", "zh": "我认为这个方案行得通。", "context": "表态" },
-        { "en": "Give me a moment to think about it.", "zh": "给我一点时间想一想。", "context": "思考" }
+        {
+          "en": "I think this plan will work.",
+          "zh": "我认为这个方案行得通。",
+          "context": "表态"
+        },
+        {
+          "en": "Give me a moment to think about it.",
+          "zh": "给我一点时间想一想。",
+          "context": "思考"
+        }
       ],
-      "chunks": ["think about sth", "think of sth", "think that ...", "I think so"],
+      "chunks": [
+        "think about sth",
+        "think of sth",
+        "think that ...",
+        "I think so"
+      ],
       "translation_type": "近义词",
       "note": "think 是「想、认为」，强调脑中的判断过程；know 是已掌握的事实，不需要再想。think about 是「考虑」，think of 是「想到、想起」，介词换意思也换。"
     },
@@ -35,16 +73,36 @@
       "is_prototype": false,
       "definition_en": "to have an idea, name or memory come into your mind",
       "definition_zh": "想到、想起（脑子里冒出某个主意、名字或记忆）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "不及物",
-        "colligation": ["think of sb/sth", "can't think of", "think of a name", "think of doing sth"]
+        "colligation": [
+          "think of sb/sth",
+          "can't think of",
+          "think of a name",
+          "think of doing sth"
+        ]
       },
       "examples": [
-        { "en": "I can't think of his name right now.", "zh": "我这会儿想不起他的名字。", "context": "一时想不起" },
-        { "en": "She thought of a good idea on the bus.", "zh": "她在公交车上想到了一个好主意。", "context": "灵光一现" }
+        {
+          "en": "I can't think of his name right now.",
+          "zh": "我这会儿想不起他的名字。",
+          "context": "一时想不起"
+        },
+        {
+          "en": "She thought of a good idea on the bus.",
+          "zh": "她在公交车上想到了一个好主意。",
+          "context": "灵光一现"
+        }
       ],
-      "chunks": ["think of sb/sth", "can't think of", "think of a name", "think of doing sth"],
+      "chunks": [
+        "think of sb/sth",
+        "can't think of",
+        "think of a name",
+        "think of doing sth"
+      ],
       "translation_type": "近义词",
       "note": "这一义项固定用 of：think of 是「脑子里冒出某个东西」，think about 是「把注意力放在这件事上琢磨」。中文「想」一个字盖住两件相反的事——一个是想到（不需要努力），一个是考虑（需要努力）。"
     }
@@ -57,10 +115,22 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["consider", "believe", "judge"],
-      "antonyms": ["know"],
-      "hyponyms": ["ponder", "reflect"],
-      "derivatives": ["thought", "thinking"],
+      "synonyms": [
+        "consider",
+        "believe",
+        "judge"
+      ],
+      "antonyms": [
+        "know"
+      ],
+      "hyponyms": [
+        "ponder",
+        "reflect"
+      ],
+      "derivatives": [
+        "thought",
+        "thinking"
+      ],
       "root_affix": "古英语 þencan「思考」"
     },
     "contrast": [
@@ -81,14 +151,33 @@
         "sense_id": "s2",
         "distinction": "think of 是「脑子里冒出」，可能只是一闪念、不必说出来；come up with 强调「拿出来给人」，通常已经成形、能说出口。开会提方案用 come up with，自己想起个名字用 think of。",
         "l1_interference": "*I thought of a plan and the team used it.*（不够准确）→ I came up with a plan and the team used it."
+      },
+      {
+        "with": "consider",
+        "sense_id": "s1",
+        "distinction": "think 是最通用的「想、认为」，口语里说 think about doing；consider 更正式、更强调「权衡利弊」，且后面接动名词（consider changing）。日常闲聊用 think，会议记录用 consider。",
+        "l1_interference": "*I am considering to change my job.* → I am considering changing my job."
       }
     ],
-    "difficulty": { "frequency": 1, "concreteness": 1, "spelling": 2, "semantic_transparency": 3, "interference": 4, "polysemy": 3 },
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
     "srs_seed": {
       "initial_stability": 2.22,
       "initial_difficulty": 3.1,
       "derivation": "mean=(1+1+2+3+4+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
     }
   },
-  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
 }

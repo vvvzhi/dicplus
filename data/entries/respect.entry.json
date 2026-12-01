@@ -1,0 +1,169 @@
+{
+  "headword": "respect",
+  "pos_forms": [
+    {
+      "form": "respects",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈspekt/",
+    "amE": "/rɪˈspekt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "judgment and attitude",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a feeling of admiration for someone because of their qualities or achievements",
+      "definition_zh": "尊重、敬意",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "respect for sb",
+          "earn respect",
+          "show respect",
+          "with respect"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She has earned the respect of everyone on the team.",
+          "zh": "她赢得了队里所有人的尊重。",
+          "context": "职场"
+        },
+        {
+          "en": "Children should be taught to show respect for other people.",
+          "zh": "应该教孩子尊重他人。",
+          "context": "教育"
+        }
+      ],
+      "chunks": [
+        "respect for sb",
+        "earn respect",
+        "show respect",
+        "treat sb with respect"
+      ],
+      "translation_type": "近义词",
+      "note": "介词固定用 for：respect for sb。中文「尊重某人」不能直译成 *respect to sb*（那是「向某人致敬」）。这个词也可作动词，用法相同。",
+      "memory": {
+        "core_image": "众人侧身让路，把最前面的位置留出来。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "one particular part or detail of a situation",
+      "definition_zh": "方面（in this respect）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "in this respect",
+          "in many respects",
+          "in one respect"
+        ]
+      },
+      "examples": [
+        {
+          "en": "In this respect, the two systems work very differently.",
+          "zh": "在这方面，两个系统的运作方式很不一样。",
+          "context": "比较"
+        },
+        {
+          "en": "The plan is good in many respects but too expensive.",
+          "zh": "这个计划在很多方面都不错，但太贵了。",
+          "context": "评审"
+        }
+      ],
+      "chunks": [
+        "in this respect",
+        "in many respects",
+        "in one respect"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项几乎只出现在 in this / many / one respect 里，等于「在这方面」，与「尊重」毫无关系。看到 respect 先看有没有 in ... respect 的框架。",
+      "memory": {
+        "core_image": "一张表格分成好几栏，每栏标一个「方面」。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "回头再看一眼，才觉得值得敬重。",
+    "mnemonic": {
+      "text": "re-（再）+ spect（看）：值得再看一眼的人 → 尊重；从某个角度看过去 → 方面。in this respect 就是「从这个视角看」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "esteem",
+        "admiration",
+        "regard",
+        "aspect"
+      ],
+      "antonyms": [
+        "contempt",
+        "disrespect"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "respectful",
+        "respectable",
+        "respective"
+      ],
+      "root_affix": "re-（再）+ specere（看）"
+    },
+    "contrast": [
+      {
+        "with": "regard",
+        "sense_id": "s1",
+        "distinction": "respect 是日常通用的「尊重」，可作动词也可作名词（I respect her）；regard 表尊重时几乎只出现在 hold sb in high regard 这类固定框架里，且是正式书面语。",
+        "l1_interference": "*I have high regard for her, so I asked her advice.*（口语不自然）→ I respect her, so I asked her advice."
+      },
+      {
+        "with": "aspect",
+        "sense_id": "s2",
+        "distinction": "aspect 是「方面」的通用词，任何场合都能用（every aspect of the job）；respect 只在 in this / many respect 这类固定框架里表示方面，且更正式。",
+        "l1_interference": "*We discussed every respect of the plan.* → We discussed every aspect of the plan."
+      },
+      {
+        "with": "violate",
+        "sense_id": "s1",
+        "distinction": "respect 是「尊重、遵守」（respect the rules），violate 是「违反」，方向相反。respect a right 是尊重权利，violate a right 是侵犯权利。",
+        "l1_interference": "*The company violated the privacy of its users.*（若想说「尊重」）→ The company respected the privacy of its users."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+3+3+3+3)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

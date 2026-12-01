@@ -1,0 +1,136 @@
+{
+  "headword": "respect",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她「赢得了」队里所有人的尊重。这里「尊重、敬意」用哪个名词（介词用 for）？",
+      "answer": "respect",
+      "distractors": [
+        {
+          "word": "regard",
+          "why_wrong": "regard 表尊重时几乎只用于 hold sb in high regard 这类固定框架"
+        },
+        {
+          "word": "praise",
+          "why_wrong": "praise 是口头赞扬，不是长期的敬意"
+        },
+        {
+          "word": "attention",
+          "why_wrong": "attention 是注意力，与敬意无关"
+        }
+      ],
+      "grading": [
+        "是否答出 respect",
+        "是否知道 respect for sb 搭配",
+        "是否与 regard 的语域区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She has earned the ____ of everyone on the team.",
+      "answer": "respect",
+      "distractors": [
+        {
+          "word": "regard",
+          "why_wrong": "earn the regard of 不是常用说法"
+        },
+        {
+          "word": "praise",
+          "why_wrong": "earn the praise of 是「受到赞扬」，与长期敬意不同"
+        },
+        {
+          "word": "attention",
+          "why_wrong": "earn the attention of 是「引起注意」，语义不合"
+        }
+      ],
+      "grading": [
+        "earn the respect of 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写团队评价，说这位主管靠专业和公平赢得下属敬重。用 respect 写一句英文。",
+      "answer": "She won the respect of her team by being fair and professional.",
+      "distractors": [],
+      "grading": [
+        "使用 respect",
+        "the respect of sb 结构",
+        "句子表达「赢得敬意」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「在这方面」，两个系统的运作方式很不一样。这里「方面」用哪个名词（固定框架 in this ____）？",
+      "answer": "respect",
+      "distractors": [
+        {
+          "word": "regard",
+          "why_wrong": "in this regard 也能说，但本题考的是 in this respect 这个框架；两者都正式"
+        },
+        {
+          "word": "aspect",
+          "why_wrong": "aspect 不能直接放进 in this ... 表示「在这方面」，要说 in this aspect 不地道"
+        },
+        {
+          "word": "side",
+          "why_wrong": "in this side 结构不成立"
+        }
+      ],
+      "grading": [
+        "是否答出 respect",
+        "是否知道 in this respect 框架",
+        "是否理解为「方面」而非「尊重」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The plan is good in many ____ but too expensive.",
+      "answer": "respects",
+      "distractors": [
+        {
+          "word": "aspects",
+          "why_wrong": "in many aspects 能懂，但固定说法是 in many respects"
+        },
+        {
+          "word": "regards",
+          "why_wrong": "in many regards 不地道，regards 是问候"
+        },
+        {
+          "word": "sides",
+          "why_wrong": "in many sides 不成立"
+        }
+      ],
+      "grading": [
+        "in many respects 固定说法",
+        "复数 respects",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：写对比报告，说两个方案在一个方面差别很大。用 respect 写一句英文。",
+      "answer": "In one respect the two plans differ completely: cost.",
+      "distractors": [],
+      "grading": [
+        "使用 respect",
+        "in one respect 框架",
+        "句子表达「在某个方面」"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

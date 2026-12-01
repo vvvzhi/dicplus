@@ -1,0 +1,136 @@
+{
+  "headword": "plan",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我们给周末「做了安排」，结果下雨了。这里「自己定好的行动步骤」用哪个名词？",
+      "answer": "plan",
+      "distractors": [
+        {
+          "word": "proposal",
+          "why_wrong": "proposal 是要提交给别人审批的正式方案，周末安排不需要审批"
+        },
+        {
+          "word": "idea",
+          "why_wrong": "idea 只是念头，还没有具体步骤"
+        },
+        {
+          "word": "suggestion",
+          "why_wrong": "suggestion 是给别人考虑的建议，不是自己执行的安排"
+        }
+      ],
+      "grading": [
+        "是否答出 plan",
+        "是否理解为「自己定的行动步骤」",
+        "是否与 proposal（待批方案）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Everything went according to ____ until the last hour.",
+      "answer": "plan",
+      "distractors": [
+        {
+          "word": "proposal",
+          "why_wrong": "according to proposal 不成立，固定说法是 according to plan"
+        },
+        {
+          "word": "idea",
+          "why_wrong": "according to idea 不成立"
+        },
+        {
+          "word": "suggestion",
+          "why_wrong": "according to suggestion 不是固定搭配"
+        }
+      ],
+      "grading": [
+        "according to plan 固定搭配",
+        "零冠词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：跟同事说周末的安排因为下雨取消了。用 plan 写一句英文。",
+      "answer": "We had to cancel our plans for the weekend because of the rain.",
+      "distractors": [],
+      "grading": [
+        "使用 plan",
+        "plans for sth 搭配",
+        "句子表达「安排取消」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "建筑师给我们看了新图书馆的「图纸」。这里「平面图、图纸」用哪个名词？",
+      "answer": "plan",
+      "distractors": [
+        {
+          "word": "proposal",
+          "why_wrong": "proposal 是方案文本，不是建筑图纸"
+        },
+        {
+          "word": "idea",
+          "why_wrong": "idea 是想法，不能指图纸"
+        },
+        {
+          "word": "design",
+          "why_wrong": "design 是设计本身，图纸这一实物固定说 plans"
+        }
+      ],
+      "grading": [
+        "是否答出 plan",
+        "是否知道 plans for a building",
+        "是否理解为技术图纸"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The floor ____ shows two bedrooms and a small kitchen.",
+      "answer": "plan",
+      "distractors": [
+        {
+          "word": "proposal",
+          "why_wrong": "floor proposal 不成立"
+        },
+        {
+          "word": "design",
+          "why_wrong": "floor design 指地面设计风格，不是布局图"
+        },
+        {
+          "word": "idea",
+          "why_wrong": "floor idea 不成立"
+        }
+      ],
+      "grading": [
+        "floor plan 固定搭配",
+        "名词位置",
+        "建筑语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：租房时中介给你看房子的布局图。用 plan 写一句英文。",
+      "answer": "The agent showed me the floor plan of the flat.",
+      "distractors": [],
+      "grading": [
+        "使用 plan",
+        "floor plan 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
