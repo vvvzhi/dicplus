@@ -1,0 +1,136 @@
+{
+  "headword": "essay",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我周五前要交一篇关于气候变化的「作文」。学生的议论文用哪个词？",
+      "answer": "essay",
+      "distractors": [
+        {
+          "word": "article",
+          "why_wrong": "article 指报刊文章"
+        },
+        {
+          "word": "item",
+          "why_wrong": "item 是物品"
+        },
+        {
+          "word": "feature",
+          "why_wrong": "feature 是专题特写"
+        }
+      ],
+      "grading": [
+        "是否答出 essay",
+        "write an essay 搭配",
+        "作文义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I have to write an ____ on climate change by Friday.",
+      "answer": "essay",
+      "distractors": [
+        {
+          "word": "article",
+          "why_wrong": "article 也可，但作业常用 essay"
+        },
+        {
+          "word": "item",
+          "why_wrong": "item 语义不符"
+        },
+        {
+          "word": "number",
+          "why_wrong": "number 语义不符"
+        }
+      ],
+      "grading": [
+        "an essay on 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：老师布置了一篇关于环保的议论文。用 essay 写一句英文。",
+      "answer": "Our teacher asked us to write an essay on protecting the environment.",
+      "distractors": [],
+      "grading": [
+        "使用 essay",
+        "an essay on 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这本书是一次解释现代艺术的「尝试」。书面语表示企图用哪个词？",
+      "answer": "essay",
+      "distractors": [
+        {
+          "word": "article",
+          "why_wrong": "article 是文章"
+        },
+        {
+          "word": "number",
+          "why_wrong": "number 是曲目"
+        },
+        {
+          "word": "item",
+          "why_wrong": "item 是物品"
+        }
+      ],
+      "grading": [
+        "是否答出 essay",
+        "an essay in 搭配",
+        "尝试义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "His first ____ in politics ended in failure.",
+      "answer": "essay",
+      "distractors": [
+        {
+          "word": "article",
+          "why_wrong": "first article in politics 语义不符"
+        },
+        {
+          "word": "feature",
+          "why_wrong": "feature in politics 语义不符"
+        },
+        {
+          "word": "item",
+          "why_wrong": "item in politics 搭配错误"
+        }
+      ],
+      "grading": [
+        "an essay in 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你评论一本书是对现代音乐的初步尝试。用 essay 写一句英文。",
+      "answer": "The book is an essay in understanding modern music.",
+      "distractors": [],
+      "grading": [
+        "使用 essay",
+        "an essay in 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

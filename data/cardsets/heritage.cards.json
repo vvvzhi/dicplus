@@ -1,0 +1,71 @@
+{
+  "headword": "heritage",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这座老城是我们「文化」遗产的一部分。民族文化遗产用哪个词？",
+      "answer": "heritage",
+      "distractors": [
+        {
+          "word": "inheritance",
+          "why_wrong": "inheritance 指个人继承的财物"
+        },
+        {
+          "word": "estate",
+          "why_wrong": "estate 是房产/遗产"
+        },
+        {
+          "word": "property",
+          "why_wrong": "property 是房产/特性"
+        }
+      ],
+      "grading": [
+        "是否答出 heritage",
+        "cultural heritage 搭配",
+        "文化遗产义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The temple was listed as a World ____ Site.",
+      "answer": "Heritage",
+      "distractors": [
+        {
+          "word": "Inheritance",
+          "why_wrong": "World Inheritance Site 搭配错误"
+        },
+        {
+          "word": "Estate",
+          "why_wrong": "World Estate Site 搭配错误"
+        },
+        {
+          "word": "Property",
+          "why_wrong": "World Property Site 搭配错误"
+        }
+      ],
+      "grading": [
+        "World Heritage Site 搭配",
+        "专有名称",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你介绍一座需要保护的古建筑。用 heritage 写一句英文。",
+      "answer": "We must protect this building because it is part of our heritage.",
+      "distractors": [],
+      "grading": [
+        "使用 heritage",
+        "part of our heritage 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

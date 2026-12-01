@@ -1,16 +1,31 @@
 {
   "headword": "miss",
   "pos_forms": [
-    { "form": "missed", "tag": "past" },
-    { "form": "missed", "tag": "pp" },
-    { "form": "misses", "tag": "3sg" },
-    { "form": "missing", "tag": "ing" }
+    {
+      "form": "missed",
+      "tag": "past"
+    },
+    {
+      "form": "missed",
+      "tag": "pp"
+    },
+    {
+      "form": "misses",
+      "tag": "3sg"
+    },
+    {
+      "form": "missing",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/mɪs/",
     "amE": "/mɪs/"
   },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "failure and absence",
   "senses": [
     {
@@ -19,10 +34,16 @@
       "is_prototype": true,
       "definition_en": "to fail to catch, hit, or reach something",
       "definition_zh": "没接住、没打中、错过（车、机会等）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["miss the ball", "miss the target", "miss the train"]
+        "colligation": [
+          "miss the ball",
+          "miss the target",
+          "miss the train"
+        ]
       },
       "examples": [
         {
@@ -36,7 +57,12 @@
           "context": "赶车失败"
         }
       ],
-      "chunks": ["miss the ball", "miss the target", "miss the train", "miss a chance"],
+      "chunks": [
+        "miss the ball",
+        "miss the target",
+        "miss the train",
+        "miss a chance"
+      ],
       "translation_type": "近义词",
       "note": "miss 的核心是「没够到」：没接住球、没打中靶、没赶上车。错过的反面是 catch（赶上车）或 hit（打中）。",
       "memory": {
@@ -49,10 +75,17 @@
       "is_prototype": false,
       "definition_en": "to feel sad because someone or something is not with you",
       "definition_zh": "想念、思念（不在身边的人或地方）",
-      "register": ["中性", "口语"],
+      "register": [
+        "中性",
+        "口语"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["miss sb", "miss home", "miss doing sth"]
+        "colligation": [
+          "miss sb",
+          "miss home",
+          "miss doing sth"
+        ]
       },
       "examples": [
         {
@@ -66,7 +99,12 @@
           "context": "搬家之后"
         }
       ],
-      "chunks": ["miss sb", "miss home", "miss doing sth", "miss you"],
+      "chunks": [
+        "miss sb",
+        "miss home",
+        "miss doing sth",
+        "miss you"
+      ],
       "translation_type": "近义词",
       "note": "miss 后面接人、地方或动名词：miss my friends / miss home / miss living there。不能说 *miss to live there*。",
       "memory": {
@@ -79,10 +117,16 @@
       "is_prototype": false,
       "definition_en": "to not notice, hear, or understand something",
       "definition_zh": "没注意到、没听见、没理解到",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["miss the point", "miss what sb said", "miss a detail"]
+        "colligation": [
+          "miss the point",
+          "miss what sb said",
+          "miss a detail"
+        ]
       },
       "examples": [
         {
@@ -96,7 +140,11 @@
           "context": "审稿意见"
         }
       ],
-      "chunks": ["miss the point", "miss what sb said", "miss a detail"],
+      "chunks": [
+        "miss the point",
+        "miss what sb said",
+        "miss a detail"
+      ],
       "translation_type": "近义词",
       "note": "没听清对方的话常说 I missed that / I didn't catch that；miss the point 是「没抓住重点」，不是「没看见重点」。",
       "memory": {
@@ -112,10 +160,26 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["lose", "overlook", "long for"],
-      "antonyms": ["catch", "hit", "find", "attend"],
-      "hyponyms": ["skip", "overhear"],
-      "derivatives": ["missed", "missing", "misses"],
+      "synonyms": [
+        "lose",
+        "overlook",
+        "long for"
+      ],
+      "antonyms": [
+        "catch",
+        "hit",
+        "find",
+        "attend"
+      ],
+      "hyponyms": [
+        "skip",
+        "overhear"
+      ],
+      "derivatives": [
+        "missed",
+        "missing",
+        "misses"
+      ],
       "root_affix": "古英语 missan（未击中）"
     },
     "contrast": [
@@ -136,6 +200,12 @@
         "sense_id": "s3",
         "distinction": "skip 是故意跳过、省略；miss 是无意没注意到、没听到。漏看了一行字是 missed a line，故意不读是 skipped a line。",
         "l1_interference": "*I skipped his name when he introduced himself.*（无意漏听）→ I missed his name when he introduced himself."
+      },
+      {
+        "with": "hit",
+        "sense_id": "s1",
+        "distinction": "hit 是打中，miss 是没打中，反义。hit the target / miss the target。",
+        "l1_interference": "*He missed the ball and hit it.*（自相矛盾）-> He missed the ball and did not hit it."
       }
     ],
     "difficulty": {

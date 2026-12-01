@@ -1,0 +1,184 @@
+{
+  "headword": "defeat",
+  "pos_forms": [
+    {
+      "form": "defeats",
+      "tag": "3sg"
+    },
+    {
+      "form": "defeated",
+      "tag": "past"
+    },
+    {
+      "form": "defeated",
+      "tag": "pp"
+    },
+    {
+      "form": "defeating",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dɪˈfiːt/",
+    "amE": "/dɪˈfiːt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "change and result",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to win against someone in a war, election, or competition",
+      "definition_zh": "击败、战胜（正式，多用于战争、选举、重大比赛）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "defeat sb",
+          "be defeated by",
+          "defeat the enemy"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The government was defeated in the election.",
+          "zh": "政府在选举中被击败。",
+          "context": "新闻"
+        },
+        {
+          "en": "Napoleon was finally defeated in 1815.",
+          "zh": "拿破仑最终在 1815 年被击败。",
+          "context": "历史"
+        }
+      ],
+      "chunks": [
+        "defeat sb",
+        "be defeated by",
+        "defeat the enemy",
+        "admit defeat"
+      ],
+      "translation_type": "近义词",
+      "note": "defeat 比 beat 正式，多用于战争、选举、重大比赛（defeat the enemy）；日常口语比赛更常说 beat。",
+      "memory": {
+        "core_image": "战败一方放下旗帜。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the act of being beaten, or an occasion when someone is beaten",
+      "definition_zh": "失败、败北（被击败的事实）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "admit defeat",
+          "suffer a defeat",
+          "a heavy defeat"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The team suffered a heavy defeat at home.",
+          "zh": "这支球队在主场惨败。",
+          "context": "体育"
+        },
+        {
+          "en": "He refused to admit defeat and tried again.",
+          "zh": "他拒绝认输，又试了一次。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "admit defeat",
+        "suffer a defeat",
+        "a heavy defeat",
+        "accept defeat"
+      ],
+      "translation_type": "近义词",
+      "note": "defeat 作名词指“被击败”这件事，常见 admit defeat（认输）、suffer a heavy defeat（惨败）。",
+      "memory": {
+        "core_image": "记分牌上大大写着“负”。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "把对手彻底打垮。",
+    "mnemonic": {
+      "text": "de-（去除）+ feat（做，来自 facere）→ 让对手“做不成”，就是 defeat。feat 是功绩。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "beat",
+        "conquer",
+        "overcome",
+        "loss"
+      ],
+      "antonyms": [
+        "victory",
+        "win",
+        "triumph"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "defeated",
+        "defeatism",
+        "defeatist"
+      ],
+      "root_affix": "拉丁 defeat-（毁掉）"
+    },
+    "contrast": [
+      {
+        "with": "beat",
+        "sense_id": "s1",
+        "distinction": "beat 更口语、更常用，可指任何比赛；defeat 更正式，多用于战争、选举、重大比赛（defeat the enemy, be defeated in the election）。",
+        "l1_interference": "*We defeated them in the football game.*（可，但口语更常说 beat）-> We beat them in the football game."
+      },
+      {
+        "with": "win",
+        "sense_id": "s1",
+        "distinction": "win 后接比赛、奖项（win the election）；defeat 后接对手（defeat the government）。",
+        "l1_interference": "*They defeated the election.* -> They won the election. / They defeated the government."
+      },
+      {
+        "with": "victory",
+        "sense_id": "s2",
+        "distinction": "victory 是“胜利”（自己赢）；defeat 作名词是“失败”（被别人赢）。admit defeat 认输 / celebrate victory 庆祝胜利。",
+        "l1_interference": "*The team celebrated their defeat.*（若他们赢了）-> The team celebrated their victory."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+3+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "headword": "unusual",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ʌnˈjuːʒuəl/",
+    "amE": "/ʌnˈjuːʒuəl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "different from what is usual or expected, in a way that is interesting or a little strange",
+      "definition_zh": "不寻常的、特别的、奇怪的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "an unusual name",
+          "it is unusual to",
+          "unusual for sb"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It is unusual for him to be late.",
+          "zh": "他迟到是很少见的。",
+          "context": "日常"
+        },
+        {
+          "en": "She has an unusual way of solving problems.",
+          "zh": "她解决问题的方式很特别。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "an unusual name",
+        "it is unusual to",
+        "unusual for sb",
+        "nothing unusual"
+      ],
+      "translation_type": "近义词",
+      "note": "unusual 只表示“不寻常”，语气中性；rare 更强调发生频率极低、数量极少；strange 带“怪异、令人不安”的意味。",
+      "memory": {
+        "core_image": "街上一家招牌颜色很别致的小店。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not typical of a particular person or thing",
+      "definition_zh": "（对某人/某物来说）反常的、不一般的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "unusual for sb to do",
+          "unusual in sb"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It is unusual for her to complain.",
+          "zh": "她很少抱怨，这不像她。",
+          "context": "日常"
+        },
+        {
+          "en": "Such generosity is unusual in a company of that size.",
+          "zh": "在那种规模的公司里，这样的慷慨并不常见。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "unusual for sb to do",
+        "unusual in sb",
+        "it is unusual for"
+      ],
+      "translation_type": "近义词",
+      "note": "unusual for sb / unusual in sb 表示“对某人来说反常”，强调偏离其一贯表现，而不是“世界上罕见”。",
+      "memory": {
+        "core_image": "一向准时的人今天迟迟没出现。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "和平常不一样。",
+    "mnemonic": {
+      "text": "un-（不）+ usual（通常的）= unusual（不寻常的）。注意 usual 只有一个 s，读音 /ˈjuːʒuəl/。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "rare",
+        "strange",
+        "odd",
+        "exceptional"
+      ],
+      "antonyms": [
+        "usual",
+        "normal",
+        "common",
+        "typical"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "unusually"
+      ],
+      "root_affix": "un- + usual"
+    },
+    "contrast": [
+      {
+        "with": "rare",
+        "sense_id": "s1",
+        "distinction": "unusual 只表示“不寻常”，语气中性；rare 更强调发生频率极低、数量极少（a rare species）。",
+        "l1_interference": "*This is an unusual species and almost gone.* -> This is a rare species and almost gone."
+      },
+      {
+        "with": "strange",
+        "sense_id": "s1",
+        "distinction": "strange 带“怪异、令人不安”的意味（a strange smell）；unusual 更中性，只是“不常见、特别”。",
+        "l1_interference": "*There was an unusual smell in the room that scared us.*（若强调怪异）-> There was a strange smell in the room that scared us."
+      },
+      {
+        "with": "rare",
+        "sense_id": "s2",
+        "distinction": "“对某人来说反常”用 unusual for sb（It is unusual for her to complain）；rare 强调的是客观罕见，不强调“不像她平时”。",
+        "l1_interference": "*It is rare for her to complain; she never does.*（可，但更自然）-> It is unusual for her to complain; she never does."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+1+3+3+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

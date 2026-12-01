@@ -1,0 +1,165 @@
+{
+  "headword": "occasion",
+  "pos_forms": [
+    {
+      "form": "occasions",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əˈkeɪʒn/",
+    "amE": "/əˈkeɪʒn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "events and chance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a particular time when something happens",
+      "definition_zh": "（某事发生的）时刻、场合、时候",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "on this occasion",
+          "on several occasions",
+          "a special occasion"
+        ]
+      },
+      "examples": [
+        {
+          "en": "On this occasion, he decided to stay at home.",
+          "zh": "这一次，他决定待在家里。",
+          "context": "日常"
+        },
+        {
+          "en": "I have met her on several occasions.",
+          "zh": "我见过她好几次。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "on this occasion",
+        "on several occasions",
+        "on occasion",
+        "a previous occasion"
+      ],
+      "translation_type": "近义词",
+      "note": "occasion 指“某一次的时候/场合”，常与 on 连用（on this occasion, on several occasions）；on occasion 意为“偶尔”。",
+      "memory": {
+        "core_image": "日历上被圈出来的某一天。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "an important event or celebration",
+      "definition_zh": "重要活动、庆典场合",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a special occasion",
+          "a great occasion",
+          "a formal occasion"
+        ]
+      },
+      "examples": [
+        {
+          "en": "A wedding is a special occasion for the whole family.",
+          "zh": "婚礼是全家人的重要场合。",
+          "context": "文化"
+        },
+        {
+          "en": "He only wears a suit on formal occasions.",
+          "zh": "他只在正式场合穿西装。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a special occasion",
+        "a formal occasion",
+        "a great occasion",
+        "a happy occasion"
+      ],
+      "translation_type": "近义词",
+      "note": "occasion 也可指“重要活动/庆典”（a special occasion）；event 范围更广，可指任何发生的事或安排的活动。",
+      "memory": {
+        "core_image": "宴会厅里挂起的彩带。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "某个特定的时刻，或一场重要活动。",
+    "mnemonic": {
+      "text": "occasion 与 occasional（偶尔的）同源：occasional 就是“只在某些 occasion 发生”。on occasion = 偶尔。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "time",
+        "event",
+        "moment",
+        "celebration"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "occasional",
+        "occasionally"
+      ],
+      "root_affix": "拉丁 occasio（时机）"
+    },
+    "contrast": [
+      {
+        "with": "event",
+        "sense_id": "s1",
+        "distinction": "occasion 强调“某一次的时候”（on this occasion, on several occasions）；event 强调发生的“事件/活动”本身（a big event）。",
+        "l1_interference": "*On this event, he decided to stay at home.* -> On this occasion, he decided to stay at home."
+      },
+      {
+        "with": "chance",
+        "sense_id": "s1",
+        "distinction": "chance 多指“机会、可能性”（a chance to win）；occasion 指具体某次“时候/场合”，不含机会义。",
+        "l1_interference": "*I have met her on several chances.* -> I have met her on several occasions."
+      },
+      {
+        "with": "event",
+        "sense_id": "s2",
+        "distinction": "occasion 多指带庆祝/仪式色彩的重要场合（a wedding, a special occasion）；event 更中性、范围更广，可指会议、比赛、事故等。",
+        "l1_interference": "*A wedding is a special event for the whole family.*（可，但更强调仪式感）-> A wedding is a special occasion for the whole family."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+4+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

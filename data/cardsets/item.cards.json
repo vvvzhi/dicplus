@@ -1,0 +1,136 @@
+{
+  "headword": "item",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "请核对清单上的每一「项」。清单中的一项用哪个词？",
+      "answer": "item",
+      "distractors": [
+        {
+          "word": "article",
+          "why_wrong": "article 作物品更正式、更少见"
+        },
+        {
+          "word": "thing",
+          "why_wrong": "thing 太口语，不强调条目"
+        },
+        {
+          "word": "number",
+          "why_wrong": "number 是数字"
+        }
+      ],
+      "grading": [
+        "是否答出 item",
+        "every item on the list 搭配",
+        "条目义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The shop sells household ____ such as towels and cups.",
+      "answer": "items",
+      "distractors": [
+        {
+          "word": "articles",
+          "why_wrong": "articles 也可，但 household items 更常见"
+        },
+        {
+          "word": "things",
+          "why_wrong": "things 太口语"
+        },
+        {
+          "word": "pieces",
+          "why_wrong": "pieces 语义不同"
+        }
+      ],
+      "grading": [
+        "household items 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你请同事逐项检查合同内容。用 item 写一句英文。",
+      "answer": "Please check the contract item by item.",
+      "distractors": [],
+      "grading": [
+        "使用 item",
+        "item by item 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "有一「则」关于那起事故的短新闻。新闻中的一条用哪个词？",
+      "answer": "item",
+      "distractors": [
+        {
+          "word": "article",
+          "why_wrong": "article 指完整文章，不是短讯"
+        },
+        {
+          "word": "number",
+          "why_wrong": "number 是数字"
+        },
+        {
+          "word": "feature",
+          "why_wrong": "feature 是专题特写"
+        }
+      ],
+      "grading": [
+        "是否答出 item",
+        "a news item 搭配",
+        "新闻条目义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "There was a small news ____ about the accident.",
+      "answer": "item",
+      "distractors": [
+        {
+          "word": "article",
+          "why_wrong": "a small news article 也可，但短讯常用 item"
+        },
+        {
+          "word": "feature",
+          "why_wrong": "feature 是长篇特写"
+        },
+        {
+          "word": "number",
+          "why_wrong": "news number 搭配错误"
+        }
+      ],
+      "grading": [
+        "a news item 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说报纸上有一条关于新政策的短消息。用 item 写一句英文。",
+      "answer": "I saw a short item about the new policy in the paper.",
+      "distractors": [],
+      "grading": [
+        "使用 item",
+        "a short item 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

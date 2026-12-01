@@ -1,0 +1,136 @@
+{
+  "headword": "unusual",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她解决问题的方式很「特别」。中性表示不寻常用哪个形容词？",
+      "answer": "unusual",
+      "distractors": [
+        {
+          "word": "rare",
+          "why_wrong": "rare 强调频率极低"
+        },
+        {
+          "word": "strange",
+          "why_wrong": "strange 带怪异、不安的意味"
+        },
+        {
+          "word": "common",
+          "why_wrong": "common 是常见，方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 unusual",
+        "an unusual way 搭配",
+        "不寻常义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She has an ____ way of solving problems.",
+      "answer": "unusual",
+      "distractors": [
+        {
+          "word": "rare",
+          "why_wrong": "rare way 不如 unusual way 自然"
+        },
+        {
+          "word": "strange",
+          "why_wrong": "strange 带负面意味"
+        },
+        {
+          "word": "usual",
+          "why_wrong": "usual 方向相反"
+        }
+      ],
+      "grading": [
+        "an unusual way 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你介绍朋友一个很特别的爱好。用 unusual 写一句英文。",
+      "answer": "She has an unusual hobby: collecting old maps.",
+      "distractors": [],
+      "grading": [
+        "使用 unusual",
+        "an unusual hobby 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他迟到是很少见的，这不像他。表示对某人来说「反常」用哪个形容词？",
+      "answer": "unusual",
+      "distractors": [
+        {
+          "word": "rare",
+          "why_wrong": "rare 强调客观罕见，不强调不像平时"
+        },
+        {
+          "word": "strange",
+          "why_wrong": "strange 带怪异意味"
+        },
+        {
+          "word": "normal",
+          "why_wrong": "normal 方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 unusual",
+        "unusual for sb 搭配",
+        "反常义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "It is ____ for her to complain.",
+      "answer": "unusual",
+      "distractors": [
+        {
+          "word": "rare",
+          "why_wrong": "rare 也可，但 unusual for sb 更自然"
+        },
+        {
+          "word": "strange",
+          "why_wrong": "strange for her 带怪异意味"
+        },
+        {
+          "word": "usual",
+          "why_wrong": "usual for her 语义相反"
+        }
+      ],
+      "grading": [
+        "unusual for sb 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说一向温和的同事今天发火了，很不像他。用 unusual 写一句英文。",
+      "answer": "It is unusual for him to lose his temper.",
+      "distractors": [],
+      "grading": [
+        "使用 unusual",
+        "unusual for sb to do 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "abundance",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这个地区有「大量」淡水。正式表示充裕、丰富用哪个名词？",
+      "answer": "abundance",
+      "distractors": [
+        {
+          "word": "abundant",
+          "why_wrong": "abundant 是形容词"
+        },
+        {
+          "word": "scarcity",
+          "why_wrong": "scarcity 方向相反"
+        },
+        {
+          "word": "plenty",
+          "why_wrong": "plenty 更口语，且常搭配 of"
+        }
+      ],
+      "grading": [
+        "是否答出 abundance",
+        "an abundance of 搭配",
+        "充裕义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Fruit grows in ____ in this climate.",
+      "answer": "abundance",
+      "distractors": [
+        {
+          "word": "abundant",
+          "why_wrong": "in abundant 搭配错误"
+        },
+        {
+          "word": "scarcity",
+          "why_wrong": "in scarcity 方向相反"
+        },
+        {
+          "word": "plenty",
+          "why_wrong": "in plenty 也可，但此处考查 abundance"
+        }
+      ],
+      "grading": [
+        "in abundance 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你描述这个地区资源非常丰富。用 abundance 写一句英文。",
+      "answer": "The area is known for its abundance of natural resources.",
+      "distractors": [],
+      "grading": [
+        "使用 abundance",
+        "an abundance of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她的写作充满「活力」与幽默。表示品质充沛用哪个名词？",
+      "answer": "abundance",
+      "distractors": [
+        {
+          "word": "scarcity",
+          "why_wrong": "scarcity 只用于物资不足"
+        },
+        {
+          "word": "amount",
+          "why_wrong": "amount 不修饰精力的充沛"
+        },
+        {
+          "word": "number",
+          "why_wrong": "number 用于可数事物"
+        }
+      ],
+      "grading": [
+        "是否答出 abundance",
+        "an abundance of energy 搭配",
+        "充沛义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He showed an ____ of patience with the children.",
+      "answer": "abundance",
+      "distractors": [
+        {
+          "word": "amount",
+          "why_wrong": "an amount of patience 也可，但 abundance 语气更强"
+        },
+        {
+          "word": "scarcity",
+          "why_wrong": "scarcity of patience 语义相反"
+        },
+        {
+          "word": "number",
+          "why_wrong": "number of patience 搭配错误"
+        }
+      ],
+      "grading": [
+        "an abundance of 搭配",
+        "抽象名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你形容一位老师极其耐心。用 abundance 写一句英文。",
+      "answer": "She treats every student with an abundance of patience.",
+      "distractors": [],
+      "grading": [
+        "使用 abundance",
+        "an abundance of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

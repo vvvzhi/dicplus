@@ -1,0 +1,136 @@
+{
+  "headword": "defeat",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "政府在选举中被「击败」。正式表示战胜对手用哪个动词？",
+      "answer": "defeated",
+      "distractors": [
+        {
+          "word": "won",
+          "why_wrong": "won the election 是赢得选举，不接对手"
+        },
+        {
+          "word": "gained",
+          "why_wrong": "gained 是获得"
+        },
+        {
+          "word": "earned",
+          "why_wrong": "earned 是挣得"
+        }
+      ],
+      "grading": [
+        "是否答出 defeated",
+        "be defeated in 搭配",
+        "击败义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Napoleon was finally ____ in 1815.",
+      "answer": "defeated",
+      "distractors": [
+        {
+          "word": "beaten",
+          "why_wrong": "beaten 也可，但历史叙述常用 defeated"
+        },
+        {
+          "word": "won",
+          "why_wrong": "was won 不用于人"
+        },
+        {
+          "word": "lost",
+          "why_wrong": "was lost 语义不符"
+        }
+      ],
+      "grading": [
+        "be defeated 搭配",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你报道执政党在选举中落败。用 defeat 写一句英文。",
+      "answer": "The ruling party was defeated by a small margin.",
+      "distractors": [],
+      "grading": [
+        "使用 defeat",
+        "be defeated by 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这支球队在主场惨「败」。表示被击败的事实用哪个名词？",
+      "answer": "defeat",
+      "distractors": [
+        {
+          "word": "victory",
+          "why_wrong": "victory 是胜利，方向相反"
+        },
+        {
+          "word": "beat",
+          "why_wrong": "beat 作名词是节拍"
+        },
+        {
+          "word": "hit",
+          "why_wrong": "hit 是热门作品"
+        }
+      ],
+      "grading": [
+        "是否答出 defeat",
+        "suffer a defeat 搭配",
+        "失败义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He refused to admit ____ and tried again.",
+      "answer": "defeat",
+      "distractors": [
+        {
+          "word": "victory",
+          "why_wrong": "admit victory 语义相反"
+        },
+        {
+          "word": "beat",
+          "why_wrong": "admit beat 搭配错误"
+        },
+        {
+          "word": "loss",
+          "why_wrong": "admit loss 不如 admit defeat 固定"
+        }
+      ],
+      "grading": [
+        "admit defeat 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说球队承认输球并准备下赛季再来。用 defeat 写一句英文。",
+      "answer": "The players accepted defeat and promised to train harder.",
+      "distractors": [],
+      "grading": [
+        "使用 defeat",
+        "accept defeat 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

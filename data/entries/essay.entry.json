@@ -1,0 +1,162 @@
+{
+  "headword": "essay",
+  "pos_forms": [
+    {
+      "form": "essays",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈeseɪ/",
+    "amE": "/ˈeseɪ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "media and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a short piece of writing about a subject, especially one written by a student",
+      "definition_zh": "（学生的）作文、论文；散文",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "write an essay",
+          "an essay on",
+          "a short essay"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I have to write an essay on climate change by Friday.",
+          "zh": "我周五前要交一篇关于气候变化的作文。",
+          "context": "学校"
+        },
+        {
+          "en": "Her essay won first prize in the competition.",
+          "zh": "她的文章在比赛中获得一等奖。",
+          "context": "学校"
+        }
+      ],
+      "chunks": [
+        "write an essay",
+        "an essay on",
+        "a short essay",
+        "an essay competition"
+      ],
+      "translation_type": "近义词",
+      "note": "essay 多指学生写的议论文或散文，有明确论点；article 指发表在报刊上的文章；composition 更强调“作文练习”。",
+      "memory": {
+        "core_image": "作业本上密密麻麻的议论段落。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "an attempt to do something",
+      "definition_zh": "尝试、企图（书面）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "an essay in",
+          "make an essay"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The book is an essay in explaining modern art.",
+          "zh": "这本书是一次解释现代艺术的尝试。",
+          "context": "学术"
+        },
+        {
+          "en": "His first essay in politics ended in failure.",
+          "zh": "他初涉政坛的尝试以失败告终。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "an essay in",
+        "his first essay in"
+      ],
+      "translation_type": "近义词",
+      "note": "essay 在正式书面语中可表示“尝试、企图”（an essay in sth），相当于 attempt，但更文雅、少见。",
+      "memory": {
+        "core_image": "第一次试水，小心翼翼。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一篇议论文字，或一次尝试。",
+    "mnemonic": {
+      "text": "essay 与 assay（化验、尝试）同源：essayer 法语“试”，写文章也是一次“试笔”。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "article",
+        "composition",
+        "paper",
+        "attempt"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "essays",
+        "essayist"
+      ],
+      "root_affix": "法语 essai（尝试）"
+    },
+    "contrast": [
+      {
+        "with": "article",
+        "sense_id": "s1",
+        "distinction": "article 指发表在报刊上的文章；essay 多指学生作业式的议论文、散文，有明确论点。",
+        "l1_interference": "*I wrote an article for my homework.*（若指作业）-> I wrote an essay for my homework."
+      },
+      {
+        "with": "composition",
+        "sense_id": "s1",
+        "distinction": "composition 常指语言课上的“作文练习”，偏重写作训练；essay 更强调有论点、有结构的议论文章。",
+        "l1_interference": "*We had to write a composition about our holidays.*（可，但若要求议论）-> We had to write an essay about our holidays."
+      },
+      {
+        "with": "attempt",
+        "sense_id": "s2",
+        "distinction": "attempt 是“尝试”的通用词，口语书面都可用；essay 作“尝试”时非常正式、文雅（an essay in politics）。",
+        "l1_interference": "*His first attempt in politics ended in failure.*（可，但书面文雅说法）-> His first essay in politics ended in failure."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+2+3+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

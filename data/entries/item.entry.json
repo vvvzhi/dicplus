@@ -1,0 +1,164 @@
+{
+  "headword": "item",
+  "pos_forms": [
+    {
+      "form": "items",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈaɪtəm/",
+    "amE": "/ˈaɪtəm/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "objects and containers",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a single thing in a list, group, or set",
+      "definition_zh": "物品、项目（清单或一组中的一项）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "an item on the list",
+          "a single item",
+          "household items"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please check every item on the list.",
+          "zh": "请核对清单上的每一项。",
+          "context": "工作"
+        },
+        {
+          "en": "The shop sells household items such as towels and cups.",
+          "zh": "这家店卖毛巾、杯子等家居用品。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "an item on the list",
+        "a single item",
+        "household items",
+        "item by item"
+      ],
+      "translation_type": "近义词",
+      "note": "item 是“物品/条目”的通用词，可指清单上的一项或一件商品；article 作物品时更正式（articles of value）。",
+      "memory": {
+        "core_image": "清单上一行行打勾的条目。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a piece of news or a subject that is reported in the media",
+      "definition_zh": "（新闻）一条、一则报道",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a news item",
+          "an item of news",
+          "a small item"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There was a small news item about the accident.",
+          "zh": "有一则关于那起事故的短新闻。",
+          "context": "媒体"
+        },
+        {
+          "en": "The paper printed several items about the election.",
+          "zh": "报纸刊登了几则关于选举的报道。",
+          "context": "媒体"
+        }
+      ],
+      "chunks": [
+        "a news item",
+        "an item of news",
+        "a small item"
+      ],
+      "translation_type": "近义词",
+      "note": "item 在新闻语境中指“一则报道/一条消息”，常见 a news item、an item of news。",
+      "memory": {
+        "core_image": "报纸角落里的一小条短讯。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "清单上的一项，或一条短新闻。",
+    "mnemonic": {
+      "text": "item 就是“一项”：清单上的一项、新闻里的一条。item by item 逐项。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "thing",
+        "article",
+        "entry",
+        "piece"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "items",
+        "itemize"
+      ],
+      "root_affix": "拉丁 item（同样地）"
+    },
+    "contrast": [
+      {
+        "with": "article",
+        "sense_id": "s1",
+        "distinction": "item 是“物品/条目”的通用口语词（a shopping item）；article 作物品时更正式，多用于固定说法（articles of clothing, articles of value）。",
+        "l1_interference": "*Please do not leave items of value in your room.*（可，但公告常用 articles）-> Please do not leave articles of value in your room."
+      },
+      {
+        "with": "thing",
+        "sense_id": "s1",
+        "distinction": "thing 最口语、最泛；item 更强调“清单/一组中的一项”，更具体、更正式。",
+        "l1_interference": "*Check every thing on the list.* -> Check every item on the list."
+      },
+      {
+        "with": "article",
+        "sense_id": "s2",
+        "distinction": "新闻中的“一条”用 item（a news item）；article 指完整的一篇文章，篇幅更长。",
+        "l1_interference": "*There was a short article about the accident in the corner.*（若只是短讯）-> There was a short news item about the accident."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+2+4+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

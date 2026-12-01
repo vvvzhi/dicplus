@@ -1,0 +1,136 @@
+{
+  "headword": "song",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她为全班同学「唱」了一首歌。歌曲的通用词是哪个？",
+      "answer": "song",
+      "distractors": [
+        {
+          "word": "number",
+          "why_wrong": "number 指演出中的一个曲目"
+        },
+        {
+          "word": "music",
+          "why_wrong": "music 是不可数总称"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "sound 是声音"
+        }
+      ],
+      "grading": [
+        "是否答出 song",
+        "sing a song 搭配",
+        "歌曲义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This is my favourite ____ of all time.",
+      "answer": "song",
+      "distractors": [
+        {
+          "word": "music",
+          "why_wrong": "a favourite music 搭配错误"
+        },
+        {
+          "word": "number",
+          "why_wrong": "number 也可，但此处考查 song"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "sound 是声音"
+        }
+      ],
+      "grading": [
+        "favourite song 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你介绍一首自己很喜欢的流行歌。用 song 写一句英文。",
+      "answer": "This pop song always makes me feel happy.",
+      "distractors": [],
+      "grading": [
+        "使用 song",
+        "pop song 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "鸟儿的「鸣叫」把我吵醒了。鸟鸣、自然之声用哪个名词？",
+      "answer": "song",
+      "distractors": [
+        {
+          "word": "number",
+          "why_wrong": "number 与鸟鸣无关"
+        },
+        {
+          "word": "music",
+          "why_wrong": "music 是音乐总称"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "sound 太泛，不指鸣唱"
+        }
+      ],
+      "grading": [
+        "是否答出 song",
+        "the song of the birds 搭配",
+        "鸟鸣义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ____ of the birds woke me up.",
+      "answer": "song",
+      "distractors": [
+        {
+          "word": "number",
+          "why_wrong": "the number of the birds 是鸟的数量"
+        },
+        {
+          "word": "music",
+          "why_wrong": "the music of the birds 不地道"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "sound 也可，但此处考查 song"
+        }
+      ],
+      "grading": [
+        "the song of the birds 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你写清晨被鸟鸣唤醒。用 song 写一句英文。",
+      "answer": "I woke up to the song of birds outside my window.",
+      "distractors": [],
+      "grading": [
+        "使用 song",
+        "the song of birds 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "occasion",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这「一次」，他决定待在家里。表示某事发生的某次时候用哪个词？",
+      "answer": "occasion",
+      "distractors": [
+        {
+          "word": "event",
+          "why_wrong": "event 指事件本身，不指“某次时候”"
+        },
+        {
+          "word": "chance",
+          "why_wrong": "chance 是机会"
+        },
+        {
+          "word": "number",
+          "why_wrong": "number 是数字"
+        }
+      ],
+      "grading": [
+        "是否答出 occasion",
+        "on this occasion 搭配",
+        "时刻义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I have met her on several ____.",
+      "answer": "occasions",
+      "distractors": [
+        {
+          "word": "events",
+          "why_wrong": "on several events 搭配错误"
+        },
+        {
+          "word": "chances",
+          "why_wrong": "on several chances 搭配错误"
+        },
+        {
+          "word": "times",
+          "why_wrong": "times 也可，但此处考查 on several occasions"
+        }
+      ],
+      "grading": [
+        "on several occasions 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说自己偶尔会去健身房。用 occasion 写一句英文。",
+      "answer": "I go to the gym on occasion.",
+      "distractors": [],
+      "grading": [
+        "使用 occasion",
+        "on occasion 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "婚礼是全家人的重要「场合」。喜庆重要活动用哪个词？",
+      "answer": "occasion",
+      "distractors": [
+        {
+          "word": "event",
+          "why_wrong": "event 更中性，不强调仪式感"
+        },
+        {
+          "word": "chance",
+          "why_wrong": "chance 是机会"
+        },
+        {
+          "word": "item",
+          "why_wrong": "item 是物品"
+        }
+      ],
+      "grading": [
+        "是否答出 occasion",
+        "a special occasion 搭配",
+        "场合义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He only wears a suit on formal ____.",
+      "answer": "occasions",
+      "distractors": [
+        {
+          "word": "events",
+          "why_wrong": "on formal events 也可，但此处考查 occasions"
+        },
+        {
+          "word": "chances",
+          "why_wrong": "on formal chances 搭配错误"
+        },
+        {
+          "word": "times",
+          "why_wrong": "times 不如 occasions 强调场合"
+        }
+      ],
+      "grading": [
+        "formal occasions 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这件衣服只适合婚礼之类的场合。用 occasion 写一句英文。",
+      "answer": "This dress is only for special occasions like weddings.",
+      "distractors": [],
+      "grading": [
+        "使用 occasion",
+        "special occasions 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

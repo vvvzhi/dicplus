@@ -1,0 +1,166 @@
+{
+  "headword": "abundance",
+  "pos_forms": [
+    {
+      "form": "abundances",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əˈbʌndəns/",
+    "amE": "/əˈbʌndəns/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "amount and size",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a very large quantity of something; more than enough",
+      "definition_zh": "大量、充裕、丰富",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "an abundance of",
+          "in abundance",
+          "a great abundance of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The region has an abundance of fresh water.",
+          "zh": "这个地区有大量淡水。",
+          "context": "地理"
+        },
+        {
+          "en": "Fruit grows in abundance in this climate.",
+          "zh": "在这种气候下水果大量生长。",
+          "context": "农业"
+        }
+      ],
+      "chunks": [
+        "an abundance of",
+        "in abundance",
+        "a great abundance of"
+      ],
+      "translation_type": "近义词",
+      "note": "abundance 是 abundant 的名词，常用 an abundance of + 名词，或 in abundance（大量地）；与 scarcity 相对。",
+      "memory": {
+        "core_image": "果园里果实压弯了枝头。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a large amount of a quality, especially a good one",
+      "definition_zh": "（品质、情感的）丰富、充沛",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "an abundance of energy",
+          "with abundance of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She writes with an abundance of energy and humour.",
+          "zh": "她的写作充满活力与幽默。",
+          "context": "文学"
+        },
+        {
+          "en": "He showed an abundance of patience with the children.",
+          "zh": "他对孩子们表现出极大的耐心。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "an abundance of energy",
+        "an abundance of patience",
+        "with an abundance of"
+      ],
+      "translation_type": "近义词",
+      "note": "abundance 也可修饰抽象品质，表示“非常充沛”（an abundance of energy/patience），比 a lot of 正式得多。",
+      "memory": {
+        "core_image": "一个人像泉水一样往外冒精力。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "多到溢出来。",
+    "mnemonic": {
+      "text": "abundant（充裕的）→ abundance（充裕）。an abundance of = 大量的；in abundance = 大量地。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "plenty",
+        "profusion",
+        "wealth"
+      ],
+      "antonyms": [
+        "scarcity",
+        "shortage",
+        "lack"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "abundant",
+        "abundantly"
+      ],
+      "root_affix": "abundant + -ance"
+    },
+    "contrast": [
+      {
+        "with": "scarcity",
+        "sense_id": "s1",
+        "distinction": "abundance 是充裕，scarcity 是稀缺，反义。an abundance of water / water scarcity。",
+        "l1_interference": "*The scarcity of water in the north is huge, so we have too much.*（自相矛盾）-> The north has an abundance of water, not scarcity."
+      },
+      {
+        "with": "plenty",
+        "sense_id": "s1",
+        "distinction": "plenty 口语，常作代词或搭配 plenty of；abundance 更正式，多作名词 an abundance of / in abundance。",
+        "l1_interference": "*We have abundance of time.* -> We have plenty of time. / We have an abundance of time."
+      },
+      {
+        "with": "scarcity",
+        "sense_id": "s2",
+        "distinction": "品质“充沛”用 abundance（an abundance of energy）；scarcity 只用于物资不足，不修饰精力、耐心等。",
+        "l1_interference": "*He showed a scarcity of patience.*（若想说很有耐心）-> He showed an abundance of patience."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(4+2+4+3+2+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
