@@ -1,0 +1,174 @@
+{
+  "headword": "send away",
+  "pos_forms": [
+    {
+      "form": "sent away",
+      "tag": "past"
+    },
+    {
+      "form": "sent away",
+      "tag": "pp"
+    },
+    {
+      "form": "sends away",
+      "tag": "3sg"
+    },
+    {
+      "form": "sending away",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌsend əˈweɪ/",
+    "amE": "/ˌsend əˈweɪ/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B1"
+  },
+  "semantic_field": "movement and interaction",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to tell someone to leave, or to make someone go to another place",
+      "definition_zh": "打发走、送走（人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "send sb away",
+          "be sent away",
+          "send the children away"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The guard sent the reporters away from the gate.",
+          "zh": "保安把记者从门口打发走了。",
+          "context": "现场"
+        },
+        {
+          "en": "He was sent away to boarding school at the age of eight.",
+          "zh": "他八岁时被送去寄宿学校。",
+          "context": "成长"
+        }
+      ],
+      "chunks": [
+        "send sb away",
+        "be sent away",
+        "send away from"
+      ],
+      "translation_type": "近义词",
+      "note": "send sb away 可以是「赶走、不让留下」，也可以是「送到别处去」（如送去寄宿学校）。语气比 dismiss 温和，不一定含惩罚或解雇。",
+      "memory": {
+        "core_image": "一个人挥手示意，让另一个人离开这里。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "to write to a company or organization to ask them to send you something",
+      "definition_zh": "写信索取、邮寄索取",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "send away for sth",
+          "send away for a brochure",
+          "send away for information"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I sent away for a free travel brochure.",
+          "zh": "我写信索取了一份免费的旅游手册。",
+          "context": "日常"
+        },
+        {
+          "en": "You can send away for more information by post.",
+          "zh": "你可以邮寄索取更多信息。",
+          "context": "服务"
+        }
+      ],
+      "chunks": [
+        "send away for",
+        "send away for a brochure",
+        "send away for information"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项必须带 for：send away for sth。现在也可用于网上申请，但原义是邮寄索取。不要漏掉 for。",
+      "memory": {
+        "core_image": "把信封投进邮筒，等着对方寄回资料。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "把人或信件从这里「送出去」。",
+    "mnemonic": {
+      "text": "send（送）+ away（离开）：送走人是打发走；把请求送出去换回东西是 send away for。两个义项都是「从这里送出去」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "dismiss",
+        "send off",
+        "order off"
+      ],
+      "antonyms": [
+        "welcome",
+        "invite in"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "send + away（离开）"
+    },
+    "contrast": [
+      {
+        "with": "dismiss",
+        "sense_id": "s1",
+        "distinction": "dismiss 有正式的「解散、让离开」意味，也可指解雇；send away 更口语、更中性，只是让人离开或送去别处。老师下课让学生走用 dismiss，保安赶走记者用 send away。",
+        "l1_interference": "*The teacher sent away the class.*（不自然）→ The teacher dismissed the class."
+      },
+      {
+        "with": "send off",
+        "sense_id": "s1",
+        "distinction": "send off 可以是送行（send sb off at the airport），也可以是邮寄；send away 强调「打发走、使离开此地」。机场送别用 send off，赶走推销员用 send away。",
+        "l1_interference": "*We sent him away at the airport.*（想说送行）→ We saw him off at the airport. / We sent him off at the airport."
+      },
+      {
+        "with": "send for",
+        "sense_id": "s2",
+        "distinction": "send for 是「派人去叫某人来」（send for a doctor）；send away for 是「写信/邮寄索取某物」。方向相反：一个叫人来，一个把请求发出去。",
+        "l1_interference": "*I sent for a free brochure.*（想说索取）→ I sent away for a free brochure."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+3+2+4+4+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

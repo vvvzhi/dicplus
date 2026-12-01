@@ -1,0 +1,163 @@
+{
+  "headword": "reception",
+  "pos_forms": [
+    {
+      "form": "receptions",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈsepʃn/",
+    "amE": "/rɪˈsepʃn/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B1"
+  },
+  "semantic_field": "services and interaction",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the area in a hotel, office, or hospital where visitors arrive and are helped",
+      "definition_zh": "接待处、前台",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "at reception",
+          "the reception desk",
+          "leave a message at reception"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please leave your key at reception when you check out.",
+          "zh": "退房时请把钥匙留在前台。",
+          "context": "酒店"
+        },
+        {
+          "en": "Ask at reception if you need extra towels.",
+          "zh": "如果需要额外毛巾，请到前台问。",
+          "context": "酒店"
+        }
+      ],
+      "chunks": [
+        "at reception",
+        "reception desk",
+        "reception area"
+      ],
+      "translation_type": "近义词",
+      "note": "英式英语常说 at reception（不加 the），美式也常见 at the reception desk。不要与 receipt（收据）拼混，发音和拼写都不同。",
+      "memory": {
+        "core_image": "酒店大堂里一张写着 Reception 的柜台。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the way people react to something such as a play, book, or idea",
+      "definition_zh": "反响、反应",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "a warm reception",
+          "a cold reception",
+          "receive a good reception"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The new policy got a warm reception from the public.",
+          "zh": "这项新政策受到了公众的热烈欢迎。",
+          "context": "新闻"
+        },
+        {
+          "en": "Her proposal met with a cold reception.",
+          "zh": "她的提议遭到了冷遇。",
+          "context": "会议"
+        }
+      ],
+      "chunks": [
+        "a warm reception",
+        "a cold reception",
+        "meet with a reception"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项是抽象的「反响」，常与 warm/cold/friendly 搭配。与 receive（收到）同源，但 reception 不表示收到实物。",
+      "memory": {
+        "core_image": "台上讲完，台下有人鼓掌有人沉默。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "走进大门，先到前台被接待。",
+    "mnemonic": {
+      "text": "re-（回）+ cept（拿，同 receive）：接过来。前台把访客「接过来」，观众把作品「接过去」——接待处和反响都从「接」来。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "front desk",
+        "welcome",
+        "response",
+        "reaction"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "receive",
+        "receptionist"
+      ],
+      "root_affix": "re- + capere（拿）"
+    },
+    "contrast": [
+      {
+        "with": "receipt",
+        "sense_id": "s1",
+        "distinction": "reception 是前台/接待；receipt 是收据（购物后的小票）。发音相近但意思完全不同：在 reception 要 receipt 是两回事。",
+        "l1_interference": "*Can I have a reception for this purchase?* → Can I have a receipt for this purchase?"
+      },
+      {
+        "with": "reaction",
+        "sense_id": "s2",
+        "distinction": "reaction 是任何反应（化学反应、即时反应）；reception 专指对作品、想法、人的接受反响，语气更整体。电影上映后的整体评价用 reception，某人当场的表情是 reaction。",
+        "l1_interference": "*The movie got a good reaction from critics.*（可，但整体评价）→ The movie got a good reception from critics."
+      },
+      {
+        "with": "information",
+        "sense_id": "s1",
+        "distinction": "reception 是前台接待处（地方）；information desk/information 侧重提供信息的功能。有些地方两个词可互换，但 hotel reception 是固定说法，不说 *hotel information*。",
+        "l1_interference": "*Leave the key at information.*（若是酒店前台）→ Leave the key at reception."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(3+3+3+3+4+3)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

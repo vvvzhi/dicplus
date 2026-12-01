@@ -1,0 +1,136 @@
+{
+  "headword": "reception",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "退房时请把钥匙留在「前台」。酒店大堂的接待处用哪个词？",
+      "answer": "reception",
+      "distractors": [
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是收据，发音拼写相近但意思完全不同"
+        },
+        {
+          "word": "information",
+          "why_wrong": "information 侧重信息服务，酒店前台固定说 reception"
+        },
+        {
+          "word": "entrance",
+          "why_wrong": "entrance 是入口，不是接待处"
+        }
+      ],
+      "grading": [
+        "是否答出 reception",
+        "是否知道 at reception",
+        "是否与 receipt 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Ask at ____ if you need extra towels.",
+      "answer": "reception",
+      "distractors": [
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是收据，不是地方"
+        },
+        {
+          "word": "information",
+          "why_wrong": "酒店语境固定说 at reception"
+        },
+        {
+          "word": "service",
+          "why_wrong": "at service 不地道"
+        }
+      ],
+      "grading": [
+        "at reception 搭配",
+        "酒店语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你到酒店太早不能入住，把行李寄存在前台。用 reception 写一句英文。",
+      "answer": "We left our luggage at reception until the room was ready.",
+      "distractors": [],
+      "grading": [
+        "使用 reception",
+        "at reception 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这项新政策受到了公众的「热烈欢迎」。这里「反响」用哪个词？",
+      "answer": "reception",
+      "distractors": [
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是收据，与反响无关"
+        },
+        {
+          "word": "reaction",
+          "why_wrong": "reaction 是即时反应，整体反响更常用 reception"
+        },
+        {
+          "word": "reply",
+          "why_wrong": "reply 是回复，不表示整体反响"
+        }
+      ],
+      "grading": [
+        "是否答出 reception",
+        "是否知道 warm reception",
+        "是否与 reaction 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Her proposal met with a cold ____.",
+      "answer": "reception",
+      "distractors": [
+        {
+          "word": "reaction",
+          "why_wrong": "cold reaction 也可，但 cold reception 是更固定的搭配"
+        },
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是收据，完全不对"
+        },
+        {
+          "word": "response",
+          "why_wrong": "cold response 可用，但固定搭配常为 cold reception"
+        }
+      ],
+      "grading": [
+        "cold reception 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：新电影首映后口碑很好。用 reception 写一句英文。",
+      "answer": "The film received a warm reception from both critics and audiences.",
+      "distractors": [],
+      "grading": [
+        "使用 reception",
+        "warm reception 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

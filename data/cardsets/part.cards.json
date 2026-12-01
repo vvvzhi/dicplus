@@ -1,0 +1,201 @@
+{
+  "headword": "part",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我们那天有「一部分」时间在海滩度过。这里最通用的「部分」用哪个词？",
+      "answer": "part",
+      "distractors": [
+        {
+          "word": "aspect",
+          "why_wrong": "aspect 是抽象的面向，不是时间的一部分"
+        },
+        {
+          "word": "piece",
+          "why_wrong": "piece 多指实物的一块，时间的一部分用 part"
+        },
+        {
+          "word": "role",
+          "why_wrong": "role 是角色或作用，不表示一部分"
+        }
+      ],
+      "grading": [
+        "是否答出 part",
+        "是否知道 part of 搭配",
+        "是否与 aspect 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This chapter is the most important ____ of the book.",
+      "answer": "part",
+      "distractors": [
+        {
+          "word": "aspect",
+          "why_wrong": "aspect 是侧面，不是书的一个组成部分"
+        },
+        {
+          "word": "role",
+          "why_wrong": "role 是角色，不能指书的章节部分"
+        },
+        {
+          "word": "piece",
+          "why_wrong": "piece of the book 不自然，书的部分用 part"
+        }
+      ],
+      "grading": [
+        "part of the book 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：说这个项目你只负责其中一部分。用 part 写一句英文。",
+      "answer": "I am only responsible for part of the project.",
+      "distractors": [],
+      "grading": [
+        "使用 part",
+        "part of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她在学校话剧里「扮演」女王这个角色。这里「角色」用哪个词？",
+      "answer": "part",
+      "distractors": [
+        {
+          "word": "aspect",
+          "why_wrong": "aspect 是方面，不是戏剧角色"
+        },
+        {
+          "word": "piece",
+          "why_wrong": "piece 是一块/一件，不表示角色"
+        },
+        {
+          "word": "section",
+          "why_wrong": "section 是章节或区域，不表示角色"
+        }
+      ],
+      "grading": [
+        "是否答出 part",
+        "是否知道 play the part of",
+        "是否理解表演语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He was disappointed not to get the ____.",
+      "answer": "part",
+      "distractors": [
+        {
+          "word": "role",
+          "why_wrong": "role 也可，但 get the part 在试镜语境更常见"
+        },
+        {
+          "word": "aspect",
+          "why_wrong": "aspect 不是角色"
+        },
+        {
+          "word": "piece",
+          "why_wrong": "piece 不是角色"
+        }
+      ],
+      "grading": [
+        "get the part 搭配",
+        "试镜语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：朋友试镜成功，拿到了电影里的一个小角色。用 part 写一句英文。",
+      "answer": "She got a small part in the new film.",
+      "distractors": [],
+      "grading": [
+        "使用 part",
+        "get a part in 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "修车师傅给发动机订了一个新「零件」。这里「机器部件」用哪个词？",
+      "answer": "part",
+      "distractors": [
+        {
+          "word": "piece",
+          "why_wrong": "piece 泛指一块，不如 part 专指零件"
+        },
+        {
+          "word": "aspect",
+          "why_wrong": "aspect 是方面，与机器无关"
+        },
+        {
+          "word": "section",
+          "why_wrong": "section 是区域或章节，不是零件"
+        }
+      ],
+      "grading": [
+        "是否答出 part",
+        "是否知道 spare parts 搭配",
+        "是否理解机器零件语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Spare ____ for this model are hard to find.",
+      "answer": "parts",
+      "distractors": [
+        {
+          "word": "pieces",
+          "why_wrong": "spare pieces 不如 spare parts 地道"
+        },
+        {
+          "word": "aspects",
+          "why_wrong": "aspects 不是零件"
+        },
+        {
+          "word": "sections",
+          "why_wrong": "sections 不是零件"
+        }
+      ],
+      "grading": [
+        "spare parts 固定搭配",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：洗衣机坏了，维修人员说要换一个零件。用 part 写一句英文。",
+      "answer": "The repairman said we need to replace a part in the washing machine.",
+      "distractors": [],
+      "grading": [
+        "使用 part",
+        "replace a part 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

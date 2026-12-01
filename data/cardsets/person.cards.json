@@ -1,0 +1,71 @@
+{
+  "headword": "person",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "门票「每人」20 美元。这里「单个的人」用哪个词？",
+      "answer": "person",
+      "distractors": [
+        {
+          "word": "people",
+          "why_wrong": "per people 不成立，per 后接单数 person"
+        },
+        {
+          "word": "personal",
+          "why_wrong": "personal 是形容词「个人的」，不是名词"
+        },
+        {
+          "word": "human",
+          "why_wrong": "per human 不地道，固定说 per person"
+        }
+      ],
+      "grading": [
+        "是否答出 person",
+        "是否知道 per person 搭配",
+        "是否与 people 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She is the right ____ for the job.",
+      "answer": "person",
+      "distractors": [
+        {
+          "word": "people",
+          "why_wrong": "the right people 是复数，这里说一个人用 person"
+        },
+        {
+          "word": "personal",
+          "why_wrong": "personal 是形容词，不能作名词"
+        },
+        {
+          "word": "individual",
+          "why_wrong": "individual 语气过正式，不如 person 自然"
+        }
+      ],
+      "grading": [
+        "the right person for 搭配",
+        "单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：报告里说会议室最多容纳 30 人。用 person 写一句英文。",
+      "answer": "The meeting room can hold up to 30 persons.",
+      "distractors": [],
+      "grading": [
+        "使用 person/persons",
+        "容量表达",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

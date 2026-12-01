@@ -1,0 +1,185 @@
+{
+  "headword": "put",
+  "pos_forms": [
+    {
+      "form": "put",
+      "tag": "past"
+    },
+    {
+      "form": "put",
+      "tag": "pp"
+    },
+    {
+      "form": "puts",
+      "tag": "3sg"
+    },
+    {
+      "form": "putting",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/pʊt/",
+    "amE": "/pʊt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "movement and position",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to move something to a particular place or position",
+      "definition_zh": "放、把……放在",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "put sth on/in/into",
+          "put sth down",
+          "put sth away",
+          "put sth back"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She put the keys on the table.",
+          "zh": "她把钥匙放在桌上。",
+          "context": "日常"
+        },
+        {
+          "en": "He put his phone back in his pocket.",
+          "zh": "他把手机放回口袋。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "put sth on the table",
+        "put sth away",
+        "put sth back",
+        "put sth down"
+      ],
+      "translation_type": "近义词",
+      "note": "put 是最通用的「放」，必须带地点状语（put it on the table），不能只说 *put it*。set 强调摆好/设定，place 更正式。",
+      "memory": {
+        "core_image": "手把杯子稳稳放到桌面上。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to express something in words",
+      "definition_zh": "表达、说（某种方式）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "put it simply",
+          "put it this way",
+          "how to put it",
+          "put sth into words"
+        ]
+      },
+      "examples": [
+        {
+          "en": "To put it simply, we do not have enough money.",
+          "zh": "简单说，我们钱不够。",
+          "context": "解释"
+        },
+        {
+          "en": "I do not know how to put this, but we need to talk.",
+          "zh": "我不知道该怎么说，但我们需要谈谈。",
+          "context": "对话"
+        }
+      ],
+      "chunks": [
+        "to put it simply",
+        "put it this way",
+        "how to put it",
+        "put into words"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项里 put 不是物理上的放，而是「把意思摆出来」。固定说法很多：to put it simply, put it another way。中文「说白了」可对应 to put it simply。",
+      "memory": {
+        "core_image": "把一团想法整理成一句清楚的话说出来。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "手把东西放到一个明确的位置。",
+    "mnemonic": {
+      "text": "put 的核心是「放到某处」：放东西是物理位置，放话是把意思放到语言里。两个义项都是「安置」。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "place",
+        "set",
+        "lay",
+        "express"
+      ],
+      "antonyms": [
+        "remove",
+        "take"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 putian（推、放）"
+    },
+    "contrast": [
+      {
+        "with": "set",
+        "sense_id": "s1",
+        "distinction": "put 是通用的「放」；set 强调小心摆好位置或摆成某种状态（set the table, set the alarm）。随手放用 put，摆整齐/设定用 set。",
+        "l1_interference": "*She set her bag on the floor and left.*（也可，但随手放）→ She put her bag on the floor and left."
+      },
+      {
+        "with": "place",
+        "sense_id": "s1",
+        "distinction": "place 比 put 更正式、更小心，强调放在特定位置（place the book on the shelf carefully）。日常口语几乎都用 put。",
+        "l1_interference": "*He placed his phone on the sofa.*（过正式）→ He put his phone on the sofa."
+      },
+      {
+        "with": "lay",
+        "sense_id": "s1",
+        "distinction": "lay 强调「平放」（lay the baby on the bed），且过去式是 laid，容易与 lie 混淆；put 不强调姿势，只强调位置。平铺用 lay，普通放用 put。",
+        "l1_interference": "*She put the blanket flat on the grass.*（可，但平铺更自然）→ She laid the blanket flat on the grass."
+      },
+      {
+        "with": "say",
+        "sense_id": "s2",
+        "distinction": "say 是直接说出内容；put 在 to put it simply/how to put it 里是「表达、措辞」，强调表达方式而不只是说话。",
+        "l1_interference": "*How to say it... I think we should stop.* → How to put it... I think we should stop."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+4+1+4+3+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

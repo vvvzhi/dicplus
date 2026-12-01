@@ -1,0 +1,165 @@
+{
+  "headword": "rule",
+  "pos_forms": [
+    {
+      "form": "rules",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ruːl/",
+    "amE": "/ruːl/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "rules and authority",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "an official instruction that says what people are allowed or not allowed to do",
+      "definition_zh": "规则、规定",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "follow the rules",
+          "break the rules",
+          "school rules",
+          "against the rules"
+        ]
+      },
+      "examples": [
+        {
+          "en": "You must follow the rules of the library.",
+          "zh": "你必须遵守图书馆的规定。",
+          "context": "公共场所"
+        },
+        {
+          "en": "It is against the rules to use your phone during the exam.",
+          "zh": "考试期间使用手机是违规的。",
+          "context": "学校"
+        }
+      ],
+      "chunks": [
+        "follow the rules",
+        "break the rules",
+        "against the rules",
+        "a set of rules"
+      ],
+      "translation_type": "近义词",
+      "note": "rule 是具体的规则、规定，可以一条条列出来。更抽象的指导信念是 principle；国家层面的强制规范是 law。as a rule = 通常。",
+      "memory": {
+        "core_image": "墙上贴着一张写满「禁止…」的规则牌。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to have official control over a country or people",
+      "definition_zh": "统治、治理",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "rule a country",
+          "rule over",
+          "be ruled by"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The king ruled the country for more than forty years.",
+          "zh": "这位国王统治这个国家四十多年。",
+          "context": "历史"
+        },
+        {
+          "en": "At that time, the island was ruled by Spain.",
+          "zh": "那时这座岛屿由西班牙统治。",
+          "context": "历史"
+        }
+      ],
+      "chunks": [
+        "rule a country",
+        "rule over",
+        "be ruled by"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项是动词，指掌权统治。现代民主语境较少用 rule，多用 govern；rule 带有更强的权力色彩。",
+      "memory": {
+        "core_image": "国王坐在王座上，手握权杖。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一把尺子划出界线：线内可以，线外不行。",
+    "mnemonic": {
+      "text": "rule 本义是「直尺」，用尺子画线 → 划定边界 → 规则；拿尺子量天下 → 统治。两个义项都和「划定秩序」有关。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "regulation",
+        "law",
+        "principle",
+        "govern"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "ruler",
+        "ruling"
+      ],
+      "root_affix": "拉丁 regula（直尺、规则）"
+    },
+    "contrast": [
+      {
+        "with": "principle",
+        "sense_id": "s1",
+        "distinction": "rule 是具体的、可执行的规定（school rules, traffic rules）；principle 是抽象的原则、信念或原理（moral principles, scientific principles）。违反 rule 会被罚，违背 principle 是价值观问题。",
+        "l1_interference": "*Honesty is an important rule in our family.*（想说原则）→ Honesty is an important principle in our family."
+      },
+      {
+        "with": "law",
+        "sense_id": "s1",
+        "distinction": "law 是国家制定、有法律效力的法律；rule 可以是学校、公司、游戏的规定，范围更小、效力更低。闯红灯违法是 break the law，课堂上玩手机是 break the rules。",
+        "l1_interference": "*It is against the law to talk in the library.*（过重）→ It is against the rules to talk in the library."
+      },
+      {
+        "with": "govern",
+        "sense_id": "s2",
+        "distinction": "govern 是现代政治语境里的「治理、管理」，强调制度运作；rule 更强调权力控制，有时带独裁色彩。民主国家常说 govern，封建君主常说 rule。",
+        "l1_interference": "*The president rules the country democratically.*（不自然）→ The president governs the country."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+1+3+3+3)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

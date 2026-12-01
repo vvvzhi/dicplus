@@ -1,0 +1,136 @@
+{
+  "headword": "place",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这是个吃午饭的好「地方」。最通用的「地方」用哪个词？",
+      "answer": "place",
+      "distractors": [
+        {
+          "word": "space",
+          "why_wrong": "space 强调空间大小，不是「场所」"
+        },
+        {
+          "word": "location",
+          "why_wrong": "location 太正式，日常说好地方用 place"
+        },
+        {
+          "word": "area",
+          "why_wrong": "area 指区域范围，不如 place 泛指一个地点"
+        }
+      ],
+      "grading": [
+        "是否答出 place",
+        "是否知道 a place to do 搭配",
+        "是否与 space 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The wedding will take ____ in June.",
+      "answer": "place",
+      "distractors": [
+        {
+          "word": "part",
+          "why_wrong": "take part in 是参加，不是发生"
+        },
+        {
+          "word": "space",
+          "why_wrong": "take space 不表示发生"
+        },
+        {
+          "word": "location",
+          "why_wrong": "take location 不成立"
+        }
+      ],
+      "grading": [
+        "take place 固定搭配",
+        "表示发生/举行",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：推荐一个安静适合读书的地方。用 place 写一句英文。",
+      "answer": "The library is a quiet place to read and study.",
+      "distractors": [],
+      "grading": [
+        "使用 place",
+        "a place to do 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她在比赛中获得「第一名」。这里排名的「名次」用哪个词？",
+      "answer": "place",
+      "distractors": [
+        {
+          "word": "position",
+          "why_wrong": "position 也可，但比赛名次更常用 place"
+        },
+        {
+          "word": "part",
+          "why_wrong": "part 不是名次"
+        },
+        {
+          "word": "space",
+          "why_wrong": "space 不是名次"
+        }
+      ],
+      "grading": [
+        "是否答出 place",
+        "是否知道 in first place",
+        "排名语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The team dropped to third ____ after the loss.",
+      "answer": "place",
+      "distractors": [
+        {
+          "word": "position",
+          "why_wrong": "third position 也可，但体育语境更常用 place"
+        },
+        {
+          "word": "part",
+          "why_wrong": "third part 是第三部分，不是第三名"
+        },
+        {
+          "word": "level",
+          "why_wrong": "third level 是第三层级，不是名次"
+        }
+      ],
+      "grading": [
+        "third place 搭配",
+        "名次语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你在马拉松比赛中获得了第二名。用 place 写一句英文。",
+      "answer": "I finished in second place in the marathon.",
+      "distractors": [],
+      "grading": [
+        "使用 place",
+        "in second place 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

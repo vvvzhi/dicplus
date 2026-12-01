@@ -1,0 +1,117 @@
+{
+  "headword": "policeman",
+  "pos_forms": [
+    {
+      "form": "policemen",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/pəˈliːsmən/",
+    "amE": "/pəˈliːsmən/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "A2"
+  },
+  "semantic_field": "people and roles",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a male member of the police force",
+      "definition_zh": "男警察",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a policeman on duty",
+          "ask a policeman",
+          "policemen and policewomen"
+        ]
+      },
+      "examples": [
+        {
+          "en": "A policeman stopped the car and asked for the driver’s licence.",
+          "zh": "一名男警察拦下车，要求查看驾照。",
+          "context": "交通"
+        },
+        {
+          "en": "The little boy wants to be a policeman when he grows up.",
+          "zh": "那个小男孩长大想当警察。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a policeman on duty",
+        "ask a policeman"
+      ],
+      "translation_type": "近义词",
+      "note": "policeman 特指男警察。现代英语更常用中性的 police officer，不强调性别。复数注意是不规则的 policemen。",
+      "memory": {
+        "core_image": "穿制服的男警察站在路口指挥交通。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "制服、警帽、警徽——一个男警察。",
+    "mnemonic": {
+      "text": "police（警察）+ man（男人）：字面就是男警察。现代为了中性，多换成 police officer。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "police officer",
+        "cop"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "police + man"
+    },
+    "contrast": [
+      {
+        "with": "police officer",
+        "sense_id": "s1",
+        "distinction": "police officer 是中性说法，不分男女，是现代正式和日常都推荐的用词；policeman 只指男警察，现在使用频率下降。写简历、新闻、正式场合用 police officer。",
+        "l1_interference": "*She is a good policeman.* → She is a good police officer."
+      },
+      {
+        "with": "police",
+        "sense_id": "s1",
+        "distinction": "police 是警察这个群体或机构（the police are coming），policeman 是其中一个男成员。一个人用 policeman/police officer，整体用 police。",
+        "l1_interference": "*A police stopped me.* → A policeman stopped me. / A police officer stopped me."
+      },
+      {
+        "with": "guard",
+        "sense_id": "s1",
+        "distinction": "guard 是保安、守卫，不一定有执法权；policeman 是警察，有执法权力。商场门口的是 guard，路上查驾照的是 policeman。",
+        "l1_interference": "*The policeman at the mall checked my bag.*（若是保安）→ The security guard at the mall checked my bag."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 5,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+4+2+5+3+1)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

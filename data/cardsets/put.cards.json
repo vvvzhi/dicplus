@@ -1,0 +1,136 @@
+{
+  "headword": "put",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她把钥匙「放」在桌上。最通用的「放」用哪个动词？",
+      "answer": "put",
+      "distractors": [
+        {
+          "word": "set",
+          "why_wrong": "set 强调摆好或设定，随手放用 put"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place 更正式，日常口语用 put"
+        },
+        {
+          "word": "lay",
+          "why_wrong": "lay 强调平放，钥匙放桌上用 put"
+        }
+      ],
+      "grading": [
+        "是否答出 put",
+        "是否知道 put sth on 搭配",
+        "是否与 set/place 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ his phone back in his pocket.",
+      "answer": "put",
+      "distractors": [
+        {
+          "word": "set",
+          "why_wrong": "set 强调摆放/设定，放回口袋用 put"
+        },
+        {
+          "word": "placed",
+          "why_wrong": "placed 过于正式，日常用 put"
+        },
+        {
+          "word": "laid",
+          "why_wrong": "laid 强调平放，手机放口袋不是平放"
+        }
+      ],
+      "grading": [
+        "put back 搭配",
+        "过去式 put（不规则不变）",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你进门把外套挂好，把包放椅子上。用 put 写一句英文。",
+      "answer": "I put my coat on the hook and put my bag on the chair.",
+      "distractors": [],
+      "grading": [
+        "使用 put",
+        "put sth on 搭配",
+        "地点状语完整"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「简单说」，我们钱不够。这里「表达、说」用哪个固定表达（to ____ it simply）？",
+      "answer": "put",
+      "distractors": [
+        {
+          "word": "say",
+          "why_wrong": "to say it simply 不如 to put it simply 地道"
+        },
+        {
+          "word": "set",
+          "why_wrong": "set it simply 不成立"
+        },
+        {
+          "word": "make",
+          "why_wrong": "make it simply 不成立"
+        }
+      ],
+      "grading": [
+        "是否答出 put",
+        "是否知道 to put it simply",
+        "固定表达"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I do not know how to ____ this, but we need to talk.",
+      "answer": "put",
+      "distractors": [
+        {
+          "word": "say",
+          "why_wrong": "how to say this 也可，但 how to put this 更地道"
+        },
+        {
+          "word": "tell",
+          "why_wrong": "how to tell this 结构不对，tell 要接人"
+        },
+        {
+          "word": "speak",
+          "why_wrong": "how to speak this 不成立"
+        }
+      ],
+      "grading": [
+        "how to put it 搭配",
+        "句子自然",
+        "表达困难的语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：解释一个复杂问题时，你想换个说法让对方更容易懂。用 put 写一句英文。",
+      "answer": "Let me put it another way so it is easier to understand.",
+      "distractors": [],
+      "grading": [
+        "使用 put",
+        "put it another way 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

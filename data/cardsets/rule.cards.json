@@ -1,0 +1,136 @@
+{
+  "headword": "rule",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "考试期间使用手机是「违规的」。这里「规则、规定」用哪个词？",
+      "answer": "rule",
+      "distractors": [
+        {
+          "word": "principle",
+          "why_wrong": "principle 是抽象原则，不是具体的考试规定"
+        },
+        {
+          "word": "law",
+          "why_wrong": "law 是国家法律，考场规定用 rule"
+        },
+        {
+          "word": "order",
+          "why_wrong": "order 是命令或秩序，不是规定条文"
+        }
+      ],
+      "grading": [
+        "是否答出 rule",
+        "是否知道 against the rules",
+        "是否与 principle/law 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "You must follow the ____ of the library.",
+      "answer": "rules",
+      "distractors": [
+        {
+          "word": "principles",
+          "why_wrong": "principles 是抽象原则，图书馆具体规定用 rules"
+        },
+        {
+          "word": "laws",
+          "why_wrong": "laws 是法律，图书馆规定没到法律层面"
+        },
+        {
+          "word": "orders",
+          "why_wrong": "orders 是命令，不是规章"
+        }
+      ],
+      "grading": [
+        "follow the rules 搭配",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：提醒新同事办公室里不能吃带气味的食物，这是规定。用 rule 写一句英文。",
+      "answer": "There is a rule against eating strong-smelling food in the office.",
+      "distractors": [],
+      "grading": [
+        "使用 rule",
+        "a rule against 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这位国王「统治」这个国家四十多年。这里「统治」用哪个动词？",
+      "answer": "rule",
+      "distractors": [
+        {
+          "word": "govern",
+          "why_wrong": "govern 也可，但君主语境更常用 rule"
+        },
+        {
+          "word": "control",
+          "why_wrong": "control 是控制，不是统治国家"
+        },
+        {
+          "word": "manage",
+          "why_wrong": "manage 是管理企业/事务，不用于统治国家"
+        }
+      ],
+      "grading": [
+        "是否答出 rule",
+        "是否理解统治语境",
+        "是否与 govern 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The king used to ____ the country with absolute power.",
+      "answer": "rule",
+      "distractors": [
+        {
+          "word": "manage",
+          "why_wrong": "manage 管理企业或事务，不用于统治国家"
+        },
+        {
+          "word": "control",
+          "why_wrong": "control 强调控制，不是正式统治"
+        },
+        {
+          "word": "lead",
+          "why_wrong": "lead 是领导、带领，不含统治的权力意味"
+        }
+      ],
+      "grading": [
+        "rule a country 搭配",
+        "动词原形（used to 后）",
+        "统治语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：历史课上描述某王朝统治某地区超过两个世纪。用 rule 写一句英文。",
+      "answer": "The dynasty continued to rule the region for over two centuries.",
+      "distractors": [],
+      "grading": [
+        "使用 rule/ruled",
+        "rule + 地区/国家",
+        "句子表达统治时长"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

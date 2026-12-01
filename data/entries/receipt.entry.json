@@ -1,13 +1,19 @@
 {
   "headword": "receipt",
   "pos_forms": [
-    { "form": "receipts", "tag": "pl" }
+    {
+      "form": "receipts",
+      "tag": "pl"
+    }
   ],
   "phonetics": {
     "brE": "/rɪˈsiːt/",
     "amE": "/rɪˈsiːt/"
   },
-  "frequency": { "band": "top3000", "cefr": "B1" },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
   "semantic_field": "money and trade",
   "senses": [
     {
@@ -16,8 +22,17 @@
       "is_prototype": true,
       "definition_en": "a piece of paper that proves you have paid for something",
       "definition_zh": "收据；（证明已付款的）小票",
-      "register": ["中性"],
-      "grammar": { "countability": "可数", "colligation": ["keep the receipt", "ask for a receipt", "a receipt for sth"] },
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "keep the receipt",
+          "ask for a receipt",
+          "a receipt for sth"
+        ]
+      },
       "examples": [
         {
           "en": "Keep the receipt in case you want to return the shoes.",
@@ -30,7 +45,11 @@
           "context": "结账"
         }
       ],
-      "chunks": ["keep the receipt", "ask for a receipt", "a receipt for sth"],
+      "chunks": [
+        "keep the receipt",
+        "ask for a receipt",
+        "a receipt for sth"
+      ],
       "translation_type": "近义词",
       "note": "拼写有陷阱：中间的 p 不发音，读 /rɪˈsiːt/，和 deception 的 p 一样是拉丁词留下来的。写成 *reciept* 是最常见的拼错。"
     },
@@ -39,8 +58,17 @@
       "pos": "n.",
       "definition_en": "the act of getting something that has been sent or paid",
       "definition_zh": "收到、接收（正式用语，常见于 on receipt of）",
-      "register": ["正式", "术语"],
-      "grammar": { "countability": "不可数", "colligation": ["on receipt of sth", "acknowledge receipt of sth"] },
+      "register": [
+        "正式",
+        "术语"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "on receipt of sth",
+          "acknowledge receipt of sth"
+        ]
+      },
       "examples": [
         {
           "en": "The goods will be dispatched on receipt of payment.",
@@ -53,7 +81,11 @@
           "context": "正式函件"
         }
       ],
-      "chunks": ["on receipt of", "acknowledge receipt of", "upon receipt"],
+      "chunks": [
+        "on receipt of",
+        "acknowledge receipt of",
+        "upon receipt"
+      ],
       "translation_type": "近义词",
       "note": "这条义项不可数，不加 a。中文「收到」是动词，英文这里用名词搭配介词：on receipt of = 一收到……就。"
     },
@@ -62,8 +94,17 @@
       "pos": "n.",
       "definition_en": "the money that a business has taken in over a period",
       "definition_zh": "（一段时间的）进账、收入款项（常用复数）",
-      "register": ["术语"],
-      "grammar": { "countability": "可数", "colligation": ["常用复数 receipts", "cash receipts", "total receipts"] },
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "常用复数 receipts",
+          "cash receipts",
+          "total receipts"
+        ]
+      },
       "examples": [
         {
           "en": "Cash receipts were up 8% on last year.",
@@ -71,7 +112,11 @@
           "context": "财报"
         }
       ],
-      "chunks": ["cash receipts", "total receipts", "receipts and payments"],
+      "chunks": [
+        "cash receipts",
+        "total receipts",
+        "receipts and payments"
+      ],
       "translation_type": "近义词",
       "note": "指「实际收到的钱」，与 sales（销售额）不同：卖了但没收到钱，不算 receipts。这条义项几乎只用复数。"
     }
@@ -84,10 +129,15 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["slip", "proof of purchase"],
+      "synonyms": [
+        "slip",
+        "proof of purchase"
+      ],
       "antonyms": [],
       "hyponyms": [],
-      "derivatives": ["receipts"],
+      "derivatives": [
+        "receipts"
+      ],
       "root_affix": "re-（回）+ -ceipt（拉丁 receptus，同 receive 的 cep-「拿取」）"
     },
     "contrast": [
@@ -125,6 +175,12 @@
         "sense_id": "s3",
         "distinction": "receipts 是「实际收到的款项」（现金流入，财报里用复数），income 是「收入」这个净额概念，涉及成本与期间。中文「收入」一个词，所以指当天收到的现金只能说 the day's receipts。",
         "l1_interference": "*The shop's income for the day was 5,000 yuan.* （指当天收到的现金）→ The shop's receipts for the day were 5,000 yuan."
+      },
+      {
+        "with": "reception",
+        "sense_id": "s1",
+        "distinction": "receipt 是收据、小票（购物凭证）；reception 是酒店/办公室前台或反响。发音拼写相近但完全不同。",
+        "l1_interference": "*Can I have a reception for this purchase?* → Can I have a receipt for this purchase?"
       }
     ],
     "difficulty": {

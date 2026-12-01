@@ -1,0 +1,71 @@
+{
+  "headword": "raffle",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "学校举办了一次「卖票抽奖」为新书筹款。这里用哪个词？",
+      "answer": "raffle",
+      "distractors": [
+        {
+          "word": "drawing",
+          "why_wrong": "drawing 更泛，卖票筹款这种活动更常用 raffle"
+        },
+        {
+          "word": "lottery",
+          "why_wrong": "lottery 通常是官方/大规模彩票，学校筹款用 raffle"
+        },
+        {
+          "word": "competition",
+          "why_wrong": "competition 是比赛，靠能力而不是随机抽票"
+        }
+      ],
+      "grading": [
+        "是否答出 raffle",
+        "是否知道 hold a raffle",
+        "是否与 lottery 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I won a bicycle in the ____.",
+      "answer": "raffle",
+      "distractors": [
+        {
+          "word": "lottery",
+          "why_wrong": "lottery 也可赢奖，但小型活动抽奖更常说 raffle"
+        },
+        {
+          "word": "competition",
+          "why_wrong": "competition 靠能力赢，不是抽奖"
+        },
+        {
+          "word": "drawing",
+          "why_wrong": "drawing 也可，但 raffle 更明确是卖票抽奖"
+        }
+      ],
+      "grading": [
+        "win in a raffle 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：社区活动上有人卖抽奖券，中奖可以拿礼品篮。用 raffle 写一句英文。",
+      "answer": "They are selling raffle tickets at the community event for a gift basket.",
+      "distractors": [],
+      "grading": [
+        "使用 raffle",
+        "raffle tickets 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

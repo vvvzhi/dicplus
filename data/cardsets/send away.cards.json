@@ -1,0 +1,136 @@
+{
+  "headword": "send away",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "保安把记者从门口「打发走」了。这里用哪个短语？",
+      "answer": "send away",
+      "distractors": [
+        {
+          "word": "send off",
+          "why_wrong": "send off 是送行或邮寄，不是打发走"
+        },
+        {
+          "word": "send for",
+          "why_wrong": "send for 是派人去叫来，方向相反"
+        },
+        {
+          "word": "send back",
+          "why_wrong": "send back 是送回原处，不是赶走"
+        }
+      ],
+      "grading": [
+        "是否答出 send away",
+        "是否理解为打发走",
+        "是否与 send for 区分方向"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The guard ____ the reporters from the gate.",
+      "answer": "sent away",
+      "distractors": [
+        {
+          "word": "sent off",
+          "why_wrong": "sent off 是送行/寄出，不是赶走"
+        },
+        {
+          "word": "sent for",
+          "why_wrong": "sent for 是叫人来，方向相反"
+        },
+        {
+          "word": "sent back",
+          "why_wrong": "sent back 是送回，不是从门口赶走"
+        }
+      ],
+      "grading": [
+        "send sb away 搭配",
+        "过去式 sent away",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你在店里忙，礼貌地让推销员离开。用 send away 写一句英文。",
+      "answer": "The manager politely sent the salesperson away.",
+      "distractors": [],
+      "grading": [
+        "使用 send away",
+        "send sb away 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我想写信索取一份免费的旅游手册。「邮寄索取」这个短语怎么说（要带 for）？",
+      "answer": "send away for",
+      "distractors": [
+        {
+          "word": "send away to",
+          "why_wrong": "send away to 不表示索取，要用 send away for"
+        },
+        {
+          "word": "send for",
+          "why_wrong": "send for 是叫人来，不是索取资料"
+        },
+        {
+          "word": "send off for",
+          "why_wrong": "send off for 也可，但本题目标是 send away for"
+        }
+      ],
+      "grading": [
+        "是否答出 send away for",
+        "是否知道 for 表示索取对象",
+        "固定搭配"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I ____ a free travel brochure.",
+      "answer": "sent away for",
+      "distractors": [
+        {
+          "word": "sent for",
+          "why_wrong": "sent for 是派人叫来，不是邮寄索取"
+        },
+        {
+          "word": "sent away to",
+          "why_wrong": "sent away to 缺少 for，不表示索取"
+        },
+        {
+          "word": "sent off",
+          "why_wrong": "sent off 是寄出，没表达索取"
+        }
+      ],
+      "grading": [
+        "send away for 搭配",
+        "过去式 sent away for",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你想拿到产品目录，决定邮寄申请。用 send away 写一句英文。",
+      "answer": "You can send away for a product catalogue on their website.",
+      "distractors": [],
+      "grading": [
+        "使用 send away for",
+        "搭配正确",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "policeman",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "一名「男警察」拦下车检查驾照。这里指男警察用哪个词？",
+      "answer": "policeman",
+      "distractors": [
+        {
+          "word": "police officer",
+          "why_wrong": "police officer 是中性说法，也对，但本题强调男警察这个词"
+        },
+        {
+          "word": "police",
+          "why_wrong": "police 是群体/机构，不能说 a police"
+        },
+        {
+          "word": "guard",
+          "why_wrong": "guard 是保安，不是警察"
+        }
+      ],
+      "grading": [
+        "是否答出 policeman",
+        "是否知道 a policeman",
+        "是否与 police 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "A ____ stopped the car and asked for the driver’s licence.",
+      "answer": "policeman",
+      "distractors": [
+        {
+          "word": "police",
+          "why_wrong": "a police 不成立，police 是集合名词"
+        },
+        {
+          "word": "guard",
+          "why_wrong": "guard 通常没有路上查驾照的执法权"
+        },
+        {
+          "word": "officer",
+          "why_wrong": "单说 officer 太泛，可指军官等"
+        }
+      ],
+      "grading": [
+        "a policeman 搭配",
+        "名词位置",
+        "交通语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：小孩在路上迷路了，向一位男警察求助。用 policeman 写一句英文。",
+      "answer": "The lost child asked a policeman for help.",
+      "distractors": [],
+      "grading": [
+        "使用 policeman",
+        "a policeman 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

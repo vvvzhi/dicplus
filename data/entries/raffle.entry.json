@@ -1,0 +1,121 @@
+{
+  "headword": "raffle",
+  "pos_forms": [
+    {
+      "form": "raffles",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈræfl/",
+    "amE": "/ˈræfl/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "events and chance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "an activity in which people buy tickets for a chance to win a prize",
+      "definition_zh": "抽奖（通常卖票）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "buy a raffle ticket",
+          "hold a raffle",
+          "win a raffle",
+          "raffle prize"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The school held a raffle to raise money for new books.",
+          "zh": "学校举办了一次抽奖活动，为买新书筹款。",
+          "context": "学校活动"
+        },
+        {
+          "en": "I won a bicycle in the raffle.",
+          "zh": "我在抽奖中赢了一辆自行车。",
+          "context": "活动"
+        }
+      ],
+      "chunks": [
+        "buy a raffle ticket",
+        "hold a raffle",
+        "raffle prize",
+        "win in a raffle"
+      ],
+      "translation_type": "近义词",
+      "note": "raffle 通常指卖票抽奖，常见于慈善、学校、社区活动。drawing 在美式英语里也可指抽奖，但更泛；lottery 通常是规模更大、带官方性质的彩票。",
+      "memory": {
+        "core_image": "撕下票根丢进抽奖箱。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一群人拿着小票，等着主持人从箱子里抽出号码。",
+    "mnemonic": {
+      "text": "raffle 的画面就是「买票 + 摇箱抽奖」。看到 charity raffle、raffle ticket，就知道是卖票那种抽奖，不是随手抽签。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "drawing",
+        "lottery",
+        "draw"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古法语 rafle（抢、一扫而空）"
+    },
+    "contrast": [
+      {
+        "with": "drawing",
+        "sense_id": "s1",
+        "distinction": "drawing 是美式英语里较泛的「抽奖」；raffle 通常特指卖票抽奖，尤其是慈善或社区募资。卖票筹款用 raffle，活动现场随机抽礼品可用 drawing。",
+        "l1_interference": "*We bought a drawing ticket for charity.* → We bought a raffle ticket for charity."
+      },
+      {
+        "with": "lottery",
+        "sense_id": "s1",
+        "distinction": "lottery 通常规模更大、官方或商业性质更强（national lottery）；raffle 多是小规模、社区或慈善活动。买彩票中大奖是 lottery，学校义卖抽奖是 raffle。",
+        "l1_interference": "*The school held a lottery to raise money.*（语气过重）→ The school held a raffle to raise money."
+      },
+      {
+        "with": "draw",
+        "sense_id": "s1",
+        "distinction": "draw 可以指抽签动作或比赛抽签（the draw for the cup）；raffle 是卖票赢奖的活动。足球杯赛抽签用 draw，慈善卖票赢礼物用 raffle。",
+        "l1_interference": "*We held a draw to raise money for charity.*（不如 raffle 明确）→ We held a raffle to raise money for charity."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(4+3+3+2+3+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
