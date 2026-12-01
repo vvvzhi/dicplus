@@ -1,0 +1,221 @@
+{
+  "headword": "last",
+  "pos_forms": [
+    {
+      "form": "lasted",
+      "tag": "past"
+    },
+    {
+      "form": "lasted",
+      "tag": "pp"
+    },
+    {
+      "form": "lasting",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/lɑːst/",
+    "amE": "/læst/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "time and sequence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "coming after all others in order or time; final",
+      "definition_zh": "最后的、最末的（顺序或时间上排在最后）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "the last train",
+          "the last day",
+          "last but not least"
+        ]
+      },
+      "examples": [
+        {
+          "en": "This is the last train to the city tonight.",
+          "zh": "这是今晚开往市区的最后一班列车。",
+          "context": "车站"
+        },
+        {
+          "en": "The last chapter of the book explains the method.",
+          "zh": "全书最后一章讲解这个方法。",
+          "context": "阅读"
+        }
+      ],
+      "chunks": [
+        "the last train",
+        "the last day",
+        "the last chance",
+        "last but not least"
+      ],
+      "translation_type": "近义词",
+      "note": "last 是最口语的“最后”；final 更正式，多修饰阶段、结果、决定（the final decision）。",
+      "memory": {
+        "core_image": "站台时刻表上最后一行的车次。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "most recent; the one immediately before now",
+      "definition_zh": "上一个的、最近的（刚过去的那个）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "last week",
+          "last night",
+          "last year"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I saw her last Friday at the market.",
+          "zh": "我上个星期五在市场见过她。",
+          "context": "日常"
+        },
+        {
+          "en": "Last winter was unusually warm.",
+          "zh": "去年冬天异常暖和。",
+          "context": "天气"
+        }
+      ],
+      "chunks": [
+        "last week",
+        "last night",
+        "last year",
+        "last time"
+      ],
+      "translation_type": "近义词",
+      "note": "last week 指“刚过去的那一周”，不加 the、不加 on；the last week 才是“最近这一周”。中文“上周”不能写成 in last week。",
+      "memory": {
+        "core_image": "日历上已经翻过去的那一页。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to continue for a period of time",
+      "definition_zh": "持续、维持（一段时间）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "last two hours",
+          "last until May",
+          "last for ages"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The meeting lasted three hours.",
+          "zh": "会议持续了三个小时。",
+          "context": "职场"
+        },
+        {
+          "en": "The pain lasted for several days.",
+          "zh": "疼痛持续了好几天。",
+          "context": "健康"
+        }
+      ],
+      "chunks": [
+        "last two hours",
+        "last for ages",
+        "last until"
+      ],
+      "translation_type": "近义词",
+      "note": "last 只说“持续了多久”，不能接明确的结束时间点；要说“一直演到五月”用 run until May。",
+      "memory": {
+        "core_image": "沙漏里还在往下漏的沙。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "排在最后的那一个，或一直持续下去。",
+    "mnemonic": {
+      "text": "last 与 late 同族：最迟出现的那一个，就是最后一个。last week 是“最近过去的那一周”，last 作动词则是“一直延续”。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "final",
+        "ultimate",
+        "continue"
+      ],
+      "antonyms": [
+        "first",
+        "initial"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "lasting",
+        "lastly"
+      ],
+      "root_affix": "古英语 latost（最迟）"
+    },
+    "contrast": [
+      {
+        "with": "final",
+        "sense_id": "s1",
+        "distinction": "last 更口语、更通用（the last day）；final 更正式，常修饰阶段、结果、决定（the final stage, the final decision）。",
+        "l1_interference": "*We are now in the last stage of the project.*（正式文本）-> We are now in the final stage of the project."
+      },
+      {
+        "with": "first",
+        "sense_id": "s1",
+        "distinction": "last 是最后一个，first 是第一个，反义。the last day / the first day。",
+        "l1_interference": "*He was the first to leave and the first to arrive.*（想说“最后走”）-> He was the last to leave and the first to arrive."
+      },
+      {
+        "with": "run",
+        "sense_id": "s3",
+        "distinction": "last 只说“持续了多久”（lasted two hours），不接结束时间点；run 说“在某个档期内持续上演、持续有效”（The play runs until May）。",
+        "l1_interference": "*The play lasts until May.*（想说到五月都演）-> The play runs until May."
+      },
+      {
+        "with": "next",
+        "sense_id": "s2",
+        "distinction": "last week 是“刚过去的那一周”，next week 是“即将到来的那一周”，方向相反；两者都不加 the、不加介词。",
+        "l1_interference": "*I will visit my parents in last week.*（上周已发生）-> I visited my parents last week."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+2+2+4+4+4)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

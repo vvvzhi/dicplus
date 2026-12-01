@@ -1,0 +1,166 @@
+{
+  "headword": "structure",
+  "pos_forms": [
+    {
+      "form": "structures",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈstrʌktʃə(r)/",
+    "amE": "/ˈstrʌktʃər/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "composition and parts",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the way in which the parts of something are arranged or organized",
+      "definition_zh": "结构、构造（各部分如何组合排列）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "the structure of sth",
+          "a simple structure",
+          "social structure"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The structure of the essay is easy to follow.",
+          "zh": "这篇文章的结构很好懂。",
+          "context": "写作"
+        },
+        {
+          "en": "Family structure has changed in the past fifty years.",
+          "zh": "过去五十年里家庭结构发生了变化。",
+          "context": "社会"
+        }
+      ],
+      "chunks": [
+        "the structure of sth",
+        "a simple structure",
+        "social structure",
+        "sentence structure"
+      ],
+      "translation_type": "近义词",
+      "note": "structure 强调“各部分怎么组织起来”；composition 强调“由哪些成分构成”，问的是成分本身。",
+      "memory": {
+        "core_image": "一张标出梁和柱的房屋剖面图。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a building or other object that has been built from several parts",
+      "definition_zh": "建筑物、构造物（由多个部分搭起来的东西）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a wooden structure",
+          "a huge structure",
+          "the structure was built"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The bridge is a steel structure over 200 metres long.",
+          "zh": "这座桥是长达两百多米的钢结构。",
+          "context": "工程"
+        },
+        {
+          "en": "A wooden structure stood at the edge of the field.",
+          "zh": "田野边立着一座木结构建筑。",
+          "context": "乡村"
+        }
+      ],
+      "chunks": [
+        "a wooden structure",
+        "a steel structure",
+        "a huge structure"
+      ],
+      "translation_type": "近义词",
+      "note": "structure 指建筑物时偏工程、技术说法（a steel structure）；building 是普通日常用词，指能住人、办事的房子。",
+      "memory": {
+        "core_image": "跨在河上的钢架桥。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "梁柱搭起来的样子，或搭好的那个东西。",
+    "mnemonic": {
+      "text": "struct（建造）+ -ure（名词）→ 建造出来的方式与成果：structure。同根 construct（建造）、instruct（在脑中搭建）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "framework",
+        "organization",
+        "building"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "structural",
+        "structured",
+        "restructure"
+      ],
+      "root_affix": "拉丁 struere（堆建）"
+    },
+    "contrast": [
+      {
+        "with": "composition",
+        "sense_id": "s1",
+        "distinction": "structure 强调“各部分如何组织”（the structure of the essay）；composition 强调“由哪些成分构成”（the composition of the soil）。",
+        "l1_interference": "*The composition of the essay is easy to follow.*（说组织方式）-> The structure of the essay is easy to follow."
+      },
+      {
+        "with": "pattern",
+        "sense_id": "s1",
+        "distinction": "structure 指内部各部分的组织方式；pattern 指可观察的重复图形或规律（a pattern of behaviour），不涉及支撑关系。",
+        "l1_interference": "*The pattern of the building is made of steel and glass.*（说建造方式）-> The structure of the building is made of steel and glass."
+      },
+      {
+        "with": "building",
+        "sense_id": "s2",
+        "distinction": "structure 指建筑物时偏工程、技术说法（a steel structure）；building 是日常用词，指能住人、办事的房子。",
+        "l1_interference": "*The bridge is a steel building over 200 metres long.* -> The bridge is a steel structure over 200 metres long."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+3+4+3+3+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

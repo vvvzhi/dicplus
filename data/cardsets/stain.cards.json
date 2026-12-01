@@ -1,0 +1,136 @@
+{
+  "headword": "stain",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他衬衫上有一块咖啡「渍」。表示难洗掉的脏痕用哪个词？",
+      "answer": "stain",
+      "distractors": [
+        {
+          "word": "spot",
+          "why_wrong": "spot 只是小圆点或斑点"
+        },
+        {
+          "word": "mark",
+          "why_wrong": "mark 太泛，不一定是脏痕"
+        },
+        {
+          "word": "dirt",
+          "why_wrong": "dirt 是灰尘污物本身"
+        }
+      ],
+      "grading": [
+        "是否答出 stain",
+        "a coffee stain 搭配",
+        "污渍义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This detergent removes tough ____.",
+      "answer": "stains",
+      "distractors": [
+        {
+          "word": "spots",
+          "why_wrong": "spots 指斑点，不强调难洗"
+        },
+        {
+          "word": "marks",
+          "why_wrong": "marks 太泛"
+        },
+        {
+          "word": "dirts",
+          "why_wrong": "dirt 不可数"
+        }
+      ],
+      "grading": [
+        "tough stains 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这件衬衫上的污渍怎么洗都洗不掉。用 stain 写一句英文。",
+      "answer": "I cannot get this stain out of my shirt.",
+      "distractors": [],
+      "grading": [
+        "使用 stain",
+        "get a stain out 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "葡萄酒把桌布「染上了色」。表示留下洗不掉的印子用哪个动词？",
+      "answer": "stain",
+      "distractors": [
+        {
+          "word": "dirty",
+          "why_wrong": "dirty 只是弄脏，擦一下就掉"
+        },
+        {
+          "word": "damage",
+          "why_wrong": "damage 是损坏"
+        },
+        {
+          "word": "ruin",
+          "why_wrong": "ruin 是彻底毁掉"
+        }
+      ],
+      "grading": [
+        "是否答出 stain",
+        "stain sth 搭配",
+        "染色义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "His fingers were ____ with ink.",
+      "answer": "stained",
+      "distractors": [
+        {
+          "word": "dirtied",
+          "why_wrong": "dirtied with ink 不如 stained 自然"
+        },
+        {
+          "word": "damaged",
+          "why_wrong": "damaged with ink 语义不符"
+        },
+        {
+          "word": "ruined",
+          "why_wrong": "ruined with ink 语义不符"
+        }
+      ],
+      "grading": [
+        "be stained with 搭配",
+        "过去分词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说红酒把新桌布染花了。用 stain 写一句英文。",
+      "answer": "The red wine stained the new tablecloth.",
+      "distractors": [],
+      "grading": [
+        "使用 stain",
+        "stain sth 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

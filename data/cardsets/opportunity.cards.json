@@ -1,0 +1,136 @@
+{
+  "headword": "opportunity",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这份工作给了我出差的「机会」。比 chance 更正式、强调有利时机用哪个词？",
+      "answer": "opportunity",
+      "distractors": [
+        {
+          "word": "chance",
+          "why_wrong": "chance 更口语，还可指运气"
+        },
+        {
+          "word": "possibility",
+          "why_wrong": "possibility 只表示存在可能"
+        },
+        {
+          "word": "occasion",
+          "why_wrong": "occasion 指某次场合"
+        }
+      ],
+      "grading": [
+        "是否答出 opportunity",
+        "an opportunity to do 搭配",
+        "机会义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This job gives me the ____ to travel.",
+      "answer": "opportunity",
+      "distractors": [
+        {
+          "word": "chance",
+          "why_wrong": "chance 可，但此处考正式搭配"
+        },
+        {
+          "word": "possibility",
+          "why_wrong": "the possibility to travel 搭配不自然"
+        },
+        {
+          "word": "occasion",
+          "why_wrong": "the occasion to travel 语义不符"
+        }
+      ],
+      "grading": [
+        "the opportunity to do 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这次实习是了解行业的好机会。用 opportunity 写一句英文。",
+      "answer": "This internship is a great opportunity to learn about the industry.",
+      "distractors": [],
+      "grading": [
+        "使用 opportunity",
+        "a great opportunity to do",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这座城市为年轻工程师提供了很好的职业「机遇」。表示发展前景用哪个词？",
+      "answer": "opportunity",
+      "distractors": [
+        {
+          "word": "chance",
+          "why_wrong": "chance 不常与 career 搭配表前景"
+        },
+        {
+          "word": "possibility",
+          "why_wrong": "possibility 不含“有利”意味"
+        },
+        {
+          "word": "occasion",
+          "why_wrong": "occasion 指场合"
+        }
+      ],
+      "grading": [
+        "是否答出 opportunity",
+        "career opportunities 搭配",
+        "前景义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The city offers great career ____ for young engineers.",
+      "answer": "opportunities",
+      "distractors": [
+        {
+          "word": "chances",
+          "why_wrong": "career chances 搭配不自然"
+        },
+        {
+          "word": "possibilities",
+          "why_wrong": "career possibilities 不如 opportunities 常用"
+        },
+        {
+          "word": "occasions",
+          "why_wrong": "occasions 是场合"
+        }
+      ],
+      "grading": [
+        "career opportunities 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这个部门成长空间有限。用 opportunity 写一句英文。",
+      "answer": "There are limited opportunities for growth in this department.",
+      "distractors": [],
+      "grading": [
+        "使用 opportunities",
+        "opportunities for growth",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

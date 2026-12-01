@@ -1,0 +1,169 @@
+{
+  "headword": "stain",
+  "pos_forms": [
+    {
+      "form": "stains",
+      "tag": "pl"
+    },
+    {
+      "form": "stained",
+      "tag": "past"
+    },
+    {
+      "form": "stained",
+      "tag": "pp"
+    },
+    {
+      "form": "staining",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/steɪn/",
+    "amE": "/steɪn/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "cleaning and dirt",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a dirty mark that is difficult to remove",
+      "definition_zh": "污渍、污点（难洗掉的脏痕）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a coffee stain",
+          "remove a stain",
+          "a stain on sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There was a coffee stain on his shirt.",
+          "zh": "他衬衫上有一块咖啡渍。",
+          "context": "日常"
+        },
+        {
+          "en": "This detergent removes tough stains.",
+          "zh": "这种洗涤剂能去掉顽固污渍。",
+          "context": "家务"
+        }
+      ],
+      "chunks": [
+        "a coffee stain",
+        "remove a stain",
+        "a stain on sth",
+        "tough stains"
+      ],
+      "translation_type": "近义词",
+      "note": "stain 强调“渗进去、难洗掉”的污渍；spot 只是小圆点或斑点，不一定脏、不一定难洗。",
+      "memory": {
+        "core_image": "白衬衫胸口那块洗不掉的咖啡印。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to leave a dirty mark on something, especially one that is hard to remove",
+      "definition_zh": "弄脏、留下污渍（多指难去除的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "stain sth with sth",
+          "stain the carpet",
+          "be stained"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The wine stained the tablecloth.",
+          "zh": "葡萄酒把桌布染上了色。",
+          "context": "家务"
+        },
+        {
+          "en": "His fingers were stained with ink.",
+          "zh": "他的手指被墨水染黑了。",
+          "context": "办公"
+        }
+      ],
+      "chunks": [
+        "stain sth with sth",
+        "stain the carpet",
+        "be stained"
+      ],
+      "translation_type": "近义词",
+      "note": "stain 作动词强调“留下洗不掉的印子”；dirty 只是“弄脏”，随便擦擦就能去掉。",
+      "memory": {
+        "core_image": "红酒杯翻倒后桌布上洇开的一片。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一块洗不掉的脏印子。",
+    "mnemonic": {
+      "text": "stain 与 stay（停留）形近：脏印子 stain 就是“赖着不走、洗不掉”的痕迹。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "mark",
+        "spot",
+        "dirt"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "stainless",
+        "stained"
+      ],
+      "root_affix": "古法语 desteindre（使褪色）"
+    },
+    "contrast": [
+      {
+        "with": "spot",
+        "sense_id": "s1",
+        "distinction": "spot 是小圆点、斑点（spots on a shirt），中性、可指花纹；stain 强调污渍、染色痕迹，常难洗掉。",
+        "l1_interference": "*I could not wash out the spot of red wine.*（强调难洗）-> I could not wash out the stain of red wine."
+      },
+      {
+        "with": "dirty",
+        "sense_id": "s2",
+        "distinction": "stain 是“留下洗不掉的印子”，结果是一个 stain；dirty 只是“弄脏”，擦一下就干净，不强调留下痕迹。",
+        "l1_interference": "*The wine dirtied the tablecloth badly and never came out.*（强调留下印子）-> The wine stained the tablecloth badly and never came out."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(4+3+4+3+3+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

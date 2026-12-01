@@ -1,0 +1,168 @@
+{
+  "headword": "occasional",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/əˈkeɪʒənl/",
+    "amE": "/əˈkeɪʒənl/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "time and frequency",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "happening sometimes but not often or regularly",
+      "definition_zh": "偶尔的、间隔发生的（不常也不定期）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "occasional visits",
+          "the occasional drink",
+          "an occasional error"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He pays occasional visits to his old school.",
+          "zh": "他偶尔回母校看看。",
+          "context": "日常"
+        },
+        {
+          "en": "I still have the occasional glass of wine.",
+          "zh": "我偶尔还会喝一杯葡萄酒。",
+          "context": "饮食"
+        }
+      ],
+      "chunks": [
+        "occasional visits",
+        "the occasional drink",
+        "an occasional error",
+        "occasional showers"
+      ],
+      "translation_type": "近义词",
+      "note": "occasional 指“偶尔、不定期”（occasional visits）；rare 指“稀少、罕见”，频率更低，常带“难得”意味。",
+      "memory": {
+        "core_image": "日历上零星圈出的几个日子。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "written or made for a particular event",
+      "definition_zh": "（为特定场合而作的）应景的、特为某场合写的",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "occasional poetry",
+          "an occasional piece",
+          "occasional music"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The poet wrote occasional verse for weddings and funerals.",
+          "zh": "这位诗人为婚礼和葬礼写应景诗。",
+          "context": "文学"
+        },
+        {
+          "en": "Occasional music was composed for the royal visit.",
+          "zh": "为这次王室来访创作了应景乐曲。",
+          "context": "音乐"
+        }
+      ],
+      "chunks": [
+        "occasional poetry",
+        "occasional verse",
+        "an occasional piece"
+      ],
+      "translation_type": "近义词",
+      "note": "occasional 作“应景的”是文学、音乐领域的术语（occasional poetry），日常几乎不用，不要与“偶尔的”混为一谈。",
+      "memory": {
+        "core_image": "为一场婚礼临时写就的一首诗。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "不定时冒出来几次，或专为某场合而写。",
+    "mnemonic": {
+      "text": "occasion（场合）+ -al → 只在某些场合才发生：occasional 偶尔的。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "rare",
+        "infrequent",
+        "sporadic"
+      ],
+      "antonyms": [
+        "regular",
+        "frequent",
+        "constant"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "occasion",
+        "occasionally"
+      ],
+      "root_affix": "拉丁 occidere（落下、发生）"
+    },
+    "contrast": [
+      {
+        "with": "rare",
+        "sense_id": "s1",
+        "distinction": "occasional 是“偶尔、时不时”（occasional visits），频率不高但会发生；rare 是“罕见、稀少”（a rare disease），频率明显更低。",
+        "l1_interference": "*He makes rare visits to his parents, about once a month.*（一月一次不算罕见）-> He makes occasional visits to his parents, about once a month."
+      },
+      {
+        "with": "regular",
+        "sense_id": "s1",
+        "distinction": "occasional 是不定期、时有时无；regular 是按固定间隔发生（regular check-ups）。两者在频率规律性上相反。",
+        "l1_interference": "*She has occasional check-ups every six months.*（自相矛盾）-> She has regular check-ups every six months."
+      },
+      {
+        "with": "odd",
+        "sense_id": "s1",
+        "distinction": "occasional 是“偶尔、时不时”（occasional visits），中性通用；odd 作“零星的”偏书面，只修饰时间与次数（odd jobs, odd weekends）。",
+        "l1_interference": "*He plays the piano on occasional weekends.*（想说零星的周末）-> He plays the piano on odd weekends."
+      },
+      {
+        "with": "improvised",
+        "sense_id": "s2",
+        "distinction": "occasional 作“应景的”指事先为某个特定场合而写（occasional poetry for a wedding）；improvised 是当场即兴编出来的，没有事先准备。",
+        "l1_interference": "*He improvised a poem for the wedding and read it from his notebook.*（自相矛盾：有稿子）-> He wrote occasional verse for the wedding and read it aloud."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(4+1+5+3+3+3)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "headword": "last",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这是今晚开往市区的「最后一班」列车。顺序上最末的用哪个词？",
+      "answer": "last",
+      "distractors": [
+        {
+          "word": "final",
+          "why_wrong": "final 更正式，多修饰阶段与决定"
+        },
+        {
+          "word": "first",
+          "why_wrong": "first 是第一个，方向相反"
+        },
+        {
+          "word": "next",
+          "why_wrong": "next 是下一个，方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 last",
+        "the last train 搭配",
+        "最后义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This is the ____ train to the city tonight.",
+      "answer": "last",
+      "distractors": [
+        {
+          "word": "final",
+          "why_wrong": "the final train 不如 the last train 自然"
+        },
+        {
+          "word": "first",
+          "why_wrong": "first train 是首班车"
+        },
+        {
+          "word": "next",
+          "why_wrong": "next train 是下一班"
+        }
+      ],
+      "grading": [
+        "the last train 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你提醒朋友这是最后一班车，赶不上就回不去。用 last 写一句英文。",
+      "answer": "Hurry up, this is the last bus home tonight.",
+      "distractors": [],
+      "grading": [
+        "使用 last",
+        "the last bus 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我「上个」星期五在市场见过她。表示刚过去的那个用哪个词？",
+      "answer": "last",
+      "distractors": [
+        {
+          "word": "next",
+          "why_wrong": "next 是下一个，方向相反"
+        },
+        {
+          "word": "final",
+          "why_wrong": "final 不表示“上一个”"
+        },
+        {
+          "word": "later",
+          "why_wrong": "later 是之后"
+        }
+      ],
+      "grading": [
+        "是否答出 last",
+        "last Friday 搭配",
+        "上一个义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I saw her ____ Friday at the market.",
+      "answer": "last",
+      "distractors": [
+        {
+          "word": "next",
+          "why_wrong": "next Friday 是下周五"
+        },
+        {
+          "word": "final",
+          "why_wrong": "final Friday 搭配错误"
+        },
+        {
+          "word": "later",
+          "why_wrong": "later Friday 搭配错误"
+        }
+      ],
+      "grading": [
+        "last Friday 搭配",
+        "不加介词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说去年冬天特别暖和。用 last 写一句英文。",
+      "answer": "Last winter was unusually warm.",
+      "distractors": [],
+      "grading": [
+        "使用 last",
+        "last winter 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "会议「持续」了三个小时。表示持续一段时间用哪个动词？",
+      "answer": "last",
+      "distractors": [
+        {
+          "word": "run",
+          "why_wrong": "run 多指剧目、合同持续有效"
+        },
+        {
+          "word": "keep",
+          "why_wrong": "keep 是保持，不表时长"
+        },
+        {
+          "word": "spend",
+          "why_wrong": "spend 是人花时间"
+        }
+      ],
+      "grading": [
+        "是否答出 last",
+        "last three hours 搭配",
+        "持续义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The meeting ____ three hours.",
+      "answer": "lasted",
+      "distractors": [
+        {
+          "word": "ran",
+          "why_wrong": "ran 指机器运转或剧目上演"
+        },
+        {
+          "word": "kept",
+          "why_wrong": "kept 不表时长"
+        },
+        {
+          "word": "spent",
+          "why_wrong": "spent 主语应是人"
+        }
+      ],
+      "grading": [
+        "last 过去式",
+        "last three hours 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说那场雨下了整整两天。用 last 写一句英文。",
+      "answer": "The rain lasted for two whole days.",
+      "distractors": [],
+      "grading": [
+        "使用 last",
+        "last for 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

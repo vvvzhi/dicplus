@@ -1,0 +1,201 @@
+{
+  "headword": "star",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她二十多岁就成了电影「明星」。指影视歌体界的名人用哪个词？",
+      "answer": "star",
+      "distractors": [
+        {
+          "word": "celebrity",
+          "why_wrong": "celebrity 泛指各领域名人，更正式"
+        },
+        {
+          "word": "fame",
+          "why_wrong": "fame 只指名望，不能指人"
+        },
+        {
+          "word": "actor",
+          "why_wrong": "actor 只是演员，不含“出名”"
+        }
+      ],
+      "grading": [
+        "是否答出 star",
+        "a movie star 搭配",
+        "明星义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The football ____ signed a new contract.",
+      "answer": "star",
+      "distractors": [
+        {
+          "word": "celebrity",
+          "why_wrong": "football celebrity 不如 football star 常用"
+        },
+        {
+          "word": "fame",
+          "why_wrong": "fame 不能指人"
+        },
+        {
+          "word": "actor",
+          "why_wrong": "actor 不能指足球运动员"
+        }
+      ],
+      "grading": [
+        "a football star 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她是这部新剧里冉冉升起的新星。用 star 写一句英文。",
+      "answer": "She is a rising star in the new series.",
+      "distractors": [],
+      "grading": [
+        "使用 star",
+        "a rising star 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "天上缀满了明亮的「星星」。指夜空中发亮的星体用哪个词？",
+      "answer": "stars",
+      "distractors": [
+        {
+          "word": "planets",
+          "why_wrong": "planets 是行星，自己不发光"
+        },
+        {
+          "word": "moons",
+          "why_wrong": "moons 是卫星"
+        },
+        {
+          "word": "lights",
+          "why_wrong": "lights 是灯"
+        }
+      ],
+      "grading": [
+        "是否答出 stars",
+        "bright stars 搭配",
+        "星体义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The sun is the closest ____ to the earth.",
+      "answer": "star",
+      "distractors": [
+        {
+          "word": "planet",
+          "why_wrong": "the sun 不是行星"
+        },
+        {
+          "word": "moon",
+          "why_wrong": "the sun 不是卫星"
+        },
+        {
+          "word": "light",
+          "why_wrong": "light 是光，不是天体"
+        }
+      ],
+      "grading": [
+        "the sun is a star",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你露营时抬头看到满天繁星。用 star 写一句英文。",
+      "answer": "The sky was full of bright stars that night.",
+      "distractors": [],
+      "grading": [
+        "使用 stars",
+        "bright stars 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "最好的酒店标着五颗「星」。指评分用的星形符号用哪个词？",
+      "answer": "stars",
+      "distractors": [
+        {
+          "word": "asterisks",
+          "why_wrong": "asterisk 是文字里的星号 *"
+        },
+        {
+          "word": "planets",
+          "why_wrong": "planets 是行星"
+        },
+        {
+          "word": "points",
+          "why_wrong": "points 是分数，不是符号"
+        }
+      ],
+      "grading": [
+        "是否答出 stars",
+        "a five-star hotel 搭配",
+        "星形义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The best hotels are marked with five ____.",
+      "answer": "stars",
+      "distractors": [
+        {
+          "word": "asterisks",
+          "why_wrong": "asterisk 是星号 *，不用来评酒店"
+        },
+        {
+          "word": "points",
+          "why_wrong": "five points 指分数"
+        },
+        {
+          "word": "marks",
+          "why_wrong": "marks 是分数或痕迹"
+        }
+      ],
+      "grading": [
+        "five stars 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说这家酒店是五星级。用 star 写一句英文。",
+      "answer": "This is a five-star hotel near the beach.",
+      "distractors": [],
+      "grading": [
+        "使用 star",
+        "five-star 复合形容词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

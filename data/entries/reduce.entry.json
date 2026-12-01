@@ -1,13 +1,31 @@
 {
   "headword": "reduce",
   "pos_forms": [
-    { "form": "reduced", "tag": "past" },
-    { "form": "reduced", "tag": "pp" },
-    { "form": "reduces", "tag": "3sg" },
-    { "form": "reducing", "tag": "ing" }
+    {
+      "form": "reduced",
+      "tag": "past"
+    },
+    {
+      "form": "reduced",
+      "tag": "pp"
+    },
+    {
+      "form": "reduces",
+      "tag": "3sg"
+    },
+    {
+      "form": "reducing",
+      "tag": "ing"
+    }
   ],
-  "phonetics": { "brE": "/rɪˈdjuːs/", "amE": "/rɪˈduːs/" },
-  "frequency": { "band": "top1000", "cefr": "B1" },
+  "phonetics": {
+    "brE": "/rɪˈdjuːs/",
+    "amE": "/rɪˈduːs/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
   "semantic_field": "change in quantity",
   "senses": [
     {
@@ -16,10 +34,17 @@
       "is_prototype": true,
       "definition_en": "to make an amount, size or price smaller than it was",
       "definition_zh": "减少、降低（把数量、尺寸或价格往下调，必须带宾语）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["reduce sth by 20%", "reduce costs", "reduce the risk of", "be reduced to"]
+        "colligation": [
+          "reduce sth by 20%",
+          "reduce costs",
+          "reduce the risk of",
+          "be reduced to"
+        ]
       },
       "examples": [
         {
@@ -33,7 +58,12 @@
           "context": "交通标志"
         }
       ],
-      "chunks": ["reduce costs", "reduce the risk of", "reduce sth by 20%", "sharply reduced"],
+      "chunks": [
+        "reduce costs",
+        "reduce the risk of",
+        "reduce sth by 20%",
+        "sharply reduced"
+      ],
       "translation_type": "近义词",
       "note": "reduce 必须带宾语：人把某个量往下调。价格自己往下走要用 fall / drop（Prices fell），不能写 *The price reduced*。"
     }
@@ -46,10 +76,20 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["lower", "cut", "decrease"],
-      "antonyms": ["increase", "raise"],
+      "synonyms": [
+        "lower",
+        "cut",
+        "decrease"
+      ],
+      "antonyms": [
+        "increase",
+        "raise"
+      ],
       "hyponyms": [],
-      "derivatives": ["reduction", "reduced"],
+      "derivatives": [
+        "reduction",
+        "reduced"
+      ],
       "root_affix": "re-（回）+ duc（引导，拉丁 ducere）"
     },
     "contrast": [
@@ -58,14 +98,20 @@
         "sense_id": "s1",
         "distinction": "reduce 的宾语是被调低的量（reduce the price / reduce costs by 20%）；discount 作动词时宾语是商品（discount the coats by 30%）。中文「打折」直译成 discount 20% off 会多出一个 off。",
         "l1_interference": "*They reduced 20% off the price.* → They reduced the price by 20%."
-      }
-,
+      },
       {
         "with": "decline",
         "sense_id": "s1",
         "distinction": "reduce 是及物动词，某人把某物调低；decline 是不及物动词，价格或数量自己下降。sales declined 与 reduce sales 的主宾不同。",
         "l1_interference": "The company declined sales by 10%. → The company reduced sales by 10%."
-      }],
+      },
+      {
+        "with": "weaken",
+        "sense_id": "s1",
+        "distinction": "reduce 是把数量、尺寸、价格调小（reduce costs）；weaken 是把力量、牢固度、说服力变弱（weaken the muscles）。",
+        "l1_interference": "*The illness reduced his heart.*（说身体变弱）-> The illness weakened his heart."
+      }
+    ],
     "difficulty": {
       "frequency": 1,
       "concreteness": 2,
