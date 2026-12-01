@@ -1,0 +1,185 @@
+{
+  "headword": "own",
+  "pos_forms": [
+    {
+      "form": "owns",
+      "tag": "3sg"
+    },
+    {
+      "form": "owned",
+      "tag": "past"
+    },
+    {
+      "form": "owned",
+      "tag": "pp"
+    },
+    {
+      "form": "owning",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əʊn/",
+    "amE": "/oʊn/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "possession and ownership",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "belonging to or done by a particular person or thing and not by any other",
+      "definition_zh": "自己的（属于某人本人的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "my own",
+          "your own",
+          "on your own",
+          "of my own"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I want to have my own room.",
+          "zh": "我想有自己的房间。",
+          "context": "日常"
+        },
+        {
+          "en": "She started her own business last year.",
+          "zh": "她去年创办了自己的公司。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "my own",
+        "on your own",
+        "of your own",
+        "your own"
+      ],
+      "translation_type": "等义词",
+      "note": "own 作形容词时常和 my/your/his 等连用，强调“属于自己的，不是别人的”。on your own 表示“独自”。",
+      "memory": {
+        "core_image": "手指着自己胸口说“这是我的”。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to have something that legally belongs to you",
+      "definition_zh": "拥有、所有（法律上属于自己）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "own a house",
+          "own a car",
+          "own shares"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do you own or rent your apartment?",
+          "zh": "你的公寓是自己的还是租的？",
+          "context": "日常"
+        },
+        {
+          "en": "He owns a small restaurant in town.",
+          "zh": "他在镇上拥有一家小餐馆。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "own a house",
+        "own a car",
+        "own a business"
+      ],
+      "translation_type": "近义词",
+      "note": "own 强调法律上的所有权。和 have 不同：have 可以是暂时拥有或持有，own 更强调“归你所有”。租的东西你 have，但不 own。",
+      "memory": {
+        "core_image": "房产证上写着自己的名字。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "名字写在属于自己的东西上。",
+    "mnemonic": {
+      "text": "own 听起来像“偶嗯”——点头确认“嗯，是我自己的”。形容词强调“自己的”，动词强调“拥有”。",
+      "strategy": "谐音",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": [
+        "possess",
+        "have",
+        "belong to"
+      ],
+      "antonyms": [
+        "rent",
+        "lease"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "owner",
+        "ownership"
+      ],
+      "root_affix": "古英语 agen（自己的）"
+    },
+    "contrast": [
+      {
+        "with": "have",
+        "sense_id": "s2",
+        "distinction": "have 是泛指“有”，可以是暂时的（have a cold, have a car for the weekend）；own 强调法律所有权（own a house）。租来的车你 have it now，但不 own it。",
+        "l1_interference": "*I own a cold.* → I have a cold."
+      },
+      {
+        "with": "hold",
+        "sense_id": "s2",
+        "distinction": "hold 可以指持有执照、股份、职位等正式状态（hold a license, hold shares）；own 强调完全所有权。你可以 hold shares in a company，但不一定 own the whole company。",
+        "l1_interference": "*He holds a small restaurant.*（想说拥有）→ He owns a small restaurant."
+      },
+      {
+        "with": "possess",
+        "sense_id": "s2",
+        "distinction": "possess 更正式，也可用于抽象品质（possess great talent）；own 是日常用词，主要指具体财产所有权。日常说 own a car，正式或文学可用 possess。",
+        "l1_interference": "*He possesses a car.*（过正式）→ He owns a car."
+      },
+      {
+        "with": "personal",
+        "sense_id": "s1",
+        "distinction": "own 强调“属于自己的”，常与 my/your/his 连用（my own room）；personal 强调“私人的、个人的”（personal information, personal life）。自己的房间是 my own room，私人信息是 personal information。",
+        "l1_interference": "*This is my personal room.*（想说自己的房间）→ This is my own room."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+3+1+4+2+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

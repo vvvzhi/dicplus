@@ -1,0 +1,125 @@
+{
+  "headword": "source",
+  "pos_forms": [
+    {
+      "form": "sources",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/sɔːs/",
+    "amE": "/sɔːrs/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "communication and records",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a place, person, or thing that you get something from",
+      "definition_zh": "来源、出处（信息、物品等来自哪里）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "source of",
+          "a reliable source",
+          "energy source",
+          "main source"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The internet is a major source of information.",
+          "zh": "互联网是信息的主要来源。",
+          "context": "日常"
+        },
+        {
+          "en": "We need to find a reliable source for this news.",
+          "zh": "我们需要为这条新闻找到可靠的消息来源。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "a source of",
+        "reliable source",
+        "main source",
+        "energy source"
+      ],
+      "translation_type": "近义词",
+      "note": "source 回答“从哪来”：信息来源、能量来源、收入来源等。和 reference 不同：reference 是你查阅的参考资料，source 是事物本身的出处。",
+      "memory": {
+        "core_image": "河流的源头，水从这里流出。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "河流的源头，不断流出水来。",
+    "mnemonic": {
+      "text": "source 和 surge（涌出）有联系：东西涌出来的地方，就是来源。记住“源头”这个画面。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "origin",
+        "reference",
+        "cause",
+        "supply"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "resource",
+        "outsource"
+      ],
+      "root_affix": "古法语 sourse（泉源）"
+    },
+    "contrast": [
+      {
+        "with": "reference",
+        "sense_id": "s1",
+        "distinction": "source 是信息/事物的来源（news source, source of income）；reference 是你查阅或引用的参考资料（a list of references）。source 回答“它从哪来”，reference 回答“你参考了什么”。",
+        "l1_interference": "*Please include a list of sources at the end of your essay.*（学术语境）→ Please include a list of references at the end of your essay."
+      },
+      {
+        "with": "origin",
+        "sense_id": "s1",
+        "distinction": "origin 强调起源、起点（the origin of life）；source 更强调持续提供某物的来源（a source of income）。起源是 origin，持续供给的来源是 source。",
+        "l1_interference": "*The sun is the origin of energy for Earth.*（可，但）→ The sun is the source of energy for Earth."
+      },
+      {
+        "with": "resource",
+        "sense_id": "s1",
+        "distinction": "resource 是可利用的资源（natural resources, online resources）；source 是来源出处。资源是 resource，来源是 source。图书馆有 resources，新闻有 sources。",
+        "l1_interference": "*The internet is a major resource of information.* → The internet is a major source of information."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+3+3+3+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

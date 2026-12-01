@@ -1,0 +1,128 @@
+{
+  "headword": "action",
+  "pos_forms": [
+    {
+      "form": "actions",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈækʃn/",
+    "amE": "/ˈækʃn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "response and change",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the process of doing something, especially to achieve an aim",
+      "definition_zh": "行动、行为（为达到目的而做的事）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "take action",
+          "actions speak louder than words",
+          "out of action",
+          "course of action"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We need to take action before it is too late.",
+          "zh": "我们需要在为时已晚之前采取行动。",
+          "context": "日常"
+        },
+        {
+          "en": "The government promised swift action to address the problem.",
+          "zh": "政府承诺迅速采取行动解决这个问题。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "take action",
+        "course of action",
+        "out of action",
+        "immediate action"
+      ],
+      "translation_type": "近义词",
+      "note": "action 是主动做的事、措施。固定搭配 take action 表示“采取行动”。不要把“采取行动”说成 take a reaction（reaction 是对事件的反应）。",
+      "memory": {
+        "core_image": "人站起来去做某件事。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "站起来去做事的身影。",
+    "mnemonic": {
+      "text": "act（行动）+ -ion：做出行动的过程或结果，就是 action。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "activity",
+        "operation",
+        "deed"
+      ],
+      "antonyms": [
+        "inaction",
+        "reaction"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "act",
+        "active",
+        "actor"
+      ],
+      "root_affix": "拉丁 agere（行动）+ -tion"
+    },
+    "contrast": [
+      {
+        "with": "reaction",
+        "sense_id": "s1",
+        "distinction": "action 是主动采取的行动；reaction 是对已有事件的回应。先发生事，才有 reaction；想解决问题就 take action。不要说 take a reaction 表示采取行动。",
+        "l1_interference": "*We need to take a reaction quickly.* → We need to take action quickly."
+      },
+      {
+        "with": "activity",
+        "sense_id": "s1",
+        "distinction": "activity 是泛指各种活动（sports activities）；action 更强调有目的的行动、措施。户外活动是 activities，解决问题的措施是 actions/take action。",
+        "l1_interference": "*The company did many actions to improve safety.*（可但较生硬）→ The company took many actions/measures to improve safety."
+      },
+      {
+        "with": "plan",
+        "sense_id": "s1",
+        "distinction": "plan 是计划（还没做）；action 是已经采取或要采取的行动。先有 plan，再 take action。",
+        "l1_interference": "*We have an action to solve the problem.* → We have a plan/action plan to solve the problem, or We will take action."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+3+2+4+2+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

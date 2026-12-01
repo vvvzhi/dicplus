@@ -1,0 +1,127 @@
+{
+  "headword": "response",
+  "pos_forms": [
+    {
+      "form": "responses",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈspɒns/",
+    "amE": "/rɪˈspɑːns/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "response and change",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "something that is done or said as a reply or reaction to something",
+      "definition_zh": "回应、答复（对事件或询问的）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "in response to",
+          "a response to",
+          "quick response",
+          "positive response"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company released a statement in response to the criticism.",
+          "zh": "公司针对批评发表声明作为回应。",
+          "context": "新闻/职场"
+        },
+        {
+          "en": "We received a positive response from the students.",
+          "zh": "我们收到了学生的积极回应。",
+          "context": "教育"
+        }
+      ],
+      "chunks": [
+        "in response to",
+        "a response to",
+        "quick response",
+        "positive response"
+      ],
+      "translation_type": "近义词",
+      "note": "response 比 reaction 更中性，常可指经过思考的正式回应；reply/answer 更偏言语上的回答。正式场合用 response 更常见。",
+      "memory": {
+        "core_image": "对来信写下的一封正式回信。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "收到提问后写出的正式回信。",
+    "mnemonic": {
+      "text": "re（回）+ spond（承诺/应答，同 respond）+ -se：回过去应答，就是回应。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "reaction",
+        "reply",
+        "answer",
+        "feedback"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "respond",
+        "responsive",
+        "respondent"
+      ],
+      "root_affix": "re-（回）+ spondere（应答）"
+    },
+    "contrast": [
+      {
+        "with": "reaction",
+        "sense_id": "s1",
+        "distinction": "reaction 更偏即时、情绪化的反应（angry reaction）；response 更中性，可经过思考的正式回应（written response）。正式书面回复用 response，情绪反应用 reaction。",
+        "l1_interference": "*The government gave a quick reaction to the report.*（正式回应）→ The government gave a quick response to the report."
+      },
+      {
+        "with": "reply",
+        "sense_id": "s1",
+        "distinction": "reply 主要指“回答、回信”，多是言语或书信的回答；response 范围更广，可包括行动上的回应（a response to a crisis）。口头回答用 reply，正式/多种形式用 response。",
+        "l1_interference": "*I sent a response to his question.*（口语可，但）→ I sent a reply to his question."
+      },
+      {
+        "with": "answer",
+        "sense_id": "s1",
+        "distinction": "answer 指对问题的答案或回答；response 更广泛，可指对任何事情的回应（response to criticism, to climate change）。回答问题用 answer，对事件作出回应用 response。",
+        "l1_interference": "*The company gave an answer to the criticism.* → The company gave a response to the criticism."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+4+3+1)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "response",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "公司针对批评发表声明作为「回应」。正式的答复用哪个词？",
+      "answer": "response",
+      "distractors": [
+        {
+          "word": "reaction",
+          "why_wrong": "reaction 更偏即时情绪反应，正式声明用 response"
+        },
+        {
+          "word": "reply",
+          "why_wrong": "reply 更偏口头/书信回答，对事件发表声明用 response"
+        },
+        {
+          "word": "answer",
+          "why_wrong": "answer 常指对问题的答案，不是对批评的回应"
+        }
+      ],
+      "grading": [
+        "是否答出 response",
+        "是否知道 in response to",
+        "正式回应义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We received a positive ____ from the students.",
+      "answer": "response",
+      "distractors": [
+        {
+          "word": "reaction",
+          "why_wrong": "reaction 也可，但 positive response 更中性正式"
+        },
+        {
+          "word": "reply",
+          "why_wrong": "reply 偏回答，不如 response 用于反馈"
+        },
+        {
+          "word": "answer",
+          "why_wrong": "answer 不如 response 表达“回应/反馈”"
+        }
+      ],
+      "grading": [
+        "a positive response 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：政府对市民投诉作出正式回应。用 response 写一句英文。",
+      "answer": "The government issued a response to the public complaints.",
+      "distractors": [],
+      "grading": [
+        "使用 response",
+        "in response to/a response to 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

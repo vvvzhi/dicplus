@@ -1,0 +1,125 @@
+{
+  "headword": "factor",
+  "pos_forms": [
+    {
+      "form": "factors",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈfæktə(r)/",
+    "amE": "/ˈfæktər/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "cause and influence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "one of several things that cause or influence something",
+      "definition_zh": "因素、要素（影响结果的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "an important factor",
+          "factor in",
+          "key factors",
+          "contributing factors"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Price is an important factor when choosing a phone.",
+          "zh": "价格是选择手机时的一个重要因素。",
+          "context": "日常"
+        },
+        {
+          "en": "Stress was a major factor in his decision to leave.",
+          "zh": "压力是他决定离开的主要因素。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "an important factor",
+        "key factors",
+        "a factor in",
+        "contributing factor"
+      ],
+      "translation_type": "近义词",
+      "note": "factor 强调“导致或影响结果”的因素。和 element 不同：element 是构成整体的组成部分，factor 是促成变化/结果的原因之一。",
+      "memory": {
+        "core_image": "天平上影响结果的砝码之一。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "影响结果的一个关键砝码。",
+    "mnemonic": {
+      "text": "factor 想成“影响结果的一个因子”：一个项目成败往往由多个 factor 共同决定。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "element",
+        "aspect",
+        "cause",
+        "consideration"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "factorial",
+        "factored"
+      ],
+      "root_affix": "拉丁 facere（做）+ -or"
+    },
+    "contrast": [
+      {
+        "with": "element",
+        "sense_id": "s1",
+        "distinction": "element 强调构成整体的组成部分（an element of trust）；factor 强调影响结果的因素（a deciding factor）。构成整体用 element，导致结果用 factor。",
+        "l1_interference": "*Stress is an element in his decision to leave.*（可懂但不贴切）→ Stress was a major factor in his decision to leave."
+      },
+      {
+        "with": "aspect",
+        "sense_id": "s1",
+        "distinction": "aspect 是事物本身的一个面向（the financial aspect）；factor 是促成结果的因素。方面是“看事物的角度/部分”，因素是“起作用的原因”。",
+        "l1_interference": "*Cost is an aspect of choosing a phone.*（偏面向）→ Price is an important factor when choosing a phone."
+      },
+      {
+        "with": "cause",
+        "sense_id": "s1",
+        "distinction": "cause 是直接原因；factor 是影响结果的因素之一，可能不是唯一原因。一个问题可能有 multiple factors，但只有 one main cause。",
+        "l1_interference": "*Stress was the only cause in his decision.*（若还有其他）→ Stress was a major factor in his decision to leave."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+3+3+3+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

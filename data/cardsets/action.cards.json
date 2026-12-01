@@ -1,0 +1,71 @@
+{
+  "headword": "action",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我们需要在为时已晚之前「采取行动」。做出措施的固定搭配用哪个词？",
+      "answer": "action",
+      "distractors": [
+        {
+          "word": "reaction",
+          "why_wrong": "reaction 是对事件的回应，不是主动采取行动"
+        },
+        {
+          "word": "activity",
+          "why_wrong": "activity 是活动，不是解决问题的行动措施"
+        },
+        {
+          "word": "movement",
+          "why_wrong": "movement 可指运动/运动，但 take action 才是标准搭配"
+        }
+      ],
+      "grading": [
+        "是否答出 action",
+        "是否知道 take action",
+        "行动义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The government promised swift ____ to address the problem.",
+      "answer": "action",
+      "distractors": [
+        {
+          "word": "reaction",
+          "why_wrong": "reaction 是回应，不是主动采取行动"
+        },
+        {
+          "word": "activity",
+          "why_wrong": "activity 太泛，不强调针对问题的措施"
+        },
+        {
+          "word": "work",
+          "why_wrong": "work 不如 action 表达“采取行动”"
+        }
+      ],
+      "grading": [
+        "swift action 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：环境问题越来越严重，你认为应该马上采取行动。用 action 写一句英文。",
+      "answer": "We must take action to protect the environment.",
+      "distractors": [],
+      "grading": [
+        "使用 action",
+        "take action 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

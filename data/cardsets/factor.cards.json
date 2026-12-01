@@ -1,0 +1,71 @@
+{
+  "headword": "factor",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "价格是选择手机时的一个重要「因素」。影响决定的原因之一用哪个词？",
+      "answer": "factor",
+      "distractors": [
+        {
+          "word": "element",
+          "why_wrong": "element 偏构成整体的组成部分，不是影响结果的因素"
+        },
+        {
+          "word": "aspect",
+          "why_wrong": "aspect 是事物的一个面向，不是促成结果的原因"
+        },
+        {
+          "word": "part",
+          "why_wrong": "part 太泛，不强调影响结果"
+        }
+      ],
+      "grading": [
+        "是否答出 factor",
+        "是否知道 an important factor",
+        "因素义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Stress was a major ____ in his decision to leave.",
+      "answer": "factor",
+      "distractors": [
+        {
+          "word": "element",
+          "why_wrong": "element 不如 factor 用于“影响决定的因素”"
+        },
+        {
+          "word": "aspect",
+          "why_wrong": "aspect 不能表示促成决定的因素"
+        },
+        {
+          "word": "piece",
+          "why_wrong": "piece 太口语且不准确"
+        }
+      ],
+      "grading": [
+        "a factor in 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：分析为什么项目失败，提到时间不足是一个原因之一。用 factor 写一句英文。",
+      "answer": "Lack of time was a key factor in the project's failure.",
+      "distractors": [],
+      "grading": [
+        "使用 factor",
+        "a factor in 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

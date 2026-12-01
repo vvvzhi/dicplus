@@ -1,0 +1,164 @@
+{
+  "headword": "personality",
+  "pos_forms": [
+    {
+      "form": "personalities",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌpɜːsəˈnæləti/",
+    "amE": "/ˌpɜːrsəˈnæləti/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "people and qualities",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the combination of qualities that form a person's character and make them different from others",
+      "definition_zh": "性格、个性（人的气质与性格组合）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "a strong personality",
+          "outgoing personality",
+          "personality type"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She has a warm and friendly personality.",
+          "zh": "她性格热情友好。",
+          "context": "人物描述"
+        },
+        {
+          "en": "Their personalities are very different, but they get along well.",
+          "zh": "他们的性格很不同，但相处得很好。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a strong personality",
+        "outgoing personality",
+        "personality type",
+        "have a personality"
+      ],
+      "translation_type": "近义词",
+      "note": "personality 偏气质、社交表现和性格特征（outgoing, shy, friendly）。character 更偏道德品质和意志力（honest character, strong character）。",
+      "memory": {
+        "core_image": "一个人给别人的整体性格印象。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a famous person, especially in entertainment or sports",
+      "definition_zh": "名人、风云人物（尤指娱乐或体育界）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "TV personality",
+          "media personality",
+          "a well-known personality"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He became a TV personality after winning the show.",
+          "zh": "他在赢得比赛后成了电视名人。",
+          "context": "媒体"
+        },
+        {
+          "en": "Several sports personalities attended the charity event.",
+          "zh": "几位体育界名人出席了慈善活动。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "TV personality",
+        "media personality",
+        "a well-known personality"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项指“有名气、有个人魅力的人”，常见于 TV/radio/media personality。比 celebrity 稍正式一些。",
+      "memory": {
+        "core_image": "电视屏幕上的知名主持人。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个人散发出来的独特气质。",
+    "mnemonic": {
+      "text": "person（人）+ -ality（名词后缀）：属于一个人的特质，就是个性。也可引申为“有个性的人/名人”。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "character",
+        "temperament",
+        "nature",
+        "celebrity"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "personal",
+        "personalize"
+      ],
+      "root_affix": "persona（面具、角色）+ -ality"
+    },
+    "contrast": [
+      {
+        "with": "character",
+        "sense_id": "s1",
+        "distinction": "personality 偏气质和社交表现（outgoing personality, shy personality）；character 更偏道德品质和意志力（good character, strong character）。说某人开朗用 personality，说某人诚实坚强用 character。",
+        "l1_interference": "*He has an honest personality.*（不自然）→ He has an honest character. / He is an honest person."
+      },
+      {
+        "with": "individuality",
+        "sense_id": "s1",
+        "distinction": "individuality 强调与众不同的独特性（express your individuality）；personality 是一个人的整体性格特征。保持独特是 individuality，性格外向是 outgoing personality。",
+        "l1_interference": "*She has a strong individuality.*（想说个性鲜明）→ She has a strong personality."
+      },
+      {
+        "with": "celebrity",
+        "sense_id": "s2",
+        "distinction": "celebrity 是泛指名人（电影明星、歌手等）；personality 常指电视/广播/媒体上有个人风格的名人（TV personality）。所有 TV personalities 都可以叫 celebrities，但 celebrity 范围更广。",
+        "l1_interference": "*He is a famous personality in movies.*（可懂，但）→ He is a famous movie star/celebrity."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+2+4+4+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

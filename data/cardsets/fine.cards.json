@@ -1,0 +1,136 @@
+{
+  "headword": "fine",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他因停车位置不当不得不缴纳「罚款」。要交的钱用哪个词？",
+      "answer": "fine",
+      "distractors": [
+        {
+          "word": "ticket",
+          "why_wrong": "ticket 是罚单通知，不是罚款金额"
+        },
+        {
+          "word": "penalty",
+          "why_wrong": "penalty 是更广的惩罚，金钱罚款更具体用 fine"
+        },
+        {
+          "word": "fee",
+          "why_wrong": "fee 是费用，不是惩罚性罚款"
+        }
+      ],
+      "grading": [
+        "是否答出 fine",
+        "pay a fine 搭配",
+        "罚款义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company received a heavy ____ for breaking safety rules.",
+      "answer": "fine",
+      "distractors": [
+        {
+          "word": "ticket",
+          "why_wrong": "ticket 是罚单，不是 heavy fine 这种罚款金额"
+        },
+        {
+          "word": "penalty",
+          "why_wrong": "penalty 也可，但 heavy fine 更常见"
+        },
+        {
+          "word": "punishment",
+          "why_wrong": "punishment 太泛，不如 fine 具体"
+        }
+      ],
+      "grading": [
+        "a heavy fine 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你超速被抓，需要交罚款。用 fine 写一句英文。",
+      "answer": "I had to pay a fine for speeding.",
+      "distractors": [],
+      "grading": [
+        "使用 fine",
+        "pay a fine for 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "“你好吗？”“我很好，谢谢。”回答身体状况用哪个词？",
+      "answer": "fine",
+      "distractors": [
+        {
+          "word": "good",
+          "why_wrong": "good 也可以，但 I'm fine 是最经典回答"
+        },
+        {
+          "word": "well",
+          "why_wrong": "well 也可，但 I'm fine 更常见"
+        },
+        {
+          "word": "nice",
+          "why_wrong": "nice 不用于回答身体状况"
+        }
+      ],
+      "grading": [
+        "是否答出 fine",
+        "I'm fine 搭配",
+        "日常表达"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "It was a ____ day for a walk in the park.",
+      "answer": "fine",
+      "distractors": [
+        {
+          "word": "good",
+          "why_wrong": "good 也可，但 a fine day 也很自然"
+        },
+        {
+          "word": "great",
+          "why_wrong": "great 也可，但考查 fine"
+        },
+        {
+          "word": "nice",
+          "why_wrong": "nice 也可，但 fine 也成立"
+        }
+      ],
+      "grading": [
+        "a fine day 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：朋友问你现在的安排是否可以，你表示没问题。用 fine 写一句英文。",
+      "answer": "That's fine with me.",
+      "distractors": [],
+      "grading": [
+        "使用 fine",
+        "That's fine 搭配",
+        "日常表达"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

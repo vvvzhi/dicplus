@@ -1,0 +1,136 @@
+{
+  "headword": "spot",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这是个野餐的好「地方」。小而具体的地点用哪个词？",
+      "answer": "spot",
+      "distractors": [
+        {
+          "word": "site",
+          "why_wrong": "site 偏有特定用途的场地，野餐地点用 spot 更自然"
+        },
+        {
+          "word": "location",
+          "why_wrong": "location 太正式，日常推荐地点用 spot"
+        },
+        {
+          "word": "area",
+          "why_wrong": "area 是区域，比 spot 大而泛"
+        }
+      ],
+      "grading": [
+        "是否答出 spot",
+        "a nice spot 搭配",
+        "地点义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I found a parking ____ near the entrance.",
+      "answer": "spot",
+      "distractors": [
+        {
+          "word": "site",
+          "why_wrong": "parking site 不地道，固定是 parking spot"
+        },
+        {
+          "word": "location",
+          "why_wrong": "parking location 不如 parking spot 自然"
+        },
+        {
+          "word": "place",
+          "why_wrong": "parking place 也可，但 parking spot 更常见"
+        }
+      ],
+      "grading": [
+        "parking spot 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你在海边发现一个看日落的好地方。用 spot 写一句英文。",
+      "answer": "We found a perfect spot to watch the sunset.",
+      "distractors": [],
+      "grading": [
+        "使用 spot",
+        "a spot to do 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "你衬衫上有个黑「点」。表面上的小圆斑用哪个词？",
+      "answer": "spot",
+      "distractors": [
+        {
+          "word": "point",
+          "why_wrong": "point 是点/要点，不是衣服上的污点"
+        },
+        {
+          "word": "dot",
+          "why_wrong": "dot 是小圆点，但污渍/斑点常用 spot"
+        },
+        {
+          "word": "mark",
+          "why_wrong": "mark 也可，但 a spot on your shirt 更自然"
+        }
+      ],
+      "grading": [
+        "是否答出 spot",
+        "斑点/污点义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The dog has brown ____ on its white coat.",
+      "answer": "spots",
+      "distractors": [
+        {
+          "word": "points",
+          "why_wrong": "points 不是斑点"
+        },
+        {
+          "word": "dots",
+          "why_wrong": "dots 也可，但动物毛色斑点常用 spots"
+        },
+        {
+          "word": "marks",
+          "why_wrong": "marks 也可，但 spots 更常见"
+        }
+      ],
+      "grading": [
+        "spots 复数",
+        "斑点义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你发现桌布上有一块咖啡渍。用 spot 写一句英文。",
+      "answer": "There is a coffee spot on the tablecloth.",
+      "distractors": [],
+      "grading": [
+        "使用 spot",
+        "污点义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

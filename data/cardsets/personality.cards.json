@@ -1,0 +1,136 @@
+{
+  "headword": "personality",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她性格热情友好。描述人的气质和性格组合，用哪个词？",
+      "answer": "personality",
+      "distractors": [
+        {
+          "word": "character",
+          "why_wrong": "character 更偏道德品质和意志力，热情友好更偏 personality"
+        },
+        {
+          "word": "individuality",
+          "why_wrong": "individuality 强调独特性，不是整体性格气质"
+        },
+        {
+          "word": "appearance",
+          "why_wrong": "appearance 是外貌，不是性格"
+        }
+      ],
+      "grading": [
+        "是否答出 personality",
+        "性格气质义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Their ____ are very different, but they get along well.",
+      "answer": "personalities",
+      "distractors": [
+        {
+          "word": "characters",
+          "why_wrong": "characters 也可，但性格差异更常用 personalities"
+        },
+        {
+          "word": "individualities",
+          "why_wrong": "individualities 不如 personalities 自然"
+        },
+        {
+          "word": "appearances",
+          "why_wrong": "appearances 是外貌"
+        }
+      ],
+      "grading": [
+        "personalities 复数",
+        "性格差异语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你向别人介绍你的朋友，说他性格外向。用 personality 写一句英文。",
+      "answer": "My friend has an outgoing personality.",
+      "distractors": [],
+      "grading": [
+        "使用 personality",
+        "outgoing personality 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他在赢得比赛后成了电视「名人」。媒体界有名气的人用哪个词？",
+      "answer": "personality",
+      "distractors": [
+        {
+          "word": "character",
+          "why_wrong": "character 不表示名人"
+        },
+        {
+          "word": "person",
+          "why_wrong": "person 太泛，没有名人含义"
+        },
+        {
+          "word": "actor",
+          "why_wrong": "actor 只是演员，TV personality 范围更广"
+        }
+      ],
+      "grading": [
+        "是否答出 personality",
+        "TV personality 搭配",
+        "名人义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Several sports ____ attended the charity event.",
+      "answer": "personalities",
+      "distractors": [
+        {
+          "word": "characters",
+          "why_wrong": "characters 不能表示名人"
+        },
+        {
+          "word": "persons",
+          "why_wrong": "persons 太正式且无名人含义"
+        },
+        {
+          "word": "players",
+          "why_wrong": "players 只是运动员，不如 sports personalities 广"
+        }
+      ],
+      "grading": [
+        "sports personalities 搭配",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：一位广播主持人因为节目很受欢迎成了知名人物。用 personality 写一句英文。",
+      "answer": "The radio host became a well-known media personality.",
+      "distractors": [],
+      "grading": [
+        "使用 personality",
+        "media personality 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

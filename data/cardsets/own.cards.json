@@ -1,0 +1,136 @@
+{
+  "headword": "own",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我想有「自己的」房间。强调属于本人用哪个词？",
+      "answer": "own",
+      "distractors": [
+        {
+          "word": "personal",
+          "why_wrong": "personal 也可，但 my own room 是更常见的强调表达"
+        },
+        {
+          "word": "private",
+          "why_wrong": "private 强调私密不公开，不完全等于“自己的”"
+        },
+        {
+          "word": "self",
+          "why_wrong": "self 不能直接这样修饰 room"
+        }
+      ],
+      "grading": [
+        "是否答出 own",
+        "my own 搭配",
+        "自己的义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She started her ____ business last year.",
+      "answer": "own",
+      "distractors": [
+        {
+          "word": "personal",
+          "why_wrong": "personal business 通常指私事，不是自己的公司"
+        },
+        {
+          "word": "private",
+          "why_wrong": "private business 也可，但 her own business 更自然"
+        },
+        {
+          "word": "self",
+          "why_wrong": "self business 不成立"
+        }
+      ],
+      "grading": [
+        "her own 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你不想和别人合住，想自己住。用 own 写一句英文。",
+      "answer": "I want to live on my own.",
+      "distractors": [],
+      "grading": [
+        "使用 own",
+        "on my own 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "你的公寓是「拥有」的还是租的？法律上归自己所有用哪个词？",
+      "answer": "own",
+      "distractors": [
+        {
+          "word": "have",
+          "why_wrong": "have 也可，但 own 强调所有权，与 rent 对比更准确"
+        },
+        {
+          "word": "hold",
+          "why_wrong": "hold 不用于拥有房产"
+        },
+        {
+          "word": "possess",
+          "why_wrong": "possess 太正式，日常用 own"
+        }
+      ],
+      "grading": [
+        "是否答出 own",
+        "own vs rent 对比",
+        "所有权义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ a small restaurant in town.",
+      "answer": "owns",
+      "distractors": [
+        {
+          "word": "has",
+          "why_wrong": "has 也可，但 owns 更强调所有权"
+        },
+        {
+          "word": "holds",
+          "why_wrong": "holds a restaurant 不地道"
+        },
+        {
+          "word": "possesses",
+          "why_wrong": "possesses 太正式"
+        }
+      ],
+      "grading": [
+        "owns 第三人称单数",
+        "拥有义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你问朋友他有没有自己的车。用 own 写一句英文。",
+      "answer": "Do you own a car?",
+      "distractors": [],
+      "grading": [
+        "使用 own",
+        "own a car 搭配",
+        "疑问句自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "source",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "互联网是信息的主要「来源」。东西从哪里来用哪个词？",
+      "answer": "source",
+      "distractors": [
+        {
+          "word": "reference",
+          "why_wrong": "reference 是你查阅的参考资料，不是信息来源本身"
+        },
+        {
+          "word": "resource",
+          "why_wrong": "resource 是可利用的资源，不是来源"
+        },
+        {
+          "word": "origin",
+          "why_wrong": "origin 强调起源，信息来源更常用 source"
+        }
+      ],
+      "grading": [
+        "是否答出 source",
+        "a source of 搭配",
+        "来源义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We need to find a reliable ____ for this news.",
+      "answer": "source",
+      "distractors": [
+        {
+          "word": "reference",
+          "why_wrong": "reference 是参考资料，新闻来源用 source"
+        },
+        {
+          "word": "resource",
+          "why_wrong": "resource 不是消息来源"
+        },
+        {
+          "word": "origin",
+          "why_wrong": "origin 不用于消息来源"
+        }
+      ],
+      "grading": [
+        "reliable source 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写报告时老师要求你说明数据的来源。用 source 写一句英文。",
+      "answer": "You should clearly state the source of your data in the report.",
+      "distractors": [],
+      "grading": [
+        "使用 source",
+        "the source of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

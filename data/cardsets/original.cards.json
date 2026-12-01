@@ -1,0 +1,201 @@
+{
+  "headword": "original",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这房子仍保留着「原来的」木地板。最初就有的用哪个词？",
+      "answer": "original",
+      "distractors": [
+        {
+          "word": "old",
+          "why_wrong": "old 只是旧的，original 强调从一开始就是那个"
+        },
+        {
+          "word": "initial",
+          "why_wrong": "initial 也可，但 original 更强调“原版未变”"
+        },
+        {
+          "word": "first",
+          "why_wrong": "first 太泛，original 更准确"
+        }
+      ],
+      "grading": [
+        "是否答出 original",
+        "原来的义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ plan was to finish the project in June.",
+      "answer": "original",
+      "distractors": [
+        {
+          "word": "first",
+          "why_wrong": "first 也可，但 original plan 是更常见搭配"
+        },
+        {
+          "word": "old",
+          "why_wrong": "old plan 含贬义或只是旧的，不如 original"
+        },
+        {
+          "word": "initial",
+          "why_wrong": "initial plan 也可，但 original plan 更强调原版"
+        }
+      ],
+      "grading": [
+        "original plan 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：装修后房子变了，但你怀念它原来的样子。用 original 写一句英文。",
+      "answer": "I prefer the house in its original form.",
+      "distractors": [],
+      "grading": [
+        "使用 original",
+        "in its original form 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这部电影有「原创的」、精彩的故事情节。不是抄袭的、新颖的用哪个词？",
+      "answer": "original",
+      "distractors": [
+        {
+          "word": "creative",
+          "why_wrong": "creative 强调有创造力，作品新颖不抄袭用 original"
+        },
+        {
+          "word": "new",
+          "why_wrong": "new 只是新的，不强调独创性"
+        },
+        {
+          "word": "special",
+          "why_wrong": "special 是特别的，不是原创的"
+        }
+      ],
+      "grading": [
+        "是否答出 original",
+        "原创义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She is known for her ____ ideas.",
+      "answer": "original",
+      "distractors": [
+        {
+          "word": "creative",
+          "why_wrong": "creative 也可，但 original ideas 强调不抄袭、独创"
+        },
+        {
+          "word": "new",
+          "why_wrong": "new ideas 也可，但 original 更强调独创性"
+        },
+        {
+          "word": "special",
+          "why_wrong": "special ideas 不地道"
+        }
+      ],
+      "grading": [
+        "original ideas 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：老师夸奖你的文章观点很新颖，不是抄的。用 original 写一句英文。",
+      "answer": "The teacher said my essay was very original.",
+      "distractors": [],
+      "grading": [
+        "使用 original",
+        "原创义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "请把「原件」寄给我们，不要复印件。最初的那份文件用哪个词？",
+      "answer": "original",
+      "distractors": [
+        {
+          "word": "copy",
+          "why_wrong": "copy 是复印件，与原件相反"
+        },
+        {
+          "word": "version",
+          "why_wrong": "version 是版本，不是原件"
+        },
+        {
+          "word": "document",
+          "why_wrong": "document 太泛，没有原件含义"
+        }
+      ],
+      "grading": [
+        "是否答出 original",
+        "原件义",
+        "与 copy 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The painting is a copy; the ____ is in Paris.",
+      "answer": "original",
+      "distractors": [
+        {
+          "word": "real one",
+          "why_wrong": "real one 口语可，但 original 是准确术语"
+        },
+        {
+          "word": "first",
+          "why_wrong": "first 不用于原件/原作"
+        },
+        {
+          "word": "source",
+          "why_wrong": "source 是来源，不是原作"
+        }
+      ],
+      "grading": [
+        "the original 名词",
+        "与 copy 对比",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：办理手续时工作人员要求看护照原件。用 original 写一句英文。",
+      "answer": "You need to show the original passport, not a photocopy.",
+      "distractors": [],
+      "grading": [
+        "使用 original",
+        "原件义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
