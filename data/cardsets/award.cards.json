@@ -1,0 +1,136 @@
+{
+  "headword": "award",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她因气候变化研究获得了「奖项」。机构正式颁发的奖用哪个词？",
+      "answer": "award",
+      "distractors": [
+        {
+          "word": "prize",
+          "why_wrong": "prize 多指比赛奖，研究奖项常用 award"
+        },
+        {
+          "word": "reward",
+          "why_wrong": "reward 强调回报，不是正式奖项"
+        },
+        {
+          "word": "medal",
+          "why_wrong": "medal 是奖牌，不泛指奖项"
+        }
+      ],
+      "grading": [
+        "是否答出 award",
+        "win/receive an award 搭配",
+        "奖项义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The film received several ____ at the festival.",
+      "answer": "awards",
+      "distractors": [
+        {
+          "word": "prizes",
+          "why_wrong": "prizes 也可，但电影节奖项常称 awards"
+        },
+        {
+          "word": "rewards",
+          "why_wrong": "rewards 强调回报"
+        },
+        {
+          "word": "medals",
+          "why_wrong": "medals 是奖牌"
+        }
+      ],
+      "grading": [
+        "awards 复数",
+        "receive awards 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你介绍学校的年度颁奖典礼。用 award 写一句英文。",
+      "answer": "The school holds an annual award ceremony in June.",
+      "distractors": [],
+      "grading": [
+        "使用 award",
+        "award ceremony 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "大学「授予」她奖学金。正式授予奖项/奖金用哪个动词？",
+      "answer": "awarded",
+      "distractors": [
+        {
+          "word": "gave",
+          "why_wrong": "gave 太泛，正式授予用 awarded"
+        },
+        {
+          "word": "prize",
+          "why_wrong": "prize 是名词，不这样作动词"
+        },
+        {
+          "word": "rewarded",
+          "why_wrong": "rewarded 强调回报，不是授予奖学金"
+        }
+      ],
+      "grading": [
+        "是否答出 awarded",
+        "award sb sth 搭配",
+        "授予义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The contract was ____ to the lowest bidder.",
+      "answer": "awarded",
+      "distractors": [
+        {
+          "word": "given",
+          "why_wrong": "given 太泛，正式合同用 awarded"
+        },
+        {
+          "word": "prized",
+          "why_wrong": "prized 不表示授予"
+        },
+        {
+          "word": "rewarded",
+          "why_wrong": "rewarded 不用于合同"
+        }
+      ],
+      "grading": [
+        "be awarded to 搭配",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：公司把合同授予了本地供应商。用 award 写一句英文。",
+      "answer": "The company awarded the contract to a local supplier.",
+      "distractors": [],
+      "grading": [
+        "使用 award",
+        "award sth to sb 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

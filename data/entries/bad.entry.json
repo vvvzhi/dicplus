@@ -1,0 +1,182 @@
+{
+  "headword": "bad",
+  "pos_forms": [
+    {
+      "form": "worse",
+      "tag": "comp"
+    },
+    {
+      "form": "worst",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/bæd/",
+    "amE": "/bæd/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "not good in quality or standard; unpleasant",
+      "definition_zh": "坏的、差的、糟糕的、令人不满的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "bad weather",
+          "bad idea",
+          "bad at",
+          "too bad"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The weather was really bad yesterday.",
+          "zh": "昨天天气真的很糟。",
+          "context": "日常"
+        },
+        {
+          "en": "That is a bad idea; it will cost too much.",
+          "zh": "那是个坏主意，花费会太高。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "bad weather",
+        "bad idea",
+        "be bad at",
+        "too bad"
+      ],
+      "translation_type": "等义词",
+      "note": "bad 是最泛的“坏/差”，评价质量、主意、天气、表现都可以用。较正式的质量评价可用 poor；道德上的邪恶用 evil。",
+      "memory": {
+        "core_image": "打了一个叉的评分。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "serious or severe; harmful to health",
+      "definition_zh": "严重的；（对健康）有害的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "bad cold",
+          "bad accident",
+          "bad for you",
+          "bad for health"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She has a bad cold and has to stay in bed.",
+          "zh": "她得了重感冒，只能卧床。",
+          "context": "健康"
+        },
+        {
+          "en": "Too much sugar is bad for your teeth.",
+          "zh": "糖吃太多对牙齿有害。",
+          "context": "健康"
+        }
+      ],
+      "chunks": [
+        "a bad cold",
+        "a bad accident",
+        "bad for you",
+        "bad for health"
+      ],
+      "translation_type": "近义词",
+      "note": "bad 可表示程度严重（a bad cold, a bad accident），也可表示有害（bad for you）。表示“严重”时近义 serious。",
+      "memory": {
+        "core_image": "重感冒时难受的样子。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "质量差、情况糟、对你有害。",
+    "mnemonic": {
+      "text": "bad 就是“坏”，和 good 相反。比较级 worse、最高级 worst 不规则，要单独记。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "poor",
+        "terrible",
+        "awful",
+        "serious"
+      ],
+      "antonyms": [
+        "good",
+        "excellent",
+        "fine"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "badly",
+        "worse",
+        "worst"
+      ],
+      "root_affix": "中古英语 badde"
+    },
+    "contrast": [
+      {
+        "with": "good",
+        "sense_id": "s1",
+        "distinction": "good 和 bad 是反义评价：good quality / bad quality, a good idea / a bad idea。",
+        "l1_interference": "*The weather is very good*（若想抱怨天气）→ The weather is very bad."
+      },
+      {
+        "with": "poor",
+        "sense_id": "s1",
+        "distinction": "poor 更正式，常用于质量、表现、状况评价（poor quality, poor performance）；bad 更口语、范围更广（bad weather, bad idea）。",
+        "l1_interference": "*The product has bad quality.*（口语可，但）→ The product is of poor quality."
+      },
+      {
+        "with": "evil",
+        "sense_id": "s1",
+        "distinction": "evil 指道德上邪恶、恶毒（an evil person）；bad 只是“不好/差”，程度和道德色彩都轻得多。",
+        "l1_interference": "*He is a bad person who enjoys hurting others.*（若强调邪恶）→ He is an evil person who enjoys hurting others."
+      },
+      {
+        "with": "poor",
+        "sense_id": "s2",
+        "distinction": "表示“严重”时 bad 多修饰疾病、事故（a bad cold, a bad accident）；poor 不表示严重，只表示质量差或贫穷。",
+        "l1_interference": "*She has a poor cold.* -> She has a bad cold."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+1+4+2+3)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

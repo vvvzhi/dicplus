@@ -1,0 +1,71 @@
+{
+  "headword": "prize",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她在写作比赛中获得「一等奖」。比赛赢得的奖用哪个词？",
+      "answer": "prize",
+      "distractors": [
+        {
+          "word": "award",
+          "why_wrong": "award 更正式，比赛奖常用 prize"
+        },
+        {
+          "word": "reward",
+          "why_wrong": "reward 是回报，不是比赛奖"
+        },
+        {
+          "word": "price",
+          "why_wrong": "price 是价格，拼写易混"
+        }
+      ],
+      "grading": [
+        "是否答出 prize",
+        "win first prize 搭配",
+        "奖品义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ for the winner is a trip to Paris.",
+      "answer": "prize",
+      "distractors": [
+        {
+          "word": "award",
+          "why_wrong": "award 也可，但比赛奖品常用 prize"
+        },
+        {
+          "word": "reward",
+          "why_wrong": "reward 强调回报"
+        },
+        {
+          "word": "price",
+          "why_wrong": "price 是价格"
+        }
+      ],
+      "grading": [
+        "the prize for 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你告诉朋友这次抽奖的奖品是一台电脑。用 prize 写一句英文。",
+      "answer": "The prize in the lottery is a new computer.",
+      "distractors": [],
+      "grading": [
+        "使用 prize",
+        "句子自然",
+        "奖品义"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

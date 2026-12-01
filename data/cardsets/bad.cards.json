@@ -1,0 +1,136 @@
+{
+  "headword": "bad",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "昨天天气真的很「糟」。评价质量差、情况不好用哪个词？",
+      "answer": "bad",
+      "distractors": [
+        {
+          "word": "poor",
+          "why_wrong": "poor 更正式，口语说天气糟常用 bad"
+        },
+        {
+          "word": "evil",
+          "why_wrong": "evil 指道德邪恶，不修饰天气"
+        },
+        {
+          "word": "weak",
+          "why_wrong": "weak 指弱，不表示天气糟"
+        }
+      ],
+      "grading": [
+        "是否答出 bad",
+        "bad weather 搭配",
+        "评价义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "That is a ____ idea; it will cost too much.",
+      "answer": "bad",
+      "distractors": [
+        {
+          "word": "evil",
+          "why_wrong": "evil idea 语义过重，指向邪恶"
+        },
+        {
+          "word": "poor",
+          "why_wrong": "poor idea 不如 bad idea 自然"
+        },
+        {
+          "word": "weak",
+          "why_wrong": "weak idea 不地道"
+        }
+      ],
+      "grading": [
+        "bad idea 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你劝朋友别熬夜，说这对身体不好。用 bad 写一句英文。",
+      "answer": "Staying up late is bad for your health.",
+      "distractors": [],
+      "grading": [
+        "使用 bad",
+        "be bad for 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她得了「重」感冒，只能卧床。表示程度严重用哪个词？",
+      "answer": "bad",
+      "distractors": [
+        {
+          "word": "serious",
+          "why_wrong": "serious cold 不如 a bad cold 常见"
+        },
+        {
+          "word": "strong",
+          "why_wrong": "strong cold 不地道"
+        },
+        {
+          "word": "heavy",
+          "why_wrong": "heavy cold 不如 bad cold 常见"
+        }
+      ],
+      "grading": [
+        "是否答出 bad",
+        "a bad cold 搭配",
+        "严重义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Too much sugar is ____ for your teeth.",
+      "answer": "bad",
+      "distractors": [
+        {
+          "word": "harm",
+          "why_wrong": "harm 是动词/名词，不能作表语形容词"
+        },
+        {
+          "word": "hurt",
+          "why_wrong": "hurt 不能这样作表语"
+        },
+        {
+          "word": "poor",
+          "why_wrong": "poor for your teeth 不地道"
+        }
+      ],
+      "grading": [
+        "be bad for 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你提醒同事抽烟对肺有害。用 bad 写一句英文。",
+      "answer": "Smoking is bad for your lungs.",
+      "distractors": [],
+      "grading": [
+        "使用 bad",
+        "be bad for 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

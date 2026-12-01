@@ -1,0 +1,178 @@
+{
+  "headword": "drink",
+  "pos_forms": [
+    {
+      "form": "drinks",
+      "tag": "3sg"
+    },
+    {
+      "form": "drank",
+      "tag": "past"
+    },
+    {
+      "form": "drunk",
+      "tag": "pp"
+    },
+    {
+      "form": "drinking",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/drɪŋk/",
+    "amE": "/drɪŋk/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "human states and feelings",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to take liquid into your mouth and swallow it",
+      "definition_zh": "喝、饮用",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "drink water",
+          "drink coffee",
+          "drink from"
+        ]
+      },
+      "examples": [
+        {
+          "en": "You should drink more water in hot weather.",
+          "zh": "天热时你应该多喝水。",
+          "context": "健康"
+        },
+        {
+          "en": "She was drinking coffee and reading the news.",
+          "zh": "她一边喝咖啡一边看新闻。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "drink water",
+        "drink coffee",
+        "drink from a cup",
+        "drink up"
+      ],
+      "translation_type": "等义词",
+      "note": "drink 指喝液体，eat 指吃固体食物。drink 也可指喝酒：He doesn't drink. = 他不喝酒。",
+      "memory": {
+        "core_image": "端起杯子把水喝下去。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a liquid such as water, coffee, or juice that people take in",
+      "definition_zh": "饮料；一杯（饮品）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "a cold drink",
+          "soft drink",
+          "have a drink"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Would you like a cold drink?",
+          "zh": "你想来杯冷饮吗？",
+          "context": "日常"
+        },
+        {
+          "en": "The cafe sells hot and cold drinks.",
+          "zh": "这家咖啡馆卖冷热饮料。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a cold drink",
+        "soft drink",
+        "have a drink",
+        "drinks menu"
+      ],
+      "translation_type": "近义词",
+      "note": "drink 作名词指饮料，可数（a drink / two drinks）。have a drink 可指喝一杯饮料，也可能指喝酒。",
+      "memory": {
+        "core_image": "桌上摆着一杯冷饮。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "喝液体，或一杯饮料。",
+    "mnemonic": {
+      "text": "drink / drank / drunk 三态要记牢。喝水是 drink water，一杯饮料是 a drink。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "sip",
+        "swallow",
+        "beverage"
+      ],
+      "antonyms": [
+        "eat"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "drinker",
+        "drinking"
+      ],
+      "root_affix": "古英语 drincan"
+    },
+    "contrast": [
+      {
+        "with": "eat",
+        "sense_id": "s1",
+        "distinction": "drink 是喝液体，eat 是吃固体食物。drink water / eat bread。",
+        "l1_interference": "*I ate some water.* → I drank some water."
+      },
+      {
+        "with": "have",
+        "sense_id": "s1",
+        "distinction": "have 可与饮品名词搭配表示喝（have a coffee, have a drink），更偏“来一份”的活动安排；drink 强调喝的动作本身。",
+        "l1_interference": "*I had water quickly.*（动作感弱）→ I drank water quickly."
+      },
+      {
+        "with": "beverage",
+        "sense_id": "s2",
+        "distinction": "beverage 是正式/商业用语，指饮料（food and beverage industry）；日常口语说 drink。",
+        "l1_interference": "*Would you like a beverage?*（过正式）→ Would you like a drink?"
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 5,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+4+2+5+2+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

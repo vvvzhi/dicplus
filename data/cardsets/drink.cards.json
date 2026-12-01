@@ -1,0 +1,136 @@
+{
+  "headword": "drink",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "天热时你应该多「喝」水。喝液体用哪个词？",
+      "answer": "drink",
+      "distractors": [
+        {
+          "word": "eat",
+          "why_wrong": "eat 是吃固体食物"
+        },
+        {
+          "word": "take",
+          "why_wrong": "take water 不表示喝"
+        },
+        {
+          "word": "have",
+          "why_wrong": "have water 也可，但 drink 强调喝的动作"
+        }
+      ],
+      "grading": [
+        "是否答出 drink",
+        "drink water 搭配",
+        "喝义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She was ____ coffee and reading the news.",
+      "answer": "drinking",
+      "distractors": [
+        {
+          "word": "eating",
+          "why_wrong": "eating coffee 不地道"
+        },
+        {
+          "word": "taking",
+          "why_wrong": "taking coffee 不表示喝"
+        },
+        {
+          "word": "having",
+          "why_wrong": "having coffee 也可，但此处考查 drink"
+        }
+      ],
+      "grading": [
+        "drinking 进行时",
+        "drink coffee 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你劝朋友多喝水少喝含糖饮料。用 drink 写一句英文。",
+      "answer": "You should drink more water and fewer sugary drinks.",
+      "distractors": [],
+      "grading": [
+        "使用 drink",
+        "drink water 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "你想来杯「冷饮」吗？名词“饮料”用哪个词？",
+      "answer": "drink",
+      "distractors": [
+        {
+          "word": "beverage",
+          "why_wrong": "beverage 过于正式"
+        },
+        {
+          "word": "water",
+          "why_wrong": "water 只是水，不是泛指饮料"
+        },
+        {
+          "word": "food",
+          "why_wrong": "food 是食物"
+        }
+      ],
+      "grading": [
+        "是否答出 drink",
+        "a cold drink 搭配",
+        "饮料义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The cafe sells hot and cold ____.",
+      "answer": "drinks",
+      "distractors": [
+        {
+          "word": "beverages",
+          "why_wrong": "beverages 也可，但日常用 drinks"
+        },
+        {
+          "word": "waters",
+          "why_wrong": "waters 不泛指饮料"
+        },
+        {
+          "word": "foods",
+          "why_wrong": "foods 是食物"
+        }
+      ],
+      "grading": [
+        "drinks 复数",
+        "hot and cold drinks 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你约朋友下班后喝一杯。用 drink 写一句英文。",
+      "answer": "Do you want to have a drink after work?",
+      "distractors": [],
+      "grading": [
+        "使用 drink",
+        "have a drink 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "headword": "prize",
+  "pos_forms": [
+    {
+      "form": "prizes",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/praɪz/",
+    "amE": "/praɪz/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "rules and authority",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "something valuable given to the winner of a competition, game, or race",
+      "definition_zh": "奖品、奖金、奖赏（比赛赢得的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "win a prize",
+          "first prize",
+          "a prize for"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She won first prize in the writing competition.",
+          "zh": "她在写作比赛中获得一等奖。",
+          "context": "学校"
+        },
+        {
+          "en": "The prize for the winner is a trip to Paris.",
+          "zh": "获胜者的奖品是巴黎之旅。",
+          "context": "娱乐"
+        }
+      ],
+      "chunks": [
+        "win first prize",
+        "a prize for",
+        "the Nobel Prize",
+        "prize money"
+      ],
+      "translation_type": "近义词",
+      "note": "prize 是比赛、竞赛中赢得的奖；award 更正式、常由机构颁发；reward 是因付出/帮助得到的回报。Nobel Prize 是固定说法。",
+      "memory": {
+        "core_image": "比赛冠军手里的奖杯和奖金。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "比赛赢来的奖品。",
+    "mnemonic": {
+      "text": "prize 与 price 只差一个字母：price 是价格，prize 是奖品。记住 win a prize。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "award",
+        "reward",
+        "trophy"
+      ],
+      "antonyms": [
+        "punishment",
+        "penalty"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "prizewinner"
+      ],
+      "root_affix": "古法语 prise（夺取）"
+    },
+    "contrast": [
+      {
+        "with": "award",
+        "sense_id": "s1",
+        "distinction": "prize 强调比赛/竞赛赢来的奖（win a prize）；award 更正式，常由机构为表彰成就而颁发，也可指奖金、合同授予。",
+        "l1_interference": "*He received a prize for his lifetime achievement.*（正式表彰更常用 award）→ He received an award for his lifetime achievement."
+      },
+      {
+        "with": "reward",
+        "sense_id": "s1",
+        "distinction": "reward 是因付出、帮助或好行为得到的回报（a reward for returning the wallet）；prize 是比赛赢得的奖。",
+        "l1_interference": "*She got a reward for winning the race.* → She got a prize for winning the race."
+      },
+      {
+        "with": "price",
+        "sense_id": "s1",
+        "distinction": "price 是价格（花多少钱买）；prize 是奖品。拼写只差一个字母，别混。",
+        "l1_interference": "*The prize of this phone is too high.* → The price of this phone is too high."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+4+3+4+3+1)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

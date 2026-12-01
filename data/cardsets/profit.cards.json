@@ -1,0 +1,136 @@
+{
+  "headword": "profit",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这家公司去年「盈利」两百万美元。商业上的金钱利润用哪个词？",
+      "answer": "profit",
+      "distractors": [
+        {
+          "word": "benefit",
+          "why_wrong": "benefit 范围更广，金钱利润常用 profit"
+        },
+        {
+          "word": "gain",
+          "why_wrong": "gain 也可，但公司盈利常说 make a profit"
+        },
+        {
+          "word": "award",
+          "why_wrong": "award 是奖项"
+        }
+      ],
+      "grading": [
+        "是否答出 profit",
+        "make a profit 搭配",
+        "利润义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "They sold the house at a ____.",
+      "answer": "profit",
+      "distractors": [
+        {
+          "word": "benefit",
+          "why_wrong": "at a benefit 不表示赚钱"
+        },
+        {
+          "word": "gain",
+          "why_wrong": "at a gain 不地道"
+        },
+        {
+          "word": "prize",
+          "why_wrong": "prize 是奖品"
+        }
+      ],
+      "grading": [
+        "at a profit 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说明公司今年利润增长。用 profit 写一句英文。",
+      "answer": "The company's profit increased by ten percent this year.",
+      "distractors": [],
+      "grading": [
+        "使用 profit",
+        "句子自然",
+        "利润义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "小企业从新税收政策中「获益」。从…中获利常用哪个动词？",
+      "answer": "profited",
+      "distractors": [
+        {
+          "word": "benefited",
+          "why_wrong": "benefited 也可，但此处考查 profit from"
+        },
+        {
+          "word": "gained",
+          "why_wrong": "gained 也可，但 profit from 更强调获利"
+        },
+        {
+          "word": "won",
+          "why_wrong": "won 不表示获得收益"
+        }
+      ],
+      "grading": [
+        "是否答出 profited",
+        "profit from 搭配",
+        "获利义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ greatly from the experience.",
+      "answer": "profited",
+      "distractors": [
+        {
+          "word": "benefited",
+          "why_wrong": "benefited 也可，但 profit from 同样自然"
+        },
+        {
+          "word": "gained",
+          "why_wrong": "gained from 也可，但考查 profit"
+        },
+        {
+          "word": "earned",
+          "why_wrong": "earned from 不地道"
+        }
+      ],
+      "grading": [
+        "profit from 搭配",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说投资者从这次收购中赚了钱。用 profit 写一句英文。",
+      "answer": "Investors profited from the sale of the company.",
+      "distractors": [],
+      "grading": [
+        "使用 profit",
+        "profit from 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

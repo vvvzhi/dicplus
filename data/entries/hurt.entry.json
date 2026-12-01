@@ -1,0 +1,185 @@
+{
+  "headword": "hurt",
+  "pos_forms": [
+    {
+      "form": "hurts",
+      "tag": "3sg"
+    },
+    {
+      "form": "hurt",
+      "tag": "past"
+    },
+    {
+      "form": "hurt",
+      "tag": "pp"
+    },
+    {
+      "form": "hurting",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/hɜːt/",
+    "amE": "/hɜːrt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "change and result",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to cause physical pain or injury to someone or a part of the body",
+      "definition_zh": "使受伤、弄痛；疼",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "hurt my leg",
+          "get hurt",
+          "it hurts"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He hurt his knee while playing football.",
+          "zh": "他踢足球时伤了膝盖。",
+          "context": "体育"
+        },
+        {
+          "en": "My feet hurt after the long walk.",
+          "zh": "走了很长的路后我的脚很疼。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "hurt my leg",
+        "get hurt",
+        "hurt yourself",
+        "it hurts"
+      ],
+      "translation_type": "近义词",
+      "note": "hurt 可指身体疼痛或受伤，口语常用；hurt 的过去式和过去分词都是 hurt。injure 多指事故造成的较正式伤害；harm 更正式、更抽象。",
+      "memory": {
+        "core_image": "膝盖磕破后的疼痛。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to make someone feel unhappy or upset",
+      "definition_zh": "伤害（感情）、使难过",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "hurt sb's feelings",
+          "hurt sb deeply",
+          "feel hurt"
+        ]
+      },
+      "examples": [
+        {
+          "en": "His words really hurt her feelings.",
+          "zh": "他的话真的伤了她的心。",
+          "context": "日常"
+        },
+        {
+          "en": "She felt hurt when nobody invited her.",
+          "zh": "没人邀请她，她感到很受伤。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "hurt sb's feelings",
+        "hurt sb deeply",
+        "feel hurt"
+      ],
+      "translation_type": "近义词",
+      "note": "hurt 也可指情感受伤：hurt sb's feelings 伤了某人的心；feel hurt 感到受伤。",
+      "memory": {
+        "core_image": "被一句话刺到心里。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "身体或心里被弄疼。",
+    "mnemonic": {
+      "text": "hurt 原形、过去式、过去分词同形，都是 hurt。身体疼、心里疼都能用。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "injure",
+        "wound",
+        "pain",
+        "offend"
+      ],
+      "antonyms": [
+        "heal",
+        "comfort",
+        "help"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "hurtful"
+      ],
+      "root_affix": "古法语 hurter（撞击）"
+    },
+    "contrast": [
+      {
+        "with": "harm",
+        "sense_id": "s1",
+        "distinction": "hurt 口语常用，指身体疼痛或受伤，也可指情感；harm 更正式，强调造成损害/危害，常用于健康、环境、声誉等。",
+        "l1_interference": "*Smoking hurts your health.*（口语可，但）→ Smoking harms your health."
+      },
+      {
+        "with": "injure",
+        "sense_id": "s1",
+        "distinction": "injure 更正式，多指事故、暴力造成的身体伤害（injured in the crash）；hurt 更日常，也可指疼痛（my leg hurts）。",
+        "l1_interference": "*He was hurt in the car accident.*（可）→ He was injured in the car accident."
+      },
+      {
+        "with": "damage",
+        "sense_id": "s1",
+        "distinction": "damage 用于物品、财产损坏（damage the car）；hurt 用于人或身体部位（hurt my arm）。",
+        "l1_interference": "*I damaged my arm while running.* → I hurt my arm while running."
+      },
+      {
+        "with": "harm",
+        "sense_id": "s2",
+        "distinction": "hurt 指情感受伤（hurt sb's feelings, feel hurt）；harm 更正式、更抽象，指造成实际损害（harm your reputation/health），不用于“伤心”这种口语表达。",
+        "l1_interference": "*His words harmed my feelings.* -> His words hurt my feelings."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+3+1+4+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

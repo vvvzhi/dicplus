@@ -1,0 +1,136 @@
+{
+  "headword": "doubt",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这个计划是否行得通还有些「疑问」。内心不确定的感觉用哪个词？",
+      "answer": "doubt",
+      "distractors": [
+        {
+          "word": "question",
+          "why_wrong": "question 更偏提问/质疑，内心不确定用 doubt"
+        },
+        {
+          "word": "problem",
+          "why_wrong": "problem 是问题/麻烦"
+        },
+        {
+          "word": "suspicion",
+          "why_wrong": "suspicion 偏猜疑某人有问题"
+        }
+      ],
+      "grading": [
+        "是否答出 doubt",
+        "doubt about 搭配",
+        "不确定义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She had ____ about moving to another city.",
+      "answer": "doubts",
+      "distractors": [
+        {
+          "word": "questions",
+          "why_wrong": "questions 也可，但 doubts about 更强调疑虑"
+        },
+        {
+          "word": "problems",
+          "why_wrong": "problems about 不地道"
+        },
+        {
+          "word": "suspects",
+          "why_wrong": "suspects 是动词/名词，不这样用"
+        }
+      ],
+      "grading": [
+        "have doubts about 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说毫无疑问他会成功。用 doubt 写一句英文。",
+      "answer": "There is no doubt that he will succeed.",
+      "distractors": [],
+      "grading": [
+        "使用 doubt",
+        "no doubt that 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我「怀疑」他能否准时到。心里拿不准“是否”用哪个动词？",
+      "answer": "doubt",
+      "distractors": [
+        {
+          "word": "question",
+          "why_wrong": "question 更偏公开质疑"
+        },
+        {
+          "word": "suspect",
+          "why_wrong": "suspect 是怀疑某人有问题，语义不同"
+        },
+        {
+          "word": "wonder",
+          "why_wrong": "wonder 也可，但此处考查 doubt"
+        }
+      ],
+      "grading": [
+        "是否答出 doubt",
+        "doubt whether 搭配",
+        "怀疑义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Nobody ____ her ability to lead the team.",
+      "answer": "doubts",
+      "distractors": [
+        {
+          "word": "questions",
+          "why_wrong": "questions 也可，但 doubts her ability 更自然"
+        },
+        {
+          "word": "suspects",
+          "why_wrong": "suspects her ability 语义不同"
+        },
+        {
+          "word": "believes",
+          "why_wrong": "believes 方向相反"
+        }
+      ],
+      "grading": [
+        "doubt sth 搭配",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你不确定这个传闻是否真实。用 doubt 写一句英文。",
+      "answer": "I doubt whether the rumor is true.",
+      "distractors": [],
+      "grading": [
+        "使用 doubt",
+        "doubt whether 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

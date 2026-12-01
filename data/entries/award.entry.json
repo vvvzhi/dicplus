@@ -1,0 +1,185 @@
+{
+  "headword": "award",
+  "pos_forms": [
+    {
+      "form": "awards",
+      "tag": "pl"
+    },
+    {
+      "form": "awarded",
+      "tag": "past"
+    },
+    {
+      "form": "awarded",
+      "tag": "pp"
+    },
+    {
+      "form": "awarding",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əˈwɔːd/",
+    "amE": "/əˈwɔːrd/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "rules and authority",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a prize or money given to someone for something they have achieved",
+      "definition_zh": "奖项、奖品、奖金",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "win an award",
+          "receive an award",
+          "an award for"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She won an award for her research on climate change.",
+          "zh": "她因气候变化研究获得了一个奖项。",
+          "context": "学术"
+        },
+        {
+          "en": "The film received several awards at the festival.",
+          "zh": "这部电影在电影节上获得了好几个奖项。",
+          "context": "娱乐"
+        }
+      ],
+      "chunks": [
+        "win an award",
+        "receive an award",
+        "an award for",
+        "annual award"
+      ],
+      "translation_type": "近义词",
+      "note": "award 常指机构正式颁发的奖项/奖金，比 prize 更正式。win/receive/get an award for sth。",
+      "memory": {
+        "core_image": "颁奖典礼上举起奖杯。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to officially give someone a prize, money, or a right",
+      "definition_zh": "授予、颁发（奖项、奖金、权利）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "award sb sth",
+          "be awarded to",
+          "award a contract"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The university awarded her a scholarship.",
+          "zh": "大学授予她奖学金。",
+          "context": "教育"
+        },
+        {
+          "en": "The contract was awarded to the lowest bidder.",
+          "zh": "合同被授予出价最低的投标者。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "award sb sth",
+        "be awarded to",
+        "award a contract",
+        "award damages"
+      ],
+      "translation_type": "近义词",
+      "note": "award 作动词是双宾语结构：award sb sth / award sth to sb。也用于正式授予合同、赔偿金等。",
+      "memory": {
+        "core_image": "把奖杯正式递到对方手里。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "正式颁发的奖或授予的动作。",
+    "mnemonic": {
+      "text": "a-（去）+ ward（看护/给予）→ 正式给出去的东西就是 award。记住双宾语：award sb a prize。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "prize",
+        "reward",
+        "grant"
+      ],
+      "antonyms": [
+        "punishment",
+        "penalty"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "awardee"
+      ],
+      "root_affix": "古法语 awarder（判断、决定）"
+    },
+    "contrast": [
+      {
+        "with": "prize",
+        "sense_id": "s1",
+        "distinction": "prize 多指比赛、竞赛赢得的奖（win a prize）；award 更正式，常由机构颁发以表彰成就（receive an award for research），也可指奖金。",
+        "l1_interference": "*She won an award in the singing competition.*（也可，但比赛常用 prize）→ She won a prize in the singing competition."
+      },
+      {
+        "with": "reward",
+        "sense_id": "s1",
+        "distinction": "reward 强调对付出、帮助或好行为的回报（a reward for finding the wallet）；award 强调正式表彰成就的奖项。",
+        "l1_interference": "*He got a reward for his research.*（若指正式奖项）→ He received an award for his research."
+      },
+      {
+        "with": "punishment",
+        "sense_id": "s1",
+        "distinction": "award 是奖励/授予，punishment 是惩罚，方向相反。",
+        "l1_interference": "*The school gave him an award for breaking the rules.* → The school gave him a punishment for breaking the rules."
+      },
+      {
+        "with": "reward",
+        "sense_id": "s2",
+        "distinction": "award 作动词是“正式授予”（award sb a prize/scholarship/contract），授予方多为机构；reward 是“给回报/酬谢”（reward sb for helping），强调对付出或好行为的回馈。",
+        "l1_interference": "*The university rewarded her a scholarship.* -> The university awarded her a scholarship."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+3+4+2+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

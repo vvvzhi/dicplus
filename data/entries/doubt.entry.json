@@ -1,0 +1,181 @@
+{
+  "headword": "doubt",
+  "pos_forms": [
+    {
+      "form": "doubts",
+      "tag": "pl"
+    },
+    {
+      "form": "doubted",
+      "tag": "past"
+    },
+    {
+      "form": "doubted",
+      "tag": "pp"
+    },
+    {
+      "form": "doubting",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/daʊt/",
+    "amE": "/daʊt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "thinking and knowledge",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a feeling of not being certain about something, or of not trusting it",
+      "definition_zh": "怀疑、疑问、不确定",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "no doubt",
+          "without doubt",
+          "have doubts about"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There is some doubt about whether the plan will work.",
+          "zh": "这个计划是否行得通还有些疑问。",
+          "context": "工作"
+        },
+        {
+          "en": "She had doubts about moving to another city.",
+          "zh": "她对搬到另一个城市心存疑虑。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "no doubt",
+        "without doubt",
+        "have doubts about",
+        "beyond doubt"
+      ],
+      "translation_type": "近义词",
+      "note": "doubt 是“不确定、不相信”的感觉。no doubt = 无疑，without doubt = 毫无疑问。与 question 不同，doubt 更像内心的怀疑。",
+      "memory": {
+        "core_image": "心里打了一个问号却不敢确定。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to feel uncertain about something or to not believe it",
+      "definition_zh": "怀疑、不相信、拿不准",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "doubt whether/if",
+          "doubt that",
+          "doubt sb"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I doubt whether he will arrive on time.",
+          "zh": "我怀疑他能否准时到。",
+          "context": "日常"
+        },
+        {
+          "en": "Nobody doubts her ability to lead the team.",
+          "zh": "没人怀疑她领导团队的能力。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "doubt whether",
+        "doubt if",
+        "doubt that",
+        "doubt sb's ability"
+      ],
+      "translation_type": "近义词",
+      "note": "肯定句里 doubt 常接 whether/if（怀疑是否…）；否定句里常接 that（don't doubt that…）。doubt sb = 怀疑某人。",
+      "memory": {
+        "core_image": "对着消息摇头表示不信。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "不确定、不相信的那点疑虑。",
+    "mnemonic": {
+      "text": "doubt 的 b 不发音，读 /daʊt/。记住 doubt whether（怀疑是否）和 no doubt（无疑）。",
+      "strategy": "语义联想",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": [
+        "uncertainty",
+        "suspicion",
+        "question"
+      ],
+      "antonyms": [
+        "certainty",
+        "belief",
+        "trust"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "doubtful",
+        "doubtless",
+        "undoubtedly"
+      ],
+      "root_affix": "拉丁 dubitare（犹豫）"
+    },
+    "contrast": [
+      {
+        "with": "question",
+        "sense_id": "s2",
+        "distinction": "question 作动词是“提问、质疑”，常带公开挑战意味（question the decision）；doubt 是心里“不确定、不信”，更偏内心判断。",
+        "l1_interference": "*I question whether he will come.*（可，但更偏质疑语气）→ I doubt whether he will come."
+      },
+      {
+        "with": "suspicion",
+        "sense_id": "s1",
+        "distinction": "suspicion 是“怀疑某人有问题/有罪”的猜疑，常带负面指向；doubt 更多是对真假、能否做到的不确定。",
+        "l1_interference": "*The police had a doubt about him.* → The police had a suspicion about him."
+      },
+      {
+        "with": "believe",
+        "sense_id": "s2",
+        "distinction": "believe 是相信，doubt 是不相信/怀疑，语义相反。I believe he is honest. / I doubt that he is honest.",
+        "l1_interference": "*I doubt that he is honest, so I trust him.* → I doubt that he is honest, so I do not trust him."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+1+4+3+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "badly",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他考试考得很「差」，不得不重考。修饰动词表示做得差用哪个词？",
+      "answer": "badly",
+      "distractors": [
+        {
+          "word": "bad",
+          "why_wrong": "bad 是形容词，修饰动词 did 要用 badly"
+        },
+        {
+          "word": "poor",
+          "why_wrong": "poor 是形容词，不能修饰动词"
+        },
+        {
+          "word": "worst",
+          "why_wrong": "worst 是最高级，不是副词原级"
+        }
+      ],
+      "grading": [
+        "是否答出 badly",
+        "do badly 搭配",
+        "差地义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The team played ____ in the second half.",
+      "answer": "badly",
+      "distractors": [
+        {
+          "word": "bad",
+          "why_wrong": "bad 是形容词，修饰 played 要用 badly"
+        },
+        {
+          "word": "poor",
+          "why_wrong": "poor 不能修饰动词"
+        },
+        {
+          "word": "weak",
+          "why_wrong": "weak 不修饰 played"
+        }
+      ],
+      "grading": [
+        "badly 修饰动词",
+        "副词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你评价这次演出很糟糕。用 badly 写一句英文。",
+      "answer": "The show was badly organized.",
+      "distractors": [],
+      "grading": [
+        "使用 badly",
+        "badly + 过去分词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "两人在事故中受了「重伤」。表示程度严重用哪个词？",
+      "answer": "badly",
+      "distractors": [
+        {
+          "word": "seriously",
+          "why_wrong": "seriously 也可，但 badly hurt 更口语常见"
+        },
+        {
+          "word": "hard",
+          "why_wrong": "hard hurt 不地道"
+        },
+        {
+          "word": "heavy",
+          "why_wrong": "heavy hurt 不地道"
+        }
+      ],
+      "grading": [
+        "是否答出 badly",
+        "badly hurt 搭配",
+        "严重义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "This room ____ needs painting.",
+      "answer": "badly",
+      "distractors": [
+        {
+          "word": "seriously",
+          "why_wrong": "seriously needs 不如 badly needs 常见"
+        },
+        {
+          "word": "hard",
+          "why_wrong": "hard needs 不地道"
+        },
+        {
+          "word": "much",
+          "why_wrong": "much needs 语序不对"
+        }
+      ],
+      "grading": [
+        "badly need 搭配",
+        "副词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这辆旧车急需修理。用 badly 写一句英文。",
+      "answer": "The old car badly needs repairing.",
+      "distractors": [],
+      "grading": [
+        "使用 badly",
+        "badly need 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

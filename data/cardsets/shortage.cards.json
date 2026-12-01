@@ -1,0 +1,71 @@
+{
+  "headword": "shortage",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这座城市正面临严重的「缺水」问题。供应不足用哪个名词？",
+      "answer": "shortage",
+      "distractors": [
+        {
+          "word": "lack",
+          "why_wrong": "lack 更泛，water shortage 是固定说法"
+        },
+        {
+          "word": "scarcity",
+          "why_wrong": "scarcity 更学术，日常新闻用 shortage"
+        },
+        {
+          "word": "loss",
+          "why_wrong": "loss 是损失，不是短缺"
+        }
+      ],
+      "grading": [
+        "是否答出 shortage",
+        "water shortage 搭配",
+        "短缺义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There is a ____ of skilled workers in the industry.",
+      "answer": "shortage",
+      "distractors": [
+        {
+          "word": "lack",
+          "why_wrong": "a lack of 也可，但 labour shortage 更常见"
+        },
+        {
+          "word": "loss",
+          "why_wrong": "loss 不是短缺"
+        },
+        {
+          "word": "need",
+          "why_wrong": "a need of 不地道"
+        }
+      ],
+      "grading": [
+        "a shortage of 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你报道医院护士人手不够。用 shortage 写一句英文。",
+      "answer": "The hospital is facing a serious shortage of nurses.",
+      "distractors": [],
+      "grading": [
+        "使用 shortage",
+        "a shortage of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
