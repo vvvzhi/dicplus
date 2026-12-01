@@ -1,0 +1,136 @@
+{
+  "headword": "work",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她每天坐公交去「上班」。职业劳动用哪个词？",
+      "answer": "work",
+      "distractors": [
+        {
+          "word": "job",
+          "why_wrong": "go to job 不地道，固定是 go to work"
+        },
+        {
+          "word": "activity",
+          "why_wrong": "activity 太泛，不是上班"
+        },
+        {
+          "word": "office",
+          "why_wrong": "office 是办公室，go to work 才是上班"
+        }
+      ],
+      "grading": [
+        "是否答出 work",
+        "go to work 搭配",
+        "工作义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Finding ____ in this city is not easy.",
+      "answer": "work",
+      "distractors": [
+        {
+          "word": "job",
+          "why_wrong": "a job 也可，但这里不可数用 work 更自然"
+        },
+        {
+          "word": "activity",
+          "why_wrong": "activity 不是工作"
+        },
+        {
+          "word": "labor",
+          "why_wrong": "labor 太正式，不如 work"
+        }
+      ],
+      "grading": [
+        "find work 搭配",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你告诉朋友你最近很忙，工作很多。用 work 写一句英文。",
+      "answer": "I have a lot of work to do this week.",
+      "distractors": [],
+      "grading": [
+        "使用 work",
+        "a lot of work 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他在当地一所学校「当」老师。担任某工作用哪个动词？",
+      "answer": "works",
+      "distractors": [
+        {
+          "word": "jobs",
+          "why_wrong": "job 不能这样作动词"
+        },
+        {
+          "word": "does",
+          "why_wrong": "does 太泛，不如 works as"
+        },
+        {
+          "word": "makes",
+          "why_wrong": "makes 不是工作"
+        }
+      ],
+      "grading": [
+        "是否答出 work(s)",
+        "work as 搭配",
+        "动词义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "My phone isn't ____ properly.",
+      "answer": "working",
+      "distractors": [
+        {
+          "word": "doing",
+          "why_wrong": "doing 不能表示机器运作"
+        },
+        {
+          "word": "running",
+          "why_wrong": "running 也可，但 working properly 更常见"
+        },
+        {
+          "word": "acting",
+          "why_wrong": "acting 不是运作"
+        }
+      ],
+      "grading": [
+        "working properly 搭配",
+        "运作义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你告诉同事这个计划很有效。用 work 写一句英文。",
+      "answer": "I think this plan will work.",
+      "distractors": [],
+      "grading": [
+        "使用 work",
+        "work 表示起作用",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

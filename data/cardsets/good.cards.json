@@ -1,0 +1,136 @@
+{
+  "headword": "good",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这是一本适合初学者的「好」书。最基础的褒义评价用哪个词？",
+      "answer": "good",
+      "distractors": [
+        {
+          "word": "fine",
+          "why_wrong": "fine 也可，但 good 更直接积极"
+        },
+        {
+          "word": "well",
+          "why_wrong": "well 通常是副词，不能修饰 book"
+        },
+        {
+          "word": "nice",
+          "why_wrong": "nice 也可，但 good 更基础通用"
+        }
+      ],
+      "grading": [
+        "是否答出 good",
+        "a good book 搭配",
+        "形容词义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She is ____ at solving problems.",
+      "answer": "good",
+      "distractors": [
+        {
+          "word": "well",
+          "why_wrong": "good at 是固定搭配，well at 不成立"
+        },
+        {
+          "word": "fine",
+          "why_wrong": "fine at 不地道"
+        },
+        {
+          "word": "nice",
+          "why_wrong": "nice at 不地道"
+        }
+      ],
+      "grading": [
+        "good at 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你推荐一家餐厅，说那里的食物很好。用 good 写一句英文。",
+      "answer": "The food at that restaurant is really good.",
+      "distractors": [],
+      "grading": [
+        "使用 good",
+        "句子自然",
+        "形容词义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "锻炼对你有「好处」。名词“益处”用哪个词？",
+      "answer": "good",
+      "distractors": [
+        {
+          "word": "fine",
+          "why_wrong": "fine 不能作“好处”名词这样用"
+        },
+        {
+          "word": "benefit",
+          "why_wrong": "benefit 也可，但 do you good 是固定搭配"
+        },
+        {
+          "word": "well",
+          "why_wrong": "well 不是这个意思的名词"
+        }
+      ],
+      "grading": [
+        "是否答出 good",
+        "do sb good 搭配",
+        "名词义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I'm telling you this for your own ____.",
+      "answer": "good",
+      "distractors": [
+        {
+          "word": "benefit",
+          "why_wrong": "benefit 也可，但 for your own good 是固定表达"
+        },
+        {
+          "word": "fine",
+          "why_wrong": "fine 不成立"
+        },
+        {
+          "word": "well",
+          "why_wrong": "well 不成立"
+        }
+      ],
+      "grading": [
+        "for your own good 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你鼓励朋友多喝水，说这对健康有好处。用 good 写一句英文。",
+      "answer": "Drinking more water will do you good.",
+      "distractors": [],
+      "grading": [
+        "使用 good",
+        "do sb good 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

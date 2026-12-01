@@ -1,8 +1,19 @@
 {
   "headword": "rest",
-  "pos_forms": [{ "form": "rests", "tag": "pl" }],
-  "phonetics": { "brE": "/rest/", "amE": "/rest/" },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "pos_forms": [
+    {
+      "form": "rests",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rest/",
+    "amE": "/rest/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "stopping and pausing",
   "senses": [
     {
@@ -11,10 +22,17 @@
       "is_prototype": true,
       "definition_en": "a period of time when you stop working or moving so that you get your energy back",
       "definition_zh": "休息（停下来恢复体力的那段时间）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "countability": "可数",
-        "colligation": ["take a rest", "have a rest", "a rest from sth", "need a rest"]
+        "colligation": [
+          "take a rest",
+          "have a rest",
+          "a rest from sth",
+          "need a rest"
+        ]
       },
       "examples": [
         {
@@ -28,7 +46,12 @@
           "context": "医嘱"
         }
       ],
-      "chunks": ["take a rest", "have a rest", "a well-earned rest", "need a rest"],
+      "chunks": [
+        "take a rest",
+        "have a rest",
+        "a well-earned rest",
+        "need a rest"
+      ],
       "translation_type": "近义词",
       "note": "中文「休息」一个词盖住两种停：活动之间短歇（break）和停下来恢复体力（rest）。会议中途歇十分钟是 a break；睡一晚、术后静养才是 rest。"
     }
@@ -41,10 +64,23 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["break", "nap", "breather"],
-      "antonyms": ["work", "labour"],
-      "hyponyms": ["nap", "lie-down"],
-      "derivatives": ["restful", "restless"],
+      "synonyms": [
+        "break",
+        "nap",
+        "breather"
+      ],
+      "antonyms": [
+        "work",
+        "labour"
+      ],
+      "hyponyms": [
+        "nap",
+        "lie-down"
+      ],
+      "derivatives": [
+        "restful",
+        "restless"
+      ],
       "root_affix": "rest（古英语 ræst，歇息处）"
     },
     "contrast": [
@@ -53,6 +89,12 @@
         "sense_id": "s1",
         "distinction": "rest 是停下来恢复体力（睡一晚、术后静养都算）；break 是活动之间的短暂中断（开会中间歇十分钟）。take a rest 偏「歇一阵子」，take a break 偏「先停一下再回来」。",
         "l1_interference": "*Let's take a rest for ten minutes and then go on with the meeting.* → Let's take a break for ten minutes."
+      },
+      {
+        "with": "work",
+        "sense_id": "s1",
+        "distinction": "rest 是休息，与 work（工作/劳动）相对。长时间工作后需要 rest。",
+        "l1_interference": "*I need to work after a long day.*（想说休息）→ I need to rest after a long day."
       }
     ],
     "difficulty": {

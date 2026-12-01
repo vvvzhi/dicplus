@@ -1,0 +1,136 @@
+{
+  "headword": "question",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "你对作业有什么「问题」吗？想询问信息时用哪个词？",
+      "answer": "question",
+      "distractors": [
+        {
+          "word": "problem",
+          "why_wrong": "problem 是麻烦/难题，不是要问的问题"
+        },
+        {
+          "word": "issue",
+          "why_wrong": "issue 是议题/争议点，不是简单提问"
+        },
+        {
+          "word": "answer",
+          "why_wrong": "answer 是答案，不是问题"
+        }
+      ],
+      "grading": [
+        "是否答出 question",
+        "ask/have a question 搭配",
+        "问题义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She asked a difficult ____ during the meeting.",
+      "answer": "question",
+      "distractors": [
+        {
+          "word": "problem",
+          "why_wrong": "problem 是麻烦，问出来的是 question"
+        },
+        {
+          "word": "issue",
+          "why_wrong": "issue 也可，但 asked a question 更直接"
+        },
+        {
+          "word": "matter",
+          "why_wrong": "matter 不是提问"
+        }
+      ],
+      "grading": [
+        "ask a question 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：课堂上你没听懂，想举手提问。用 question 写一句英文。",
+      "answer": "Can I ask a question about this point?",
+      "distractors": [],
+      "grading": [
+        "使用 question",
+        "ask a question 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "很多人「质疑」关闭学校的决定。对某事表示怀疑用哪个词？",
+      "answer": "questioned",
+      "distractors": [
+        {
+          "word": "asked",
+          "why_wrong": "asked 太泛，质疑决定用 questioned"
+        },
+        {
+          "word": "answered",
+          "why_wrong": "answered 是回答，不是质疑"
+        },
+        {
+          "word": "problem",
+          "why_wrong": "problem 不能作动词这样用"
+        }
+      ],
+      "grading": [
+        "是否答出 question(ed)",
+        "质疑义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The police ____ him for two hours.",
+      "answer": "questioned",
+      "distractors": [
+        {
+          "word": "asked",
+          "why_wrong": "asked 也可，但警方讯问更常用 questioned"
+        },
+        {
+          "word": "answered",
+          "why_wrong": "answered 方向反了"
+        },
+        {
+          "word": "replied",
+          "why_wrong": "replied 是回复"
+        }
+      ],
+      "grading": [
+        "questioned 讯问义",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你觉得一个新规定不合理，提出质疑。用 question 写一句英文。",
+      "answer": "I question whether this new rule is fair.",
+      "distractors": [],
+      "grading": [
+        "使用 question",
+        "question whether 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

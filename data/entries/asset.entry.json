@@ -1,0 +1,163 @@
+{
+  "headword": "asset",
+  "pos_forms": [
+    {
+      "form": "assets",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈæset/",
+    "amE": "/ˈæset/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "possession and ownership",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a useful or valuable quality, skill, or person",
+      "definition_zh": "优势、宝贵的人或品质",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "an asset to",
+          "a great asset",
+          "valuable asset"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Her language skills are a great asset to the team.",
+          "zh": "她的语言能力是团队的一大优势。",
+          "context": "职场"
+        },
+        {
+          "en": "He is a real asset to the company.",
+          "zh": "他是公司的宝贵人才。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "an asset to",
+        "a great asset",
+        "a valuable asset"
+      ],
+      "translation_type": "近义词",
+      "note": "asset 可指对团队/组织有价值的人或品质。常见搭配 an asset to the team/company。",
+      "memory": {
+        "core_image": "团队里一颗闪亮的宝贵棋子。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "something valuable that is owned by a person or organization",
+      "definition_zh": "资产、财产",
+      "register": [
+        "正式",
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "financial assets",
+          "assets and liabilities",
+          "freeze assets"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company's assets include buildings and equipment.",
+          "zh": "公司的资产包括建筑物和设备。",
+          "context": "商业"
+        },
+        {
+          "en": "His total assets are worth millions of dollars.",
+          "zh": "他的总资产价值数百万美元。",
+          "context": "金融"
+        }
+      ],
+      "chunks": [
+        "financial assets",
+        "assets and liabilities",
+        "total assets"
+      ],
+      "translation_type": "等义词",
+      "note": "财务语境中 asset 指资产，与 liabilities（负债）相对。个人或公司拥有的有价值财产都可叫 assets。",
+      "memory": {
+        "core_image": "资产负债表上的资产一栏。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "手中握着有价值的东西。",
+    "mnemonic": {
+      "text": "asset 和 assess（评估）有点关系：被评估为有价值的东西，就是 asset（资产/优势）。",
+      "strategy": "语义联想",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": [
+        "resource",
+        "advantage",
+        "property",
+        "benefit"
+      ],
+      "antonyms": [
+        "liability"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古法语 asez（足够）"
+    },
+    "contrast": [
+      {
+        "with": "resource",
+        "sense_id": "s1",
+        "distinction": "resource 强调可利用来完成目标的资源（natural resources, human resources）；asset 强调有价值的资产或优势（an asset to the team）。人力资源是 human resources，但某人是 an asset to the team。",
+        "l1_interference": "*She is a great resource to the team.* → She is a great asset to the team."
+      },
+      {
+        "with": "property",
+        "sense_id": "s2",
+        "distinction": "property 常指房产、地产或一般财物；asset 是更广的财务术语，包括现金、设备、知识产权等。房子是 property，也是 asset；专利主要说 asset。",
+        "l1_interference": "*The company's properties include patents and equipment.*（不自然）→ The company's assets include patents and equipment."
+      },
+      {
+        "with": "liability",
+        "sense_id": "s2",
+        "distinction": "asset 是资产，liability 是负债，财务上相对。assets and liabilities 是资产负债。",
+        "l1_interference": "*His liabilities are worth millions.*（若想说资产）→ His assets are worth millions."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+2+3+2+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

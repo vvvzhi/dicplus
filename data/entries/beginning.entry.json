@@ -1,0 +1,125 @@
+{
+  "headword": "beginning",
+  "pos_forms": [
+    {
+      "form": "beginnings",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/bɪˈɡɪnɪŋ/",
+    "amE": "/bɪˈɡɪnɪŋ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "time and sequence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the time or point when something starts",
+      "definition_zh": "开始、开端、起初",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "at the beginning of",
+          "from the beginning",
+          "in the beginning"
+        ]
+      },
+      "examples": [
+        {
+          "en": "At the beginning of the movie, the city looked peaceful.",
+          "zh": "电影开头，这座城市看起来很平静。",
+          "context": "日常"
+        },
+        {
+          "en": "She was nervous at the beginning, but soon felt better.",
+          "zh": "她一开始很紧张，但很快就好多了。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "at the beginning of",
+        "from the beginning",
+        "in the beginning"
+      ],
+      "translation_type": "近义词",
+      "note": "beginning 是最常用的“开始”。at the beginning of + 具体事物；in the beginning 常指“起初、最初的时候”；from the beginning 强调“从一开始”。",
+      "memory": {
+        "core_image": "故事书翻开的第一页。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "赛跑起跑线上的起点。",
+    "mnemonic": {
+      "text": "begin（开始）+ -ing：开始的那个时刻/部分，就是 beginning。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "start",
+        "origin",
+        "opening"
+      ],
+      "antonyms": [
+        "end",
+        "ending"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "begin",
+        "beginner"
+      ],
+      "root_affix": "begin + -ing"
+    },
+    "contrast": [
+      {
+        "with": "origin",
+        "sense_id": "s1",
+        "distinction": "origin 强调事物的起源、由来、根源（the origin of the universe）；beginning 是一般的开始、开端（the beginning of the book）。宇宙起源用 origin，电影开头用 beginning。",
+        "l1_interference": "*The origin of the movie was exciting.* → The beginning of the movie was exciting."
+      },
+      {
+        "with": "start",
+        "sense_id": "s1",
+        "distinction": "start 既可作动词也可作名词，更口语、动作感强（at the start of the race）；beginning 更常作名词，强调开端阶段。赛跑起点 at the start，故事开头 at the beginning 都可，但 beginning 更书面。",
+        "l1_interference": "*At the start of the novel, the hero is young.*（也可，但）→ At the beginning of the novel, the hero is young."
+      },
+      {
+        "with": "end",
+        "sense_id": "s1",
+        "distinction": "end/ending 是结束，与 beginning 相反。from beginning to end 是从头到尾。",
+        "l1_interference": "*At the beginning of the movie, everyone died.*（语义怪，但提醒反义）→ At the end of the movie, everyone died."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 5,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+3+5+2+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

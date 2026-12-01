@@ -1,0 +1,163 @@
+{
+  "headword": "material",
+  "pos_forms": [
+    {
+      "form": "materials",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/məˈtɪəriəl/",
+    "amE": "/məˈtɪriəl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "structure and composition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a physical substance that things can be made from",
+      "definition_zh": "材料、原料（用来制作东西的物质）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "building materials",
+          "raw materials",
+          "natural materials"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Wood and stone are natural building materials.",
+          "zh": "木材和石头是天然建筑材料。",
+          "context": "建筑"
+        },
+        {
+          "en": "This jacket is made of waterproof material.",
+          "zh": "这件夹克是用防水材料做的。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "building materials",
+        "raw materials",
+        "natural materials"
+      ],
+      "translation_type": "等义词",
+      "note": "material 指制作物品的物质材料。可数或不可数：a soft material / building materials。和 ingredient 不同：ingredient 是食物配料。",
+      "memory": {
+        "core_image": "工地上堆放的建筑材料。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "information or ideas used in books, films, classes, etc.",
+      "definition_zh": "素材、资料（用于创作或教学的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "teaching material",
+          "reading material",
+          "source material"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The teacher prepared some reading material for the class.",
+          "zh": "老师为这堂课准备了一些阅读材料。",
+          "context": "教育"
+        },
+        {
+          "en": "His childhood provided plenty of material for his novels.",
+          "zh": "他的童年为他的小说提供了大量素材。",
+          "context": "创作"
+        }
+      ],
+      "chunks": [
+        "teaching material",
+        "reading material",
+        "source material"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项指信息、内容素材。teaching material/reading material 常见。与 resource 相近，但 material 更偏内容本身。",
+      "memory": {
+        "core_image": "桌上摊开的教学资料。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "用来做东西或写东西的原始材料。",
+    "mnemonic": {
+      "text": "mater（母亲、来源）+ -ial：事物来源的东西，就是材料。材料是制造的“母体”。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "substance",
+        "fabric",
+        "resource",
+        "ingredient"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "materialize",
+        "materialistic"
+      ],
+      "root_affix": "materia（物质）+ -al"
+    },
+    "contrast": [
+      {
+        "with": "resource",
+        "sense_id": "s2",
+        "distinction": "resource 是可利用的资源，范围广（人力、资金、信息、工具）；material 更偏具体材料或内容素材。图书馆有 resources，老师准备 teaching materials。",
+        "l1_interference": "*The library provides many online materials.*（可，但）→ The library provides many online resources."
+      },
+      {
+        "with": "ingredient",
+        "sense_id": "s1",
+        "distinction": "ingredient 是食物配料或比喻要素；material 是制作物品的材料。做蛋糕用 ingredients，盖房用 building materials。",
+        "l1_interference": "*We need to buy the materials for the cake.* → We need to buy the ingredients for the cake."
+      },
+      {
+        "with": "equipment",
+        "sense_id": "s1",
+        "distinction": "equipment 是设备、装备（不可数）；material 是材料。设备是 equipment，原材料是 material。工厂需要 equipment 和 raw materials。",
+        "l1_interference": "*We need more materials to do the experiment.*（若指设备）→ We need more equipment to do the experiment."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+4+3+3+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

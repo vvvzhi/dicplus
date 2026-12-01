@@ -1,0 +1,71 @@
+{
+  "headword": "beginning",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "电影「开头」，这座城市看起来很平静。事情的起始部分用哪个词？",
+      "answer": "beginning",
+      "distractors": [
+        {
+          "word": "origin",
+          "why_wrong": "origin 是起源/由来，不是电影开头"
+        },
+        {
+          "word": "start",
+          "why_wrong": "start 也可，但 at the beginning of 更常见于叙事"
+        },
+        {
+          "word": "opening",
+          "why_wrong": "opening 也可，但 beginning 更通用"
+        }
+      ],
+      "grading": [
+        "是否答出 beginning",
+        "at the beginning of 搭配",
+        "开端义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She was nervous at the ____, but soon felt better.",
+      "answer": "beginning",
+      "distractors": [
+        {
+          "word": "origin",
+          "why_wrong": "origin 不能表示一开始"
+        },
+        {
+          "word": "start",
+          "why_wrong": "start 也可，但 at the beginning 更自然"
+        },
+        {
+          "word": "first",
+          "why_wrong": "at the first 不地道"
+        }
+      ],
+      "grading": [
+        "at the beginning 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你告诉朋友这本书开头有点慢，但后来很好看。用 beginning 写一句英文。",
+      "answer": "The beginning of the book is slow, but it gets better later.",
+      "distractors": [],
+      "grading": [
+        "使用 beginning",
+        "the beginning of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

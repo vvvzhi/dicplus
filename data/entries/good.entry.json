@@ -1,0 +1,179 @@
+{
+  "headword": "good",
+  "pos_forms": [
+    {
+      "form": "better",
+      "tag": "comp"
+    },
+    {
+      "form": "best",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɡʊd/",
+    "amE": "/ɡʊd/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "of high quality or an acceptable standard",
+      "definition_zh": "好的、优质的、令人满意的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "a good idea",
+          "good at",
+          "good for",
+          "in good condition"
+        ]
+      },
+      "examples": [
+        {
+          "en": "This is a good book for beginners.",
+          "zh": "这是一本适合初学者的好书。",
+          "context": "日常"
+        },
+        {
+          "en": "She is good at solving problems.",
+          "zh": "她很擅长解决问题。",
+          "context": "职场/学习"
+        }
+      ],
+      "chunks": [
+        "a good idea",
+        "good at",
+        "good for",
+        "good news"
+      ],
+      "translation_type": "等义词",
+      "note": "good 是最基础的褒义词。be good at 擅长，be good for 对…有好处，be good to 对…友好。比较级 better，最高级 best，不规则变化。",
+      "memory": {
+        "core_image": "竖起的大拇指。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "something that helps or benefits someone; moral goodness",
+      "definition_zh": "好处、益处；善良",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "do good",
+          "for your own good",
+          "do sb good"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Exercise will do you good.",
+          "zh": "锻炼对你有好处。",
+          "context": "健康"
+        },
+        {
+          "en": "I'm telling you this for your own good.",
+          "zh": "我告诉你这个是为你好。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "do good",
+        "for your own good",
+        "do sb good",
+        "no good"
+      ],
+      "translation_type": "近义词",
+      "note": "名词 good 常见于 do sb good（对某人有好处）、for your own good（为你好）、do good（做好事）。不可数。",
+      "memory": {
+        "core_image": "一颗发光的善意之心。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个明亮的“好”字评价。",
+    "mnemonic": {
+      "text": "good 是最基础的词，记住它的三个常见搭配：good at（擅长）、good for（有益）、good to（对人好）。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "fine",
+        "great",
+        "excellent",
+        "benefit"
+      ],
+      "antonyms": [
+        "bad",
+        "poor"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "goodness",
+        "goods"
+      ],
+      "root_affix": "古英语 gōd"
+    },
+    "contrast": [
+      {
+        "with": "fine",
+        "sense_id": "s1",
+        "distinction": "good 是直接的“好”；fine 有时表示“还可以、不错”（That's fine），也有“罚款”名词义。身体好说 I'm fine/good 都可以，但 good 更积极。",
+        "l1_interference": "*I feel very fine today.*（略不自然）→ I feel very good today."
+      },
+      {
+        "with": "well",
+        "sense_id": "s1",
+        "distinction": "good 是形容词（a good student, feel good）；well 通常是副词（speak well），但也可作形容词表示健康（I'm well）。不要说 speak good。",
+        "l1_interference": "*She speaks English very good.* → She speaks English very well."
+      },
+      {
+        "with": "bad",
+        "sense_id": "s1",
+        "distinction": "bad 是 good 的反义词，表示坏的、不好的。good weather / bad weather。",
+        "l1_interference": "*The food was very good bad.*（混淆）→ The food was very bad."
+      },
+      {
+        "with": "benefit",
+        "sense_id": "s2",
+        "distinction": "benefit 是好处、益处，常作可数名词（a benefit of exercise）；good 作名词时更口语，常见于 do sb good, for your own good。",
+        "l1_interference": "*Exercise will do you a good.* → Exercise will do you good. / Exercise has many benefits."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+1+4+2+3)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

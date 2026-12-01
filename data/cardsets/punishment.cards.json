@@ -1,0 +1,71 @@
+{
+  "headword": "punishment",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "作弊的「惩罚」非常严厉。做错事受到的负面后果用哪个词？",
+      "answer": "punishment",
+      "distractors": [
+        {
+          "word": "reward",
+          "why_wrong": "reward 是奖励，方向相反"
+        },
+        {
+          "word": "penalty",
+          "why_wrong": "penalty 也可，但 punishment 更泛指惩罚"
+        },
+        {
+          "word": "fine",
+          "why_wrong": "fine 只指罚款，不是泛称惩罚"
+        }
+      ],
+      "grading": [
+        "是否答出 punishment",
+        "punishment for 搭配",
+        "惩罚义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He received no ____ for his mistake.",
+      "answer": "punishment",
+      "distractors": [
+        {
+          "word": "reward",
+          "why_wrong": "reward 方向反了"
+        },
+        {
+          "word": "penalty",
+          "why_wrong": "penalty 也可，但 no punishment 更自然"
+        },
+        {
+          "word": "price",
+          "why_wrong": "price 不是惩罚"
+        }
+      ],
+      "grading": [
+        "receive punishment 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：学校规定迟到会受到惩罚。用 punishment 写一句英文。",
+      "answer": "There is a punishment for being late to school.",
+      "distractors": [],
+      "grading": [
+        "使用 punishment",
+        "punishment for 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

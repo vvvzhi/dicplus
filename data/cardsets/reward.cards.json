@@ -1,0 +1,136 @@
+{
+  "headword": "reward",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "公司悬赏征集有关盗窃案的信息。正向回报/悬赏用哪个词？",
+      "answer": "reward",
+      "distractors": [
+        {
+          "word": "punishment",
+          "why_wrong": "punishment 是惩罚，方向相反"
+        },
+        {
+          "word": "penalty",
+          "why_wrong": "penalty 是处罚，不是奖励"
+        },
+        {
+          "word": "prize",
+          "why_wrong": "prize 通常是比赛奖品，悬赏用 reward"
+        }
+      ],
+      "grading": [
+        "是否答出 reward",
+        "offer a reward 搭配",
+        "奖励义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She got a ____ for her hard work.",
+      "answer": "reward",
+      "distractors": [
+        {
+          "word": "punishment",
+          "why_wrong": "punishment 方向反了"
+        },
+        {
+          "word": "penalty",
+          "why_wrong": "penalty 是处罚"
+        },
+        {
+          "word": "fine",
+          "why_wrong": "fine 是罚款"
+        }
+      ],
+      "grading": [
+        "a reward for 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：有人捡到你的钱包并归还，你想给他一些回报。用 reward 写一句英文。",
+      "answer": "I gave him a reward for returning my wallet.",
+      "distractors": [],
+      "grading": [
+        "使用 reward",
+        "a reward for 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "老师用额外休息时间「奖励」学生。给某人奖励用哪个动词？",
+      "answer": "rewarded",
+      "distractors": [
+        {
+          "word": "punished",
+          "why_wrong": "punished 是惩罚，方向相反"
+        },
+        {
+          "word": "awarded",
+          "why_wrong": "awarded 也可，但 reward sb with 更贴合"
+        },
+        {
+          "word": "gave",
+          "why_wrong": "gave 太泛，不如 rewarded 明确"
+        }
+      ],
+      "grading": [
+        "是否答出 rewarded",
+        "reward sb with 搭配",
+        "动词义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Hard work is often ____ with success.",
+      "answer": "rewarded",
+      "distractors": [
+        {
+          "word": "punished",
+          "why_wrong": "punished 方向反了"
+        },
+        {
+          "word": "penalized",
+          "why_wrong": "penalized 是处罚"
+        },
+        {
+          "word": "fined",
+          "why_wrong": "fined 是罚款"
+        }
+      ],
+      "grading": [
+        "be rewarded with 搭配",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：公司决定奖励表现优秀的员工。用 reward 写一句英文。",
+      "answer": "The company decided to reward the best employees with bonuses.",
+      "distractors": [],
+      "grading": [
+        "使用 reward",
+        "reward sb with 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

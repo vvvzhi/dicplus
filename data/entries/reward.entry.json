@@ -1,0 +1,189 @@
+{
+  "headword": "reward",
+  "pos_forms": [
+    {
+      "form": "rewards",
+      "tag": "pl"
+    },
+    {
+      "form": "rewarded",
+      "tag": "past"
+    },
+    {
+      "form": "rewarded",
+      "tag": "pp"
+    },
+    {
+      "form": "rewarding",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈwɔːd/",
+    "amE": "/rɪˈwɔːrd/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "rules and authority",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "something that you are given because you have done something good, worked hard, or provided help",
+      "definition_zh": "奖励、回报、赏金",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a reward for",
+          "offer a reward",
+          "as a reward"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company offered a reward for information about the theft.",
+          "zh": "公司悬赏征集有关盗窃案的信息。",
+          "context": "新闻"
+        },
+        {
+          "en": "She got a reward for her hard work.",
+          "zh": "她因努力工作获得了奖励。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "a reward for",
+        "offer a reward",
+        "as a reward",
+        "financial reward"
+      ],
+      "translation_type": "近义词",
+      "note": "reward 是正向的奖励/回报，可以是金钱、奖品或精神回报。和 punishment/penalty 相反。",
+      "memory": {
+        "core_image": "努力后收到的一份奖品。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to give something to someone because they have done something good or helpful",
+      "definition_zh": "奖励、酬谢",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "reward sb for",
+          "reward sb with"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The teacher rewarded the students with extra break time.",
+          "zh": "老师用额外休息时间奖励学生。",
+          "context": "学校"
+        },
+        {
+          "en": "Hard work is often rewarded with success.",
+          "zh": "努力工作常常会得到成功的回报。",
+          "context": "励志"
+        }
+      ],
+      "chunks": [
+        "reward sb for sth",
+        "reward sb with sth",
+        "be rewarded with"
+      ],
+      "translation_type": "近义词",
+      "note": "reward 作动词：reward sb for sth / reward sb with sth。也可用被动 be rewarded with。",
+      "memory": {
+        "core_image": "给努力的人颁发奖赏。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "付出努力后得到的回报。",
+    "mnemonic": {
+      "text": "re（回）+ ward（看护、回报）→ 回报给你东西，就是 reward（奖励）。和 award 有点像，但 reward 更强调“回报”。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "prize",
+        "award",
+        "bonus",
+        "punishment"
+      ],
+      "antonyms": [
+        "punishment",
+        "penalty"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "rewarding"
+      ],
+      "root_affix": "re- + warder（守护、注意）"
+    },
+    "contrast": [
+      {
+        "with": "punishment",
+        "sense_id": "s1",
+        "distinction": "reward 是正向奖励，punishment 是负向惩罚。做好事得 reward，做坏事受 punishment。",
+        "l1_interference": "*He got a punishment for his hard work.* → He got a reward for his hard work."
+      },
+      {
+        "with": "prize",
+        "sense_id": "s1",
+        "distinction": "prize 通常是比赛赢得的奖品（win a prize）；reward 是对努力、帮助、好行为的回报，也可包括悬赏。比赛第一名得 prize，提供线索得 reward。",
+        "l1_interference": "*The police offered a prize for information.* → The police offered a reward for information."
+      },
+      {
+        "with": "award",
+        "sense_id": "s1",
+        "distinction": "award 常指正式颁发的奖项（an Academy Award）；reward 更广，可以是金钱、礼物或回报。奥斯卡是 award，悬赏是 reward。",
+        "l1_interference": "*He received an award for finding the lost dog.*（也可，但）→ He received a reward for finding the lost dog."
+      },
+      {
+        "with": "punish",
+        "sense_id": "s2",
+        "distinction": "reward 是奖励（reward sb for good work）；punish 是惩罚（punish sb for bad behavior），方向相反。",
+        "l1_interference": "*The teacher punished the students with extra break time.* → The teacher rewarded the students with extra break time."
+      },
+      {
+        "with": "penalty",
+        "sense_id": "s1",
+        "distinction": "penalty 是惩罚/处罚；reward 是奖励/回报，方向相反。违反规则受 penalty，做好事得 reward。",
+        "l1_interference": "*He got a penalty for his hard work.* → He got a reward for his hard work."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+3+2+3+2+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

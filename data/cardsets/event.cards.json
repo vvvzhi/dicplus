@@ -1,0 +1,136 @@
+{
+  "headword": "event",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "婚礼是他们人生中的一件「大事」。发生的重要事情用哪个词？",
+      "answer": "event",
+      "distractors": [
+        {
+          "word": "activity",
+          "why_wrong": "activity 是活动，不是人生大事"
+        },
+        {
+          "word": "incident",
+          "why_wrong": "incident 常指不好的小事件，婚礼不合适"
+        },
+        {
+          "word": "accident",
+          "why_wrong": "accident 是事故"
+        }
+      ],
+      "grading": [
+        "是否答出 event",
+        "a major event 搭配",
+        "事件义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "In the ____ of fire, use the stairs.",
+      "answer": "event",
+      "distractors": [
+        {
+          "word": "case",
+          "why_wrong": "in case of 也可以，但 in the event of 也正确"
+        },
+        {
+          "word": "situation",
+          "why_wrong": "in the situation of 不地道"
+        },
+        {
+          "word": "accident",
+          "why_wrong": "accident 不是火灾发生"
+        }
+      ],
+      "grading": [
+        "in the event of 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你描述最近发生的一件重大新闻事件。用 event 写一句英文。",
+      "answer": "The election was an important event in the country's history.",
+      "distractors": [],
+      "grading": [
+        "使用 event",
+        "句子自然",
+        "事件义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "学校正在组织一场募捐「活动」。有计划的公开场合用哪个词？",
+      "answer": "event",
+      "distractors": [
+        {
+          "word": "activity",
+          "why_wrong": "activity 也可，但 fundraising event 更常见"
+        },
+        {
+          "word": "incident",
+          "why_wrong": "incident 不是组织的活动"
+        },
+        {
+          "word": "action",
+          "why_wrong": "action 不是活动"
+        }
+      ],
+      "grading": [
+        "是否答出 event",
+        "organize an event 搭配",
+        "活动义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The Olympic Games include many sporting ____.",
+      "answer": "events",
+      "distractors": [
+        {
+          "word": "activities",
+          "why_wrong": "activities 也可，但 sporting events 更标准"
+        },
+        {
+          "word": "actions",
+          "why_wrong": "actions 不是比赛项目"
+        },
+        {
+          "word": "incidents",
+          "why_wrong": "incidents 不是赛事"
+        }
+      ],
+      "grading": [
+        "sporting events 搭配",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你邀请朋友参加公司举办的社交活动。用 event 写一句英文。",
+      "answer": "Would you like to come to our company event this Friday?",
+      "distractors": [],
+      "grading": [
+        "使用 event",
+        "句子自然",
+        "活动义"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

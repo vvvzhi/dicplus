@@ -1,0 +1,136 @@
+{
+  "headword": "material",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "木材和石头是天然建筑「材料」。制作东西的物质用哪个词？",
+      "answer": "materials",
+      "distractors": [
+        {
+          "word": "resources",
+          "why_wrong": "resources 是资源，建筑材料常用 materials"
+        },
+        {
+          "word": "ingredients",
+          "why_wrong": "ingredients 是食材配料，不是建筑材料"
+        },
+        {
+          "word": "equipment",
+          "why_wrong": "equipment 是设备，不是材料"
+        }
+      ],
+      "grading": [
+        "是否答出 materials",
+        "building materials 搭配",
+        "材料义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This jacket is made of waterproof ____.",
+      "answer": "material",
+      "distractors": [
+        {
+          "word": "resource",
+          "why_wrong": "resource 不是面料/材料"
+        },
+        {
+          "word": "ingredient",
+          "why_wrong": "ingredient 不是衣服材料"
+        },
+        {
+          "word": "equipment",
+          "why_wrong": "equipment 不是材料"
+        }
+      ],
+      "grading": [
+        "material 单数",
+        "句子自然",
+        "材料义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你在描述一张桌子是用实木做的。用 material 写一句英文。",
+      "answer": "The table is made of natural material.",
+      "distractors": [],
+      "grading": [
+        "使用 material",
+        "句子自然",
+        "材料义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "老师为这堂课准备了一些阅读「材料」。教学/阅读内容用哪个词？",
+      "answer": "material",
+      "distractors": [
+        {
+          "word": "resources",
+          "why_wrong": "resources 也可，但 reading material 是常见搭配"
+        },
+        {
+          "word": "information",
+          "why_wrong": "information 太泛，不如 material 具体"
+        },
+        {
+          "word": "equipment",
+          "why_wrong": "equipment 是设备"
+        }
+      ],
+      "grading": [
+        "是否答出 material",
+        "reading material 搭配",
+        "素材义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "His childhood provided plenty of ____ for his novels.",
+      "answer": "material",
+      "distractors": [
+        {
+          "word": "resources",
+          "why_wrong": "resources 也可，但 creative material 更贴合"
+        },
+        {
+          "word": "ingredients",
+          "why_wrong": "ingredients 比喻可用，但不如 material 直接"
+        },
+        {
+          "word": "sources",
+          "why_wrong": "sources 是来源，不是素材本身"
+        }
+      ],
+      "grading": [
+        "material for novels 搭配",
+        "不可数/素材义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：老师让你收集写报告的资料素材。用 material 写一句英文。",
+      "answer": "I need to collect more material for my report.",
+      "distractors": [],
+      "grading": [
+        "使用 material",
+        "collect material 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

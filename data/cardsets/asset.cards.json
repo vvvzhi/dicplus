@@ -1,0 +1,136 @@
+{
+  "headword": "asset",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她的语言能力是团队的一大「优势/宝贵财富」。对团队有价值的人或品质用哪个词？",
+      "answer": "asset",
+      "distractors": [
+        {
+          "word": "resource",
+          "why_wrong": "resource 是资源，an asset to the team 是固定搭配"
+        },
+        {
+          "word": "property",
+          "why_wrong": "property 是财产，不用于形容人的能力优势"
+        },
+        {
+          "word": "benefit",
+          "why_wrong": "benefit 是好处，不如 asset 表示有价值的人/品质"
+        }
+      ],
+      "grading": [
+        "是否答出 asset",
+        "an asset to 搭配",
+        "优势义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He is a real ____ to the company.",
+      "answer": "asset",
+      "distractors": [
+        {
+          "word": "resource",
+          "why_wrong": "resource 不如 asset 表达“宝贵人才”"
+        },
+        {
+          "word": "property",
+          "why_wrong": "property 不能形容人"
+        },
+        {
+          "word": "benefit",
+          "why_wrong": "benefit 不地道"
+        }
+      ],
+      "grading": [
+        "an asset to 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你觉得良好的沟通能力在工作中很有价值。用 asset 写一句英文。",
+      "answer": "Good communication skills are a great asset in the workplace.",
+      "distractors": [],
+      "grading": [
+        "使用 asset",
+        "a great asset 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "公司的「资产」包括建筑物和设备。财务上的有价值财产用哪个词？",
+      "answer": "assets",
+      "distractors": [
+        {
+          "word": "resources",
+          "why_wrong": "resources 是资源，财务资产用 assets"
+        },
+        {
+          "word": "properties",
+          "why_wrong": "properties 主要指房产，assets 更广"
+        },
+        {
+          "word": "materials",
+          "why_wrong": "materials 是材料，不是资产"
+        }
+      ],
+      "grading": [
+        "是否答出 assets",
+        "财务资产义",
+        "复数"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "His total ____ are worth millions of dollars.",
+      "answer": "assets",
+      "distractors": [
+        {
+          "word": "resources",
+          "why_wrong": "resources 不是财务总资产"
+        },
+        {
+          "word": "properties",
+          "why_wrong": "properties 范围较窄"
+        },
+        {
+          "word": "possessions",
+          "why_wrong": "possessions 也可，但财务语境常用 assets"
+        }
+      ],
+      "grading": [
+        "total assets 搭配",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：会计在报告中说明公司资产和负债。用 asset 写一句英文。",
+      "answer": "The report lists the company's assets and liabilities.",
+      "distractors": [],
+      "grading": [
+        "使用 asset(s)",
+        "assets and liabilities 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

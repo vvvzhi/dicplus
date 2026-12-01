@@ -1,0 +1,124 @@
+{
+  "headword": "punishment",
+  "pos_forms": [
+    {
+      "form": "punishments",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈpʌnɪʃmənt/",
+    "amE": "/ˈpʌnɪʃmənt/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "rules and authority",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a penalty inflicted for an offence, or a way of making someone suffer because they have broken a rule or done something wrong",
+      "definition_zh": "惩罚、处罚",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "as a punishment",
+          "punishment for",
+          "severe punishment"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The punishment for cheating is very severe.",
+          "zh": "作弊的惩罚非常严厉。",
+          "context": "学校"
+        },
+        {
+          "en": "He received no punishment for his mistake.",
+          "zh": "他的错误没有受到惩罚。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "punishment for",
+        "as a punishment",
+        "severe punishment"
+      ],
+      "translation_type": "近义词",
+      "note": "punishment 是泛称惩罚，父母、学校、法律都可用。penalty 更偏规则/法律规定的具体处罚，fine 只指罚款。",
+      "memory": {
+        "core_image": "犯错后被罚站的孩子。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "犯错后受到的惩罚后果。",
+    "mnemonic": {
+      "text": "punish（惩罚）+ -ment（名词后缀）：惩罚的行为或结果，就是 punishment。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "penalty",
+        "discipline",
+        "sentence"
+      ],
+      "antonyms": [
+        "reward"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "punish",
+        "punishable"
+      ],
+      "root_affix": "punire（惩罚）+ -ment"
+    },
+    "contrast": [
+      {
+        "with": "penalty",
+        "sense_id": "s1",
+        "distinction": "penalty 常指规则、法律、合同规定的具体处罚（a penalty for speeding）；punishment 更泛，可指任何惩罚行为，包括父母或老师的惩罚。超速罚款是 penalty，孩子被罚不看电视是 punishment。",
+        "l1_interference": "*The punishment for speeding is a fine.*（可，但）→ The penalty for speeding is a fine."
+      },
+      {
+        "with": "reward",
+        "sense_id": "s1",
+        "distinction": "reward 是奖励，punishment 是惩罚，方向相反。reward good behavior, give punishment for bad behavior。",
+        "l1_interference": "*He got a punishment for helping others.* → He got a reward for helping others."
+      },
+      {
+        "with": "discipline",
+        "sense_id": "s1",
+        "distinction": "discipline 可以指纪律，也可指管教/惩戒；punishment 更直接指惩罚本身。discipline 强调训练和规则，punishment 强调让人受苦的后果。",
+        "l1_interference": "*The school gave him a discipline for cheating.* → The school gave him a punishment for cheating."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+4+4+2+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

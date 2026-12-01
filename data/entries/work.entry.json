@@ -1,0 +1,189 @@
+{
+  "headword": "work",
+  "pos_forms": [
+    {
+      "form": "works",
+      "tag": "3sg/pl"
+    },
+    {
+      "form": "worked",
+      "tag": "past"
+    },
+    {
+      "form": "worked",
+      "tag": "pp"
+    },
+    {
+      "form": "working",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/wɜːk/",
+    "amE": "/wɜːrk/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "response and change",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a job or activity that you do regularly, especially in order to earn money",
+      "definition_zh": "工作、劳动（为赚钱或达成目标而做）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "go to work",
+          "at work",
+          "hard work",
+          "look for work"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She goes to work by bus every day.",
+          "zh": "她每天坐公交去上班。",
+          "context": "日常"
+        },
+        {
+          "en": "Finding work in this city is not easy.",
+          "zh": "在这个城市找工作不容易。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "go to work",
+        "at work",
+        "hard work",
+        "look for work"
+      ],
+      "translation_type": "近义词",
+      "note": "work 作“工作”通常不可数。a job 是一份具体工作，work 是工作这个概念/活动。I'm looking for work / I'm looking for a job 都可以。",
+      "memory": {
+        "core_image": "一个人坐在办公桌前工作。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to do a job that you are paid for, or to do an activity that requires effort",
+      "definition_zh": "工作；运作、起作用",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "work hard",
+          "work for",
+          "work as",
+          "work well"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He works as a teacher in a local school.",
+          "zh": "他在当地一所学校当老师。",
+          "context": "职场"
+        },
+        {
+          "en": "My phone isn't working properly.",
+          "zh": "我的手机运作不正常。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "work hard",
+        "work for",
+        "work as",
+        "work well"
+      ],
+      "translation_type": "近义词",
+      "note": "work 作动词除了“工作”，还常表示机器/方法“运作、起作用”（The plan worked.）。注意 work for（为…工作）和 work as（担任…）。",
+      "memory": {
+        "core_image": "机器齿轮正常转动。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "双手忙碌地做事。",
+    "mnemonic": {
+      "text": "work 是最基础的词：人 work（工作），机器也 work（运转）。记住“工作/运作”两个常见义。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "job",
+        "labor",
+        "function",
+        "operate"
+      ],
+      "antonyms": [
+        "rest",
+        "play"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "worker",
+        "working",
+        "workplace"
+      ],
+      "root_affix": "古英语 weorc"
+    },
+    "contrast": [
+      {
+        "with": "job",
+        "sense_id": "s1",
+        "distinction": "job 是可数名词，指具体一份工作（get a job, lose a job）；work 作“工作”通常不可数（look for work, hard work）。找工作可以说 look for a job / look for work。",
+        "l1_interference": "*I am looking for a work.* → I am looking for work. / I am looking for a job."
+      },
+      {
+        "with": "rest",
+        "sense_id": "s1",
+        "distinction": "rest 是休息，与 work 相反。work hard, rest well。工作和休息要平衡。",
+        "l1_interference": "*I need to work after a long day.*（想说休息）→ I need to rest after a long day."
+      },
+      {
+        "with": "activity",
+        "sense_id": "s1",
+        "distinction": "activity 是活动，范围更广，可包括娱乐和工作；work 通常指有目的的劳动或职业。leisure activities 是休闲活动，不是 work。",
+        "l1_interference": "*Swimming is hard work for me.*（语境可，但若想说活动）→ Swimming is a good activity for me."
+      },
+      {
+        "with": "function",
+        "sense_id": "s2",
+        "distinction": "work 作动词表示运作、起作用（The machine works.）；function 更正式，也表示运作（The system functions properly）。日常说 work，技术/正式说明常用 function。",
+        "l1_interference": "*My phone isn't functioning properly.*（也可，但日常）→ My phone isn't working properly."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+3+1+4+2+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
