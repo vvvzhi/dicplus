@@ -1,0 +1,136 @@
+{
+  "headword": "lethal",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "法院裁定警方使用了「致命武力」。法律、军事语境里「致死的」常用哪个形容词？",
+      "answer": "lethal",
+      "distractors": [
+        {
+          "word": "deadly",
+          "why_wrong": "deadly 也能表示致命，但法律术语固定用 lethal force"
+        },
+        {
+          "word": "fatal",
+          "why_wrong": "fatal 强调已造成死亡的结果，不修饰 force 这种手段"
+        },
+        {
+          "word": "dangerous",
+          "why_wrong": "dangerous 只是危险，程度不够到致命"
+        }
+      ],
+      "grading": [
+        "是否答出 lethal",
+        "是否知道 lethal force 搭配",
+        "是否与 fatal（结果）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Even a small amount of the chemical can be ____.",
+      "answer": "lethal",
+      "distractors": [
+        {
+          "word": "fatal",
+          "why_wrong": "fatal 通常修饰已发生的事故或伤势，化学品的致死能力更常用 lethal"
+        },
+        {
+          "word": "deadly",
+          "why_wrong": "deadly 也可，但技术/安全警告语境更偏 lethal"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe 是严重，不等于致命"
+        }
+      ],
+      "grading": [
+        "lethal 作表语",
+        "安全警告语境",
+        "语义是致死能力"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写安全规程，说明这种气体浓度过高会致命。用 lethal 写一句英文。",
+      "answer": "High concentrations of this gas can be lethal within minutes.",
+      "distractors": [],
+      "grading": [
+        "使用 lethal",
+        "语义是致死能力",
+        "正式/技术语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "债务和销售下滑叠加，对公司是「毁灭性的」。这个比喻义的「致命」用哪个词？",
+      "answer": "lethal",
+      "distractors": [
+        {
+          "word": "deadly",
+          "why_wrong": "deadly 也可比喻，但 lethal combination/prove lethal to 是更常见的固定表达"
+        },
+        {
+          "word": "fatal",
+          "why_wrong": "fatal flaw/mistake 更常见，lethal 更强调攻击性和击垮力"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe 是严重，没达到「击垮」的力度"
+        }
+      ],
+      "grading": [
+        "是否答出 lethal",
+        "是否知道 prove lethal to 搭配",
+        "是否理解比喻义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "His speed and accuracy made him a ____ striker.",
+      "answer": "lethal",
+      "distractors": [
+        {
+          "word": "fatal",
+          "why_wrong": "fatal striker 不地道，fatal 多接 mistake/flaw"
+        },
+        {
+          "word": "deadly",
+          "why_wrong": "deadly striker 也可说，但 lethal striker 更强调攻击效率"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe striker 不成立"
+        }
+      ],
+      "grading": [
+        "lethal striker 搭配",
+        "比喻义",
+        "体育语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：评论一支球队说，对手的反击速度和精准度组合起来威胁极大。用 lethal 写一句英文。",
+      "answer": "Their pace and precision on the counterattack form a lethal combination.",
+      "distractors": [],
+      "grading": [
+        "使用 lethal",
+        "lethal combination 搭配",
+        "比喻义表达威胁"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

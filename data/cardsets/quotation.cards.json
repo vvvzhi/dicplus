@@ -1,0 +1,136 @@
+{
+  "headword": "quotation",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这篇文章以莎士比亚的一句「引文」开头。这里正式的「引语」用哪个名词？",
+      "answer": "quotation",
+      "distractors": [
+        {
+          "word": "quote",
+          "why_wrong": "quote 口语常用，但正式写作语境更规范用 quotation"
+        },
+        {
+          "word": "citation",
+          "why_wrong": "citation 是引用出处标注，不是引文内容本身"
+        },
+        {
+          "word": "saying",
+          "why_wrong": "saying 是俗语、谚语，不特指从某作品引用的原话"
+        }
+      ],
+      "grading": [
+        "是否答出 quotation",
+        "是否理解为引用原话",
+        "是否与 citation 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The essay opens with a ____ from Shakespeare.",
+      "answer": "quotation",
+      "distractors": [
+        {
+          "word": "quote",
+          "why_wrong": "quote 口语可以，但论文/正式写作用 quotation 更规范"
+        },
+        {
+          "word": "citation",
+          "why_wrong": "citation 是出处标注，不是引文"
+        },
+        {
+          "word": "copy",
+          "why_wrong": "copy 是副本，不表示引语"
+        }
+      ],
+      "grading": [
+        "a quotation from 搭配",
+        "名词位置",
+        "写作语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写论文时你想用一句名人原话开头，并注明出处。用 quotation 写一句英文。",
+      "answer": "I began my essay with a quotation from Martin Luther King Jr.",
+      "distractors": [],
+      "grading": [
+        "使用 quotation",
+        "a quotation from 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我们向三家公司询问了维修「报价」。这里正式的报价单用哪个名词？",
+      "answer": "quotation",
+      "distractors": [
+        {
+          "word": "estimate",
+          "why_wrong": "estimate 是粗略估价，不如 quotation 正式、有约束力"
+        },
+        {
+          "word": "bill",
+          "why_wrong": "bill 是账单，是已经发生的费用，不是事前报价"
+        },
+        {
+          "word": "price",
+          "why_wrong": "price 是价格，不是报价单这个文件/声明"
+        }
+      ],
+      "grading": [
+        "是否答出 quotation",
+        "是否理解为正式报价",
+        "是否与 estimate 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The builder gave us a written ____ of £5,000.",
+      "answer": "quotation",
+      "distractors": [
+        {
+          "word": "estimate",
+          "why_wrong": "estimate 是估价，written quotation 更正式、约束力更强"
+        },
+        {
+          "word": "bill",
+          "why_wrong": "bill 是账单，工程还没做完不会给 bill"
+        },
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是收据，是付款后才有的"
+        }
+      ],
+      "grading": [
+        "a written quotation 搭配",
+        "名词位置",
+        "商务语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：装修前你给两家装修公司发邮件，请他们报个价。用 quotation 写一句英文。",
+      "answer": "Could you please send me a quotation for repainting the flat?",
+      "distractors": [],
+      "grading": [
+        "使用 quotation",
+        "a quotation for 搭配",
+        "礼貌请求"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

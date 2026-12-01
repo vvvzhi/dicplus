@@ -1,0 +1,136 @@
+{
+  "headword": "copy",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我买了三「本」这本书送给朋友。这里「同一出版物的一本」用哪个名词？",
+      "answer": "copy",
+      "distractors": [
+        {
+          "word": "edition",
+          "why_wrong": "edition 是版次，不是「一本」的计数单位"
+        },
+        {
+          "word": "version",
+          "why_wrong": "version 是不同形式的版本，不是实物本数"
+        },
+        {
+          "word": "issue",
+          "why_wrong": "issue 是杂志期号，不用于书的本数"
+        }
+      ],
+      "grading": [
+        "是否答出 copy",
+        "是否知道 a copy of the book",
+        "是否与 edition 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The library has only one ____ left.",
+      "answer": "copy",
+      "distractors": [
+        {
+          "word": "edition",
+          "why_wrong": "one edition left 指只剩一个版次，语义不对"
+        },
+        {
+          "word": "version",
+          "why_wrong": "one version left 不表示一本实物"
+        },
+        {
+          "word": "issue",
+          "why_wrong": "one issue left 指一期杂志，不指书"
+        }
+      ],
+      "grading": [
+        "one copy 搭配",
+        "名词位置",
+        "图书馆语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：去书店，问店员这本小说还有没有货。用 copy 写一句英文。",
+      "answer": "Do you have any copies of this novel in stock?",
+      "distractors": [],
+      "grading": [
+        "使用 copy",
+        "copies 复数",
+        "句子表达库存询问"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "签合同前请「复印一份」。这里「与原件一样的副本」用哪个名词？",
+      "answer": "copy",
+      "distractors": [
+        {
+          "word": "version",
+          "why_wrong": "version 是不同形式的版本，不是一样的副本"
+        },
+        {
+          "word": "edition",
+          "why_wrong": "edition 是出版物版次，与复印无关"
+        },
+        {
+          "word": "original",
+          "why_wrong": "original 是原件，方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 copy",
+        "是否知道 make a copy",
+        "是否与 original 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Always keep a backup ____ of important files.",
+      "answer": "copy",
+      "distractors": [
+        {
+          "word": "version",
+          "why_wrong": "backup version 指备份版本，不如 backup copy 自然"
+        },
+        {
+          "word": "edition",
+          "why_wrong": "backup edition 不成立"
+        },
+        {
+          "word": "issue",
+          "why_wrong": "backup issue 不成立"
+        }
+      ],
+      "grading": [
+        "backup copy 搭配",
+        "名词位置",
+        "技术语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：发邮件时把合同扫描件作为副本发给对方。用 copy 写一句英文。",
+      "answer": "I have attached a copy of the signed contract for your records.",
+      "distractors": [],
+      "grading": [
+        "使用 copy",
+        "a copy of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

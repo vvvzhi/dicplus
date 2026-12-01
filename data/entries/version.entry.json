@@ -1,0 +1,162 @@
+{
+  "headword": "version",
+  "pos_forms": [
+    {
+      "form": "versions",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈvɜːʃn/",
+    "amE": "/ˈvɜːrʒn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "media and publishing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a form of something that is slightly different from other forms of the same thing",
+      "definition_zh": "版本（形式略有不同）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "the latest version",
+          "a new version of",
+          "the online version",
+          "an updated version"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please install the latest version of the app.",
+          "zh": "请安装这个应用的最新版本。",
+          "context": "技术"
+        },
+        {
+          "en": "The film is based on a French version of the same story.",
+          "zh": "这部电影改编自同一个故事的法语版本。",
+          "context": "文化"
+        }
+      ],
+      "chunks": [
+        "the latest version",
+        "a new version of",
+        "an updated version",
+        "the online version"
+      ],
+      "translation_type": "近义词",
+      "note": "version 是最通用的「版本」，软件、故事、产品、翻译都能用。书的内容改版用 edition，杂志按期出的一期用 issue。中文「版本」三个词对应不同英文，不能一律用 version。",
+      "memory": {
+        "core_image": "同一个应用图标旁边标着 v1.0、v2.0。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "one person's description of an event, which may differ from other people's",
+      "definition_zh": "说法（对事件的描述）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "his version of events",
+          "according to her version",
+          "a different version"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Her version of events did not match what the cameras showed.",
+          "zh": "她对事件的说法与监控画面不符。",
+          "context": "调查"
+        },
+        {
+          "en": "There are two versions of what happened that night.",
+          "zh": "关于那晚发生的事有两种说法。",
+          "context": "讨论"
+        }
+      ],
+      "chunks": [
+        "version of events",
+        "according to his version",
+        "a different version"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项不指软件或书，而是「某人对事情的描述」。中文「他说法」对应 his version，带暗示：可能和别人说的不一样。法律、新闻里常用。",
+      "memory": {
+        "core_image": "两个人指着同一段录像，说出完全不同的故事。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "同一件东西，换个壳或换个角度就成了另一个版本。",
+    "mnemonic": {
+      "text": "vers-（转，同 turn/reverse）：转一下就变成另一个样子。软件转一版是 new version，事情换个人讲也转出不同的 version。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "edition",
+        "form",
+        "account",
+        "variant"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "拉丁 vertere（转）"
+    },
+    "contrast": [
+      {
+        "with": "edition",
+        "sense_id": "s1",
+        "distinction": "edition 专用于出版物的版次，强调内容或装帧改动（second edition, revised edition）；version 是通用词，软件、翻译、说法都能用。词典改版用 edition，软件升级用 version。",
+        "l1_interference": "*Please install the new edition of the software.* → Please install the new version of the software."
+      },
+      {
+        "with": "copy",
+        "sense_id": "s1",
+        "distinction": "copy 是「一本、一份」的实物数量（three copies of the book）；version 是「哪一种形式」的类型（the digital version）。买三本用 copies，看电子版用 version。",
+        "l1_interference": "*I bought the PDF version of the book.*（若指纸质实物的份数不对）→ I bought a copy of the book. / I downloaded the PDF version of the book."
+      },
+      {
+        "with": "story",
+        "sense_id": "s2",
+        "distinction": "story 可以是虚构的故事，也可以泛泛说「说法」；version of events 特指某人对某件事的描述，暗示可能与事实或他人说法不同。新闻里更精确用 version。",
+        "l1_interference": "*His story of the accident was different.*（口语可，但正式）→ His version of events was different."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+3+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

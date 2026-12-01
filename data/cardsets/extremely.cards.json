@@ -1,0 +1,71 @@
+{
+  "headword": "extremely",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "备份数据「极其」重要，程度远超一般的「很」。这里用哪个副词？",
+      "answer": "extremely",
+      "distractors": [
+        {
+          "word": "fairly",
+          "why_wrong": "fairly 是「还算」，程度中等，与「极其重要」相反"
+        },
+        {
+          "word": "very",
+          "why_wrong": "very 也能用，但强度弱于 extremely，本题强调程度到了极端"
+        },
+        {
+          "word": "deadly",
+          "why_wrong": "deadly 只与 boring、serious 等少数词固定搭配，不修饰 important"
+        }
+      ],
+      "grading": [
+        "是否答出 extremely",
+        "是否理解为「程度极高」",
+        "是否与 fairly（中等）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The exam was ____ difficult, but she passed.",
+      "answer": "extremely",
+      "distractors": [
+        {
+          "word": "fairly",
+          "why_wrong": "fairly difficult 是「还算难」，与 but she passed 的语气不够匹配"
+        },
+        {
+          "word": "deadly",
+          "why_wrong": "deadly difficult 不是地道搭配"
+        },
+        {
+          "word": "slightly",
+          "why_wrong": "slightly 是「稍微」，方向相反"
+        }
+      ],
+      "grading": [
+        "extremely + 形容词",
+        "副词位置",
+        "句子表达高难度"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：跟同事说这次故障造成的影响非常严重，必须马上处理。用 extremely 写一句英文。",
+      "answer": "The outage had an extremely serious impact and must be fixed immediately.",
+      "distractors": [],
+      "grading": [
+        "使用 extremely",
+        "修饰形容词",
+        "句子表达紧迫与严重"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

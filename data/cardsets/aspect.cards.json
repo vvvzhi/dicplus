@@ -1,0 +1,71 @@
+{
+  "headword": "aspect",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "做决定前，我们需要考虑计划的「每一个方面」。这里用哪个通用名词？",
+      "answer": "aspect",
+      "distractors": [
+        {
+          "word": "respect",
+          "why_wrong": "respect 表方面只用于 in this/many respects 固定框架，不能说 every respect of"
+        },
+        {
+          "word": "part",
+          "why_wrong": "part 是物理的一部分，不如 aspect 表示抽象的侧面"
+        },
+        {
+          "word": "factor",
+          "why_wrong": "factor 是影响因素，不是事物本身的面向"
+        }
+      ],
+      "grading": [
+        "是否答出 aspect",
+        "是否知道 every aspect of 搭配",
+        "是否与 respect 的框架限制区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The course covers both practical and theoretical ____ of design.",
+      "answer": "aspects",
+      "distractors": [
+        {
+          "word": "respects",
+          "why_wrong": "practical and theoretical respects 不如 aspects 自然通用"
+        },
+        {
+          "word": "parts",
+          "why_wrong": "parts 偏物理部分，不如 aspects 表抽象面向"
+        },
+        {
+          "word": "factors",
+          "why_wrong": "factors 是影响因素，不是课程涵盖的面向"
+        }
+      ],
+      "grading": [
+        "aspects 复数",
+        "practical and theoretical aspects 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：做项目复盘，说要从技术、成本、时间三个方面评估。用 aspect 写一句英文。",
+      "answer": "We need to evaluate the project from three aspects: technology, cost, and time.",
+      "distractors": [],
+      "grading": [
+        "使用 aspect",
+        "from ... aspects 结构",
+        "列举清晰"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "find out",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我去「查一下」火车几点开。这里「主动打听、查明」用哪个短语？",
+      "answer": "find out",
+      "distractors": [
+        {
+          "word": "discover",
+          "why_wrong": "discover 更正式，也可指偶然发现，查时刻这种日常事用 find out"
+        },
+        {
+          "word": "find",
+          "why_wrong": "find 是找到实物或结果，不带「查明信息」的过程感"
+        },
+        {
+          "word": "look for",
+          "why_wrong": "look for 是寻找的过程，不是已经查到结果"
+        }
+      ],
+      "grading": [
+        "是否答出 find out",
+        "是否理解为主动查明",
+        "是否与 discover 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ that her application had been rejected.",
+      "answer": "found out",
+      "distractors": [
+        {
+          "word": "discovered",
+          "why_wrong": "discovered 也可，但 found out 更强调查到这个动作"
+        },
+        {
+          "word": "found",
+          "why_wrong": "found that 在这里少了 out，语气不如 found out 自然"
+        },
+        {
+          "word": "looked for",
+          "why_wrong": "looked for 是寻找，不是得知结果"
+        }
+      ],
+      "grading": [
+        "find out that 从句",
+        "过去式 found out",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你不确定会议室有没有空，打算去问前台。用 find out 写一句英文。",
+      "answer": "I will ask reception to find out if the meeting room is free.",
+      "distractors": [],
+      "grading": [
+        "使用 find out",
+        "find out if/whether 结构",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

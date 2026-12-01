@@ -1,0 +1,136 @@
+{
+  "headword": "serious",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "污染是许多大城市「严重的问题」，需要重视。这里用哪个形容词？",
+      "answer": "serious",
+      "distractors": [
+        {
+          "word": "severe",
+          "why_wrong": "severe 程度更极端，多用于剧痛、暴风雨、严厉惩罚；一般严重问题用 serious"
+        },
+        {
+          "word": "fatal",
+          "why_wrong": "fatal 是致命的，问题严重不等于致命"
+        },
+        {
+          "word": "strict",
+          "why_wrong": "strict 是严格的，用于规则或人，不修饰 problem"
+        }
+      ],
+      "grading": [
+        "是否答出 serious",
+        "是否理解为「严重需重视」",
+        "是否与 severe 区分程度"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He was in a ____ accident but survived.",
+      "answer": "serious",
+      "distractors": [
+        {
+          "word": "fatal",
+          "why_wrong": "fatal accident 意味着有人死亡，与 but survived 矛盾"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe 也可修饰事故，但 serious accident 更常用且与 survived 搭配自然"
+        },
+        {
+          "word": "deadly",
+          "why_wrong": "deadly accident 不如 fatal/serious 常用，且与 survived 语义冲突"
+        }
+      ],
+      "grading": [
+        "serious accident 搭配",
+        "与 survived 不矛盾",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：提醒朋友不要忽视背痛，可能是需要检查的严重问题。用 serious 写一句英文。",
+      "answer": "You should see a doctor — back pain can be a serious problem.",
+      "distractors": [],
+      "grading": [
+        "使用 serious",
+        "serious problem 搭配",
+        "句子表达需重视"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「你真的是认真想搬到国外吗？」这里「认真的」用哪个形容词？",
+      "answer": "serious",
+      "distractors": [
+        {
+          "word": "strict",
+          "why_wrong": "strict 是对规则严格，不表示态度认真"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe 是严厉、剧烈，不用于「认真想做某事」"
+        },
+        {
+          "word": "funny",
+          "why_wrong": "funny 是好笑的，方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 serious",
+        "是否知道 be serious about",
+        "是否与 funny 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Are you ____ about moving abroad?",
+      "answer": "serious",
+      "distractors": [
+        {
+          "word": "strict",
+          "why_wrong": "strict about moving 不成立"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe about moving 不成立"
+        },
+        {
+          "word": "funny",
+          "why_wrong": "funny about moving 语义不对"
+        }
+      ],
+      "grading": [
+        "be serious about 搭配",
+        "疑问句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：朋友开玩笑说要辞职，你确认他是不是认真的。用 serious 写一句英文。",
+      "answer": "Are you serious, or are you just joking?",
+      "distractors": [],
+      "grading": [
+        "使用 serious",
+        "Are you serious? 口语用法",
+        "与 joking 形成对比"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

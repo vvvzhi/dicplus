@@ -1,0 +1,136 @@
+{
+  "headword": "drawing",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "孩子给我看了一幅她用铅笔画的房子。这里「线条画」用哪个名词？",
+      "answer": "drawing",
+      "distractors": [
+        {
+          "word": "painting",
+          "why_wrong": "painting 是用颜料画的，上色作品，不是铅笔线条画"
+        },
+        {
+          "word": "plan",
+          "why_wrong": "plan 是建筑布局图，不是孩子随手画的画"
+        },
+        {
+          "word": "picture",
+          "why_wrong": "picture 太泛，也可以指照片，本题特指线条画"
+        }
+      ],
+      "grading": [
+        "是否答出 drawing",
+        "是否理解为线条画",
+        "是否与 painting 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The museum displayed early ____ by the artist.",
+      "answer": "drawings",
+      "distractors": [
+        {
+          "word": "paintings",
+          "why_wrong": "paintings 是油画/水彩画，early drawings 强调素描底稿"
+        },
+        {
+          "word": "plans",
+          "why_wrong": "plans 是建筑图纸，不是艺术作品"
+        },
+        {
+          "word": "pictures",
+          "why_wrong": "pictures 太泛，不如 drawings 精确"
+        }
+      ],
+      "grading": [
+        "drawings 复数",
+        "艺术语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：描述你在会议时随手在笔记本上画了个草图。用 drawing 写一句英文。",
+      "answer": "I did a quick drawing of the idea in my notebook during the meeting.",
+      "distractors": [],
+      "grading": [
+        "使用 drawing",
+        "a drawing of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她在集市的「抽奖活动」中赢了一台平板。这里「抽签、抽奖」用哪个名词？",
+      "answer": "drawing",
+      "distractors": [
+        {
+          "word": "painting",
+          "why_wrong": "painting 是画作，与抽奖无关"
+        },
+        {
+          "word": "plan",
+          "why_wrong": "plan 是计划，与抽奖无关"
+        },
+        {
+          "word": "picture",
+          "why_wrong": "picture 是图片，不表示抽奖"
+        }
+      ],
+      "grading": [
+        "是否答出 drawing",
+        "是否知道 prize drawing 搭配",
+        "是否理解为抽奖"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ____ for the lottery takes place every Friday.",
+      "answer": "drawing",
+      "distractors": [
+        {
+          "word": "painting",
+          "why_wrong": "painting for the lottery 不成立"
+        },
+        {
+          "word": "plan",
+          "why_wrong": "plan for the lottery 不是抽签动作"
+        },
+        {
+          "word": "picture",
+          "why_wrong": "picture for the lottery 不成立"
+        }
+      ],
+      "grading": [
+        "drawing for 搭配",
+        "抽签语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：公司年会有抽奖环节，你告诉同事抽奖八点开始。用 drawing 写一句英文。",
+      "answer": "The prize drawing will start at eight during the company party.",
+      "distractors": [],
+      "grading": [
+        "使用 drawing",
+        "prize drawing 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

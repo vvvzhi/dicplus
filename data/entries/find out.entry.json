@@ -1,0 +1,133 @@
+{
+  "headword": "find out",
+  "pos_forms": [
+    {
+      "form": "found out",
+      "tag": "past"
+    },
+    {
+      "form": "found out",
+      "tag": "pp"
+    },
+    {
+      "form": "finds out",
+      "tag": "3sg"
+    },
+    {
+      "form": "finding out",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌfaɪnd ˈaʊt/",
+    "amE": "/ˌfaɪnd ˈaʊt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "finding and knowledge",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to get information about something by asking, studying, or investigating",
+      "definition_zh": "查明、弄清楚（经过打听或调查）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "find out what/why/how",
+          "find out about sth",
+          "find out that"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I will find out what time the train leaves.",
+          "zh": "我去查一下火车几点开。",
+          "context": "出行"
+        },
+        {
+          "en": "She found out that her application had been rejected.",
+          "zh": "她查到自己的申请被拒了。",
+          "context": "求职"
+        }
+      ],
+      "chunks": [
+        "find out what",
+        "find out about",
+        "find out that",
+        "find out the truth"
+      ],
+      "translation_type": "近义词",
+      "note": "find out 强调「经过打听、查资料、调查」才得知，有主动努力。偶然发现用 discover，找到丢的东西用 find。口语里「去打听一下」最常用 find out。",
+      "memory": {
+        "core_image": "打电话问了一圈，终于拿到答案。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "拨开一层层信息，终于把答案挖出来。",
+    "mnemonic": {
+      "text": "find（找到）+ out（出来）：把藏着的信息「找出来」。重点不在看到，而在「费了劲才弄清楚」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "discover",
+        "learn",
+        "ascertain",
+        "figure out"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "find（找到）+ out（出来）"
+    },
+    "contrast": [
+      {
+        "with": "discover",
+        "sense_id": "s1",
+        "distinction": "discover 可以是偶然发现，也更正式（scientists discovered...）；find out 强调主动去查、去问，口语常用。查火车时刻用 find out，发现新物种用 discover。",
+        "l1_interference": "*I will discover what time the meeting starts.* → I will find out what time the meeting starts."
+      },
+      {
+        "with": "find",
+        "sense_id": "s1",
+        "distinction": "find 是找到实物或遇到结果（find my keys, find a solution）；find out 是弄清信息（find out the answer）。丢了钥匙去 find，想知道原因去 find out。",
+        "l1_interference": "*I need to find why the system crashed.* → I need to find out why the system crashed."
+      },
+      {
+        "with": "learn",
+        "sense_id": "s1",
+        "distinction": "learn 侧重「学会、获得知识」，也可表示「得知」但更中性；find out 侧重「查出来」这个动作。学一门技能用 learn，查一个事实用 find out。",
+        "l1_interference": "*I learned the train schedule by calling the station.*（可懂，但）→ I found out the train schedule by calling the station."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+2+4+3+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

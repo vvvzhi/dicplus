@@ -1,0 +1,136 @@
+{
+  "headword": "version",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "请安装这个应用的「最新版本」。软件升级用哪个名词？",
+      "answer": "version",
+      "distractors": [
+        {
+          "word": "edition",
+          "why_wrong": "edition 用于出版物版次，软件升级用 version"
+        },
+        {
+          "word": "issue",
+          "why_wrong": "issue 是杂志期号，不用于软件"
+        },
+        {
+          "word": "copy",
+          "why_wrong": "copy 是一份实物，不是版本"
+        }
+      ],
+      "grading": [
+        "是否答出 version",
+        "是否知道 the latest version of 搭配",
+        "是否与 edition 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Please install the latest ____ of the app.",
+      "answer": "version",
+      "distractors": [
+        {
+          "word": "edition",
+          "why_wrong": "latest edition of the app 不地道，软件用 version"
+        },
+        {
+          "word": "issue",
+          "why_wrong": "latest issue 用于杂志期号"
+        },
+        {
+          "word": "copy",
+          "why_wrong": "latest copy 是最新一份实物，不是版本"
+        }
+      ],
+      "grading": [
+        "latest version of 搭配",
+        "名词位置",
+        "软件语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：告诉同事网站已更新，需要清缓存看新版。用 version 写一句英文。",
+      "answer": "Clear your cache so you can see the new version of the website.",
+      "distractors": [],
+      "grading": [
+        "使用 version",
+        "a new version of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她对事件的「说法」与监控画面不符。这里「某人的描述」用哪个名词？",
+      "answer": "version",
+      "distractors": [
+        {
+          "word": "story",
+          "why_wrong": "story 口语可用，但 version of events 更正式、更精确"
+        },
+        {
+          "word": "edition",
+          "why_wrong": "edition 是出版物版次，不表示说法"
+        },
+        {
+          "word": "copy",
+          "why_wrong": "copy 是副本或一本，不表示说法"
+        }
+      ],
+      "grading": [
+        "是否答出 version",
+        "是否知道 version of events 搭配",
+        "是否理解为「个人描述」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Her ____ of events did not match what the cameras showed.",
+      "answer": "version",
+      "distractors": [
+        {
+          "word": "story",
+          "why_wrong": "story of events 也能说，但正式调查语境更常用 version"
+        },
+        {
+          "word": "edition",
+          "why_wrong": "edition of events 不成立"
+        },
+        {
+          "word": "copy",
+          "why_wrong": "copy of events 不成立"
+        }
+      ],
+      "grading": [
+        "version of events 搭配",
+        "名词位置",
+        "调查语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：写报告说两名证人对事故的描述不一致。用 version 写一句英文。",
+      "answer": "The two witnesses gave different versions of the accident.",
+      "distractors": [],
+      "grading": [
+        "使用 version",
+        "different versions of 搭配",
+        "句子表达不一致"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

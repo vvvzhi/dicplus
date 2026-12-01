@@ -1,0 +1,164 @@
+{
+  "headword": "quotation",
+  "pos_forms": [
+    {
+      "form": "quotations",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kwəʊˈteɪʃn/",
+    "amE": "/kwoʊˈteɪʃn/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "B2"
+  },
+  "semantic_field": "communication and trade",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a phrase or sentence taken from a book, speech, or play and repeated by someone else",
+      "definition_zh": "引文、引语（引用他人的原话）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a quotation from",
+          "a famous quotation",
+          "direct quotation"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The essay opens with a quotation from Shakespeare.",
+          "zh": "这篇文章以莎士比亚的一句引文开头。",
+          "context": "写作"
+        },
+        {
+          "en": "She keeps a notebook of her favourite quotations.",
+          "zh": "她有一本笔记本，专门记自己喜欢的引语。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a quotation from",
+        "a famous quotation",
+        "a direct quotation"
+      ],
+      "translation_type": "近义词",
+      "note": "quotation 是正式书面说法，口语里常简化为 quote（a quote from Shakespeare）。学术写作中引用必须标出处，这时用 quotation 更规范。动词是 quote。",
+      "memory": {
+        "core_image": "书页上的一句话被加上引号，抄到了另一页纸上。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a statement of how much money a piece of work will cost",
+      "definition_zh": "报价、报价单",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "give a quotation",
+          "ask for a quotation",
+          "a quotation for"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We asked three companies for a quotation for the repairs.",
+          "zh": "我们向三家公司询问了维修报价。",
+          "context": "商务"
+        },
+        {
+          "en": "The builder gave us a written quotation of £5,000.",
+          "zh": "建筑商给了我们一份 5000 英镑的书面报价。",
+          "context": "装修"
+        }
+      ],
+      "chunks": [
+        "give a quotation",
+        "ask for a quotation",
+        "a written quotation"
+      ],
+      "translation_type": "近义词",
+      "note": "商务语境里 quotation 是正式报价单，比 estimate 更正式、更具约束力。口语里有时也说 quote（get a quote），但合同场景用 quotation 更稳妥。",
+      "memory": {
+        "core_image": "一张打印好的单子，列着项目和价格，底下盖章。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "引号把别人的话「夹」出来，搬到另一个地方。",
+    "mnemonic": {
+      "text": "quote（引用、报价）+ -ation（名词）：引用的话是 quotation，报出的价也是 quotation。两个义项都是「把一个明确的内容拿出来给别人看」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "quote",
+        "citation",
+        "excerpt",
+        "estimate"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "quote",
+        "quotation marks"
+      ],
+      "root_affix": "quote + -ation"
+    },
+    "contrast": [
+      {
+        "with": "quote",
+        "sense_id": "s1",
+        "distinction": "quote 既是动词也是名词，口语常用（a quote from the movie）；quotation 是更正式的名词形式，学术写作、正式文件里更常见。论文里用 quotation，聊天里用 quote。",
+        "l1_interference": "*The paper includes three quotes from primary sources.*（口语化）→ The paper includes three quotations from primary sources."
+      },
+      {
+        "with": "estimate",
+        "sense_id": "s2",
+        "distinction": "estimate 是粗略估价，可能变动；quotation 是正式报价，通常在约定范围内具有约束力。先问 estimate 了解大概，再要 quotation 锁定价格。",
+        "l1_interference": "*The builder gave us an estimate and we signed the contract at that price.*（约束力模糊）→ The builder gave us a quotation and we signed the contract at that price."
+      },
+      {
+        "with": "citation",
+        "sense_id": "s1",
+        "distinction": "citation 是学术引用的出处标注（作者、年份、页码），quotation 是被引用的那段原话本身。论文里你写 quotation，也要给 citation。",
+        "l1_interference": "*Please add a quotation at the end of the sentence.*（想说引用标注）→ Please add a citation at the end of the sentence."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(4+3+3+3+3+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

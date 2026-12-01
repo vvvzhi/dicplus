@@ -1,0 +1,181 @@
+{
+  "headword": "copy",
+  "pos_forms": [
+    {
+      "form": "copies",
+      "tag": "pl"
+    },
+    {
+      "form": "copied",
+      "tag": "past"
+    },
+    {
+      "form": "copied",
+      "tag": "pp"
+    },
+    {
+      "form": "copying",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈkɒpi/",
+    "amE": "/ˈkɑːpi/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "media and publishing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a single example of a book, newspaper, or document of which many have been made",
+      "definition_zh": "一本、一份（同一出版物的某一本）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a copy of the book",
+          "two copies",
+          "a free copy",
+          "make copies"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I bought three copies of the book for my friends.",
+          "zh": "我买了三本这本书送给朋友。",
+          "context": "购物"
+        },
+        {
+          "en": "The library has only one copy left.",
+          "zh": "图书馆只剩一本了。",
+          "context": "图书馆"
+        }
+      ],
+      "chunks": [
+        "a copy of",
+        "two copies of",
+        "a free copy",
+        "make copies"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项是计数单位：「一本书」说 a copy of the book。不要与 edition（版次）混淆：同一版可以买多本 copies。",
+      "memory": {
+        "core_image": "印刷机吐出一摞一模一样的书。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "something made to look exactly like something else",
+      "definition_zh": "副本、复制品",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "make a copy",
+          "a copy of the file",
+          "a backup copy",
+          "keep a copy"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please make a copy of the contract before you sign it.",
+          "zh": "签合同前请复印一份。",
+          "context": "办公"
+        },
+        {
+          "en": "Always keep a backup copy of important files.",
+          "zh": "重要文件一定要留备份。",
+          "context": "技术"
+        }
+      ],
+      "chunks": [
+        "make a copy",
+        "a backup copy",
+        "keep a copy",
+        "a copy of the file"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项强调「与原件一样」。动词也常用：copy a file。别和 copyright（版权）混，copyright 是权利，copy 是东西本身。",
+      "memory": {
+        "core_image": "复印机咔嚓一声，吐出一张一模一样的纸。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一份变两份，长得一模一样。",
+    "mnemonic": {
+      "text": "copy 的核心就是「一样」：印出来一样的一本是 copy，复印出来一样的一份也是 copy。记住「同样」，就不会和 version（不同样）混。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "duplicate",
+        "replica",
+        "reproduction"
+      ],
+      "antonyms": [
+        "original"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "copying",
+        "copyright",
+        "photocopy"
+      ],
+      "root_affix": "拉丁 copia（大量、复制）"
+    },
+    "contrast": [
+      {
+        "with": "edition",
+        "sense_id": "s1",
+        "distinction": "edition 是「哪一版」，copy 是「哪一本」。一本书可以出三版（three editions），每版印一万本（ten thousand copies）。版次变内容，份数数实物。",
+        "l1_interference": "*I bought three editions of the same book for my friends.* → I bought three copies of the same book for my friends."
+      },
+      {
+        "with": "version",
+        "sense_id": "s2",
+        "distinction": "version 是「不同形式的版本」（digital version, English version），copy 是「一样的副本」。PDF 版是 version，PDF 文件的备份是 a copy。",
+        "l1_interference": "*Please send me a version of the file.*（想说副本）→ Please send me a copy of the file."
+      },
+      {
+        "with": "original",
+        "sense_id": "s2",
+        "distinction": "original 是原件，copy 是复制品。合同签原件，留 copy 备查；两者永远成对出现。",
+        "l1_interference": "*Please sign the copy and keep the original for us.*（颠倒）→ Please sign the original and keep a copy for yourself."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+3+2+4+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

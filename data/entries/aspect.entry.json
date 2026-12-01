@@ -1,0 +1,122 @@
+{
+  "headword": "aspect",
+  "pos_forms": [
+    {
+      "form": "aspects",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈæspekt/",
+    "amE": "/ˈæspekt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "structure and quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "one part of a situation, idea, plan, or problem that has many parts",
+      "definition_zh": "方面（多面事物中的一面）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "an important aspect of",
+          "every aspect of",
+          "in all aspects",
+          "one aspect of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We need to consider every aspect of the plan before we decide.",
+          "zh": "做决定前，我们需要考虑计划的每一个方面。",
+          "context": "会议"
+        },
+        {
+          "en": "The course covers both practical and theoretical aspects of design.",
+          "zh": "这门课涵盖设计的实践和理论两方面。",
+          "context": "教学"
+        }
+      ],
+      "chunks": [
+        "an important aspect of",
+        "every aspect of",
+        "one aspect of",
+        "in all aspects"
+      ],
+      "translation_type": "近义词",
+      "note": "aspect 是「方面」最通用的词，任何场合都能用。in this respect 也表示「在这方面」，但 respect 只限于这个固定框架，不能说 *every respect of the job*。",
+      "memory": {
+        "core_image": "一颗多面体宝石，每一面反射不同的光。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "同一件事转动一下，露出不同的一面。",
+    "mnemonic": {
+      "text": "a-（向）+ spect（看）：从某个角度「看过去」看到的那一面，就是一个 aspect。和 respect、inspect、spectator 同源，都带「看」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "side",
+        "facet",
+        "feature",
+        "respect"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "ad-（向）+ specere（看）"
+    },
+    "contrast": [
+      {
+        "with": "respect",
+        "sense_id": "s1",
+        "distinction": "aspect 是通用的「方面」，可自由搭配（every aspect of life）；respect 表「方面」只在 in this/many respects 等固定框架里使用。想说「工作的各个方面」用 aspect，不用 respect。",
+        "l1_interference": "*We discussed every respect of the plan.* → We discussed every aspect of the plan."
+      },
+      {
+        "with": "part",
+        "sense_id": "s1",
+        "distinction": "part 是物理或整体中的一部分（a part of the machine）；aspect 是抽象事物的一个侧面（an aspect of the problem）。机器零件用 part，问题的某个方面用 aspect。",
+        "l1_interference": "*Safety is an important part of the problem.*（可懂，但不如）→ Safety is an important aspect of the problem."
+      },
+      {
+        "with": "factor",
+        "sense_id": "s1",
+        "distinction": "factor 是影响结果的因素（cost is an important factor）；aspect 是事物本身具有的一个面向。因素会「导致」结果，方面是「构成」事物。",
+        "l1_interference": "*Price is one aspect that affects our decision.*（想说因素）→ Price is one factor that affects our decision."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+3+3+3+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "headword": "drawing",
+  "pos_forms": [
+    {
+      "form": "drawings",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈdrɔːɪŋ/",
+    "amE": "/ˈdrɔːɪŋ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "art and representation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a picture made with a pencil, pen, or crayons rather than paint",
+      "definition_zh": "画、素描（用线条画的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a pencil drawing",
+          "do a drawing of",
+          "drawings on the wall"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The child showed me a drawing of her house.",
+          "zh": "孩子给我看了一幅她画的房子。",
+          "context": "家庭"
+        },
+        {
+          "en": "The museum displayed early drawings by the artist.",
+          "zh": "博物馆展出了这位艺术家的早期素描。",
+          "context": "艺术"
+        }
+      ],
+      "chunks": [
+        "a pencil drawing",
+        "do a drawing of",
+        "a drawing of"
+      ],
+      "translation_type": "近义词",
+      "note": "drawing 指用线条画出来的图（铅笔、钢笔、蜡笔），不上色或少上色。上色的画是 painting。建筑布局图虽然也叫「图」，但专业上用 plan。",
+      "memory": {
+        "core_image": "铅笔在白纸上勾出几条线，一座房子出来了。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the act of choosing someone or something by chance from a group",
+      "definition_zh": "抽签、抽奖",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a prize drawing",
+          "the drawing for",
+          "win in a drawing"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She won a tablet in the prize drawing at the fair.",
+          "zh": "她在集市的抽奖活动中赢了一台平板。",
+          "context": "活动"
+        },
+        {
+          "en": "The drawing for the lottery takes place every Friday.",
+          "zh": "彩票抽签每周五进行。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a prize drawing",
+        "the drawing for",
+        "win in a drawing"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项来自 draw「抽取」的动词义，是美式英语常用说法。英式英语更常说 raffle 或 draw。中文「抽奖」「抽签」都可以对应。",
+      "memory": {
+        "core_image": "手伸进箱子里，随机抽出一张写着名字的纸条。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "笔尖在纸上移动，线条一点点出现。",
+    "mnemonic": {
+      "text": "draw（画、拉、抽）+ -ing：画出来的东西是 drawing，抽出来的动作也是 drawing。同一个动词的两个方向，记住「线条」和「抽签」两个画面就够。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "sketch",
+        "illustration",
+        "raffle",
+        "lottery"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "draw",
+        "drawer"
+      ],
+      "root_affix": "draw + -ing（名词）"
+    },
+    "contrast": [
+      {
+        "with": "plan",
+        "sense_id": "s1",
+        "distinction": "drawing 是艺术或随手画的图；plan 是建筑、机器的技术布局图。孩子画房子是 a drawing of a house，建筑师给的房屋布局是 the plans of the house。",
+        "l1_interference": "*The architect showed us the drawings of the house.*（若指布局图）→ The architect showed us the plans of the house."
+      },
+      {
+        "with": "painting",
+        "sense_id": "s1",
+        "distinction": "drawing 用线条（铅笔、钢笔），painting 用颜料上色（油画、水彩）。中文都叫「画」，英文要分。",
+        "l1_interference": "*She made a beautiful drawing with oil colours.* → She made a beautiful painting with oil colours."
+      },
+      {
+        "with": "picture",
+        "sense_id": "s1",
+        "distinction": "picture 是最泛的「图、照片、画」，什么都能叫；drawing 特指用线条画出来的。照片是 picture，不是 drawing。",
+        "l1_interference": "*I took a drawing with my phone.* → I took a picture with my phone."
+      },
+      {
+        "with": "raffle",
+        "sense_id": "s2",
+        "distinction": "drawing 和 raffle 都可指抽奖；drawing 在美式英语里常见（prize drawing），raffle 通常指卖票抽奖。正式慈善抽奖常说 raffle，活动现场随机抽常说 drawing。",
+        "l1_interference": "*We bought a drawing ticket for charity.* → We bought a raffle ticket for charity."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+4+2+4+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

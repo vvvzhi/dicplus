@@ -1,0 +1,171 @@
+{
+  "headword": "serious",
+  "pos_forms": [
+    {
+      "form": "more serious",
+      "tag": "comp"
+    },
+    {
+      "form": "most serious",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈsɪəriəs/",
+    "amE": "/ˈsɪriəs/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "qualities and evaluation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "bad or dangerous and needing attention",
+      "definition_zh": "严重的（需要重视）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "a serious problem",
+          "serious damage",
+          "serious illness",
+          "a serious accident"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Pollution is a serious problem in many large cities.",
+          "zh": "污染是许多大城市的严重问题。",
+          "context": "社会"
+        },
+        {
+          "en": "He was in a serious accident but survived.",
+          "zh": "他遭遇了一场严重事故，但幸存了下来。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "a serious problem",
+        "serious damage",
+        "serious illness",
+        "a serious accident"
+      ],
+      "translation_type": "近义词",
+      "note": "serious 表示「严重、不容忽视」，程度可轻可重，是通用词。比它更强、接近剧烈/极端时用 severe；已经致死用 fatal。",
+      "memory": {
+        "core_image": "医生皱着眉看检查报告，语气变得严肃。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not joking and thinking carefully about things",
+      "definition_zh": "认真的、严肃的（态度）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "a serious person",
+          "be serious about sth",
+          "a serious look"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Are you serious about moving abroad?",
+          "zh": "你是真的认真想搬到国外吗？",
+          "context": "对话"
+        },
+        {
+          "en": "She gave me a serious look before answering.",
+          "zh": "她回答前严肃地看了我一眼。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "be serious about",
+        "a serious person",
+        "deadly serious"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项描述人的态度，不是事情的严重程度。Are you serious? 是口语里「你认真的吗？」固定问法。与 severe 不同：severe 严厉指对人下手重，serious 认真指态度不轻浮。",
+      "memory": {
+        "core_image": "说话时收起笑容，目光直视对方。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "眉头拧紧，空气一下子变重。",
+    "mnemonic": {
+      "text": "serious 的核心感觉是「重」：事情重 → 严重；态度重 → 认真。它不像 severe 那么极端，更像「这事不能当儿戏」。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "grave",
+        "severe",
+        "earnest",
+        "solemn"
+      ],
+      "antonyms": [
+        "minor",
+        "trivial",
+        "light-hearted"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "seriously",
+        "seriousness"
+      ],
+      "root_affix": "拉丁 serius（严肃、重）"
+    },
+    "contrast": [
+      {
+        "with": "severe",
+        "sense_id": "s1",
+        "distinction": "serious 是「严重、不容忽视」，程度跨度大；severe 更强，接近剧烈、极端（severe pain, severe weather）。小伤说 serious injury 也行，剧痛、暴风雨固定用 severe。",
+        "l1_interference": "*The storm caused serious damage to the whole coast.*（可懂，但更强时）→ The storm caused severe damage to the whole coast."
+      },
+      {
+        "with": "funny",
+        "sense_id": "s2",
+        "distinction": "serious 指态度认真、不开玩笑；funny 指好笑、逗人。口语里 Are you serious? 是「你认真的吗？」Are you funny? 不是这个意思。",
+        "l1_interference": "*He is a very serious comedian.*（想说好笑）→ He is a very funny comedian."
+      },
+      {
+        "with": "strict",
+        "sense_id": "s2",
+        "distinction": "strict 是对规则、人要求严，不通融；serious 是自己态度认真、不轻浮。严格的老师 strict teacher，认真的学生 serious student。",
+        "l1_interference": "*She is very strict about her studies.*（想说认真）→ She is very serious about her studies."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+3+3+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
