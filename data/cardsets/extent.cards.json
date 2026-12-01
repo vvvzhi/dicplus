@@ -1,0 +1,136 @@
+{
+  "headword": "extent",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「在某种程度上，延误是我们自己的错。」这里的「程度」用哪个名词（搭配 to some ____）？",
+      "answer": "extent",
+      "distractors": [
+        {
+          "word": "degree",
+          "why_wrong": "degree 也能说 to some degree，但本题考的是 to some extent 这个固定框；两者语义接近，搭配习惯不同"
+        },
+        {
+          "word": "level",
+          "why_wrong": "level 不能放进 to some ... 这个框里表程度"
+        },
+        {
+          "word": "amount",
+          "why_wrong": "amount 指数量，不能表示「在多大程度上」"
+        }
+      ],
+      "grading": [
+        "是否答出 extent",
+        "是否知道介词只能用 to",
+        "是否与 degree 的搭配习惯区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ some extent, the delay was our own fault.",
+      "answer": "To",
+      "distractors": [
+        {
+          "word": "In",
+          "why_wrong": "中文说「在……程度上」，但英文固定用 to，*in some extent* 是典型中式搭配"
+        },
+        {
+          "word": "At",
+          "why_wrong": "at 用于 at some point / at a level，不与 extent 搭配"
+        },
+        {
+          "word": "On",
+          "why_wrong": "on 不与 extent 构成这个框架"
+        }
+      ],
+      "grading": [
+        "to some extent 固定搭配",
+        "句首大写 To",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：复盘一次项目延期，说明部分责任在自己。用 extent 写一句英文。",
+      "answer": "To a large extent, the failure was caused by poor planning.",
+      "distractors": [],
+      "grading": [
+        "使用 extent",
+        "to a large extent 结构",
+        "句子表达「在很大程度上」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "卫星图像显示洪水铺开的范围有多大。这里「（铺开的）范围」用哪个名词？",
+      "answer": "extent",
+      "distractors": [
+        {
+          "word": "degree",
+          "why_wrong": "degree 表程度深浅，不表示空间上铺开多大"
+        },
+        {
+          "word": "level",
+          "why_wrong": "level 是档位/水位，不能表示洪水覆盖的面积范围"
+        },
+        {
+          "word": "amount",
+          "why_wrong": "amount 用于不可数的量，不用于「铺开多大」"
+        }
+      ],
+      "grading": [
+        "是否答出 extent",
+        "是否理解为空间/规模的铺开",
+        "是否与 degree（深浅）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We still do not know the ____ of the damage.",
+      "answer": "extent",
+      "distractors": [
+        {
+          "word": "degree",
+          "why_wrong": "the degree of the damage 偏抽象、不自然；损失铺开多大固定说 extent"
+        },
+        {
+          "word": "number",
+          "why_wrong": "number 用于可数 countable 的东西，damage 不可数"
+        },
+        {
+          "word": "amount",
+          "why_wrong": "amount of damage 表示「损失的量」，但不表达「波及范围」"
+        }
+      ],
+      "grading": [
+        "the extent of the damage 固定搭配",
+        "名词位置",
+        "与 damage 语义匹配"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：保险理赔时，查勘员说还没摸清损失波及多大。用 extent 写一句英文。",
+      "answer": "The adjuster said they had not yet established the extent of the losses.",
+      "distractors": [],
+      "grading": [
+        "使用 extent",
+        "the extent of + 名词",
+        "句子表达「波及范围」"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

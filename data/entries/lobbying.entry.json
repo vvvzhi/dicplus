@@ -1,0 +1,161 @@
+{
+  "headword": "lobbying",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈlɒbiɪŋ/",
+    "amE": "/ˈlɑːbiɪŋ/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "persuasion and policy",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the activity of trying to persuade politicians to support a policy",
+      "definition_zh": "游说（对议员、官员施压的活动）",
+      "register": [
+        "中性",
+        "术语"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "lobbying for sth",
+          "lobbying against sth",
+          "intense lobbying",
+          "a lobbying campaign"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The new tax rules survived months of intense lobbying by the industry.",
+          "zh": "新的税收规定经受住了行业数月的密集游说。",
+          "context": "政策新闻"
+        },
+        {
+          "en": "Environmental groups are stepping up lobbying for stricter limits.",
+          "zh": "环保团体正加大游说力度，要求更严格的限制。",
+          "context": "环保"
+        }
+      ],
+      "chunks": [
+        "lobbying for",
+        "lobbying against",
+        "intense lobbying",
+        "a lobbying campaign"
+      ],
+      "translation_type": "近义词",
+      "note": "不可数名词，前面不加 a，也不说 *lobbyings*。动作的施压对象是议员、部长这类决策者，方式多为私下会面、递材料。中文「游说」可以指任何说服，英文 lobbying 只限政治决策场域。",
+      "memory": {
+        "core_image": "一个西装男在议会走廊拦住议员，递上一份材料。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the business or industry of being paid to influence politicians",
+      "definition_zh": "游说业、说客行当（作为职业或产业）",
+      "register": [
+        "中性",
+        "术语"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "the lobbying industry",
+          "go into lobbying",
+          "work in lobbying"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She left the ministry and went into lobbying.",
+          "zh": "她离开部委，转行做了说客。",
+          "context": "职业转换"
+        },
+        {
+          "en": "Lobbying is now a billion-dollar industry in the capital.",
+          "zh": "如今游说在首都已是一门十亿美元的产业。",
+          "context": "财经"
+        }
+      ],
+      "chunks": [
+        "the lobbying industry",
+        "go into lobbying",
+        "work in lobbying"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项把游说当成一门生意/职业来看，常与 industry、firm、career 搭配。中文「公关」不能直接对应：公关是 corporate PR，服务对象是公司形象，不是政策。",
+      "memory": {
+        "core_image": "写字楼里一整层挂着「政府事务」的牌子。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "议会大厅外的走廊上，一群人排队等着拦住议员说话。",
+    "mnemonic": {
+      "text": "lobby（门厅、走廊）+ -ing：利益集团的人守在议会走廊里堵议员，这个动作就叫 lobbying。记住「走廊堵人」的画面，就不会跟 advocacy（公开呼吁）混。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "advocacy",
+        "campaigning",
+        "pressure"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "lobby",
+        "lobbyist"
+      ],
+      "root_affix": "lobby（门厅）+ -ing"
+    },
+    "contrast": [
+      {
+        "with": "advocacy",
+        "sense_id": "s1",
+        "distinction": "lobbying 专指对议员、官员直接施压，常带利益集团色彩；advocacy 范围大得多，包含公开呼吁、宣传、诉讼、草根动员。向部长递材料是 lobbying，举牌上街、发公开信是 advocacy。",
+        "l1_interference": "*The charity ran advocacy on the minister in private meetings.* → The charity lobbied the minister in private meetings."
+      },
+      {
+        "with": "promotion",
+        "sense_id": "s2",
+        "distinction": "promotion 是推销自家商品或职位晋升，受益方是说话人自己；lobbying 是为某项政策争取，受益方通常是一个行业或团体。卖产品用 promotion，改规则用 lobbying。",
+        "l1_interference": "*The firm spent millions on promotion to change the tax law.* → The firm spent millions on lobbying to change the tax law."
+      },
+      {
+        "with": "bribery",
+        "sense_id": "s1",
+        "distinction": "lobbying 是合法地说服：摆论据、给数据、拉关系；bribery 是给钱给物换决定，属于犯罪。中文「打点」偏 bribery，不能译成 lobbying。",
+        "l1_interference": "*They lobbied the official with cash.*（给现金就是行贿）→ They bribed the official."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(4+2+3+2+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

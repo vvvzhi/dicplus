@@ -1,0 +1,136 @@
+{
+  "headword": "conceal",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "安检时，警卫在他外套下面发现一把藏起来的刀。这里「藏（实物）」用哪个动词？",
+      "answer": "conceal",
+      "distractors": [
+        {
+          "word": "hide",
+          "why_wrong": "hide 是日常词，人和物都能藏；藏武器这类正式语境用 conceal 更准确"
+        },
+        {
+          "word": "cover",
+          "why_wrong": "cover 是「盖住表面」，不保证看不见，也不含「有意不让发现」"
+        },
+        {
+          "word": "reveal",
+          "why_wrong": "reveal 是揭示、露出，方向完全相反"
+        }
+      ],
+      "grading": [
+        "是否答出 conceal",
+        "是否理解为「把实物藏到看不见」",
+        "是否与 hide 的语域区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The safe was ____ behind a large painting.",
+      "answer": "concealed",
+      "distractors": [
+        {
+          "word": "revealed",
+          "why_wrong": "revealed 是露出来被看见，保险箱藏在画后不可能被揭示"
+        },
+        {
+          "word": "covered",
+          "why_wrong": "covered 只表示表面被盖住，不表示整体藏到看不见"
+        },
+        {
+          "word": "opened",
+          "why_wrong": "opened 是打开，与「藏」无关"
+        }
+      ],
+      "grading": [
+        "conceal sth behind 搭配",
+        "被动语态 concealed",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：警方在一个仓库里发现了一批被藏起来的武器。用 conceal 写一句英文。",
+      "answer": "Police found weapons concealed in a warehouse.",
+      "distractors": [],
+      "grading": [
+        "使用 conceal",
+        "过去分词 concealed 作定语或被动",
+        "宾语是实物（weapons）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "公司被指对投资者隐瞒财务亏损。这里「隐瞒（信息）」用哪个正式动词？",
+      "answer": "conceal",
+      "distractors": [
+        {
+          "word": "hide",
+          "why_wrong": "hide 也能说，但新闻、法律文本里 conceal 才是标准用词"
+        },
+        {
+          "word": "tell",
+          "why_wrong": "tell 是告诉，与「隐瞒」方向相反"
+        },
+        {
+          "word": "deny",
+          "why_wrong": "deny 是否认某事的真实性，不是扣住信息不说"
+        }
+      ],
+      "grading": [
+        "是否答出 conceal",
+        "是否理解为「刻意扣住信息」",
+        "是否用对 conceal sth from sb 结构"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ her disappointment and congratulated him warmly.",
+      "answer": "concealed",
+      "distractors": [
+        {
+          "word": "revealed",
+          "why_wrong": "revealed 是流露出来，与「掩饰住」相反"
+        },
+        {
+          "word": "denied",
+          "why_wrong": "denied 是否认，宾语应是事实或指控，不是情绪"
+        },
+        {
+          "word": "ignored",
+          "why_wrong": "ignored 是没理会，不是藏起来不让人看出"
+        }
+      ],
+      "grading": [
+        "conceal your feelings 搭配",
+        "过去式 concealed",
+        "与后半句「热情祝贺」语义连贯"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：他被问到亏损时不肯说真话，把坏消息瞒着股东。用 conceal 写一句英文。",
+      "answer": "He concealed the losses from his shareholders.",
+      "distractors": [],
+      "grading": [
+        "使用 conceal",
+        "conceal sth from sb 结构",
+        "宾语是抽象信息（losses / the truth）"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

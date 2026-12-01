@@ -1,0 +1,136 @@
+{
+  "headword": "long for",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "在城里住了几年后，他渴望乡下的安静，可一时回不去。这里「渴望（够不着的东西）」用哪个短语？",
+      "answer": "long for",
+      "distractors": [
+        {
+          "word": "look for",
+          "why_wrong": "look for 是寻找丢失的东西，不表示渴望"
+        },
+        {
+          "word": "look forward to",
+          "why_wrong": "look forward to 期待的是即将到来的好事，不含「够不着」的失落"
+        },
+        {
+          "word": "care for",
+          "why_wrong": "care for 是照顾或喜欢，程度和意味都不对"
+        }
+      ],
+      "grading": [
+        "是否答出 long for",
+        "是否理解为「渴望且够不着」",
+        "是否与 look forward to（期待）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "After years in the city, he ____ the quiet of the countryside.",
+      "answer": "longed for",
+      "distractors": [
+        {
+          "word": "looked for",
+          "why_wrong": "looked for 是找东西，quiet 不是能找回来的实物"
+        },
+        {
+          "word": "looked forward to",
+          "why_wrong": "looked forward to 表示期待将来的事，与「回忆里的乡下」不匹配"
+        },
+        {
+          "word": "cared for",
+          "why_wrong": "cared for 是照顾，宾语应是人或物"
+        }
+      ],
+      "grading": [
+        "long for sth 搭配",
+        "过去式 longed for",
+        "语义是「怀念、渴望」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写信说，在城里待久了，特别想回到山里住。用 long for 写一句英文。",
+      "answer": "I have been longing for the mountains after all these years in the city.",
+      "distractors": [],
+      "grading": [
+        "使用 long for",
+        "现在完成进行时 longing for",
+        "宾语是够不着的地方"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "很多留学生第一个冬天格外想家，思念不在身边的家人。这里「思念」用哪个书面短语？",
+      "answer": "long for",
+      "distractors": [
+        {
+          "word": "look for",
+          "why_wrong": "look for 是寻找丢失的东西，不是思念"
+        },
+        {
+          "word": "care for",
+          "why_wrong": "care for 是照顾，不能表示思念"
+        },
+        {
+          "word": "wait for",
+          "why_wrong": "wait for 是等人到来，不含情绪上的思念"
+        }
+      ],
+      "grading": [
+        "是否答出 long for",
+        "是否理解为「思念不在场的人或地方」",
+        "是否知道它比 miss 更书面"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Many students ____ home during their first winter abroad.",
+      "answer": "long for",
+      "distractors": [
+        {
+          "word": "look for",
+          "why_wrong": "look for home 讲不通，home 不是丢的东西"
+        },
+        {
+          "word": "wait for",
+          "why_wrong": "wait for home 不成立，wait 要等具体的人或事件"
+        },
+        {
+          "word": "care for",
+          "why_wrong": "care for home 是照顾家的意思，语义跑偏"
+        }
+      ],
+      "grading": [
+        "long for home 搭配",
+        "一般现在时复数",
+        "语义是「想家」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：写一段回忆，说老人至今仍怀念长大的那个小镇。用 long for 写一句英文。",
+      "answer": "He still longs for the small town where he grew up.",
+      "distractors": [],
+      "grading": [
+        "使用 long for",
+        "第三人称单数 longs for",
+        "宾语是地方"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,15 +1,27 @@
 {
   "headword": "mean",
   "pos_forms": [
-    { "form": "meant", "tag": "past" },
-    { "form": "meant", "tag": "pp" },
-    { "form": "meaning", "tag": "ing" }
+    {
+      "form": "meant",
+      "tag": "past"
+    },
+    {
+      "form": "meant",
+      "tag": "pp"
+    },
+    {
+      "form": "meaning",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/miːn/",
     "amE": "/miːn/"
   },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "cognition and memory",
   "senses": [
     {
@@ -18,10 +30,16 @@
       "is_prototype": true,
       "definition_en": "to represent a particular idea, or to be a sign of something",
       "definition_zh": "意思是、表示（词或符号的含义）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["~ + 名词", "What does X mean?", "~ that-clause"]
+        "colligation": [
+          "~ + 名词",
+          "What does X mean?",
+          "~ that-clause"
+        ]
       },
       "examples": [
         {
@@ -35,7 +53,12 @@
           "context": "交通规则"
         }
       ],
-      "chunks": ["What does it mean?", "mean a lot to sb", "mean well", "I see what you mean"],
+      "chunks": [
+        "What does it mean?",
+        "mean a lot to sb",
+        "mean well",
+        "I see what you mean"
+      ],
       "translation_type": "近义词",
       "note": "这个义项是静态的「符号→含义」，补语通常是名词或从句，不用 to do / doing。中文「意思是」与它一一对应，是本词最省力的部分。"
     },
@@ -44,10 +67,16 @@
       "pos": "v.",
       "definition_en": "to intend to do something",
       "definition_zh": "打算、有意（主观意图）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["~ + to do（打算做）", "mean to do sth", "didn't mean to"]
+        "colligation": [
+          "~ + to do（打算做）",
+          "mean to do sth",
+          "didn't mean to"
+        ]
       },
       "examples": [
         {
@@ -61,7 +90,12 @@
           "context": "解释"
         }
       ],
-      "chunks": ["mean to do sth", "didn't mean to", "mean no harm", "I meant to tell you"],
+      "chunks": [
+        "mean to do sth",
+        "didn't mean to",
+        "mean no harm",
+        "I meant to tell you"
+      ],
       "translation_type": "近义词",
       "note": "to do 是「打算做」，指向未来、讲主观意图。所以 I meant to call 是「我本打算打」，实际可能没打。中文「打算」正是这个意思，而「意味着」不是。"
     },
@@ -70,10 +104,16 @@
       "pos": "v.",
       "definition_en": "to have something as a likely result or consequence",
       "definition_zh": "意味着（会带来某种后果）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["~ + doing（意味着某种后果）", "mean doing sth", "This means working late"]
+        "colligation": [
+          "~ + doing（意味着某种后果）",
+          "mean doing sth",
+          "This means working late"
+        ]
       },
       "examples": [
         {
@@ -87,7 +127,11 @@
           "context": "职业选择"
         }
       ],
-      "chunks": ["mean doing sth", "this means working", "mean spending more"],
+      "chunks": [
+        "mean doing sth",
+        "this means working",
+        "mean spending more"
+      ],
       "translation_type": "近义词",
       "note": "doing 是「客观后果」，主语通常是某件事而不是人：Missing the train means walking。所以不能说 *I mean walking* 表「我打算走」。这一对与 s2 只差补语，一个是主观打算、一个是客观导致。"
     }
@@ -100,10 +144,18 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["signify", "intend", "involve"],
+      "synonyms": [
+        "signify",
+        "intend",
+        "involve"
+      ],
       "antonyms": [],
       "hyponyms": [],
-      "derivatives": ["meaning", "meaningful", "meaningless"],
+      "derivatives": [
+        "meaning",
+        "meaningful",
+        "meaningless"
+      ],
       "root_affix": "古英语 mǣnan「打算、示意」，与德语 meinen 同源"
     },
     "contrast": [
@@ -124,6 +176,12 @@
         "sense_id": "s3",
         "distinction": "mean to do 是「打算做」（人作主语），mean doing 是「意味着」（事作主语）。判断法：把主语换成 it，如果句子还通就是 doing。所以 Missing the train means walking 成立，*Missing the train means to walk* 不成立。",
         "l1_interference": "*Taking this job means to move to another city.* → Taking this job means moving to another city."
+      },
+      {
+        "with": "matter",
+        "sense_id": "s1",
+        "distinction": "mean 是「（话、符号）表示什么含义」或「意味着什么后果」；matter 是「要不要紧、有没有分量」。问一句话什么意思用 mean，问一件事重不重要用 matter。",
+        "l1_interference": "*What does this matter?*（想问「这是什么意思」）→ What does this mean?"
       }
     ],
     "difficulty": {
@@ -135,7 +193,7 @@
       "polysemy": 3
     },
     "srs_seed": {
-      "initial_stability": 1.90,
+      "initial_stability": 1.9,
       "initial_difficulty": 3.45,
       "derivation": "mean=(1+2+3+2+5+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d，取 1.90d"
     }

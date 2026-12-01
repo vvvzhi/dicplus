@@ -1,0 +1,136 @@
+{
+  "headword": "vital",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "医生说子弹差几厘米就打中维持生命所必需的器官。这里「生命必需的」用哪个形容词？",
+      "answer": "vital",
+      "distractors": [
+        {
+          "word": "crucial",
+          "why_wrong": "crucial 只表示决定成败，没有「维持生命」的医学含义"
+        },
+        {
+          "word": "important",
+          "why_wrong": "important 太笼统，医学语境里器官用 vital 是固定说法"
+        },
+        {
+          "word": "healthy",
+          "why_wrong": "healthy 是健康的，不是「维持生命所必需」"
+        }
+      ],
+      "grading": [
+        "是否答出 vital",
+        "是否理解为「不这样就活不了」",
+        "是否知道 vital organs 是固定搭配"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Nurses checked her ____ signs every hour.",
+      "answer": "vital",
+      "distractors": [
+        {
+          "word": "important",
+          "why_wrong": "important signs 不是医学说法，会被理解成「重要的标志」"
+        },
+        {
+          "word": "critical",
+          "why_wrong": "critical 可表示危急，但「生命体征」固定说 vital signs"
+        },
+        {
+          "word": "healthy",
+          "why_wrong": "healthy signs 不合搭配"
+        }
+      ],
+      "grading": [
+        "vital signs 固定搭配",
+        "形容词修饰 signs",
+        "医学语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：车祸后医生确认伤者的重要器官没有受损。用 vital 写一句英文。",
+      "answer": "The doctors confirmed that his vital organs were not damaged.",
+      "distractors": [],
+      "grading": [
+        "使用 vital",
+        "vital organs 搭配",
+        "句子表达医学含义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "信任对任何长期合作都不可或缺，缺了合作就散。这里「至关重要」用哪个词？",
+      "answer": "vital",
+      "distractors": [
+        {
+          "word": "important",
+          "why_wrong": "important 只是一般重要，没有「缺了就办不成」的强度"
+        },
+        {
+          "word": "useful",
+          "why_wrong": "useful 是「有用」，程度远低于「必需」"
+        },
+        {
+          "word": "critical",
+          "why_wrong": "critical 也能说，但它另有「批评的/危急的」义，容易引起歧义"
+        }
+      ],
+      "grading": [
+        "是否答出 vital",
+        "是否理解为「缺了就办不成」",
+        "是否会用 be vital to 结构"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "It is ____ that you keep a backup of the data.",
+      "answer": "vital",
+      "distractors": [
+        {
+          "word": "useful",
+          "why_wrong": "useful 语气太弱，与「务必」的强制性不匹配"
+        },
+        {
+          "word": "possible",
+          "why_wrong": "possible 表示可能性，与必要性无关"
+        },
+        {
+          "word": "probable",
+          "why_wrong": "probable 表示概率高，不表示必需"
+        }
+      ],
+      "grading": [
+        "it is vital that 句型（从句用原形或 should）",
+        "形容词位置",
+        "语气达到「必需」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：写项目总结，强调及时沟通对项目成败不可缺少。用 vital 写一句英文。",
+      "answer": "Clear communication is vital to the success of the project.",
+      "distractors": [],
+      "grading": [
+        "使用 vital",
+        "be vital to 搭配",
+        "主语是抽象名词"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

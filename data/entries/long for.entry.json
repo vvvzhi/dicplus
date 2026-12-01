@@ -1,0 +1,166 @@
+{
+  "headword": "long for",
+  "pos_forms": [
+    {
+      "form": "longed for",
+      "tag": "past"
+    },
+    {
+      "form": "longing for",
+      "tag": "ing"
+    },
+    {
+      "form": "longs for",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈlɒŋ fɔː/",
+    "amE": "/ˈlɔːŋ fɔːr/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "emotion and desire",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to want something very much, especially something you cannot have",
+      "definition_zh": "渴望（得到得不到的东西）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "long for sth",
+          "long to do sth",
+          "long for the day when ..."
+        ]
+      },
+      "examples": [
+        {
+          "en": "After years in the city, he longed for the quiet of the countryside.",
+          "zh": "在城里待了几年后，他渴望乡下的安静。",
+          "context": "生活选择"
+        },
+        {
+          "en": "She longed to tell someone the truth.",
+          "zh": "她很想把真相告诉某个人。",
+          "context": "小说"
+        }
+      ],
+      "chunks": [
+        "long for sth",
+        "long to do sth",
+        "long for the day when"
+      ],
+      "translation_type": "近义词",
+      "note": "情绪强度高于 want，且几乎总带「得不到、够不着」的意味，所以多出现在书面语和文学里。接动作要用 to do（long to leave），不能写 *long leaving*。",
+      "memory": {
+        "core_image": "站在窗前望着远处，手贴在玻璃上。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "to feel sad because you are away from someone or somewhere you love",
+      "definition_zh": "思念（不在身边的地方或人）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "long for home",
+          "long for sb",
+          "long for the past"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Many students long for home during their first winter abroad.",
+          "zh": "很多学生在国外过的第一个冬天格外想家。",
+          "context": "留学"
+        },
+        {
+          "en": "He still longs for the small town where he grew up.",
+          "zh": "他仍然怀念长大的那个小镇。",
+          "context": "回忆"
+        }
+      ],
+      "chunks": [
+        "long for home",
+        "long for sb",
+        "long for the past"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项和 miss 意思接近，但更书面、更绵长，宾语是「不在场的人或地方」。日常口语说 I miss you，不说 *I long for you*（除非在写诗）。",
+      "memory": {
+        "core_image": "深夜翻出旧照片，看着老家的院子发呆。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "身体被拉得很长，伸向够不着的地方。",
+    "mnemonic": {
+      "text": "long 作形容词是「长」，作动词是「伸长去够」——伸长脖子望向远处，就是渴望、思念。记住「伸长去够」这个动作，就知道它一定带「够不着」的意味。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "miss",
+        "yearn",
+        "crave",
+        "desire"
+      ],
+      "antonyms": [
+        "dread"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "longing"
+      ],
+      "root_affix": "古英语 langian（使思念）"
+    },
+    "contrast": [
+      {
+        "with": "miss",
+        "sense_id": "s2",
+        "distinction": "miss 是日常口语的「想念」，程度可轻可重，宾语多是人或地方（I miss you）；long for 书面、情绪更重，常带「回不去」的怅惘。日常说话用 miss，写文章才用 long for。",
+        "l1_interference": "*I long for you, call me tonight.*（日常太夸张）→ I miss you, call me tonight."
+      },
+      {
+        "with": "look forward to",
+        "sense_id": "s1",
+        "distinction": "look forward to 是「期待即将发生的好事」，事情大概率会来，语气轻松；long for 是「渴望够不着的东西」，含失落。等假期用 look forward to，思念故乡用 long for。",
+        "l1_interference": "*I am longing for my holiday next week.*（下周就去，太悲情）→ I am looking forward to my holiday next week."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+2+2+2+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

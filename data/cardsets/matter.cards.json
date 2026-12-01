@@ -1,0 +1,136 @@
+{
+  "headword": "matter",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这是他们两人之间的私事，别打听。」这里「事情」用哪个名词（a private ____）？",
+      "answer": "matter",
+      "distractors": [
+        {
+          "word": "issue",
+          "why_wrong": "issue 指有待公开讨论的议题，私事不用 issue"
+        },
+        {
+          "word": "problem",
+          "why_wrong": "problem 一定带「出了麻烦」的意思，私事未必是问题"
+        },
+        {
+          "word": "thing",
+          "why_wrong": "thing 太口语太笼统，a private thing 不地道"
+        }
+      ],
+      "grading": [
+        "是否答出 matter",
+        "是否理解为「要处理的事」",
+        "是否与 issue（公共议题）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "What's the ____ with the printer? It keeps jamming.",
+      "answer": "matter",
+      "distractors": [
+        {
+          "word": "issue",
+          "why_wrong": "What's the issue with 也能说，但问「出什么毛病」的固定说法是 What's the matter with"
+        },
+        {
+          "word": "problem",
+          "why_wrong": "What's the problem with 可以，但本题考的是更固定的 what's the matter 句式"
+        },
+        {
+          "word": "reason",
+          "why_wrong": "reason 需要 of/for，不能构成这个问句"
+        }
+      ],
+      "grading": [
+        "what's the matter with 固定句式",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：同事想打听你和上司的谈话内容，你说这是私事。用 matter 写一句英文。",
+      "answer": "Sorry, that's a private matter between me and my manager.",
+      "distractors": [],
+      "grading": [
+        "使用 matter",
+        "a private matter 搭配",
+        "句子表达「不便透露」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「别人怎么想并不重要。」这里「要紧、有关系」用哪个动词？",
+      "answer": "matter",
+      "distractors": [
+        {
+          "word": "count",
+          "why_wrong": "count 也能表示重要，但更口语、主语多为选票/努力这类具体物；本题需要能带 to sb 的通用动词"
+        },
+        {
+          "word": "mean",
+          "why_wrong": "mean 是「表示/意味着」，不表示「要不要紧」"
+        },
+        {
+          "word": "care",
+          "why_wrong": "care 是「在乎」，主语是人，不能说 *It doesn't care*"
+        }
+      ],
+      "grading": [
+        "是否答出 matter",
+        "是否理解为「有分量/要紧」",
+        "是否知道 It doesn't matter 固定说法"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "It doesn't ____ what other people think.",
+      "answer": "matter",
+      "distractors": [
+        {
+          "word": "care",
+          "why_wrong": "care 的主语必须是人，it 不能 care"
+        },
+        {
+          "word": "mean",
+          "why_wrong": "It doesn't mean what other people think 意思变成「不代表别人的想法」，不通"
+        },
+        {
+          "word": "count",
+          "why_wrong": "count 不与 what 从句这样搭配表示「无关紧要」"
+        }
+      ],
+      "grading": [
+        "It doesn't matter + 从句",
+        "动词原形",
+        "语义是「不重要」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：朋友纠结措辞，你说把时机选对才更要紧。用 matter 写一句英文。",
+      "answer": "Getting the timing right matters more than the exact words.",
+      "distractors": [],
+      "grading": [
+        "使用 matter",
+        "动名词作主语 + matters",
+        "比较结构 more than"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

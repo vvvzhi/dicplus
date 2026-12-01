@@ -1,0 +1,136 @@
+{
+  "headword": "lobbying",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "行业协会连续数月找议员私下会面、递材料，想让新税法放宽。这种「对决策者的游说」用哪个名词？",
+      "answer": "lobbying",
+      "distractors": [
+        {
+          "word": "advocacy",
+          "why_wrong": "advocacy 是公开呼吁、宣传、诉讼等更宽的范围，不专指对议员的直接施压"
+        },
+        {
+          "word": "promotion",
+          "why_wrong": "promotion 是推销商品或职位晋升，受益方是说话人自己"
+        },
+        {
+          "word": "publicity",
+          "why_wrong": "publicity 是让公众知道，不含对决策者私下施压"
+        }
+      ],
+      "grading": [
+        "是否答出 lobbying",
+        "是否理解为「对议员/官员直接施压」",
+        "是否与 advocacy 的范围区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The new tax rules survived months of intense ____ by the industry.",
+      "answer": "lobbying",
+      "distractors": [
+        {
+          "word": "advertising",
+          "why_wrong": "advertising 是付费广告，对象是消费者，不是议员"
+        },
+        {
+          "word": "promotion",
+          "why_wrong": "promotion 指促销或晋升，与政策博弈无关"
+        },
+        {
+          "word": "publicity",
+          "why_wrong": "publicity 是曝光度，不能「让法规经受住」"
+        }
+      ],
+      "grading": [
+        "lobbying 不可数，不加 a",
+        "intense lobbying 搭配",
+        "by the industry 施压方"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写新闻，说环保组织正加大对政府的游说力度，要求更严格的排放限制。用 lobbying 写一句英文。",
+      "answer": "Environmental groups are stepping up lobbying for stricter emission limits.",
+      "distractors": [],
+      "grading": [
+        "使用 lobbying",
+        "lobbying for sth 结构",
+        "不可数用法（不加 a）"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她离开部委后转行做了说客，把游说当成一门职业。这里「游说业/说客行当」用哪个名词？",
+      "answer": "lobbying",
+      "distractors": [
+        {
+          "word": "advocacy",
+          "why_wrong": "advocacy 多指为群体争取权益的活动，不指一门收费的行业"
+        },
+        {
+          "word": "promotion",
+          "why_wrong": "promotion 是促销或晋升，不是职业领域"
+        },
+        {
+          "word": "publicity",
+          "why_wrong": "publicity 是曝光，不是职业"
+        }
+      ],
+      "grading": [
+        "是否答出 lobbying",
+        "是否理解为「作为职业/产业」",
+        "是否与 go into 搭配"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She left the ministry and went into ____.",
+      "answer": "lobbying",
+      "distractors": [
+        {
+          "word": "advocacy",
+          "why_wrong": "go into advocacy 也能说，但指投身公益倡导，不是「当说客赚钱」"
+        },
+        {
+          "word": "publicity",
+          "why_wrong": "go into publicity 指进入宣传行业，与政策游说不同"
+        },
+        {
+          "word": "promotion",
+          "why_wrong": "go into promotion 不是固定说法，且指促销"
+        }
+      ],
+      "grading": [
+        "go into lobbying 搭配",
+        "不可数名词",
+        "语义是「转行做说客」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：写财经稿，说游说在首都已经成了一门十亿美元的产业。用 lobbying 写一句英文。",
+      "answer": "Lobbying is now a billion-dollar industry in the capital.",
+      "distractors": [],
+      "grading": [
+        "使用 lobbying",
+        "the lobbying industry 概念",
+        "不可数主语 + is"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -5,7 +5,10 @@
     "brE": "/ˌprɒp.əˈɡæn.də/",
     "amE": "/ˌprɑː.pəˈɡæn.də/"
   },
-  "frequency": { "band": "top6000", "cefr": "C1" },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
   "semantic_field": "persuasion and policy",
   "senses": [
     {
@@ -14,10 +17,17 @@
       "is_prototype": true,
       "definition_en": "information that is spread to make people believe a particular view, especially when it is one-sided or untrue",
       "definition_zh": "政治宣传（带偏向或虚假的信息，目的是让人相信某个立场）",
-      "register": ["贬"],
+      "register": [
+        "贬"
+      ],
       "grammar": {
         "countability": "不可数",
-        "colligation": ["government propaganda", "propaganda campaign", "a piece of propaganda", "propaganda against sth"]
+        "colligation": [
+          "government propaganda",
+          "propaganda campaign",
+          "a piece of propaganda",
+          "propaganda against sth"
+        ]
       },
       "examples": [
         {
@@ -31,7 +41,12 @@
           "context": "选举报道"
         }
       ],
-      "chunks": ["government propaganda", "propaganda campaign", "a piece of propaganda", "propaganda machine"],
+      "chunks": [
+        "government propaganda",
+        "propaganda campaign",
+        "a piece of propaganda",
+        "propaganda machine"
+      ],
       "translation_type": "无对应词",
       "note": "英文 propaganda 是强贬义，隐含「片面、操纵、不可信」；中文「宣传」是中性甚至褒义（宣传活动、宣传部）。所以把「宣传部门」直接译成 propaganda department 会让英文读者读成「造谣部门」，规范译法是 publicity / communications department。反过来，中文说「这是他们的宣传」，英文要判断说话人是否在指责：指责才用 propaganda，中性陈述用 publicity / marketing。"
     },
@@ -40,10 +55,15 @@
       "pos": "n.",
       "definition_en": "a group organised to spread a particular belief, especially within a church",
       "definition_zh": "（天主教会的）传信部、宣教团体",
-      "register": ["术语"],
+      "register": [
+        "术语"
+      ],
       "grammar": {
         "countability": "可数/不可数",
-        "colligation": ["the Congregation for the Propagation of the Faith", "Propaganda Fide"]
+        "colligation": [
+          "the Congregation for the Propagation of the Faith",
+          "Propaganda Fide"
+        ]
       },
       "examples": [
         {
@@ -52,7 +72,10 @@
           "context": "教会史"
         }
       ],
-      "chunks": ["Propaganda Fide", "the Congregation for the Propagation of the Faith"],
+      "chunks": [
+        "Propaganda Fide",
+        "the Congregation for the Propagation of the Faith"
+      ],
       "translation_type": "无对应词",
       "note": "这一用法是历史专名，来自拉丁语「传播信仰」，与贬义的现代义项同源但不同义。只在教会史与专名里出现，现代文本基本不用；勿据此认为 propaganda 有时是中性词。"
     }
@@ -65,10 +88,26 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["disinformation", "spin", "brainwashing", "agitprop"],
-      "antonyms": ["factual reporting", "objective information"],
-      "hyponyms": ["war propaganda", "political propaganda"],
-      "derivatives": ["propagandist", "propagandise", "propagate", "propagation"],
+      "synonyms": [
+        "disinformation",
+        "spin",
+        "brainwashing",
+        "agitprop"
+      ],
+      "antonyms": [
+        "factual reporting",
+        "objective information"
+      ],
+      "hyponyms": [
+        "war propaganda",
+        "political propaganda"
+      ],
+      "derivatives": [
+        "propagandist",
+        "propagandise",
+        "propagate",
+        "propagation"
+      ],
       "root_affix": "propag-（插枝、繁殖，拉丁 propagare）+ -anda（应被传播之物，拉丁将来分词）"
     },
     "contrast": [
@@ -101,6 +140,12 @@
         "sense_id": "s2",
         "distinction": "propagate 是动词「传播（观点、疾病、植物）」，中性；propaganda 是名词且贬义。别因为词源相同就当同义词替换。",
         "l1_interference": "*They propaganda the idea through posters.* → They propagate the idea through posters. / They spread propaganda through posters."
+      },
+      {
+        "with": "spin",
+        "sense_id": "s1",
+        "distinction": "propaganda 是名词，指传播出去的宣传内容本身，贬义强；spin 是动词或不可数名词，指「怎么把一件事解读得对自己有利」的手法。评价一张传单用 propaganda，评价记者的措辞用 spin。",
+        "l1_interference": "*The ministry propaganded the figures as good news.* → The ministry spun the figures as good news."
       }
     ],
     "difficulty": {
@@ -121,7 +166,9 @@
     "version": "0.1.0",
     "language_pair": "en-zh",
     "generated_by": "prompt:entry-generator@1",
-    "sources": ["https://www.etymonline.com/word/propaganda"],
+    "sources": [
+      "https://www.etymonline.com/word/propaganda"
+    ],
     "uncertain_fields": []
   }
 }

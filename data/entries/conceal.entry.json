@@ -1,0 +1,161 @@
+{
+  "headword": "conceal",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/kənˈsiːl/",
+    "amE": "/kənˈsiːl/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "perception and disclosure",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to put something in a place where it cannot be seen",
+      "definition_zh": "藏起（实物，使看不见）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "conceal sth in/under sth",
+          "conceal a weapon",
+          "conceal evidence"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The guards found a knife concealed under his jacket.",
+          "zh": "警卫发现他外套下面藏着一把刀。",
+          "context": "安检"
+        },
+        {
+          "en": "The safe was concealed behind a large painting.",
+          "zh": "保险箱藏在一幅大油画后面。",
+          "context": "侦探小说"
+        }
+      ],
+      "chunks": [
+        "conceal a weapon",
+        "conceal sth under",
+        "concealed behind"
+      ],
+      "translation_type": "近义词",
+      "note": "conceal 的宾语通常是贵重物、武器、证据这类「不该被看到」的东西，语域偏正式。日常说躲猫猫、随手塞东西用 hide，不用 conceal。主动 hiding 的动作是 hide；conceal 更像「有意布置好，让它不暴露」。",
+      "memory": {
+        "core_image": "把一把刀塞进外套内衬，外面看不出鼓包。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to keep information or a feeling secret from other people",
+      "definition_zh": "隐瞒（信息、情绪、意图）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "conceal the truth",
+          "conceal your feelings",
+          "conceal sth from sb"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She concealed her disappointment and congratulated him warmly.",
+          "zh": "她掩饰住失望，热情地祝贺了他。",
+          "context": "职场"
+        },
+        {
+          "en": "The company was accused of concealing financial losses from investors.",
+          "zh": "公司被指对投资者隐瞒财务亏损。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "conceal the truth",
+        "conceal your feelings",
+        "conceal sth from sb"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项的对象是抽象信息：真相、亏损、情绪、意图。中文「隐瞒」在正式文本（法律、财报、新闻）里用 conceal，日常对话用 hide 更自然。",
+      "memory": {
+        "core_image": "把一份亏损报表塞进抽屉最底层。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "手把东西按进衣内，表面看不出任何痕迹。",
+    "mnemonic": {
+      "text": "con-（完全）+ ceal（藏）：彻底盖住，不留痕迹。比 hide 更「有意布置」，所以新闻里说 conceal evidence（藏证据），不说 hide evidence。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "hide",
+        "cover",
+        "mask",
+        "disguise"
+      ],
+      "antonyms": [
+        "reveal",
+        "disclose",
+        "expose"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "concealment"
+      ],
+      "root_affix": "con-（完全）+ celare（藏）"
+    },
+    "contrast": [
+      {
+        "with": "hide",
+        "sense_id": "s1",
+        "distinction": "hide 是日常通用词，人和物都能藏（The kids hid behind the sofa）；conceal 是正式词，宾语多为武器、证据、财物，且强调有意不让发现。孩子躲猫猫用 hide，藏凶器用 conceal。",
+        "l1_interference": "*The children concealed behind the door.* → The children hid behind the door."
+      },
+      {
+        "with": "reveal",
+        "sense_id": "s2",
+        "distinction": "conceal 是隐瞒信息，reveal 是揭示信息，方向相反。conceal the truth 隐瞒真相，reveal the truth 揭示真相。",
+        "l1_interference": "*He concealed the truth to the public.* → He concealed the truth from the public. / He revealed the truth to the public."
+      },
+      {
+        "with": "tell",
+        "sense_id": "s2",
+        "distinction": "tell 是主动说出、告诉别人；conceal 是刻意不说。中文「他没说」可能是 tell 的否定，也可能是 conceal；英文里 conceal 一定带「故意不让知道」的意味。",
+        "l1_interference": "*He concealed me the news.* → He concealed the news from me. / He didn't tell me the news."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+3+3+3+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

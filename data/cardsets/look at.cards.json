@@ -1,0 +1,201 @@
+{
+  "headword": "look at",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「看第十页的图，描述你看到的内容。」这里「把目光投向」用哪个短语（接宾语必须带介词）？",
+      "answer": "look at",
+      "distractors": [
+        {
+          "word": "see",
+          "why_wrong": "see 是「看见」的结果，且及物，不需要 at；本题考的是主动把目光投过去"
+        },
+        {
+          "word": "watch",
+          "why_wrong": "watch 是持续注视会动的东西，一张静止的图不用 watch"
+        },
+        {
+          "word": "look for",
+          "why_wrong": "look for 是寻找丢失的东西，不是看图"
+        }
+      ],
+      "grading": [
+        "是否答出 look at",
+        "是否知道接宾语必须加 at",
+        "是否与 see（看见结果）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Please ____ the blackboard and copy the sentence.",
+      "answer": "look at",
+      "distractors": [
+        {
+          "word": "look",
+          "why_wrong": "look 单独用不及物，接宾语必须加 at"
+        },
+        {
+          "word": "see",
+          "why_wrong": "see 是「看见」，这里要求的是主动把目光投过去"
+        },
+        {
+          "word": "watch",
+          "why_wrong": "watch 用于持续观看会动的东西，黑板是静止的"
+        }
+      ],
+      "grading": [
+        "look at + 宾语",
+        "祈使句",
+        "与 look 单独用的区别"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：课堂上老师让学生看屏幕上的图片。用 look at 写一句英文。",
+      "answer": "Everyone, look at the picture on the screen.",
+      "distractors": [],
+      "grading": [
+        "使用 look at",
+        "祈使句",
+        "at 后面是目光落点"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "委员会决定前先把所有提案摆出来过一遍、评估可行性。这里「审视、研究一下」用哪个短语？",
+      "answer": "look at",
+      "distractors": [
+        {
+          "word": "look into",
+          "why_wrong": "look into 隐含「有问题要查清真相」，评估方案没那么重"
+        },
+        {
+          "word": "look for",
+          "why_wrong": "look for 是寻找丢失的东西"
+        },
+        {
+          "word": "look up",
+          "why_wrong": "look up 是查资料（单词、电话），对象有现成记录"
+        }
+      ],
+      "grading": [
+        "是否答出 look at",
+        "是否理解为「摆到面前评估」",
+        "是否与 look into（查真相）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We need to ____ ways of cutting costs.",
+      "answer": "look at",
+      "distractors": [
+        {
+          "word": "look into",
+          "why_wrong": "look into 后面通常接疑点、投诉这类待查的事，不接 ways of doing"
+        },
+        {
+          "word": "look up",
+          "why_wrong": "look up 是查已知记录，不是研究办法"
+        },
+        {
+          "word": "look after",
+          "why_wrong": "look after 是照顾，与评估方案无关"
+        }
+      ],
+      "grading": [
+        "look at ways of doing 搭配",
+        "动词原形（need to 后）",
+        "语义是「研究」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：开会时你说得先把数据摊开看看再决定。用 look at 写一句英文。",
+      "answer": "Let's look at the figures before we make a decision.",
+      "distractors": [],
+      "grading": [
+        "使用 look at",
+        "look at the figures 搭配",
+        "句子表达「先研究」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "她把失败看成学习新东西的机会，用某种眼光去评价它。这里「看待、视为」用哪个短语？",
+      "answer": "look at",
+      "distractors": [
+        {
+          "word": "look for",
+          "why_wrong": "look for 是寻找，不能接 as 表示「视为」"
+        },
+        {
+          "word": "look into",
+          "why_wrong": "look into 是调查，不表示评价角度"
+        },
+        {
+          "word": "look up",
+          "why_wrong": "look up 是查资料或好转，与「看待」无关"
+        }
+      ],
+      "grading": [
+        "是否答出 look at",
+        "是否知道 look at sth as sth 结构",
+        "是否理解为「评价角度」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "She ____ failure as a chance to learn something new.",
+      "answer": "looks at",
+      "distractors": [
+        {
+          "word": "looks for",
+          "why_wrong": "look for 是寻找，与 as a chance 不搭"
+        },
+        {
+          "word": "looks into",
+          "why_wrong": "look into 是调查，不能接 as 表「视为」"
+        },
+        {
+          "word": "looks after",
+          "why_wrong": "look after 是照顾，语义完全不合"
+        }
+      ],
+      "grading": [
+        "look at sth as sth 结构",
+        "第三人称单数 looks",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：访谈里说，人们对同一个问题可以有完全不同的看法。用 look at 写一句英文。",
+      "answer": "People look at the same problem in very different ways.",
+      "distractors": [],
+      "grading": [
+        "使用 look at",
+        "look at sth in ... ways",
+        "句子表达「看待方式」"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

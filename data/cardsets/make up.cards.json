@@ -1,0 +1,266 @@
+{
+  "headword": "make up",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "女性占劳动力的一半以上。「（部分）构成（整体）」用哪个短语？",
+      "answer": "make up",
+      "distractors": [
+        {
+          "word": "consist of",
+          "why_wrong": "方向相反：consist of 是整体在前、部分在后（The team consists of five people）"
+        },
+        {
+          "word": "comprise",
+          "why_wrong": "comprise 通常整体作主语（The team comprises five people），与本题「部分作主语」相反"
+        },
+        {
+          "word": "include",
+          "why_wrong": "include 是「包含其中一部分」，不表示「合计构成整体」"
+        }
+      ],
+      "grading": [
+        "是否答出 make up",
+        "是否分清「部分作主语」的方向",
+        "是否与 consist of 对比"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Twelve students ____ the whole class.",
+      "answer": "make up",
+      "distractors": [
+        {
+          "word": "consist of",
+          "why_wrong": "consist of 要求整体在前（The class consists of twelve students）"
+        },
+        {
+          "word": "are made up of",
+          "why_wrong": "被动形式要求整体在前，这里主语是部分"
+        },
+        {
+          "word": "include",
+          "why_wrong": "include 表示「把……算在内」，不是「合起来构成」"
+        }
+      ],
+      "grading": [
+        "make up 作谓语",
+        "部分作主语 + 整体作宾语",
+        "一般现在时复数"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写统计报告，说明兼职员工占全体员工的三成。用 make up 写一句英文。",
+      "answer": "Part-time staff make up about 30% of the workforce.",
+      "distractors": [],
+      "grading": [
+        "使用 make up",
+        "make up X% of 结构",
+        "部分作主语"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他迟到时编了个车坏了的借口。「编造（借口/故事）」用哪个短语？",
+      "answer": "make up",
+      "distractors": [
+        {
+          "word": "make out",
+          "why_wrong": "make out 是「勉强看清/听清」或「填写」，不表示编造"
+        },
+        {
+          "word": "take up",
+          "why_wrong": "take up 是「开始从事/占用」，与编造无关"
+        },
+        {
+          "word": "put up",
+          "why_wrong": "put up 是「举起/搭建」，不能接 excuse 表示编造"
+        }
+      ],
+      "grading": [
+        "是否答出 make up",
+        "是否理解为「虚构内容」",
+        "是否与 make out 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ an excuse about his car breaking down.",
+      "answer": "made up",
+      "distractors": [
+        {
+          "word": "made out",
+          "why_wrong": "made out 是勉强辨认，宾语应是字迹或声音"
+        },
+        {
+          "word": "put up",
+          "why_wrong": "put up an excuse 不成立，put up 需要 with 才是「忍受」"
+        },
+        {
+          "word": "took up",
+          "why_wrong": "took up 是开始从事，不表示编造"
+        }
+      ],
+      "grading": [
+        "make up an excuse 搭配",
+        "过去式 made up",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：孩子说花园里有龙，其实是他自己想出来的故事。用 make up 写一句英文。",
+      "answer": "The boy made up a story about a dragon in the garden.",
+      "distractors": [],
+      "grading": [
+        "使用 make up",
+        "make up a story 搭配",
+        "过去式 made up"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "演员上台前在脸上化浓妆。这里「化妆」用哪个短语？",
+      "answer": "make up",
+      "distractors": [
+        {
+          "word": "put on",
+          "why_wrong": "put on 要接具体衣物或 make-up 这个名词，单说 put on 不能表示「化妆」"
+        },
+        {
+          "word": "dress up",
+          "why_wrong": "dress up 是「盛装打扮」，指穿正式或特别服装，不是往脸上化妆"
+        },
+        {
+          "word": "take up",
+          "why_wrong": "take up 与化妆无关"
+        }
+      ],
+      "grading": [
+        "是否答出 make up",
+        "是否理解为「往脸上上妆」",
+        "是否与 dress up（穿衣服打扮）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The actors were heavily ____ before the show.",
+      "answer": "made up",
+      "distractors": [
+        {
+          "word": "dressed up",
+          "why_wrong": "dressed up 指穿得正式，不指脸上的妆"
+        },
+        {
+          "word": "taken up",
+          "why_wrong": "taken up 是「占用/开始从事」，与妆容无关"
+        },
+        {
+          "word": "put on",
+          "why_wrong": "put on 在这里缺宾语，heavily put on 不成句"
+        }
+      ],
+      "grading": [
+        "be made up 被动表示「化了妆」",
+        "heavily 修饰程度",
+        "与 dress up 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：描述一位女演员每天早上花二十分钟化妆。用 make up 写一句英文。",
+      "answer": "She spends twenty minutes making up her face every morning.",
+      "distractors": [],
+      "grading": [
+        "使用 make up",
+        "make up your face 搭配",
+        "spend time doing 结构"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "两人吵了一小时，然后喝咖啡时和好了。这里「和好」用哪个短语（要带 with）？",
+      "answer": "make up",
+      "distractors": [
+        {
+          "word": "make out",
+          "why_wrong": "make out 是勉强辨认或填写，与和好无关"
+        },
+        {
+          "word": "give up",
+          "why_wrong": "give up 是放弃，不是修复关系"
+        },
+        {
+          "word": "break up",
+          "why_wrong": "break up 是分手、关系破裂，方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 make up",
+        "是否知道要带 with 才接人",
+        "是否与 break up 反义区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "She hasn't ____ with her sister yet.",
+      "answer": "made up",
+      "distractors": [
+        {
+          "word": "broken up",
+          "why_wrong": "broken up 是关系破裂，与 yet 表达的「还没和好」相反"
+        },
+        {
+          "word": "given up",
+          "why_wrong": "given up 是放弃，不接 with sb 表示和好"
+        },
+        {
+          "word": "made out",
+          "why_wrong": "made out with sb 是另一层意思（亲密举动），且不表示和好"
+        }
+      ],
+      "grading": [
+        "make up with sb 结构",
+        "现在完成时 made up",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "场景：朋友吵架后你劝他们别僵着，赶紧和好。用 make up 写一句英文。",
+      "answer": "You two should stop arguing and just make up.",
+      "distractors": [],
+      "grading": [
+        "使用 make up",
+        "不及物用法表示和好",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

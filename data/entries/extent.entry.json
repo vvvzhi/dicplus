@@ -1,0 +1,161 @@
+{
+  "headword": "extent",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪkˈstent/",
+    "amE": "/ɪkˈstent/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "structure and quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "how large, important, or serious something is",
+      "definition_zh": "程度（多大程度上）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "to some extent",
+          "to what extent",
+          "to a large extent",
+          "the extent to which ..."
+        ]
+      },
+      "examples": [
+        {
+          "en": "To some extent, the delay was our own fault.",
+          "zh": "在某种程度上，延误是我们自己的错。",
+          "context": "复盘"
+        },
+        {
+          "en": "Nobody knew the extent to which the system had been compromised.",
+          "zh": "没人知道系统被入侵到什么程度。",
+          "context": "安全报告"
+        }
+      ],
+      "chunks": [
+        "to some extent",
+        "to what extent",
+        "to a large extent",
+        "the extent to which"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项只出现在 to ... extent 这类框式结构里，几乎不说 a high extent。中文「在某种程度上」固定译 to some extent，不能用 *in some extent*。",
+      "memory": {
+        "core_image": "一根可以拉长缩短的橡皮筋，标着「多少」。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the physical size or area that something covers",
+      "definition_zh": "范围、面积（覆盖多大）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "the extent of the damage",
+          "the full extent of",
+          "a vast extent of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Satellite images showed the full extent of the flooding.",
+          "zh": "卫星图像显示了洪水的全部范围。",
+          "context": "灾害报道"
+        },
+        {
+          "en": "We still do not know the extent of the damage.",
+          "zh": "我们还不知道损失的范围有多大。",
+          "context": "保险理赔"
+        }
+      ],
+      "chunks": [
+        "the extent of the damage",
+        "the full extent of",
+        "the extent of the problem"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项是空间/规模上的「铺开多大」，常与 damage、flooding、problem 这类可以「蔓延」的东西搭配。degree 不表达面积。",
+      "memory": {
+        "core_image": "航拍图上，洪水铺开的边界一圈圈往外扩。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "用手比划一个东西摊开有多大。",
+    "mnemonic": {
+      "text": "ex-（向外）+ tent（伸展，同 tent/tense）：往外伸展出去多少 → 程度、范围。记住固定框架 to some extent / to what extent，介词只用 to。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "degree",
+        "scale",
+        "scope",
+        "range"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "extend",
+        "extension",
+        "extensive"
+      ],
+      "root_affix": "ex-（向外）+ tendere（伸展）"
+    },
+    "contrast": [
+      {
+        "with": "degree",
+        "sense_id": "s1",
+        "distinction": "degree 说「深浅/强弱」，extent 说「摊开的范围」。to some degree 和 to some extent 都能用，但 the extent of the damage 不能说成 *the degree of the damage*（那是「损伤的程度」偏抽象）；反过来 a degree of uncertainty 比 an extent of uncertainty 自然。",
+        "l1_interference": "*In some extent, he is right.* → To some extent, he is right."
+      },
+      {
+        "with": "level",
+        "sense_id": "s1",
+        "distinction": "level 是「档位、水平」，可以分级、可以量化（noise level, level of education）；extent 只用在 to ... extent 的框里表程度，不能说 *a high extent*。",
+        "l1_interference": "*The noise reached a high extent.* → The noise reached a high level."
+      },
+      {
+        "with": "scope",
+        "sense_id": "s2",
+        "distinction": "scope 指「活动、研究、权限覆盖的界限」，是人为划定的；extent 指实际铺开的物理规模。项目范围用 scope，洪水范围用 extent。",
+        "l1_interference": "*This is outside the extent of our project.* → This is outside the scope of our project."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+3+3+3+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "headword": "spin",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "陀螺在地上飞快地绕轴不停转动，带点眩晕感。这个动词是？",
+      "answer": "spin",
+      "distractors": [
+        {
+          "word": "turn",
+          "why_wrong": "turn 只是转一下或换方向，不含「快速持续」的意思"
+        },
+        {
+          "word": "sway",
+          "why_wrong": "sway 是左右摇摆，不是绕轴旋转"
+        },
+        {
+          "word": "jump",
+          "why_wrong": "jump 是跳起，与旋转无关"
+        }
+      ],
+      "grading": [
+        "是否答出 spin",
+        "是否理解为「快速连续旋转」",
+        "是否与 turn（转一下）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The dancers ____ around the stage until they were dizzy.",
+      "answer": "spun",
+      "distractors": [
+        {
+          "word": "turned",
+          "why_wrong": "turned 只表示转了方向，跳不出「转到头晕」的画面"
+        },
+        {
+          "word": "swayed",
+          "why_wrong": "swayed 是左右摇摆，不会让人头晕"
+        },
+        {
+          "word": "walked",
+          "why_wrong": "walked 是走，与旋转无关"
+        }
+      ],
+      "grading": [
+        "spin around 搭配",
+        "过去式 spun（不是 *spinned*）",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：他用力转动轮盘，球跳了出来。用 spin 写一句英文（用过去式）。",
+      "answer": "He spun the wheel hard and the ball jumped out.",
+      "distractors": [],
+      "grading": [
+        "使用 spin",
+        "过去式 spun",
+        "spin the wheel 搭配"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "奶奶把羊毛捻成线，纺轮嗡嗡转了整冬。这里「纺（线）」用哪个动词？",
+      "answer": "spin",
+      "distractors": [
+        {
+          "word": "weave",
+          "why_wrong": "weave 是织布，把线织成布；把纤维捻成线才是 spin"
+        },
+        {
+          "word": "sew",
+          "why_wrong": "sew 是缝纫，用针线把布缝起来"
+        },
+        {
+          "word": "knit",
+          "why_wrong": "knit 是编织毛衣，用的是已经成形的线"
+        }
+      ],
+      "grading": [
+        "是否答出 spin",
+        "是否分得清纺线（spin）与织布（weave）",
+        "是否知道蜘蛛结网也说 spin a web"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Spiders ____ webs to catch insects.",
+      "answer": "spin",
+      "distractors": [
+        {
+          "word": "weave",
+          "why_wrong": "weave 通常用于人织布；蜘蛛结网固定说 spin a web"
+        },
+        {
+          "word": "build",
+          "why_wrong": "build 可以勉强用于巢穴，但结网的标准搭配是 spin"
+        },
+        {
+          "word": "make",
+          "why_wrong": "make 太笼统，失去「吐丝成网」的具体动作"
+        }
+      ],
+      "grading": [
+        "spin a web 固定搭配",
+        "一般现在时第三人称复数",
+        "主语是蜘蛛"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：介绍一位乡村老人，她整个冬天都在把棉花纺成线。用 spin 写一句英文。",
+      "answer": "She spent the winter spinning cotton into thread.",
+      "distractors": [],
+      "grading": [
+        "使用 spin",
+        "spin sth into sth 结构",
+        "spinning 作 spend time doing 的宾语"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "部长把糟糕的经济数据说成复苏迹象，刻意引导舆论得出有利结论。这里「带节奏地解读」用哪个词？",
+      "answer": "spin",
+      "distractors": [
+        {
+          "word": "propaganda",
+          "why_wrong": "propaganda 是名词，指宣传内容本身；这里需要一个动词表示「解读方式」"
+        },
+        {
+          "word": "publicity",
+          "why_wrong": "publicity 是中性曝光，不含「有倾向地扭曲解读」"
+        },
+        {
+          "word": "advertise",
+          "why_wrong": "advertise 是付费推销商品，不是解读数据"
+        }
+      ],
+      "grading": [
+        "是否答出 spin",
+        "是否理解为「挑选并重排事实以利于自己」",
+        "是否与 propaganda（内容）/publicity（曝光）区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The minister tried to ____ the bad figures as a sign of recovery.",
+      "answer": "spin",
+      "distractors": [
+        {
+          "word": "reveal",
+          "why_wrong": "reveal 是如实揭示，与「包装成好事」相反"
+        },
+        {
+          "word": "admit",
+          "why_wrong": "admit 是承认，不含引导解读"
+        },
+        {
+          "word": "publicize",
+          "why_wrong": "publicize 是让更多人知道，不涉及把坏数据说成好事"
+        }
+      ],
+      "grading": [
+        "spin sth as sth 结构",
+        "动词原形（to 后）",
+        "语义是「包装成」"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：公司亏损，公关把这件事说成「战略性投入」。用 spin 写一句英文。",
+      "answer": "The PR team spun the losses as a strategic investment.",
+      "distractors": [],
+      "grading": [
+        "使用 spin",
+        "spin sth as sth 结构",
+        "宾语是「被重新解读的事实」"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
