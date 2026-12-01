@@ -1,0 +1,182 @@
+{
+  "headword": "tighten",
+  "pos_forms": [
+    {
+      "form": "tightens",
+      "tag": "3sg"
+    },
+    {
+      "form": "tightened",
+      "tag": "past"
+    },
+    {
+      "form": "tightened",
+      "tag": "pp"
+    },
+    {
+      "form": "tightening",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈtaɪtn/",
+    "amE": "/ˈtaɪtn/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "tightness and control",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to make something tighter by turning or pulling it",
+      "definition_zh": "拧紧、收紧（把松紧度调紧）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "tighten a screw",
+          "tighten the belt",
+          "tighten your grip"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Tighten the screws before you use the chair.",
+          "zh": "使用椅子前先把螺丝拧紧。",
+          "context": "日常"
+        },
+        {
+          "en": "She tightened her grip on the rope.",
+          "zh": "她握紧了绳子。",
+          "context": "户外"
+        }
+      ],
+      "chunks": [
+        "tighten a screw",
+        "tighten the belt",
+        "tighten your grip",
+        "tighten up"
+      ],
+      "translation_type": "近义词",
+      "note": "tighten 是 loose/loosen 的反义：把松的弄紧（tighten a screw）。tighten your belt 还可比喻“省吃俭用”。",
+      "memory": {
+        "core_image": "用扳手把螺丝再拧半圈。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to make a rule, law, or control stricter",
+      "definition_zh": "加强、收紧（规定、法律、管控）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "tighten security",
+          "tighten the rules",
+          "tighten controls"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The airport has tightened security since the attack.",
+          "zh": "袭击发生后机场加强了安保。",
+          "context": "新闻"
+        },
+        {
+          "en": "The government plans to tighten the rules on smoking.",
+          "zh": "政府计划收紧吸烟规定。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "tighten security",
+        "tighten the rules",
+        "tighten controls",
+        "tighten restrictions"
+      ],
+      "translation_type": "近义词",
+      "note": "tighten 也用于抽象意义，表示“加强、收紧”规定、安保、管控（tighten security/rules），与 loosen（放宽）相对。",
+      "memory": {
+        "core_image": "安检口多了一道检查。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "把松的拧紧，或把规定收紧。",
+    "mnemonic": {
+      "text": "tight（紧的）+ -en（使……）→ tighten（使变紧）。反义是 loosen（放松）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "secure",
+        "strengthen",
+        "stiffen"
+      ],
+      "antonyms": [
+        "loosen",
+        "relax",
+        "slacken"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "tight",
+        "tightly",
+        "tightening"
+      ],
+      "root_affix": "tight + -en"
+    },
+    "contrast": [
+      {
+        "with": "loosen",
+        "sense_id": "s1",
+        "distinction": "tighten 是拧紧、收紧，loosen 是松开、放松，反义。tighten a screw / loosen a screw。",
+        "l1_interference": "*The screw is loose, so please loosen it.*（若想拧紧）-> The screw is loose, so please tighten it."
+      },
+      {
+        "with": "loosen",
+        "sense_id": "s2",
+        "distinction": "规定“收紧”用 tighten（tighten the rules）；“放宽”用 loosen 或 relax（loosen the rules, relax the rules）。",
+        "l1_interference": "*The government plans to loosen the rules on smoking.*（若想加强管控）-> The government plans to tighten the rules on smoking."
+      },
+      {
+        "with": "strengthen",
+        "sense_id": "s2",
+        "distinction": "strengthen 强调“增强实力/效果”（strengthen the economy）；tighten 强调“收紧管控、减少松动”（tighten security, tighten the rules）。",
+        "l1_interference": "*The airport has strengthened security since the attack.*（可，但更具体说 tighten security）-> The airport has tightened security since the attack."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+3+3+4+3+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

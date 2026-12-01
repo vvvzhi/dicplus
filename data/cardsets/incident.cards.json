@@ -1,0 +1,136 @@
+{
+  "headword": "incident",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "警方正在调查车站发生的一起严重「事件」。多指不愉快事件的词是哪个？",
+      "answer": "incident",
+      "distractors": [
+        {
+          "word": "event",
+          "why_wrong": "event 更中性"
+        },
+        {
+          "word": "occasion",
+          "why_wrong": "occasion 指时候/场合"
+        },
+        {
+          "word": "thing",
+          "why_wrong": "thing 太口语"
+        }
+      ],
+      "grading": [
+        "是否答出 incident",
+        "a serious incident 搭配",
+        "事件义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The flight landed without ____.",
+      "answer": "incident",
+      "distractors": [
+        {
+          "word": "event",
+          "why_wrong": "without event 不如 without incident 固定"
+        },
+        {
+          "word": "accident",
+          "why_wrong": "without accident 不如 without incident 常用"
+        },
+        {
+          "word": "occasion",
+          "why_wrong": "without occasion 搭配错误"
+        }
+      ],
+      "grading": [
+        "without incident 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你报道一场没有发生冲突的游行。用 incident 写一句英文。",
+      "answer": "The protest ended without incident.",
+      "distractors": [],
+      "grading": [
+        "使用 incident",
+        "without incident 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "学校报告了几「起」欺凌事件。一串事件中的一起用哪个词？",
+      "answer": "incidents",
+      "distractors": [
+        {
+          "word": "events",
+          "why_wrong": "events 更中性"
+        },
+        {
+          "word": "occasions",
+          "why_wrong": "occasions 指时候/场合"
+        },
+        {
+          "word": "items",
+          "why_wrong": "items 是物品"
+        }
+      ],
+      "grading": [
+        "是否答出 incidents",
+        "several incidents 搭配",
+        "事件义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "In one ____, a driver fell asleep at the wheel.",
+      "answer": "incident",
+      "distractors": [
+        {
+          "word": "event",
+          "why_wrong": "in one event 不如 incident 自然"
+        },
+        {
+          "word": "occasion",
+          "why_wrong": "in one occasion 搭配错误"
+        },
+        {
+          "word": "accident",
+          "why_wrong": "in one accident 语义较窄"
+        }
+      ],
+      "grading": [
+        "in one incident 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这只是个别事件，不是普遍现象。用 incident 写一句英文。",
+      "answer": "The school said it was an isolated incident.",
+      "distractors": [],
+      "grading": [
+        "使用 incident",
+        "an isolated incident 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "headword": "incident",
+  "pos_forms": [
+    {
+      "form": "incidents",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈɪnsɪdənt/",
+    "amE": "/ˈɪnsɪdənt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "events and chance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "something that happens, especially something unusual, unpleasant, or violent",
+      "definition_zh": "（不寻常的、不愉快的）事件、事故",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a serious incident",
+          "without incident",
+          "the incident happened"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Police are investigating a serious incident at the station.",
+          "zh": "警方正在调查车站发生的一起严重事件。",
+          "context": "新闻"
+        },
+        {
+          "en": "The flight landed without incident.",
+          "zh": "航班平安着陆，没有发生意外。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "a serious incident",
+        "without incident",
+        "a minor incident",
+        "the incident happened"
+      ],
+      "translation_type": "近义词",
+      "note": "incident 多指不寻常、不愉快甚至暴力的事件（a serious incident）；event 更中性，可指任何发生的事或安排的活动。",
+      "memory": {
+        "core_image": "警车停在车站入口。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "an occasion when something happens that is related to a particular situation",
+      "definition_zh": "（与某情况相关的）一次事件、插曲",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "in one incident",
+          "a number of incidents",
+          "isolated incident"
+        ]
+      },
+      "examples": [
+        {
+          "en": "In one incident, a driver fell asleep at the wheel.",
+          "zh": "在其中一起事件中，一名司机在方向盘前睡着了。",
+          "context": "新闻"
+        },
+        {
+          "en": "The school reported several incidents of bullying.",
+          "zh": "学校报告了几起欺凌事件。",
+          "context": "教育"
+        }
+      ],
+      "chunks": [
+        "in one incident",
+        "several incidents",
+        "an isolated incident"
+      ],
+      "translation_type": "近义词",
+      "note": "incident 也可指一串事件中的“一起、一次”（in one incident, several incidents），是新闻报道的常用说法。",
+      "memory": {
+        "core_image": "报告里编号列出的一起起事件。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一次不太愉快的事件。",
+    "mnemonic": {
+      "text": "in-（在上）+ cid（落下，来自 cadere）→ 落到头上的事 = incident（事件）。accident 也是“落下”，多指意外事故。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "event",
+        "occurrence",
+        "episode",
+        "accident"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "incidents",
+        "incidental",
+        "incidentally"
+      ],
+      "root_affix": "拉丁 incidere（落到）"
+    },
+    "contrast": [
+      {
+        "with": "event",
+        "sense_id": "s1",
+        "distinction": "event 更中性，可指任何发生的事或安排的活动（a sports event）；incident 多指不寻常、不愉快甚至暴力的事件（a serious incident）。",
+        "l1_interference": "*The police are investigating a serious event at the station.*（若涉及事故/暴力）-> The police are investigating a serious incident at the station."
+      },
+      {
+        "with": "accident",
+        "sense_id": "s1",
+        "distinction": "accident 指意外事故（car accident），强调非故意、造成伤害；incident 范围更广，可指冲突、骚乱等，不一定有伤亡。",
+        "l1_interference": "*There was a car incident on the highway.* -> There was a car accident on the highway."
+      },
+      {
+        "with": "occasion",
+        "sense_id": "s2",
+        "distinction": "occasion 指“某次时候/场合”（on this occasion），常与 on 连用；incident 指一起具体事件（several incidents），多带负面色彩。",
+        "l1_interference": "*The school reported several occasions of bullying.* -> The school reported several incidents of bullying."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+3+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

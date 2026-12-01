@@ -1,0 +1,136 @@
+{
+  "headword": "strange",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "厨房里有一股「奇怪」的味道，让人有点不安。带怪异意味的形容词是哪个？",
+      "answer": "strange",
+      "distractors": [
+        {
+          "word": "unusual",
+          "why_wrong": "unusual 更中性，不带不安感"
+        },
+        {
+          "word": "familiar",
+          "why_wrong": "familiar 是熟悉，方向相反"
+        },
+        {
+          "word": "normal",
+          "why_wrong": "normal 是正常，方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 strange",
+        "a strange smell 搭配",
+        "奇怪义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It is ____ that she never mentioned it.",
+      "answer": "strange",
+      "distractors": [
+        {
+          "word": "unusual",
+          "why_wrong": "unusual 也可，但此处强调费解常用 strange"
+        },
+        {
+          "word": "familiar",
+          "why_wrong": "familiar 语义不符"
+        },
+        {
+          "word": "usual",
+          "why_wrong": "usual 语义相反"
+        }
+      ],
+      "grading": [
+        "it is strange that 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你描述半夜听到一阵说不清的响动。用 strange 写一句英文。",
+      "answer": "I heard a strange noise coming from the garden.",
+      "distractors": [],
+      "grading": [
+        "使用 strange",
+        "a strange noise 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我在一座「陌生」的城市里感到迷茫。表示不熟悉用哪个形容词？",
+      "answer": "strange",
+      "distractors": [
+        {
+          "word": "unusual",
+          "why_wrong": "unusual 不表示陌生"
+        },
+        {
+          "word": "familiar",
+          "why_wrong": "familiar 是熟悉，方向相反"
+        },
+        {
+          "word": "odd",
+          "why_wrong": "odd 是古怪，不表示陌生"
+        }
+      ],
+      "grading": [
+        "是否答出 strange",
+        "a strange city 搭配",
+        "陌生义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The language was ____ to me at first.",
+      "answer": "strange",
+      "distractors": [
+        {
+          "word": "unusual",
+          "why_wrong": "unusual to me 不表示陌生"
+        },
+        {
+          "word": "familiar",
+          "why_wrong": "familiar to me 语义相反"
+        },
+        {
+          "word": "odd",
+          "why_wrong": "odd to me 语义不同"
+        }
+      ],
+      "grading": [
+        "strange to sb 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说自己刚到一个陌生城市，什么都不熟。用 strange 写一句英文。",
+      "answer": "Everything in this strange city felt new to me.",
+      "distractors": [],
+      "grading": [
+        "使用 strange",
+        "strange city 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

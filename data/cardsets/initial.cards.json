@@ -1,0 +1,136 @@
+{
+  "headword": "initial",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我「最初」的反应是拒绝。表示时间上最先的用哪个形容词？",
+      "answer": "initial",
+      "distractors": [
+        {
+          "word": "original",
+          "why_wrong": "original 强调原来就有的版本"
+        },
+        {
+          "word": "final",
+          "why_wrong": "final 是最终的，方向相反"
+        },
+        {
+          "word": "usual",
+          "why_wrong": "usual 是通常的"
+        }
+      ],
+      "grading": [
+        "是否答出 initial",
+        "initial reaction 搭配",
+        "最初义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ results look promising.",
+      "answer": "initial",
+      "distractors": [
+        {
+          "word": "final",
+          "why_wrong": "final results 是最终结果"
+        },
+        {
+          "word": "original",
+          "why_wrong": "original results 语义不同"
+        },
+        {
+          "word": "usual",
+          "why_wrong": "usual results 语义不同"
+        }
+      ],
+      "grading": [
+        "initial results 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说项目第一阶段进展顺利。用 initial 写一句英文。",
+      "answer": "The initial stage of the project went smoothly.",
+      "distractors": [],
+      "grading": [
+        "使用 initial",
+        "initial stage 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "请在每页底部写上你姓名的「首字母」。姓名首字母用哪个词？",
+      "answer": "initials",
+      "distractors": [
+        {
+          "word": "initial",
+          "why_wrong": "单数 initial 不表示姓名首字母"
+        },
+        {
+          "word": "names",
+          "why_wrong": "names 是全名"
+        },
+        {
+          "word": "numbers",
+          "why_wrong": "numbers 是数字"
+        }
+      ],
+      "grading": [
+        "是否答出 initials",
+        "write your initials 搭配",
+        "首字母义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The bag has her ____ on it.",
+      "answer": "initials",
+      "distractors": [
+        {
+          "word": "initial",
+          "why_wrong": "her initial 是单个首字母，不自然"
+        },
+        {
+          "word": "names",
+          "why_wrong": "her names 是全名"
+        },
+        {
+          "word": "letters",
+          "why_wrong": "letters 太泛"
+        }
+      ],
+      "grading": [
+        "her initials 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你请同事在合同每页签首字母。用 initial 写一句英文。",
+      "answer": "Please sign your initials on every page of the contract.",
+      "distractors": [],
+      "grading": [
+        "使用 initials",
+        "sign your initials 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

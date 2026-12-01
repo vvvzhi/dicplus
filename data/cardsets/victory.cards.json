@@ -1,0 +1,136 @@
+{
+  "headword": "victory",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "球队庆祝「战胜」冠军。表示自己获胜的名词是哪个？",
+      "answer": "victory",
+      "distractors": [
+        {
+          "word": "defeat",
+          "why_wrong": "defeat 是被击败"
+        },
+        {
+          "word": "loss",
+          "why_wrong": "loss 是失败"
+        },
+        {
+          "word": "beat",
+          "why_wrong": "beat 作名词是节拍"
+        }
+      ],
+      "grading": [
+        "是否答出 victory",
+        "victory over 搭配",
+        "胜利义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It was a narrow ____, won by only two votes.",
+      "answer": "victory",
+      "distractors": [
+        {
+          "word": "defeat",
+          "why_wrong": "a narrow defeat 是惜败"
+        },
+        {
+          "word": "loss",
+          "why_wrong": "a narrow loss 是惜败"
+        },
+        {
+          "word": "beat",
+          "why_wrong": "a narrow beat 搭配错误"
+        }
+      ],
+      "grading": [
+        "a narrow victory 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你报道本队以一分优势获胜。用 victory 写一句英文。",
+      "answer": "The home team celebrated a narrow victory over the visitors.",
+      "distractors": [],
+      "grading": [
+        "使用 victory",
+        "victory over 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "跑完马拉松对她来说是个人「胜利」。战胜困难的成就是用哪个名词？",
+      "answer": "victory",
+      "distractors": [
+        {
+          "word": "defeat",
+          "why_wrong": "defeat 是被击败"
+        },
+        {
+          "word": "loss",
+          "why_wrong": "loss 是失去/失败"
+        },
+        {
+          "word": "beat",
+          "why_wrong": "beat 是节拍"
+        }
+      ],
+      "grading": [
+        "是否答出 victory",
+        "a personal victory 搭配",
+        "成功义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The new drug is a ____ over a deadly disease.",
+      "answer": "victory",
+      "distractors": [
+        {
+          "word": "defeat",
+          "why_wrong": "a defeat over 搭配错误"
+        },
+        {
+          "word": "loss",
+          "why_wrong": "a loss over 语义不符"
+        },
+        {
+          "word": "beat",
+          "why_wrong": "a beat over 搭配错误"
+        }
+      ],
+      "grading": [
+        "a victory over 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说克服恐高症对你意义重大。用 victory 写一句英文。",
+      "answer": "Getting on that plane was a personal victory over my fear.",
+      "distractors": [],
+      "grading": [
+        "使用 victory",
+        "victory over 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

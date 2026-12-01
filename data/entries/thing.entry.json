@@ -1,0 +1,166 @@
+{
+  "headword": "thing",
+  "pos_forms": [
+    {
+      "form": "things",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/θɪŋ/",
+    "amE": "/θɪŋ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "objects and containers",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "an object that you can see or touch, especially one that is not named",
+      "definition_zh": "东西、物品（具体可触的物体）",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a thing",
+          "things like",
+          "put your things away"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Put your things away before dinner.",
+          "zh": "吃饭前把东西收好。",
+          "context": "家庭"
+        },
+        {
+          "en": "What is that thing on the table?",
+          "zh": "桌上那个东西是什么？",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "put your things away",
+        "things like",
+        "a thing or two",
+        "the thing is"
+      ],
+      "translation_type": "近义词",
+      "note": "thing 是最口语、最泛的“东西”；item 强调清单/一组中的一项，更正式；object 更书面、更技术。",
+      "memory": {
+        "core_image": "桌上散落的一堆杂物。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a fact, event, idea, or situation",
+      "definition_zh": "事情、情况、想法（抽象的事）",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "the thing is",
+          "a good thing",
+          "things happen"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The thing is, we do not have enough time.",
+          "zh": "问题是，我们时间不够。",
+          "context": "日常"
+        },
+        {
+          "en": "A lot of things have changed since then.",
+          "zh": "从那以后很多事情都变了。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "the thing is",
+        "a good thing",
+        "things happen",
+        "the whole thing"
+      ],
+      "translation_type": "近义词",
+      "note": "thing 也可指抽象的“事情、情况”（the thing is = 问题是），此时不能用 item 或 object 替换。",
+      "memory": {
+        "core_image": "一堆待处理的事情堆在日程上。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个东西，或一件事。",
+    "mnemonic": {
+      "text": "thing 万能：具体的东西、抽象的事情都能用。但正式写作里具体物品用 item/object 更好。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "object",
+        "item",
+        "matter",
+        "stuff"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "things",
+        "anything",
+        "something"
+      ],
+      "root_affix": "古英语 þing（集会、事物）"
+    },
+    "contrast": [
+      {
+        "with": "item",
+        "sense_id": "s1",
+        "distinction": "thing 最口语、最泛；item 更强调“清单/一组中的一项”，更正式（check every item on the list）。",
+        "l1_interference": "*Check every thing on the list.* -> Check every item on the list."
+      },
+      {
+        "with": "object",
+        "sense_id": "s1",
+        "distinction": "object 更书面、更技术，常指可研究的物体（a solid object）；thing 口语化，几乎任何东西都能指。",
+        "l1_interference": "*Please move all the objects off the table.*（可，但口语更常说 things）-> Please move all the things off the table."
+      },
+      {
+        "with": "item",
+        "sense_id": "s2",
+        "distinction": "抽象“事情、情况”只能用 thing（the thing is, things happen）；item 只指具体物品或新闻条目。",
+        "l1_interference": "*The item is, we do not have enough time.* -> The thing is, we do not have enough time."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+3+3+3+3+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

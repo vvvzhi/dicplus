@@ -1,0 +1,167 @@
+{
+  "headword": "victory",
+  "pos_forms": [
+    {
+      "form": "victories",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈvɪktəri/",
+    "amE": "/ˈvɪktəri/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "change and result",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "success in a game, competition, election, or war",
+      "definition_zh": "胜利、获胜（比赛、选举、战争中的成功）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "win a victory",
+          "a narrow victory",
+          "victory over"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The team celebrated their victory over the champions.",
+          "zh": "球队庆祝战胜冠军。",
+          "context": "体育"
+        },
+        {
+          "en": "It was a narrow victory, won by only two votes.",
+          "zh": "这是一场以两票之差赢得的险胜。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "win a victory",
+        "a narrow victory",
+        "victory over",
+        "a great victory"
+      ],
+      "translation_type": "近义词",
+      "note": "victory 是“自己赢了”的名词（win a victory）；defeat 作名词是“被别人赢了”（admit defeat）。两者方向相反。",
+      "memory": {
+        "core_image": "举起奖杯的一瞬间。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "success in dealing with a problem or difficulty",
+      "definition_zh": "（克服困难后的）成功、胜利",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a victory over",
+          "a personal victory",
+          "a moral victory"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Finishing the marathon was a personal victory for her.",
+          "zh": "跑完马拉松对她来说是个人胜利。",
+          "context": "体育"
+        },
+        {
+          "en": "The new drug is a victory over a disease that killed millions.",
+          "zh": "这种新药是战胜一种夺去数百万人生命的疾病的胜利。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "a personal victory",
+        "a victory over",
+        "a moral victory"
+      ],
+      "translation_type": "近义词",
+      "note": "victory 也可指战胜困难、疾病、自我等抽象意义上的成功（a personal victory, a victory over fear）。",
+      "memory": {
+        "core_image": "冲过终点线时举起双手。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "赢了的那一刻。",
+    "mnemonic": {
+      "text": "victory 与 victor（胜利者）同源，都来自拉丁 vincere（征服）。defeat 是反面：admit defeat 认输。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "win",
+        "triumph",
+        "success"
+      ],
+      "antonyms": [
+        "defeat",
+        "loss",
+        "failure"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "victorious",
+        "victoriously"
+      ],
+      "root_affix": "拉丁 victoria（胜利）"
+    },
+    "contrast": [
+      {
+        "with": "defeat",
+        "sense_id": "s1",
+        "distinction": "victory 是“自己赢了”（win a victory）；defeat 作名词是“被别人赢了”（admit defeat）。celebrate a victory / suffer a defeat。",
+        "l1_interference": "*The team celebrated their defeat.*（若他们赢了）-> The team celebrated their victory."
+      },
+      {
+        "with": "win",
+        "sense_id": "s1",
+        "distinction": "win 是动词，也可作名词但较少；victory 是名词，更正式、更有仪式感（a great victory）。",
+        "l1_interference": "*It was a great win for the whole country.*（可，但更正式）-> It was a great victory for the whole country."
+      },
+      {
+        "with": "defeat",
+        "sense_id": "s2",
+        "distinction": "战胜困难用 victory over sth（a victory over fear）；defeat 作名词只表示“被击败”，不能表示“克服困难的成功”。",
+        "l1_interference": "*Finishing the race was a personal defeat for her.*（若她成功了）-> Finishing the race was a personal victory for her."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+4+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

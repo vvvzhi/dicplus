@@ -1,0 +1,169 @@
+{
+  "headword": "tradition",
+  "pos_forms": [
+    {
+      "form": "traditions",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/trəˈdɪʃn/",
+    "amE": "/trəˈdɪʃn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "society and values",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a belief, custom, or way of doing something that has existed for a long time in a group or family",
+      "definition_zh": "传统、风俗（长期沿袭的做法或观念）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "a family tradition",
+          "by tradition",
+          "break with tradition"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Eating dumplings at New Year is a family tradition.",
+          "zh": "过年吃饺子是家里的传统。",
+          "context": "文化"
+        },
+        {
+          "en": "By tradition, the oldest son inherits the house.",
+          "zh": "按照传统，长子继承这栋房子。",
+          "context": "文化"
+        }
+      ],
+      "chunks": [
+        "a family tradition",
+        "by tradition",
+        "break with tradition",
+        "keep up a tradition"
+      ],
+      "translation_type": "近义词",
+      "note": "tradition 指具体沿袭的风俗或做法（a family tradition）；heritage 范围更大，指整个民族传下来的文化与实物。",
+      "memory": {
+        "core_image": "年夜饭桌上摆了几十年的那道菜。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a way of thinking or behaving that a person or organization has had for a long time",
+      "definition_zh": "（个人/机构的）一贯做法、传统作风",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a tradition of",
+          "in the tradition of",
+          "carry on a tradition"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The school has a long tradition of academic excellence.",
+          "zh": "这所学校有着悠久的学术卓越传统。",
+          "context": "教育"
+        },
+        {
+          "en": "He continued the family tradition of teaching.",
+          "zh": "他延续了家族从教的传统。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "a tradition of",
+        "in the tradition of",
+        "carry on a tradition",
+        "a long tradition"
+      ],
+      "translation_type": "近义词",
+      "note": "tradition 也可指机构或个人的“一贯作风”（a tradition of excellence），强调长期延续的做法。",
+      "memory": {
+        "core_image": "墙上挂着历届毕业生的合影。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一代代沿袭下来的做法。",
+    "mnemonic": {
+      "text": "tra-（横过）+ dit（给，来自 dare）→ 一代代“传下去”的，就是 tradition。traditional 是形容词。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "custom",
+        "heritage",
+        "convention",
+        "practice"
+      ],
+      "antonyms": [
+        "innovation",
+        "novelty"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "traditional",
+        "traditionally",
+        "traditionalist"
+      ],
+      "root_affix": "拉丁 traditio（交出、传授）"
+    },
+    "contrast": [
+      {
+        "with": "heritage",
+        "sense_id": "s1",
+        "distinction": "tradition 指具体的风俗、做法（a family tradition）；heritage 范围更大，指整个民族传下来的文化与实物（cultural heritage）。",
+        "l1_interference": "*Eating dumplings is part of our cultural heritage.*（若指具体习俗）-> Eating dumplings is a tradition in our family."
+      },
+      {
+        "with": "custom",
+        "sense_id": "s1",
+        "distinction": "custom 多指社会群体长期形成的风俗习惯（local customs）；tradition 更强调“代代相传”的历史延续性，也可用于家庭、机构。",
+        "l1_interference": "*It is a local tradition to take off your shoes indoors.*（若指社会风俗）-> It is a local custom to take off your shoes indoors."
+      },
+      {
+        "with": "convention",
+        "sense_id": "s2",
+        "distinction": "convention 指社会普遍接受的行为规范或惯例（social conventions）；tradition 强调历史传承，常带情感与文化色彩。",
+        "l1_interference": "*The school has a long convention of academic excellence.* -> The school has a long tradition of academic excellence."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+4+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

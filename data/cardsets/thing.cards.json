@@ -1,0 +1,136 @@
+{
+  "headword": "thing",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "吃饭前把你的「东西」收好。最口语表示具体物品用哪个词？",
+      "answer": "things",
+      "distractors": [
+        {
+          "word": "items",
+          "why_wrong": "items 更正式，多指清单中的项"
+        },
+        {
+          "word": "objects",
+          "why_wrong": "objects 更书面、更技术"
+        },
+        {
+          "word": "matters",
+          "why_wrong": "matters 是事情，不指物品"
+        }
+      ],
+      "grading": [
+        "是否答出 things",
+        "put your things away 搭配",
+        "物品义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "What is that ____ on the table?",
+      "answer": "thing",
+      "distractors": [
+        {
+          "word": "item",
+          "why_wrong": "item 更正式，口语常用 thing"
+        },
+        {
+          "word": "object",
+          "why_wrong": "object 更书面"
+        },
+        {
+          "word": "matter",
+          "why_wrong": "matter 是事情"
+        }
+      ],
+      "grading": [
+        "that thing 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你请室友把桌上的东西挪开。用 thing 写一句英文。",
+      "answer": "Could you move your things off the table?",
+      "distractors": [],
+      "grading": [
+        "使用 thing",
+        "your things 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「问题是」，我们时间不够。口语表示“情况、事情”用哪个词？",
+      "answer": "thing",
+      "distractors": [
+        {
+          "word": "item",
+          "why_wrong": "item 只指具体物品或新闻条目"
+        },
+        {
+          "word": "object",
+          "why_wrong": "object 是物体"
+        },
+        {
+          "word": "article",
+          "why_wrong": "article 是文章/物品"
+        }
+      ],
+      "grading": [
+        "是否答出 thing",
+        "the thing is 搭配",
+        "事情义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "A lot of ____ have changed since then.",
+      "answer": "things",
+      "distractors": [
+        {
+          "word": "items",
+          "why_wrong": "items 不用于抽象变化"
+        },
+        {
+          "word": "objects",
+          "why_wrong": "objects 指物体"
+        },
+        {
+          "word": "articles",
+          "why_wrong": "articles 是文章"
+        }
+      ],
+      "grading": [
+        "things have changed 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你解释自己最近很忙，很多事情要做。用 thing 写一句英文。",
+      "answer": "I have so many things to do this week.",
+      "distractors": [],
+      "grading": [
+        "使用 thing",
+        "many things to do 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
