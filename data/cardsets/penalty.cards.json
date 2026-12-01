@@ -1,0 +1,136 @@
+{
+  "headword": "penalty",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "超速的「处罚」可能是高额罚款。违反规则的惩罚用哪个词？",
+      "answer": "penalty",
+      "distractors": [
+        {
+          "word": "fine",
+          "why_wrong": "fine 只是罚款金额，penalty 是更广的处罚"
+        },
+        {
+          "word": "punishment",
+          "why_wrong": "punishment 太泛，法律/规则处罚常用 penalty"
+        },
+        {
+          "word": "price",
+          "why_wrong": "price 是价格，不是处罚"
+        }
+      ],
+      "grading": [
+        "是否答出 penalty",
+        "the penalty for 搭配",
+        "处罚义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There is a ____ for paying the loan back early.",
+      "answer": "penalty",
+      "distractors": [
+        {
+          "word": "fine",
+          "why_wrong": "fine 不常用于违约金，penalty 更合适"
+        },
+        {
+          "word": "punishment",
+          "why_wrong": "punishment 不用于合同违约"
+        },
+        {
+          "word": "fee",
+          "why_wrong": "fee 也可能，但违约处罚常用 penalty"
+        }
+      ],
+      "grading": [
+        "a penalty for 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你提醒同事迟交报告会有处罚。用 penalty 写一句英文。",
+      "answer": "There is a penalty for submitting the report late.",
+      "distractors": [],
+      "grading": [
+        "使用 penalty",
+        "a penalty for 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他在最后一分钟罚进「点球」得分。足球犯规后的射门机会用哪个词？",
+      "answer": "penalty",
+      "distractors": [
+        {
+          "word": "fine",
+          "why_wrong": "fine 是罚款，不是点球"
+        },
+        {
+          "word": "punishment",
+          "why_wrong": "punishment 不是体育术语"
+        },
+        {
+          "word": "goal",
+          "why_wrong": "goal 是进球，不是点球机会"
+        }
+      ],
+      "grading": [
+        "是否答出 penalty",
+        "点球义",
+        "体育语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The goalkeeper saved the ____.",
+      "answer": "penalty",
+      "distractors": [
+        {
+          "word": "fine",
+          "why_wrong": "fine 不是点球"
+        },
+        {
+          "word": "ball",
+          "why_wrong": "ball 太泛，扑出点球用 saved the penalty"
+        },
+        {
+          "word": "shot",
+          "why_wrong": "shot 也可，但 penalty 更具体"
+        }
+      ],
+      "grading": [
+        "save the penalty 搭配",
+        "名词位置",
+        "体育语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：足球比赛中裁判判了点球。用 penalty 写一句英文。",
+      "answer": "The referee awarded a penalty to the home team.",
+      "distractors": [],
+      "grading": [
+        "使用 penalty",
+        "award a penalty 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

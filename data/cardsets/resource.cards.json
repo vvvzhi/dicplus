@@ -1,0 +1,136 @@
+{
+  "headword": "resource",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "水是我们最宝贵的自然「资源」之一。可利用的自然财富用哪个词？",
+      "answer": "resource",
+      "distractors": [
+        {
+          "word": "source",
+          "why_wrong": "source 是来源，natural resources 是固定搭配"
+        },
+        {
+          "word": "material",
+          "why_wrong": "material 是材料，不如 resource 表达自然资源"
+        },
+        {
+          "word": "asset",
+          "why_wrong": "asset 是资产，自然资源通常用 resource"
+        }
+      ],
+      "grading": [
+        "是否答出 resource",
+        "natural resources 搭配",
+        "资源义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company does not have the ____ to complete the project.",
+      "answer": "resources",
+      "distractors": [
+        {
+          "word": "sources",
+          "why_wrong": "sources 是来源，不是可用资源"
+        },
+        {
+          "word": "materials",
+          "why_wrong": "materials 太具体，不如 resources 广"
+        },
+        {
+          "word": "assets",
+          "why_wrong": "assets 也可，但 resources 更常用于完成项目所需资源"
+        }
+      ],
+      "grading": [
+        "resources 复数",
+        "句子自然",
+        "资源义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你在讨论国家应该保护自然资源。用 resource 写一句英文。",
+      "answer": "We must protect our natural resources for future generations.",
+      "distractors": [],
+      "grading": [
+        "使用 resource(s)",
+        "natural resources 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "图书馆为学生提供很多在线「资源」。学习用的资料/工具用哪个词？",
+      "answer": "resources",
+      "distractors": [
+        {
+          "word": "sources",
+          "why_wrong": "sources 是来源，在线学习资源用 resources"
+        },
+        {
+          "word": "materials",
+          "why_wrong": "materials 也可，但 online resources 更常见"
+        },
+        {
+          "word": "information",
+          "why_wrong": "information 不可数且不如 resources 表达“资源”"
+        }
+      ],
+      "grading": [
+        "是否答出 resources",
+        "online resources 搭配",
+        "学习资源义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "This website is a useful ____ for learning English.",
+      "answer": "resource",
+      "distractors": [
+        {
+          "word": "source",
+          "why_wrong": "source 是来源，useful resource 是更常见搭配"
+        },
+        {
+          "word": "material",
+          "why_wrong": "material 不如 resource 自然"
+        },
+        {
+          "word": "tool",
+          "why_wrong": "tool 也可，但 resource 更贴合"
+        }
+      ],
+      "grading": [
+        "a useful resource 搭配",
+        "名词单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你推荐一个学习网站给同学。用 resource 写一句英文。",
+      "answer": "This app is a great resource for practicing English.",
+      "distractors": [],
+      "grading": [
+        "使用 resource",
+        "a useful/great resource 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

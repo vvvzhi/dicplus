@@ -1,0 +1,71 @@
+{
+  "headword": "creative",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她很有「创造力」，总有新想法。形容人有创造能力用哪个词？",
+      "answer": "creative",
+      "distractors": [
+        {
+          "word": "original",
+          "why_wrong": "original 强调作品新颖不抄袭，形容人有创造力用 creative"
+        },
+        {
+          "word": "imaginative",
+          "why_wrong": "imaginative 偏想象力丰富，不完全等于创造力"
+        },
+        {
+          "word": "artistic",
+          "why_wrong": "artistic 偏艺术才能，不如 creative 广"
+        }
+      ],
+      "grading": [
+        "是否答出 creative",
+        "a creative person 搭配",
+        "创造力义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The job requires ____ thinking and problem-solving skills.",
+      "answer": "creative",
+      "distractors": [
+        {
+          "word": "original",
+          "why_wrong": "original thinking 也可，但 creative thinking 更常见"
+        },
+        {
+          "word": "imaginative",
+          "why_wrong": "imaginative thinking 不如 creative thinking 常见"
+        },
+        {
+          "word": "artistic",
+          "why_wrong": "artistic thinking 不适合问题解决语境"
+        }
+      ],
+      "grading": [
+        "creative thinking 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你称赞一个同事总能想出新办法。用 creative 写一句英文。",
+      "answer": "He is very creative when it comes to solving problems.",
+      "distractors": [],
+      "grading": [
+        "使用 creative",
+        "句子自然",
+        "创造力义"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

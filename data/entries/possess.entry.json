@@ -1,0 +1,136 @@
+{
+  "headword": "possess",
+  "pos_forms": [
+    {
+      "form": "possesses",
+      "tag": "3sg"
+    },
+    {
+      "form": "possessed",
+      "tag": "past"
+    },
+    {
+      "form": "possessed",
+      "tag": "pp"
+    },
+    {
+      "form": "possessing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/pəˈzes/",
+    "amE": "/pəˈzes/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "possession and ownership",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to have or own something",
+      "definition_zh": "拥有、持有（正式）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "possess a passport",
+          "possess property",
+          "possess skills"
+        ]
+      },
+      "examples": [
+        {
+          "en": "You must possess a valid passport to enter the country.",
+          "zh": "你必须持有有效护照才能入境。",
+          "context": "正式/法律"
+        },
+        {
+          "en": "She possesses great artistic talent.",
+          "zh": "她拥有很高的艺术天赋。",
+          "context": "正式"
+        }
+      ],
+      "chunks": [
+        "possess a passport",
+        "possess skills",
+        "possess qualities"
+      ],
+      "translation_type": "近义词",
+      "note": "possess 比 own/have 更正式。可用于具体物品（possess a passport），也可用于抽象品质/能力（possess talent）。日常口语更常用 have/own。",
+      "memory": {
+        "core_image": "正式文件上写着“持有者”。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "手中稳稳持有某物的正式姿态。",
+    "mnemonic": {
+      "text": "pos（放、占有）+ sess（坐）→ 坐稳占有，就是拥有。联想：possess 是“稳稳地拥有”。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "own",
+        "have",
+        "hold"
+      ],
+      "antonyms": [
+        "lack"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "possession",
+        "possessive"
+      ],
+      "root_affix": "possidere（占有）"
+    },
+    "contrast": [
+      {
+        "with": "own",
+        "sense_id": "s1",
+        "distinction": "own 是日常用词，强调法律所有权（own a car）；possess 更正式，可用于具体持有物或抽象品质（possess a passport, possess talent）。日常说 own a car，正式文件说 possess a valid license。",
+        "l1_interference": "*He possesses a car.*（过正式）→ He owns a car."
+      },
+      {
+        "with": "have",
+        "sense_id": "s1",
+        "distinction": "have 最泛最口语；possess 更正式、书面。日常说 have a passport 也可以，但法律/正式语境常用 possess a valid passport。",
+        "l1_interference": "*She has great artistic talent.*（也对，但不如正式语境）→ She possesses great artistic talent."
+      },
+      {
+        "with": "hold",
+        "sense_id": "s1",
+        "distinction": "hold 可指手里拿着，也可指持有证件/职位/观点（hold a license, hold a position）；possess 强调拥有、具有，较少用于“拿着”。持护照两者都可，但 hold 更中性，possess 更正式。",
+        "l1_interference": "*He possesses the baby in his arms.* → He is holding the baby in his arms."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+4+3+3+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

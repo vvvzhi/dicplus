@@ -1,0 +1,136 @@
+{
+  "headword": "activity",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "学校提供很多课后「活动」。为了兴趣或目的做的事用哪个词？",
+      "answer": "activities",
+      "distractors": [
+        {
+          "word": "actions",
+          "why_wrong": "actions 强调有目的的行动措施，不是课后活动"
+        },
+        {
+          "word": "events",
+          "why_wrong": "events 是特定活动场合，不如 activities 泛指"
+        },
+        {
+          "word": "works",
+          "why_wrong": "works 不是活动"
+        }
+      ],
+      "grading": [
+        "是否答出 activities",
+        "课后活动语境",
+        "复数"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Swimming is my favorite leisure ____.",
+      "answer": "activity",
+      "distractors": [
+        {
+          "word": "action",
+          "why_wrong": "action 不是休闲活动"
+        },
+        {
+          "word": "event",
+          "why_wrong": "event 是特定场合，游泳是 leisure activity"
+        },
+        {
+          "word": "work",
+          "why_wrong": "work 不是休闲活动"
+        }
+      ],
+      "grading": [
+        "leisure activity 搭配",
+        "名词单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你在介绍学校的户外活动项目。用 activity 写一句英文。",
+      "answer": "Our school organizes many outdoor activities in summer.",
+      "distractors": [],
+      "grading": [
+        "使用 activity/activities",
+        "outdoor activities 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "今天早上市场里很「热闹/活跃」。描述忙碌活跃的状态用哪个词？",
+      "answer": "activity",
+      "distractors": [
+        {
+          "word": "action",
+          "why_wrong": "action 不是活跃状态"
+        },
+        {
+          "word": "event",
+          "why_wrong": "event 是事件，不是热闹状态"
+        },
+        {
+          "word": "movement",
+          "why_wrong": "movement 也可，但 a lot of activity 更自然"
+        }
+      ],
+      "grading": [
+        "是否答出 activity",
+        "a lot of activity 搭配",
+        "活跃状态义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Economic ____ has slowed down this year.",
+      "answer": "activity",
+      "distractors": [
+        {
+          "word": "action",
+          "why_wrong": "economic action 不自然，经济活动用 activity"
+        },
+        {
+          "word": "event",
+          "why_wrong": "event 不是经济活动"
+        },
+        {
+          "word": "work",
+          "why_wrong": "work 不如 activity 表达经济活动"
+        }
+      ],
+      "grading": [
+        "economic activity 搭配",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你观察到节假日商场里非常热闹。用 activity 写一句英文。",
+      "answer": "There is always a lot of activity in the mall during holidays.",
+      "distractors": [],
+      "grading": [
+        "使用 activity",
+        "a lot of activity 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "origin",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这个传统的「起源」不详。事物从哪里开始用哪个词？",
+      "answer": "origin",
+      "distractors": [
+        {
+          "word": "source",
+          "why_wrong": "source 强调持续来源，传统的起源用 origin 更合适"
+        },
+        {
+          "word": "beginning",
+          "why_wrong": "beginning 太泛，起源/由来用 origin 更准确"
+        },
+        {
+          "word": "original",
+          "why_wrong": "original 是形容词或“原件”，不是“起源”"
+        }
+      ],
+      "grading": [
+        "是否答出 origin",
+        "the origin of 搭配",
+        "起源义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Many English words have their ____ in Latin.",
+      "answer": "origins",
+      "distractors": [
+        {
+          "word": "sources",
+          "why_wrong": "sources 也可，但词源常用 origins"
+        },
+        {
+          "word": "beginnings",
+          "why_wrong": "beginnings 不用于词源"
+        },
+        {
+          "word": "originals",
+          "why_wrong": "originals 是原件，不是起源"
+        }
+      ],
+      "grading": [
+        "have their origins in 搭配",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你在介绍一种节日的历史由来。用 origin 写一句英文。",
+      "answer": "The origin of this festival dates back hundreds of years.",
+      "distractors": [],
+      "grading": [
+        "使用 origin",
+        "the origin of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

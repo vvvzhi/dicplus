@@ -1,0 +1,166 @@
+{
+  "headword": "activity",
+  "pos_forms": [
+    {
+      "form": "activities",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ækˈtɪvəti/",
+    "amE": "/ækˈtɪvəti/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "response and change",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "something that you do for interest or pleasure, or in order to achieve a particular aim",
+      "definition_zh": "活动（为了兴趣、娱乐或某个目的而做的事）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "outdoor activities",
+          "leisure activities",
+          "classroom activities"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The school offers many after-school activities.",
+          "zh": "学校提供很多课后活动。",
+          "context": "教育"
+        },
+        {
+          "en": "Swimming is my favorite leisure activity.",
+          "zh": "游泳是我最喜欢的休闲活动。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "outdoor activities",
+        "leisure activities",
+        "after-school activities",
+        "physical activity"
+      ],
+      "translation_type": "近义词",
+      "note": "activity 泛指各种活动：体育活动、课外活动、商业活动等。action 强调有目的的行动或措施（take action），不要混用。",
+      "memory": {
+        "core_image": "操场上孩子们参加各种活动。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a situation in which a lot of things are happening or being done",
+      "definition_zh": "活动、活跃状态（忙碌或热闹的情况）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "economic activity",
+          "business activity",
+          "a lot of activity"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There was a lot of activity in the market this morning.",
+          "zh": "今天早上市场里很热闹。",
+          "context": "日常"
+        },
+        {
+          "en": "Economic activity has slowed down this year.",
+          "zh": "今年经济活动放缓了。",
+          "context": "经济"
+        }
+      ],
+      "chunks": [
+        "economic activity",
+        "business activity",
+        "a lot of activity"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项指“活跃、活动状态”，通常不可数。economic activity、business activity 是常见搭配。",
+      "memory": {
+        "core_image": "繁忙的市场里人来人往。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "人们忙碌地做着各种事情。",
+    "mnemonic": {
+      "text": "active（活跃的）+ -ity（名词）：活跃的状态或活跃的事情，就是活动。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "action",
+        "event",
+        "pursuit"
+      ],
+      "antonyms": [
+        "inactivity"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "active",
+        "activate",
+        "actively"
+      ],
+      "root_affix": "act（行动）+ -ive + -ity"
+    },
+    "contrast": [
+      {
+        "with": "action",
+        "sense_id": "s1",
+        "distinction": "activity 是一般的活动（leisure activities, classroom activities）；action 强调为达成目标采取的行动或措施（take action）。玩游戏是 activity，解决问题要 take action。",
+        "l1_interference": "*We need to take activity to solve this problem.* → We need to take action to solve this problem."
+      },
+      {
+        "with": "event",
+        "sense_id": "s1",
+        "distinction": "event 是特定的事件、活动场合（a sports event, a social event）；activity 是人们做的活动，更泛。音乐会是 event，听音乐是 activity。",
+        "l1_interference": "*Swimming is my favorite leisure event.* → Swimming is my favorite leisure activity."
+      },
+      {
+        "with": "work",
+        "sense_id": "s2",
+        "distinction": "work 指工作、劳动；activity 范围更广，包括工作和非工作状态下的活跃。business activity 包括各种商业活动，不只是 work。",
+        "l1_interference": "*There was a lot of work in the market.*（想说热闹）→ There was a lot of activity in the market."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+3+3+4+2+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

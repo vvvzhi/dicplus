@@ -1,0 +1,136 @@
+{
+  "headword": "answer",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "你知道这个问题的「答案」吗？对问题的解答用哪个词？",
+      "answer": "answer",
+      "distractors": [
+        {
+          "word": "reply",
+          "why_wrong": "reply 更偏回复消息，不是问题的答案"
+        },
+        {
+          "word": "response",
+          "why_wrong": "response 太广，不如 answer 指具体问题答案"
+        },
+        {
+          "word": "reaction",
+          "why_wrong": "reaction 是反应，不是答案"
+        }
+      ],
+      "grading": [
+        "是否答出 answer",
+        "the answer to 搭配",
+        "答案义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She gave a clear ____ to my question.",
+      "answer": "answer",
+      "distractors": [
+        {
+          "word": "reply",
+          "why_wrong": "reply 也可，但 answer to my question 更直接"
+        },
+        {
+          "word": "response",
+          "why_wrong": "response 略正式，不如 answer 贴合问题"
+        },
+        {
+          "word": "reaction",
+          "why_wrong": "reaction 不是回答"
+        }
+      ],
+      "grading": [
+        "an answer to 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：考试时你不知道一道题的答案。用 answer 写一句英文。",
+      "answer": "I didn't know the answer to the last question.",
+      "distractors": [],
+      "grading": [
+        "使用 answer",
+        "the answer to 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "电话响的时候请「接」一下。接电话用哪个动词？",
+      "answer": "answer",
+      "distractors": [
+        {
+          "word": "reply",
+          "why_wrong": "reply the phone 不地道，接电话用 answer"
+        },
+        {
+          "word": "respond",
+          "why_wrong": "respond to the phone 不自然"
+        },
+        {
+          "word": "react",
+          "why_wrong": "react 不是接电话"
+        }
+      ],
+      "grading": [
+        "是否答出 answer",
+        "answer the phone 搭配",
+        "动词义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He didn't ____ my email.",
+      "answer": "answer",
+      "distractors": [
+        {
+          "word": "react",
+          "why_wrong": "react to my email 语义不同，不是回复"
+        },
+        {
+          "word": "respond",
+          "why_wrong": "respond 需要 to，respond to my email"
+        },
+        {
+          "word": "return",
+          "why_wrong": "return an email 也可，但这里考 answer"
+        }
+      ],
+      "grading": [
+        "answer my email 搭配",
+        "动词用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：有人敲门，你去开门应答。用 answer 写一句英文。",
+      "answer": "Could you answer the door, please?",
+      "distractors": [],
+      "grading": [
+        "使用 answer",
+        "answer the door 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

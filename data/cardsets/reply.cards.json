@@ -1,0 +1,136 @@
+{
+  "headword": "reply",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她没有「回复」我的消息。回复消息用哪个词？",
+      "answer": "reply",
+      "distractors": [
+        {
+          "word": "answer",
+          "why_wrong": "answer 也可，但 reply to a message 更常见"
+        },
+        {
+          "word": "react",
+          "why_wrong": "react 是反应，不是回复消息"
+        },
+        {
+          "word": "respond",
+          "why_wrong": "respond 也可，但 reply 更日常直接"
+        }
+      ],
+      "grading": [
+        "是否答出 reply",
+        "reply to 搭配",
+        "回复义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ that he would be late.",
+      "answer": "replied",
+      "distractors": [
+        {
+          "word": "answered",
+          "why_wrong": "answered 也可，但 replied that 更自然"
+        },
+        {
+          "word": "reacted",
+          "why_wrong": "reacted that 不地道"
+        },
+        {
+          "word": "responded",
+          "why_wrong": "responded 需要不同结构，不如 replied that"
+        }
+      ],
+      "grading": [
+        "replied that 搭配",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你给朋友发了信息，他很快回了你。用 reply 写一句英文。",
+      "answer": "He replied to my message right away.",
+      "distractors": [],
+      "grading": [
+        "使用 reply",
+        "reply to 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我还在等我的邮件「回复」。名词“回复”用哪个词？",
+      "answer": "reply",
+      "distractors": [
+        {
+          "word": "answer",
+          "why_wrong": "answer 也可，但邮件回复常用 reply"
+        },
+        {
+          "word": "reaction",
+          "why_wrong": "reaction 是反应，不是回复"
+        },
+        {
+          "word": "response",
+          "why_wrong": "response 也可，但 wait for a reply 更常见"
+        }
+      ],
+      "grading": [
+        "是否答出 reply",
+        "wait for a reply 搭配",
+        "名词义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I'm still waiting for a ____ to my email.",
+      "answer": "reply",
+      "distractors": [
+        {
+          "word": "answer",
+          "why_wrong": "answer to my email 也可，但 wait for a reply 更地道"
+        },
+        {
+          "word": "reaction",
+          "why_wrong": "reaction 不是邮件回复"
+        },
+        {
+          "word": "return",
+          "why_wrong": "return 不是回复"
+        }
+      ],
+      "grading": [
+        "a reply to 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你发出申请后一直没收到回复。用 reply 写一句英文。",
+      "answer": "I haven't received a reply to my application yet.",
+      "distractors": [],
+      "grading": [
+        "使用 reply",
+        "a reply to 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

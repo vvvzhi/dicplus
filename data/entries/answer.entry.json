@@ -1,0 +1,175 @@
+{
+  "headword": "answer",
+  "pos_forms": [
+    {
+      "form": "answers",
+      "tag": "pl"
+    },
+    {
+      "form": "answered",
+      "tag": "past"
+    },
+    {
+      "form": "answered",
+      "tag": "pp"
+    },
+    {
+      "form": "answering",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈɑːnsə(r)/",
+    "amE": "/ˈænsər/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "response and change",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "something that you say, write, or do to react to a question or letter",
+      "definition_zh": "答案；回答",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "the answer to",
+          "give an answer",
+          "a short answer"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do you know the answer to this question?",
+          "zh": "你知道这个问题的答案吗？",
+          "context": "学习"
+        },
+        {
+          "en": "She gave a clear answer to my question.",
+          "zh": "她对我的问题给出了清楚的回答。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "the answer to",
+        "give an answer",
+        "know the answer"
+      ],
+      "translation_type": "等义词",
+      "note": "answer 最常见的是对问题的答案，也可指对电话、敲门的回应。对问题用 answer，对事件的更广回应可用 response。",
+      "memory": {
+        "core_image": "考试卷上写下的答案。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to say, write, or do something as a reaction to a question, letter, or phone call",
+      "definition_zh": "回答；接（电话）；应（门）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "answer a question",
+          "answer the phone",
+          "answer the door"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please answer the phone when it rings.",
+          "zh": "电话响的时候请接一下。",
+          "context": "日常"
+        },
+        {
+          "en": "He didn't answer my email.",
+          "zh": "他没有回复我的邮件。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "answer a question",
+        "answer the phone",
+        "answer the door"
+      ],
+      "translation_type": "近义词",
+      "note": "answer 作动词很广：answer a question, answer the phone, answer the door。回复邮件也可用 answer/reply to。",
+      "memory": {
+        "core_image": "拿起响着的电话说 hello。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "听到问题后给出一个答案。",
+    "mnemonic": {
+      "text": "answer 中有 ans-（回应），对问题作出回应就是回答。记住“问—答”配对：question and answer。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "reply",
+        "response",
+        "solution"
+      ],
+      "antonyms": [
+        "question"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "answerable"
+      ],
+      "root_affix": "古英语 andswaru（反誓、回应）"
+    },
+    "contrast": [
+      {
+        "with": "reply",
+        "sense_id": "s1",
+        "distinction": "reply 常指对说话、信件、消息的回复；answer 更常指对问题的答案，也可用于接电话/应门。回答问题用 answer，回复消息常用 reply。",
+        "l1_interference": "*I gave a reply to the math question.*（不自然）→ I gave an answer to the math question."
+      },
+      {
+        "with": "response",
+        "sense_id": "s1",
+        "distinction": "response 更广、更正式，可指对事件、批评、危机的回应；answer 通常针对具体问题或呼叫。对批评发表声明是 response，做数学题给出的是 answer。",
+        "l1_interference": "*The company gave an answer to the criticism.* → The company gave a response to the criticism."
+      },
+      {
+        "with": "reaction",
+        "sense_id": "s2",
+        "distinction": "reaction 是对事件的即时反应，常带情绪；answer 是有意识地回答问题或回应呼叫。听到坏消息的 reaction 是震惊，老师问题的 answer 是答案。",
+        "l1_interference": "*His answer to the bad news was anger.* → His reaction to the bad news was anger."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+3+2+3+2+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

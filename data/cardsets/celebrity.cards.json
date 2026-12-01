@@ -1,0 +1,71 @@
+{
+  "headword": "celebrity",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这家酒店很受「名人」欢迎。娱乐/媒体界的著名人物用哪个词？",
+      "answer": "celebrities",
+      "distractors": [
+        {
+          "word": "personalities",
+          "why_wrong": "personalities 也可，但 celebrities 更泛指名人"
+        },
+        {
+          "word": "characters",
+          "why_wrong": "characters 是角色/人物，不是名人"
+        },
+        {
+          "word": "stars",
+          "why_wrong": "stars 也可，但 celebrities 更广"
+        }
+      ],
+      "grading": [
+        "是否答出 celebrities",
+        "名人义",
+        "复数"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She became a ____ after appearing on the TV show.",
+      "answer": "celebrity",
+      "distractors": [
+        {
+          "word": "personality",
+          "why_wrong": "personality 也可，但 become a celebrity 更常见"
+        },
+        {
+          "word": "character",
+          "why_wrong": "character 不是名人"
+        },
+        {
+          "word": "hero",
+          "why_wrong": "hero 是英雄，不是名人"
+        }
+      ],
+      "grading": [
+        "become a celebrity 搭配",
+        "名词单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你在机场看到一个很有名的电影明星。用 celebrity 写一句英文。",
+      "answer": "I saw a famous celebrity at the airport.",
+      "distractors": [],
+      "grading": [
+        "使用 celebrity",
+        "句子自然",
+        "名人义"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

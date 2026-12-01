@@ -1,0 +1,164 @@
+{
+  "headword": "resource",
+  "pos_forms": [
+    {
+      "form": "resources",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈsɔːs/",
+    "amE": "/ˈriːsɔːrs/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "communication and records",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a useful or valuable possession or quality of a country, organization, or person",
+      "definition_zh": "资源（可利用的财力、物力、人力等）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "natural resources",
+          "limited resources",
+          "human resources"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Water is one of our most valuable natural resources.",
+          "zh": "水是我们最宝贵的自然资源之一。",
+          "context": "环境"
+        },
+        {
+          "en": "The company does not have the resources to complete the project.",
+          "zh": "公司没有足够的资源完成这个项目。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "natural resources",
+        "limited resources",
+        "human resources",
+        "financial resources"
+      ],
+      "translation_type": "等义词",
+      "note": "resource 通常指可利用的资源，常用复数。和 source 不同：source 是来源出处，resource 是可被利用的资源。",
+      "memory": {
+        "core_image": "仓库里整齐摆放的可用物资。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "something that can be used to help you achieve something, especially in education or work",
+      "definition_zh": "资料、资源（帮助学习或工作的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "online resources",
+          "teaching resources",
+          "a useful resource"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The library provides many online resources for students.",
+          "zh": "图书馆为学生提供很多在线资源。",
+          "context": "教育"
+        },
+        {
+          "en": "This website is a useful resource for learning English.",
+          "zh": "这个网站是学习英语的有用资源。",
+          "context": "学习"
+        }
+      ],
+      "chunks": [
+        "online resources",
+        "teaching resources",
+        "a useful resource"
+      ],
+      "translation_type": "近义词",
+      "note": "学习/工作语境里 resource 常指资料、工具、网站等可利用资源。a useful resource 比 a useful source 更常见。",
+      "memory": {
+        "core_image": "电脑屏幕上打开的一堆学习资料链接。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "可以拿来用的储备和工具。",
+    "mnemonic": {
+      "text": "re（再）+ source（来源）：可以反复从中取用的来源，就是资源。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "asset",
+        "supply",
+        "material",
+        "source"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "resourceful",
+        "resourcefulness"
+      ],
+      "root_affix": "re- + source"
+    },
+    "contrast": [
+      {
+        "with": "source",
+        "sense_id": "s1",
+        "distinction": "source 是来源、出处（source of information）；resource 是可利用的资源（natural resources, online resources）。消息有 source，图书馆有 resources。",
+        "l1_interference": "*The internet is a major resource of information.* → The internet is a major source of information."
+      },
+      {
+        "with": "material",
+        "sense_id": "s2",
+        "distinction": "material 常指具体材料或学习材料（teaching materials）；resource 范围更广，可包括人力、资金、工具、信息等。教材是 materials，图书馆、网站、资金都可算 resources。",
+        "l1_interference": "*The library provides many online materials.*（也可，但）→ The library provides many online resources."
+      },
+      {
+        "with": "asset",
+        "sense_id": "s1",
+        "distinction": "asset 多指有价值的资产、优势（financial assets, an asset to the team）；resource 强调可利用来完成目标的资源。人是 human resources，也可以是 an asset to the company，但语气不同。",
+        "l1_interference": "*Water is a valuable natural asset.* → Water is a valuable natural resource."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+4+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "headword": "penalty",
+  "pos_forms": [
+    {
+      "form": "penalties",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈpenəlti/",
+    "amE": "/ˈpenəlti/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "rules and authority",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a punishment for breaking a law, rule, or contract",
+      "definition_zh": "惩罚、处罚（违法或违约的后果）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "pay a penalty",
+          "the penalty for",
+          "face a penalty",
+          "heavy penalty"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The penalty for speeding can be a heavy fine.",
+          "zh": "超速的处罚可能是高额罚款。",
+          "context": "法律"
+        },
+        {
+          "en": "There is a penalty for paying the loan back early.",
+          "zh": "提前还贷要支付违约金。",
+          "context": "金融"
+        }
+      ],
+      "chunks": [
+        "pay a penalty",
+        "the penalty for",
+        "a heavy penalty",
+        "face a penalty"
+      ],
+      "translation_type": "近义词",
+      "note": "penalty 是广义的惩罚/处罚，可以是罚款、监禁、扣分等。fine 特指金钱罚款，是 penalty 的一种。合同违约金也常用 penalty。",
+      "memory": {
+        "core_image": "违规后收到的处罚通知。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a chance to kick or hit the ball to score a goal, given because the other team has broken a rule",
+      "definition_zh": "点球、罚球（体育比赛）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "take a penalty",
+          "penalty kick",
+          "miss a penalty"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He scored from a penalty in the final minute.",
+          "zh": "他在最后一分钟罚进点球得分。",
+          "context": "体育"
+        },
+        {
+          "en": "The goalkeeper saved the penalty.",
+          "zh": "守门员扑出了点球。",
+          "context": "体育"
+        }
+      ],
+      "chunks": [
+        "take a penalty",
+        "penalty kick",
+        "miss a penalty",
+        "score a penalty"
+      ],
+      "translation_type": "等义词",
+      "note": "体育语境中 penalty 指因犯规获得的罚球/点球。足球里 penalty kick 常简称 penalty。",
+      "memory": {
+        "core_image": "足球场上罚点球的瞬间。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "犯规后付出的代价——罚款或罚球。",
+    "mnemonic": {
+      "text": "penal（刑罚的）+ -ty：与惩罚相关的东西。违反规则就有 penalty，球场上犯规也是 penalty。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "punishment",
+        "fine",
+        "sanction"
+      ],
+      "antonyms": [
+        "reward"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "penalize",
+        "penal"
+      ],
+      "root_affix": "拉丁 poena（惩罚）+ -alty"
+    },
+    "contrast": [
+      {
+        "with": "fine",
+        "sense_id": "s1",
+        "distinction": "fine 特指金钱罚款；penalty 是更广的惩罚，可以是罚款、监禁、扣分、违约金等。交罚款是 pay a fine，违约处罚是 pay a penalty。",
+        "l1_interference": "*He had to pay a penalty for parking wrong.*（可，但具体金额）→ He had to pay a fine for parking in the wrong place."
+      },
+      {
+        "with": "punishment",
+        "sense_id": "s1",
+        "distinction": "punishment 是泛称惩罚（父母惩罚孩子、法律惩罚罪犯）；penalty 更常指规则/法律规定的具体处罚。孩子犯错受 punishment，违章受 penalty。",
+        "l1_interference": "*The punishment for speeding is a fine.*（可，但）→ The penalty for speeding is a fine."
+      },
+      {
+        "with": "reward",
+        "sense_id": "s1",
+        "distinction": "reward 是奖励，与 penalty（惩罚）相反。规则有 rewards and penalties。",
+        "l1_interference": "*He got a penalty for good behavior.* → He got a reward for good behavior."
+      },
+      {
+        "with": "foul",
+        "sense_id": "s2",
+        "distinction": "foul 是犯规动作；penalty 是犯规后判给的点球/罚球处罚。球员 commit a foul，裁判 award a penalty。",
+        "l1_interference": "*He scored from a foul.* -> He scored from a penalty."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+3+3+4+2+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

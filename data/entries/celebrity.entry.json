@@ -1,0 +1,122 @@
+{
+  "headword": "celebrity",
+  "pos_forms": [
+    {
+      "form": "celebrities",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/səˈlebrəti/",
+    "amE": "/səˈlebrəti/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "people and qualities",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a famous person, especially in entertainment, sport, or media",
+      "definition_zh": "名人、明星",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a famous celebrity",
+          "TV celebrity",
+          "celebrity culture"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The hotel is popular with celebrities.",
+          "zh": "这家酒店很受名人欢迎。",
+          "context": "日常"
+        },
+        {
+          "en": "She became a celebrity after appearing on the TV show.",
+          "zh": "她在上了电视节目后成了名人。",
+          "context": "媒体"
+        }
+      ],
+      "chunks": [
+        "a famous celebrity",
+        "celebrity culture",
+        "become a celebrity"
+      ],
+      "translation_type": "近义词",
+      "note": "celebrity 泛指名人，尤指娱乐、体育、媒体界。比 personality 范围更广；personality 常特指电视/媒体上的风云人物。",
+      "memory": {
+        "core_image": "红毯上的明星被闪光灯包围。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "聚光灯下被众人关注的名人。",
+    "mnemonic": {
+      "text": "celebr（庆祝、出名）+ -ity：被人庆祝、关注的人，就是名人 celebrity。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "star",
+        "personality",
+        "famous person"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "celebrate",
+        "celebrated"
+      ],
+      "root_affix": "celeber（著名的）+ -ity"
+    },
+    "contrast": [
+      {
+        "with": "personality",
+        "sense_id": "s1",
+        "distinction": "celebrity 泛指各领域名人（电影明星、歌手、运动员）；personality 常指电视/广播/媒体上有个人风格的名人（TV personality）。celebrity 更常用、更广。",
+        "l1_interference": "*He is a TV celebrity.*（可，但）→ He is a TV personality."
+      },
+      {
+        "with": "star",
+        "sense_id": "s1",
+        "distinction": "star 常指演艺界或体育界明星（movie star, football star）；celebrity 更广，也包括网红、公众人物。star 更强调耀眼，celebrity 更强调出名。",
+        "l1_interference": "*She is a social media star.*（也可，但）→ She is a social media celebrity/influencer."
+      },
+      {
+        "with": "fame",
+        "sense_id": "s1",
+        "distinction": "celebrity 可以指人（a celebrity）也可指名望；fame 只指名望、名气（achieve fame）。人是 celebrity，名气是 fame。",
+        "l1_interference": "*He achieved celebrity.*（可，但较少见）→ He achieved fame. / He became a celebrity."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+3+4+3+2+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

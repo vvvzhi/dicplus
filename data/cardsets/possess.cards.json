@@ -1,0 +1,71 @@
+{
+  "headword": "possess",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "你必须「持有」有效护照才能入境。正式表达拥有/持有用哪个词？",
+      "answer": "possess",
+      "distractors": [
+        {
+          "word": "own",
+          "why_wrong": "own 强调所有权，持有护照正式语境用 possess 更合适"
+        },
+        {
+          "word": "have",
+          "why_wrong": "have 也可，但正式规定常用 possess"
+        },
+        {
+          "word": "hold",
+          "why_wrong": "hold 也可，但 possess 在正式语境更强调具有/持有"
+        }
+      ],
+      "grading": [
+        "是否答出 possess",
+        "possess a passport 搭配",
+        "正式语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ great artistic talent.",
+      "answer": "possesses",
+      "distractors": [
+        {
+          "word": "owns",
+          "why_wrong": "owns talent 不自然，抽象品质用 possesses"
+        },
+        {
+          "word": "holds",
+          "why_wrong": "holds talent 不自然"
+        },
+        {
+          "word": "gets",
+          "why_wrong": "gets 不是拥有"
+        }
+      ],
+      "grading": [
+        "possesses 第三人称单数",
+        "possess talent 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：招聘广告要求应聘者具备良好的沟通能力。用 possess 写一句英文。",
+      "answer": "Candidates must possess good communication skills.",
+      "distractors": [],
+      "grading": [
+        "使用 possess",
+        "possess skills 搭配",
+        "正式语境"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
