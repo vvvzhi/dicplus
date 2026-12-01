@@ -1,0 +1,166 @@
+{
+  "headword": "property",
+  "pos_forms": [
+    {
+      "form": "properties",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈprɒpəti/",
+    "amE": "/ˈprɑːpərti/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "money and business",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a building, piece of land, or both together that someone owns",
+      "definition_zh": "房产、地产、物业",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "buy property",
+          "property prices",
+          "private property"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Property prices in the city have risen sharply.",
+          "zh": "这座城市的房价大幅上涨。",
+          "context": "新闻"
+        },
+        {
+          "en": "He owns several properties in the south of France.",
+          "zh": "他在法国南部拥有几处房产。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "buy property",
+        "property prices",
+        "private property",
+        "property market"
+      ],
+      "translation_type": "近义词",
+      "note": "property 指房产、地产等不动产，作“房产”时通常不可数（buy property），指多处房产时可数（several properties）。",
+      "memory": {
+        "core_image": "一栋带院子的房子和地契。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a quality or characteristic that something has",
+      "definition_zh": "特性、性质、属性",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "chemical properties",
+          "physical properties",
+          "a property of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Scientists studied the chemical properties of the new material.",
+          "zh": "科学家研究了这种新材料的化学特性。",
+          "context": "科学"
+        },
+        {
+          "en": "Patience is a valuable property in a teacher.",
+          "zh": "耐心是教师宝贵的品质。",
+          "context": "教育"
+        }
+      ],
+      "chunks": [
+        "chemical properties",
+        "physical properties",
+        "a property of",
+        "healing properties"
+      ],
+      "translation_type": "近义词",
+      "note": "property 也可指事物的特性、性质（chemical/physical properties），或人的品质。与 quality 近义，但 property 更偏科学/正式。",
+      "memory": {
+        "core_image": "实验室里记录材料特性的表格。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "属于自己的房产，或事物固有的特性。",
+    "mnemonic": {
+      "text": "proper（自己的）+ -ty（名词）→ 属于自己的东西：property（财产）；事物“自己的”特点：property（特性）。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "estate",
+        "asset",
+        "quality",
+        "characteristic"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "proper",
+        "propertied"
+      ],
+      "root_affix": "拉丁 proprietas（所有权）"
+    },
+    "contrast": [
+      {
+        "with": "asset",
+        "sense_id": "s1",
+        "distinction": "asset 指资产，强调有经济价值、可用于抵债或增值（company assets）；property 指房产、地产等具体不动产。房子是 property，也是 asset。",
+        "l1_interference": "*The company sold some properties to pay its debts.*（可，但会计语境常用 assets）-> The company sold some assets to pay its debts."
+      },
+      {
+        "with": "quality",
+        "sense_id": "s2",
+        "distinction": "quality 更泛，可指质量或品质（good quality, personal qualities）；property 更偏科学/正式的“特性、性质”（chemical properties）。",
+        "l1_interference": "*We studied the chemical qualities of the material.* -> We studied the chemical properties of the material."
+      },
+      {
+        "with": "estate",
+        "sense_id": "s1",
+        "distinction": "estate 常指大片地产/庄园，或遗产（real estate 房地产）；property 更通用，可指一套房、一块地。",
+        "l1_interference": "*He bought a small estate in the city.*（若指一套公寓）-> He bought a small property in the city."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+3+3+3+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "suspicion",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "警方「怀疑」他与案件有关。认为某人做了错事的猜疑用哪个名词？",
+      "answer": "suspicion",
+      "distractors": [
+        {
+          "word": "doubt",
+          "why_wrong": "doubt 偏不确定，suspicion 更指向做错事"
+        },
+        {
+          "word": "suspect",
+          "why_wrong": "suspect 是动词/嫌疑人，不是这种感觉"
+        },
+        {
+          "word": "trust",
+          "why_wrong": "trust 方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 suspicion",
+        "suspicion that/of 搭配",
+        "猜疑义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "His strange behavior aroused ____ among his colleagues.",
+      "answer": "suspicion",
+      "distractors": [
+        {
+          "word": "doubt",
+          "why_wrong": "arouse doubt 也可，但此处强调对人有问题"
+        },
+        {
+          "word": "trust",
+          "why_wrong": "方向相反"
+        },
+        {
+          "word": "believe",
+          "why_wrong": "词性不对"
+        }
+      ],
+      "grading": [
+        "arouse suspicion 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你描述邻居行为古怪，引起大家猜疑。用 suspicion 写一句英文。",
+      "answer": "His odd behavior raised suspicion among the neighbors.",
+      "distractors": [],
+      "grading": [
+        "使用 suspicion",
+        "raise suspicion 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她脸上似乎有「一丝」笑意。书面语中表示隐约一点用哪个词？",
+      "answer": "suspicion",
+      "distractors": [
+        {
+          "word": "doubt",
+          "why_wrong": "a doubt of a smile 不地道"
+        },
+        {
+          "word": "hint",
+          "why_wrong": "a hint of 也可，但此处考查 suspicion"
+        },
+        {
+          "word": "touch",
+          "why_wrong": "a touch of 也可，但书面语常用 suspicion"
+        }
+      ],
+      "grading": [
+        "是否答出 suspicion",
+        "a suspicion of 搭配",
+        "一丝义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He spoke without a ____ of irony.",
+      "answer": "suspicion",
+      "distractors": [
+        {
+          "word": "doubt",
+          "why_wrong": "without a doubt of irony 不地道"
+        },
+        {
+          "word": "hint",
+          "why_wrong": "without a hint of 也可，但此处考查 suspicion"
+        },
+        {
+          "word": "trust",
+          "why_wrong": "trust 语义不符"
+        }
+      ],
+      "grading": [
+        "without a suspicion of 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你写她语气里没有半点不耐烦。用 suspicion 写一句英文。",
+      "answer": "She spoke without a suspicion of impatience.",
+      "distractors": [],
+      "grading": [
+        "使用 suspicion",
+        "without a suspicion of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

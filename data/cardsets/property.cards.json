@@ -1,0 +1,136 @@
+{
+  "headword": "property",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这座城市的「房价」大幅上涨。房产/地产用哪个词？",
+      "answer": "property",
+      "distractors": [
+        {
+          "word": "asset",
+          "why_wrong": "asset 是资产，房价常用 property prices"
+        },
+        {
+          "word": "house",
+          "why_wrong": "house 只是房子，不涵盖地产"
+        },
+        {
+          "word": "estate",
+          "why_wrong": "estate 常指大片地产或遗产"
+        }
+      ],
+      "grading": [
+        "是否答出 property",
+        "property prices 搭配",
+        "房产义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He owns several ____ in the south of France.",
+      "answer": "properties",
+      "distractors": [
+        {
+          "word": "assets",
+          "why_wrong": "assets 也可，但具体房产用 properties"
+        },
+        {
+          "word": "houses",
+          "why_wrong": "houses 只是房子，properties 更正式"
+        },
+        {
+          "word": "estates",
+          "why_wrong": "estates 指大片地产"
+        }
+      ],
+      "grading": [
+        "properties 复数",
+        "own properties 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你提醒租客不要损坏房东的财物。用 property 写一句英文。",
+      "answer": "Tenants must not damage the landlord's property.",
+      "distractors": [],
+      "grading": [
+        "使用 property",
+        "句子自然",
+        "财产义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "科学家研究了这种新材料的化学「特性」。科学语境的性质用哪个词？",
+      "answer": "properties",
+      "distractors": [
+        {
+          "word": "qualities",
+          "why_wrong": "qualities 也可，但 scientific/chemical properties 更准确"
+        },
+        {
+          "word": "features",
+          "why_wrong": "features 是特征，不如 properties 正式"
+        },
+        {
+          "word": "characters",
+          "why_wrong": "characters 不表示材料特性"
+        }
+      ],
+      "grading": [
+        "是否答出 properties",
+        "chemical properties 搭配",
+        "特性义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Patience is a valuable ____ in a teacher.",
+      "answer": "property",
+      "distractors": [
+        {
+          "word": "quality",
+          "why_wrong": "quality 更常用于人的品质，此处考查 property"
+        },
+        {
+          "word": "feature",
+          "why_wrong": "feature 不用于人的品质"
+        },
+        {
+          "word": "asset",
+          "why_wrong": "asset 也可，但 property 是“品质”义"
+        }
+      ],
+      "grading": [
+        "property 品质义",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说明这种草药有治疗特性。用 property 写一句英文。",
+      "answer": "The herb has healing properties.",
+      "distractors": [],
+      "grading": [
+        "使用 property",
+        "healing properties 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

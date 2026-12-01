@@ -1,0 +1,168 @@
+{
+  "headword": "loss",
+  "pos_forms": [
+    {
+      "form": "losses",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/lɒs/",
+    "amE": "/lɔːs/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "change and result",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the fact of no longer having something, or of having less of it than before",
+      "definition_zh": "失去、丧失、损失",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "loss of",
+          "job loss",
+          "memory loss"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The loss of his job hit him very hard.",
+          "zh": "失业对他打击很大。",
+          "context": "职场"
+        },
+        {
+          "en": "Memory loss can be a sign of illness.",
+          "zh": "记忆力丧失可能是疾病的征兆。",
+          "context": "健康"
+        }
+      ],
+      "chunks": [
+        "loss of",
+        "job loss",
+        "memory loss",
+        "sense of loss"
+      ],
+      "translation_type": "近义词",
+      "note": "loss 指失去某人/某物或失去带来的损失。loss of job/memory/blood。与 lose（动词）区分：a loss / to lose。",
+      "memory": {
+        "core_image": "手里原本有的东西不见了。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "money that a business loses; the state of losing money",
+      "definition_zh": "亏损、赔钱",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "make a loss",
+          "at a loss",
+          "net loss"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company made a loss of three million dollars.",
+          "zh": "这家公司亏损了三百万美元。",
+          "context": "商业"
+        },
+        {
+          "en": "The store was sold at a loss.",
+          "zh": "这家店亏本出售了。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "make a loss",
+        "at a loss",
+        "net loss",
+        "operating loss"
+      ],
+      "translation_type": "近义词",
+      "note": "loss 在商业上与 profit 相对：make a profit / make a loss。at a loss 还可表示“不知所措”。",
+      "memory": {
+        "core_image": "账本上红色的亏损数字。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "失去，或账上亏了。",
+    "mnemonic": {
+      "text": "lose（动词）→ loss（名词）。注意拼写：loss 双 s，lose 单 s。与 profit 相对。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "damage",
+        "deficit",
+        "decline"
+      ],
+      "antonyms": [
+        "gain",
+        "profit",
+        "win"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "lose",
+        "lost"
+      ],
+      "root_affix": "lose + -s（名词）"
+    },
+    "contrast": [
+      {
+        "with": "profit",
+        "sense_id": "s2",
+        "distinction": "profit 是盈利，loss 是亏损，商业上反义。make a profit / make a loss。",
+        "l1_interference": "*The company made a loss of one million, so it was profitable.* -> The company made a loss of one million, so it was not profitable."
+      },
+      {
+        "with": "lose",
+        "sense_id": "s1",
+        "distinction": "loss 是名词，lose 是动词。a big loss / lose a lot。别说 a big lose。",
+        "l1_interference": "*It was a big lose for the team.* -> It was a big loss for the team."
+      },
+      {
+        "with": "damage",
+        "sense_id": "s1",
+        "distinction": "damage 指物品/财产被损坏；loss 指失去（人、物、能力）或损失。the loss of a friend 不能换成 damage。",
+        "l1_interference": "*The damage of his job was hard.* -> The loss of his job was hard."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+3+4+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "believe",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我「相信」他说的是真话。相信某事是真的用哪个词？",
+      "answer": "believe",
+      "distractors": [
+        {
+          "word": "trust",
+          "why_wrong": "trust 侧重信任某人可靠，信话常用 believe"
+        },
+        {
+          "word": "think",
+          "why_wrong": "think 更泛，不强调认定为真"
+        },
+        {
+          "word": "doubt",
+          "why_wrong": "doubt 方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 believe",
+        "believe that 搭配",
+        "相信义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Nobody ____ her story at first.",
+      "answer": "believed",
+      "distractors": [
+        {
+          "word": "trusted",
+          "why_wrong": "trusted her story 不如 believed 自然"
+        },
+        {
+          "word": "thought",
+          "why_wrong": "thought her story 不地道"
+        },
+        {
+          "word": "doubted",
+          "why_wrong": "doubted 方向相反"
+        }
+      ],
+      "grading": [
+        "believe sth 搭配",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：朋友说他昨天见到了明星，你不信。用 believe 写一句英文。",
+      "answer": "I can't believe you met a celebrity yesterday.",
+      "distractors": [],
+      "grading": [
+        "使用 believe",
+        "can't believe 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「据信」她现在住在加拿大。新闻中表示“被认为”用哪个词？",
+      "answer": "believed",
+      "distractors": [
+        {
+          "word": "thought",
+          "why_wrong": "is thought to 也可，但 is believed to 更正式"
+        },
+        {
+          "word": "said",
+          "why_wrong": "is said to 是“据说”，不是“据信”"
+        },
+        {
+          "word": "known",
+          "why_wrong": "is known to 是“众所周知”"
+        }
+      ],
+      "grading": [
+        "是否答出 believed",
+        "be believed to 搭配",
+        "认为义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I ____ the meeting starts at nine.",
+      "answer": "believe",
+      "distractors": [
+        {
+          "word": "think",
+          "why_wrong": "think 也可，但此处考查 believe"
+        },
+        {
+          "word": "trust",
+          "why_wrong": "trust 不接 that 从句表示认为"
+        },
+        {
+          "word": "doubt",
+          "why_wrong": "doubt 语义相反"
+        }
+      ],
+      "grading": [
+        "believe that 搭配",
+        "动词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你听说这家公司可能被收购，但还不确定。用 believe 写一句英文。",
+      "answer": "I believe the company may be sold next year.",
+      "distractors": [],
+      "grading": [
+        "使用 believe",
+        "句子自然",
+        "料想义"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "loss",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「失去」工作对他打击很大。名词“失去/损失”用哪个词？",
+      "answer": "loss",
+      "distractors": [
+        {
+          "word": "lose",
+          "why_wrong": "lose 是动词，这里需要名词"
+        },
+        {
+          "word": "damage",
+          "why_wrong": "damage 指物品损坏，不是失去工作"
+        },
+        {
+          "word": "lack",
+          "why_wrong": "lack 是缺乏，不是失去"
+        }
+      ],
+      "grading": [
+        "是否答出 loss",
+        "loss of 搭配",
+        "失去义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Memory ____ can be a sign of illness.",
+      "answer": "loss",
+      "distractors": [
+        {
+          "word": "lose",
+          "why_wrong": "lose 是动词，不能作名词修饰"
+        },
+        {
+          "word": "lack",
+          "why_wrong": "memory lack 不地道"
+        },
+        {
+          "word": "damage",
+          "why_wrong": "memory damage 不如 memory loss 常见"
+        }
+      ],
+      "grading": [
+        "memory loss 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你安慰朋友，说失去亲人很难接受。用 loss 写一句英文。",
+      "answer": "The loss of a family member is very hard to accept.",
+      "distractors": [],
+      "grading": [
+        "使用 loss",
+        "loss of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这家公司「亏损」了三百万美元。商业亏损用哪个名词？",
+      "answer": "loss",
+      "distractors": [
+        {
+          "word": "lose",
+          "why_wrong": "lose 是动词"
+        },
+        {
+          "word": "profit",
+          "why_wrong": "profit 是盈利，方向相反"
+        },
+        {
+          "word": "cost",
+          "why_wrong": "cost 是成本，不是亏损"
+        }
+      ],
+      "grading": [
+        "是否答出 loss",
+        "make a loss 搭配",
+        "亏损义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The store was sold at a ____.",
+      "answer": "loss",
+      "distractors": [
+        {
+          "word": "lose",
+          "why_wrong": "lose 是动词"
+        },
+        {
+          "word": "profit",
+          "why_wrong": "at a profit 是赚钱，方向相反"
+        },
+        {
+          "word": "cost",
+          "why_wrong": "at a cost 语义不同"
+        }
+      ],
+      "grading": [
+        "at a loss 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你报道工厂今年出现经营亏损。用 loss 写一句英文。",
+      "answer": "The factory reported an operating loss this year.",
+      "distractors": [],
+      "grading": [
+        "使用 loss",
+        "operating loss 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

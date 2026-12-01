@@ -1,0 +1,173 @@
+{
+  "headword": "rich",
+  "pos_forms": [
+    {
+      "form": "richer",
+      "tag": "comp"
+    },
+    {
+      "form": "richest",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rɪtʃ/",
+    "amE": "/rɪtʃ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "money and business",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "having a lot of money or valuable possessions",
+      "definition_zh": "富有的、有钱的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "rich family",
+          "rich country",
+          "the rich",
+          "get rich"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He grew up in a rich family but worked hard anyway.",
+          "zh": "他在富裕家庭长大，但依然很努力。",
+          "context": "日常"
+        },
+        {
+          "en": "The rich should pay more tax.",
+          "zh": "富人应该多交税。",
+          "context": "社会"
+        }
+      ],
+      "chunks": [
+        "rich family",
+        "rich country",
+        "the rich",
+        "get rich"
+      ],
+      "translation_type": "近义词",
+      "note": "rich 指有钱、富有的，与 poor 相对。the rich 表示富人群体。wealthy 更正式。",
+      "memory": {
+        "core_image": "住大房子、拥有很多资产的人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "containing a lot of something good or useful",
+      "definition_zh": "富含……的、丰富的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "rich in",
+          "rich soil",
+          "rich source"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Oranges are rich in vitamin C.",
+          "zh": "橙子富含维生素 C。",
+          "context": "健康"
+        },
+        {
+          "en": "The region has rich soil and good weather.",
+          "zh": "这个地区土壤肥沃、气候宜人。",
+          "context": "地理"
+        }
+      ],
+      "chunks": [
+        "rich in",
+        "rich soil",
+        "rich source",
+        "rich history"
+      ],
+      "translation_type": "近义词",
+      "note": "rich 也可表示“富含……的”，常用 be rich in sth（富含某种成分）。rich history 历史悠久丰富。",
+      "memory": {
+        "core_image": "果肉里满是营养。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "钱多，或某样东西含量丰富。",
+    "mnemonic": {
+      "text": "rich 与 poor 相对。记住 be rich in（富含）：Oranges are rich in vitamin C.",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "wealthy",
+        "affluent",
+        "abundant"
+      ],
+      "antonyms": [
+        "poor",
+        "broke"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "richness",
+        "richly",
+        "enrich"
+      ],
+      "root_affix": "古英语 rice（强大的）"
+    },
+    "contrast": [
+      {
+        "with": "poor",
+        "sense_id": "s1",
+        "distinction": "rich 是富有，poor 是贫穷，反义。the rich and the poor。",
+        "l1_interference": "*He is very rich, he has no money.* -> He is very poor, he has no money."
+      },
+      {
+        "with": "wealthy",
+        "sense_id": "s1",
+        "distinction": "wealthy 更正式，强调拥有大量财富/资产；rich 更口语、范围更广。正式报告常用 wealthy families。",
+        "l1_interference": "*The report focuses on rich households.*（可，但正式文本常用 wealthy）-> The report focuses on wealthy households."
+      },
+      {
+        "with": "abundant",
+        "sense_id": "s2",
+        "distinction": "abundant 表示“大量的、充裕的”，常修饰资源、证据等；rich in 强调“富含某种成分”。The region is rich in minerals. / There is abundant rainfall.",
+        "l1_interference": "*The soil is abundant in minerals.* -> The soil is rich in minerals."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+3+1+4+2+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "injure",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "三人在撞车事故中「受伤」。事故造成的身体伤害用哪个词？",
+      "answer": "injured",
+      "distractors": [
+        {
+          "word": "hurt",
+          "why_wrong": "hurt 更口语，新闻常用 injured"
+        },
+        {
+          "word": "wounded",
+          "why_wrong": "wounded 多指刀伤/枪伤"
+        },
+        {
+          "word": "harmed",
+          "why_wrong": "harmed 更抽象，不用于事故受伤"
+        }
+      ],
+      "grading": [
+        "是否答出 injured",
+        "be injured in 搭配",
+        "受伤义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ his shoulder while lifting weights.",
+      "answer": "injured",
+      "distractors": [
+        {
+          "word": "hurt",
+          "why_wrong": "hurt 也可，但此处考查 injure"
+        },
+        {
+          "word": "wounded",
+          "why_wrong": "wounded 不用于举重受伤"
+        },
+        {
+          "word": "harmed",
+          "why_wrong": "harmed 不如 injured 具体"
+        }
+      ],
+      "grading": [
+        "injure a body part 搭配",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你报道工厂事故中有两人受伤。用 injure 写一句英文。",
+      "answer": "Two workers were injured in the factory accident.",
+      "distractors": [],
+      "grading": [
+        "使用 injure",
+        "be injured in 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

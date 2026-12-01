@@ -1,0 +1,170 @@
+{
+  "headword": "suspicion",
+  "pos_forms": [
+    {
+      "form": "suspicions",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/səˈspɪʃn/",
+    "amE": "/səˈspɪʃn/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "thinking and knowledge",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a feeling that someone has done something wrong or that something bad is true",
+      "definition_zh": "怀疑、猜疑（认为某人做了错事）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "suspicion of",
+          "under suspicion",
+          "arouse suspicion"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The police have a suspicion that he is involved.",
+          "zh": "警方怀疑他与案件有关。",
+          "context": "新闻"
+        },
+        {
+          "en": "His strange behavior aroused suspicion among his colleagues.",
+          "zh": "他的奇怪举动引起了同事的怀疑。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "suspicion of",
+        "under suspicion",
+        "arouse suspicion",
+        "on suspicion of"
+      ],
+      "translation_type": "近义词",
+      "note": "suspicion 多指怀疑某人做了错事/有罪，常带负面指向；doubt 更多是对真假、能否做到的不确定。",
+      "memory": {
+        "core_image": "盯着某个人，心里觉得他有问题。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a small amount of something that you think you have noticed",
+      "definition_zh": "一丝、一点（隐约感觉到的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a suspicion of",
+          "without a suspicion of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There was a suspicion of a smile on her face.",
+          "zh": "她脸上似乎有一丝笑意。",
+          "context": "文学"
+        },
+        {
+          "en": "He spoke without a suspicion of irony.",
+          "zh": "他说话时没有一丝讽刺意味。",
+          "context": "文学"
+        }
+      ],
+      "chunks": [
+        "a suspicion of",
+        "without a suspicion of"
+      ],
+      "translation_type": "近义词",
+      "note": "suspicion 也可表示“一丝、一点”，用于书面描写隐约的味道、笑意等。",
+      "memory": {
+        "core_image": "嘴角一闪而过的笑。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "心里觉得某人有问题，或隐约的一点。",
+    "mnemonic": {
+      "text": "sus-（下）+ spic（看）→ 从下面偷偷看，就是 suspicion（怀疑）。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "doubt",
+        "distrust",
+        "hint"
+      ],
+      "antonyms": [
+        "trust",
+        "certainty"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "suspicious",
+        "suspect"
+      ],
+      "root_affix": "拉丁 suspicere（向上看、猜疑）"
+    },
+    "contrast": [
+      {
+        "with": "doubt",
+        "sense_id": "s1",
+        "distinction": "doubt 是对真假、能否做到的不确定，偏中性；suspicion 是怀疑某人做了错事/有罪，带负面指向。",
+        "l1_interference": "*The police had a doubt about him.* -> The police had a suspicion about him."
+      },
+      {
+        "with": "suspect",
+        "sense_id": "s1",
+        "distinction": "suspect 是动词（怀疑某人）或名词（嫌疑人）；suspicion 是名词（怀疑这种感觉）。suspect sb of sth / have a suspicion that…",
+        "l1_interference": "*The police suspicion him of theft.* -> The police suspect him of theft."
+      },
+      {
+        "with": "trust",
+        "sense_id": "s1",
+        "distinction": "trust 是信任，suspicion 是猜疑，语义相反。",
+        "l1_interference": "*I have no trust in his story, I have a suspicion.* -> I have no trust in his story; I have a suspicion about it."
+      },
+      {
+        "with": "hint",
+        "sense_id": "s2",
+        "distinction": "suspicion 的“一丝”多用于书面描写隐约的味道、笑意、讽刺（without a suspicion of irony）；hint 更通用，口语书面都可（a hint of sadness）。",
+        "l1_interference": "*There was a suspicion of sadness in her voice.*（书面可，但日常更常说 hint）-> There was a hint of sadness in her voice."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+1+4+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

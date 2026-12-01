@@ -1,0 +1,180 @@
+{
+  "headword": "believe",
+  "pos_forms": [
+    {
+      "form": "believes",
+      "tag": "3sg"
+    },
+    {
+      "form": "believed",
+      "tag": "past"
+    },
+    {
+      "form": "believed",
+      "tag": "pp"
+    },
+    {
+      "form": "believing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/bɪˈliːv/",
+    "amE": "/bɪˈliːv/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "thinking and knowledge",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to think that something is true or that someone is telling the truth",
+      "definition_zh": "相信（某事是真的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "believe that",
+          "believe sb",
+          "hard to believe"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I believe that he is telling the truth.",
+          "zh": "我相信他说的是真话。",
+          "context": "日常"
+        },
+        {
+          "en": "Nobody believed her story at first.",
+          "zh": "一开始没人相信她的说法。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "believe that",
+        "believe sb",
+        "hard to believe",
+        "believe it or not"
+      ],
+      "translation_type": "近义词",
+      "note": "believe 表示相信某事是真的或某人说的是真的。believe sb = 相信某人（的话）；believe in sb = 信任/信仰某人。",
+      "memory": {
+        "core_image": "点头说“我信”。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to think that something is true or possible, without being certain",
+      "definition_zh": "认为、料想（不太确定）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "I believe so",
+          "believe sb to be",
+          "be believed to"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She is believed to be living in Canada now.",
+          "zh": "据信她现在住在加拿大。",
+          "context": "新闻"
+        },
+        {
+          "en": "I believe the meeting starts at nine.",
+          "zh": "我想会议是九点开始。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "be believed to",
+        "I believe so",
+        "believe sb to be",
+        "widely believed"
+      ],
+      "translation_type": "近义词",
+      "note": "believe 也可表示“认为、料想（不太确定）”。be believed to 是新闻常用结构：据信……。",
+      "memory": {
+        "core_image": "凭印象给出一个不确定的判断。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "心里认定是真的。",
+    "mnemonic": {
+      "text": "be + lieve（爱、信任）→ 相信。注意 believe 与 believe in 不同：believe sb 信他的话，believe in sb 信任/信赖他。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "trust",
+        "think",
+        "accept"
+      ],
+      "antonyms": [
+        "doubt",
+        "disbelieve"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "belief",
+        "believable",
+        "unbelievable"
+      ],
+      "root_affix": "古英语 gelēfan（信任）"
+    },
+    "contrast": [
+      {
+        "with": "doubt",
+        "sense_id": "s1",
+        "distinction": "believe 是相信，doubt 是怀疑，语义相反。I believe he is honest. / I doubt whether he is honest.",
+        "l1_interference": "*I doubt that he is honest, so I trust him.* -> I doubt that he is honest, so I do not trust him."
+      },
+      {
+        "with": "trust",
+        "sense_id": "s1",
+        "distinction": "believe 侧重“相信话是真的”（believe his story）；trust 侧重“信任某人可靠/会做对”（trust him with money）。",
+        "l1_interference": "*I believe him with my secrets.* -> I trust him with my secrets."
+      },
+      {
+        "with": "think",
+        "sense_id": "s2",
+        "distinction": "think 是最泛的“认为”，口语常用；believe 稍正式，且更强调“认定是真的”。I think it will rain. / I believe it will rain.",
+        "l1_interference": "*I believe the meeting starts at nine.*（可，但口语更常说 think）-> I think the meeting starts at nine."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+3+3+3+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

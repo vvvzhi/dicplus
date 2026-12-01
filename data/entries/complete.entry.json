@@ -1,0 +1,183 @@
+{
+  "headword": "complete",
+  "pos_forms": [
+    {
+      "form": "completes",
+      "tag": "3sg"
+    },
+    {
+      "form": "completed",
+      "tag": "past"
+    },
+    {
+      "form": "completed",
+      "tag": "pp"
+    },
+    {
+      "form": "completing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kəmˈpliːt/",
+    "amE": "/kəmˈpliːt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "time and sequence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to finish doing or making something, especially when it has taken a long time",
+      "definition_zh": "完成、做完（尤指耗时的事）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "complete a task",
+          "complete a form",
+          "complete the project"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please complete the form and return it to the office.",
+          "zh": "请填好表格并交回办公室。",
+          "context": "工作"
+        },
+        {
+          "en": "The team completed the project two weeks early.",
+          "zh": "团队提前两周完成了项目。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "complete a task",
+        "complete a form",
+        "complete the project",
+        "complete the work"
+      ],
+      "translation_type": "近义词",
+      "note": "complete 比 finish 正式，常用于表格、项目、任务等正式场合。complete a form 填完表格，finish lunch 吃完午饭。",
+      "memory": {
+        "core_image": "表格最后一栏也填好了。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "including everything; having all the parts; total",
+      "definition_zh": "完整的、全部的、彻底的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "complete set",
+          "complete stranger",
+          "complete with"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He is a complete stranger to me.",
+          "zh": "对我来说他完全是个陌生人。",
+          "context": "日常"
+        },
+        {
+          "en": "The museum has a complete set of these stamps.",
+          "zh": "这家博物馆有这套邮票的完整收藏。",
+          "context": "文化"
+        }
+      ],
+      "chunks": [
+        "a complete set",
+        "a complete stranger",
+        "complete with",
+        "the complete works"
+      ],
+      "translation_type": "近义词",
+      "note": "complete 作形容词表示“完整的、全部的”，也可加强语气表示“完全的”（a complete stranger 完全陌生的人）。whole 更强调一个整体。",
+      "memory": {
+        "core_image": "一套拼图一块不缺。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "事情做完，或东西一点不缺。",
+    "mnemonic": {
+      "text": "com-（完全）+ plete（填满）→ 填满了就是 complete（完成/完整）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "finish",
+        "whole",
+        "entire",
+        "total"
+      ],
+      "antonyms": [
+        "incomplete",
+        "partial",
+        "begin"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "completely",
+        "completion",
+        "incomplete"
+      ],
+      "root_affix": "拉丁 complere（填满）"
+    },
+    "contrast": [
+      {
+        "with": "finish",
+        "sense_id": "s1",
+        "distinction": "finish 是日常用词（finish lunch, finish homework）；complete 更正式，多用于表格、项目、任务（complete a form/project）。",
+        "l1_interference": "*Please finish this form and sign it.*（也可，但正式表格常用 complete）-> Please complete this form and sign it."
+      },
+      {
+        "with": "whole",
+        "sense_id": "s2",
+        "distinction": "whole 强调“整个的、一个整体的全部”（the whole day, the whole family）；complete 强调“完整的、不缺部分”，也可表示“彻底的”。",
+        "l1_interference": "*I spent the complete day at home.* -> I spent the whole day at home."
+      },
+      {
+        "with": "completely",
+        "sense_id": "s2",
+        "distinction": "complete 是形容词/动词，completely 是副词。a complete stranger（形容词）/ completely wrong（副词）。",
+        "l1_interference": "*He is completely stranger to me.* -> He is a complete stranger to me."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+4+2+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

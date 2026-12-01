@@ -1,0 +1,136 @@
+{
+  "headword": "rich",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他在「富裕」家庭长大。有钱的、富有的用哪个词？",
+      "answer": "rich",
+      "distractors": [
+        {
+          "word": "wealthy",
+          "why_wrong": "wealthy 也可，但更正式，日常用 rich"
+        },
+        {
+          "word": "poor",
+          "why_wrong": "poor 方向相反"
+        },
+        {
+          "word": "high",
+          "why_wrong": "high family 不表示富有"
+        }
+      ],
+      "grading": [
+        "是否答出 rich",
+        "rich family 搭配",
+        "富有义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ should pay more tax.",
+      "answer": "rich",
+      "distractors": [
+        {
+          "word": "wealthy",
+          "why_wrong": "the wealthy 也可，但 the rich 更常见"
+        },
+        {
+          "word": "poor",
+          "why_wrong": "方向相反"
+        },
+        {
+          "word": "money",
+          "why_wrong": "the money 语法不对"
+        }
+      ],
+      "grading": [
+        "the rich 搭配",
+        "名词化用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你描述一位白手起家的富人。用 rich 写一句英文。",
+      "answer": "He became rich by starting his own business.",
+      "distractors": [],
+      "grading": [
+        "使用 rich",
+        "become rich 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "橙子「富含」维生素 C。表示某物富含某成分用哪个短语？",
+      "answer": "rich",
+      "distractors": [
+        {
+          "word": "full",
+          "why_wrong": "full of 也可，但 rich in 更常用于营养成分"
+        },
+        {
+          "word": "abundant",
+          "why_wrong": "abundant in 不如 rich in 常见"
+        },
+        {
+          "word": "strong",
+          "why_wrong": "strong in 不表示富含"
+        }
+      ],
+      "grading": [
+        "是否答出 rich",
+        "be rich in 搭配",
+        "富含义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The region has ____ soil and good weather.",
+      "answer": "rich",
+      "distractors": [
+        {
+          "word": "wealthy",
+          "why_wrong": "wealthy soil 不地道"
+        },
+        {
+          "word": "abundant",
+          "why_wrong": "abundant soil 不如 rich soil 常见"
+        },
+        {
+          "word": "full",
+          "why_wrong": "full soil 不地道"
+        }
+      ],
+      "grading": [
+        "rich soil 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你介绍这座城市历史悠久。用 rich 写一句英文。",
+      "answer": "The city has a rich history and culture.",
+      "distractors": [],
+      "grading": [
+        "使用 rich",
+        "rich history 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

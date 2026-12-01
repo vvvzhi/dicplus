@@ -1,0 +1,139 @@
+{
+  "headword": "injure",
+  "pos_forms": [
+    {
+      "form": "injures",
+      "tag": "3sg"
+    },
+    {
+      "form": "injured",
+      "tag": "past"
+    },
+    {
+      "form": "injured",
+      "tag": "pp"
+    },
+    {
+      "form": "injuring",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈɪndʒə(r)/",
+    "amE": "/ˈɪndʒər/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "change and result",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to hurt someone or a part of the body, especially in an accident or attack",
+      "definition_zh": "使受伤、伤害（尤指事故或袭击造成）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "be injured in",
+          "injure sb",
+          "seriously injured"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Three people were injured in the crash.",
+          "zh": "三人在撞车事故中受伤。",
+          "context": "新闻"
+        },
+        {
+          "en": "He injured his shoulder while lifting weights.",
+          "zh": "他举重时伤了肩膀。",
+          "context": "体育"
+        }
+      ],
+      "chunks": [
+        "be injured in",
+        "injure sb",
+        "seriously injured",
+        "injure yourself"
+      ],
+      "translation_type": "近义词",
+      "note": "injure 比 hurt 正式，多指事故、暴力造成的身体伤害，常见于新闻/医疗语境（be injured in an accident）。hurt 更口语，也可指疼痛、情感受伤。",
+      "memory": {
+        "core_image": "事故现场被抬上担架的人。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "事故让身体受伤。",
+    "mnemonic": {
+      "text": "in-（进入）+ jur（法律/伤害）→ 受到伤害。injure 常见于 news：three people injured。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "hurt",
+        "wound",
+        "harm"
+      ],
+      "antonyms": [
+        "heal",
+        "cure"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "injury",
+        "injured"
+      ],
+      "root_affix": "拉丁 injuria（不公、伤害）"
+    },
+    "contrast": [
+      {
+        "with": "hurt",
+        "sense_id": "s1",
+        "distinction": "hurt 更口语，可指身体疼痛或情感受伤（my leg hurts, hurt my feelings）；injure 更正式，多指事故/暴力造成的身体伤害（injured in the crash）。",
+        "l1_interference": "*My leg injures.* -> My leg hurts."
+      },
+      {
+        "with": "wound",
+        "sense_id": "s1",
+        "distinction": "wound 多指刀伤、枪伤等开放性伤口，也可指情感创伤；injure 泛指身体受伤，不一定有伤口。",
+        "l1_interference": "*He was wounded in a car accident.*（通常说 injured）-> He was injured in a car accident."
+      },
+      {
+        "with": "harm",
+        "sense_id": "s1",
+        "distinction": "harm 更抽象，指造成损害/危害（harm your health/reputation）；injure 更具体，指身体受伤。",
+        "l1_interference": "*Smoking injures your health.*（可，但更常 harm）-> Smoking harms your health."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+3+4+3+3+1)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

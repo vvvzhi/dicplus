@@ -1,0 +1,136 @@
+{
+  "headword": "seriously",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "两名工人在事故中受了「重伤」。正式描述伤情严重用哪个词？",
+      "answer": "seriously",
+      "distractors": [
+        {
+          "word": "badly",
+          "why_wrong": "badly 也可，但新闻/正式描述常用 seriously"
+        },
+        {
+          "word": "hard",
+          "why_wrong": "hard injured 不地道"
+        },
+        {
+          "word": "heavy",
+          "why_wrong": "heavy injured 不地道"
+        }
+      ],
+      "grading": [
+        "是否答出 seriously",
+        "seriously injured 搭配",
+        "严重义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The building was ____ damaged by the fire.",
+      "answer": "seriously",
+      "distractors": [
+        {
+          "word": "badly",
+          "why_wrong": "badly 也可，但正式描述常用 seriously"
+        },
+        {
+          "word": "hard",
+          "why_wrong": "hard damaged 不地道"
+        },
+        {
+          "word": "strongly",
+          "why_wrong": "strongly 不修饰 damaged"
+        }
+      ],
+      "grading": [
+        "seriously damaged 搭配",
+        "副词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你报道洪水严重破坏了道路。用 seriously 写一句英文。",
+      "answer": "The floods seriously damaged the roads in the area.",
+      "distractors": [],
+      "grading": [
+        "使用 seriously",
+        "seriously damage 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "你真的在「认真」考虑辞职吗？表示不是开玩笑用哪个词？",
+      "answer": "seriously",
+      "distractors": [
+        {
+          "word": "hard",
+          "why_wrong": "hard 表示努力，不表示认真考虑"
+        },
+        {
+          "word": "badly",
+          "why_wrong": "badly 不表示认真"
+        },
+        {
+          "word": "strongly",
+          "why_wrong": "strongly consider 也可，但 seriously 更常表示认真"
+        }
+      ],
+      "grading": [
+        "是否答出 seriously",
+        "seriously consider 搭配",
+        "认真义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "You should take this warning ____.",
+      "answer": "seriously",
+      "distractors": [
+        {
+          "word": "hard",
+          "why_wrong": "take it hard 意思不同"
+        },
+        {
+          "word": "badly",
+          "why_wrong": "take it badly 是反应差"
+        },
+        {
+          "word": "serious",
+          "why_wrong": "serious 是形容词，不能用在这里"
+        }
+      ],
+      "grading": [
+        "take sth seriously 搭配",
+        "副词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你请同事认真对待客户投诉。用 seriously 写一句英文。",
+      "answer": "We need to take customer complaints seriously.",
+      "distractors": [],
+      "grading": [
+        "使用 seriously",
+        "take sth seriously 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

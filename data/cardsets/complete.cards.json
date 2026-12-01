@@ -1,0 +1,136 @@
+{
+  "headword": "complete",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "请「填好」表格并交回办公室。正式完成表格/项目用哪个词？",
+      "answer": "complete",
+      "distractors": [
+        {
+          "word": "finish",
+          "why_wrong": "finish 更口语，正式表格常用 complete"
+        },
+        {
+          "word": "end",
+          "why_wrong": "end a form 不地道"
+        },
+        {
+          "word": "do",
+          "why_wrong": "do a form 不如 complete a form 准确"
+        }
+      ],
+      "grading": [
+        "是否答出 complete",
+        "complete a form 搭配",
+        "完成义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The team ____ the project two weeks early.",
+      "answer": "completed",
+      "distractors": [
+        {
+          "word": "finished",
+          "why_wrong": "finished 也可，但正式项目常用 completed"
+        },
+        {
+          "word": "ended",
+          "why_wrong": "ended the project 语义不如 completed"
+        },
+        {
+          "word": "closed",
+          "why_wrong": "closed 不表示完成项目"
+        }
+      ],
+      "grading": [
+        "completed 过去式",
+        "complete a project 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你请同事在下班前把报告写完。用 complete 写一句英文。",
+      "answer": "Please complete the report before you leave today.",
+      "distractors": [],
+      "grading": [
+        "使用 complete",
+        "句子自然",
+        "完成义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "对我来说他「完全」是个陌生人。表示“完全的”形容词用哪个词？",
+      "answer": "complete",
+      "distractors": [
+        {
+          "word": "completely",
+          "why_wrong": "completely 是副词，修饰名词要用 complete"
+        },
+        {
+          "word": "whole",
+          "why_wrong": "a whole stranger 不地道"
+        },
+        {
+          "word": "total",
+          "why_wrong": "total 也可，但 a complete stranger 是固定说法"
+        }
+      ],
+      "grading": [
+        "是否答出 complete",
+        "a complete stranger 搭配",
+        "完全义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The museum has a ____ set of these stamps.",
+      "answer": "complete",
+      "distractors": [
+        {
+          "word": "whole",
+          "why_wrong": "a whole set 也可，但 complete set 更强调不缺"
+        },
+        {
+          "word": "all",
+          "why_wrong": "all set 意思不同"
+        },
+        {
+          "word": "full",
+          "why_wrong": "a full set 也可，但此处考查 complete"
+        }
+      ],
+      "grading": [
+        "a complete set 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你介绍这套书收录了作者全部作品。用 complete 写一句英文。",
+      "answer": "This box set contains the complete works of the author.",
+      "distractors": [],
+      "grading": [
+        "使用 complete",
+        "complete works 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
