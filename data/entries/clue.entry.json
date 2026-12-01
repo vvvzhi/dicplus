@@ -1,0 +1,116 @@
+{
+  "headword": "clue",
+  "pos_forms": [
+    {
+      "form": "clues",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kluː/",
+    "amE": "/kluː/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "thinking and knowledge",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a fact or piece of evidence that helps you solve a problem, a crime, or a mystery",
+      "definition_zh": "线索、证据（帮助解开谜团或案件）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a clue to",
+          "find a clue",
+          "have no clue"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The police found an important clue at the scene.",
+          "zh": "警方在现场发现了一条重要线索。",
+          "context": "新闻"
+        },
+        {
+          "en": "This map gives us a clue to where the treasure is.",
+          "zh": "这张地图给了我们宝藏所在位置的线索。",
+          "context": "故事"
+        }
+      ],
+      "chunks": [
+        "a clue to",
+        "find a clue",
+        "have no clue",
+        "an important clue"
+      ],
+      "translation_type": "近义词",
+      "note": "clue 多指破案、解谜的线索（a clue to the mystery）；hint 指有意/无意给出的暗示、提示；have no clue 表示“完全不知道”。",
+      "memory": {
+        "core_image": "放大镜下的一条线索。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "解谜用的关键线索。",
+    "mnemonic": {
+      "text": "clue 与 glue（胶水）形近：线索像胶水，把碎片粘成答案。have no clue = 一点头绪都没有。",
+      "strategy": "语义联想",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": [
+        "hint",
+        "evidence",
+        "sign"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "clueless"
+      ],
+      "root_affix": "古英语 cliwen（线团）"
+    },
+    "contrast": [
+      {
+        "with": "hint",
+        "sense_id": "s1",
+        "distinction": "clue 多指破案、解谜的关键线索/证据（a clue to the mystery）；hint 指有意或无意给出的暗示、提示（drop a hint）。",
+        "l1_interference": "*The police found an important hint at the scene.* -> The police found an important clue at the scene."
+      },
+      {
+        "with": "evidence",
+        "sense_id": "s1",
+        "distinction": "evidence 是不可数的“证据”，用于证明事实（evidence of a crime）；clue 是可数的“线索”，用于引导找到答案。",
+        "l1_interference": "*The police found many evidences.* -> The police found a lot of evidence. / The police found many clues."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(2+2+2+4+2+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

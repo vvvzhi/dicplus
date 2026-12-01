@@ -1,0 +1,71 @@
+{
+  "headword": "scarce",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "世界上许多地方干净的水很「稀缺」。表示供应不足的形容词用哪个词？",
+      "answer": "scarce",
+      "distractors": [
+        {
+          "word": "shortage",
+          "why_wrong": "shortage 是名词"
+        },
+        {
+          "word": "rare",
+          "why_wrong": "rare 强调罕见，不强调不够用"
+        },
+        {
+          "word": "abundant",
+          "why_wrong": "abundant 方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 scarce",
+        "scarce water 搭配",
+        "稀缺义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Good jobs are ____ in this region.",
+      "answer": "scarce",
+      "distractors": [
+        {
+          "word": "shortage",
+          "why_wrong": "shortage 是名词，不能作表语"
+        },
+        {
+          "word": "rare",
+          "why_wrong": "rare 也可，但此处考查 scarce"
+        },
+        {
+          "word": "lack",
+          "why_wrong": "lack 是动词/名词"
+        }
+      ],
+      "grading": [
+        "be scarce 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你报道旱季水源越来越紧张。用 scarce 写一句英文。",
+      "answer": "Water is becoming scarce during the dry season.",
+      "distractors": [],
+      "grading": [
+        "使用 scarce",
+        "become scarce 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

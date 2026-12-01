@@ -1,0 +1,122 @@
+{
+  "headword": "affluent",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈæfluənt/",
+    "amE": "/ˈæfluənt/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "money and business",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "having a lot of money and a good standard of living",
+      "definition_zh": "富裕的、富足的（生活水平高）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "affluent society",
+          "affluent family",
+          "affluent suburb"
+        ]
+      },
+      "examples": [
+        {
+          "en": "They live in an affluent suburb of the city.",
+          "zh": "他们住在城市的一个富裕郊区。",
+          "context": "社会"
+        },
+        {
+          "en": "In affluent societies, obesity is a growing problem.",
+          "zh": "在富裕社会，肥胖正成为日益严重的问题。",
+          "context": "学术"
+        }
+      ],
+      "chunks": [
+        "affluent society",
+        "affluent family",
+        "affluent suburb",
+        "the affluent"
+      ],
+      "translation_type": "近义词",
+      "note": "affluent 偏社会学/正式用语，强调生活水平高、消费能力强；wealthy 更强调财富存量；rich 最口语。",
+      "memory": {
+        "core_image": "绿树成荫的富人区。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "生活富足、消费无忧。",
+    "mnemonic": {
+      "text": "af-（向）+ flu（流）→ 财富像水一样流进来，affluent（富裕的）。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "wealthy",
+        "rich",
+        "prosperous"
+      ],
+      "antonyms": [
+        "poor",
+        "deprived"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "affluence",
+        "affluently"
+      ],
+      "root_affix": "拉丁 affluere（流向）"
+    },
+    "contrast": [
+      {
+        "with": "wealthy",
+        "sense_id": "s1",
+        "distinction": "affluent 偏社会学用语，强调生活水平高、消费能力强（affluent society/suburb）；wealthy 更强调拥有大量财富/资产。",
+        "l1_interference": "*He grew up in an affluent family.*（可，但若强调家产多）-> He grew up in a wealthy family."
+      },
+      {
+        "with": "rich",
+        "sense_id": "s1",
+        "distinction": "rich 最口语、范围最广；affluent 更正式，多用于描述社会阶层、地区。",
+        "l1_interference": "*The report studies rich suburbs.*（可，但学术文本常用 affluent）-> The report studies affluent suburbs."
+      },
+      {
+        "with": "poor",
+        "sense_id": "s1",
+        "distinction": "affluent 是富裕，poor 是贫穷，反义。affluent families / poor families。",
+        "l1_interference": "*Affluent families often need more help than poor ones.*（若想说不富裕）-> Poor families often need more help than affluent ones."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(4+2+4+3+2+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

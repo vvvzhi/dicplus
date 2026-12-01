@@ -1,0 +1,168 @@
+{
+  "headword": "duty",
+  "pos_forms": [
+    {
+      "form": "duties",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈdjuːti/",
+    "amE": "/ˈduːti/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "work and career",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "something that you have to do because it is morally or legally right, or part of your job",
+      "definition_zh": "责任、义务、职责（应该做的事）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "do your duty",
+          "on duty",
+          "duty to"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It is your duty to tell the truth.",
+          "zh": "说真话是你的责任。",
+          "context": "日常"
+        },
+        {
+          "en": "The nurse is on duty tonight.",
+          "zh": "这位护士今晚值班。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "do your duty",
+        "on duty",
+        "duty to",
+        "sense of duty"
+      ],
+      "translation_type": "近义词",
+      "note": "duty 强调道德/法律上的责任或岗位职责；task 强调要完成的具体工作；responsibility 更泛，指“该负责的事”。on duty 是值班。",
+      "memory": {
+        "core_image": "肩上一枚写着“职责”的徽章。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a tax that you pay on goods that you bring into a country",
+      "definition_zh": "（进口）关税、税",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "import duty",
+          "customs duty",
+          "duty-free"
+        ]
+      },
+      "examples": [
+        {
+          "en": "You have to pay duty on these goods at the border.",
+          "zh": "这些货物在边境需要缴税。",
+          "context": "商业"
+        },
+        {
+          "en": "The shop sells duty-free goods at the airport.",
+          "zh": "这家店在机场出售免税商品。",
+          "context": "旅行"
+        }
+      ],
+      "chunks": [
+        "import duty",
+        "customs duty",
+        "duty-free",
+        "pay duty on"
+      ],
+      "translation_type": "近义词",
+      "note": "duty 在贸易语境中指进口关税，常见于 duty-free（免税）、customs duty。",
+      "memory": {
+        "core_image": "机场免税店的标志。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "该尽的责任，或该缴的税。",
+    "mnemonic": {
+      "text": "duty 与 due（应支付的/应到的）同源：该做的事是 duty，该付的税也是 duty。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "responsibility",
+        "obligation",
+        "task",
+        "tax"
+      ],
+      "antonyms": [
+        "right",
+        "freedom"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "dutiful",
+        "dutifully"
+      ],
+      "root_affix": "古法语 deu（应得的）"
+    },
+    "contrast": [
+      {
+        "with": "task",
+        "sense_id": "s1",
+        "distinction": "duty 强调职责、本分（it is my duty to help）；task 强调要完成的具体工作（a difficult task）。",
+        "l1_interference": "*It is my task to protect the children.*（若强调职责）-> It is my duty to protect the children."
+      },
+      {
+        "with": "responsibility",
+        "sense_id": "s1",
+        "distinction": "responsibility 更泛，可指“负责的状态或具体责任”（take responsibility for）；duty 更强调道德/岗位义务，常带“必须”意味。",
+        "l1_interference": "*It is my responsibility to obey the law.*（可，但更常说 duty）-> It is my duty to obey the law."
+      },
+      {
+        "with": "tax",
+        "sense_id": "s2",
+        "distinction": "tax 是税收的统称（income tax, sales tax）；duty 特指进口关税（import duty, customs duty）。",
+        "l1_interference": "*You must pay import tax at the border.* -> You must pay import duty at the border."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+2+3+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

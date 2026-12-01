@@ -1,0 +1,136 @@
+{
+  "headword": "win",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我们队以两球优势「赢」了比赛。比赛获胜用哪个动词？",
+      "answer": "won",
+      "distractors": [
+        {
+          "word": "beat",
+          "why_wrong": "beat 后接对手，不接比赛"
+        },
+        {
+          "word": "gained",
+          "why_wrong": "gained 不表示赢比赛"
+        },
+        {
+          "word": "earned",
+          "why_wrong": "earned 是挣得"
+        }
+      ],
+      "grading": [
+        "是否答出 won",
+        "win a match 搭配",
+        "获胜义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ the election by a small margin.",
+      "answer": "won",
+      "distractors": [
+        {
+          "word": "beat",
+          "why_wrong": "beat the election 搭配不对"
+        },
+        {
+          "word": "gained",
+          "why_wrong": "gained the election 不地道"
+        },
+        {
+          "word": "earned",
+          "why_wrong": "earned the election 不地道"
+        }
+      ],
+      "grading": [
+        "win an election 搭配",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你祝贺朋友在演讲比赛中获胜。用 win 写一句英文。",
+      "answer": "Congratulations on winning the speech contest!",
+      "distractors": [],
+      "grading": [
+        "使用 win",
+        "win a contest 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他在科学竞赛中「获得」一等奖。赢得奖品用哪个动词？",
+      "answer": "won",
+      "distractors": [
+        {
+          "word": "earned",
+          "why_wrong": "earned a prize 不如 won a prize 自然"
+        },
+        {
+          "word": "gained",
+          "why_wrong": "gained a prize 不地道"
+        },
+        {
+          "word": "got",
+          "why_wrong": "got 太泛，不强调竞赛"
+        }
+      ],
+      "grading": [
+        "是否答出 won",
+        "win a prize 搭配",
+        "获奖义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ a thousand dollars in the lottery.",
+      "answer": "won",
+      "distractors": [
+        {
+          "word": "earned",
+          "why_wrong": "earned 是劳动挣得，彩票用 won"
+        },
+        {
+          "word": "gained",
+          "why_wrong": "gained 不用于中奖"
+        },
+        {
+          "word": "found",
+          "why_wrong": "found 不表示中奖"
+        }
+      ],
+      "grading": [
+        "win money 搭配",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你听说朋友得了奖学金。用 win 写一句英文。",
+      "answer": "She won a scholarship to study abroad.",
+      "distractors": [],
+      "grading": [
+        "使用 win",
+        "win a scholarship 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

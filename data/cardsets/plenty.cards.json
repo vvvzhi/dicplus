@@ -1,0 +1,71 @@
+{
+  "headword": "plenty",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "别急，我们时间「充裕」。表示“大量、足够多”用哪个词？",
+      "answer": "plenty",
+      "distractors": [
+        {
+          "word": "abundant",
+          "why_wrong": "abundant 不能直接说 abundant of time"
+        },
+        {
+          "word": "enough",
+          "why_wrong": "enough 是刚好够，语气不如 plenty 强"
+        },
+        {
+          "word": "lack",
+          "why_wrong": "lack 方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 plenty",
+        "plenty of 搭配",
+        "充裕义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There are ____ of jobs available in this city.",
+      "answer": "plenty",
+      "distractors": [
+        {
+          "word": "abundant",
+          "why_wrong": "abundant of 搭配错误"
+        },
+        {
+          "word": "lack",
+          "why_wrong": "lack of 方向相反"
+        },
+        {
+          "word": "much",
+          "why_wrong": "much of jobs 搭配不对"
+        }
+      ],
+      "grading": [
+        "plenty of 搭配",
+        "可数复数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你告诉朋友聚会上食物很多。用 plenty 写一句英文。",
+      "answer": "There was plenty of food at the party.",
+      "distractors": [],
+      "grading": [
+        "使用 plenty",
+        "plenty of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "headword": "injury",
+  "pos_forms": [
+    {
+      "form": "injuries",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈɪndʒəri/",
+    "amE": "/ˈɪndʒəri/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "change and result",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "physical damage done to a person or part of the body",
+      "definition_zh": "伤、损伤（身体上的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "a serious injury",
+          "head injury",
+          "suffer an injury"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He suffered a serious injury in the accident.",
+          "zh": "他在事故中受了重伤。",
+          "context": "新闻"
+        },
+        {
+          "en": "The player missed the season because of a knee injury.",
+          "zh": "这名球员因膝伤错过了整个赛季。",
+          "context": "体育"
+        }
+      ],
+      "chunks": [
+        "a serious injury",
+        "head injury",
+        "suffer an injury",
+        "injury time"
+      ],
+      "translation_type": "近义词",
+      "note": "injury 是“受伤/伤害”的统称，可指任何身体损伤；wound 更具体，多指刀枪造成的开放伤口。injured 是形容词。",
+      "memory": {
+        "core_image": "医院拍的骨折 X 光片。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "damage to a person's feelings or reputation",
+      "definition_zh": "（感情、名誉上的）伤害",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "injury to sb's feelings",
+          "reputational injury"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The rumor caused serious injury to her reputation.",
+          "zh": "这则谣言严重损害了她的名誉。",
+          "context": "新闻"
+        },
+        {
+          "en": "He apologized for the injury his words had caused.",
+          "zh": "他为自己的话造成的伤害道歉。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "injury to sb's feelings",
+        "injury to reputation"
+      ],
+      "translation_type": "近义词",
+      "note": "injury 也可指对感情、名誉的伤害，常用于较正式的表述（injury to reputation）。",
+      "memory": {
+        "core_image": "被流言划伤的名声。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "身体或名誉受到的损伤。",
+    "mnemonic": {
+      "text": "in-（不）+ jur（法律/正当）→ 不正当的侵害，就是 injury（伤害）。injure 是动词。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "wound",
+        "harm",
+        "damage"
+      ],
+      "antonyms": [
+        "recovery",
+        "healing"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "injure",
+        "injured",
+        "injurious"
+      ],
+      "root_affix": "拉丁 injuria（不公、伤害）"
+    },
+    "contrast": [
+      {
+        "with": "wound",
+        "sense_id": "s1",
+        "distinction": "injury 是身体受伤的统称，可指扭伤、骨折等；wound 多指刀伤、枪伤等有伤口的创伤。",
+        "l1_interference": "*He had a knife injury on his arm.* -> He had a knife wound on his arm."
+      },
+      {
+        "with": "damage",
+        "sense_id": "s1",
+        "distinction": "damage 用于物品、财产（damage to the car）；injury 用于人、身体部位（a knee injury）。",
+        "l1_interference": "*He suffered a damage to his knee.* -> He suffered an injury to his knee."
+      },
+      {
+        "with": "injure",
+        "sense_id": "s1",
+        "distinction": "injury 是名词（a serious injury），injure 是动词（injure his knee）；injured 是形容词（injured players）。",
+        "l1_interference": "*He had a serious injure.* -> He had a serious injury."
+      },
+      {
+        "with": "wound",
+        "sense_id": "s2",
+        "distinction": "wound 指情感创伤（a deep wound）；injury 指对感情、名誉的损害（injury to reputation），更正式、更抽象。",
+        "l1_interference": "*The rumor caused a deep wound to her reputation.* -> The rumor caused serious injury to her reputation."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(2+3+4+4+3+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

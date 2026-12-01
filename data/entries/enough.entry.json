@@ -5,7 +5,10 @@
     "brE": "/ɪˈnʌf/",
     "amE": "/ɪˈnʌf/"
   },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "degree and sufficiency",
   "senses": [
     {
@@ -14,9 +17,16 @@
       "is_prototype": true,
       "definition_en": "as much or as many as needed for a particular purpose",
       "definition_zh": "足够的（量），修饰名词时前置",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["enough + 名词", "enough time", "enough money for sth", "enough of the"]
+        "colligation": [
+          "enough + 名词",
+          "enough time",
+          "enough money for sth",
+          "enough of the"
+        ]
       },
       "examples": [
         {
@@ -30,7 +40,12 @@
           "context": "做饭"
         }
       ],
-      "chunks": ["enough time", "enough money for", "not enough", "enough of the"],
+      "chunks": [
+        "enough time",
+        "enough money for",
+        "not enough",
+        "enough of the"
+      ],
       "translation_type": "近义词",
       "note": "修饰名词时 enough 放在前面（enough chairs），这与中文「椅子够」正好相反的顺序并不冲突；真正的问题是修饰形容词或副词时必须后置：good enough，不能 *enough good*。中文「够好」的语序直接搬过来就一定错。"
     },
@@ -40,9 +55,16 @@
       "is_prototype": false,
       "definition_en": "to the degree that is needed, used after an adjective or adverb",
       "definition_zh": "（修饰形容词/副词）足够地，放在被修饰词之后",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["形容词 + enough", "副词 + enough", "enough to do sth", "sure enough"]
+        "colligation": [
+          "形容词 + enough",
+          "副词 + enough",
+          "enough to do sth",
+          "sure enough"
+        ]
       },
       "examples": [
         {
@@ -56,7 +78,12 @@
           "context": "会议"
         }
       ],
-      "chunks": ["big enough", "good enough", "enough to do", "strangely enough"],
+      "chunks": [
+        "big enough",
+        "good enough",
+        "enough to do",
+        "strangely enough"
+      ],
       "translation_type": "近义词",
       "note": "必须后置：good enough。中文「够好」把「够」放前面，直译成 *enough good* 是最稳定的错误之一。接不定式时用 enough to do；否定句里「不够……做某事」用 too ... to 更自然。"
     }
@@ -69,10 +96,20 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["sufficient", "adequate", "plenty of"],
-      "antonyms": ["not enough", "insufficient", "too little"],
+      "synonyms": [
+        "sufficient",
+        "adequate",
+        "plenty of"
+      ],
+      "antonyms": [
+        "not enough",
+        "insufficient",
+        "too little"
+      ],
       "hyponyms": [],
-      "derivatives": ["enoughness"],
+      "derivatives": [
+        "enoughness"
+      ],
       "root_affix": "古英语 genōh「足够」，与 near 同源"
     },
     "contrast": [
@@ -93,14 +130,20 @@
         "sense_id": "s1",
         "distinction": "quite 是程度副词，回答「多不多」；enough 回答「够不够」。中文「人相当多」对应 quite a lot of / quite a few，不能用 enough——enough 一出现就带上「刚好够用」的判断，说成「相当多」就错了。",
         "l1_interference": "*There were enough many people at the party.* （想说人相当多）→ There were quite a lot of people at the party."
-      }
-,
+      },
       {
         "with": "plenty of",
         "sense_id": "s1",
         "distinction": "enough 只是「刚好够」，plenty of 是「多到有余」。I have enough money 是够花，I have plenty of money 是花不完。",
         "l1_interference": "I have enough money to last a month. → I have plenty of money to last a month."
-      }],
+      },
+      {
+        "with": "plenty",
+        "sense_id": "s1",
+        "distinction": "enough 表示“刚好够”，中性；plenty of 表示“很多、充裕”，语气更强。",
+        "l1_interference": "*We have plenty time, just enough.*（语义矛盾）-> We have plenty of time, more than enough."
+      }
+    ],
     "difficulty": {
       "frequency": 1,
       "concreteness": 3,

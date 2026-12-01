@@ -1,0 +1,182 @@
+{
+  "headword": "feature",
+  "pos_forms": [
+    {
+      "form": "features",
+      "tag": "pl"
+    },
+    {
+      "form": "featured",
+      "tag": "past"
+    },
+    {
+      "form": "featured",
+      "tag": "pp"
+    },
+    {
+      "form": "featuring",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈfiːtʃə(r)/",
+    "amE": "/ˈfiːtʃər/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "an important or noticeable part or quality of something",
+      "definition_zh": "特点、特征、特色",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a key feature",
+          "a feature of",
+          "safety features"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The main feature of the house is its large garden.",
+          "zh": "这栋房子的主要特色是它的大花园。",
+          "context": "日常"
+        },
+        {
+          "en": "Safety features include air bags and sensors.",
+          "zh": "安全配置包括安全气囊和传感器。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "a key feature",
+        "a feature of",
+        "safety features",
+        "distinctive feature"
+      ],
+      "translation_type": "近义词",
+      "note": "feature 指事物显著的特点或功能（a key feature, safety features）；quality 更偏评价或人的品格；property 更偏科学特性。",
+      "memory": {
+        "core_image": "手机参数表上列出的功能。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a piece of writing in a newspaper or magazine about a particular subject",
+      "definition_zh": "专题文章、特写",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a feature on",
+          "a feature article",
+          "special feature"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The magazine ran a feature on climate change.",
+          "zh": "这本杂志做了一篇关于气候变化的专题。",
+          "context": "媒体"
+        },
+        {
+          "en": "She writes features for a weekend newspaper.",
+          "zh": "她为一家周末报纸写特写。",
+          "context": "媒体"
+        }
+      ],
+      "chunks": [
+        "a feature on",
+        "a feature article",
+        "special feature"
+      ],
+      "translation_type": "近义词",
+      "note": "feature 在媒体语境中指专题特写文章（a feature on sth），比 news report 更深入、更长。",
+      "memory": {
+        "core_image": "杂志中间那篇长篇特写。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "显著的特点，或一篇专题特写。",
+    "mnemonic": {
+      "text": "feature 与 fact（事实）同源：被“做出来”的显著之处就是 feature（特征）。",
+      "strategy": "构词分析",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": [
+        "characteristic",
+        "quality",
+        "aspect",
+        "article"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "featureless",
+        "featuring"
+      ],
+      "root_affix": "拉丁 facere（做）"
+    },
+    "contrast": [
+      {
+        "with": "quality",
+        "sense_id": "s1",
+        "distinction": "feature 指事物显著的特点/功能（a key feature, safety features）；quality 指质量或人的品格（good quality, personal qualities）。",
+        "l1_interference": "*Honesty is a good feature.* -> Honesty is a good quality."
+      },
+      {
+        "with": "aspect",
+        "sense_id": "s1",
+        "distinction": "aspect 指事物的一个方面（a different aspect of the problem）；feature 指显著的特色或功能，常带“有辨识度”的意味。",
+        "l1_interference": "*The main aspect of the phone is its camera.*（若强调特色）-> The main feature of the phone is its camera."
+      },
+      {
+        "with": "property",
+        "sense_id": "s1",
+        "distinction": "property 偏科学/正式，指事物固有特性（chemical properties）；feature 指产品、建筑等显著的特点/功能。",
+        "l1_interference": "*This app has many useful properties.* -> This app has many useful features."
+      },
+      {
+        "with": "article",
+        "sense_id": "s2",
+        "distinction": "article 是文章的统称；feature 指报纸杂志上较长的专题特写（a feature on climate change），比普通 article 更深入。",
+        "l1_interference": "*The magazine ran a short article on climate change.*（若指专题特写）-> The magazine ran a feature on climate change."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+3+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "feature",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这栋房子的主要「特色」是它的大花园。事物显著的特点用哪个词？",
+      "answer": "feature",
+      "distractors": [
+        {
+          "word": "quality",
+          "why_wrong": "quality 是质量/品格"
+        },
+        {
+          "word": "property",
+          "why_wrong": "property 是财产/科学特性"
+        },
+        {
+          "word": "aspect",
+          "why_wrong": "aspect 是方面，不如 feature 强调特色"
+        }
+      ],
+      "grading": [
+        "是否答出 feature",
+        "main feature 搭配",
+        "特色义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Safety ____ include air bags and sensors.",
+      "answer": "features",
+      "distractors": [
+        {
+          "word": "qualities",
+          "why_wrong": "safety qualities 不如 safety features 常见"
+        },
+        {
+          "word": "properties",
+          "why_wrong": "safety properties 偏科学"
+        },
+        {
+          "word": "aspects",
+          "why_wrong": "safety aspects 语义不同"
+        }
+      ],
+      "grading": [
+        "safety features 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你介绍这款应用有几个实用功能。用 feature 写一句英文。",
+      "answer": "The app has several useful features for language learners.",
+      "distractors": [],
+      "grading": [
+        "使用 feature",
+        "useful features 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这本杂志做了一篇关于气候变化的「专题」。媒体专题特写用哪个词？",
+      "answer": "feature",
+      "distractors": [
+        {
+          "word": "article",
+          "why_wrong": "article 太泛，专题特写用 feature"
+        },
+        {
+          "word": "report",
+          "why_wrong": "report 是报道，不如 feature 深入"
+        },
+        {
+          "word": "story",
+          "why_wrong": "story 也可，但此处考查 feature"
+        }
+      ],
+      "grading": [
+        "是否答出 feature",
+        "a feature on 搭配",
+        "专题义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She writes ____ for a weekend newspaper.",
+      "answer": "features",
+      "distractors": [
+        {
+          "word": "articles",
+          "why_wrong": "articles 也可，但特写专栏常用 features"
+        },
+        {
+          "word": "reports",
+          "why_wrong": "reports 是报道"
+        },
+        {
+          "word": "stories",
+          "why_wrong": "stories 也可，但此处考查 features"
+        }
+      ],
+      "grading": [
+        "write features 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说报纸登了一篇关于本地美食的长文。用 feature 写一句英文。",
+      "answer": "The newspaper published a feature on local food.",
+      "distractors": [],
+      "grading": [
+        "使用 feature",
+        "a feature on 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

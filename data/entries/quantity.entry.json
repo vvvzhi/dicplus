@@ -1,0 +1,125 @@
+{
+  "headword": "quantity",
+  "pos_forms": [
+    {
+      "form": "quantities",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈkwɒntəti/",
+    "amE": "/ˈkwɑːntəti/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "amount and size",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "an amount or number of something",
+      "definition_zh": "数量、量",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "a large quantity of",
+          "in quantity",
+          "quantity of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We need a large quantity of paper for the printing.",
+          "zh": "我们印刷需要大量的纸。",
+          "context": "工作"
+        },
+        {
+          "en": "The quantity of rain this year was above average.",
+          "zh": "今年的降雨量高于平均水平。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "a large quantity of",
+        "in quantity",
+        "quantity of",
+        "a small quantity"
+      ],
+      "translation_type": "近义词",
+      "note": "quantity 指数量，与 quality（质量）相对。a large quantity of + 不可数或复数名词；也可说 in large quantities。",
+      "memory": {
+        "core_image": "仓库清单上写着“数量：500”。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "有多少，而不是好不好。",
+    "mnemonic": {
+      "text": "quantity 与 quality 形近：quantity 是数量，quality 是质量。quality over quantity（重质不重量）。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "amount",
+        "number",
+        "volume"
+      ],
+      "antonyms": [
+        "quality"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "quantities",
+        "quantitative"
+      ],
+      "root_affix": "拉丁 quantitas（多少）"
+    },
+    "contrast": [
+      {
+        "with": "quality",
+        "sense_id": "s1",
+        "distinction": "quantity 是数量，quality 是质量，常成对出现。quality over quantity。",
+        "l1_interference": "*We care about the quantity of the product, not how good it is.* -> We care about the quality of the product, not how good it is."
+      },
+      {
+        "with": "amount",
+        "sense_id": "s1",
+        "distinction": "amount 多接不可数名词（a large amount of money）；quantity 可接不可数或复数，且更强调可计量的量（a large quantity of paper/books）。",
+        "l1_interference": "*A large amount of books were sold.* -> A large quantity of books were sold. / A large number of books were sold."
+      },
+      {
+        "with": "number",
+        "sense_id": "s1",
+        "distinction": "number 用于可数名词（a number of students）；quantity 更强调“量”，可数不可数都可用。",
+        "l1_interference": "*A large quantity of students*（可，但更自然）-> A large number of students."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+4+4+3+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

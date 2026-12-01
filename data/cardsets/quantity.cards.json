@@ -1,0 +1,71 @@
+{
+  "headword": "quantity",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我们印刷需要「大量」的纸。表示数量多用哪个词？",
+      "answer": "quantity",
+      "distractors": [
+        {
+          "word": "quality",
+          "why_wrong": "quality 是质量"
+        },
+        {
+          "word": "number",
+          "why_wrong": "number 多用于可数名词"
+        },
+        {
+          "word": "amount",
+          "why_wrong": "amount 也可，但此处考查 quantity"
+        }
+      ],
+      "grading": [
+        "是否答出 quantity",
+        "a large quantity of 搭配",
+        "数量义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ of rain this year was above average.",
+      "answer": "quantity",
+      "distractors": [
+        {
+          "word": "quality",
+          "why_wrong": "quality of rain 是雨水质量"
+        },
+        {
+          "word": "number",
+          "why_wrong": "number of rain 搭配不对"
+        },
+        {
+          "word": "size",
+          "why_wrong": "size 不如 quantity 表示降雨量"
+        }
+      ],
+      "grading": [
+        "quantity of 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说买东西要看质量不只看数量。用 quantity 写一句英文。",
+      "answer": "When shopping, we should care about quality, not just quantity.",
+      "distractors": [],
+      "grading": [
+        "使用 quantity",
+        "quality and quantity 对比",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

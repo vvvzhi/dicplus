@@ -1,0 +1,136 @@
+{
+  "headword": "injury",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他在事故中受了「重伤」。身体受伤的名词统称用哪个词？",
+      "answer": "injury",
+      "distractors": [
+        {
+          "word": "wound",
+          "why_wrong": "wound 多指刀枪造成的开放伤口"
+        },
+        {
+          "word": "damage",
+          "why_wrong": "damage 用于物品损坏"
+        },
+        {
+          "word": "pain",
+          "why_wrong": "pain 是疼痛，不是伤"
+        }
+      ],
+      "grading": [
+        "是否答出 injury",
+        "a serious injury 搭配",
+        "受伤义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The player missed the season because of a knee ____.",
+      "answer": "injury",
+      "distractors": [
+        {
+          "word": "wound",
+          "why_wrong": "knee wound 也可，但运动损伤常用 injury"
+        },
+        {
+          "word": "damage",
+          "why_wrong": "damage 用于物品"
+        },
+        {
+          "word": "hurt",
+          "why_wrong": "hurt 是动词/形容词"
+        }
+      ],
+      "grading": [
+        "knee injury 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你报道比赛中有球员受伤。用 injury 写一句英文。",
+      "answer": "Two players suffered injuries during the match.",
+      "distractors": [],
+      "grading": [
+        "使用 injury",
+        "suffer injuries 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这则谣言严重损害了她的「名誉」。名誉/感情上的伤害用哪个名词？",
+      "answer": "injury",
+      "distractors": [
+        {
+          "word": "wound",
+          "why_wrong": "wound 多指情感创伤，名誉损害常用 injury"
+        },
+        {
+          "word": "damage",
+          "why_wrong": "damage 也可，但此处考查 injury"
+        },
+        {
+          "word": "pain",
+          "why_wrong": "pain 是疼痛"
+        }
+      ],
+      "grading": [
+        "是否答出 injury",
+        "injury to reputation 搭配",
+        "名誉伤害义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The rumor caused serious ____ to her reputation.",
+      "answer": "injury",
+      "distractors": [
+        {
+          "word": "damage",
+          "why_wrong": "damage to reputation 也可，但此处考查 injury"
+        },
+        {
+          "word": "harm",
+          "why_wrong": "harm to reputation 也可，但此处考查 injury"
+        },
+        {
+          "word": "wound",
+          "why_wrong": "wound to reputation 不如 injury 常见"
+        }
+      ],
+      "grading": [
+        "injury to 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你为不当言论造成的伤害道歉。用 injury 写一句英文。",
+      "answer": "I apologize for the injury my words caused.",
+      "distractors": [],
+      "grading": [
+        "使用 injury",
+        "句子自然",
+        "伤害义"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

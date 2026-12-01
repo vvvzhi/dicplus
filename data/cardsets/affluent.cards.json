@@ -1,0 +1,71 @@
+{
+  "headword": "affluent",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他们住在城市的「富裕」郊区。社会学语境中表示生活富足用哪个词？",
+      "answer": "affluent",
+      "distractors": [
+        {
+          "word": "wealthy",
+          "why_wrong": "wealthy 也可，但描述地区/社会常用 affluent"
+        },
+        {
+          "word": "abundant",
+          "why_wrong": "abundant 是数量多，不表示富裕"
+        },
+        {
+          "word": "poor",
+          "why_wrong": "poor 方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 affluent",
+        "affluent suburb 搭配",
+        "富裕义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "In ____ societies, obesity is a growing problem.",
+      "answer": "affluent",
+      "distractors": [
+        {
+          "word": "wealthy",
+          "why_wrong": "wealthy 也可，但学术文本常用 affluent"
+        },
+        {
+          "word": "abundant",
+          "why_wrong": "abundant societies 不表示富裕社会"
+        },
+        {
+          "word": "rich",
+          "why_wrong": "rich societies 也可，但此处考查 affluent"
+        }
+      ],
+      "grading": [
+        "affluent society 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你描述一个高收入家庭聚集的社区。用 affluent 写一句英文。",
+      "answer": "This is an affluent community with large houses and good schools.",
+      "distractors": [],
+      "grading": [
+        "使用 affluent",
+        "affluent community 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

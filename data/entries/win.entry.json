@@ -1,0 +1,186 @@
+{
+  "headword": "win",
+  "pos_forms": [
+    {
+      "form": "wins",
+      "tag": "3sg"
+    },
+    {
+      "form": "won",
+      "tag": "past"
+    },
+    {
+      "form": "won",
+      "tag": "pp"
+    },
+    {
+      "form": "winning",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/wɪn/",
+    "amE": "/wɪn/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "change and result",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to be the best or first in a competition, game, race, or election",
+      "definition_zh": "赢、获胜（比赛、竞赛、选举）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "win a game",
+          "win by two goals",
+          "win against sb"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Our team won the match by two goals.",
+          "zh": "我们队以两球优势赢了比赛。",
+          "context": "体育"
+        },
+        {
+          "en": "She won the election by a small margin.",
+          "zh": "她以微弱优势赢得了选举。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "win a game",
+        "win by two goals",
+        "win against sb",
+        "win easily"
+      ],
+      "translation_type": "近义词",
+      "note": "win 后直接接比赛、奖项、选举（win the match, win a prize）；beat 后接对手（beat the other team）。别说 win the other team。",
+      "memory": {
+        "core_image": "终场哨响，记分牌上领先。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to get something as a prize in a competition or by chance",
+      "definition_zh": "赢得、获得（奖品、奖金）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "win a prize",
+          "win a medal",
+          "win money"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He won first prize in the science competition.",
+          "zh": "他在科学竞赛中获得一等奖。",
+          "context": "学校"
+        },
+        {
+          "en": "She won a thousand dollars in the lottery.",
+          "zh": "她买彩票中了一千美元。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "win a prize",
+        "win a medal",
+        "win money",
+        "win a scholarship"
+      ],
+      "translation_type": "近义词",
+      "note": "win 也可指赢得奖品、奖金、奖学金（win a prize/medal/scholarship）。earn 是挣得，gain 是获得。",
+      "memory": {
+        "core_image": "举起奖杯和奖金支票。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "比赛第一，拿到奖。",
+    "mnemonic": {
+      "text": "win – won – won，不规则变化。记住 win the match（赢比赛）/ beat the team（赢对手）。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "beat",
+        "triumph",
+        "gain"
+      ],
+      "antonyms": [
+        "lose",
+        "fail"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "winner",
+        "winning",
+        "winnings"
+      ],
+      "root_affix": "古英语 winnan（奋斗）"
+    },
+    "contrast": [
+      {
+        "with": "lose",
+        "sense_id": "s1",
+        "distinction": "win 是赢，lose 是输，比赛反义。win the match / lose the match, win by two goals / lose by two goals。",
+        "l1_interference": "*Our team won the match by one goal.*（若实际输了）-> Our team lost the match by one goal."
+      },
+      {
+        "with": "beat",
+        "sense_id": "s1",
+        "distinction": "win 后接比赛/奖项（win the match）；beat 后接对手（beat the other team）。别说 win the other team。",
+        "l1_interference": "*We won the other team.* -> We beat the other team. / We won the match."
+      },
+      {
+        "with": "earn",
+        "sense_id": "s2",
+        "distinction": "earn 指靠劳动挣得（earn money, earn respect）；win 指比赛赢得或中奖（win a prize, win the lottery）。",
+        "l1_interference": "*She won a lot of money by working extra hours.* -> She earned a lot of money by working extra hours."
+      },
+      {
+        "with": "gain",
+        "sense_id": "s2",
+        "distinction": "gain 指获得/增加（gain experience, gain weight）；win 指竞赛获胜或中奖。",
+        "l1_interference": "*He won a lot of experience from the job.* -> He gained a lot of experience from the job."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+3+1+4+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

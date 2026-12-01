@@ -1,0 +1,136 @@
+{
+  "headword": "duty",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "说真话是你的「责任」。道德/法律上应尽的义务用哪个词？",
+      "answer": "duty",
+      "distractors": [
+        {
+          "word": "task",
+          "why_wrong": "task 是具体任务，不是道德义务"
+        },
+        {
+          "word": "job",
+          "why_wrong": "job 是工作，语气不对"
+        },
+        {
+          "word": "work",
+          "why_wrong": "work 是劳动，不是义务"
+        }
+      ],
+      "grading": [
+        "是否答出 duty",
+        "it is your duty to 搭配",
+        "责任义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The nurse is ____ duty tonight.",
+      "answer": "on",
+      "distractors": [
+        {
+          "word": "in",
+          "why_wrong": "in duty 搭配错误"
+        },
+        {
+          "word": "at",
+          "why_wrong": "at duty 搭配错误"
+        },
+        {
+          "word": "for",
+          "why_wrong": "for duty 搭配错误"
+        }
+      ],
+      "grading": [
+        "on duty 搭配",
+        "介词选择",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说明保护环境是每个人的责任。用 duty 写一句英文。",
+      "answer": "It is everyone's duty to protect the environment.",
+      "distractors": [],
+      "grading": [
+        "使用 duty",
+        "it is sb's duty to 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这些货物在边境需要缴「关税」。进口税用哪个词？",
+      "answer": "duty",
+      "distractors": [
+        {
+          "word": "tax",
+          "why_wrong": "tax 是税收统称，进口税特指 duty"
+        },
+        {
+          "word": "fee",
+          "why_wrong": "fee 是服务费"
+        },
+        {
+          "word": "cost",
+          "why_wrong": "cost 是成本"
+        }
+      ],
+      "grading": [
+        "是否答出 duty",
+        "import duty 搭配",
+        "关税义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The shop sells ____-free goods at the airport.",
+      "answer": "duty",
+      "distractors": [
+        {
+          "word": "tax",
+          "why_wrong": "tax-free 也可，但机场固定说 duty-free"
+        },
+        {
+          "word": "fee",
+          "why_wrong": "fee-free 不地道"
+        },
+        {
+          "word": "cost",
+          "why_wrong": "cost-free 语义不同"
+        }
+      ],
+      "grading": [
+        "duty-free 搭配",
+        "复合形容词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你提醒旅客香烟超过限额要交税。用 duty 写一句英文。",
+      "answer": "You must pay duty on cigarettes above the limit.",
+      "distractors": [],
+      "grading": [
+        "使用 duty",
+        "pay duty on 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

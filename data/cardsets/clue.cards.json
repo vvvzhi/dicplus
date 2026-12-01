@@ -1,0 +1,71 @@
+{
+  "headword": "clue",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "警方在现场发现了一条重要「线索」。破案解谜的关键线索用哪个词？",
+      "answer": "clue",
+      "distractors": [
+        {
+          "word": "hint",
+          "why_wrong": "hint 是暗示/提示，不是破案线索"
+        },
+        {
+          "word": "evidence",
+          "why_wrong": "evidence 是证据，不可数"
+        },
+        {
+          "word": "sign",
+          "why_wrong": "sign 是迹象，不如 clue 具体"
+        }
+      ],
+      "grading": [
+        "是否答出 clue",
+        "a clue to 搭配",
+        "线索义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This map gives us a ____ to where the treasure is.",
+      "answer": "clue",
+      "distractors": [
+        {
+          "word": "hint",
+          "why_wrong": "a hint to 不如 a clue to 自然"
+        },
+        {
+          "word": "evidence",
+          "why_wrong": "evidence to 搭配不同"
+        },
+        {
+          "word": "sign",
+          "why_wrong": "a sign to 语义不同"
+        }
+      ],
+      "grading": [
+        "a clue to 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说你对这件事毫无头绪。用 clue 写一句英文。",
+      "answer": "I have no clue what happened.",
+      "distractors": [],
+      "grading": [
+        "使用 clue",
+        "have no clue 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

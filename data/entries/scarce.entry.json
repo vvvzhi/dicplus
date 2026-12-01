@@ -1,0 +1,131 @@
+{
+  "headword": "scarce",
+  "pos_forms": [
+    {
+      "form": "scarcer",
+      "tag": "comp"
+    },
+    {
+      "form": "scarcest",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/skeəs/",
+    "amE": "/skers/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "amount and size",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "not existing in large amounts; difficult to find or get",
+      "definition_zh": "稀缺的、不足的、稀少的",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "scarce resources",
+          "become scarce",
+          "scarce water"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Clean water is scarce in many parts of the world.",
+          "zh": "世界上许多地方干净的水很稀缺。",
+          "context": "新闻"
+        },
+        {
+          "en": "Good jobs are scarce in this region.",
+          "zh": "这个地区好工作很少。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "scarce resources",
+        "become scarce",
+        "scarce water",
+        "increasingly scarce"
+      ],
+      "translation_type": "近义词",
+      "note": "scarce 是形容词，表示“稀缺、不足”，与 abundant 相对；shortage 是名词（a shortage of water）。",
+      "memory": {
+        "core_image": "沙漠里仅剩的一瓶水。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "少到不容易找到。",
+    "mnemonic": {
+      "text": "scarce 与 scarce 的副词 scarcely（几乎不）同源：少到几乎没有，就是 scarce。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "rare",
+        "limited",
+        "short"
+      ],
+      "antonyms": [
+        "abundant",
+        "plentiful"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "scarcity",
+        "scarcely"
+      ],
+      "root_affix": "古法语 scars（吝啬的）"
+    },
+    "contrast": [
+      {
+        "with": "abundant",
+        "sense_id": "s1",
+        "distinction": "scarce 是稀缺，abundant 是充裕，反义。scarce resources / abundant resources。",
+        "l1_interference": "*Water is abundant in the desert.*（如果想说缺水）-> Water is scarce in the desert."
+      },
+      {
+        "with": "shortage",
+        "sense_id": "s1",
+        "distinction": "scarce 是形容词（water is scarce）；shortage 是名词（a shortage of water）。",
+        "l1_interference": "*Water is shortage in the desert.* -> Water is scarce in the desert. / There is a shortage of water."
+      },
+      {
+        "with": "rare",
+        "sense_id": "s1",
+        "distinction": "rare 强调“罕见、稀有”（a rare bird, a rare disease），不一定因为需求大而不足；scarce 强调供应不足、不够用。",
+        "l1_interference": "*Diamonds are scarce because they are hard to find.*（若强调稀有）-> Diamonds are rare because they are hard to find."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+2+3+3+3+1)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
