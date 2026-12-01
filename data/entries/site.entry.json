@@ -1,0 +1,175 @@
+{
+  "headword": "site",
+  "pos_forms": [
+    {
+      "form": "sites",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/saɪt/",
+    "amE": "/saɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "space and location",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a place where something is, was, or will be built, or where something happened",
+      "definition_zh": "场地、地点（有特定用途或事件发生地）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "construction site",
+          "building site",
+          "on site",
+          "the site of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The new hospital will be built on this site.",
+          "zh": "新医院将建在这块场地上。",
+          "context": "建设"
+        },
+        {
+          "en": "Workers must wear helmets on the construction site.",
+          "zh": "工人们在建筑工地必须戴安全帽。",
+          "context": "施工"
+        }
+      ],
+      "chunks": [
+        "construction site",
+        "building site",
+        "on site",
+        "the site of"
+      ],
+      "translation_type": "近义词",
+      "note": "site 强调有特定用途或特定事件发生的场地，如建筑工地、历史遗址、事故现场。普通“地方”用 place，精确位置用 location。",
+      "memory": {
+        "core_image": "围着围栏的建筑工地。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a website",
+      "definition_zh": "网站（website 的简称）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "visit a site",
+          "a popular site",
+          "social media site"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I found the information on a government site.",
+          "zh": "我在一个政府网站上找到了这个信息。",
+          "context": "互联网"
+        },
+        {
+          "en": "This site has millions of users every day.",
+          "zh": "这个网站每天有数百万用户。",
+          "context": "互联网"
+        }
+      ],
+      "chunks": [
+        "visit a site",
+        "web site",
+        "social media site"
+      ],
+      "translation_type": "等义词",
+      "note": "site 作为 website 的简称在日常和技术语境都很常见。书面或需要明确时可以写 website。",
+      "memory": {
+        "core_image": "浏览器地址栏里的一个网站。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一块被划定用途的地面。",
+    "mnemonic": {
+      "text": "site 和 sit 同源联想：东西“坐落”的地方就是 site。工地坐落在那，是 construction site；网页“坐落”在网上，是 website。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "location",
+        "place",
+        "spot",
+        "website"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "website",
+        "campsite",
+        "landfill"
+      ],
+      "derivatives": [
+        "situate",
+        "situation"
+      ],
+      "root_affix": "拉丁 situs（位置）"
+    },
+    "contrast": [
+      {
+        "with": "location",
+        "sense_id": "s1",
+        "distinction": "location 强调地理位置、定位点（exact location, GPS location）；site 强调有特定用途的场地（construction site, archaeological site）。地图上标点是 location，建房子的那块地是 site。",
+        "l1_interference": "*The hotel is in a good site.* → The hotel is in a good location."
+      },
+      {
+        "with": "place",
+        "sense_id": "s1",
+        "distinction": "place 是最通用的“地方”；site 特指有用途、功能或事件意义的场地。随便一个地方是 place，施工场地是 construction site。",
+        "l1_interference": "*The workers are on the construction place.* → The workers are on the construction site."
+      },
+      {
+        "with": "spot",
+        "sense_id": "s1",
+        "distinction": "spot 常指较小的、具体的点或地点（a parking spot, a nice spot for a picnic）；site 通常指较大、有规划用途的场地。野餐找个 spot，建厂选个 site。",
+        "l1_interference": "*They chose a site for the picnic.*（过大）→ They chose a spot for the picnic."
+      },
+      {
+        "with": "page",
+        "sense_id": "s2",
+        "distinction": "site/website 是整个网站；page 是网站中的某一个页面。你 visit a site，浏览 site 上的某个 page。",
+        "l1_interference": "*I found it on a government page.*（想说网站）→ I found it on a government site/page.（page 指具体页面）"
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+3+2+3+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

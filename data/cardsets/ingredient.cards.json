@@ -1,0 +1,136 @@
+{
+  "headword": "ingredient",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "把所有「配料」放在一个大碗里混合。做菜用的材料用哪个词？",
+      "answer": "ingredients",
+      "distractors": [
+        {
+          "word": "components",
+          "why_wrong": "components 是机器/系统部件，不是食材配料"
+        },
+        {
+          "word": "materials",
+          "why_wrong": "materials 是原材料，做菜配料用 ingredients"
+        },
+        {
+          "word": "elements",
+          "why_wrong": "elements 是要素/化学元素，不是食材"
+        }
+      ],
+      "grading": [
+        "是否答出 ingredients",
+        "是否知道食材配料义",
+        "复数自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This recipe uses simple, fresh ____.",
+      "answer": "ingredients",
+      "distractors": [
+        {
+          "word": "components",
+          "why_wrong": "components 不是食材"
+        },
+        {
+          "word": "materials",
+          "why_wrong": "materials 不用于食谱配料"
+        },
+        {
+          "word": "elements",
+          "why_wrong": "elements 不用于食材"
+        }
+      ],
+      "grading": [
+        "fresh ingredients 搭配",
+        "复数",
+        "烹饪语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你在超市买做披萨需要的配料。用 ingredient 写一句英文。",
+      "answer": "I need to buy all the ingredients for the pizza.",
+      "distractors": [],
+      "grading": [
+        "使用 ingredient(s)",
+        "ingredients for 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "努力是成功的关键「要素」。比喻成功配方里的成分，用哪个词？",
+      "answer": "ingredient",
+      "distractors": [
+        {
+          "word": "component",
+          "why_wrong": "component 偏技术部件，比喻成功要素不如 ingredient 生动"
+        },
+        {
+          "word": "material",
+          "why_wrong": "material 是原材料，不用于成功要素"
+        },
+        {
+          "word": "piece",
+          "why_wrong": "piece 太泛，不表达“要素”"
+        }
+      ],
+      "grading": [
+        "是否答出 ingredient",
+        "是否知道 a key ingredient for success",
+        "比喻义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Trust is an important ____ in any partnership.",
+      "answer": "ingredient",
+      "distractors": [
+        {
+          "word": "component",
+          "why_wrong": "component 也可，但 ingredient 更形象地表达“配方要素”"
+        },
+        {
+          "word": "material",
+          "why_wrong": "material 不能表示合作要素"
+        },
+        {
+          "word": "tool",
+          "why_wrong": "tool 是工具，不是要素"
+        }
+      ],
+      "grading": [
+        "an important ingredient 搭配",
+        "名词单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你认为耐心是成为好老师的重要要素。用 ingredient 写一句英文。",
+      "answer": "Patience is an essential ingredient in being a good teacher.",
+      "distractors": [],
+      "grading": [
+        "使用 ingredient",
+        "比喻要素义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

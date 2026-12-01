@@ -1,0 +1,136 @@
+{
+  "headword": "ticket",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我买了两张音乐会「门票」。进入场所的凭证用哪个词？",
+      "answer": "tickets",
+      "distractors": [
+        {
+          "word": "cards",
+          "why_wrong": "cards 是卡片，不是门票"
+        },
+        {
+          "word": "passes",
+          "why_wrong": "passes 也可，但普通门票常用 tickets"
+        },
+        {
+          "word": "papers",
+          "why_wrong": "papers 不是票"
+        }
+      ],
+      "grading": [
+        "是否答出 tickets",
+        "门票义",
+        "复数自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "You need a ____ to get on the train.",
+      "answer": "ticket",
+      "distractors": [
+        {
+          "word": "card",
+          "why_wrong": "card 也可能，但车票常用 ticket"
+        },
+        {
+          "word": "pass",
+          "why_wrong": "pass 也可，但 train ticket 更常见"
+        },
+        {
+          "word": "paper",
+          "why_wrong": "paper 不是车票"
+        }
+      ],
+      "grading": [
+        "ticket 单数",
+        "车票义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你想和朋友去看电影，需要先买票。用 ticket 写一句英文。",
+      "answer": "We need to buy tickets before we go to the movie.",
+      "distractors": [],
+      "grading": [
+        "使用 ticket(s)",
+        "buy tickets 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他在高速上收到了一张超速「罚单」。口语中违章通知用哪个词？",
+      "answer": "ticket",
+      "distractors": [
+        {
+          "word": "citation",
+          "why_wrong": "citation 更正式，口语常说 speeding ticket"
+        },
+        {
+          "word": "fine",
+          "why_wrong": "fine 是罚款金额，不是罚单本身"
+        },
+        {
+          "word": "bill",
+          "why_wrong": "bill 是账单，不是罚单"
+        }
+      ],
+      "grading": [
+        "是否答出 ticket",
+        "是否知道 speeding ticket",
+        "罚单义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I came back to find a parking ____ on my car.",
+      "answer": "ticket",
+      "distractors": [
+        {
+          "word": "fine",
+          "why_wrong": "fine 是罚款，贴在车上的是 parking ticket"
+        },
+        {
+          "word": "citation",
+          "why_wrong": "citation 也可，但 parking ticket 更口语"
+        },
+        {
+          "word": "note",
+          "why_wrong": "note 是便条，不是罚单"
+        }
+      ],
+      "grading": [
+        "parking ticket 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你朋友停车超时被贴了罚单。用 ticket 写一句英文。",
+      "answer": "My friend got a parking ticket because he stayed too long.",
+      "distractors": [],
+      "grading": [
+        "使用 ticket",
+        "got a parking ticket 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

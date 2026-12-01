@@ -1,0 +1,136 @@
+{
+  "headword": "element",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "信任是良好关系的一个重要「要素」。强调构成整体的基本部分，用哪个词？",
+      "answer": "element",
+      "distractors": [
+        {
+          "word": "component",
+          "why_wrong": "component 更偏机器/系统中的功能部件，抽象要素用 element 更自然"
+        },
+        {
+          "word": "ingredient",
+          "why_wrong": "ingredient 主要指食材配料，比喻用法较窄"
+        },
+        {
+          "word": "factor",
+          "why_wrong": "factor 强调影响结果的因素，不是构成整体的部分"
+        }
+      ],
+      "grading": [
+        "是否答出 element",
+        "是否知道 an element of 搭配",
+        "是否与 component/factor 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The course includes ____ of both theory and practice.",
+      "answer": "elements",
+      "distractors": [
+        {
+          "word": "components",
+          "why_wrong": "components 偏技术部件，课程构成用 elements 更自然"
+        },
+        {
+          "word": "ingredients",
+          "why_wrong": "ingredients 主要指配料，不常用于课程构成"
+        },
+        {
+          "word": "parts",
+          "why_wrong": "parts 太泛，elements 更能表达“要素”"
+        }
+      ],
+      "grading": [
+        "elements 复数",
+        "elements of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你在分析一个成功项目，认为团队合作是关键要素。用 element 写一句英文。",
+      "answer": "Teamwork is a key element of the project's success.",
+      "distractors": [],
+      "grading": [
+        "使用 element",
+        "a key element of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "氧是地壳中含量最丰富的「元素」。化学中的基本物质用哪个词？",
+      "answer": "element",
+      "distractors": [
+        {
+          "word": "component",
+          "why_wrong": "component 是部件，不是化学元素"
+        },
+        {
+          "word": "material",
+          "why_wrong": "material 是材料，化学元素是 element"
+        },
+        {
+          "word": "substance",
+          "why_wrong": "substance 是物质，但化学元素的专门词是 element"
+        }
+      ],
+      "grading": [
+        "是否答出 element",
+        "是否理解化学元素义",
+        "是否与 component 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The periodic table lists all known chemical ____.",
+      "answer": "elements",
+      "distractors": [
+        {
+          "word": "components",
+          "why_wrong": "components 不是化学元素"
+        },
+        {
+          "word": "materials",
+          "why_wrong": "materials 不用于元素周期表"
+        },
+        {
+          "word": "ingredients",
+          "why_wrong": "ingredients 是配料，不是化学元素"
+        }
+      ],
+      "grading": [
+        "chemical elements 搭配",
+        "复数形式",
+        "科学语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：化学课上老师让你说出一种常见元素。用 element 写一句英文。",
+      "answer": "Carbon is an important element in all living things.",
+      "distractors": [],
+      "grading": [
+        "使用 element",
+        "化学语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "headword": "ticket",
+  "pos_forms": [
+    {
+      "form": "tickets",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈtɪkɪt/",
+    "amE": "/ˈtɪkɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "daily life and documents",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a printed piece of paper or electronic record that gives you the right to enter a place or travel on a vehicle",
+      "definition_zh": "票、入场券、车票",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "buy a ticket",
+          "a train ticket",
+          "a ticket to",
+          "book tickets"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I bought two tickets to the concert.",
+          "zh": "我买了两张音乐会门票。",
+          "context": "娱乐"
+        },
+        {
+          "en": "You need a ticket to get on the train.",
+          "zh": "你需要车票才能上火车。",
+          "context": "交通"
+        }
+      ],
+      "chunks": [
+        "buy a ticket",
+        "a train ticket",
+        "a ticket to",
+        "book tickets"
+      ],
+      "translation_type": "等义词",
+      "note": "ticket 是最常见的“票”：电影票、车票、机票、门票都用 ticket。电子票也叫 ticket/e-ticket。",
+      "memory": {
+        "core_image": "手里拿着一张入场票。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "an official notice that you have broken a traffic law or parking rule and must pay money",
+      "definition_zh": "罚单、违章通知单",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "get a ticket",
+          "a parking ticket",
+          "a speeding ticket"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He got a speeding ticket on the highway.",
+          "zh": "他在高速上收到了一张超速罚单。",
+          "context": "交通"
+        },
+        {
+          "en": "I came back to find a parking ticket on my car.",
+          "zh": "我回来发现车上贴了一张违章停车罚单。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "get a ticket",
+        "a parking ticket",
+        "a speeding ticket"
+      ],
+      "translation_type": "近义词",
+      "note": "口语里交通罚单常说 ticket（parking ticket, speeding ticket）。更正式、法律化的说法是 citation，尤其在美式英语中。",
+      "memory": {
+        "core_image": "挡风玻璃上夹着一张罚单。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一张小纸片，给你通行权或处罚通知。",
+    "mnemonic": {
+      "text": "ticket 就是一张“凭证”：凭它可以进去（门票），凭它要罚钱（罚单）。记住“票”和“罚单”两种凭证。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "pass",
+        "coupon",
+        "fine",
+        "citation"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古法语 estiquet（标签、票）"
+    },
+    "contrast": [
+      {
+        "with": "citation",
+        "sense_id": "s2",
+        "distinction": "ticket 是口语里常用的罚单（parking ticket）；citation 是更正式、法律化的书面说法，尤其在美式英语中。朋友间说 got a ticket，警察记录写 issued a citation。",
+        "l1_interference": "*The officer gave him a quotation for speeding.* → The officer gave him a ticket/citation for speeding."
+      },
+      {
+        "with": "fare",
+        "sense_id": "s1",
+        "distinction": "fare 是车费、票价（bus fare, taxi fare）；ticket 是票本身。你付 fare 买 ticket。问多少钱是 How much is the fare?，问票在哪买是 Where can I buy a ticket?",
+        "l1_interference": "*How much is the ticket to the airport?*（想问车费）→ How much is the fare to the airport?"
+      },
+      {
+        "with": "fine",
+        "sense_id": "s2",
+        "distinction": "fine 是罚款金额；ticket 是罚单通知。你收到 ticket，然后支付 fine。got a ticket 是收到罚单，paid a fine 是交了罚款。",
+        "l1_interference": "*I got a fine on my car.*（想说罚单）→ I got a ticket on my car. / I had to pay a fine."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 5,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+5+2+4+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

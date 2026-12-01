@@ -1,0 +1,163 @@
+{
+  "headword": "reference",
+  "pos_forms": [
+    {
+      "form": "references",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈrefrəns/",
+    "amE": "/ˈrefrəns/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "communication and records",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a mention of something or someone",
+      "definition_zh": "提及、提到",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "make a reference to",
+          "in reference to",
+          "a reference to"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He made no reference to the earlier problem.",
+          "zh": "他没有提到之前的问题。",
+          "context": "正式"
+        },
+        {
+          "en": "The book contains several references to her childhood.",
+          "zh": "这本书多次提到她的童年。",
+          "context": "阅读"
+        }
+      ],
+      "chunks": [
+        "make a reference to",
+        "in reference to",
+        "with reference to"
+      ],
+      "translation_type": "近义词",
+      "note": "reference 作“提及”时，常见于 make/reference to 结构，比 mention 稍正式。也可用于书信开头 with reference to your letter。",
+      "memory": {
+        "core_image": "说话时把手指向之前提过的事情。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a book, article, or other source of information that you look at to get information",
+      "definition_zh": "参考资料、参考书目",
+      "register": [
+        "中性",
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "reference book",
+          "a list of references",
+          "for reference"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Keep this guide for future reference.",
+          "zh": "把这份指南留着以后参考。",
+          "context": "日常"
+        },
+        {
+          "en": "Please include a list of references at the end of your essay.",
+          "zh": "请在论文末尾附上参考文献列表。",
+          "context": "学术"
+        }
+      ],
+      "chunks": [
+        "for future reference",
+        "reference book",
+        "a list of references"
+      ],
+      "translation_type": "近义词",
+      "note": "学术写作中 reference list 是文末参考文献列表；正文中的具体标注更常叫 citation。日常 keep for reference 是“留作参考”。",
+      "memory": {
+        "core_image": "书架上一排参考书，论文末尾的参考文献。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "回头指向某个来源或信息。",
+    "mnemonic": {
+      "text": "re（回）+ fer（带，同 transfer）+ -ence：把信息“带回去”指向某处，就是提及或参考。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "mention",
+        "citation",
+        "source"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "refer",
+        "referential"
+      ],
+      "root_affix": "re-（回）+ ferre（带）+ -ence"
+    },
+    "contrast": [
+      {
+        "with": "citation",
+        "sense_id": "s2",
+        "distinction": "citation 是正文中的具体引用标注（Smith, 2020）；reference 更泛，可指参考资料、文末参考文献条目，也可指一般提及。正文括号标注用 citation，文末列表和参考资料用 reference。",
+        "l1_interference": "*I forgot to add the reference in the sentence.*（具体标注）→ I forgot to add the citation in the sentence."
+      },
+      {
+        "with": "mention",
+        "sense_id": "s1",
+        "distinction": "mention 是普通的“提到”，口语常用；reference 作“提及”时更正式，常见于 make reference to。日常聊天用 mention，正式报告用 make reference to。",
+        "l1_interference": "*He made no mention to the problem.*（搭配错）→ He made no reference to the problem. / He made no mention of the problem."
+      },
+      {
+        "with": "source",
+        "sense_id": "s2",
+        "distinction": "source 是信息来源（news source, primary source）；reference 是你查阅或引用的参考资料。source 回答“信息从哪来”，reference 回答“你参考了什么”。",
+        "l1_interference": "*Please include a list of sources at the end of your essay.*（也可，但学术）→ Please include a list of references at the end of your essay."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+3+3+3+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

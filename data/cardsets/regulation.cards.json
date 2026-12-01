@@ -1,0 +1,71 @@
+{
+  "headword": "regulation",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "公司必须遵守严格的安全「规章」。官方制定的具体条例用哪个词？",
+      "answer": "regulations",
+      "distractors": [
+        {
+          "word": "laws",
+          "why_wrong": "laws 是更高层的法律，安全规章通常用 regulations"
+        },
+        {
+          "word": "rules",
+          "why_wrong": "rules 也可，但 safety regulations 是更标准的正式搭配"
+        },
+        {
+          "word": "limits",
+          "why_wrong": "limits 是限制，不是规章制度"
+        }
+      ],
+      "grading": [
+        "是否答出 regulations",
+        "是否知道 safety regulations",
+        "正式规章义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "New ____ on data protection came into force last year.",
+      "answer": "regulations",
+      "distractors": [
+        {
+          "word": "laws",
+          "why_wrong": "laws 也可能，但数据保护条例常用 regulations"
+        },
+        {
+          "word": "rules",
+          "why_wrong": "rules 不如 regulations 正式"
+        },
+        {
+          "word": "orders",
+          "why_wrong": "orders 是命令，不是规章条例"
+        }
+      ],
+      "grading": [
+        "regulations 搭配",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你提醒同事工厂里必须遵守环保规章。用 regulation 写一句英文。",
+      "answer": "All workers must comply with the environmental regulations in the factory.",
+      "distractors": [],
+      "grading": [
+        "使用 regulation(s)",
+        "comply with regulations 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

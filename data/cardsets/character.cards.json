@@ -1,0 +1,201 @@
+{
+  "headword": "character",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她性格坚强，从不轻易放弃。描述人的内在品质，用哪个词？",
+      "answer": "character",
+      "distractors": [
+        {
+          "word": "personality",
+          "why_wrong": "personality 偏气质社交表现，“坚强”更偏 character"
+        },
+        {
+          "word": "individuality",
+          "why_wrong": "individuality 强调独特性，不是性格坚强"
+        },
+        {
+          "word": "nature",
+          "why_wrong": "nature 也可，但 strong character 是更常见搭配"
+        }
+      ],
+      "grading": [
+        "是否答出 character",
+        "是否知道 strong character",
+        "品质义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Honesty is an important part of his ____.",
+      "answer": "character",
+      "distractors": [
+        {
+          "word": "personality",
+          "why_wrong": "personality 不如 character 强调道德品质"
+        },
+        {
+          "word": "individuality",
+          "why_wrong": "individuality 是独特性，不是诚实这种品质"
+        },
+        {
+          "word": "role",
+          "why_wrong": "role 是角色/职责，不是品质"
+        }
+      ],
+      "grading": [
+        "character 品质义",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你称赞一位朋友诚实可靠，人品很好。用 character 写一句英文。",
+      "answer": "I admire her because she is a woman of great character.",
+      "distractors": [],
+      "grading": [
+        "使用 character",
+        "a person of character 搭配或品质义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "哈利·波特是这个系列里我最喜欢的「角色」。故事里的人物用哪个词？",
+      "answer": "character",
+      "distractors": [
+        {
+          "word": "role",
+          "why_wrong": "role 是演员扮演的角色，故事人物本身常用 character"
+        },
+        {
+          "word": "person",
+          "why_wrong": "person 太泛，不是文学/影视角色"
+        },
+        {
+          "word": "actor",
+          "why_wrong": "actor 是演员，不是角色"
+        }
+      ],
+      "grading": [
+        "是否答出 character",
+        "故事人物义",
+        "与 role 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The film has many interesting ____.",
+      "answer": "characters",
+      "distractors": [
+        {
+          "word": "roles",
+          "why_wrong": "roles 强调演员扮演的角色，故事人物用 characters"
+        },
+        {
+          "word": "persons",
+          "why_wrong": "persons 不自然，故事人物用 characters"
+        },
+        {
+          "word": "actors",
+          "why_wrong": "actors 是演员"
+        }
+      ],
+      "grading": [
+        "characters 复数",
+        "影视语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你在讨论一本小说，觉得主角很复杂。用 character 写一句英文。",
+      "answer": "The main character in the novel is very complex.",
+      "distractors": [],
+      "grading": [
+        "使用 character",
+        "main character 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "密码必须至少包含八个「字符」。计算机中的字母/符号用哪个词？",
+      "answer": "characters",
+      "distractors": [
+        {
+          "word": "letters",
+          "why_wrong": "letters 只是字母，characters 包括字母、数字、符号"
+        },
+        {
+          "word": "symbols",
+          "why_wrong": "symbols 只是符号，不包括字母数字"
+        },
+        {
+          "word": "words",
+          "why_wrong": "words 是单词，不是字符"
+        }
+      ],
+      "grading": [
+        "是否答出 characters",
+        "字符义",
+        "技术语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Chinese ____ are beautiful but difficult to learn.",
+      "answer": "characters",
+      "distractors": [
+        {
+          "word": "letters",
+          "why_wrong": "汉字不是 letters"
+        },
+        {
+          "word": "words",
+          "why_wrong": "汉字单个是 characters，不是 words"
+        },
+        {
+          "word": "symbols",
+          "why_wrong": "symbols 不准确，汉字用 characters"
+        }
+      ],
+      "grading": [
+        "Chinese characters 搭配",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你设置密码时系统提示需要包含特殊字符。用 character 写一句英文。",
+      "answer": "Your password must include at least one special character.",
+      "distractors": [],
+      "grading": [
+        "使用 character",
+        "special character 搭配",
+        "技术语境"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

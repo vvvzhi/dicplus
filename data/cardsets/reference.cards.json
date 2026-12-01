@@ -1,0 +1,136 @@
+{
+  "headword": "reference",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他没有「提到」之前的问题。正式地提及某事用哪个词？",
+      "answer": "reference",
+      "distractors": [
+        {
+          "word": "citation",
+          "why_wrong": "citation 是学术引用标注，不是一般提及"
+        },
+        {
+          "word": "quotation",
+          "why_wrong": "quotation 是引文原话，不是提及"
+        },
+        {
+          "word": "note",
+          "why_wrong": "note 是笔记或注释，不是 make reference to"
+        }
+      ],
+      "grading": [
+        "是否答出 reference",
+        "是否知道 make reference to",
+        "提及义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He made no ____ to the earlier problem.",
+      "answer": "reference",
+      "distractors": [
+        {
+          "word": "citation",
+          "why_wrong": "citation 不用于一般提及问题"
+        },
+        {
+          "word": "quotation",
+          "why_wrong": "quotation 是引文"
+        },
+        {
+          "word": "mention",
+          "why_wrong": "mention 搭配是 make no mention of，不是 to"
+        }
+      ],
+      "grading": [
+        "make reference to 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：会议中你想正式提到上一份报告。用 reference 写一句英文。",
+      "answer": "I would like to make a reference to the previous report.",
+      "distractors": [],
+      "grading": [
+        "使用 reference",
+        "make a reference to 搭配",
+        "正式语气"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "请在论文末尾附上「参考文献」列表。学术参考资料用哪个词？",
+      "answer": "references",
+      "distractors": [
+        {
+          "word": "citations",
+          "why_wrong": "citations 是正文中的具体标注，文末列表通常叫 references"
+        },
+        {
+          "word": "quotations",
+          "why_wrong": "quotations 是引文原话"
+        },
+        {
+          "word": "sources",
+          "why_wrong": "sources 也可，但学术论文末尾更标准说 references"
+        }
+      ],
+      "grading": [
+        "是否答出 references",
+        "是否知道 reference list",
+        "学术语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Keep this guide for future ____.",
+      "answer": "reference",
+      "distractors": [
+        {
+          "word": "citation",
+          "why_wrong": "citation 不是“留作参考”"
+        },
+        {
+          "word": "reading",
+          "why_wrong": "reading 也可，但 for future reference 是固定表达"
+        },
+        {
+          "word": "use",
+          "why_wrong": "for future use 可以，但原句考查 for future reference"
+        }
+      ],
+      "grading": [
+        "for future reference 固定搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你把一本手册留着以后查阅。用 reference 写一句英文。",
+      "answer": "I kept the manual for future reference.",
+      "distractors": [],
+      "grading": [
+        "使用 reference",
+        "for future reference 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

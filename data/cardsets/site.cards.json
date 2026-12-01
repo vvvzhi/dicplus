@@ -1,0 +1,136 @@
+{
+  "headword": "site",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "新医院将建在这块「场地」上。有特定用途的地块用哪个词？",
+      "answer": "site",
+      "distractors": [
+        {
+          "word": "location",
+          "why_wrong": "location 强调精确位置，建筑场地更常用 site"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place 太泛，construction/building site 是固定搭配"
+        },
+        {
+          "word": "spot",
+          "why_wrong": "spot 通常指较小的地点，不用于建筑场地"
+        }
+      ],
+      "grading": [
+        "是否答出 site",
+        "是否知道 site 作为场地",
+        "是否与 location 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Workers must wear helmets on the construction ____.",
+      "answer": "site",
+      "distractors": [
+        {
+          "word": "location",
+          "why_wrong": "construction location 不地道，固定是 construction site"
+        },
+        {
+          "word": "place",
+          "why_wrong": "construction place 不地道"
+        },
+        {
+          "word": "area",
+          "why_wrong": "area 可以，但 construction site 是更标准的表达"
+        }
+      ],
+      "grading": [
+        "construction site 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：考古队发现了一处古代遗址。用 site 写一句英文。",
+      "answer": "The archaeologists discovered an ancient site in the valley.",
+      "distractors": [],
+      "grading": [
+        "使用 site",
+        "场地/遗址义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我在一个政府「网站」上找到了这个信息。website 的简称是什么？",
+      "answer": "site",
+      "distractors": [
+        {
+          "word": "page",
+          "why_wrong": "page 是网页页面，不是整个网站"
+        },
+        {
+          "word": "location",
+          "why_wrong": "location 不是网站"
+        },
+        {
+          "word": "address",
+          "why_wrong": "address 是地址，不是网站本身"
+        }
+      ],
+      "grading": [
+        "是否答出 site",
+        "理解为网站",
+        "语境正确"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "This ____ has millions of users every day.",
+      "answer": "site",
+      "distractors": [
+        {
+          "word": "location",
+          "why_wrong": "location 不能指网站"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place 不能指网站"
+        },
+        {
+          "word": "spot",
+          "why_wrong": "spot 不能指网站"
+        }
+      ],
+      "grading": [
+        "site 表示网站",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你推荐朋友去一个找工作的网站。用 site 写一句英文。",
+      "answer": "I found my job on a very useful job search site.",
+      "distractors": [],
+      "grading": [
+        "使用 site",
+        "网站义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

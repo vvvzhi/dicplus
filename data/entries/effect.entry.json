@@ -1,15 +1,27 @@
 {
   "headword": "effect",
   "pos_forms": [
-    { "form": "effects", "tag": "pl" },
-    { "form": "effected", "tag": "past" },
-    { "form": "effecting", "tag": "ing" }
+    {
+      "form": "effects",
+      "tag": "pl"
+    },
+    {
+      "form": "effected",
+      "tag": "past"
+    },
+    {
+      "form": "effecting",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/ɪˈfekt/",
     "amE": "/ɪˈfekt/"
   },
-  "frequency": { "band": "top3000", "cefr": "B2" },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
   "semantic_field": "cause and consequence",
   "senses": [
     {
@@ -18,10 +30,18 @@
       "is_prototype": true,
       "definition_en": "a change that is caused by something else",
       "definition_zh": "影响、结果（某事造成的变化）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "countability": "可数",
-        "colligation": ["have an effect on sth", "the effect of sth on sth", "side effects", "little effect", "a lasting effect"]
+        "colligation": [
+          "have an effect on sth",
+          "the effect of sth on sth",
+          "side effects",
+          "little effect",
+          "a lasting effect"
+        ]
       },
       "examples": [
         {
@@ -35,7 +55,13 @@
           "context": "运营复盘"
         }
       ],
-      "chunks": ["have an effect on", "the effect of X on Y", "side effects", "little effect", "a lasting effect"],
+      "chunks": [
+        "have an effect on",
+        "the effect of X on Y",
+        "side effects",
+        "little effect",
+        "a lasting effect"
+      ],
       "translation_type": "近义词",
       "note": "核心结构是 have an effect on，介词必须是 on：*have an effect to sth* 是错误。可数：an effect / effects；说「几乎没影响」用 had little effect（不加 a）。中文「影响」既能当动词也能当名词，英文必须分工：动词位置用 affect，名词位置用 effect。"
     },
@@ -44,10 +70,18 @@
       "pos": "n.",
       "definition_en": "the state of being in force; the result produced by a law, rule, or drug",
       "definition_zh": "（法律、规则）效力、生效；（药物）药效",
-      "register": ["正式"],
+      "register": [
+        "正式"
+      ],
       "grammar": {
         "countability": "不可数",
-        "colligation": ["come into effect", "in effect", "take effect", "of no effect", "the effect of the drug"]
+        "colligation": [
+          "come into effect",
+          "in effect",
+          "take effect",
+          "of no effect",
+          "the effect of the drug"
+        ]
       },
       "examples": [
         {
@@ -61,7 +95,12 @@
           "context": "用药说明"
         }
       ],
-      "chunks": ["come into effect", "take effect", "in effect", "of no effect"],
+      "chunks": [
+        "come into effect",
+        "take effect",
+        "in effect",
+        "of no effect"
+      ],
       "translation_type": "近义词",
       "note": "这一义项不可数，且不说 *have an effect*。三个固定说法要分清：come into effect（法规开始生效）、take effect（药物起效或措施开始起作用）、in effect（实际上、在施行中）。中文「生效」对应的就是前两个，不能直译成 *become effective on*。"
     },
@@ -70,10 +109,17 @@
       "pos": "v.",
       "definition_en": "to make something happen, especially a change",
       "definition_zh": "（正式）实现、促成（尤指变革）",
-      "register": ["正式"],
+      "register": [
+        "正式"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["effect a change", "effect a solution", "effect savings", "effect a cure"]
+        "colligation": [
+          "effect a change",
+          "effect a solution",
+          "effect savings",
+          "effect a cure"
+        ]
       },
       "examples": [
         {
@@ -87,7 +133,11 @@
           "context": "政策讨论"
         }
       ],
-      "chunks": ["effect a change", "effect a solution", "effect savings"],
+      "chunks": [
+        "effect a change",
+        "effect a solution",
+        "effect savings"
+      ],
       "translation_type": "近义词",
       "note": "作动词时意思是「把某事做成、带来」，不是「影响」：to effect a change = to bring it about。这是正式书面用法，日常几乎不出现，所以写作里看到 effect 当动词就该警惕是不是把 affect 写错了。"
     }
@@ -100,10 +150,27 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["result", "consequence", "impact（名词，更口语）", "influence（名词）"],
-      "antonyms": ["cause", "cause（s1 反向）"],
-      "hyponyms": ["side effect", "placebo effect", "knock-on effect"],
-      "derivatives": ["effective", "effectively", "effectiveness", "ineffective"],
+      "synonyms": [
+        "result",
+        "consequence",
+        "impact（名词，更口语）",
+        "influence（名词）"
+      ],
+      "antonyms": [
+        "cause",
+        "cause（s1 反向）"
+      ],
+      "hyponyms": [
+        "side effect",
+        "placebo effect",
+        "knock-on effect"
+      ],
+      "derivatives": [
+        "effective",
+        "effectively",
+        "effectiveness",
+        "ineffective"
+      ],
       "root_affix": "ex-（出）+ facere（做，拉丁语）→ effectus「做出来的结果」"
     },
     "contrast": [
@@ -142,6 +209,12 @@
         "sense_id": "s1",
         "distinction": "中文「副作用」在药物语境是 side effect（可数，常用复数 side effects）；在一般语境（政策的意外后果）更常说 unintended consequences / knock-on effects，不说 *side effects* 就完事。",
         "l1_interference": "*The policy had many side effects on the industry.* → The policy had many knock-on effects on the industry."
+      },
+      {
+        "with": "reaction",
+        "sense_id": "s1",
+        "distinction": "effect 是某事造成的结果/影响（side effects, have an effect on）；reaction 是对刺激或事件的反应/回应（allergic reaction, chemical reaction）。药物副作用是 side effects，过敏反应是 allergic reaction。",
+        "l1_interference": "*Some people have an allergic effect to nuts.* → Some people have an allergic reaction to nuts."
       }
     ],
     "difficulty": {

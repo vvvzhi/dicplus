@@ -1,0 +1,171 @@
+{
+  "headword": "reaction",
+  "pos_forms": [
+    {
+      "form": "reactions",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/riˈækʃn/",
+    "amE": "/riˈækʃn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "response and change",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "something you do, say, or feel because of something that has happened",
+      "definition_zh": "反应、回应（对事件的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "reaction to",
+          "in reaction to",
+          "a natural reaction"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Her first reaction was to laugh.",
+          "zh": "她的第一反应是笑。",
+          "context": "日常"
+        },
+        {
+          "en": "The announcement caused a strong reaction from the public.",
+          "zh": "这则公告引起了公众的强烈反应。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "reaction to",
+        "in reaction to",
+        "a strong reaction",
+        "first reaction"
+      ],
+      "translation_type": "近义词",
+      "note": "reaction 是对某事发生后的反应，可以是情绪、言语或行动。比 response 更偏即时、本能；response 可以更经过思考。",
+      "memory": {
+        "core_image": "听到消息后脸上的表情瞬间变化。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a chemical change that happens when two or more substances are mixed together",
+      "definition_zh": "化学反应",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "chemical reaction",
+          "allergic reaction",
+          "a reaction between"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The chemical reaction produced heat and light.",
+          "zh": "这个化学反应产生了热和光。",
+          "context": "科学"
+        },
+        {
+          "en": "Some people have an allergic reaction to nuts.",
+          "zh": "有些人对坚果有过敏反应。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "chemical reaction",
+        "allergic reaction",
+        "a reaction between"
+      ],
+      "translation_type": "等义词",
+      "note": "科学和医疗语境中 reaction 很常见：化学反应 chemical reaction，过敏反应 allergic reaction。",
+      "memory": {
+        "core_image": "试管里两种液体混合后冒泡。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一颗石子投入水中，涟漪扩散出去。",
+    "mnemonic": {
+      "text": "re（回）+ act（行动）+ -ion：对某事“回过来行动”，就是反应。化学物质相遇也会“回过来变化”。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "response",
+        "reply",
+        "answer"
+      ],
+      "antonyms": [
+        "action"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "react",
+        "reactive"
+      ],
+      "root_affix": "re-（回）+ agere（行动）+ -tion"
+    },
+    "contrast": [
+      {
+        "with": "response",
+        "sense_id": "s1",
+        "distinction": "response 更中性，可指经过思考的回应（a written response）；reaction 更偏即时、情绪化的反应（an angry reaction）。正式书面回复用 response，情绪反应用 reaction。",
+        "l1_interference": "*The government gave a quick reaction to the report.*（正式回应）→ The government gave a quick response to the report."
+      },
+      {
+        "with": "reception",
+        "sense_id": "s1",
+        "distinction": "reception 是整体受到的接待或反响（the film received a warm reception）；reaction 是具体的、即时的反应。作品整体评价用 reception，某人当场反应是 reaction。",
+        "l1_interference": "*The movie got a good reaction from critics.*（整体评价）→ The movie got a good reception from critics."
+      },
+      {
+        "with": "action",
+        "sense_id": "s1",
+        "distinction": "action 是主动行动；reaction 是对已有事件的回应。先有事情发生，才有 reaction。不要把“采取行动”说成 take a reaction。",
+        "l1_interference": "*We need to take a reaction quickly.* → We need to take action quickly."
+      },
+      {
+        "with": "effect",
+        "sense_id": "s2",
+        "distinction": "reaction 是过程中的变化/反应（chemical reaction, allergic reaction）；effect 是某事造成的结果/影响（side effects）。过敏是 allergic reaction，药物副作用是 side effects。",
+        "l1_interference": "*Some people have an allergic effect to nuts.* → Some people have an allergic reaction to nuts."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+3+4+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

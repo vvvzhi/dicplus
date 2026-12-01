@@ -1,0 +1,159 @@
+{
+  "headword": "ingredient",
+  "pos_forms": [
+    {
+      "form": "ingredients",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪnˈɡriːdiənt/",
+    "amE": "/ɪnˈɡriːdiənt/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B1"
+  },
+  "semantic_field": "food and composition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "one of the foods or substances that are used to make a particular dish",
+      "definition_zh": "食材、配料",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "fresh ingredients",
+          "the ingredients for",
+          "mix the ingredients"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Mix all the ingredients in a large bowl.",
+          "zh": "把所有配料放在一个大碗里混合。",
+          "context": "烹饪"
+        },
+        {
+          "en": "This recipe uses simple, fresh ingredients.",
+          "zh": "这个食谱使用简单、新鲜的食材。",
+          "context": "烹饪"
+        }
+      ],
+      "chunks": [
+        "fresh ingredients",
+        "mix the ingredients",
+        "the main ingredients"
+      ],
+      "translation_type": "等义词",
+      "note": "ingredient 最常见的意思是烹饪配料。注意它通常是可数名词，做一道菜往往要说 ingredients（复数）。",
+      "memory": {
+        "core_image": "厨房台面上摆着一排做菜的食材。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "one of the things that make something successful or give it a particular quality",
+      "definition_zh": "要素、因素（成功的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a key ingredient",
+          "an ingredient for success",
+          "an important ingredient"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Hard work is a key ingredient for success.",
+          "zh": "努力是成功的关键要素。",
+          "context": "抽象"
+        },
+        {
+          "en": "Trust is an important ingredient in any partnership.",
+          "zh": "信任是任何合作关系中的重要要素。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "a key ingredient",
+        "an ingredient for success",
+        "an essential ingredient"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项是比喻用法，把成功或某种品质比作一道菜，需要各种“配料”。比 element 更口语、更形象。",
+      "memory": {
+        "core_image": "成功的配方里倒入一勺关键配料。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一勺一勺加入锅里的配料。",
+    "mnemonic": {
+      "text": "in（进入）+ gred（走，同 progress）+ -ient：走进配方里的东西，就是配料。引申为成功的“要素”。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "component",
+        "element",
+        "constituent"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "ingredī（进入）+ -ent"
+    },
+    "contrast": [
+      {
+        "with": "component",
+        "sense_id": "s1",
+        "distinction": "component 是机器、系统的部件；ingredient 是食物配料或成功要素。蛋糕用 flour 这类 ingredient，电脑用 CPU 这类 component。",
+        "l1_interference": "*The components of this soup include tomatoes and onions.* → The ingredients of this soup include tomatoes and onions."
+      },
+      {
+        "with": "element",
+        "sense_id": "s2",
+        "distinction": "element 是中性、通用的“要素”；ingredient 作比喻时更形象，常见于 a key ingredient for success。写学术分析用 element，日常比喻用 ingredient 都可以，但 ingredient 更生动。",
+        "l1_interference": "*Hard work is a key element for success.*（也可，但不如）→ Hard work is a key ingredient for success."
+      },
+      {
+        "with": "material",
+        "sense_id": "s1",
+        "distinction": "material 是制作东西的原材料（building materials）；ingredient 是食谱中的配料，强调混合后成为菜的一部分。做饭用 ingredient，盖房用 material。",
+        "l1_interference": "*We need to buy the materials for the cake.* → We need to buy the ingredients for the cake."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+4+4+3+2+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

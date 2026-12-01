@@ -1,0 +1,121 @@
+{
+  "headword": "lottery",
+  "pos_forms": [
+    {
+      "form": "lotteries",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈlɒtəri/",
+    "amE": "/ˈlɑːtəri/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "B2"
+  },
+  "semantic_field": "chance and games",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a way of raising money for a government, charity, etc., by selling tickets that have different numbers on them and giving prizes to people whose numbers are chosen by chance",
+      "definition_zh": "彩票、抽奖（大型、官方或商业）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "win the lottery",
+          "the national lottery",
+          "lottery ticket",
+          "play the lottery"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She dreamed of winning the lottery one day.",
+          "zh": "她梦想有一天能中彩票。",
+          "context": "日常"
+        },
+        {
+          "en": "The national lottery raises money for good causes.",
+          "zh": "国家彩票为公益事业筹集资金。",
+          "context": "社会"
+        }
+      ],
+      "chunks": [
+        "win the lottery",
+        "lottery ticket",
+        "the national lottery",
+        "play the lottery"
+      ],
+      "translation_type": "等义词",
+      "note": "lottery 通常指规模较大、官方或商业性质的彩票/抽奖。小型社区或慈善抽奖常用 raffle。win the lottery 也常比喻“走大运”。",
+      "memory": {
+        "core_image": "电视上滚动的中奖号码。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一张彩票和滚动的中奖球。",
+    "mnemonic": {
+      "text": "lot（命运、签，同 lot）+ -ery：靠抽签/命运决定的游戏，就是彩票。win the lottery = 中了命运的大奖。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "raffle",
+        "draw",
+        "sweepstake"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "lot（签、命运）+ -ery"
+    },
+    "contrast": [
+      {
+        "with": "raffle",
+        "sense_id": "s1",
+        "distinction": "lottery 通常规模更大、官方或商业性更强（national lottery）；raffle 多是小规模、社区、学校或慈善活动的抽奖。买国家彩票是 lottery，学校义卖抽奖是 raffle。",
+        "l1_interference": "*The school held a lottery to raise money.*（语气过重）→ The school held a raffle to raise money."
+      },
+      {
+        "with": "draw",
+        "sense_id": "s1",
+        "distinction": "draw 是抽奖这个动作/过程（the prize draw）；lottery 是彩票制度或活动本身。你 buy a lottery ticket，然后参加 a draw。",
+        "l1_interference": "*I bought a draw ticket.* → I bought a lottery ticket."
+      },
+      {
+        "with": "gamble",
+        "sense_id": "s1",
+        "distinction": "gamble 是泛指赌博、冒险下注；lottery 是一种具体的彩票形式。买彩票是 play the lottery，去赌场下注是 gamble。",
+        "l1_interference": "*He likes to lottery on weekends.* → He likes to gamble/buy lottery tickets on weekends."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(4+3+4+3+2+1)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

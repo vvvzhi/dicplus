@@ -1,0 +1,136 @@
+{
+  "headword": "reaction",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "听到这个消息，她的第一「反应」是笑。即时的回应用哪个词？",
+      "answer": "reaction",
+      "distractors": [
+        {
+          "word": "response",
+          "why_wrong": "response 更偏经过思考的回应，第一反应常用 reaction"
+        },
+        {
+          "word": "reception",
+          "why_wrong": "reception 是整体反响/接待，不是个人即时反应"
+        },
+        {
+          "word": "action",
+          "why_wrong": "action 是主动行动，不是对事件的反应"
+        }
+      ],
+      "grading": [
+        "是否答出 reaction",
+        "是否知道 first reaction 搭配",
+        "是否与 response 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The announcement caused a strong ____ from the public.",
+      "answer": "reaction",
+      "distractors": [
+        {
+          "word": "response",
+          "why_wrong": "response 也可，但 strong reaction 更强调情绪强烈"
+        },
+        {
+          "word": "reception",
+          "why_wrong": "reception 通常指作品/想法受到的整体反响"
+        },
+        {
+          "word": "action",
+          "why_wrong": "action 不是被引起的反应"
+        }
+      ],
+      "grading": [
+        "a strong reaction 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：朋友告诉你一个惊人的消息，描述你的反应。用 reaction 写一句英文。",
+      "answer": "My reaction to the news was complete surprise.",
+      "distractors": [],
+      "grading": [
+        "使用 reaction",
+        "reaction to 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这个化学「反应」产生了热和光。科学实验中的变化用哪个词？",
+      "answer": "reaction",
+      "distractors": [
+        {
+          "word": "response",
+          "why_wrong": "response 不用于化学反应"
+        },
+        {
+          "word": "action",
+          "why_wrong": "action 不是化学反应"
+        },
+        {
+          "word": "process",
+          "why_wrong": "process 是过程，化学反应的专门词是 reaction"
+        }
+      ],
+      "grading": [
+        "是否答出 reaction",
+        "是否知道 chemical reaction",
+        "科学语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Some people have an allergic ____ to nuts.",
+      "answer": "reaction",
+      "distractors": [
+        {
+          "word": "response",
+          "why_wrong": "过敏反应固定用 allergic reaction"
+        },
+        {
+          "word": "effect",
+          "why_wrong": "effect 是效果，不是过敏反应"
+        },
+        {
+          "word": "problem",
+          "why_wrong": "problem 太泛，医学上用 allergic reaction"
+        }
+      ],
+      "grading": [
+        "allergic reaction 搭配",
+        "名词位置",
+        "医疗语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：化学课实验中，两种物质混合发生了反应。用 reaction 写一句英文。",
+      "answer": "We observed a chemical reaction when the two liquids were mixed.",
+      "distractors": [],
+      "grading": [
+        "使用 reaction",
+        "chemical reaction 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

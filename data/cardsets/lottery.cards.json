@@ -1,0 +1,71 @@
+{
+  "headword": "lottery",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她梦想有一天能中「彩票」。大型官方抽奖活动用哪个词？",
+      "answer": "lottery",
+      "distractors": [
+        {
+          "word": "raffle",
+          "why_wrong": "raffle 通常是小规模社区/慈善抽奖，不是中彩票"
+        },
+        {
+          "word": "draw",
+          "why_wrong": "draw 是抽奖动作，不是彩票本身"
+        },
+        {
+          "word": "game",
+          "why_wrong": "game 太泛，中彩票用 win the lottery"
+        }
+      ],
+      "grading": [
+        "是否答出 lottery",
+        "是否知道 win the lottery",
+        "彩票义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The national ____ raises money for good causes.",
+      "answer": "lottery",
+      "distractors": [
+        {
+          "word": "raffle",
+          "why_wrong": "national raffle 不如 national lottery 常见"
+        },
+        {
+          "word": "draw",
+          "why_wrong": "draw 不是制度/活动名称"
+        },
+        {
+          "word": "competition",
+          "why_wrong": "competition 是比赛，不是彩票"
+        }
+      ],
+      "grading": [
+        "national lottery 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你同事买了彩票，说如果中了就辞职旅行。用 lottery 写一句英文。",
+      "answer": "He said he would travel the world if he won the lottery.",
+      "distractors": [],
+      "grading": [
+        "使用 lottery",
+        "win the lottery 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

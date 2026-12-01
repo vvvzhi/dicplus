@@ -1,0 +1,172 @@
+{
+  "headword": "element",
+  "pos_forms": [
+    {
+      "form": "elements",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈelɪmənt/",
+    "amE": "/ˈelɪmənt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "structure and composition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a necessary or typical part of something",
+      "definition_zh": "要素、组成部分",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "an element of",
+          "a key element",
+          "elements of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Trust is an essential element of a good relationship.",
+          "zh": "信任是良好关系的一个重要要素。",
+          "context": "日常/抽象"
+        },
+        {
+          "en": "The course includes elements of both theory and practice.",
+          "zh": "这门课程既包含理论要素，也包含实践要素。",
+          "context": "教育"
+        }
+      ],
+      "chunks": [
+        "an essential element",
+        "an element of",
+        "key elements"
+      ],
+      "translation_type": "近义词",
+      "note": "element 强调构成整体的基本要素或成分，可抽象可具体。比 component 更泛：component 常指系统中的功能部件，element 也可指抽象要素如 trust、risk。",
+      "memory": {
+        "core_image": "拼图中的一块基本拼片。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a simple chemical substance that consists of atoms of only one type",
+      "definition_zh": "元素（化学）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "chemical element",
+          "the elements",
+          "trace elements"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Oxygen is the most abundant element in the Earth's crust.",
+          "zh": "氧是地壳中含量最丰富的元素。",
+          "context": "科学"
+        },
+        {
+          "en": "The periodic table lists all known chemical elements.",
+          "zh": "元素周期表列出了所有已知的化学元素。",
+          "context": "科学"
+        }
+      ],
+      "chunks": [
+        "chemical element",
+        "trace elements",
+        "the periodic table of elements"
+      ],
+      "translation_type": "等义词",
+      "note": "化学里的 element 是“元素”，指只由一种原子构成的物质。不要和 component（部件）混用。",
+      "memory": {
+        "core_image": "元素周期表上的一个方格。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "构成整体的一块基本单位。",
+    "mnemonic": {
+      "text": "element 想成“基本单位”：抽象上是要素，化学上是元素。两者都是“构成更大整体的基本成分”。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "component",
+        "part",
+        "factor",
+        "ingredient"
+      ],
+      "antonyms": [
+        "whole"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "elementary",
+        "elemental"
+      ],
+      "root_affix": "拉丁 elementum（基本原理）"
+    },
+    "contrast": [
+      {
+        "with": "component",
+        "sense_id": "s1",
+        "distinction": "component 更强调系统中有特定功能的部件，常用于机器、电子、系统；element 更泛，可指抽象要素（an element of surprise）。机器部件用 component，抽象要素用 element。",
+        "l1_interference": "*Trust is an essential component of a good relationship.*（可懂，但）→ Trust is an essential element of a good relationship."
+      },
+      {
+        "with": "ingredient",
+        "sense_id": "s1",
+        "distinction": "ingredient 主要指食物配料，也可比喻成功要素；element 是更中性、通用的“要素/组成部分”。做蛋糕用 ingredient，分析课程构成用 element。",
+        "l1_interference": "*The ingredients of the course include theory and practice.* → The elements of the course include theory and practice."
+      },
+      {
+        "with": "factor",
+        "sense_id": "s1",
+        "distinction": "factor 强调影响结果的因素（a deciding factor）；element 强调构成整体的组成部分。影响决定的是 factor，构成整体的是 element。",
+        "l1_interference": "*Trust is an important factor of a good relationship.*（影响因素可，但组成要素更贴切）→ Trust is an essential element of a good relationship."
+      },
+      {
+        "with": "compound",
+        "sense_id": "s2",
+        "distinction": "element 是化学元素，只含一种原子（oxygen）；compound 是化合物，由不同元素化合而成（water）。元素是基本单位，化合物是组合物。",
+        "l1_interference": "*Water is an element.* → Water is a compound. / Hydrogen is an element."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+3+3+3+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
