@@ -1,0 +1,167 @@
+{
+  "headword": "quality",
+  "pos_forms": [
+    {
+      "form": "qualities",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈkwɒləti/",
+    "amE": "/ˈkwɑːləti/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "how good or bad something is",
+      "definition_zh": "质量、品质（好坏程度）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "good quality",
+          "high quality",
+          "quality of life"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The quality of the food in this restaurant is excellent.",
+          "zh": "这家餐厅的食物质量很好。",
+          "context": "日常"
+        },
+        {
+          "en": "We only use high-quality materials.",
+          "zh": "我们只使用高质量的材料。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "good quality",
+        "high quality",
+        "poor quality",
+        "quality of life"
+      ],
+      "translation_type": "近义词",
+      "note": "quality 指质量好坏，通常不可数（good quality, of high quality）。说“一个质量”是错的。",
+      "memory": {
+        "core_image": "质检标签上的等级。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a part of someone's character, or a feature of something",
+      "definition_zh": "品质、特质、特性",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "personal qualities",
+          "leadership qualities",
+          "a quality of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Honesty is one of his best qualities.",
+          "zh": "诚实是他最好的品质之一。",
+          "context": "日常"
+        },
+        {
+          "en": "She has strong leadership qualities.",
+          "zh": "她有很强的领导特质。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "personal qualities",
+        "leadership qualities",
+        "good qualities",
+        "a quality of"
+      ],
+      "translation_type": "近义词",
+      "note": "quality 也可指人的品质/特质（可数，常用复数）。科学语境说材料“特性”更常用 property。",
+      "memory": {
+        "core_image": "一个人身上闪光的性格标签。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "东西的好坏程度，或人的品格特质。",
+    "mnemonic": {
+      "text": "quality 来自拉丁 qualis（什么样的）→ 什么样的东西，就是它的 quality（质量/品质）。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "standard",
+        "grade",
+        "characteristic",
+        "property"
+      ],
+      "antonyms": [
+        "quantity"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "qualitative",
+        "qualities"
+      ],
+      "root_affix": "拉丁 qualitas（性质）"
+    },
+    "contrast": [
+      {
+        "with": "property",
+        "sense_id": "s2",
+        "distinction": "quality 更泛，可指质量或人的品质（good quality, personal qualities）；property 更偏科学/正式，指事物固有特性（chemical properties）。",
+        "l1_interference": "*We studied the chemical qualities of the material.* -> We studied the chemical properties of the material."
+      },
+      {
+        "with": "quantity",
+        "sense_id": "s1",
+        "distinction": "quality 是质量，quantity 是数量，常成对出现。quality over quantity。",
+        "l1_interference": "*We care about the quantity of the product, not how good it is.* -> We care about the quality of the product, not how good it is."
+      },
+      {
+        "with": "feature",
+        "sense_id": "s2",
+        "distinction": "feature 指事物显著的特征/功能（a useful feature）；quality 指人的品格或事物的性质，更偏评价。",
+        "l1_interference": "*Honesty is a good feature.* -> Honesty is a good quality."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+3+3+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

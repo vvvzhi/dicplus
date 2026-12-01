@@ -1,0 +1,71 @@
+{
+  "headword": "task",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "经理给我们每人分配了一项「任务」。分配下来要完成的具体事项用哪个词？",
+      "answer": "task",
+      "distractors": [
+        {
+          "word": "job",
+          "why_wrong": "job 更口语，也可指职业"
+        },
+        {
+          "word": "work",
+          "why_wrong": "work 作工作通常不可数"
+        },
+        {
+          "word": "duty",
+          "why_wrong": "duty 是职责，不是具体任务"
+        }
+      ],
+      "grading": [
+        "是否答出 task",
+        "assign a task 搭配",
+        "任务义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Cleaning the whole house is a difficult ____.",
+      "answer": "task",
+      "distractors": [
+        {
+          "word": "job",
+          "why_wrong": "job 也可，但此处考查 task"
+        },
+        {
+          "word": "work",
+          "why_wrong": "a difficult work 搭配不对"
+        },
+        {
+          "word": "duty",
+          "why_wrong": "duty 是职责"
+        }
+      ],
+      "grading": [
+        "a difficult task 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你请同事帮忙完成一项紧急任务。用 task 写一句英文。",
+      "answer": "Could you help me finish this urgent task?",
+      "distractors": [],
+      "grading": [
+        "使用 task",
+        "finish a task 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

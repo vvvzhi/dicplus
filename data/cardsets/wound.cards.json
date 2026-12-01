@@ -1,0 +1,136 @@
+{
+  "headword": "wound",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这名士兵腿上有一道很深的「伤口」。刀枪造成的伤口用哪个词？",
+      "answer": "wound",
+      "distractors": [
+        {
+          "word": "injury",
+          "why_wrong": "injury 是泛指受伤，具体伤口用 wound"
+        },
+        {
+          "word": "hurt",
+          "why_wrong": "hurt 是动词/形容词，不指伤口"
+        },
+        {
+          "word": "pain",
+          "why_wrong": "pain 是疼痛，不是伤口"
+        }
+      ],
+      "grading": [
+        "是否答出 wound",
+        "a deep wound 搭配",
+        "伤口义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Two officers were ____ in the attack.",
+      "answer": "wounded",
+      "distractors": [
+        {
+          "word": "injured",
+          "why_wrong": "injured 也可，但袭击中枪伤/刀伤常用 wounded"
+        },
+        {
+          "word": "hurt",
+          "why_wrong": "hurt 更口语，新闻常用 wounded"
+        },
+        {
+          "word": "harmed",
+          "why_wrong": "harmed 更抽象"
+        }
+      ],
+      "grading": [
+        "be wounded in 搭配",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你报道一名记者在冲突中中弹受伤。用 wound 写一句英文。",
+      "answer": "A journalist was wounded in the conflict.",
+      "distractors": [],
+      "grading": [
+        "使用 wound",
+        "be wounded in 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "母亲的离世给她留下了深深的「创伤」。情感创伤用哪个词？",
+      "answer": "wound",
+      "distractors": [
+        {
+          "word": "injury",
+          "why_wrong": "injury 多指身体损伤"
+        },
+        {
+          "word": "pain",
+          "why_wrong": "pain 是疼痛，不如 wound 具体"
+        },
+        {
+          "word": "hurt",
+          "why_wrong": "hurt 是动词/形容词"
+        }
+      ],
+      "grading": [
+        "是否答出 wound",
+        "a deep wound 搭配",
+        "情感创伤义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "His cruel words ____ her deeply.",
+      "answer": "wounded",
+      "distractors": [
+        {
+          "word": "injured",
+          "why_wrong": "injured 多指身体"
+        },
+        {
+          "word": "harmed",
+          "why_wrong": "harmed 不如 wounded 强烈"
+        },
+        {
+          "word": "damaged",
+          "why_wrong": "damaged 用于物品"
+        }
+      ],
+      "grading": [
+        "wound sb deeply 搭配",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说时间会治愈情感创伤。用 wound 写一句英文。",
+      "answer": "Time can heal emotional wounds.",
+      "distractors": [],
+      "grading": [
+        "使用 wound",
+        "heal wounds 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

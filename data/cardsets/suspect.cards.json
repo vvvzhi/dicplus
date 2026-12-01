@@ -1,0 +1,136 @@
+{
+  "headword": "suspect",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "警方「怀疑」他偷了那辆车。怀疑某人做了坏事用哪个动词？",
+      "answer": "suspect",
+      "distractors": [
+        {
+          "word": "doubt",
+          "why_wrong": "doubt 是不确定，不指向有罪"
+        },
+        {
+          "word": "suspicion",
+          "why_wrong": "suspicion 是名词"
+        },
+        {
+          "word": "believe",
+          "why_wrong": "believe 是相信"
+        }
+      ],
+      "grading": [
+        "是否答出 suspect",
+        "suspect sb of 搭配",
+        "怀疑义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Nobody ____ her of lying.",
+      "answer": "suspected",
+      "distractors": [
+        {
+          "word": "doubted",
+          "why_wrong": "doubted her of lying 搭配不对"
+        },
+        {
+          "word": "believed",
+          "why_wrong": "believed her of lying 搭配不对"
+        },
+        {
+          "word": "thought",
+          "why_wrong": "thought her of lying 搭配不对"
+        }
+      ],
+      "grading": [
+        "suspect sb of 搭配",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你告诉警察你怀疑邻居偷了包裹。用 suspect 写一句英文。",
+      "answer": "I suspect my neighbor of taking the package.",
+      "distractors": [],
+      "grading": [
+        "使用 suspect",
+        "suspect sb of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我「猜」他把会议忘了。基于迹象觉得某事很可能用哪个动词？",
+      "answer": "suspect",
+      "distractors": [
+        {
+          "word": "doubt",
+          "why_wrong": "doubt 是不确定"
+        },
+        {
+          "word": "guess",
+          "why_wrong": "guess 也可，但 suspect 更强调有迹象"
+        },
+        {
+          "word": "wonder",
+          "why_wrong": "wonder 是想知道"
+        }
+      ],
+      "grading": [
+        "是否答出 suspect",
+        "suspect that 搭配",
+        "猜想义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The package was damaged, as we ____.",
+      "answer": "suspected",
+      "distractors": [
+        {
+          "word": "doubted",
+          "why_wrong": "as we doubted 语义相反"
+        },
+        {
+          "word": "guessed",
+          "why_wrong": "as we guessed 也可，但此处考查 suspect"
+        },
+        {
+          "word": "thought",
+          "why_wrong": "as we thought 不如 suspected 自然"
+        }
+      ],
+      "grading": [
+        "as suspected 搭配",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你觉得同事可能生病了。用 suspect 写一句英文。",
+      "answer": "I suspect that he is ill today.",
+      "distractors": [],
+      "grading": [
+        "使用 suspect",
+        "suspect that 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

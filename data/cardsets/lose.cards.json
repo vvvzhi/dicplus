@@ -1,0 +1,136 @@
+{
+  "headword": "lose",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我在办公室和家之间把钥匙「弄丢」了。丢失某物用哪个动词？",
+      "answer": "lost",
+      "distractors": [
+        {
+          "word": "loosed",
+          "why_wrong": "loose 是形容词“松的”，不表示丢失"
+        },
+        {
+          "word": "missed",
+          "why_wrong": "missed 是错过/想念"
+        },
+        {
+          "word": "left",
+          "why_wrong": "left 是落下，语义不同"
+        }
+      ],
+      "grading": [
+        "是否答出 lost",
+        "lose your keys 搭配",
+        "丢失义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ her job when the factory closed.",
+      "answer": "lost",
+      "distractors": [
+        {
+          "word": "missed",
+          "why_wrong": "missed her job 是想念工作"
+        },
+        {
+          "word": "left",
+          "why_wrong": "left her job 是主动辞职"
+        },
+        {
+          "word": "dropped",
+          "why_wrong": "dropped her job 不地道"
+        }
+      ],
+      "grading": [
+        "lose a job 搭配",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你提醒朋友把护照放好，别弄丢了。用 lose 写一句英文。",
+      "answer": "Keep your passport safe so you don't lose it.",
+      "distractors": [],
+      "grading": [
+        "使用 lose",
+        "句子自然",
+        "丢失义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我们队以一球之差「输掉」了比赛。比赛失败用哪个动词？",
+      "answer": "lost",
+      "distractors": [
+        {
+          "word": "missed",
+          "why_wrong": "missed the match 是错过比赛"
+        },
+        {
+          "word": "failed",
+          "why_wrong": "failed the match 不地道"
+        },
+        {
+          "word": "dropped",
+          "why_wrong": "dropped the match 语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 lost",
+        "lose a match 搭配",
+        "输掉义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He hates ____ an argument.",
+      "answer": "losing",
+      "distractors": [
+        {
+          "word": "missing",
+          "why_wrong": "missing an argument 不地道"
+        },
+        {
+          "word": "failing",
+          "why_wrong": "failing an argument 语义不符"
+        },
+        {
+          "word": "dropping",
+          "why_wrong": "dropping an argument 不表示输"
+        }
+      ],
+      "grading": [
+        "lose an argument 搭配",
+        "动名词形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你安慰队员说这次输球没关系。用 lose 写一句英文。",
+      "answer": "It is all right that we lost the game; we can try again.",
+      "distractors": [],
+      "grading": [
+        "使用 lose",
+        "lose a game 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

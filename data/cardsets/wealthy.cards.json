@@ -1,0 +1,71 @@
+{
+  "headword": "wealthy",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这个慈善机构得到几个「富裕」家庭的支持。正式表示拥有大量财富用哪个词？",
+      "answer": "wealthy",
+      "distractors": [
+        {
+          "word": "rich",
+          "why_wrong": "rich 也可，但正式文本常用 wealthy"
+        },
+        {
+          "word": "poor",
+          "why_wrong": "poor 方向相反"
+        },
+        {
+          "word": "high",
+          "why_wrong": "high family 不表示富有"
+        }
+      ],
+      "grading": [
+        "是否答出 wealthy",
+        "wealthy family 搭配",
+        "富有义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ nations should help poorer ones.",
+      "answer": "Wealthy",
+      "distractors": [
+        {
+          "word": "Rich",
+          "why_wrong": "Rich 也可，但此处考查 wealthy"
+        },
+        {
+          "word": "Poor",
+          "why_wrong": "方向相反"
+        },
+        {
+          "word": "Strong",
+          "why_wrong": "strong nations 不表示富有"
+        }
+      ],
+      "grading": [
+        "wealthy nations 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你报道一项针对高收入家庭的调查。用 wealthy 写一句英文。",
+      "answer": "The survey focused on wealthy households in big cities.",
+      "distractors": [],
+      "grading": [
+        "使用 wealthy",
+        "wealthy households 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "estate",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这家人在北方拥有一大片「庄园」。乡村大片地产用哪个词？",
+      "answer": "estate",
+      "distractors": [
+        {
+          "word": "property",
+          "why_wrong": "property 更通用，大片庄园常用 estate"
+        },
+        {
+          "word": "house",
+          "why_wrong": "house 只是房子"
+        },
+        {
+          "word": "farm",
+          "why_wrong": "farm 是农场，不一定是庄园"
+        }
+      ],
+      "grading": [
+        "是否答出 estate",
+        "a country estate 搭配",
+        "庄园义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He grew up on his grandfather's ____.",
+      "answer": "estate",
+      "distractors": [
+        {
+          "word": "property",
+          "why_wrong": "property 也可，但庄园常用 estate"
+        },
+        {
+          "word": "house",
+          "why_wrong": "house 不如 estate 表示大片地产"
+        },
+        {
+          "word": "land",
+          "why_wrong": "land 是土地，不含庄园宅邸"
+        }
+      ],
+      "grading": [
+        "on an estate 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你介绍一座对外开放参观的古老庄园。用 estate 写一句英文。",
+      "answer": "The old estate is now open to the public.",
+      "distractors": [],
+      "grading": [
+        "使用 estate",
+        "句子自然",
+        "庄园义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她把全部「遗产」捐给了慈善机构。去世后留下的财产用哪个词？",
+      "answer": "estate",
+      "distractors": [
+        {
+          "word": "property",
+          "why_wrong": "property 只是财产的一部分"
+        },
+        {
+          "word": "inheritance",
+          "why_wrong": "inheritance 强调继承，不一定是全部遗产"
+        },
+        {
+          "word": "money",
+          "why_wrong": "money 太窄"
+        }
+      ],
+      "grading": [
+        "是否答出 estate",
+        "leave an estate 搭配",
+        "遗产义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ____ was divided among the three children.",
+      "answer": "estate",
+      "distractors": [
+        {
+          "word": "property",
+          "why_wrong": "property 也可，但法律语境常用 estate"
+        },
+        {
+          "word": "inheritance",
+          "why_wrong": "inheritance 也可，但此处考查 estate"
+        },
+        {
+          "word": "money",
+          "why_wrong": "money 太窄"
+        }
+      ],
+      "grading": [
+        "estate 遗产义",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说明遗嘱里如何分配财产。用 estate 写一句英文。",
+      "answer": "Her will explains how her estate should be divided.",
+      "distractors": [],
+      "grading": [
+        "使用 estate",
+        "句子自然",
+        "遗产义"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

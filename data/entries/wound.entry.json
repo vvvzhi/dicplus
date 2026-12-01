@@ -1,0 +1,176 @@
+{
+  "headword": "wound",
+  "pos_forms": [
+    {
+      "form": "wounds",
+      "tag": "pl"
+    },
+    {
+      "form": "wounded",
+      "tag": "past"
+    },
+    {
+      "form": "wounded",
+      "tag": "pp"
+    },
+    {
+      "form": "wounding",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/wuːnd/",
+    "amE": "/wuːnd/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "change and result",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "an injury, especially one made by a weapon, or a deep emotional hurt",
+      "definition_zh": "伤口、创伤；（情感上的）创伤",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a deep wound",
+          "gunshot wound",
+          "time heals wounds"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The soldier had a deep wound in his leg.",
+          "zh": "这名士兵腿上有一道很深的伤口。",
+          "context": "新闻"
+        },
+        {
+          "en": "The loss of her mother left a deep wound.",
+          "zh": "母亲的离世给她留下了深深的创伤。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a deep wound",
+        "gunshot wound",
+        "heal a wound",
+        "time heals wounds"
+      ],
+      "translation_type": "近义词",
+      "note": "wound 多指刀伤、枪伤等开放性伤口，常与武器/暴力相关；也可指情感创伤。injure 泛指身体受伤，不一定有伤口。",
+      "memory": {
+        "core_image": "包扎着的伤口。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to injure someone with a weapon, or to hurt someone's feelings deeply",
+      "definition_zh": "使受伤（尤指刀枪）；深深伤害（感情）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "be wounded in",
+          "wound sb deeply"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Two officers were wounded in the attack.",
+          "zh": "两名警官在袭击中受伤。",
+          "context": "新闻"
+        },
+        {
+          "en": "His cruel words wounded her deeply.",
+          "zh": "他刻薄的话深深伤害了她。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "be wounded in",
+        "wound sb deeply"
+      ],
+      "translation_type": "近义词",
+      "note": "wound 作动词表示用武器使受伤，或深深伤害感情，比 hurt 更书面、更强烈。",
+      "memory": {
+        "core_image": "看不见却一直疼的心里伤口。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "刀枪留下的伤，或心里的伤痛。",
+    "mnemonic": {
+      "text": "wound 与 wound（缠绕）同形不同义：读音 /wuːnd/ 是伤口，/waʊnd/ 是 wind 的过去式。",
+      "strategy": "语义联想",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": [
+        "injury",
+        "cut",
+        "hurt"
+      ],
+      "antonyms": [
+        "heal",
+        "cure"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "wounded",
+        "wounding"
+      ],
+      "root_affix": "古英语 wund"
+    },
+    "contrast": [
+      {
+        "with": "injure",
+        "sense_id": "s1",
+        "distinction": "injure 泛指身体受伤（injured in a crash）；wound 多指刀伤、枪伤等开放性伤口，常与武器/暴力相关。",
+        "l1_interference": "*He was wounded in a car accident.*（通常说 injured）-> He was injured in a car accident."
+      },
+      {
+        "with": "hurt",
+        "sense_id": "s2",
+        "distinction": "hurt 更口语、程度可轻可重；wound 更书面、更强烈，常指深层情感创伤。",
+        "l1_interference": "*His words hurt her deeply.*（可）-> His words wounded her deeply."
+      },
+      {
+        "with": "injury",
+        "sense_id": "s1",
+        "distinction": "injury 是“伤害/受伤”的统称，可指任何身体损伤；wound 更具体，多指有伤口的创伤。",
+        "l1_interference": "*He had a knife injury on his arm.* -> He had a knife wound on his arm."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+3+2+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

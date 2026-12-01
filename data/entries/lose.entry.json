@@ -1,0 +1,188 @@
+{
+  "headword": "lose",
+  "pos_forms": [
+    {
+      "form": "loses",
+      "tag": "3sg"
+    },
+    {
+      "form": "lost",
+      "tag": "past"
+    },
+    {
+      "form": "lost",
+      "tag": "pp"
+    },
+    {
+      "form": "losing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/luːz/",
+    "amE": "/luːz/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "change and result",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to no longer have something because you cannot find it or because it has been taken away",
+      "definition_zh": "丢失、遗失、失去",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "lose your keys",
+          "lose a job",
+          "lose weight"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I lost my keys somewhere between the office and home.",
+          "zh": "我在办公室和家之间的某个地方把钥匙弄丢了。",
+          "context": "日常"
+        },
+        {
+          "en": "She lost her job when the factory closed.",
+          "zh": "工厂关闭时她失去了工作。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "lose your keys",
+        "lose a job",
+        "lose weight",
+        "lose your way"
+      ],
+      "translation_type": "近义词",
+      "note": "lose 是不规则动词：lose – lost – lost。注意与 loose（松的，形容词）拼写区分。名词形式是 loss。",
+      "memory": {
+        "core_image": "摸遍口袋也找不到钥匙。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to be beaten in a game, competition, or argument",
+      "definition_zh": "输掉、失败（比赛、争论）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "lose a game",
+          "lose to sb",
+          "lose by"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Our team lost the match by one goal.",
+          "zh": "我们队以一球之差输掉了比赛。",
+          "context": "体育"
+        },
+        {
+          "en": "He hates losing an argument.",
+          "zh": "他讨厌在争论中输掉。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "lose a game",
+        "lose to sb",
+        "lose by two points",
+        "lose the argument"
+      ],
+      "translation_type": "近义词",
+      "note": "lose 表示输掉比赛/争论，与 win 相对。lose to sb = 输给某人。",
+      "memory": {
+        "core_image": "终场哨响，记分牌上落后。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "东西不见了，或比赛没赢。",
+    "mnemonic": {
+      "text": "lose 与 loose 只差一个 o：lose 是动词“失去”，loose 是形容词“松的”。过去式 lost。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "misplace",
+        "fail",
+        "forfeit"
+      ],
+      "antonyms": [
+        "find",
+        "gain",
+        "win",
+        "keep"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "loss",
+        "lost",
+        "loser"
+      ],
+      "root_affix": "古英语 losian（失去）"
+    },
+    "contrast": [
+      {
+        "with": "find",
+        "sense_id": "s1",
+        "distinction": "find 是找到（强调结果），lose 是丢失，反义。I lost my keys, but I found them later.",
+        "l1_interference": "*I lost my keys, so I looked for them and lost them.* -> I lost my keys, so I looked for them and found them."
+      },
+      {
+        "with": "loss",
+        "sense_id": "s1",
+        "distinction": "lose 是动词，loss 是名词。lose a job / the loss of a job。",
+        "l1_interference": "*It was a big lose for the team.* -> It was a big loss for the team."
+      },
+      {
+        "with": "win",
+        "sense_id": "s2",
+        "distinction": "win 是赢，lose 是输，比赛反义。win the match / lose the match, win by two goals / lose by two goals。",
+        "l1_interference": "*Our team won the match by one goal*（若实际是输了）-> Our team lost the match by one goal."
+      },
+      {
+        "with": "gain",
+        "sense_id": "s1",
+        "distinction": "gain 是获得/增加，lose 是失去/减少，反义。gain weight / lose weight, gain value / lose value。",
+        "l1_interference": "*I want to gain weight, so I eat less.* -> I want to lose weight, so I eat less."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+3+4+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

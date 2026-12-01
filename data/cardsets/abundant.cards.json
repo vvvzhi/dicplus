@@ -1,0 +1,71 @@
+{
+  "headword": "abundant",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "有「大量」证据表明运动能改善情绪。正式表示“充裕的”用哪个词？",
+      "answer": "abundant",
+      "distractors": [
+        {
+          "word": "rich",
+          "why_wrong": "rich 用于 be rich in，不直接说 rich evidence"
+        },
+        {
+          "word": "plenty",
+          "why_wrong": "plenty 不能直接修饰 evidence"
+        },
+        {
+          "word": "many",
+          "why_wrong": "many 修饰可数名词，evidence 不可数"
+        }
+      ],
+      "grading": [
+        "是否答出 abundant",
+        "abundant evidence 搭配",
+        "大量义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The region has ____ natural resources.",
+      "answer": "abundant",
+      "distractors": [
+        {
+          "word": "rich",
+          "why_wrong": "rich resources 也可，但 abundant 更强调数量多"
+        },
+        {
+          "word": "plenty",
+          "why_wrong": "plenty 不能直接修饰名词"
+        },
+        {
+          "word": "many",
+          "why_wrong": "many 修饰可数名词"
+        }
+      ],
+      "grading": [
+        "abundant resources 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说明这个国家雨水充足。用 abundant 写一句英文。",
+      "answer": "The country enjoys abundant rainfall throughout the year.",
+      "distractors": [],
+      "grading": [
+        "使用 abundant",
+        "abundant rainfall 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "headword": "wealthy",
+  "pos_forms": [
+    {
+      "form": "wealthier",
+      "tag": "comp"
+    },
+    {
+      "form": "wealthiest",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈwelθi/",
+    "amE": "/ˈwelθi/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "money and business",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "having a large amount of money, property, or other valuable things",
+      "definition_zh": "富有的、富裕的（拥有大量财富）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "wealthy family",
+          "wealthy nation",
+          "the wealthy"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The charity receives support from several wealthy families.",
+          "zh": "这个慈善机构得到几个富裕家庭的支持。",
+          "context": "社会"
+        },
+        {
+          "en": "Wealthy nations should help poorer ones.",
+          "zh": "富裕国家应该帮助较贫穷的国家。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "wealthy family",
+        "wealthy nation",
+        "the wealthy",
+        "wealthy investor"
+      ],
+      "translation_type": "近义词",
+      "note": "wealthy 比 rich 更正式，强调拥有大量财富/资产，常用于新闻报道、社会分析。the wealthy 指富人群体。",
+      "memory": {
+        "core_image": "拥有大量资产和房产的家族。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "财富积累很多的状态。",
+    "mnemonic": {
+      "text": "wealth（财富）+ -y（形容词）= wealthy（富有的）。比 rich 更正式。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "rich",
+        "affluent",
+        "prosperous"
+      ],
+      "antonyms": [
+        "poor",
+        "needy"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "wealth",
+        "wealthily"
+      ],
+      "root_affix": "wealth + -y"
+    },
+    "contrast": [
+      {
+        "with": "rich",
+        "sense_id": "s1",
+        "distinction": "rich 更口语、范围更广；wealthy 更正式，强调拥有大量财富/资产，常用于正式文本和社会分析。",
+        "l1_interference": "*The report focuses on rich households.*（可，但正式文本常用 wealthy）-> The report focuses on wealthy households."
+      },
+      {
+        "with": "poor",
+        "sense_id": "s1",
+        "distinction": "wealthy 是富有，poor 是贫穷，反义。wealthy nations / poor nations。",
+        "l1_interference": "*Wealthy nations should help rich ones.*（逻辑矛盾）-> Wealthy nations should help poor ones."
+      },
+      {
+        "with": "affluent",
+        "sense_id": "s1",
+        "distinction": "affluent 更正式、偏社会学用语，强调生活水平高、消费能力强（affluent society）；wealthy 更强调财富存量。",
+        "l1_interference": "*He grew up in an affluent family.*（可，但若强调家产多）-> He grew up in a wealthy family."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+2+3+4+2+1)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

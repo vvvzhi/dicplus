@@ -1,0 +1,181 @@
+{
+  "headword": "earn",
+  "pos_forms": [
+    {
+      "form": "earns",
+      "tag": "3sg"
+    },
+    {
+      "form": "earned",
+      "tag": "past"
+    },
+    {
+      "form": "earned",
+      "tag": "pp"
+    },
+    {
+      "form": "earning",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɜːn/",
+    "amE": "/ɜːrn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "money and business",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to get money for work that you do",
+      "definition_zh": "挣（钱）、赚（钱）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "earn money",
+          "earn a living",
+          "earn good money"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She earns a good salary as a nurse.",
+          "zh": "她当护士挣的工资不错。",
+          "context": "职场"
+        },
+        {
+          "en": "He works two jobs to earn enough money for his family.",
+          "zh": "他打两份工，为了给家里挣够钱。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "earn money",
+        "earn a living",
+        "earn a salary",
+        "earn good money"
+      ],
+      "translation_type": "近义词",
+      "note": "earn 强调靠劳动、工作挣得（earn money/a living）；win 指比赛赢得；gain 指获得/增加（gain experience）。",
+      "memory": {
+        "core_image": "月底发工资时的进账。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to get something because you deserve it, such as respect or trust",
+      "definition_zh": "赢得、博得（尊重、信任、名声）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "earn respect",
+          "earn trust",
+          "earn a reputation"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She earned the respect of her colleagues through hard work.",
+          "zh": "她靠努力赢得了同事的尊重。",
+          "context": "职场"
+        },
+        {
+          "en": "The company has earned a reputation for quality.",
+          "zh": "这家公司赢得了品质优良的声誉。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "earn respect",
+        "earn trust",
+        "earn a reputation",
+        "earn praise"
+      ],
+      "translation_type": "近义词",
+      "note": "earn 也可指“赢得”尊重、信任、名声等，强调这些是靠自己努力博得的。",
+      "memory": {
+        "core_image": "一点点努力换来的认可。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "靠劳动换来钱，或靠表现赢来尊重。",
+    "mnemonic": {
+      "text": "earn 与 urn（骨灰瓮）同音，联想“辛苦挣来的”。earn money / earn respect。",
+      "strategy": "语义联想",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": [
+        "make",
+        "gain",
+        "deserve",
+        "win"
+      ],
+      "antonyms": [
+        "spend",
+        "pay",
+        "lose"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "earnings",
+        "earner"
+      ],
+      "root_affix": "古英语 earnian（赚得）"
+    },
+    "contrast": [
+      {
+        "with": "gain",
+        "sense_id": "s2",
+        "distinction": "gain 强调获得/增加（gain experience, gain weight）；earn 强调靠劳动/表现挣得（earn money, earn respect）。",
+        "l1_interference": "*He gained money by working overtime.* -> He earned money by working overtime."
+      },
+      {
+        "with": "win",
+        "sense_id": "s2",
+        "distinction": "win 指在比赛、竞争中获胜或赢得奖项（win a prize）；earn 指靠努力博得尊重、信任等。",
+        "l1_interference": "*She won the respect of her colleagues.*（可，但更常说 earned）-> She earned the respect of her colleagues."
+      },
+      {
+        "with": "get",
+        "sense_id": "s1",
+        "distinction": "get 是口语泛用“得到”（get money from parents）；earn 强调通过工作挣得。",
+        "l1_interference": "*I got 5,000 dollars a month from my job.* -> I earn 5,000 dollars a month from my job."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+2+4+2+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

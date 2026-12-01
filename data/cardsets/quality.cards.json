@@ -1,0 +1,136 @@
+{
+  "headword": "quality",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这家餐厅的食物「质量」很好。东西的好坏程度用哪个词？",
+      "answer": "quality",
+      "distractors": [
+        {
+          "word": "quantity",
+          "why_wrong": "quantity 是数量"
+        },
+        {
+          "word": "property",
+          "why_wrong": "property 是财产/特性"
+        },
+        {
+          "word": "feature",
+          "why_wrong": "feature 是特征"
+        }
+      ],
+      "grading": [
+        "是否答出 quality",
+        "good quality 搭配",
+        "质量义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We only use high-____ materials.",
+      "answer": "quality",
+      "distractors": [
+        {
+          "word": "quantity",
+          "why_wrong": "high-quantity 不表示质量好"
+        },
+        {
+          "word": "property",
+          "why_wrong": "high-property 不地道"
+        },
+        {
+          "word": "feature",
+          "why_wrong": "high-feature 不地道"
+        }
+      ],
+      "grading": [
+        "high-quality 搭配",
+        "复合形容词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你比较两家店，说更看重质量而不是价格。用 quality 写一句英文。",
+      "answer": "I care more about quality than price.",
+      "distractors": [],
+      "grading": [
+        "使用 quality",
+        "句子自然",
+        "质量义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "诚实是他最好的「品质」之一。人的品格特质用哪个词？",
+      "answer": "qualities",
+      "distractors": [
+        {
+          "word": "properties",
+          "why_wrong": "properties 用于事物特性"
+        },
+        {
+          "word": "features",
+          "why_wrong": "features 用于事物特征"
+        },
+        {
+          "word": "characters",
+          "why_wrong": "characters 不表示品质"
+        }
+      ],
+      "grading": [
+        "是否答出 qualities",
+        "best qualities 搭配",
+        "品质义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She has strong leadership ____.",
+      "answer": "qualities",
+      "distractors": [
+        {
+          "word": "properties",
+          "why_wrong": "properties 不用于人的特质"
+        },
+        {
+          "word": "features",
+          "why_wrong": "features 不用于领导特质"
+        },
+        {
+          "word": "skills",
+          "why_wrong": "skills 是技能，不是品质"
+        }
+      ],
+      "grading": [
+        "leadership qualities 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你推荐一位候选人，说她有很多优秀品质。用 quality 写一句英文。",
+      "answer": "She has many good qualities, including patience and honesty.",
+      "distractors": [],
+      "grading": [
+        "使用 quality",
+        "good qualities 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

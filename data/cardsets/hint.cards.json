@@ -1,0 +1,136 @@
+{
+  "headword": "hint",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她「暗示」生日想要一部新手机。间接给出的暗示用哪个名词？",
+      "answer": "hint",
+      "distractors": [
+        {
+          "word": "clue",
+          "why_wrong": "clue 多指破案/解谜线索"
+        },
+        {
+          "word": "suspicion",
+          "why_wrong": "suspicion 是猜疑"
+        },
+        {
+          "word": "suggest",
+          "why_wrong": "suggest 是动词"
+        }
+      ],
+      "grading": [
+        "是否答出 hint",
+        "drop a hint 搭配",
+        "暗示义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The teacher gave us a ____ about the exam question.",
+      "answer": "hint",
+      "distractors": [
+        {
+          "word": "clue",
+          "why_wrong": "clue 不如 hint 常用于老师提示"
+        },
+        {
+          "word": "suspicion",
+          "why_wrong": "suspicion 语义不符"
+        },
+        {
+          "word": "idea",
+          "why_wrong": "idea 不是提示"
+        }
+      ],
+      "grading": [
+        "give a hint 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你让朋友别绕弯子，直接给提示。用 hint 写一句英文。",
+      "answer": "Just give me a hint instead of making me guess.",
+      "distractors": [],
+      "grading": [
+        "使用 hint",
+        "give a hint 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他「暗示」自己可能会离开公司。间接表达用哪个动词？",
+      "answer": "hinted",
+      "distractors": [
+        {
+          "word": "suggested",
+          "why_wrong": "suggested 更直接，hinted 更含蓄"
+        },
+        {
+          "word": "said",
+          "why_wrong": "said 太直接"
+        },
+        {
+          "word": "told",
+          "why_wrong": "told 语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 hinted",
+        "hint that 搭配",
+        "暗示义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ at the possibility of a promotion.",
+      "answer": "hinted",
+      "distractors": [
+        {
+          "word": "suggested",
+          "why_wrong": "suggested at 搭配错误"
+        },
+        {
+          "word": "pointed",
+          "why_wrong": "pointed at 是指着"
+        },
+        {
+          "word": "mentioned",
+          "why_wrong": "mentioned at 搭配错误"
+        }
+      ],
+      "grading": [
+        "hint at 搭配",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你暗示周末想去看电影。用 hint 写一句英文。",
+      "answer": "I hinted that I would like to see a movie this weekend.",
+      "distractors": [],
+      "grading": [
+        "使用 hint",
+        "hint that 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

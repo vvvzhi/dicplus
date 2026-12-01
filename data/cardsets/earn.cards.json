@@ -1,0 +1,136 @@
+{
+  "headword": "earn",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她当护士「挣」的工资不错。靠工作挣钱用哪个动词？",
+      "answer": "earns",
+      "distractors": [
+        {
+          "word": "gains",
+          "why_wrong": "gains a salary 不如 earns 自然"
+        },
+        {
+          "word": "wins",
+          "why_wrong": "wins 用于比赛/奖项"
+        },
+        {
+          "word": "gets",
+          "why_wrong": "gets 太泛，不强调靠劳动"
+        }
+      ],
+      "grading": [
+        "是否答出 earns",
+        "earn a salary 搭配",
+        "挣钱义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He works two jobs to ____ enough money for his family.",
+      "answer": "earn",
+      "distractors": [
+        {
+          "word": "gain",
+          "why_wrong": "gain money 不如 earn money 常见"
+        },
+        {
+          "word": "win",
+          "why_wrong": "win money 指赢钱"
+        },
+        {
+          "word": "get",
+          "why_wrong": "get money 太泛，不强调挣"
+        }
+      ],
+      "grading": [
+        "earn money 搭配",
+        "动词原形",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你问朋友每月赚多少钱。用 earn 写一句英文。",
+      "answer": "How much do you earn each month?",
+      "distractors": [],
+      "grading": [
+        "使用 earn",
+        "句子自然",
+        "挣钱义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她靠努力「赢得」了同事的尊重。靠表现博得尊重用哪个动词？",
+      "answer": "earned",
+      "distractors": [
+        {
+          "word": "won",
+          "why_wrong": "won respect 也可，但 earned 更强调靠自己努力"
+        },
+        {
+          "word": "gained",
+          "why_wrong": "gained respect 也可，但此处考查 earn"
+        },
+        {
+          "word": "got",
+          "why_wrong": "got respect 太泛"
+        }
+      ],
+      "grading": [
+        "是否答出 earned",
+        "earn respect 搭配",
+        "赢得义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The company has ____ a reputation for quality.",
+      "answer": "earned",
+      "distractors": [
+        {
+          "word": "won",
+          "why_wrong": "won a reputation 不如 earned a reputation 常见"
+        },
+        {
+          "word": "gained",
+          "why_wrong": "gained a reputation 也可，但此处考查 earn"
+        },
+        {
+          "word": "got",
+          "why_wrong": "got a reputation 太泛"
+        }
+      ],
+      "grading": [
+        "earn a reputation 搭配",
+        "现在完成时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你介绍一位老师因耐心而赢得学生信任。用 earn 写一句英文。",
+      "answer": "The teacher earned her students' trust through patience.",
+      "distractors": [],
+      "grading": [
+        "使用 earn",
+        "earn trust 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

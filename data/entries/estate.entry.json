@@ -1,0 +1,156 @@
+{
+  "headword": "estate",
+  "pos_forms": [
+    {
+      "form": "estates",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪˈsteɪt/",
+    "amE": "/ɪˈsteɪt/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "money and business",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a large area of land in the countryside that is owned by one person or family",
+      "definition_zh": "庄园、地产（大片土地）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a country estate",
+          "a large estate",
+          "an estate manager"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The family owns a large estate in the north.",
+          "zh": "这家人在北方拥有一大片庄园。",
+          "context": "文化"
+        },
+        {
+          "en": "He grew up on his grandfather's estate.",
+          "zh": "他在祖父的庄园里长大。",
+          "context": "文化"
+        }
+      ],
+      "chunks": [
+        "a country estate",
+        "a large estate",
+        "estate manager"
+      ],
+      "translation_type": "近义词",
+      "note": "estate 常指乡村大片地产/庄园，也可指遗产（leave an estate）。real estate 是“房地产”的固定说法。",
+      "memory": {
+        "core_image": "大片草地上的老庄园。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "everything that a person owns when they die, including money and property",
+      "definition_zh": "遗产（去世后留下的财产）",
+      "register": [
+        "中性",
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "leave an estate",
+          "the estate of",
+          "estate tax"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She left her entire estate to charity.",
+          "zh": "她把全部遗产捐给了慈善机构。",
+          "context": "法律"
+        },
+        {
+          "en": "The estate was divided among the three children.",
+          "zh": "遗产由三个孩子平分。",
+          "context": "法律"
+        }
+      ],
+      "chunks": [
+        "leave an estate",
+        "estate tax",
+        "the estate of"
+      ],
+      "translation_type": "近义词",
+      "note": "estate 在法律语境中指遗产（去世后留下的全部财产）。estate tax 遗产税。",
+      "memory": {
+        "core_image": "遗嘱上列出的全部财产清单。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "大片土地，或留下的全部财产。",
+    "mnemonic": {
+      "text": "e-（出）+ state（状态/地位）→ 一个人留下的“状态”就是 estate（遗产/地产）。real estate 房地产。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "property",
+        "land",
+        "inheritance"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "estates"
+      ],
+      "root_affix": "拉丁 status（状态）"
+    },
+    "contrast": [
+      {
+        "with": "property",
+        "sense_id": "s1",
+        "distinction": "property 更通用，可指一套房、一块地；estate 常指乡村大片地产/庄园，也可指遗产。",
+        "l1_interference": "*He bought a small estate in the city.*（若指一套公寓）-> He bought a small property in the city."
+      },
+      {
+        "with": "inheritance",
+        "sense_id": "s2",
+        "distinction": "inheritance 强调“继承得来的东西”这个事实/财物；estate 指去世时留下的全部财产，是法律处理的对象。",
+        "l1_interference": "*She left her inheritance to charity.*（若指全部遗产）-> She left her entire estate to charity."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+3+3+3+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
