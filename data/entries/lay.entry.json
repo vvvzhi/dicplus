@@ -1,0 +1,180 @@
+{
+  "headword": "lay",
+  "pos_forms": [
+    {
+      "form": "laid",
+      "tag": "past"
+    },
+    {
+      "form": "laid",
+      "tag": "pp"
+    },
+    {
+      "form": "lays",
+      "tag": "3sg"
+    },
+    {
+      "form": "laying",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/leɪ/",
+    "amE": "/leɪ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "movement and position",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to put something down carefully in a flat or horizontal position",
+      "definition_zh": "放下、平放（小心地）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "lay sth on the table",
+          "lay sth down",
+          "lay sth flat"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She laid the baby gently on the bed.",
+          "zh": "她轻轻地把婴儿放在床上。",
+          "context": "日常"
+        },
+        {
+          "en": "He laid the map flat on the table.",
+          "zh": "他把地图平铺在桌上。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "lay sth down",
+        "lay sth on",
+        "lay sth flat"
+      ],
+      "translation_type": "近义词",
+      "note": "lay 强调“平放、轻放”，且是及物动词，后面必须接宾语。最容易和 lie（躺，过去式 lay）混淆：lay sth down 放下某物；lie down 躺下（人自己）。",
+      "memory": {
+        "core_image": "双手把一本书平平地放到桌面上。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to put something in position so that it is ready to be used",
+      "definition_zh": "铺设、布置（准备使用）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "lay the table",
+          "lay a carpet",
+          "lay cables",
+          "lay the foundations"
+        ]
+      },
+      "examples": [
+        {
+          "en": "They laid new carpet in the living room.",
+          "zh": "他们在客厅铺了新地毯。",
+          "context": "装修"
+        },
+        {
+          "en": "The workers are laying cables under the road.",
+          "zh": "工人们正在路下铺设电缆。",
+          "context": "施工"
+        }
+      ],
+      "chunks": [
+        "lay the table",
+        "lay a carpet",
+        "lay cables",
+        "lay the foundations"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项是“铺设、布置”，让东西进入可用状态。lay the table 是英式英语“摆餐具”，美式常说 set the table。",
+      "memory": {
+        "core_image": "工人把地毯一卷卷铺展开。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "把东西平平地铺开、放稳。",
+    "mnemonic": {
+      "text": "lay 的画面是“平放”。记一个对比：lay sth down（放下东西）vs lie down（自己躺下）。lay 要宾语，lie 不要。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "put",
+        "place",
+        "set",
+        "install"
+      ],
+      "antonyms": [
+        "lift",
+        "raise"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "layer",
+        "layout"
+      ],
+      "root_affix": "古英语 lecgan（放置）"
+    },
+    "contrast": [
+      {
+        "with": "lie",
+        "sense_id": "s1",
+        "distinction": "lay 是及物动词“放下某物”（lay the book down），过去式 laid；lie 是不及物动词“躺、平躺”（lie down），过去式 lay。这是英语最经典的混淆之一。",
+        "l1_interference": "*I want to lay down for a while.* → I want to lie down for a while."
+      },
+      {
+        "with": "put",
+        "sense_id": "s1",
+        "distinction": "put 是最通用的“放”，不强调姿势；lay 强调“平放、轻放、铺开”。随手把手机放桌上用 put，小心把婴儿平放床上用 lay。",
+        "l1_interference": "*She put the baby gently on the bed.*（可，但强调平放）→ She laid the baby gently on the bed."
+      },
+      {
+        "with": "set",
+        "sense_id": "s2",
+        "distinction": "set 强调把东西摆成特定位置或状态（set the table 美式）；lay 强调铺开、平放（lay the carpet, lay the table 英式）。铺地毯用 lay，设闹钟用 set。",
+        "l1_interference": "*They set new carpet in the living room.* → They laid new carpet in the living room."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(2+4+2+3+5+3)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

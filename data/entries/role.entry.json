@@ -1,0 +1,164 @@
+{
+  "headword": "role",
+  "pos_forms": [
+    {
+      "form": "roles",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rəʊl/",
+    "amE": "/roʊl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "people and roles",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the function or position that someone has in a situation, organization, or activity",
+      "definition_zh": "角色、作用、职责",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "play a role in",
+          "an important role",
+          "a key role",
+          "role model"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Parents play an important role in their children’s education.",
+          "zh": "父母在孩子教育中起着重要作用。",
+          "context": "教育"
+        },
+        {
+          "en": "She took on the role of team leader last year.",
+          "zh": "她去年担任了团队负责人的角色。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "play a role in",
+        "an important role",
+        "a key role",
+        "take on a role"
+      ],
+      "translation_type": "近义词",
+      "note": "role 强调在某个情境中的职责、作用或功能。play a role in 既可指起作用，也可指扮演角色；语境决定。比 part 更强调职能，不只是戏剧角色。",
+      "memory": {
+        "core_image": "舞台上一个人站在自己的位置，承担自己的任务。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a character played by an actor in a film or play",
+      "definition_zh": "（戏剧、电影中的）角色",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "the lead role",
+          "play the role of",
+          "a supporting role"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He won an award for his role in the film.",
+          "zh": "他因在这部电影中的角色获奖。",
+          "context": "影视"
+        },
+        {
+          "en": "She was offered the lead role in the new series.",
+          "zh": "她获得了新剧主角的角色。",
+          "context": "影视"
+        }
+      ],
+      "chunks": [
+        "the lead role",
+        "play the role of",
+        "a supporting role"
+      ],
+      "translation_type": "近义词",
+      "note": "影视角色用 role 或 part 都可以，role 稍正式一些。lead role 主角，supporting role 配角。",
+      "memory": {
+        "core_image": "演员拿到剧本，看到自己角色名字。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个人在剧中或团队中站定自己的位置。",
+    "mnemonic": {
+      "text": "role 来自法语 rôle（剧本卷轴），演员照着卷轴演自己的部分。后来扩展到现实生活：每个人在团队里也有自己的“剧本”。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "part",
+        "function",
+        "position",
+        "character"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "role model"
+      ],
+      "root_affix": "法语 rôle（卷轴、角色）"
+    },
+    "contrast": [
+      {
+        "with": "part",
+        "sense_id": "s1",
+        "distinction": "role 强调职责、功能、作用（play an important role in the project）；part 可以指部分、零件、角色，但说“起作用”时 play a part/role 都可，role 更强调职能。机器零件只能用 part。",
+        "l1_interference": "*Spare roles for this machine are hard to find.* → Spare parts for this machine are hard to find."
+      },
+      {
+        "with": "character",
+        "sense_id": "s2",
+        "distinction": "role 是演员扮演的角色（the role of Hamlet）；character 是剧本里的角色人物本身（Hamlet is a complex character）。演员拿 role，剧中人是 character。",
+        "l1_interference": "*He played the character of Hamlet.*（可懂，但）→ He played the role of Hamlet."
+      },
+      {
+        "with": "position",
+        "sense_id": "s1",
+        "distinction": "position 侧重职位、岗位或物理位置；role 侧重在那个位置上承担的功能和责任。你申请的是 position，进去后承担的是 role。",
+        "l1_interference": "*She applied for a role as manager.*（口语可，但正式）→ She applied for a position as manager."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+2+2+3+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

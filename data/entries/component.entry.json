@@ -1,0 +1,123 @@
+{
+  "headword": "component",
+  "pos_forms": [
+    {
+      "form": "components",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kəmˈpəʊnənt/",
+    "amE": "/kəmˈpoʊnənt/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "structure and quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "one of several parts that together make up a whole machine, system, or substance",
+      "definition_zh": "组成部分、部件、成分",
+      "register": [
+        "中性",
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a key component of",
+          "electronic components",
+          "component parts"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Trust is a key component of a good relationship.",
+          "zh": "信任是良好关系的关键组成部分。",
+          "context": "日常"
+        },
+        {
+          "en": "The factory produces electronic components for cars.",
+          "zh": "这家工厂生产汽车电子元件。",
+          "context": "工业"
+        }
+      ],
+      "chunks": [
+        "a key component of",
+        "electronic components",
+        "an essential component"
+      ],
+      "translation_type": "近义词",
+      "note": "component 比 part 更技术、更正式，强调“在系统里起功能作用的组成部件”。机器、软件、化学混合物都常用 component；日常说自行车零件用 part 更自然。",
+      "memory": {
+        "core_image": "一台机器拆开，里面每块都有明确功能。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一套系统里，每个模块卡在正确位置一起运转。",
+    "mnemonic": {
+      "text": "com-（一起）+ pon（放，同 position）+ -ent：放在一起组成整体的东西，就是 component。记住“放在一起构成整体”。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "part",
+        "element",
+        "ingredient",
+        "module"
+      ],
+      "antonyms": [
+        "whole"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "com-（一起）+ ponere（放）"
+    },
+    "contrast": [
+      {
+        "with": "part",
+        "sense_id": "s1",
+        "distinction": "part 是最通用的“部分/零件”；component 更技术，强调在系统中有特定功能的组成部件。修车换零件说 spare part，讲系统架构说 key component。",
+        "l1_interference": "*I need a new component for my bike.*（日常过正式）→ I need a new part for my bike."
+      },
+      {
+        "with": "element",
+        "sense_id": "s1",
+        "distinction": "element 可以指化学元素、基本要素，也可指组成部分；component 更强调“装配进系统里的部件”。化学元素用 element，机器部件用 component。",
+        "l1_interference": "*Water is a component.*（化学上）→ Water is a compound. / Hydrogen is an element."
+      },
+      {
+        "with": "ingredient",
+        "sense_id": "s1",
+        "distinction": "ingredient 主要用于食物配料或成功的要素（ingredients for a cake）；component 用于机器、系统、结构。蛋糕用 ingredient，电脑用 component。",
+        "l1_interference": "*The components of the cake include flour and eggs.* → The ingredients of the cake include flour and eggs."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+3+3+3+3+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

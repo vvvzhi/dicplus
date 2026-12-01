@@ -1,0 +1,136 @@
+{
+  "headword": "role",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "父母在孩子教育中起着重要「作用」。这里用哪个名词？",
+      "answer": "role",
+      "distractors": [
+        {
+          "word": "part",
+          "why_wrong": "play a part 也可，但 play a role 更强调职能作用"
+        },
+        {
+          "word": "position",
+          "why_wrong": "position 是职位或位置，不是“起作用”"
+        },
+        {
+          "word": "function",
+          "why_wrong": "function 更偏技术功能，不如 role 自然"
+        }
+      ],
+      "grading": [
+        "是否答出 role",
+        "是否知道 play a role in 搭配",
+        "是否理解为作用/职责"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She took on the ____ of team leader last year.",
+      "answer": "role",
+      "distractors": [
+        {
+          "word": "part",
+          "why_wrong": "take on the part of 多用于表演，职场职责用 role"
+        },
+        {
+          "word": "position",
+          "why_wrong": "take on the position 也可，但 take on the role 强调承担职责"
+        },
+        {
+          "word": "job",
+          "why_wrong": "job 是工作，不如 role 强调职能"
+        }
+      ],
+      "grading": [
+        "take on the role of 搭配",
+        "名词位置",
+        "职场语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写报告说技术在减少碳排放中扮演关键作用。用 role 写一句英文。",
+      "answer": "Technology plays a key role in reducing carbon emissions.",
+      "distractors": [],
+      "grading": [
+        "使用 role",
+        "play a key role in 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她获得了新剧「主角」的角色。影视角色用哪个词？",
+      "answer": "role",
+      "distractors": [
+        {
+          "word": "character",
+          "why_wrong": "character 是剧中人物本身，演员拿到的是 role"
+        },
+        {
+          "word": "position",
+          "why_wrong": "position 是职位，不是戏剧角色"
+        },
+        {
+          "word": "part",
+          "why_wrong": "part 也可，但 lead role 是更固定搭配"
+        }
+      ],
+      "grading": [
+        "是否答出 role",
+        "是否知道 lead role 搭配",
+        "是否与 character 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He won an award for his ____ in the film.",
+      "answer": "role",
+      "distractors": [
+        {
+          "word": "character",
+          "why_wrong": "character 指人物，award for his role 才是因表演的角色"
+        },
+        {
+          "word": "part",
+          "why_wrong": "part 也可，但 role 在获奖语境更常见"
+        },
+        {
+          "word": "position",
+          "why_wrong": "position 不是影视角色"
+        }
+      ],
+      "grading": [
+        "role in the film 搭配",
+        "名词位置",
+        "影视语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你朋友在学校话剧里演了一个配角。用 role 写一句英文。",
+      "answer": "She played a supporting role in the school play.",
+      "distractors": [],
+      "grading": [
+        "使用 role",
+        "supporting role 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

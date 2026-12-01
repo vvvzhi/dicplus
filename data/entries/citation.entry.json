@@ -1,0 +1,165 @@
+{
+  "headword": "citation",
+  "pos_forms": [
+    {
+      "form": "citations",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/saɪˈteɪʃn/",
+    "amE": "/saɪˈteɪʃn/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "communication and records",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a reference to a book, paper, or author in a piece of academic writing",
+      "definition_zh": "引用标注、引文出处（学术）",
+      "register": [
+        "正式",
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a citation for",
+          "include a citation",
+          "citation style",
+          "academic citations"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Every quotation in the essay must have a proper citation.",
+          "zh": "论文中的每处引文都必须有规范的引用标注。",
+          "context": "学术写作"
+        },
+        {
+          "en": "The paper was rejected because several citations were missing.",
+          "zh": "这篇论文因为缺少几处引用标注被退回。",
+          "context": "学术"
+        }
+      ],
+      "chunks": [
+        "a proper citation",
+        "include a citation",
+        "citation style",
+        "missing citations"
+      ],
+      "translation_type": "近义词",
+      "note": "citation 是出处标注信息（作者、年份、页码等），quotation 是被引用的原话内容。论文里既要 quotation，也要 citation。",
+      "memory": {
+        "core_image": "论文末尾一排参考文献编号。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "an official statement praising someone for brave or good work, or an official order to appear in court",
+      "definition_zh": "嘉奖令；（法律）传票",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "receive a citation",
+          "a traffic citation",
+          "a citation for bravery"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The officer received a citation for bravery.",
+          "zh": "那名警官因英勇获得嘉奖。",
+          "context": "官方"
+        },
+        {
+          "en": "He got a traffic citation for speeding.",
+          "zh": "他因超速收到一张交通罚单。",
+          "context": "法律"
+        }
+      ],
+      "chunks": [
+        "receive a citation",
+        "a traffic citation",
+        "a citation for bravery"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项在美式英语里更常见：交通传票叫 traffic citation，嘉奖也叫 citation。英国英语里罚单常说 ticket/fine notice。",
+      "memory": {
+        "core_image": "警察递来一张正式单据。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "在文字旁边标一个出处编号，或递上一张正式文件。",
+    "mnemonic": {
+      "text": "cite（引用、传唤）+ -ation：把来源“引出来”是引用标注；把人“传出来”是传票。两个义项都和“正式提出”有关。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "reference",
+        "quotation",
+        "summons",
+        "ticket"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "cite"
+      ],
+      "root_affix": "citare（召唤、引用）+ -ation"
+    },
+    "contrast": [
+      {
+        "with": "quotation",
+        "sense_id": "s1",
+        "distinction": "quotation 是引用的原话内容本身；citation 是标明来源的出处信息。论文里你抄一段话是 quotation，在括号里写 (Smith, 2020) 是 citation。",
+        "l1_interference": "*Please add a quotation at the end of the sentence.*（想说出处）→ Please add a citation at the end of the sentence."
+      },
+      {
+        "with": "reference",
+        "sense_id": "s1",
+        "distinction": "reference 更泛，可指任何提及或参考资料条目；citation 通常指正文中的具体引用标注。文末 reference list 里每条都对应正文 citations。",
+        "l1_interference": "*I forgot to add the reference in the sentence.*（具体标注）→ I forgot to add the citation in the sentence."
+      },
+      {
+        "with": "ticket",
+        "sense_id": "s2",
+        "distinction": "ticket 是日常口语里的罚单（parking ticket）；citation 是更正式、法律化的说法，尤其在美式英语中。跟朋友说 got a ticket，正式记录写 traffic citation。",
+        "l1_interference": "*The officer gave him a quotation for speeding.* → The officer gave him a citation/ticket for speeding."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(4+2+3+3+4+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

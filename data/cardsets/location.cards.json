@@ -1,0 +1,71 @@
+{
+  "headword": "location",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这个应用会显示你手机的「精确位置」。正式、精确的地点用哪个词？",
+      "answer": "location",
+      "distractors": [
+        {
+          "word": "place",
+          "why_wrong": "place 太泛，精确位置/GPS 语境常用 location"
+        },
+        {
+          "word": "position",
+          "why_wrong": "position 可指位置，但 GPS 定位更常用 location"
+        },
+        {
+          "word": "space",
+          "why_wrong": "space 是空间，不是定位点"
+        }
+      ],
+      "grading": [
+        "是否答出 location",
+        "是否知道 exact location 搭配",
+        "是否与 place 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The hotel is in a perfect ____ near the beach.",
+      "answer": "location",
+      "distractors": [
+        {
+          "word": "place",
+          "why_wrong": "a perfect place 也可，但描述地产/酒店位置常用 location"
+        },
+        {
+          "word": "position",
+          "why_wrong": "position 不如 location 用于地理位置"
+        },
+        {
+          "word": "site",
+          "why_wrong": "site 强调特定用途场地，不如 location 自然"
+        }
+      ],
+      "grading": [
+        "a good/perfect location 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：给快递员发信息，告诉他你家的准确位置。用 location 写一句英文。",
+      "answer": "I will send you the exact location of my house.",
+      "distractors": [],
+      "grading": [
+        "使用 location",
+        "exact location 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

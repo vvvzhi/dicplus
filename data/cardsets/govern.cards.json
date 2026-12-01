@@ -1,0 +1,136 @@
+{
+  "headword": "govern",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这个国家由选举产生的议会「治理」。现代政治语境用哪个动词？",
+      "answer": "govern",
+      "distractors": [
+        {
+          "word": "rule",
+          "why_wrong": "rule 更强调权力控制，民主语境更常用 govern"
+        },
+        {
+          "word": "manage",
+          "why_wrong": "manage 管理公司/团队，不用于治理国家"
+        },
+        {
+          "word": "control",
+          "why_wrong": "control 是操控，不是制度性治理"
+        }
+      ],
+      "grading": [
+        "是否答出 govern",
+        "是否知道 govern a country",
+        "是否与 rule 区分语域"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It is difficult to ____ such a large and diverse nation.",
+      "answer": "govern",
+      "distractors": [
+        {
+          "word": "rule",
+          "why_wrong": "rule 也可，但现代语境 govern 更中性"
+        },
+        {
+          "word": "manage",
+          "why_wrong": "manage a nation 不如 govern a nation 地道"
+        },
+        {
+          "word": "handle",
+          "why_wrong": "handle 太口语，不用于治理国家"
+        }
+      ],
+      "grading": [
+        "govern + 国家",
+        "动词原形",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写新闻说新政府将如何治理这个城市。用 govern 写一句英文。",
+      "answer": "The new mayor promised to govern the city fairly and openly.",
+      "distractors": [],
+      "grading": [
+        "使用 govern",
+        "govern a city 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "价格由供需「决定/支配」。这里规则或因素支配用哪个动词？",
+      "answer": "govern",
+      "distractors": [
+        {
+          "word": "rule",
+          "why_wrong": "rule 较少用于供需支配价格这种抽象规律"
+        },
+        {
+          "word": "control",
+          "why_wrong": "control 是直接操控，供需关系是支配因素用 govern"
+        },
+        {
+          "word": "manage",
+          "why_wrong": "manage 不能表示供需决定价格"
+        }
+      ],
+      "grading": [
+        "是否答出 govern",
+        "是否知道 be governed by 搭配",
+        "是否理解抽象支配"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "All members must follow the rules that ____ the club.",
+      "answer": "govern",
+      "distractors": [
+        {
+          "word": "rule",
+          "why_wrong": "rules that rule 不自然，同词重复且语义不佳"
+        },
+        {
+          "word": "control",
+          "why_wrong": "control the club 是控制俱乐部，不是规则支配"
+        },
+        {
+          "word": "manage",
+          "why_wrong": "manage the club 是管理俱乐部，不是规则支配"
+        }
+      ],
+      "grading": [
+        "rules that govern 搭配",
+        "动词用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：说明合同受当地法律约束。用 govern 写一句英文。",
+      "answer": "This contract is governed by local law.",
+      "distractors": [],
+      "grading": [
+        "使用 govern",
+        "be governed by 搭配",
+        "正式语境"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

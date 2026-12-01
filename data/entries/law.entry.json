@@ -1,0 +1,167 @@
+{
+  "headword": "law",
+  "pos_forms": [
+    {
+      "form": "laws",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/lɔː/",
+    "amE": "/lɔː/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "rules and authority",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "an official rule of a country or state that people must obey",
+      "definition_zh": "法律、法规",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "break the law",
+          "obey the law",
+          "against the law",
+          "by law"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It is against the law to drive without a seat belt.",
+          "zh": "不系安全带开车是违法的。",
+          "context": "交通"
+        },
+        {
+          "en": "The new law will come into effect next month.",
+          "zh": "新法律将于下月生效。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "break the law",
+        "obey the law",
+        "against the law",
+        "by law"
+      ],
+      "translation_type": "近义词",
+      "note": "law 指国家/州制定、具有强制力的法律。比 rule 重得多：违反 rule 可能被罚款或警告，违反 law 可能承担法律责任。the law 也可泛指法律体系。",
+      "memory": {
+        "core_image": "法庭上法官敲槌，身后是法典。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a principle that describes how something in nature always works",
+      "definition_zh": "规律、定律（自然/科学）",
+      "register": [
+        "中性",
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "the laws of physics",
+          "the law of gravity",
+          "natural laws"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Newton discovered the law of gravity.",
+          "zh": "牛顿发现了万有引力定律。",
+          "context": "科学"
+        },
+        {
+          "en": "The laws of physics apply everywhere in the universe.",
+          "zh": "物理定律在宇宙各处都适用。",
+          "context": "科学"
+        }
+      ],
+      "chunks": [
+        "the laws of physics",
+        "the law of gravity",
+        "natural laws"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项是科学里的「定律、规律」，不是人为制定的，而是自然本身的规则。中文也叫「定律」，不要和法律混淆。",
+      "memory": {
+        "core_image": "苹果落地，公式写在黑板上。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一本厚厚的法典，规定什么能做什么不能做。",
+    "mnemonic": {
+      "text": "law 既管人也管自然：管人的是法律（break the law），管自然的是定律（the law of gravity）。记住“人有法律，自然有定律”。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "rule",
+        "regulation",
+        "act",
+        "principle"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "lawyer",
+        "lawful",
+        "unlawful"
+      ],
+      "root_affix": "古英语 lagu（法、规则）"
+    },
+    "contrast": [
+      {
+        "with": "rule",
+        "sense_id": "s1",
+        "distinction": "law 是国家层面的法律，有强制力和法律后果；rule 是学校、公司、游戏的规定，范围小、效力低。闯红灯 break the law，课堂玩手机 break the rule。",
+        "l1_interference": "*It is against the law to talk in the library.*（过重）→ It is against the rules to talk in the library."
+      },
+      {
+        "with": "regulation",
+        "sense_id": "s1",
+        "distinction": "regulation 是法规、条例，通常由政府部门制定来执行 law；law 是更高层的法律。law 是框架，regulation 是具体实施细则。",
+        "l1_interference": "*The government passed a new regulation about taxes.*（若是法律）→ The government passed a new law about taxes."
+      },
+      {
+        "with": "theory",
+        "sense_id": "s2",
+        "distinction": "law（定律）是被反复验证、描述自然规律的原则；theory（理论）是解释现象的系统说法，可能还在被检验。万有引力有 law 也有 theory，语境不同。",
+        "l1_interference": "*Newton discovered the theory of gravity.*（常见混用，但定律）→ Newton discovered the law of gravity."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+2+1+3+3+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

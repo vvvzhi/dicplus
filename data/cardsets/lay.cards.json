@@ -1,0 +1,136 @@
+{
+  "headword": "lay",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她轻轻地把婴儿「平放」在床上。强调平放、轻放用哪个动词？",
+      "answer": "lay",
+      "distractors": [
+        {
+          "word": "lie",
+          "why_wrong": "lie 是自己躺下，不及物；放下某物要用 lay"
+        },
+        {
+          "word": "put",
+          "why_wrong": "put 也可，但 lay 更强调平放、轻放"
+        },
+        {
+          "word": "set",
+          "why_wrong": "set 强调摆好/设定，不强调平放"
+        }
+      ],
+      "grading": [
+        "是否答出 lay",
+        "是否知道 lay sth on 搭配",
+        "是否与 lie 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ the map flat on the table.",
+      "answer": "laid",
+      "distractors": [
+        {
+          "word": "lay",
+          "why_wrong": "lay 是原形或 lie 的过去式，这里需要 lay 的过去式 laid"
+        },
+        {
+          "word": "lied",
+          "why_wrong": "lied 是 lie（撒谎）的过去式，不是平放"
+        },
+        {
+          "word": "put",
+          "why_wrong": "put 也可，但 laid flat 更强调平铺"
+        }
+      ],
+      "grading": [
+        "lay 过去式 laid",
+        "lay sth flat 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你小心地把笔记本电脑平放在桌上。用 lay 写一句英文。",
+      "answer": "I laid my laptop flat on the desk.",
+      "distractors": [],
+      "grading": [
+        "使用 lay",
+        "laid flat 搭配",
+        "过去式正确"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他们在客厅「铺了」新地毯。铺设、布置用哪个动词？",
+      "answer": "lay",
+      "distractors": [
+        {
+          "word": "put",
+          "why_wrong": "put 太泛，铺地毯固定用 lay"
+        },
+        {
+          "word": "set",
+          "why_wrong": "set 不用于铺地毯"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place 太正式且不表示铺开"
+        }
+      ],
+      "grading": [
+        "是否答出 lay",
+        "是否知道 lay a carpet",
+        "铺设语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The workers are ____ cables under the road.",
+      "answer": "laying",
+      "distractors": [
+        {
+          "word": "lying",
+          "why_wrong": "lying 是 lie 的进行时（躺着），铺设要用 laying"
+        },
+        {
+          "word": "putting",
+          "why_wrong": "putting 太泛，铺设电缆用 laying"
+        },
+        {
+          "word": "setting",
+          "why_wrong": "setting cables 不地道"
+        }
+      ],
+      "grading": [
+        "lay cables 搭配",
+        "进行时 laying",
+        "区分 lying/laying"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：装修时工人在厨房铺了新瓷砖。用 lay 写一句英文。",
+      "answer": "The workers laid new tiles in the kitchen.",
+      "distractors": [],
+      "grading": [
+        "使用 lay",
+        "过去式 laid",
+        "铺设语境"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

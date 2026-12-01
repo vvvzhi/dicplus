@@ -1,0 +1,201 @@
+{
+  "headword": "position",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "从这个「位置」，你可以看到整个山谷。这里指相对方位用哪个词？",
+      "answer": "position",
+      "distractors": [
+        {
+          "word": "location",
+          "why_wrong": "location 强调地理定位，视角方位用 position 更自然"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place 太泛，from this position 强调观察方位"
+        },
+        {
+          "word": "point",
+          "why_wrong": "point 也可，但 position 强调所处的位置"
+        }
+      ],
+      "grading": [
+        "是否答出 position",
+        "是否知道 from this position",
+        "是否与 location 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She moved the chair back to its original ____.",
+      "answer": "position",
+      "distractors": [
+        {
+          "word": "location",
+          "why_wrong": "location 指地点，物体原来的摆放位置用 position"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place 也可，但 original position 更强调摆放状态"
+        },
+        {
+          "word": "space",
+          "why_wrong": "space 是空间，不是具体位置"
+        }
+      ],
+      "grading": [
+        "original position 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：摄影师让你稍微往左挪一点，换个位置。用 position 写一句英文。",
+      "answer": "The photographer asked me to change my position slightly.",
+      "distractors": [],
+      "grading": [
+        "使用 position",
+        "change position 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她申请了市场部的一个「职位」。正式招聘语境用哪个词？",
+      "answer": "position",
+      "distractors": [
+        {
+          "word": "job",
+          "why_wrong": "job 日常可用，但 apply for a position 是更正式的招聘表达"
+        },
+        {
+          "word": "role",
+          "why_wrong": "role 强调职责作用，不如 position 表示岗位"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place 不是职位"
+        }
+      ],
+      "grading": [
+        "是否答出 position",
+        "是否知道 apply for a position",
+        "是否与 job 区分语域"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He left his ____ at the company last month.",
+      "answer": "position",
+      "distractors": [
+        {
+          "word": "job",
+          "why_wrong": "job 也可，但 left his position 更正式"
+        },
+        {
+          "word": "role",
+          "why_wrong": "role 偏职责，离职语境常用 position/job"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place 不能表示职位"
+        }
+      ],
+      "grading": [
+        "leave a position 搭配",
+        "名词位置",
+        "职场语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你看到一份招聘广告，想申请其中的高级职位。用 position 写一句英文。",
+      "answer": "I would like to apply for the senior position advertised on your website.",
+      "distractors": [],
+      "grading": [
+        "使用 position",
+        "apply for a position 搭配",
+        "正式语气"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "政府在气候变化问题上采取了坚定「立场」。这里抽象态度用哪个词？",
+      "answer": "position",
+      "distractors": [
+        {
+          "word": "place",
+          "why_wrong": "place 不能表示立场"
+        },
+        {
+          "word": "role",
+          "why_wrong": "role 是角色/作用，不是立场"
+        },
+        {
+          "word": "location",
+          "why_wrong": "location 是地理位置，不是立场"
+        }
+      ],
+      "grading": [
+        "是否答出 position",
+        "是否知道 take a position on",
+        "理解为立场"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "I am not in a ____ to comment on the decision.",
+      "answer": "position",
+      "distractors": [
+        {
+          "word": "place",
+          "why_wrong": "in a place to comment 不地道，固定是 in a position to"
+        },
+        {
+          "word": "role",
+          "why_wrong": "in a role to comment 不成立"
+        },
+        {
+          "word": "location",
+          "why_wrong": "location 不能用于这个固定表达"
+        }
+      ],
+      "grading": [
+        "in a position to 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：辩论中你明确表明自己支持远程办公的立场。用 position 写一句英文。",
+      "answer": "I took a clear position in support of remote work.",
+      "distractors": [],
+      "grading": [
+        "使用 position",
+        "take a position 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "individual",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这个项目旨在满足「每一个人」的需求（强调群体中的单独个体）。这里用哪个名词？",
+      "answer": "individual",
+      "distractors": [
+        {
+          "word": "person",
+          "why_wrong": "person 也可以，但 individual 更强调「区别于群体的个体」，更正式"
+        },
+        {
+          "word": "personal",
+          "why_wrong": "personal 是形容词，不能作名词"
+        },
+        {
+          "word": "people",
+          "why_wrong": "people 是复数泛指，不能说 each people"
+        }
+      ],
+      "grading": [
+        "是否答出 individual",
+        "是否知道 each individual 搭配",
+        "是否与 person 区分语域"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We should respect the rights of the ____.",
+      "answer": "individual",
+      "distractors": [
+        {
+          "word": "person",
+          "why_wrong": "the rights of the person 也可，但正式权利讨论更常用 individual"
+        },
+        {
+          "word": "people",
+          "why_wrong": "the rights of the people 指人民权利，是另一个概念"
+        },
+        {
+          "word": "personal",
+          "why_wrong": "personal 是形容词，不能放这里"
+        }
+      ],
+      "grading": [
+        "the rights of the individual 搭配",
+        "名词用法",
+        "正式语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写报告说政策要考虑到每个个体的不同情况。用 individual 写一句英文。",
+      "answer": "The policy should take the circumstances of each individual into account.",
+      "distractors": [],
+      "grading": [
+        "使用 individual",
+        "each individual 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "老师给每个学生「单独的」关注。这里「逐一的、单独的」用哪个形容词？",
+      "answer": "individual",
+      "distractors": [
+        {
+          "word": "personal",
+          "why_wrong": "personal 是私人的，individual attention 才是单独关注"
+        },
+        {
+          "word": "private",
+          "why_wrong": "private 有隐私、私下的意味，可能造成误解"
+        },
+        {
+          "word": "separate",
+          "why_wrong": "separate 也可，但 individual attention 是更常见搭配"
+        }
+      ],
+      "grading": [
+        "是否答出 individual",
+        "是否知道 individual attention 搭配",
+        "是否与 personal 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Customers can choose ____ items or buy the whole set.",
+      "answer": "individual",
+      "distractors": [
+        {
+          "word": "personal",
+          "why_wrong": "personal items 是私人物品，不是单个商品"
+        },
+        {
+          "word": "private",
+          "why_wrong": "private items 不是单买的意思"
+        },
+        {
+          "word": "single",
+          "why_wrong": "single item 可以，但 individual items 更强调逐一选择"
+        }
+      ],
+      "grading": [
+        "individual items 搭配",
+        "形容词位置",
+        "语义是逐一的"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：培训课程可按每个人的需要单独定制。用 individual 写一句英文。",
+      "answer": "The training course can be adapted to individual needs.",
+      "distractors": [],
+      "grading": [
+        "使用 individual",
+        "individual needs 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

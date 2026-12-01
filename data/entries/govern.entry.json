@@ -1,0 +1,176 @@
+{
+  "headword": "govern",
+  "pos_forms": [
+    {
+      "form": "governed",
+      "tag": "past"
+    },
+    {
+      "form": "governed",
+      "tag": "pp"
+    },
+    {
+      "form": "governs",
+      "tag": "3sg"
+    },
+    {
+      "form": "governing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈɡʌvn/",
+    "amE": "/ˈɡʌvərn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "rules and authority",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to officially control and organize a country, city, or institution",
+      "definition_zh": "治理、统治（国家、城市、机构）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "govern a country",
+          "govern effectively",
+          "the party that governs"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The country is governed by an elected parliament.",
+          "zh": "这个国家由选举产生的议会治理。",
+          "context": "政治"
+        },
+        {
+          "en": "It is difficult to govern such a large and diverse nation.",
+          "zh": "治理这样一个庞大而多元的国家很困难。",
+          "context": "政治"
+        }
+      ],
+      "chunks": [
+        "govern a country",
+        "govern effectively",
+        "be governed by"
+      ],
+      "translation_type": "近义词",
+      "note": "govern 是现代政治里的“治理”，强调通过制度、法律、行政来管理。rule 更强调权力控制，常用于君主或强权；民主国家通常说 govern。",
+      "memory": {
+        "core_image": "议会里讨论政策，管理国家运转。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to control or influence how something happens",
+      "definition_zh": "支配、决定（规则、因素）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "be governed by rules",
+          "governed by law",
+          "factors that govern"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The price is governed by supply and demand.",
+          "zh": "价格由供需决定。",
+          "context": "经济"
+        },
+        {
+          "en": "All members must follow the rules that govern the club.",
+          "zh": "所有成员必须遵守管理俱乐部的规则。",
+          "context": "组织"
+        }
+      ],
+      "chunks": [
+        "be governed by",
+        "governed by law",
+        "rules that govern"
+      ],
+      "translation_type": "近义词",
+      "note": "这个义项不一定是政治统治，而是“受……支配/决定”。常见被动：be governed by rules/laws/factors。",
+      "memory": {
+        "core_image": "看不见的规则在背后操控机器运转。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "掌舵的人稳稳控制船的方向。",
+    "mnemonic": {
+      "text": "govern 和 government 同根。government 是政府，govern 是“治理”。记住“政府治理国家”就行。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "rule",
+        "control",
+        "administer",
+        "regulate"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "government",
+        "governor",
+        "governance"
+      ],
+      "root_affix": "希腊 kybernan（掌舵）"
+    },
+    "contrast": [
+      {
+        "with": "rule",
+        "sense_id": "s1",
+        "distinction": "rule 强调权力和控制，常带君主、独裁色彩（the king ruled）；govern 强调通过制度和行政治理（the party governs）。现代民主语境多用 govern。",
+        "l1_interference": "*The president rules the country democratically.* → The president governs the country democratically."
+      },
+      {
+        "with": "control",
+        "sense_id": "s2",
+        "distinction": "control 是直接控制、操控（control the machine）；govern 更正式，可指规则、因素支配某事物的运行方式。规则支配行为用 govern，手按开关用 control。",
+        "l1_interference": "*The machine is governed by a remote.* → The machine is controlled by a remote."
+      },
+      {
+        "with": "manage",
+        "sense_id": "s1",
+        "distinction": "manage 是管理具体事务、团队、公司；govern 是治理国家、城市或大型机构，层级更高、更政治化。管理公司用 manage，治理国家用 govern。",
+        "l1_interference": "*She governs a small team.*（过大）→ She manages a small team."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+3+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

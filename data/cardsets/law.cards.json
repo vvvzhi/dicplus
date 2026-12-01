@@ -1,0 +1,136 @@
+{
+  "headword": "law",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "不系安全带开车是「违法的」。这里「法律」用哪个词？",
+      "answer": "law",
+      "distractors": [
+        {
+          "word": "rule",
+          "why_wrong": "rule 是规定，闯红灯/不系安全带是违法，用 law"
+        },
+        {
+          "word": "principle",
+          "why_wrong": "principle 是原则，不具法律强制力"
+        },
+        {
+          "word": "regulation",
+          "why_wrong": "regulation 也可，但 against the law 是最常见固定搭配"
+        }
+      ],
+      "grading": [
+        "是否答出 law",
+        "是否知道 against the law",
+        "是否与 rule 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The new ____ will come into effect next month.",
+      "answer": "law",
+      "distractors": [
+        {
+          "word": "rule",
+          "why_wrong": "rule 范围太小，新法律用 law"
+        },
+        {
+          "word": "principle",
+          "why_wrong": "principle 不是立法产物"
+        },
+        {
+          "word": "order",
+          "why_wrong": "order 是命令，不是法律"
+        }
+      ],
+      "grading": [
+        "new law 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：提醒外国朋友在这个国家酒后驾车是违法的。用 law 写一句英文。",
+      "answer": "It is against the law to drink and drive in this country.",
+      "distractors": [],
+      "grading": [
+        "使用 law",
+        "against the law 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "牛顿发现了万有引力「定律」。科学规律用哪个词？",
+      "answer": "law",
+      "distractors": [
+        {
+          "word": "rule",
+          "why_wrong": "rule 不能表示自然定律"
+        },
+        {
+          "word": "theory",
+          "why_wrong": "theory 是理论，law of gravity 是定律"
+        },
+        {
+          "word": "principle",
+          "why_wrong": "principle 也可泛指原理，但 law of gravity 是固定说法"
+        }
+      ],
+      "grading": [
+        "是否答出 law",
+        "是否知道 law of gravity",
+        "是否与 theory 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ____ of physics apply everywhere in the universe.",
+      "answer": "laws",
+      "distractors": [
+        {
+          "word": "rules",
+          "why_wrong": "rules 不能指物理定律"
+        },
+        {
+          "word": "theories",
+          "why_wrong": "theories 是理论，不是定律"
+        },
+        {
+          "word": "principles",
+          "why_wrong": "principles 也可，但 laws of physics 更标准"
+        }
+      ],
+      "grading": [
+        "laws of physics 搭配",
+        "复数",
+        "科学语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：物理课上老师说能量守恒是自然界的基本定律。用 law 写一句英文。",
+      "answer": "The conservation of energy is a fundamental law of nature.",
+      "distractors": [],
+      "grading": [
+        "使用 law",
+        "a law of nature 搭配",
+        "科学语境"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "headword": "location",
+  "pos_forms": [
+    {
+      "form": "locations",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ləʊˈkeɪʃn/",
+    "amE": "/loʊˈkeɪʃn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "space and location",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a particular place or position, especially the exact place where something is",
+      "definition_zh": "位置、地点（尤指精确位置）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "exact location",
+          "a good location",
+          "filming location",
+          "location of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The app shows the exact location of your phone.",
+          "zh": "这个应用会显示你手机的精确位置。",
+          "context": "技术"
+        },
+        {
+          "en": "The hotel is in a perfect location near the beach.",
+          "zh": "这家酒店位置很好，靠近海滩。",
+          "context": "旅游"
+        }
+      ],
+      "chunks": [
+        "exact location",
+        "a good location",
+        "filming location",
+        "the location of"
+      ],
+      "translation_type": "近义词",
+      "note": "location 比 place 更正式、更强调精确定位。地图、GPS、房地产、拍摄地常用 location。日常说“我们在哪见面”用 place 更自然。",
+      "memory": {
+        "core_image": "地图上一个精确的坐标点。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "GPS 地图上的红色定位针。",
+    "mnemonic": {
+      "text": "loc（地方，同 local）+ -ation（名词）：一个具体的地方点。和 locate（定位）同源，看到 location 就想到“精确定位”。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "place",
+        "position",
+        "site",
+        "spot"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "locate",
+        "local",
+        "allocate"
+      ],
+      "root_affix": "locus（地方）+ -ation"
+    },
+    "contrast": [
+      {
+        "with": "place",
+        "sense_id": "s1",
+        "distinction": "place 是日常通用词，任何地方都能叫 place；location 更正式、更强调精确定位或特定用途（filming location, exact location）。约吃饭用 place，发坐标用 location。",
+        "l1_interference": "*Let's find a nice location to eat.*（过正式）→ Let's find a nice place to eat."
+      },
+      {
+        "with": "position",
+        "sense_id": "s1",
+        "distinction": "position 强调相对于其他东西的位置、姿势或排列（sitting position, in a good position）；location 强调地理上的某个地点。GPS 给的是 location，身体姿势是 position。",
+        "l1_interference": "*What is the GPS position of the car?*（可懂，但）→ What is the GPS location of the car?"
+      },
+      {
+        "with": "site",
+        "sense_id": "s1",
+        "distinction": "site 常指有特定用途的场地（construction site, website）；location 更泛指位置。建筑工地是 site，在市中心的位置是 location。",
+        "l1_interference": "*The hotel is in a good site.* → The hotel is in a good location."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+3+4+3+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

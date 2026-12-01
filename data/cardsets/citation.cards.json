@@ -1,0 +1,136 @@
+{
+  "headword": "citation",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "论文中的每处引文都必须有规范的「引用标注」。这里指出处信息用哪个词？",
+      "answer": "citation",
+      "distractors": [
+        {
+          "word": "quotation",
+          "why_wrong": "quotation 是引文原话本身，不是出处标注"
+        },
+        {
+          "word": "reference",
+          "why_wrong": "reference 更泛，具体正文中的标注常用 citation"
+        },
+        {
+          "word": "copy",
+          "why_wrong": "copy 是副本，与引用标注无关"
+        }
+      ],
+      "grading": [
+        "是否答出 citation",
+        "是否理解为出处标注",
+        "是否与 quotation 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The paper was rejected because several ____ were missing.",
+      "answer": "citations",
+      "distractors": [
+        {
+          "word": "quotations",
+          "why_wrong": "quotations 是引文内容，缺的是出处标注才更合理"
+        },
+        {
+          "word": "references",
+          "why_wrong": "references 也可，但 missing citations 更具体指正文标注缺失"
+        },
+        {
+          "word": "copies",
+          "why_wrong": "copies 与引用无关"
+        }
+      ],
+      "grading": [
+        "citations 复数",
+        "学术语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：导师提醒你论文里引用了别人的数据，要加出处。用 citation 写一句英文。",
+      "answer": "You need to add a citation for the data you used from that study.",
+      "distractors": [],
+      "grading": [
+        "使用 citation",
+        "add a citation for 搭配",
+        "学术语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他因超速收到一张交通「罚单/传票」。美式正式说法用哪个词？",
+      "answer": "citation",
+      "distractors": [
+        {
+          "word": "quotation",
+          "why_wrong": "quotation 是引文或报价，不是罚单"
+        },
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是收据，不是罚单"
+        },
+        {
+          "word": "notice",
+          "why_wrong": "notice 也可泛指通知，但 traffic citation 是固定说法"
+        }
+      ],
+      "grading": [
+        "是否答出 citation",
+        "是否知道 traffic citation",
+        "是否与 quotation 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The officer received a ____ for bravery.",
+      "answer": "citation",
+      "distractors": [
+        {
+          "word": "quotation",
+          "why_wrong": "quotation 不是嘉奖"
+        },
+        {
+          "word": "ticket",
+          "why_wrong": "ticket 通常指罚单，不指嘉奖"
+        },
+        {
+          "word": "medal",
+          "why_wrong": "medal 是奖牌，citation 是嘉奖令/表彰"
+        }
+      ],
+      "grading": [
+        "citation for bravery 搭配",
+        "名词位置",
+        "正式语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：一位司机闯红灯被警察开了罚单。用 citation 写一句英文。",
+      "answer": "The driver received a traffic citation for running a red light.",
+      "distractors": [],
+      "grading": [
+        "使用 citation",
+        "traffic citation 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "headword": "individual",
+  "pos_forms": [
+    {
+      "form": "individuals",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌɪndɪˈvɪdʒuəl/",
+    "amE": "/ˌɪndɪˈvɪdʒuəl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "people and roles",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a single person considered separately from a group",
+      "definition_zh": "个人、个体（区别于群体）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "an individual",
+          "private individual",
+          "individual rights",
+          "each individual"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The program is designed to meet the needs of each individual.",
+          "zh": "这个项目旨在满足每个人的需求。",
+          "context": "教育"
+        },
+        {
+          "en": "We should respect the rights of the individual.",
+          "zh": "我们应该尊重个人的权利。",
+          "context": "社会"
+        }
+      ],
+      "chunks": [
+        "each individual",
+        "the rights of the individual",
+        "a private individual"
+      ],
+      "translation_type": "近义词",
+      "note": "individual 强调「从群体中单独拿出来看」的一个人，比 person 更正式，更突出独立性。正式报告、法律、学术语境常用；日常聊天说 person/people 更自然。",
+      "memory": {
+        "core_image": "人群中一个人被单独圈出来。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "considered separately rather than as part of a group; or belonging to one particular person or thing",
+      "definition_zh": "个别的；个人的；独特的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "individual needs",
+          "individual cases",
+          "individual style"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The teacher gives individual attention to each student.",
+          "zh": "老师给每个学生单独关注。",
+          "context": "教育"
+        },
+        {
+          "en": "Customers can choose individual items or buy the whole set.",
+          "zh": "顾客可以单买，也可以整套买。",
+          "context": "购物"
+        }
+      ],
+      "chunks": [
+        "individual needs",
+        "individual attention",
+        "individual cases"
+      ],
+      "translation_type": "近义词",
+      "note": "形容词义强调「单独的、逐一的」。与 personal 不同：personal 指属于某人私人的（personal belongings），individual 指单个的、分别处理的（individual lessons）。",
+      "memory": {
+        "core_image": "一排盒子，每个都贴着不同名字。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "人群里把一个人单独拎出来看。",
+    "mnemonic": {
+      "text": "in-（不）+ divid（分，同 divide）+ -ual：不能再分的单位——一个个体。记住「不可再分」就抓住了 individual 的核心：单独的一个。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "person",
+        "personal",
+        "single",
+        "separate"
+      ],
+      "antonyms": [
+        "group",
+        "collective"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "individually",
+        "individualism",
+        "individuality"
+      ],
+      "root_affix": "in-（不）+ dividere（分）+ -ual"
+    },
+    "contrast": [
+      {
+        "with": "person",
+        "sense_id": "s1",
+        "distinction": "person 是中性日常词，一个人就是 a person；individual 更正式，强调「区别于群体的独立个体」。填表、日常说 person，报告、权利讨论里用 individual。",
+        "l1_interference": "*She is a nice individual.*（生硬）→ She is a nice person."
+      },
+      {
+        "with": "personal",
+        "sense_id": "s2",
+        "distinction": "personal 是「私人的、属于某人的」（personal phone, personal opinion）；individual 是「逐一的、单独的」（individual lessons, individual cases）。私人物品用 personal，单独安排用 individual。",
+        "l1_interference": "*We offer personal lessons for each student.*（想说一对一）→ We offer individual lessons for each student."
+      },
+      {
+        "with": "private",
+        "sense_id": "s2",
+        "distinction": "private 强调「不公开、隐私的」（private life, private message）；individual 强调「单个的、分别的」。隐私用 private，逐个用 individual。",
+        "l1_interference": "*The teacher gave private attention to each student.*（可能被理解为私下）→ The teacher gave individual attention to each student."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+2+4+4+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

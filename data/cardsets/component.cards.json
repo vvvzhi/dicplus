@@ -1,0 +1,71 @@
+{
+  "headword": "component",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "信任是良好关系的关键「组成部分」。这里更正式/技术的“组成部分”用哪个词？",
+      "answer": "component",
+      "distractors": [
+        {
+          "word": "part",
+          "why_wrong": "part 也可，但 component 更强调系统中的关键组成"
+        },
+        {
+          "word": "piece",
+          "why_wrong": "piece 是一块，不能表示抽象组成部分"
+        },
+        {
+          "word": "ingredient",
+          "why_wrong": "ingredient 主要用于食物配料"
+        }
+      ],
+      "grading": [
+        "是否答出 component",
+        "是否知道 a key component of 搭配",
+        "是否与 part 区分"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The factory produces electronic ____ for cars.",
+      "answer": "components",
+      "distractors": [
+        {
+          "word": "parts",
+          "why_wrong": "parts 也可，但 electronic components 是更技术的说法"
+        },
+        {
+          "word": "pieces",
+          "why_wrong": "pieces 不是电子部件的常用说法"
+        },
+        {
+          "word": "ingredients",
+          "why_wrong": "ingredients 用于食物，不用于电子元件"
+        }
+      ],
+      "grading": [
+        "electronic components 搭配",
+        "复数",
+        "技术语境"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：写报告说团队合作是项目成功的一个关键组成部分。用 component 写一句英文。",
+      "answer": "Teamwork is an essential component of the project’s success.",
+      "distractors": [],
+      "grading": [
+        "使用 component",
+        "an essential/key component of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
