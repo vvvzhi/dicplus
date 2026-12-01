@@ -1,0 +1,136 @@
+{
+  "headword": "article",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我读了一篇关于气候变化的「文章」。报刊上的文章用哪个词？",
+      "answer": "article",
+      "distractors": [
+        {
+          "word": "feature",
+          "why_wrong": "feature 指较长的专题特写"
+        },
+        {
+          "word": "essay",
+          "why_wrong": "essay 多指学生作业"
+        },
+        {
+          "word": "item",
+          "why_wrong": "item 是物品/条目"
+        }
+      ],
+      "grading": [
+        "是否答出 article",
+        "an article about 搭配",
+        "文章义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She wrote an ____ for the school magazine.",
+      "answer": "article",
+      "distractors": [
+        {
+          "word": "essay",
+          "why_wrong": "essay 多指作业式议论文"
+        },
+        {
+          "word": "item",
+          "why_wrong": "item 是物品"
+        },
+        {
+          "word": "feature",
+          "why_wrong": "feature 更强调专题特写"
+        }
+      ],
+      "grading": [
+        "write an article 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你介绍报纸上的一篇报道。用 article 写一句英文。",
+      "answer": "I read an article about the new subway line in the newspaper.",
+      "distractors": [],
+      "grading": [
+        "使用 article",
+        "an article about 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "请勿将贵重「物品」留在房间内。正式表示物品用哪个词？",
+      "answer": "articles",
+      "distractors": [
+        {
+          "word": "items",
+          "why_wrong": "items 更口语，公告常用 articles"
+        },
+        {
+          "word": "things",
+          "why_wrong": "things 太口语"
+        },
+        {
+          "word": "pieces",
+          "why_wrong": "pieces 语义不同"
+        }
+      ],
+      "grading": [
+        "是否答出 articles",
+        "articles of value 搭配",
+        "物品义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Every ____ of clothing was neatly folded.",
+      "answer": "article",
+      "distractors": [
+        {
+          "word": "item",
+          "why_wrong": "item of clothing 也可，但此处考查 article"
+        },
+        {
+          "word": "piece",
+          "why_wrong": "piece of clothing 更口语"
+        },
+        {
+          "word": "thing",
+          "why_wrong": "thing of clothing 搭配错误"
+        }
+      ],
+      "grading": [
+        "an article of clothing 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你在失物招领处描述物品。用 article 写一句英文。",
+      "answer": "Please describe the lost article in detail.",
+      "distractors": [],
+      "grading": [
+        "使用 article",
+        "句子自然",
+        "物品义"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

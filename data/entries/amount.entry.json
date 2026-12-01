@@ -1,0 +1,163 @@
+{
+  "headword": "amount",
+  "pos_forms": [
+    {
+      "form": "amounts",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əˈmaʊnt/",
+    "amE": "/əˈmaʊnt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "amount and size",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "how much of something there is, especially money or something that cannot be counted",
+      "definition_zh": "数量、金额（尤指不可数事物的量）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a large amount of",
+          "the amount of",
+          "a small amount"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She spends a large amount of money on books.",
+          "zh": "她花大量钱买书。",
+          "context": "日常"
+        },
+        {
+          "en": "The amount of water in the tank is falling.",
+          "zh": "水箱里的水量在下降。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a large amount of",
+        "a small amount of",
+        "the amount of",
+        "a huge amount"
+      ],
+      "translation_type": "近义词",
+      "note": "amount 后一般接不可数名词（a large amount of money/information）；可数名词用 number（a large number of books）。",
+      "memory": {
+        "core_image": "天平上称出的一堆东西。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to add up to a particular total",
+      "definition_zh": "总计、合计（达到某个数量）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "amount to",
+          "amount to nothing"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The bill amounts to 300 dollars.",
+          "zh": "账单总计 300 美元。",
+          "context": "商业"
+        },
+        {
+          "en": "All their efforts amounted to nothing.",
+          "zh": "他们所有的努力都等于白费。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "amount to",
+        "amount to nothing",
+        "amount to the same thing"
+      ],
+      "translation_type": "近义词",
+      "note": "amount to 是动词短语，表示“总计达到”或“等同于”（amount to nothing = 毫无结果）。",
+      "memory": {
+        "core_image": "收银机跳出总价。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一共有多少，或加起来是多少。",
+    "mnemonic": {
+      "text": "amount 与 mount（登上）同源：数字一层层“堆上去”，就是总量 amount。amount to 总计。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "quantity",
+        "sum",
+        "total"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "amounts",
+        "amounted"
+      ],
+      "root_affix": "古法语 amonter（上升）"
+    },
+    "contrast": [
+      {
+        "with": "quantity",
+        "sense_id": "s1",
+        "distinction": "amount 多接不可数名词（a large amount of money）；quantity 可接不可数或复数名词，更强调可计量的量（a large quantity of paper/books）。",
+        "l1_interference": "*A large amount of books were sold.* -> A large number of books were sold. / A large quantity of books was sold."
+      },
+      {
+        "with": "number",
+        "sense_id": "s1",
+        "distinction": "amount 用于不可数（the amount of water）；number 用于可数（the number of students）。",
+        "l1_interference": "*The amount of students is increasing.* -> The number of students is increasing."
+      },
+      {
+        "with": "amount",
+        "sense_id": "s2",
+        "distinction": "名词 amount 是“数量”（a large amount）；动词 amount to 是“总计/等同于”（amounts to 300 dollars）。",
+        "l1_interference": "*The bill is amount to 300 dollars.* -> The bill amounts to 300 dollars."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+4+3+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

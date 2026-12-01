@@ -1,0 +1,164 @@
+{
+  "headword": "inheritance",
+  "pos_forms": [
+    {
+      "form": "inheritances",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪnˈherɪtəns/",
+    "amE": "/ɪnˈherɪtəns/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "money and business",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "money, property, or other things that you receive from someone after they die",
+      "definition_zh": "遗产、继承的财物",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "receive an inheritance",
+          "leave an inheritance",
+          "a large inheritance"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She used her inheritance to buy a small house.",
+          "zh": "她用继承的遗产买了一栋小房子。",
+          "context": "日常"
+        },
+        {
+          "en": "He received a large inheritance from his grandmother.",
+          "zh": "他从祖母那里得到了一大笔遗产。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "receive an inheritance",
+        "leave an inheritance",
+        "a large inheritance",
+        "come into an inheritance"
+      ],
+      "translation_type": "近义词",
+      "note": "inheritance 强调“继承得来的财物”这一结果；estate 指去世时留下的全部财产（法律处理对象）；heritage 多指文化遗产。",
+      "memory": {
+        "core_image": "律师宣读遗嘱时递过来的信封。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a physical or mental quality that you get from your parents or ancestors",
+      "definition_zh": "（遗传而来的）遗传特征、特质",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "genetic inheritance",
+          "biological inheritance",
+          "inheritance of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Eye colour is a matter of genetic inheritance.",
+          "zh": "眼睛颜色是遗传的问题。",
+          "context": "科学"
+        },
+        {
+          "en": "The disease can be passed on through inheritance.",
+          "zh": "这种病可以通过遗传传给下一代。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "genetic inheritance",
+        "biological inheritance",
+        "through inheritance"
+      ],
+      "translation_type": "近义词",
+      "note": "inheritance 在生物学语境中指“遗传”，常见搭配 genetic inheritance；此时不用 estate。",
+      "memory": {
+        "core_image": "家族特征一代代往下传。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "前人留下的财物，或父母传下的特征。",
+    "mnemonic": {
+      "text": "inherit（继承）+ -ance（名词）= inheritance。财物靠遗嘱继承，特征靠基因遗传，都是“从上一代接过来”。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "legacy",
+        "estate",
+        "heritage"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "inherit",
+        "inherited",
+        "inheritor"
+      ],
+      "root_affix": "inherit + -ance"
+    },
+    "contrast": [
+      {
+        "with": "estate",
+        "sense_id": "s1",
+        "distinction": "estate 指去世时留下的全部财产，是法律处理的对象（leave an estate）；inheritance 强调“被继承、被接收”的那部分财物。",
+        "l1_interference": "*She left her inheritance to charity.*（若指全部遗产）-> She left her entire estate to charity."
+      },
+      {
+        "with": "heritage",
+        "sense_id": "s1",
+        "distinction": "heritage 多指国家/民族的文化遗产（cultural heritage）；inheritance 指个人从逝者那里得到的财物。",
+        "l1_interference": "*The museum protects the national inheritance.* -> The museum protects the national heritage."
+      },
+      {
+        "with": "estate",
+        "sense_id": "s2",
+        "distinction": "遗传特征用 inheritance（genetic inheritance）；estate 与生物遗传无关。",
+        "l1_interference": "*Eye colour is a matter of genetic estate.* -> Eye colour is a matter of genetic inheritance."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(4+2+4+3+3+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

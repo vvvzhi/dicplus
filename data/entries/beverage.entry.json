@@ -1,0 +1,118 @@
+{
+  "headword": "beverage",
+  "pos_forms": [
+    {
+      "form": "beverages",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈbevərɪdʒ/",
+    "amE": "/ˈbevərɪdʒ/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "food and drink",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a drink of any kind, especially one other than water",
+      "definition_zh": "饮料（除水以外的任何饮品）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "hot beverage",
+          "alcoholic beverage",
+          "a cold beverage"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The hotel offers a range of hot and cold beverages.",
+          "zh": "酒店提供各种冷热饮品。",
+          "context": "旅行"
+        },
+        {
+          "en": "Alcoholic beverages are not allowed in the park.",
+          "zh": "公园内不允许饮用含酒精饮料。",
+          "context": "公告"
+        }
+      ],
+      "chunks": [
+        "hot beverage",
+        "cold beverage",
+        "alcoholic beverage",
+        "a range of beverages"
+      ],
+      "translation_type": "近义词",
+      "note": "beverage 是 drink 的正式说法，常见于菜单、公告、包装（beverages, alcoholic beverage）；日常口语几乎都说 drink。",
+      "memory": {
+        "core_image": "菜单上印着的“Beverages”一栏。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "正式场合说的“饮品”。",
+    "mnemonic": {
+      "text": "beverage 与 drink 同义，但更正式：菜单、包装、公告上写 beverage，口语说 drink。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "drink",
+        "refreshment"
+      ],
+      "antonyms": [
+        "food",
+        "solid"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "beverages"
+      ],
+      "root_affix": "拉丁 bibere（喝）"
+    },
+    "contrast": [
+      {
+        "with": "drink",
+        "sense_id": "s1",
+        "distinction": "drink 是日常口语词，可数不可数都常见（a drink, drinks）；beverage 更正式，多用于菜单、公告、商业文本，且通常指除水以外的饮品。",
+        "l1_interference": "*Please choose a drink from the beverage list.*（重复）-> Please choose a beverage from the list."
+      },
+      {
+        "with": "drink",
+        "sense_id": "s1",
+        "distinction": "drink 还可作动词“喝”；beverage 只能作名词。",
+        "l1_interference": "*I beverage a lot of water every day.* -> I drink a lot of water every day."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 3,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(4+3+5+3+3+1)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "rare",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这种鸟在欧洲现在是「稀有」物种。表示罕见、少见的形容词是哪个？",
+      "answer": "rare",
+      "distractors": [
+        {
+          "word": "scarce",
+          "why_wrong": "scarce 强调不够用，稀有物种常用 rare"
+        },
+        {
+          "word": "shortage",
+          "why_wrong": "shortage 是名词"
+        },
+        {
+          "word": "common",
+          "why_wrong": "common 是常见，方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 rare",
+        "a rare species 搭配",
+        "罕见义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It is ____ to see snow in this city.",
+      "answer": "rare",
+      "distractors": [
+        {
+          "word": "scarce",
+          "why_wrong": "it is scarce to 搭配错误"
+        },
+        {
+          "word": "shortage",
+          "why_wrong": "shortage 是名词"
+        },
+        {
+          "word": "lack",
+          "why_wrong": "it is lack to 搭配错误"
+        }
+      ],
+      "grading": [
+        "it is rare to 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你介绍一种只剩几百只的动物。用 rare 写一句英文。",
+      "answer": "This rare animal has only a few hundred left in the wild.",
+      "distractors": [],
+      "grading": [
+        "使用 rare",
+        "rare animal 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我的牛排要「三分熟」。牛排半熟用哪个形容词？",
+      "answer": "rare",
+      "distractors": [
+        {
+          "word": "scarce",
+          "why_wrong": "scarce 只表示稀缺，与烹饪无关"
+        },
+        {
+          "word": "raw",
+          "why_wrong": "raw 是生的、没煮过"
+        },
+        {
+          "word": "fresh",
+          "why_wrong": "fresh 是新鲜"
+        }
+      ],
+      "grading": [
+        "是否答出 rare",
+        "rare steak 搭配",
+        "半熟义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ordered a ____ steak with salad.",
+      "answer": "rare",
+      "distractors": [
+        {
+          "word": "scarce",
+          "why_wrong": "scarce steak 搭配错误"
+        },
+        {
+          "word": "raw",
+          "why_wrong": "raw steak 是生牛排，不是三分熟"
+        },
+        {
+          "word": "little",
+          "why_wrong": "little steak 语义不符"
+        }
+      ],
+      "grading": [
+        "rare steak 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你在餐厅点餐，告诉服务员牛排要三分熟。用 rare 写一句英文。",
+      "answer": "I would like my steak rare, please.",
+      "distractors": [],
+      "grading": [
+        "使用 rare",
+        "rare steak 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

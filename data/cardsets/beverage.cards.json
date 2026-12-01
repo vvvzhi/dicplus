@@ -1,0 +1,71 @@
+{
+  "headword": "beverage",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "酒店提供各种冷热「饮品」。正式场合表示饮料用哪个词？",
+      "answer": "beverages",
+      "distractors": [
+        {
+          "word": "drinks",
+          "why_wrong": "drinks 更口语，正式文本常用 beverages"
+        },
+        {
+          "word": "foods",
+          "why_wrong": "foods 是食物"
+        },
+        {
+          "word": "meals",
+          "why_wrong": "meals 是餐"
+        }
+      ],
+      "grading": [
+        "是否答出 beverages",
+        "hot and cold beverages 搭配",
+        "饮料义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Alcoholic ____ are not allowed in the park.",
+      "answer": "beverages",
+      "distractors": [
+        {
+          "word": "drinks",
+          "why_wrong": "drinks 也可，但公告常用 beverages"
+        },
+        {
+          "word": "foods",
+          "why_wrong": "foods 语义不符"
+        },
+        {
+          "word": "waters",
+          "why_wrong": "waters 语义过窄"
+        }
+      ],
+      "grading": [
+        "alcoholic beverages 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你在菜单上写一栏饮品。用 beverage 写一句英文。",
+      "answer": "We offer a wide selection of hot beverages.",
+      "distractors": [],
+      "grading": [
+        "使用 beverage",
+        "hot beverages 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

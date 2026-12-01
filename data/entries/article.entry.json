@@ -1,0 +1,164 @@
+{
+  "headword": "article",
+  "pos_forms": [
+    {
+      "form": "articles",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈɑːtɪkl/",
+    "amE": "/ˈɑːrtɪkl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "media and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a piece of writing in a newspaper or magazine about a particular subject",
+      "definition_zh": "文章、报道（报刊上的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "an article about",
+          "write an article",
+          "a newspaper article"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I read an interesting article about climate change.",
+          "zh": "我读了一篇关于气候变化的有趣文章。",
+          "context": "媒体"
+        },
+        {
+          "en": "She wrote an article for the school magazine.",
+          "zh": "她为校刊写了一篇文章。",
+          "context": "学校"
+        }
+      ],
+      "chunks": [
+        "an article about",
+        "write an article",
+        "a newspaper article",
+        "a feature article"
+      ],
+      "translation_type": "近义词",
+      "note": "article 是报刊文章的统称；feature 指较长的专题特写（a feature on sth）；essay 多指学生写的议论文或散文。",
+      "memory": {
+        "core_image": "报纸上被折起来的一栏文章。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a particular object or item, especially one of a group",
+      "definition_zh": "物品、物件（同类中的一件）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "an article of clothing",
+          "household articles",
+          "articles of value"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please do not leave articles of value in your room.",
+          "zh": "请勿将贵重物品留在房间内。",
+          "context": "公告"
+        },
+        {
+          "en": "Every article of clothing was neatly folded.",
+          "zh": "每件衣服都叠得整整齐齐。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "an article of clothing",
+        "household articles",
+        "articles of value"
+      ],
+      "translation_type": "近义词",
+      "note": "article 作“物品”时较正式，常见于 an article of clothing、articles of value 等固定说法，日常说 thing/item 更多。",
+      "memory": {
+        "core_image": "清单上一件件列出的物品。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一篇文章，或一件物品。",
+    "mnemonic": {
+      "text": "article 与 art（技艺）同源：用心“做出来”的一段文字是文章，做出来的一件东西是物品。",
+      "strategy": "构词分析",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": [
+        "piece",
+        "essay",
+        "feature",
+        "item"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "articles",
+        "articled"
+      ],
+      "root_affix": "拉丁 articulus（小关节、条款）"
+    },
+    "contrast": [
+      {
+        "with": "feature",
+        "sense_id": "s1",
+        "distinction": "article 是报刊文章统称，长短都有；feature 指较长的专题特写（a feature on climate change），比普通 article 更深入。",
+        "l1_interference": "*The magazine ran a short article on climate change.*（若指专题特写）-> The magazine ran a feature on climate change."
+      },
+      {
+        "with": "essay",
+        "sense_id": "s1",
+        "distinction": "essay 多指学生作业式的议论文、散文，有明确论点；article 指发表在报刊上的文章。",
+        "l1_interference": "*I wrote an article for my homework.*（若指作业）-> I wrote an essay for my homework."
+      },
+      {
+        "with": "item",
+        "sense_id": "s2",
+        "distinction": "item 是“物品/条目”的通用词（a shopping item）；article 作物品时更正式，多用于固定说法（articles of clothing）。",
+        "l1_interference": "*Please do not leave items of value in your room.*（可，但公告常用 articles）-> Please do not leave articles of value in your room."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+3+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "headword": "scarcity",
+  "pos_forms": [
+    {
+      "form": "scarcities",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈskeəsəti/",
+    "amE": "/ˈskersəti/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "amount and size",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a situation in which there is not enough of something that people need",
+      "definition_zh": "稀缺、匮乏（某物不够用的状况）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "water scarcity",
+          "a scarcity of",
+          "scarcity of resources"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Water scarcity is a serious problem in the region.",
+          "zh": "水资源匮乏是该地区的一个严重问题。",
+          "context": "新闻"
+        },
+        {
+          "en": "The scarcity of skilled workers pushed up wages.",
+          "zh": "熟练工人的短缺推高了工资。",
+          "context": "经济"
+        }
+      ],
+      "chunks": [
+        "water scarcity",
+        "a scarcity of",
+        "scarcity of resources",
+        "food scarcity"
+      ],
+      "translation_type": "近义词",
+      "note": "scarcity 是名词，指“不够用”的状态，多用于资源、水、食物等宏观话题；shortage 也指短缺，但更常指具体物资一时不够（a shortage of masks）。",
+      "memory": {
+        "core_image": "干裂的土地上只剩一个空水桶。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "东西少到不够分。",
+    "mnemonic": {
+      "text": "scarce（稀缺的）+ -ity（名词后缀）= scarcity（稀缺）。scarce resources → the scarcity of resources。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "shortage",
+        "lack",
+        "dearth"
+      ],
+      "antonyms": [
+        "abundance",
+        "plenty"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "scarce",
+        "scarcely"
+      ],
+      "root_affix": "scarce + -ity"
+    },
+    "contrast": [
+      {
+        "with": "shortage",
+        "sense_id": "s1",
+        "distinction": "scarcity 多指资源长期不足的宏观状态（water scarcity）；shortage 多指某物资一时供应不够（a shortage of masks），可数，常与 of 连用。",
+        "l1_interference": "*There is a water scarcity in the city.* -> There is water scarcity in the city. / There is a water shortage in the city."
+      },
+      {
+        "with": "lack",
+        "sense_id": "s1",
+        "distinction": "lack 是“缺少”这个事实，中性、可数不可数都常见（a lack of sleep）；scarcity 更强调“供不应求、稀缺”的经济意味。",
+        "l1_interference": "*The scarcity of sleep makes people tired.* -> The lack of sleep makes people tired."
+      },
+      {
+        "with": "abundance",
+        "sense_id": "s1",
+        "distinction": "scarcity 是稀缺，abundance 是充裕，反义。the scarcity of water / an abundance of water。",
+        "l1_interference": "*The scarcity of water in the north is huge, so we have too much.*（自相矛盾）-> The north has an abundance of water, not scarcity."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(4+2+4+3+3+1)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

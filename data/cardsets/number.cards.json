@@ -1,0 +1,136 @@
+{
+  "headword": "number",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "把你的电话「号码」写在这里。表示数字或可数事物的数量用哪个词？",
+      "answer": "number",
+      "distractors": [
+        {
+          "word": "amount",
+          "why_wrong": "amount 用于不可数名词"
+        },
+        {
+          "word": "quantity",
+          "why_wrong": "quantity 更书面，号码用 number"
+        },
+        {
+          "word": "figure",
+          "why_wrong": "figure 多指统计数字"
+        }
+      ],
+      "grading": [
+        "是否答出 number",
+        "phone number 搭配",
+        "数字义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "A large ____ of students attended the lecture.",
+      "answer": "number",
+      "distractors": [
+        {
+          "word": "amount",
+          "why_wrong": "amount of students 搭配错误"
+        },
+        {
+          "word": "quantity",
+          "why_wrong": "quantity of students 可但不如 number 自然"
+        },
+        {
+          "word": "deal",
+          "why_wrong": "a large deal of 搭配错误"
+        }
+      ],
+      "grading": [
+        "a large number of 搭配",
+        "可数复数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你统计参加活动的人数。用 number 写一句英文。",
+      "answer": "The number of visitors has doubled this year.",
+      "distractors": [],
+      "grading": [
+        "使用 number",
+        "the number of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她唱了一首很美的「曲目」。演出节目中的一个曲目用哪个词？",
+      "answer": "number",
+      "distractors": [
+        {
+          "word": "amount",
+          "why_wrong": "amount 与演出无关"
+        },
+        {
+          "word": "figure",
+          "why_wrong": "figure 是数字/身材"
+        },
+        {
+          "word": "piece",
+          "why_wrong": "piece 也可，但演出常用 number"
+        }
+      ],
+      "grading": [
+        "是否答出 number",
+        "a musical number 搭配",
+        "曲目义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The opening ____ got everyone dancing.",
+      "answer": "number",
+      "distractors": [
+        {
+          "word": "amount",
+          "why_wrong": "opening amount 搭配错误"
+        },
+        {
+          "word": "figure",
+          "why_wrong": "opening figure 语义不符"
+        },
+        {
+          "word": "part",
+          "why_wrong": "opening part 不如 number 专业"
+        }
+      ],
+      "grading": [
+        "opening number 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说演出最后一段歌舞特别精彩。用 number 写一句英文。",
+      "answer": "The final number was the best part of the show.",
+      "distractors": [],
+      "grading": [
+        "使用 number",
+        "final number 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

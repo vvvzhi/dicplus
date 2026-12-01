@@ -1,0 +1,136 @@
+{
+  "headword": "tax",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "每个工作的人都必须缴纳所得「税」。税收的统称用哪个词？",
+      "answer": "tax",
+      "distractors": [
+        {
+          "word": "duty",
+          "why_wrong": "duty 特指进口关税"
+        },
+        {
+          "word": "fee",
+          "why_wrong": "fee 是服务费"
+        },
+        {
+          "word": "cost",
+          "why_wrong": "cost 是成本"
+        }
+      ],
+      "grading": [
+        "是否答出 tax",
+        "income tax 搭配",
+        "税义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The government plans to cut ____ next year.",
+      "answer": "taxes",
+      "distractors": [
+        {
+          "word": "duties",
+          "why_wrong": "duties 是关税/职责，不如 taxes 泛指"
+        },
+        {
+          "word": "fees",
+          "why_wrong": "fees 是服务费"
+        },
+        {
+          "word": "costs",
+          "why_wrong": "costs 是成本"
+        }
+      ],
+      "grading": [
+        "cut taxes 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你报道政府提高香烟税。用 tax 写一句英文。",
+      "answer": "The government raised taxes on cigarettes this year.",
+      "distractors": [],
+      "grading": [
+        "使用 tax",
+        "tax on 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "许多国家对香烟征收重「税」。作动词表示征税用哪个词？",
+      "answer": "taxed",
+      "distractors": [
+        {
+          "word": "duty",
+          "why_wrong": "duty 没有动词用法"
+        },
+        {
+          "word": "fee",
+          "why_wrong": "fee 是名词"
+        },
+        {
+          "word": "charged",
+          "why_wrong": "charged 也可，但征税常用 taxed"
+        }
+      ],
+      "grading": [
+        "是否答出 taxed",
+        "be heavily taxed 搭配",
+        "征税义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The long journey really ____ her patience.",
+      "answer": "taxed",
+      "distractors": [
+        {
+          "word": "dutied",
+          "why_wrong": "duty 没有动词形式"
+        },
+        {
+          "word": "feeded",
+          "why_wrong": "fee 没有动词用法"
+        },
+        {
+          "word": "charged",
+          "why_wrong": "charged her patience 不地道"
+        }
+      ],
+      "grading": [
+        "tax sb's patience 搭配",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说连续加班很考验体力。用 tax 写一句英文。",
+      "answer": "Working overtime every day really taxes your strength.",
+      "distractors": [],
+      "grading": [
+        "使用 tax",
+        "tax one's strength 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "headword": "tax",
+  "pos_forms": [
+    {
+      "form": "taxes",
+      "tag": "pl"
+    },
+    {
+      "form": "taxed",
+      "tag": "past"
+    },
+    {
+      "form": "taxed",
+      "tag": "pp"
+    },
+    {
+      "form": "taxing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/tæks/",
+    "amE": "/tæks/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "money and business",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "money that you have to pay to the government, used to pay for public services",
+      "definition_zh": "税、税款",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "income tax",
+          "pay tax",
+          "raise taxes"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Everyone who works has to pay income tax.",
+          "zh": "每个工作的人都必须缴纳所得税。",
+          "context": "社会"
+        },
+        {
+          "en": "The government plans to cut taxes next year.",
+          "zh": "政府计划明年减税。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "income tax",
+        "pay tax",
+        "raise taxes",
+        "tax cut"
+      ],
+      "translation_type": "近义词",
+      "note": "tax 是税收的统称（income tax, sales tax）；duty 特指进口关税（import duty, customs duty）。tax 可数不可数都常见。",
+      "memory": {
+        "core_image": "工资单上被扣掉的那一行。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to charge money on goods, income, or services as a government payment; to make heavy demands on someone",
+      "definition_zh": "对……征税；使负重担、考验",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "tax sth",
+          "be taxed on",
+          "tax sb's patience"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Cigarettes are heavily taxed in many countries.",
+          "zh": "许多国家对香烟征收重税。",
+          "context": "新闻"
+        },
+        {
+          "en": "The long journey really taxed her patience.",
+          "zh": "长途旅行实在考验她的耐心。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "be heavily taxed",
+        "tax sb's patience",
+        "tax sb's strength"
+      ],
+      "translation_type": "近义词",
+      "note": "tax 作动词既指“征税”（be taxed on），也可引申为“使吃力、考验”（tax one's patience/strength），后者更书面。",
+      "memory": {
+        "core_image": "税务单压在桌上，人累得直叹气。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "政府收的钱，或让人吃力的负担。",
+    "mnemonic": {
+      "text": "tax 与 task（任务）形近：交税是公民的一项 task。tax 也可引申为“考验”，tax one's patience。",
+      "strategy": "语义联想",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": [
+        "duty",
+        "levy",
+        "charge",
+        "strain"
+      ],
+      "antonyms": [
+        "subsidy",
+        "refund"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "taxation",
+        "taxable",
+        "taxing"
+      ],
+      "root_affix": "拉丁 taxare（评估）"
+    },
+    "contrast": [
+      {
+        "with": "duty",
+        "sense_id": "s1",
+        "distinction": "tax 是税收统称（income tax, sales tax）；duty 特指进口关税（import duty, customs duty）。",
+        "l1_interference": "*You must pay import tax at the border.* -> You must pay import duty at the border."
+      },
+      {
+        "with": "fee",
+        "sense_id": "s1",
+        "distinction": "fee 是为某项服务付的费用（entrance fee, lawyer's fee）；tax 是政府强制征收的税。",
+        "l1_interference": "*The government raised the entrance taxes.* -> The government raised the entrance fees."
+      },
+      {
+        "with": "duty",
+        "sense_id": "s2",
+        "distinction": "tax 作动词是“征税”或“使吃力”；duty 只是名词，没有动词用法。",
+        "l1_interference": "*The journey duty her patience.* -> The journey taxed her patience."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(2+2+1+3+3+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

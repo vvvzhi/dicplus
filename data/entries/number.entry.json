@@ -1,0 +1,164 @@
+{
+  "headword": "number",
+  "pos_forms": [
+    {
+      "form": "numbers",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈnʌmbə(r)/",
+    "amE": "/ˈnʌmbər/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "amount and size",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a word or sign used for counting, or an amount of people or things that can be counted",
+      "definition_zh": "数字；数量（可数事物的多少）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a number of",
+          "the number of",
+          "a large number of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Write your phone number here.",
+          "zh": "把你的电话号码写在这里。",
+          "context": "日常"
+        },
+        {
+          "en": "A large number of students attended the lecture.",
+          "zh": "大量学生参加了讲座。",
+          "context": "学校"
+        }
+      ],
+      "chunks": [
+        "a number of",
+        "the number of",
+        "a large number of",
+        "phone number"
+      ],
+      "translation_type": "近义词",
+      "note": "a number of + 复数名词，谓语用复数；the number of + 复数名词，谓语用单数。修饰可数名词用 number，不可数用 amount。",
+      "memory": {
+        "core_image": "黑板上写下的一串数字。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a song or piece of music, especially a popular one",
+      "definition_zh": "（演出的）一首歌、一个曲目",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a musical number",
+          "sing a number",
+          "opening number"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She sang a beautiful number at the end of the show.",
+          "zh": "她在演出结尾唱了一首很美的歌。",
+          "context": "娱乐"
+        },
+        {
+          "en": "The opening number got everyone dancing.",
+          "zh": "开场曲让大家都跳了起来。",
+          "context": "娱乐"
+        }
+      ],
+      "chunks": [
+        "a musical number",
+        "the opening number",
+        "sing a number"
+      ],
+      "translation_type": "近义词",
+      "note": "number 在演出语境中指“一个曲目/一段歌舞”（a musical number），口语常用，比 song 更强调节目中的一段。",
+      "memory": {
+        "core_image": "舞台节目单上的第 3 个节目。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "数字，或节目中的一个曲目。",
+    "mnemonic": {
+      "text": "number 与 amount 分工：可数用 a number of books，不可数用 an amount of water。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "figure",
+        "digit",
+        "quantity",
+        "song"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "numbers",
+        "numerous"
+      ],
+      "root_affix": "拉丁 numerus（数）"
+    },
+    "contrast": [
+      {
+        "with": "amount",
+        "sense_id": "s1",
+        "distinction": "number 修饰可数名词（the number of students）；amount 修饰不可数名词（the amount of water）。",
+        "l1_interference": "*The amount of students is increasing.* -> The number of students is increasing."
+      },
+      {
+        "with": "quantity",
+        "sense_id": "s1",
+        "distinction": "number 用于可数名词，最口语；quantity 更书面、更强调“计量”，可数不可数都可用。",
+        "l1_interference": "*A large number of money was spent.* -> A large amount of money was spent."
+      },
+      {
+        "with": "song",
+        "sense_id": "s2",
+        "distinction": "song 是歌曲的通用词；number 指演出节目单中的一个曲目/一段歌舞，更专业、更口语。",
+        "l1_interference": "*She sang a beautiful song in the show.*（可）-> She sang a beautiful number in the show."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+3+3+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

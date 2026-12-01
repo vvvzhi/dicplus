@@ -1,0 +1,71 @@
+{
+  "headword": "scarcity",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "水资源「匮乏」是该地区的一个严重问题。表示某物不够用的名词是哪个？",
+      "answer": "scarcity",
+      "distractors": [
+        {
+          "word": "scarce",
+          "why_wrong": "scarce 是形容词，不能作主语名词"
+        },
+        {
+          "word": "plenty",
+          "why_wrong": "plenty 方向相反"
+        },
+        {
+          "word": "abundance",
+          "why_wrong": "abundance 是充裕，方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 scarcity",
+        "water scarcity 搭配",
+        "匮乏义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ of skilled workers pushed up wages.",
+      "answer": "scarcity",
+      "distractors": [
+        {
+          "word": "scarce",
+          "why_wrong": "the scarce of 搭配错误，scarce 是形容词"
+        },
+        {
+          "word": "plenty",
+          "why_wrong": "the plenty of 搭配错误"
+        },
+        {
+          "word": "number",
+          "why_wrong": "the number of 语义不同"
+        }
+      ],
+      "grading": [
+        "the scarcity of 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你写报告说这个国家长期缺水。用 scarcity 写一句英文。",
+      "answer": "Water scarcity is becoming a national crisis.",
+      "distractors": [],
+      "grading": [
+        "使用 scarcity",
+        "water scarcity 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

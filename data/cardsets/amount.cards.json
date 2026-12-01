@@ -1,0 +1,136 @@
+{
+  "headword": "amount",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她花「大量」钱买书。修饰不可数名词“钱”的量用哪个词？",
+      "answer": "amount",
+      "distractors": [
+        {
+          "word": "number",
+          "why_wrong": "number 用于可数名词"
+        },
+        {
+          "word": "quantity",
+          "why_wrong": "quantity 也可，但 a large amount of money 更常见"
+        },
+        {
+          "word": "many",
+          "why_wrong": "many 修饰可数名词"
+        }
+      ],
+      "grading": [
+        "是否答出 amount",
+        "a large amount of 搭配",
+        "数量义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ of water in the tank is falling.",
+      "answer": "amount",
+      "distractors": [
+        {
+          "word": "number",
+          "why_wrong": "number of water 搭配错误"
+        },
+        {
+          "word": "many",
+          "why_wrong": "many 修饰可数名词"
+        },
+        {
+          "word": "few",
+          "why_wrong": "few 修饰可数名词"
+        }
+      ],
+      "grading": [
+        "the amount of 搭配",
+        "不可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说修车花了一大笔钱。用 amount 写一句英文。",
+      "answer": "I spent a large amount of money on car repairs.",
+      "distractors": [],
+      "grading": [
+        "使用 amount",
+        "a large amount of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "账单「总计」300 美元。表示合计达到多少用哪个动词短语？",
+      "answer": "amounts to",
+      "distractors": [
+        {
+          "word": "adds",
+          "why_wrong": "adds 后面还要接 up to"
+        },
+        {
+          "word": "is",
+          "why_wrong": "is 不表示合计"
+        },
+        {
+          "word": "makes",
+          "why_wrong": "makes 不表示合计"
+        }
+      ],
+      "grading": [
+        "是否答出 amounts to",
+        "amount to 搭配",
+        "合计义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "All their efforts ____ nothing.",
+      "answer": "amounted to",
+      "distractors": [
+        {
+          "word": "added to",
+          "why_wrong": "added to nothing 不表示“等于白费”"
+        },
+        {
+          "word": "counted to",
+          "why_wrong": "counted to 不地道"
+        },
+        {
+          "word": "made to",
+          "why_wrong": "made to nothing 搭配错误"
+        }
+      ],
+      "grading": [
+        "amount to nothing 搭配",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这些争论其实结果都一样。用 amount 写一句英文。",
+      "answer": "All these arguments amount to the same thing.",
+      "distractors": [],
+      "grading": [
+        "使用 amount to",
+        "the same thing 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
