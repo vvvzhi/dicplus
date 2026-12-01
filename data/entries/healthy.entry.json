@@ -1,0 +1,132 @@
+{
+  "headword": "healthy",
+  "pos_forms": [
+    {
+      "form": "healthier",
+      "tag": "comp"
+    },
+    {
+      "form": "healthiest",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈhelθi/",
+    "amE": "/ˈhelθi/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "human states and feelings",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "in good physical condition; not ill",
+      "definition_zh": "健康的、身体好的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "healthy diet",
+          "healthy lifestyle",
+          "stay healthy"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She eats well and exercises to stay healthy.",
+          "zh": "她饮食良好并锻炼身体以保持健康。",
+          "context": "健康"
+        },
+        {
+          "en": "The doctor said the baby was healthy.",
+          "zh": "医生说这个婴儿很健康。",
+          "context": "健康"
+        }
+      ],
+      "chunks": [
+        "stay healthy",
+        "healthy lifestyle",
+        "healthy diet",
+        "healthy and strong"
+      ],
+      "translation_type": "近义词",
+      "note": "healthy 形容人身体健康，也可形容食物/习惯有益健康。well 作形容词主要用于 feel well / get well，指不生病的状态。",
+      "memory": {
+        "core_image": "充满活力、身体健康的人。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "身体强健、有活力的状态。",
+    "mnemonic": {
+      "text": "health（健康）+ -y（形容词）= healthy（健康的）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "well",
+        "fit",
+        "strong"
+      ],
+      "antonyms": [
+        "unhealthy",
+        "ill",
+        "sick"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "health",
+        "healthily",
+        "unhealthy"
+      ],
+      "root_affix": "health + -y"
+    },
+    "contrast": [
+      {
+        "with": "well",
+        "sense_id": "s1",
+        "distinction": "well 作形容词常用于 feel well/get well，指感觉好、不生病；healthy 更广，可指长期健康状态、健康习惯、健康食物（healthy food, healthy lifestyle）。",
+        "l1_interference": "*I hope you get healthy soon.* → I hope you get well soon."
+      },
+      {
+        "with": "fit",
+        "sense_id": "s1",
+        "distinction": "fit 强调体能好、身材结实（通过锻炼）；healthy 强调身体健康、没有疾病。一个人可能 healthy 但不太 fit。",
+        "l1_interference": "*He is very healthy because he runs every day.*（也可，但 fit 更强调体能）→ He is very fit because he runs every day."
+      },
+      {
+        "with": "health",
+        "sense_id": "s1",
+        "distinction": "health 是名词“健康”，healthy 是形容词“健康的”。good health / a healthy person。",
+        "l1_interference": "*She is very health.* → She is very healthy."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 5,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+3+5+2+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "headword": "penalize",
+  "pos_forms": [
+    {
+      "form": "penalizes",
+      "tag": "3sg"
+    },
+    {
+      "form": "penalized",
+      "tag": "past"
+    },
+    {
+      "form": "penalized",
+      "tag": "pp"
+    },
+    {
+      "form": "penalizing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈpiːnəlaɪz/",
+    "amE": "/ˈpiːnəlaɪz/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "rules and authority",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to punish someone for breaking a rule, especially in a game, sport, or official system",
+      "definition_zh": "处罚、惩罚（尤指犯规或违反规则）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "penalize sb for",
+          "be penalized for"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The player was penalized for a foul.",
+          "zh": "这名球员因犯规被判罚。",
+          "context": "体育"
+        },
+        {
+          "en": "Students may be penalized for handing in work late.",
+          "zh": "学生迟交作业可能会受到处罚。",
+          "context": "学校"
+        }
+      ],
+      "chunks": [
+        "penalize sb for sth",
+        "be penalized for",
+        "heavily penalized"
+      ],
+      "translation_type": "近义词",
+      "note": "penalize 常用于比赛犯规、制度规则下的处罚，也可指使某人处于不利。比 punish 更偏规则/制度语境。",
+      "memory": {
+        "core_image": "裁判吹哨判罚。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "违反规则后被判罚。",
+    "mnemonic": {
+      "text": "penal（处罚）+ -ize（使…）= penalize（处罚）。和 penalty（处罚，名词）一起记。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "punish",
+        "discipline"
+      ],
+      "antonyms": [
+        "reward"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "penalty",
+        "penalization"
+      ],
+      "root_affix": "penal + -ize"
+    },
+    "contrast": [
+      {
+        "with": "punish",
+        "sense_id": "s1",
+        "distinction": "punish 是泛泛的惩罚，可用于法律、父母、学校；penalize 更常用于规则、比赛、制度造成的处罚（penalized for a foul）。",
+        "l1_interference": "*The referee punished the player for a foul.* → The referee penalized the player for a foul."
+      },
+      {
+        "with": "penalty",
+        "sense_id": "s1",
+        "distinction": "penalty 是名词（处罚、罚球）；penalize 是动词（处罚）。receive a penalty / be penalized。",
+        "l1_interference": "*He got penalize for being late.* → He was penalized for being late."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(4+2+4+4+2+1)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

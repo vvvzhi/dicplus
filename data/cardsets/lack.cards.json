@@ -1,0 +1,136 @@
+{
+  "headword": "lack",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这个项目因为「缺乏」资金而失败了。没有足够的东西用哪个词？",
+      "answer": "lack",
+      "distractors": [
+        {
+          "word": "need",
+          "why_wrong": "need 是需要，不是缺乏"
+        },
+        {
+          "word": "have",
+          "why_wrong": "have 方向相反"
+        },
+        {
+          "word": "short",
+          "why_wrong": "short 不能直接作名词这样用"
+        }
+      ],
+      "grading": [
+        "是否答出 lack",
+        "a lack of 搭配",
+        "缺乏义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ the confidence to speak in public.",
+      "answer": "lacks",
+      "distractors": [
+        {
+          "word": "needs",
+          "why_wrong": "needs 也可，但语义是需要，不是缺乏"
+        },
+        {
+          "word": "has",
+          "why_wrong": "has 方向相反"
+        },
+        {
+          "word": "misses",
+          "why_wrong": "misses 不是缺乏"
+        }
+      ],
+      "grading": [
+        "lacks 动词搭配",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这份计划失败是因为缺乏准备。用 lack 写一句英文。",
+      "answer": "The plan failed because of a lack of preparation.",
+      "distractors": [],
+      "grading": [
+        "使用 lack",
+        "a lack of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "sense_id": "s2",
+      "type": "recall",
+      "prompt": "这个项目因为「缺乏」资金而失败了。名词“缺乏”常与 of 搭配，用哪个词？",
+      "answer": "lack",
+      "grading": [
+        "是否答出 lack",
+        "a lack of 搭配",
+        "名词义"
+      ],
+      "distractors": [
+        {
+          "word": "shortage",
+          "why_wrong": "shortage 也可，但 a lack of money 很常见"
+        },
+        {
+          "word": "need",
+          "why_wrong": "need 不是缺乏"
+        },
+        {
+          "word": "absence",
+          "why_wrong": "absence 也可，但 lack of 更常见"
+        }
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "sense_id": "s2",
+      "type": "collocation",
+      "prompt": "The project failed because of a ____ of money.",
+      "answer": "lack",
+      "grading": [
+        "a lack of 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "distractors": [
+        {
+          "word": "shortage",
+          "why_wrong": "shortage 也可，但 lack of 同样自然"
+        },
+        {
+          "word": "need",
+          "why_wrong": "need of 不地道"
+        },
+        {
+          "word": "loss",
+          "why_wrong": "loss 不是缺乏"
+        }
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "sense_id": "s2",
+      "type": "production",
+      "prompt": "场景：你说团队失败是因为缺乏沟通。用 lack 写一句英文。",
+      "answer": "The team failed because of a lack of communication.",
+      "grading": [
+        "使用 lack",
+        "a lack of 搭配",
+        "句子自然"
+      ],
+      "distractors": [],
+      "conceal_until_answer": true
+    }
+  ]
+}

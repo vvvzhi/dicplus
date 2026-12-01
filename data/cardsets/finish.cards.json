@@ -1,0 +1,71 @@
+{
+  "headword": "finish",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我需要在晚饭前「做完」作业。强调完成用哪个词？",
+      "answer": "finish",
+      "distractors": [
+        {
+          "word": "end",
+          "why_wrong": "end a homework 不自然，做完作业用 finish"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "stop 只是停下，不一定完成"
+        },
+        {
+          "word": "close",
+          "why_wrong": "close 不是做完作业"
+        }
+      ],
+      "grading": [
+        "是否答出 finish",
+        "finish homework 搭配",
+        "完成义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ reading the book in two days.",
+      "answer": "finished",
+      "distractors": [
+        {
+          "word": "ended",
+          "why_wrong": "ended reading 不如 finished reading 自然"
+        },
+        {
+          "word": "stopped",
+          "why_wrong": "stopped reading 可能是没读完就停了"
+        },
+        {
+          "word": "closed",
+          "why_wrong": "close 不能这样用"
+        }
+      ],
+      "grading": [
+        "finished 过去式",
+        "finish doing 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你告诉同事你已经完成报告了。用 finish 写一句英文。",
+      "answer": "I have finished the report.",
+      "distractors": [],
+      "grading": [
+        "使用 finish",
+        "句子自然",
+        "完成义"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "poor",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他在一个「贫穷的」家庭长大。没钱、贫困用哪个词？",
+      "answer": "poor",
+      "distractors": [
+        {
+          "word": "broke",
+          "why_wrong": "broke 是口语暂时没钱，不形容家庭长期贫穷"
+        },
+        {
+          "word": "bad",
+          "why_wrong": "bad family 语义不对"
+        },
+        {
+          "word": "low",
+          "why_wrong": "low family 不地道"
+        }
+      ],
+      "grading": [
+        "是否答出 poor",
+        "poor family 搭配",
+        "贫穷义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The charity helps ____ children get an education.",
+      "answer": "poor",
+      "distractors": [
+        {
+          "word": "broke",
+          "why_wrong": "broke 不修饰 children 表示贫困"
+        },
+        {
+          "word": "bad",
+          "why_wrong": "bad children 语义不对"
+        },
+        {
+          "word": "weak",
+          "why_wrong": "weak 不等于贫穷"
+        }
+      ],
+      "grading": [
+        "poor children 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你描述一个国家虽然贫穷但人民很友好。用 poor 写一句英文。",
+      "answer": "It is a poor country, but the people are very friendly.",
+      "distractors": [],
+      "grading": [
+        "使用 poor",
+        "poor country 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "睡眠「差」会影响你的健康。质量/状况差用哪个词？",
+      "answer": "poor",
+      "distractors": [
+        {
+          "word": "bad",
+          "why_wrong": "bad sleep 也可，但 poor sleep 更自然"
+        },
+        {
+          "word": "weak",
+          "why_wrong": "weak sleep 不地道"
+        },
+        {
+          "word": "low",
+          "why_wrong": "low sleep 不地道"
+        }
+      ],
+      "grading": [
+        "是否答出 poor",
+        "poor sleep 搭配",
+        "质量差义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The team gave a ____ performance in the game.",
+      "answer": "poor",
+      "distractors": [
+        {
+          "word": "bad",
+          "why_wrong": "bad performance 也可，但 poor performance 很常见"
+        },
+        {
+          "word": "weak",
+          "why_wrong": "weak performance 也可，但 poor 更常见"
+        },
+        {
+          "word": "low",
+          "why_wrong": "low performance 不如 poor performance"
+        }
+      ],
+      "grading": [
+        "poor performance 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你抱怨酒店服务很差。用 poor 写一句英文。",
+      "answer": "The hotel offered poor service during our stay.",
+      "distractors": [],
+      "grading": [
+        "使用 poor",
+        "poor service 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

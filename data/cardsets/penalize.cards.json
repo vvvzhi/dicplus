@@ -1,0 +1,71 @@
+{
+  "headword": "penalize",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这名球员因犯规被「判罚」。比赛/规则语境下的处罚用哪个词？",
+      "answer": "penalized",
+      "distractors": [
+        {
+          "word": "punished",
+          "why_wrong": "punished 也可，但体育犯规更常用 penalized"
+        },
+        {
+          "word": "rewarded",
+          "why_wrong": "rewarded 方向相反"
+        },
+        {
+          "word": "disciplined",
+          "why_wrong": "disciplined 强调管教，不是比赛判罚"
+        }
+      ],
+      "grading": [
+        "是否答出 penalized",
+        "be penalized for 搭配",
+        "处罚义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Students may be ____ for handing in work late.",
+      "answer": "penalized",
+      "distractors": [
+        {
+          "word": "punished",
+          "why_wrong": "punished 也可，但制度处罚常用 penalized"
+        },
+        {
+          "word": "rewarded",
+          "why_wrong": "rewarded 方向相反"
+        },
+        {
+          "word": "praised",
+          "why_wrong": "praised 方向相反"
+        }
+      ],
+      "grading": [
+        "penalized for 搭配",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：公司规定迟到会被扣分。用 penalize 写一句英文。",
+      "answer": "Employees may be penalized for arriving late.",
+      "distractors": [],
+      "grading": [
+        "使用 penalize",
+        "penalize for 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "healthy",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她饮食良好并锻炼以保持「健康」。形容身体好的形容词用哪个？",
+      "answer": "healthy",
+      "distractors": [
+        {
+          "word": "well",
+          "why_wrong": "stay well 也可，但 stay healthy 更常见表示保持健康"
+        },
+        {
+          "word": "health",
+          "why_wrong": "health 是名词，不能作表语形容词"
+        },
+        {
+          "word": "fit",
+          "why_wrong": "fit 强调体能，不完全等于健康"
+        }
+      ],
+      "grading": [
+        "是否答出 healthy",
+        "stay healthy 搭配",
+        "健康义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The doctor said the baby was ____.",
+      "answer": "healthy",
+      "distractors": [
+        {
+          "word": "well",
+          "why_wrong": "well 也可，但 healthy 更常描述健康状态"
+        },
+        {
+          "word": "health",
+          "why_wrong": "health 是名词"
+        },
+        {
+          "word": "fine",
+          "why_wrong": "fine 也可，但 healthy 更明确是健康"
+        }
+      ],
+      "grading": [
+        "healthy 作表语",
+        "句子自然",
+        "健康义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你建议朋友多吃蔬菜水果。用 healthy 写一句英文。",
+      "answer": "Eating more fruits and vegetables is good for a healthy diet.",
+      "distractors": [],
+      "grading": [
+        "使用 healthy",
+        "healthy diet 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

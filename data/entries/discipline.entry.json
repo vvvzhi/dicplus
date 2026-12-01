@@ -1,0 +1,165 @@
+{
+  "headword": "discipline",
+  "pos_forms": [
+    {
+      "form": "disciplines",
+      "tag": "pl"
+    },
+    {
+      "form": "disciplined",
+      "tag": "past"
+    },
+    {
+      "form": "disciplining",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈdɪsəplɪn/",
+    "amE": "/ˈdɪsəplɪn/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "B2"
+  },
+  "semantic_field": "rules and authority",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "training that makes people more willing to obey or more able to control themselves",
+      "definition_zh": "纪律、纪律性；自律",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "strict discipline",
+          "self-discipline",
+          "maintain discipline"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The school has strict discipline.",
+          "zh": "这所学校纪律严格。",
+          "context": "学校"
+        },
+        {
+          "en": "Learning a language requires discipline and practice.",
+          "zh": "学习语言需要自律和练习。",
+          "context": "学习"
+        }
+      ],
+      "chunks": [
+        "strict discipline",
+        "self-discipline",
+        "maintain discipline"
+      ],
+      "translation_type": "近义词",
+      "note": "discipline 可指外部纪律，也可指自律（self-discipline）。与 punish 不同，它不只是惩罚，而是通过规则训练形成秩序。",
+      "memory": {
+        "core_image": "按规则训练自己或他人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to punish someone in order to teach them to obey rules",
+      "definition_zh": "惩戒、管教",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "discipline a child",
+          "discipline employees"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The teacher had to discipline the students for being noisy.",
+          "zh": "老师不得不因为学生吵闹而管教他们。",
+          "context": "学校"
+        },
+        {
+          "en": "Parents should discipline their children with fairness.",
+          "zh": "父母应该公平地管教孩子。",
+          "context": "家庭"
+        }
+      ],
+      "chunks": [
+        "discipline sb for sth",
+        "discipline a child"
+      ],
+      "translation_type": "近义词",
+      "note": "discipline 作动词时有“管教、惩戒”的意思，但常带教育、纠正行为的目的；punish 更直接是让人受罚。",
+      "memory": {
+        "core_image": "通过管教纠正行为。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "规则与训练带来的秩序。",
+    "mnemonic": {
+      "text": "disciple（门徒）接受 discipline（训练/纪律）。有纪律才能自律。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "control",
+        "training",
+        "punish"
+      ],
+      "antonyms": [
+        "chaos",
+        "indiscipline"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "disciplined",
+        "disciplinary"
+      ],
+      "root_affix": "拉丁 disciplina（教学、训练）"
+    },
+    "contrast": [
+      {
+        "with": "punish",
+        "sense_id": "s2",
+        "distinction": "punish 强调让人因错误受罚；discipline 强调通过管教、规则训练纠正行为，目的更偏教育。老师 discipline 学生是管教，punish 是惩罚。",
+        "l1_interference": "*The coach punished the team by making them practice harder.*（若强调训练）→ The coach disciplined the team by making them practice harder."
+      },
+      {
+        "with": "punishment",
+        "sense_id": "s1",
+        "distinction": "punishment 是惩罚这个结果/行为；discipline 可以是纪律、自律或管教过程，不一定只是惩罚。",
+        "l1_interference": "*The army needs strong punishment.* → The army needs strong discipline."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+4+3+2+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

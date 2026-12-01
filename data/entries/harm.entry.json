@@ -1,0 +1,139 @@
+{
+  "headword": "harm",
+  "pos_forms": [
+    {
+      "form": "harms",
+      "tag": "3sg"
+    },
+    {
+      "form": "harmed",
+      "tag": "past"
+    },
+    {
+      "form": "harmed",
+      "tag": "pp"
+    },
+    {
+      "form": "harming",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/hɑːm/",
+    "amE": "/hɑːrm/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "change and result",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to cause physical injury, damage, or bad effects to someone or something",
+      "definition_zh": "伤害、损害、危害",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "do harm to",
+          "cause harm",
+          "harm the environment"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Smoking can harm your health.",
+          "zh": "吸烟会损害你的健康。",
+          "context": "健康"
+        },
+        {
+          "en": "The chemicals did serious harm to the river.",
+          "zh": "这些化学物质对河流造成了严重损害。",
+          "context": "环境"
+        }
+      ],
+      "chunks": [
+        "do harm to",
+        "cause harm",
+        "no harm done",
+        "harm the environment"
+      ],
+      "translation_type": "近义词",
+      "note": "harm 可作动词或不可数名词，范围广，可指身体、健康、环境、声誉等受损。damage 更常指具体物品损坏；hurt 常指身体疼痛或情感伤害。",
+      "memory": {
+        "core_image": "某物受到负面损害。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "造成伤害或损害。",
+    "mnemonic": {
+      "text": "harm 听起来像“害”，害人害物就是 harm。do harm to = 对…造成伤害。",
+      "strategy": "谐音",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": [
+        "damage",
+        "hurt",
+        "injure"
+      ],
+      "antonyms": [
+        "benefit",
+        "protect",
+        "help"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "harmful",
+        "harmless"
+      ],
+      "root_affix": "古英语 hearm"
+    },
+    "contrast": [
+      {
+        "with": "damage",
+        "sense_id": "s1",
+        "distinction": "damage 常指物品、财产、价值的损坏（damage the car）；harm 范围更广，可指健康、环境、人等受到伤害（harm your health）。",
+        "l1_interference": "*Smoking can damage your health.*（也可，但 harm 更常见）→ Smoking can harm your health."
+      },
+      {
+        "with": "hurt",
+        "sense_id": "s1",
+        "distinction": "hurt 常指身体疼痛或感情受伤（hurt my leg, hurt his feelings）；harm 更正式，强调造成损害/危害，常用于健康、环境、社会影响。",
+        "l1_interference": "*Pollution hurts the environment badly.*（口语可）→ Pollution harms the environment badly."
+      },
+      {
+        "with": "benefit",
+        "sense_id": "s1",
+        "distinction": "benefit 是使受益，harm 是造成伤害，反义。Exercise benefits your health; smoking harms it。",
+        "l1_interference": "*Smoking will benefit your health.* → Smoking will harm your health."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(2+2+1+4+2+1)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

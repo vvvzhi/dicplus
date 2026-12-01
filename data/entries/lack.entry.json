@@ -1,0 +1,177 @@
+{
+  "headword": "lack",
+  "pos_forms": [
+    {
+      "form": "lacks",
+      "tag": "3sg"
+    },
+    {
+      "form": "lacked",
+      "tag": "past"
+    },
+    {
+      "form": "lacked",
+      "tag": "pp"
+    },
+    {
+      "form": "lacking",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/læk/",
+    "amE": "/læk/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "amount and size",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to not have something or not have enough of something",
+      "definition_zh": "缺乏、缺少、不足",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "lack confidence",
+          "lack experience",
+          "lack resources"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He lacks the confidence to speak in public.",
+          "zh": "他缺乏在公共场合发言的自信。",
+          "context": "日常"
+        },
+        {
+          "en": "The team lacked experience but worked very hard.",
+          "zh": "这支队伍缺乏经验，但非常努力。",
+          "context": "工作"
+        }
+      ],
+      "chunks": [
+        "lack confidence",
+        "lack experience",
+        "lack resources"
+      ],
+      "translation_type": "近义词",
+      "note": "lack 作动词时直接接宾语，不用 of：lack confidence。表示没有/不足。",
+      "memory": {
+        "core_image": "手里该有的东西没有。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the state of not having something or not having enough of it",
+      "definition_zh": "缺乏、不足（名词）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "a lack of",
+          "lack of sleep",
+          "for lack of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The project failed because of a lack of money.",
+          "zh": "这个项目因为缺乏资金而失败了。",
+          "context": "工作"
+        },
+        {
+          "en": "Many accidents happen through lack of care.",
+          "zh": "许多事故因缺乏小心而发生。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a lack of",
+        "lack of sleep",
+        "for lack of"
+      ],
+      "translation_type": "近义词",
+      "note": "lack 作名词时常用 a lack of / lack of。a lack of confidence = 缺乏自信。",
+      "memory": {
+        "core_image": "空缺的一块。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "某样需要的东西不够或没有。",
+    "mnemonic": {
+      "text": "lack 像“缺”——缺少就 lack。记住：lack confidence（动词）/ a lack of confidence（名词）。",
+      "strategy": "谐音",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": [
+        "shortage",
+        "absence",
+        "need"
+      ],
+      "antonyms": [
+        "have",
+        "abundance",
+        "plenty"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "lacking"
+      ],
+      "root_affix": "中古英语 lak"
+    },
+    "contrast": [
+      {
+        "with": "have",
+        "sense_id": "s1",
+        "distinction": "have 是有，lack 是缺乏，反义。I have time / I lack time。",
+        "l1_interference": "*I have lack of time.* -> I lack time. / I have a lack of time."
+      },
+      {
+        "with": "shortage",
+        "sense_id": "s2",
+        "distinction": "shortage 常指供应不足（a shortage of water）；lack 更泛，可指抽象或具体缺乏，也可作动词。",
+        "l1_interference": "*There is a lack of water in the desert.*（也可，但 shortage 更具体）-> There is a shortage of water in the desert."
+      },
+      {
+        "with": "out of",
+        "sense_id": "s2",
+        "distinction": "out of 常表示用完了、没有了（out of milk）；lack 强调缺乏/不足，可更抽象（lack of confidence）。",
+        "l1_interference": "*I am lack of milk.* -> I am out of milk. / I lack milk."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(2+2+1+4+3+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

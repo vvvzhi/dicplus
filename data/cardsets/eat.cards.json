@@ -1,0 +1,71 @@
+{
+  "headword": "eat",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我们通常七点「吃」晚饭。最直接的吃的动作用哪个词？",
+      "answer": "eat",
+      "distractors": [
+        {
+          "word": "have",
+          "why_wrong": "have dinner 也可，但 eat 更强调吃的动作"
+        },
+        {
+          "word": "drink",
+          "why_wrong": "drink 是喝"
+        },
+        {
+          "word": "take",
+          "why_wrong": "take dinner 不地道"
+        }
+      ],
+      "grading": [
+        "是否答出 eat",
+        "eat dinner 搭配",
+        "吃的义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The children were ____ apples in the garden.",
+      "answer": "eating",
+      "distractors": [
+        {
+          "word": "having",
+          "why_wrong": "having apples 不如 eating apples 自然"
+        },
+        {
+          "word": "drinking",
+          "why_wrong": "drinking 是喝"
+        },
+        {
+          "word": "taking",
+          "why_wrong": "taking apples 不表示吃"
+        }
+      ],
+      "grading": [
+        "eating 进行时",
+        "eat + 食物搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你邀请朋友周末出去吃饭。用 eat 写一句英文。",
+      "answer": "Do you want to eat out with me this weekend?",
+      "distractors": [],
+      "grading": [
+        "使用 eat",
+        "eat out 搭配或句子自然",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

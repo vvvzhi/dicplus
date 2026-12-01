@@ -1,0 +1,136 @@
+{
+  "headword": "eat",
+  "pos_forms": [
+    {
+      "form": "eats",
+      "tag": "3sg"
+    },
+    {
+      "form": "ate",
+      "tag": "past"
+    },
+    {
+      "form": "eaten",
+      "tag": "pp"
+    },
+    {
+      "form": "eating",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/iːt/",
+    "amE": "/iːt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "human states and feelings",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to put food in your mouth, chew it, and swallow it",
+      "definition_zh": "吃、进食",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "eat breakfast",
+          "eat out",
+          "eat too much"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We usually eat dinner at seven.",
+          "zh": "我们通常七点吃晚饭。",
+          "context": "日常"
+        },
+        {
+          "en": "The children were eating apples in the garden.",
+          "zh": "孩子们在花园里吃苹果。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "eat breakfast/lunch/dinner",
+        "eat out",
+        "eat up",
+        "eat too much"
+      ],
+      "translation_type": "等义词",
+      "note": "eat 是最直接的“吃”。也可用 have 表示吃喝（have lunch），但 eat 强调吃的动作本身。",
+      "memory": {
+        "core_image": "把食物送入口中咀嚼。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "吃东西的动作。",
+    "mnemonic": {
+      "text": "eat 发音像“意特”，吃东西要有食欲。过去式 ate 发音 /et/，过去分词 eaten。",
+      "strategy": "语义联想",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": [
+        "have",
+        "consume"
+      ],
+      "antonyms": [
+        "drink"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "eater",
+        "eating"
+      ],
+      "root_affix": "古英语 etan"
+    },
+    "contrast": [
+      {
+        "with": "have",
+        "sense_id": "s1",
+        "distinction": "have + 餐食表示吃/喝（have lunch），更像活动安排；eat 强调吃的动作（eat an apple, eat quickly）。你 can have lunch while eating slowly。",
+        "l1_interference": "*I had an apple quickly.*（动作感弱）→ I ate an apple quickly."
+      },
+      {
+        "with": "drink",
+        "sense_id": "s1",
+        "distinction": "eat 是吃固体食物，drink 是喝液体。eat bread, drink water。",
+        "l1_interference": "*I ate some water.* → I drank some water."
+      },
+      {
+        "with": "take",
+        "sense_id": "s1",
+        "distinction": "eat 是吃食物；take 可表示服药（take medicine）或带走/拿，不能用 take 表示吃普通食物。eat an apple, take a pill。",
+        "l1_interference": "*I took an apple.*（若想表达吃）-> I ate an apple."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 5,
+      "spelling": 1,
+      "semantic_transparency": 5,
+      "interference": 1,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+5+1+5+1+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "headword": "begin",
+  "pos_forms": [
+    {
+      "form": "begins",
+      "tag": "3sg"
+    },
+    {
+      "form": "began",
+      "tag": "past"
+    },
+    {
+      "form": "begun",
+      "tag": "pp"
+    },
+    {
+      "form": "beginning",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/bɪˈɡɪn/",
+    "amE": "/bɪˈɡɪn/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "time and sequence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to start doing something or to start to happen",
+      "definition_zh": "开始、着手",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "begin to do",
+          "begin doing",
+          "begin with"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The class will begin at nine o'clock.",
+          "zh": "课程将在九点开始。",
+          "context": "学习"
+        },
+        {
+          "en": "She began to cry when she heard the news.",
+          "zh": "她听到这个消息后开始哭了。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "begin to do",
+        "begin doing",
+        "begin with",
+        "begin at"
+      ],
+      "translation_type": "近义词",
+      "note": "begin 与 start 意思很近，多数情况下可互换；begin 稍正式。机器/引擎启动通常用 start，不用 begin。",
+      "memory": {
+        "core_image": "事情从第一步启动。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "事情从第一步开始。",
+    "mnemonic": {
+      "text": "begin 与 start 都是“开始”，但 begin 常见于正式或书面表达：begin a meeting/speech。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "start",
+        "commence"
+      ],
+      "antonyms": [
+        "end",
+        "finish",
+        "stop"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "beginning",
+        "beginner"
+      ],
+      "root_affix": "古英语 beginnan"
+    },
+    "contrast": [
+      {
+        "with": "start",
+        "sense_id": "s1",
+        "distinction": "start 更口语、动作感强，也可用于机器启动（start the car）；begin 稍正式，多用于活动、过程开始（begin a lesson）。",
+        "l1_interference": "*Please begin the engine.* → Please start the engine."
+      },
+      {
+        "with": "end",
+        "sense_id": "s1",
+        "distinction": "begin/start 是开始，end 是结束，反义。The meeting began at 9 and ended at 10.",
+        "l1_interference": "*The meeting began at 9 and began at 10.* → The meeting began at 9 and ended at 10."
+      },
+      {
+        "with": "finish",
+        "sense_id": "s1",
+        "distinction": "begin 是开始做，finish 是做完。你 begin homework 后，还要 finish it。",
+        "l1_interference": "*I began my homework.*（若想表达做完）→ I finished my homework."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+2+2+4+2+1)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

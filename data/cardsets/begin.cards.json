@@ -1,0 +1,71 @@
+{
+  "headword": "begin",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "课程将在九点「开始」。较正式的“开始”用哪个词？",
+      "answer": "begin",
+      "distractors": [
+        {
+          "word": "start",
+          "why_wrong": "start 也可，但 begin 稍正式，常用于课程/会议开始"
+        },
+        {
+          "word": "end",
+          "why_wrong": "end 是结束，方向相反"
+        },
+        {
+          "word": "finish",
+          "why_wrong": "finish 是完成，不是开始"
+        }
+      ],
+      "grading": [
+        "是否答出 begin",
+        "句子自然",
+        "开始义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ to cry when she heard the news.",
+      "answer": "began",
+      "distractors": [
+        {
+          "word": "started",
+          "why_wrong": "started 也可，但此处考查 begin"
+        },
+        {
+          "word": "ended",
+          "why_wrong": "ended 方向相反"
+        },
+        {
+          "word": "finished",
+          "why_wrong": "finished 不表示开始哭"
+        }
+      ],
+      "grading": [
+        "began 过去式",
+        "begin to do 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：会议马上要开始了，你提醒大家坐好。用 begin 写一句英文。",
+      "answer": "The meeting is about to begin, so please take your seats.",
+      "distractors": [],
+      "grading": [
+        "使用 begin",
+        "句子自然",
+        "开始义"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
