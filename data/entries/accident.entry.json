@@ -1,0 +1,167 @@
+{
+  "headword": "accident",
+  "pos_forms": [
+    {
+      "form": "accidents",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈæksɪdənt/",
+    "amE": "/ˈæksɪdənt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "events and chance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a sudden event that causes damage or injury, and that is not intended",
+      "definition_zh": "事故、意外（造成伤害或损失的突发事件）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a car accident",
+          "have an accident",
+          "be killed in an accident"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There was a car accident on the highway this morning.",
+          "zh": "今天早上高速公路上发生了一起车祸。",
+          "context": "新闻"
+        },
+        {
+          "en": "He was injured in a climbing accident.",
+          "zh": "他在一次攀岩事故中受伤。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "a car accident",
+        "have an accident",
+        "a traffic accident",
+        "by accident"
+      ],
+      "translation_type": "近义词",
+      "note": "accident 指造成伤害/损失的意外事故（car accident）；incident 范围更广，可指冲突、骚乱，不一定有伤亡。",
+      "memory": {
+        "core_image": "路边闪着灯的救援车。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "something that happens by chance, without being planned",
+      "definition_zh": "偶然的事、意外（非计划发生）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "by accident",
+          "a pure accident",
+          "quite an accident"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I found the letter by accident while cleaning.",
+          "zh": "我打扫时偶然发现了那封信。",
+          "context": "日常"
+        },
+        {
+          "en": "Meeting her was a happy accident.",
+          "zh": "遇见她是一次美好的意外。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "by accident",
+        "a pure accident",
+        "a happy accident"
+      ],
+      "translation_type": "近义词",
+      "note": "by accident 是固定搭配，意为“偶然地、不小心地”，与 on purpose（故意地）相对。",
+      "memory": {
+        "core_image": "翻旧抽屉时掉出来的一封信。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "突然发生的不幸，或纯属偶然。",
+    "mnemonic": {
+      "text": "ac-（向）+ cid（落下）→ 落到头上的事 = accident。by accident 偶然，on purpose 故意。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "crash",
+        "incident",
+        "mishap",
+        "chance"
+      ],
+      "antonyms": [
+        "intention",
+        "design"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "accidental",
+        "accidentally"
+      ],
+      "root_affix": "拉丁 accidere（发生、落到）"
+    },
+    "contrast": [
+      {
+        "with": "incident",
+        "sense_id": "s1",
+        "distinction": "accident 指造成伤害/损失的意外事故（car accident）；incident 范围更广，可指冲突、骚乱等，不一定有伤亡。",
+        "l1_interference": "*There was a car incident on the highway.* -> There was a car accident on the highway."
+      },
+      {
+        "with": "incident",
+        "sense_id": "s2",
+        "distinction": "“偶然地”只能用 by accident（固定搭配）；incident 指具体的一起事件，不能替换。",
+        "l1_interference": "*I found the letter by incident.* -> I found the letter by accident."
+      },
+      {
+        "with": "incident",
+        "sense_id": "s1",
+        "distinction": "新闻报道中“一起事故”若涉及伤亡用 accident，若涉及冲突、骚乱用 incident；混用会让读者误解事件性质。",
+        "l1_interference": "*Police are investigating a serious accident at the station.*（若没有伤亡、是冲突）-> Police are investigating a serious incident at the station."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+4+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "headword": "possibility",
+  "pos_forms": [
+    {
+      "form": "possibilities",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌpɒsəˈbɪləti/",
+    "amE": "/ˌpɑːsəˈbɪləti/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "possibility and certainty",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the fact that something might happen or be true",
+      "definition_zh": "可能性（某事也许会发生或成立）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "the possibility of",
+          "a strong possibility",
+          "rule out the possibility"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There is a strong possibility that it will rain tomorrow.",
+          "zh": "明天下雨的可能性很大。",
+          "context": "天气"
+        },
+        {
+          "en": "We cannot rule out the possibility of another attack.",
+          "zh": "我们不能排除再次发生袭击的可能。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "the possibility of",
+        "a strong possibility",
+        "rule out the possibility",
+        "there is a possibility"
+      ],
+      "translation_type": "近义词",
+      "note": "possibility 比 chance 正式、客观，常用于论证、新闻（the possibility of another attack）；chance 更口语。",
+      "memory": {
+        "core_image": "天平上两种结果各占一边。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "something that may be done or achieved in the future",
+      "definition_zh": "可能的机会、发展前景（可做的事）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "future possibilities",
+          "open up possibilities",
+          "endless possibilities"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The new technology opens up exciting possibilities.",
+          "zh": "这项新技术带来了令人兴奋的可能。",
+          "context": "科技"
+        },
+        {
+          "en": "She is looking at job possibilities in another city.",
+          "zh": "她正在考虑另一个城市的工作机会。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "open up possibilities",
+        "future possibilities",
+        "endless possibilities"
+      ],
+      "translation_type": "近义词",
+      "note": "possibility 的复数常指“可能的机会、前景”（open up possibilities），强调可供选择的方向，比 opportunity 更抽象。",
+      "memory": {
+        "core_image": "地图上还没走过的好几条岔路。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "也许会发生，或也许能做。",
+    "mnemonic": {
+      "text": "possible（可能的）+ -ity（名词）= possibility（可能性）。rule out the possibility 排除可能。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "chance",
+        "likelihood",
+        "prospect",
+        "opportunity"
+      ],
+      "antonyms": [
+        "certainty",
+        "impossibility"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "possible",
+        "possibly"
+      ],
+      "root_affix": "possible + -ity"
+    },
+    "contrast": [
+      {
+        "with": "chance",
+        "sense_id": "s1",
+        "distinction": "possibility 更正式、更客观，常用于论证与新闻（the possibility of another attack）；chance 更口语（a good chance of rain）。",
+        "l1_interference": "*There is a strong possibility of rain tomorrow.*（可）-> There is a good chance of rain tomorrow."
+      },
+      {
+        "with": "opportunity",
+        "sense_id": "s2",
+        "distinction": "opportunity 指有利、可把握的“机会”（a job opportunity）；possibility 更抽象，指“可能的方向、前景”（open up possibilities）。",
+        "l1_interference": "*This job is a great possibility for me to grow.* -> This job is a great opportunity for me to grow."
+      },
+      {
+        "with": "chance",
+        "sense_id": "s2",
+        "distinction": "chance 指具体可抓的时机（a chance to do sth）；possibility 的复数多指抽象前景（endless possibilities）。",
+        "l1_interference": "*The new technology opens up exciting chances.* -> The new technology opens up exciting possibilities."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+1+4+3+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

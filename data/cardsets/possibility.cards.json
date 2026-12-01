@@ -1,0 +1,136 @@
+{
+  "headword": "possibility",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "明天「下雨的可能性」很大（正式表述）。表示客观可能性用哪个名词？",
+      "answer": "possibility",
+      "distractors": [
+        {
+          "word": "chance",
+          "why_wrong": "chance 更口语，正式文本常用 possibility"
+        },
+        {
+          "word": "opportunity",
+          "why_wrong": "opportunity 是有利机会"
+        },
+        {
+          "word": "occasion",
+          "why_wrong": "occasion 是时候/场合"
+        }
+      ],
+      "grading": [
+        "是否答出 possibility",
+        "the possibility of 搭配",
+        "可能性义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We cannot rule out the ____ of another attack.",
+      "answer": "possibility",
+      "distractors": [
+        {
+          "word": "chance",
+          "why_wrong": "rule out the chance 不如 possibility 正式"
+        },
+        {
+          "word": "opportunity",
+          "why_wrong": "opportunity of attack 语义不符"
+        },
+        {
+          "word": "occasion",
+          "why_wrong": "occasion of attack 搭配错误"
+        }
+      ],
+      "grading": [
+        "rule out the possibility 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你写报告说项目延期的可能性很大。用 possibility 写一句英文。",
+      "answer": "There is a strong possibility that the project will be delayed.",
+      "distractors": [],
+      "grading": [
+        "使用 possibility",
+        "there is a possibility that 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这项新技术带来了令人兴奋的「可能」。表示可发展前景用哪个名词？",
+      "answer": "possibilities",
+      "distractors": [
+        {
+          "word": "chances",
+          "why_wrong": "chances 指具体时机"
+        },
+        {
+          "word": "occasions",
+          "why_wrong": "occasions 是时候/场合"
+        },
+        {
+          "word": "items",
+          "why_wrong": "items 是物品"
+        }
+      ],
+      "grading": [
+        "是否答出 possibilities",
+        "open up possibilities 搭配",
+        "前景义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The new technology opens up exciting ____.",
+      "answer": "possibilities",
+      "distractors": [
+        {
+          "word": "chances",
+          "why_wrong": "opens up chances 不如 possibilities 自然"
+        },
+        {
+          "word": "occasions",
+          "why_wrong": "opens up occasions 搭配错误"
+        },
+        {
+          "word": "items",
+          "why_wrong": "items 语义不符"
+        }
+      ],
+      "grading": [
+        "open up possibilities 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这个专业未来有很多发展方向。用 possibility 写一句英文。",
+      "answer": "This major offers endless possibilities for the future.",
+      "distractors": [],
+      "grading": [
+        "使用 possibility",
+        "endless possibilities 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

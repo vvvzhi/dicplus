@@ -1,0 +1,136 @@
+{
+  "headword": "accident",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "今天早上高速公路上发生了一起「车祸」。造成伤害的意外事故用哪个词？",
+      "answer": "accident",
+      "distractors": [
+        {
+          "word": "incident",
+          "why_wrong": "incident 范围更广，不一定有伤亡"
+        },
+        {
+          "word": "occasion",
+          "why_wrong": "occasion 是时候/场合"
+        },
+        {
+          "word": "chance",
+          "why_wrong": "chance 是机会/可能性"
+        }
+      ],
+      "grading": [
+        "是否答出 accident",
+        "a car accident 搭配",
+        "事故义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He was injured in a climbing ____.",
+      "answer": "accident",
+      "distractors": [
+        {
+          "word": "incident",
+          "why_wrong": "incident 不如 accident 强调意外受伤"
+        },
+        {
+          "word": "occasion",
+          "why_wrong": "occasion 语义不符"
+        },
+        {
+          "word": "victory",
+          "why_wrong": "victory 是胜利"
+        }
+      ],
+      "grading": [
+        "a climbing accident 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你报道一起造成两人受伤的交通事故。用 accident 写一句英文。",
+      "answer": "Two people were hurt in a traffic accident last night.",
+      "distractors": [],
+      "grading": [
+        "使用 accident",
+        "a traffic accident 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我打扫时「偶然」发现了那封信。表示非故意、碰巧用哪个固定搭配？",
+      "answer": "by accident",
+      "distractors": [
+        {
+          "word": "by incident",
+          "why_wrong": "by incident 搭配错误"
+        },
+        {
+          "word": "on accident",
+          "why_wrong": "on accident 非标准"
+        },
+        {
+          "word": "by chance",
+          "why_wrong": "by chance 也可，但此处考查 by accident"
+        }
+      ],
+      "grading": [
+        "是否答出 by accident",
+        "by accident 搭配",
+        "偶然义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Meeting her was a happy ____.",
+      "answer": "accident",
+      "distractors": [
+        {
+          "word": "incident",
+          "why_wrong": "a happy incident 不如 accident 自然"
+        },
+        {
+          "word": "occasion",
+          "why_wrong": "a happy occasion 是喜庆场合"
+        },
+        {
+          "word": "victory",
+          "why_wrong": "victory 语义不符"
+        }
+      ],
+      "grading": [
+        "a happy accident 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你强调自己不是故意打碎杯子的。用 accident 写一句英文。",
+      "answer": "I broke the cup by accident, not on purpose.",
+      "distractors": [],
+      "grading": [
+        "使用 by accident",
+        "by accident 与 on purpose 对比",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
