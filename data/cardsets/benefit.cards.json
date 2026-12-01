@@ -1,0 +1,136 @@
+{
+  "headword": "benefit",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "经常锻炼有很多健康「益处」。从某事得到的好处用哪个词？",
+      "answer": "benefits",
+      "distractors": [
+        {
+          "word": "advantages",
+          "why_wrong": "advantages 强调相对优势，健康益处更常用 benefits"
+        },
+        {
+          "word": "profits",
+          "why_wrong": "profits 是金钱利润"
+        },
+        {
+          "word": "goods",
+          "why_wrong": "goods 不是益处"
+        }
+      ],
+      "grading": [
+        "是否答出 benefits",
+        "health benefits 搭配",
+        "益处义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "One ____ of living in the city is easy access to shops.",
+      "answer": "benefit",
+      "distractors": [
+        {
+          "word": "advantage",
+          "why_wrong": "advantage 也可，但 benefit 同样自然"
+        },
+        {
+          "word": "profit",
+          "why_wrong": "profit 是金钱利润"
+        },
+        {
+          "word": "good",
+          "why_wrong": "one good 不地道"
+        }
+      ],
+      "grading": [
+        "one benefit of 搭配",
+        "名词单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说明读书的好处。用 benefit 写一句英文。",
+      "answer": "Reading has many benefits for your mind.",
+      "distractors": [],
+      "grading": [
+        "使用 benefit(s)",
+        "句子自然",
+        "益处义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "许多学生从小组学习中「受益」。从…中得到好处用哪个动词？",
+      "answer": "benefit",
+      "distractors": [
+        {
+          "word": "profit",
+          "why_wrong": "profit from 通常指赚钱"
+        },
+        {
+          "word": "gain",
+          "why_wrong": "gain from 也可，但 benefit from 更常见"
+        },
+        {
+          "word": "advantage",
+          "why_wrong": "advantage 不能这样作动词"
+        }
+      ],
+      "grading": [
+        "是否答出 benefit",
+        "benefit from 搭配",
+        "受益义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The new policy will ____ low-income families.",
+      "answer": "benefit",
+      "distractors": [
+        {
+          "word": "profit",
+          "why_wrong": "profit 不及物，不直接 benefit sb 这样用"
+        },
+        {
+          "word": "advantage",
+          "why_wrong": "advantage 不能作动词"
+        },
+        {
+          "word": "good",
+          "why_wrong": "good 不能作动词"
+        }
+      ],
+      "grading": [
+        "benefit sb 搭配",
+        "动词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这个新规则对所有员工都有好处。用 benefit 写一句英文。",
+      "answer": "The new rule will benefit everyone in the company.",
+      "distractors": [],
+      "grading": [
+        "使用 benefit",
+        "benefit sb 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

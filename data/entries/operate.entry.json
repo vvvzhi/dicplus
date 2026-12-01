@@ -1,0 +1,177 @@
+{
+  "headword": "operate",
+  "pos_forms": [
+    {
+      "form": "operates",
+      "tag": "3sg"
+    },
+    {
+      "form": "operated",
+      "tag": "past"
+    },
+    {
+      "form": "operated",
+      "tag": "pp"
+    },
+    {
+      "form": "operating",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈɒpəreɪt/",
+    "amE": "/ˈɑːpəreɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "response and change",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to control a machine or equipment or make it work",
+      "definition_zh": "操作、操控（机器或设备）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "operate a machine",
+          "operate equipment",
+          "easy to operate"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do you know how to operate this machine?",
+          "zh": "你知道怎么操作这台机器吗？",
+          "context": "工作"
+        },
+        {
+          "en": "The new system is easy to operate.",
+          "zh": "新系统很容易操作。",
+          "context": "技术"
+        }
+      ],
+      "chunks": [
+        "operate a machine",
+        "operate equipment",
+        "easy to operate"
+      ],
+      "translation_type": "近义词",
+      "note": "operate 强调按规程、技术性地操作机器/设备。日常说“机器在运转”常用 run，强调“操作”用 operate。",
+      "memory": {
+        "core_image": "双手按规程操控机器控制台。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to work in a particular way or from a particular place; to run a business",
+      "definition_zh": "运作、经营",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "operate in",
+          "operate a business",
+          "operate smoothly"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company operates in more than 20 countries.",
+          "zh": "这家公司在20多个国家开展业务。",
+          "context": "商业"
+        },
+        {
+          "en": "The hospital operates 24 hours a day.",
+          "zh": "这家医院24小时运作。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "operate in",
+        "operate a business",
+        "operate smoothly"
+      ],
+      "translation_type": "近义词",
+      "note": "operate 也可表示企业/机构经营、运作，比 run 稍正式。operate in a country/market 是常见商业表达。",
+      "memory": {
+        "core_image": "公司在多个国家运作的地图。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "按规程让机器或机构运转。",
+    "mnemonic": {
+      "text": "oper（工作、操作）+ -ate：使之工作，就是操作/运作。operation 手术也是“操作”。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "run",
+        "control",
+        "manage",
+        "function"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "operation",
+        "operator",
+        "operational"
+      ],
+      "root_affix": "opus（工作）+ -ate"
+    },
+    "contrast": [
+      {
+        "with": "run",
+        "sense_id": "s1",
+        "distinction": "run 更口语，可指机器运转、经营公司（run a business, the machine is running）；operate 更正式、技术性，强调按规程操作（operate a machine）。日常说机器在跑用 run，说明书说操作用 operate。",
+        "l1_interference": "*Do you know how to run this machine?*（可，但技术语境）→ Do you know how to operate this machine?"
+      },
+      {
+        "with": "function",
+        "sense_id": "s2",
+        "distinction": "function 强调正常运作、发挥功能（The system functions well）；operate 强调经营/操作（operate a business）。系统正常工作用 function，公司经营用 operate/run。",
+        "l1_interference": "*The company functions in 20 countries.* → The company operates in 20 countries."
+      },
+      {
+        "with": "control",
+        "sense_id": "s1",
+        "distinction": "control 强调控制、掌控（control the speed）；operate 强调操作使用（operate the machine）。你 operate 机器的同时 control 它的速度。",
+        "l1_interference": "*He controlled the machine carefully.*（若指操作）→ He operated the machine carefully."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(2+3+3+4+3+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "end",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "最后，一切都顺利解决了。“最终、结果是”用哪个短语核心词？",
+      "answer": "end",
+      "distractors": [
+        {
+          "word": "start",
+          "why_wrong": "start 是开始，方向相反"
+        },
+        {
+          "word": "finish",
+          "why_wrong": "in the finish 不地道，固定是 in the end"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "stop 不是“最终”"
+        }
+      ],
+      "grading": [
+        "是否答出 end",
+        "in the end 搭配",
+        "末尾/最终义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We'll meet at the ____ of the street.",
+      "answer": "end",
+      "distractors": [
+        {
+          "word": "start",
+          "why_wrong": "start 方向相反"
+        },
+        {
+          "word": "finish",
+          "why_wrong": "finish 不用于街道尽头"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "stop 不是尽头"
+        }
+      ],
+      "grading": [
+        "at the end of 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你看完一本小说，觉得结尾很感人。用 end 写一句英文。",
+      "answer": "The end of the novel was very moving.",
+      "distractors": [],
+      "grading": [
+        "使用 end",
+        "the end of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "会议五点「结束了」。事情终止用哪个词？",
+      "answer": "ended",
+      "distractors": [
+        {
+          "word": "started",
+          "why_wrong": "started 是开始"
+        },
+        {
+          "word": "stopped",
+          "why_wrong": "stopped 也可，但会议结束用 ended 更自然"
+        },
+        {
+          "word": "finished",
+          "why_wrong": "finished 也可，但 ended 同样常见"
+        }
+      ],
+      "grading": [
+        "是否答出 ended",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "They decided to ____ their partnership.",
+      "answer": "end",
+      "distractors": [
+        {
+          "word": "finish",
+          "why_wrong": "finish a partnership 不如 end a partnership 自然"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "stop a partnership 不地道"
+        },
+        {
+          "word": "close",
+          "why_wrong": "close 也可，但 end 更直接"
+        }
+      ],
+      "grading": [
+        "end a partnership 搭配",
+        "动词原形",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：演讲在掌声中结束。用 end 写一句英文。",
+      "answer": "The speech ended with loud applause.",
+      "distractors": [],
+      "grading": [
+        "使用 end",
+        "end with 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

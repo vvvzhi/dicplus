@@ -1,0 +1,136 @@
+{
+  "headword": "start",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "电影八点「开始」。事情开始发生用哪个词？",
+      "answer": "starts",
+      "distractors": [
+        {
+          "word": "begins",
+          "why_wrong": "begins 也可，但 starts 更口语常见"
+        },
+        {
+          "word": "ends",
+          "why_wrong": "ends 是结束，方向相反"
+        },
+        {
+          "word": "opens",
+          "why_wrong": "opens 可以用于商店/展览，但电影开始用 starts"
+        }
+      ],
+      "grading": [
+        "是否答出 start(s)",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ learning English two years ago.",
+      "answer": "started",
+      "distractors": [
+        {
+          "word": "began",
+          "why_wrong": "began 也可，但 started 同样正确"
+        },
+        {
+          "word": "stopped",
+          "why_wrong": "stopped 是停止"
+        },
+        {
+          "word": "finished",
+          "why_wrong": "finished 是完成"
+        }
+      ],
+      "grading": [
+        "started 过去式",
+        "start doing 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你决定开始一项新的运动。用 start 写一句英文。",
+      "answer": "I want to start playing tennis this year.",
+      "distractors": [],
+      "grading": [
+        "使用 start",
+        "start doing/to do 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我们今天早上「开局」不错。名词“开始/起点”用哪个词？",
+      "answer": "start",
+      "distractors": [
+        {
+          "word": "beginning",
+          "why_wrong": "beginning 也可，但 a good start 是固定搭配"
+        },
+        {
+          "word": "end",
+          "why_wrong": "end 是结束"
+        },
+        {
+          "word": "finish",
+          "why_wrong": "finish 是完成"
+        }
+      ],
+      "grading": [
+        "是否答出 start",
+        "a good start 搭配",
+        "名词义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "From the ____, I knew it would be difficult.",
+      "answer": "start",
+      "distractors": [
+        {
+          "word": "beginning",
+          "why_wrong": "beginning 也可，但 from the start 同样自然"
+        },
+        {
+          "word": "end",
+          "why_wrong": "end 方向反了"
+        },
+        {
+          "word": "first",
+          "why_wrong": "from the first 不地道"
+        }
+      ],
+      "grading": [
+        "from the start 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：比赛一开始你们队就进球了。用 start 写一句英文。",
+      "answer": "Our team scored a goal right at the start of the game.",
+      "distractors": [],
+      "grading": [
+        "使用 start",
+        "at the start of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

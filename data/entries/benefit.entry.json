@@ -1,0 +1,184 @@
+{
+  "headword": "benefit",
+  "pos_forms": [
+    {
+      "form": "benefits",
+      "tag": "pl"
+    },
+    {
+      "form": "benefited",
+      "tag": "past"
+    },
+    {
+      "form": "benefited",
+      "tag": "pp"
+    },
+    {
+      "form": "benefiting",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈbenɪfɪt/",
+    "amE": "/ˈbenɪfɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "an advantage or helpful effect that you get from something",
+      "definition_zh": "好处、益处、优势",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "the benefits of",
+          "health benefits",
+          "for the benefit of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Regular exercise has many health benefits.",
+          "zh": "经常锻炼有很多健康益处。",
+          "context": "健康"
+        },
+        {
+          "en": "One benefit of living in the city is easy access to shops.",
+          "zh": "住在城市的一个好处是购物方便。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "the benefits of",
+        "health benefits",
+        "for the benefit of",
+        "mutual benefit"
+      ],
+      "translation_type": "近义词",
+      "note": "benefit 指从某事中得到的好处、益处。可数或不可数：many benefits / benefit from。也可指福利（employee benefits）。",
+      "memory": {
+        "core_image": "得到好处后露出的笑容。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to be helped by something or to help someone",
+      "definition_zh": "受益；使受益",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "benefit from",
+          "benefit sb"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Many students benefit from studying in small groups.",
+          "zh": "许多学生从小组学习中受益。",
+          "context": "教育"
+        },
+        {
+          "en": "The new policy will benefit low-income families.",
+          "zh": "新政策将使低收入家庭受益。",
+          "context": "社会"
+        }
+      ],
+      "chunks": [
+        "benefit from",
+        "benefit greatly",
+        "benefit sb/sth"
+      ],
+      "translation_type": "近义词",
+      "note": "benefit from 表示“从…中受益”；benefit sb 表示“使某人受益”。非常常用。",
+      "memory": {
+        "core_image": "从一项改变中获得好处。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "从某事中得到好处。",
+    "mnemonic": {
+      "text": "bene（好）+ fit（做）→ 做得好、得到好的结果，就是 benefit（好处/受益）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "advantage",
+        "profit",
+        "gain",
+        "good"
+      ],
+      "antonyms": [
+        "harm",
+        "disadvantage"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "beneficial",
+        "beneficiary"
+      ],
+      "root_affix": "bene（好）+ facere（做）"
+    },
+    "contrast": [
+      {
+        "with": "advantage",
+        "sense_id": "s1",
+        "distinction": "advantage 强调相对他人的优势、有利条件（have an advantage over）；benefit 强调得到的好处、益处（health benefits）。竞争中有 advantage，锻炼有 benefits。",
+        "l1_interference": "*Exercise has many advantages for your health.*（可，但）→ Exercise has many health benefits."
+      },
+      {
+        "with": "profit",
+        "sense_id": "s1",
+        "distinction": "profit 主要指金钱利润（make a profit）；benefit 更广，可以是健康、教育、社会等方面的好处。公司赚 profit，人们得到 benefits。",
+        "l1_interference": "*The profit of exercise is good health.* → The benefit of exercise is good health."
+      },
+      {
+        "with": "good",
+        "sense_id": "s1",
+        "distinction": "good 作名词时较口语，常见于 do sb good, for your own good；benefit 更正式、可数，常见于 the benefits of。正式写作用 benefit。",
+        "l1_interference": "*Exercise will do you many goods.* → Exercise will do you good. / Exercise has many benefits."
+      },
+      {
+        "with": "harm",
+        "sense_id": "s2",
+        "distinction": "benefit 是使受益、对…有好处；harm 是伤害、损害，方向相反。新政策 benefit families，污染 harm health。",
+        "l1_interference": "*Smoking will benefit your health.* -> Smoking will harm your health."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+4+2+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

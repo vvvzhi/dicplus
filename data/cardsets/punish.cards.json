@@ -1,0 +1,71 @@
+{
+  "headword": "punish",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "老师因为他考试作弊「惩罚」了他。做错事受到负面处理用哪个词？",
+      "answer": "punished",
+      "distractors": [
+        {
+          "word": "rewarded",
+          "why_wrong": "rewarded 是奖励，方向相反"
+        },
+        {
+          "word": "praised",
+          "why_wrong": "praised 是表扬，方向相反"
+        },
+        {
+          "word": "forgave",
+          "why_wrong": "forgave 是原谅，方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 punished",
+        "punish sb for 搭配",
+        "惩罚义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "People who break the law should be ____.",
+      "answer": "punished",
+      "distractors": [
+        {
+          "word": "rewarded",
+          "why_wrong": "rewarded 方向相反"
+        },
+        {
+          "word": "praised",
+          "why_wrong": "praised 方向相反"
+        },
+        {
+          "word": "forgotten",
+          "why_wrong": "forgotten 不是惩罚"
+        }
+      ],
+      "grading": [
+        "be punished 搭配",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：父母因为孩子撒谎而惩罚他。用 punish 写一句英文。",
+      "answer": "His parents punished him for lying.",
+      "distractors": [],
+      "grading": [
+        "使用 punish",
+        "punish sb for 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "have",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "你有笔可以借我吗？最泛的“拥有/有”用哪个词？",
+      "answer": "have",
+      "distractors": [
+        {
+          "word": "own",
+          "why_wrong": "own 强调法律所有权，借笔问 have 更自然"
+        },
+        {
+          "word": "possess",
+          "why_wrong": "possess 太正式，日常不说 possess a pen"
+        },
+        {
+          "word": "hold",
+          "why_wrong": "hold 是手里拿着，不是拥有"
+        }
+      ],
+      "grading": [
+        "是否答出 have",
+        "have sth 搭配",
+        "拥有义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "They ____ a small house near the sea.",
+      "answer": "have",
+      "distractors": [
+        {
+          "word": "own",
+          "why_wrong": "own 也可，但 have 更泛更自然"
+        },
+        {
+          "word": "possess",
+          "why_wrong": "possess 太正式"
+        },
+        {
+          "word": "hold",
+          "why_wrong": "hold 不表示拥有房子"
+        }
+      ],
+      "grading": [
+        "have 搭配",
+        "动词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你想问同事有没有时间帮你。用 have 写一句英文。",
+      "answer": "Do you have time to help me?",
+      "distractors": [],
+      "grading": [
+        "使用 have",
+        "have time 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我们明天一起「吃」午饭吧。have + 餐食表示吃/喝，用哪个词？",
+      "answer": "have",
+      "distractors": [
+        {
+          "word": "take",
+          "why_wrong": "take lunch 也可，但 have lunch 更常见"
+        },
+        {
+          "word": "make",
+          "why_wrong": "make lunch 是做午饭，不是吃午饭"
+        },
+        {
+          "word": "get",
+          "why_wrong": "get lunch 可以，但 have lunch 更自然"
+        }
+      ],
+      "grading": [
+        "是否答出 have",
+        "have lunch 搭配",
+        "经历/动作义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We ____ a great time at the party.",
+      "answer": "had",
+      "distractors": [
+        {
+          "word": "made",
+          "why_wrong": "made a good time 不地道"
+        },
+        {
+          "word": "got",
+          "why_wrong": "got a great time 不地道"
+        },
+        {
+          "word": "took",
+          "why_wrong": "took a great time 不地道"
+        }
+      ],
+      "grading": [
+        "had a great time 搭配",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你建议团队明天开个会。用 have 写一句英文。",
+      "answer": "Let's have a meeting tomorrow morning.",
+      "distractors": [],
+      "grading": [
+        "使用 have",
+        "have a meeting 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

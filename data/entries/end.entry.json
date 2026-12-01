@@ -1,0 +1,188 @@
+{
+  "headword": "end",
+  "pos_forms": [
+    {
+      "form": "ends",
+      "tag": "3sg"
+    },
+    {
+      "form": "ended",
+      "tag": "past"
+    },
+    {
+      "form": "ended",
+      "tag": "pp"
+    },
+    {
+      "form": "ending",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/end/",
+    "amE": "/end/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "time and sequence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the final part of a period of time, an event, an activity, or a story",
+      "definition_zh": "结束、末尾、终点",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "at the end of",
+          "in the end",
+          "by the end of",
+          "the end of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We'll meet at the end of the street.",
+          "zh": "我们在街道尽头见。",
+          "context": "日常"
+        },
+        {
+          "en": "In the end, everything worked out well.",
+          "zh": "最后，一切都顺利解决了。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "at the end of",
+        "in the end",
+        "by the end of",
+        "come to an end"
+      ],
+      "translation_type": "近义词",
+      "note": "end 表示结束/末尾。at the end of 指具体事物的末尾；in the end 指“最终、结果是”（经过过程后）。",
+      "memory": {
+        "core_image": "一条路的尽头。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to finish or stop something",
+      "definition_zh": "结束、终止",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "end up",
+          "end with",
+          "end a meeting"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The meeting ended at five o'clock.",
+          "zh": "会议五点结束了。",
+          "context": "职场"
+        },
+        {
+          "en": "They decided to end their partnership.",
+          "zh": "他们决定终止合作关系。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "end up doing",
+        "end with",
+        "end a relationship",
+        "come to an end"
+      ],
+      "translation_type": "近义词",
+      "note": "end 作动词表示结束、终止。end up doing 表示“最终处于/做了某事”，很常用。",
+      "memory": {
+        "core_image": "电影屏幕上出现 The End。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一段路走到尽头。",
+    "mnemonic": {
+      "text": "end 就是“结束/末尾”，和 start/begin 相反。记住 in the end（最终）和 at the end of（在…末尾）的区别。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "finish",
+        "conclusion",
+        "close",
+        "stop"
+      ],
+      "antonyms": [
+        "start",
+        "beginning",
+        "begin"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "ending",
+        "endless"
+      ],
+      "root_affix": "古英语 ende"
+    },
+    "contrast": [
+      {
+        "with": "finish",
+        "sense_id": "s2",
+        "distinction": "finish 强调完成某事（finish homework, finish a meal）；end 强调结束、终止，可以是自然结束也可以是决定终止（end a meeting, end a relationship）。做完作业用 finish，结束关系用 end。",
+        "l1_interference": "*I finished my relationship.* → I ended my relationship."
+      },
+      {
+        "with": "stop",
+        "sense_id": "s2",
+        "distinction": "stop 强调停下正在进行的动作（stop talking）；end 强调某事到了终点（end the conversation）。stop 是中断，end 是终结。",
+        "l1_interference": "*The movie stopped at 10.*（突然停了）→ The movie ended at 10."
+      },
+      {
+        "with": "beginning",
+        "sense_id": "s1",
+        "distinction": "beginning 是开始，end 是结束，反义词。from beginning to end 从头到尾。",
+        "l1_interference": "*At the end of the book, the story begins.*（逻辑怪，但提醒）→ At the beginning of the book, the story begins."
+      },
+      {
+        "with": "start",
+        "sense_id": "s1",
+        "distinction": "end 是结束，start 是开始，反义词。会议 starts at 9 and ends at 10。",
+        "l1_interference": "*The movie ended at 8 and ended at 10.* -> The movie started at 8 and ended at 10."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+2+1+4+2+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,15 +1,27 @@
 {
   "headword": "stop",
   "pos_forms": [
-    { "form": "stopped", "tag": "past" },
-    { "form": "stopped", "tag": "pp" },
-    { "form": "stopping", "tag": "ing" }
+    {
+      "form": "stopped",
+      "tag": "past"
+    },
+    {
+      "form": "stopped",
+      "tag": "pp"
+    },
+    {
+      "form": "stopping",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/stɒp/",
     "amE": "/stɑːp/"
   },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "cognition and memory",
   "senses": [
     {
@@ -18,10 +30,16 @@
       "is_prototype": true,
       "definition_en": "to no longer do something that you were doing",
       "definition_zh": "停止（正在做的事，不再继续）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物/不及物",
-        "colligation": ["~ + doing（停止某动作）", "~ doing sth", "stop smoking"]
+        "colligation": [
+          "~ + doing（停止某动作）",
+          "~ doing sth",
+          "stop smoking"
+        ]
       },
       "examples": [
         {
@@ -35,7 +53,12 @@
           "context": "设备故障"
         }
       ],
-      "chunks": ["stop doing sth", "stop smoking", "stop working", "stop talking"],
+      "chunks": [
+        "stop doing sth",
+        "stop smoking",
+        "stop working",
+        "stop talking"
+      ],
       "translation_type": "近义词",
       "note": "补语 doing 指的是被停掉的那个动作本身：stop smoking 是「不再抽烟」。这里的 doing 不是「先做了再停」，而是「停止正在进行的它」。所以 stop 的 doing 与 remember 的 doing 来源不同：一个是宾语，一个是先行动作。"
     },
@@ -44,10 +67,16 @@
       "pos": "v.",
       "definition_en": "to interrupt a journey or an activity in order to do something else",
       "definition_zh": "停下来（去做另一件事）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物/不及物",
-        "colligation": ["~ + to do（停下来去做）", "stop to have a rest", "stop to think"]
+        "colligation": [
+          "~ + to do（停下来去做）",
+          "stop to have a rest",
+          "stop to think"
+        ]
       },
       "examples": [
         {
@@ -61,7 +90,12 @@
           "context": "对话"
         }
       ],
-      "chunks": ["stop to do sth", "stop to rest", "stop to think", "stop for a moment"],
+      "chunks": [
+        "stop to do sth",
+        "stop to rest",
+        "stop to think",
+        "stop for a moment"
+      ],
       "translation_type": "近义词",
       "note": "to do 是目的状语：先停下，再去做那件事。所以 stop to smoke 是「停下来抽根烟」，与 stop smoking（戒烟）意思完全相反。中文「停下来抽烟」有「停」和「抽」两个动作，英文靠 to do 表达目的，靠 doing 表达被停的对象。"
     },
@@ -70,10 +104,15 @@
       "pos": "v.",
       "definition_en": "to prevent something from happening or someone from doing something",
       "definition_zh": "阻止、拦下（不让某事发生）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["stop sb/sth from doing", "stop sth happening"]
+        "colligation": [
+          "stop sb/sth from doing",
+          "stop sth happening"
+        ]
       },
       "examples": [
         {
@@ -87,7 +126,11 @@
           "context": "环保立法"
         }
       ],
-      "chunks": ["stop sb from doing", "stop sth from happening", "nothing can stop"],
+      "chunks": [
+        "stop sb from doing",
+        "stop sth from happening",
+        "nothing can stop"
+      ],
       "translation_type": "近义词",
       "note": "阻止义的标准型式是 stop sb from doing，from 可省（stop him going 也成立），但加了 from 更清楚。中文「阻止某人做」的「做」是未发生的，与 s1 的「正在做」不同，所以这里绝不与 doing 作宾语的用法混。"
     }
@@ -100,10 +143,24 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["cease", "quit", "halt", "prevent"],
-      "antonyms": ["start", "continue", "begin"],
+      "synonyms": [
+        "cease",
+        "quit",
+        "halt",
+        "prevent"
+      ],
+      "antonyms": [
+        "start",
+        "continue",
+        "begin"
+      ],
       "hyponyms": [],
-      "derivatives": ["stoppage", "stopover", "unstoppable", "non-stop"],
+      "derivatives": [
+        "stoppage",
+        "stopover",
+        "unstoppable",
+        "non-stop"
+      ],
       "root_affix": "古英语 -stoppian「塞住」，与 stuff 同源，原义「堵上孔」"
     },
     "contrast": [
@@ -124,14 +181,20 @@
         "sense_id": "s3",
         "distinction": "prevent sb from doing 与 stop sb from doing 意思接近，但 prevent 更书面、更强调「防止于未然」；stop 更口语、更强调「当场拦下」。法律条文多用 prevent，日常多用 stop。",
         "l1_interference": "*The law stops companies to pollute the river.* → The law stops companies from polluting the river.（from + doing，不是 to do）"
-      }
-,
+      },
       {
         "with": "continue",
         "sense_id": "s1",
         "distinction": "stop doing 是停下正在做的事，stop to do 是停下当前事去做另一件；continue doing 是不停。两个 to 的意思完全不同。",
         "l1_interference": "He stopped to read for two hours. → He continued reading for two hours."
-      }],
+      },
+      {
+        "with": "end",
+        "sense_id": "s1",
+        "distinction": "stop 强调停下正在进行的动作（stop talking）；end 强调事情到了终点或被终止（end the meeting）。stop 是中断，end 是结束。",
+        "l1_interference": "*The movie stopped at 10.*（突然停了）-> The movie ended at 10."
+      }
+    ],
     "difficulty": {
       "frequency": 1,
       "concreteness": 2,
@@ -141,7 +204,7 @@
       "polysemy": 3
     },
     "srs_seed": {
-      "initial_stability": 1.90,
+      "initial_stability": 1.9,
       "initial_difficulty": 3.45,
       "derivation": "mean=(1+2+3+2+5+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d，取 1.90d 反映 stop doing / stop to do 的高干扰"
     }

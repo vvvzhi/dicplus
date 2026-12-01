@@ -1,0 +1,136 @@
+{
+  "headword": "job",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她正在找一份市场营销方面的「工作」。具体的一份职业用哪个词？",
+      "answer": "job",
+      "distractors": [
+        {
+          "word": "work",
+          "why_wrong": "look for work 也可，但 a job 更强调具体一份"
+        },
+        {
+          "word": "position",
+          "why_wrong": "position 更正式，日常找工作常用 job"
+        },
+        {
+          "word": "task",
+          "why_wrong": "task 是任务，不是职业"
+        }
+      ],
+      "grading": [
+        "是否答出 job",
+        "look for a job 搭配",
+        "工作义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He lost his ____ last month.",
+      "answer": "job",
+      "distractors": [
+        {
+          "word": "work",
+          "why_wrong": "lose his work 不如 lose his job 常见"
+        },
+        {
+          "word": "position",
+          "why_wrong": "position 也可，但 lose his job 更日常"
+        },
+        {
+          "word": "task",
+          "why_wrong": "task 不是职业"
+        }
+      ],
+      "grading": [
+        "lose a job 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你朋友刚毕业，正在找第一份工作。用 job 写一句英文。",
+      "answer": "He is looking for his first job after graduation.",
+      "distractors": [],
+      "grading": [
+        "使用 job",
+        "look for a job 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "你这个项目「做得很好」。do a good ___ 是固定搭配，用哪个词？",
+      "answer": "job",
+      "distractors": [
+        {
+          "word": "work",
+          "why_wrong": "do a good work 不地道，固定是 do a good job"
+        },
+        {
+          "word": "task",
+          "why_wrong": "do a good task 不如 do a good job 常见"
+        },
+        {
+          "word": "thing",
+          "why_wrong": "thing 太泛"
+        }
+      ],
+      "grading": [
+        "是否答出 job",
+        "do a good job 搭配",
+        "任务义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "It's my ____ to check the equipment every morning.",
+      "answer": "job",
+      "distractors": [
+        {
+          "word": "work",
+          "why_wrong": "work 也可，但 my job to do sth 更自然"
+        },
+        {
+          "word": "task",
+          "why_wrong": "task 也可，但 my job 更口语"
+        },
+        {
+          "word": "duty",
+          "why_wrong": "duty 也可，但考查 job"
+        }
+      ],
+      "grading": [
+        "it's my job to 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你感谢朋友帮忙搬家，说他干得很棒。用 job 写一句英文。",
+      "answer": "You did a great job helping me move.",
+      "distractors": [],
+      "grading": [
+        "使用 job",
+        "do a great job 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

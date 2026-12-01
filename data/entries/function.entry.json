@@ -1,0 +1,178 @@
+{
+  "headword": "function",
+  "pos_forms": [
+    {
+      "form": "functions",
+      "tag": "3sg"
+    },
+    {
+      "form": "functioned",
+      "tag": "past"
+    },
+    {
+      "form": "functioned",
+      "tag": "pp"
+    },
+    {
+      "form": "functioning",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈfʌŋkʃn/",
+    "amE": "/ˈfʌŋkʃn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "response and change",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the special purpose or activity for which a thing exists or is used",
+      "definition_zh": "功能、作用、职能",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "the function of",
+          "main function",
+          "perform a function"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The main function of the heart is to pump blood.",
+          "zh": "心脏的主要功能是泵血。",
+          "context": "科学"
+        },
+        {
+          "en": "This app has many useful functions.",
+          "zh": "这个应用有很多实用功能。",
+          "context": "技术"
+        }
+      ],
+      "chunks": [
+        "the function of",
+        "main function",
+        "perform a function"
+      ],
+      "translation_type": "近义词",
+      "note": "function 指某物的功能、作用。也可指人的职能/职责，但日常说“角色”更多用 role。",
+      "memory": {
+        "core_image": "机器上标着各个按钮的功能。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to work or operate in the correct way",
+      "definition_zh": "运作、起作用、正常工作",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "function properly",
+          "function as",
+          "function well"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The air conditioner is not functioning properly.",
+          "zh": "空调运作不正常。",
+          "context": "日常"
+        },
+        {
+          "en": "The room can function as a meeting space.",
+          "zh": "这个房间可以用作会议空间。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "function properly",
+        "function as",
+        "function well"
+      ],
+      "translation_type": "近义词",
+      "note": "function 作动词比 work 更正式，常见于技术、正式说明。function as 表示“充当、起…作用”。",
+      "memory": {
+        "core_image": "系统指示灯显示正常运作。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个零件在系统中发挥它的作用。",
+    "mnemonic": {
+      "text": "funct（执行、做）+ -ion：执行的作用，就是功能；执行起来，就是运作。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "role",
+        "purpose",
+        "work",
+        "operate"
+      ],
+      "antonyms": [
+        "malfunction"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "functional",
+        "functionality"
+      ],
+      "root_affix": "fungi（执行）+ -tion"
+    },
+    "contrast": [
+      {
+        "with": "role",
+        "sense_id": "s1",
+        "distinction": "role 强调人在情境中扮演的角色或职责（play a role）；function 强调事物的功能或机构的职能（the function of the heart）。人有 role，器官/工具有 function。",
+        "l1_interference": "*The function of a teacher is important.*（可，但）→ The role of a teacher is important."
+      },
+      {
+        "with": "work",
+        "sense_id": "s2",
+        "distinction": "work 是日常用词（The phone works.）；function 更正式，常用于技术/说明（The system functions properly）。日常口语用 work。",
+        "l1_interference": "*My phone isn't functioning properly.*（正式）→ My phone isn't working properly."
+      },
+      {
+        "with": "operate",
+        "sense_id": "s2",
+        "distinction": "operate 强调操作或经营（operate a machine, operate a business）；function 强调自身正常运作、发挥功能（The machine functions well）。人 operate 机器，机器 function。",
+        "l1_interference": "*The company functions in 20 countries.* → The company operates in 20 countries."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+3+4+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

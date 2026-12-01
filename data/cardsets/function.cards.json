@@ -1,0 +1,136 @@
+{
+  "headword": "function",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "心脏的主要「功能」是泵血。某物存在的作用用哪个词？",
+      "answer": "function",
+      "distractors": [
+        {
+          "word": "role",
+          "why_wrong": "role 更常用于人的角色，器官功能用 function"
+        },
+        {
+          "word": "job",
+          "why_wrong": "job 口语可，但科学语境用 function 更准确"
+        },
+        {
+          "word": "work",
+          "why_wrong": "work 不是功能名词"
+        }
+      ],
+      "grading": [
+        "是否答出 function",
+        "the function of 搭配",
+        "功能义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This app has many useful ____.",
+      "answer": "functions",
+      "distractors": [
+        {
+          "word": "roles",
+          "why_wrong": "roles 不是应用功能"
+        },
+        {
+          "word": "jobs",
+          "why_wrong": "jobs 不用于应用功能"
+        },
+        {
+          "word": "works",
+          "why_wrong": "works 不是功能"
+        }
+      ],
+      "grading": [
+        "functions 复数",
+        "应用功能语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你解释字典的主要功能是查词。用 function 写一句英文。",
+      "answer": "The main function of a dictionary is to explain words.",
+      "distractors": [],
+      "grading": [
+        "使用 function",
+        "the function of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "空调「运作」不正常。设备正常工作用哪个词？",
+      "answer": "functioning",
+      "distractors": [
+        {
+          "word": "working",
+          "why_wrong": "working 也可，但 functioning 更正式"
+        },
+        {
+          "word": "operating",
+          "why_wrong": "operating 强调被操作，不是自身运作"
+        },
+        {
+          "word": "running",
+          "why_wrong": "running 也可，但 functioning properly 更正式"
+        }
+      ],
+      "grading": [
+        "是否答出 functioning",
+        "function properly 搭配",
+        "运作义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The room can ____ as a meeting space.",
+      "answer": "function",
+      "distractors": [
+        {
+          "word": "work",
+          "why_wrong": "work as 也可，但 function as 更正式"
+        },
+        {
+          "word": "operate",
+          "why_wrong": "operate as 不地道"
+        },
+        {
+          "word": "act",
+          "why_wrong": "act as 也可，但考查 function"
+        }
+      ],
+      "grading": [
+        "function as 搭配",
+        "动词原形",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：断电后电脑无法正常运作。用 function 写一句英文。",
+      "answer": "The computer cannot function without power.",
+      "distractors": [],
+      "grading": [
+        "使用 function",
+        "句子自然",
+        "运作义"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

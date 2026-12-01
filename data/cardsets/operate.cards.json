@@ -1,0 +1,136 @@
+{
+  "headword": "operate",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "你知道怎么「操作」这台机器吗？按规程使用设备用哪个词？",
+      "answer": "operate",
+      "distractors": [
+        {
+          "word": "run",
+          "why_wrong": "run 也可，但技术性操作更常用 operate"
+        },
+        {
+          "word": "function",
+          "why_wrong": "function 是运作，不是操作"
+        },
+        {
+          "word": "control",
+          "why_wrong": "control 强调控制，不如 operate 表示操作使用"
+        }
+      ],
+      "grading": [
+        "是否答出 operate",
+        "operate a machine 搭配",
+        "操作义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The new system is easy to ____.",
+      "answer": "operate",
+      "distractors": [
+        {
+          "word": "run",
+          "why_wrong": "run 也可，但 easy to operate 更常见于系统"
+        },
+        {
+          "word": "function",
+          "why_wrong": "function 不是被人操作"
+        },
+        {
+          "word": "work",
+          "why_wrong": "work 也可，但 operate 强调操作"
+        }
+      ],
+      "grading": [
+        "easy to operate 搭配",
+        "动词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你教新员工使用打印机。用 operate 写一句英文。",
+      "answer": "Let me show you how to operate the printer.",
+      "distractors": [],
+      "grading": [
+        "使用 operate",
+        "operate equipment 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这家公司在20多个国家「开展业务」。企业运作用哪个词？",
+      "answer": "operates",
+      "distractors": [
+        {
+          "word": "runs",
+          "why_wrong": "runs 也可，但 operates 更正式"
+        },
+        {
+          "word": "functions",
+          "why_wrong": "functions 不用于公司开展业务"
+        },
+        {
+          "word": "works",
+          "why_wrong": "works 不地道"
+        }
+      ],
+      "grading": [
+        "是否答出 operates",
+        "operate in 搭配",
+        "经营义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The hospital ____ 24 hours a day.",
+      "answer": "operates",
+      "distractors": [
+        {
+          "word": "runs",
+          "why_wrong": "runs 也可，但 operates 更正式"
+        },
+        {
+          "word": "functions",
+          "why_wrong": "functions 也可，但 operates 更常见"
+        },
+        {
+          "word": "works",
+          "why_wrong": "works 不如 operates"
+        }
+      ],
+      "grading": [
+        "operates 搭配",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你介绍一家连锁店在全国都有分店。用 operate 写一句英文。",
+      "answer": "The chain operates stores all over the country.",
+      "distractors": [],
+      "grading": [
+        "使用 operate",
+        "经营义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

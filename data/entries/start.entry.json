@@ -1,0 +1,181 @@
+{
+  "headword": "start",
+  "pos_forms": [
+    {
+      "form": "starts",
+      "tag": "3sg"
+    },
+    {
+      "form": "started",
+      "tag": "past"
+    },
+    {
+      "form": "started",
+      "tag": "pp"
+    },
+    {
+      "form": "starting",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/stɑːt/",
+    "amE": "/stɑːrt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "time and sequence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to begin doing something or to begin to happen",
+      "definition_zh": "开始、启动",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "start doing",
+          "start to do",
+          "start work",
+          "start a business"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The movie starts at eight o'clock.",
+          "zh": "电影八点开始。",
+          "context": "日常"
+        },
+        {
+          "en": "She started learning English two years ago.",
+          "zh": "她两年前开始学英语。",
+          "context": "学习"
+        }
+      ],
+      "chunks": [
+        "start doing sth",
+        "start to do sth",
+        "start work",
+        "start a business"
+      ],
+      "translation_type": "近义词",
+      "note": "start 表示开始做某事或某事开始发生。start doing/to do 两者都可以，意思差别很小。与 begin 近义，但 start 更口语、动作感更强。",
+      "memory": {
+        "core_image": "按下启动按钮。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the beginning of something",
+      "definition_zh": "开始、开端、起点",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "at the start",
+          "from the start",
+          "a good start"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We got off to a good start this morning.",
+          "zh": "我们今天早上开局不错。",
+          "context": "日常"
+        },
+        {
+          "en": "From the start, I knew it would be difficult.",
+          "zh": "从一开始我就知道这会很难。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "at the start",
+        "from the start",
+        "a good start",
+        "get off to a start"
+      ],
+      "translation_type": "近义词",
+      "note": "start 作名词强调开始/起点，常见于 at the start, from the start, a good start。与 beginning 相近，start 更口语、常带动作感。",
+      "memory": {
+        "core_image": "跑道上的起跑线。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "按下开始键，事情动起来。",
+    "mnemonic": {
+      "text": "start 像“斯达特”启动：按下 start，事情就开始。电脑启动键就是 Start。",
+      "strategy": "谐音",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": [
+        "begin",
+        "commence",
+        "launch"
+      ],
+      "antonyms": [
+        "end",
+        "stop",
+        "finish"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "starter",
+        "starting"
+      ],
+      "root_affix": "古英语 styrtan（跳起）"
+    },
+    "contrast": [
+      {
+        "with": "begin",
+        "sense_id": "s1",
+        "distinction": "begin 和 start 意思很近，很多时候可互换。start 更口语、动作感强（start the car, start a business）；begin 稍正式（begin a speech）。机器启动用 start，不用 begin。",
+        "l1_interference": "*Please begin the car.* → Please start the car."
+      },
+      {
+        "with": "beginning",
+        "sense_id": "s2",
+        "distinction": "beginning 是名词“开端、起初”，更常用于叙事（at the beginning of the book）；start 作名词更口语，也可指比赛起点（at the start of the race）。",
+        "l1_interference": "*At the start of the novel...*（可，但）→ At the beginning of the novel..."
+      },
+      {
+        "with": "end",
+        "sense_id": "s1",
+        "distinction": "end/finish/stop 是 start/begin 的反义。start a meeting / end a meeting。",
+        "l1_interference": "*The movie started at 10 and started at 12.* → The movie started at 10 and ended at 12."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 2,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+3+2+4+2+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

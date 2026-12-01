@@ -1,0 +1,136 @@
+{
+  "headword": "well",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她英语说得很「好」。修饰动词“做得好”用哪个词？",
+      "answer": "well",
+      "distractors": [
+        {
+          "word": "good",
+          "why_wrong": "good 是形容词，修饰动词 speak 要用 well"
+        },
+        {
+          "word": "fine",
+          "why_wrong": "fine 也可，但 speak well 更标准"
+        },
+        {
+          "word": "nice",
+          "why_wrong": "nice 不能修饰 speak"
+        }
+      ],
+      "grading": [
+        "是否答出 well",
+        "副词修饰动词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The team worked ____ together.",
+      "answer": "well",
+      "distractors": [
+        {
+          "word": "good",
+          "why_wrong": "good 是形容词，修饰 worked 要用 well"
+        },
+        {
+          "word": "fine",
+          "why_wrong": "fine 也可，但 worked well 更常见"
+        },
+        {
+          "word": "nice",
+          "why_wrong": "nice 不能修饰动词"
+        }
+      ],
+      "grading": [
+        "work well 搭配",
+        "副词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：老师夸你这次考试考得很好。用 well 写一句英文。",
+      "answer": "You did very well in the exam.",
+      "distractors": [],
+      "grading": [
+        "使用 well",
+        "do well 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我今天感觉不「舒服/健康」。身体状况不好用哪个词？",
+      "answer": "well",
+      "distractors": [
+        {
+          "word": "good",
+          "why_wrong": "feel good 也可，但 feel well 更强调身体健康"
+        },
+        {
+          "word": "fine",
+          "why_wrong": "fine 也可，但 not feel well 更常见"
+        },
+        {
+          "word": "healthy",
+          "why_wrong": "healthy 不如 well 用于 feel well"
+        }
+      ],
+      "grading": [
+        "是否答出 well",
+        "feel well 搭配",
+        "健康义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I hope you get ____ soon.",
+      "answer": "well",
+      "distractors": [
+        {
+          "word": "good",
+          "why_wrong": "get good 不地道，get well soon 是固定表达"
+        },
+        {
+          "word": "healthy",
+          "why_wrong": "get healthy 也可，但 get well soon 更常见"
+        },
+        {
+          "word": "fine",
+          "why_wrong": "get fine 不地道"
+        }
+      ],
+      "grading": [
+        "get well soon 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：朋友生病了，你祝他早日康复。用 well 写一句英文。",
+      "answer": "I hope you feel well again soon.",
+      "distractors": [],
+      "grading": [
+        "使用 well",
+        "feel well/get well 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
