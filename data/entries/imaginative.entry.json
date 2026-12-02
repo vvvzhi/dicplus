@@ -1,0 +1,156 @@
+{
+  "headword": "imaginative",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪˈmædʒɪnətɪv/",
+    "amE": "/ɪˈmædʒɪnətɪv/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "good at producing new and original ideas",
+      "definition_zh": "富有想象力的（善于想出新颖点子的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "an imaginative child",
+          "an imaginative teacher",
+          "highly imaginative"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She is a highly imaginative child who invents her own games.",
+          "zh": "她是个想象力很丰富的孩子，自己编游戏玩。",
+          "context": "教育"
+        },
+        {
+          "en": "We need an imaginative teacher, not another worksheet.",
+          "zh": "我们需要有想象力的老师，不是又一份练习纸。",
+          "context": "学校"
+        }
+      ],
+      "chunks": [
+        "an imaginative child",
+        "highly imaginative",
+        "an imaginative teacher"
+      ],
+      "translation_type": "近义词",
+      "note": "imaginative 修饰“人”是褒义“有想象力的”；imaginary 是“虚构的、不存在的”（an imaginary friend），两者只差几个字母，意思完全不同。",
+      "memory": {
+        "core_image": "满墙涂鸦和纸箱搭的城堡。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "containing new and interesting ideas",
+      "definition_zh": "（作品、方案）有创意的、别出心裁的",
+      "register": [
+        "褒"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "an imaginative solution",
+          "an imaginative design",
+          "an imaginative use of space"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The design is an imaginative use of a very small space.",
+          "zh": "这个设计把小空间用得很巧妙。",
+          "context": "建筑"
+        },
+        {
+          "en": "They came up with an imaginative solution to the parking problem.",
+          "zh": "他们为停车问题想出了一个别出心裁的办法。",
+          "context": "市政"
+        }
+      ],
+      "chunks": [
+        "an imaginative solution",
+        "an imaginative design",
+        "an imaginative use of space"
+      ],
+      "translation_type": "近义词",
+      "note": "修饰方案、设计时 imaginative 指“有巧思、不落俗套”，是褒义；creative 更泛，任何创造活动都能用。",
+      "memory": {
+        "core_image": "把人行道画成琴键的那张设计图。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "空白纸上长出来的一整座城市。",
+    "mnemonic": {
+      "text": "imagine（想象）+ -ative（有……倾向的）→ 爱想、会想的：有想象力的。注意区别 imaginary（虚构的）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "creative",
+        "inventive",
+        "original"
+      ],
+      "antonyms": [
+        "unimaginative",
+        "dull",
+        "literal"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "imagination",
+        "imagine",
+        "imaginary"
+      ],
+      "root_affix": "拉丁 imaginari（在心中形成图像）"
+    },
+    "contrast": [
+      {
+        "with": "imaginary",
+        "sense_id": "s1",
+        "distinction": "imaginative 是“有想象力的”（an imaginative child，褒义）；imaginary 是“虚构的、不存在的”（an imaginary friend）。中文都译“想象”，但一个是能力，一个是虚构。",
+        "l1_interference": "*Her daughter has an imaginative friend who lives in the garden.*（想说虚构的朋友）-> Her daughter has an imaginary friend who lives in the garden."
+      },
+      {
+        "with": "creative",
+        "sense_id": "s2",
+        "distinction": "imaginative 强调“想得出新东西、别出心裁”；creative 更泛，凡产生新作品、新方案都能用（creative writing, creative industry），不一定强调想象力。",
+        "l1_interference": "*She works in the imaginative industries in London.*（指创意产业）-> She works in the creative industries in London."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4,
+      "derivation": "mean=(5+1+5+3+4+2)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

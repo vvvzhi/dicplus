@@ -1,0 +1,136 @@
+{
+  "headword": "ordinary",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "那只是个「普通」的周二，没什么特别。表示不特别用哪个词？",
+      "answer": "ordinary",
+      "distractors": [
+        {
+          "word": "normal",
+          "why_wrong": "normal 指符合常态、不异常"
+        },
+        {
+          "word": "usual",
+          "why_wrong": "usual 指一贯如此"
+        },
+        {
+          "word": "common",
+          "why_wrong": "common 指出现得多、普遍"
+        }
+      ],
+      "grading": [
+        "是否答出 ordinary",
+        "an ordinary day 搭配",
+        "普通义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The book describes the lives of ____ people.",
+      "answer": "ordinary",
+      "distractors": [
+        {
+          "word": "normal",
+          "why_wrong": "normal people 偏医学语境"
+        },
+        {
+          "word": "usual",
+          "why_wrong": "usual people 搭配不成立"
+        },
+        {
+          "word": "common",
+          "why_wrong": "common people 带阶级色彩"
+        }
+      ],
+      "grading": [
+        "ordinary people 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说那天没什么特别的。用 ordinary 写一句英文。",
+      "answer": "Nothing special happened; it was a completely ordinary day.",
+      "distractors": [],
+      "grading": [
+        "使用 ordinary",
+        "an ordinary day 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "就这个价钱来说，菜做得挺「一般」。表示质量平庸用哪个词？",
+      "answer": "ordinary",
+      "distractors": [
+        {
+          "word": "normal",
+          "why_wrong": "normal 不用于质量评价"
+        },
+        {
+          "word": "common",
+          "why_wrong": "common 指常见"
+        },
+        {
+          "word": "usual",
+          "why_wrong": "usual 指惯常"
+        }
+      ],
+      "grading": [
+        "是否答出 ordinary",
+        "rather ordinary 搭配",
+        "平庸义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "His second novel is fairly ____.",
+      "answer": "ordinary",
+      "distractors": [
+        {
+          "word": "normal",
+          "why_wrong": "normal novel 搭配不自然"
+        },
+        {
+          "word": "usual",
+          "why_wrong": "usual novel 搭配不成立"
+        },
+        {
+          "word": "common",
+          "why_wrong": "common novel 指常见的小说"
+        }
+      ],
+      "grading": [
+        "fairly ordinary 搭配",
+        "程度副词修饰",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你评价这部电影很平庸。用 ordinary 写一句英文。",
+      "answer": "The film is well acted but the story is rather ordinary.",
+      "distractors": [],
+      "grading": [
+        "使用 ordinary",
+        "rather ordinary 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "client",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "律师见了「委托人」，讨论案情。表示付费请专业人士办事的人用哪个词？",
+      "answer": "client",
+      "distractors": [
+        {
+          "word": "customer",
+          "why_wrong": "customer 指买东西的顾客"
+        },
+        {
+          "word": "guest",
+          "why_wrong": "guest 是受邀客人"
+        },
+        {
+          "word": "consumer",
+          "why_wrong": "consumer 指终端消费者"
+        }
+      ],
+      "grading": [
+        "是否答出 client",
+        "meet a client 搭配",
+        "委托人义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We have ____ in twelve countries.",
+      "answer": "clients",
+      "distractors": [
+        {
+          "word": "customers",
+          "why_wrong": "customers 多指零售顾客"
+        },
+        {
+          "word": "guests",
+          "why_wrong": "guests 是受邀客人"
+        },
+        {
+          "word": "consumers",
+          "why_wrong": "consumers 指终端消费者"
+        }
+      ],
+      "grading": [
+        "clients 复数",
+        "商业语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这家律所的客户遍布全国。用 client 写一句英文。",
+      "answer": "The law firm has clients all over the country.",
+      "distractors": [],
+      "grading": [
+        "使用 client",
+        "clients 复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这个邮件「客户端」一启动就崩溃。表示连服务器取服务的软件用哪个词？",
+      "answer": "client",
+      "distractors": [
+        {
+          "word": "server",
+          "why_wrong": "server 是提供服务的服务器"
+        },
+        {
+          "word": "customer",
+          "why_wrong": "customer 指顾客"
+        },
+        {
+          "word": "browser",
+          "why_wrong": "browser 是浏览器，范围更窄"
+        }
+      ],
+      "grading": [
+        "是否答出 client",
+        "an email client 搭配",
+        "客户端义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Most of the work happens on the ____ side.",
+      "answer": "client",
+      "distractors": [
+        {
+          "word": "server",
+          "why_wrong": "server side 指服务端"
+        },
+        {
+          "word": "customer",
+          "why_wrong": "customer side 搭配不成立"
+        },
+        {
+          "word": "browser",
+          "why_wrong": "browser side 说法少见"
+        }
+      ],
+      "grading": [
+        "the client side 搭配",
+        "技术语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说数据在客户端加密后再上传。用 client 写一句英文。",
+      "answer": "The data is encrypted on the client before it is uploaded.",
+      "distractors": [],
+      "grading": [
+        "使用 client",
+        "on the client 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

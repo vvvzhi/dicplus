@@ -1,0 +1,201 @@
+{
+  "headword": "newspaper",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他每天早饭时看「报纸」。表示印刷出版的新闻纸用哪个词？",
+      "answer": "newspaper",
+      "distractors": [
+        {
+          "word": "news",
+          "why_wrong": "news 是不可数的新闻内容"
+        },
+        {
+          "word": "magazine",
+          "why_wrong": "magazine 是期刊"
+        },
+        {
+          "word": "press",
+          "why_wrong": "press 指新闻界整体"
+        }
+      ],
+      "grading": [
+        "是否答出 newspaper",
+        "read the newspaper 搭配",
+        "报纸义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The story was on the front page of every ____.",
+      "answer": "newspaper",
+      "distractors": [
+        {
+          "word": "news",
+          "why_wrong": "every news 搭配不成立"
+        },
+        {
+          "word": "magazine",
+          "why_wrong": "magazine 一般不叫 front page"
+        },
+        {
+          "word": "press",
+          "why_wrong": "every press 搭配错误"
+        }
+      ],
+      "grading": [
+        "every newspaper 搭配",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这条新闻上了报纸头版。用 newspaper 写一句英文。",
+      "answer": "The story made the front page of every newspaper.",
+      "distractors": [],
+      "grading": [
+        "使用 newspaper",
+        "front page of a newspaper",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她在伦敦一家全国性「报社」工作。表示出版机构用哪个词？",
+      "answer": "newspaper",
+      "distractors": [
+        {
+          "word": "news",
+          "why_wrong": "news 不指机构"
+        },
+        {
+          "word": "press",
+          "why_wrong": "press 指整个新闻界"
+        },
+        {
+          "word": "magazine",
+          "why_wrong": "magazine 是期刊社"
+        }
+      ],
+      "grading": [
+        "是否答出 newspaper",
+        "work for a newspaper",
+        "报社义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ____ refused to name its source.",
+      "answer": "newspaper",
+      "distractors": [
+        {
+          "word": "news",
+          "why_wrong": "The news refused 搭配不成立"
+        },
+        {
+          "word": "press",
+          "why_wrong": "The press refused 也可，但此处指某家报社"
+        },
+        {
+          "word": "magazine",
+          "why_wrong": "magazine 语义不符"
+        }
+      ],
+      "grading": [
+        "The newspaper said/reported",
+        "机构用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这家报社拒绝发表那封信。用 newspaper 写一句英文。",
+      "answer": "The newspaper refused to publish the letter.",
+      "distractors": [],
+      "grading": [
+        "使用 newspaper",
+        "机构作主语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "装箱前用「报纸」把杯子包起来。表示包装材料用哪个词？",
+      "answer": "newspaper",
+      "distractors": [
+        {
+          "word": "news",
+          "why_wrong": "news 是新闻内容"
+        },
+        {
+          "word": "paper",
+          "why_wrong": "paper 太泛，不特指报纸"
+        },
+        {
+          "word": "magazine",
+          "why_wrong": "magazine 也可包，但不常用"
+        }
+      ],
+      "grading": [
+        "是否答出 newspaper",
+        "wrap sth in newspaper",
+        "材料义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Wrap the glasses in ____ before you pack them.",
+      "answer": "newspaper",
+      "distractors": [
+        {
+          "word": "news",
+          "why_wrong": "in news 搭配不成立"
+        },
+        {
+          "word": "paper",
+          "why_wrong": "in paper 也可以，但此处考 newspaper"
+        },
+        {
+          "word": "magazine",
+          "why_wrong": "in magazine 搭配错误"
+        }
+      ],
+      "grading": [
+        "wrap sth in newspaper",
+        "不可数用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说用旧报纸垫在油漆下面。用 newspaper 写一句英文。",
+      "answer": "Put some old newspaper under the paint before you start.",
+      "distractors": [],
+      "grading": [
+        "使用 newspaper",
+        "old newspaper 不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

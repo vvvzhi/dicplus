@@ -1,0 +1,167 @@
+{
+  "headword": "ordinary",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈɔːdnri/",
+    "amE": "/ˈɔːrdneri/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "not special, unusual, or different in any way",
+      "definition_zh": "普通的、平常的（没有任何特别之处）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "an ordinary day",
+          "ordinary people",
+          "out of the ordinary"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It was just an ordinary Tuesday, nothing special.",
+          "zh": "那只是个普通的周二，没什么特别。",
+          "context": "日常"
+        },
+        {
+          "en": "The book describes the lives of ordinary people.",
+          "zh": "这本书描写普通人的生活。",
+          "context": "阅读"
+        }
+      ],
+      "chunks": [
+        "an ordinary day",
+        "ordinary people",
+        "out of the ordinary"
+      ],
+      "translation_type": "近义词",
+      "note": "ordinary 强调“不特别”（an ordinary day）；normal 强调“符合常态、不异常”（it is normal to feel tired），评价标准不同。",
+      "memory": {
+        "core_image": "一张没有任何标记的空白日历页。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not very good or impressive; rather poor in quality",
+      "definition_zh": "平庸的、不出色的（质量一般甚至偏差）",
+      "register": [
+        "贬"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "rather ordinary",
+          "very ordinary performance",
+          "an ordinary meal"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The food was rather ordinary for the price.",
+          "zh": "就这个价钱来说，菜做得挺一般。",
+          "context": "餐厅"
+        },
+        {
+          "en": "His second novel is fairly ordinary.",
+          "zh": "他的第二部小说相当平庸。",
+          "context": "书评"
+        }
+      ],
+      "chunks": [
+        "rather ordinary",
+        "fairly ordinary",
+        "an ordinary performance"
+      ],
+      "translation_type": "近义词",
+      "note": "ordinary 修饰作品、表现时带贬义“平庸”，可用 rather/very 加强；average 也可表中等，但更中性偏统计。",
+      "memory": {
+        "core_image": "打分表上停在“及格”那一格的红笔。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "没有任何标签、也不起眼的那一件。",
+    "mnemonic": {
+      "text": "order（秩序、常规）+ -ary（……的）→ 按常规来的、不出格的：普通的。反义 extraordinary（非凡的）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "common",
+        "average",
+        "plain"
+      ],
+      "antonyms": [
+        "extraordinary",
+        "special",
+        "remarkable"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "ordinarily",
+        "extraordinary"
+      ],
+      "root_affix": "拉丁 ordo（次序、常规）"
+    },
+    "contrast": [
+      {
+        "with": "normal",
+        "sense_id": "s1",
+        "distinction": "ordinary 是“不特别、不出众”（an ordinary day）；normal 是“符合常态、没有异常”（a normal heartbeat），用于判断是否偏离标准。",
+        "l1_interference": "*The doctor said her heartbeat was perfectly ordinary.*（说检查结果）-> The doctor said her heartbeat was perfectly normal."
+      },
+      {
+        "with": "common",
+        "sense_id": "s1",
+        "distinction": "ordinary 说的是“不特殊”（ordinary people）；common 说的是“出现得多、普遍”（a common mistake），讲频次和分布。",
+        "l1_interference": "*It is an ordinary mistake among beginners.*（想说常见错误）-> It is a common mistake among beginners."
+      },
+      {
+        "with": "usual",
+        "sense_id": "s1",
+        "distinction": "ordinary 指“不特别”，不涉及习惯；usual 指“一贯如此”（his usual seat），隐含重复出现。",
+        "l1_interference": "*He sat in his ordinary seat by the window.*（想说惯常座位）-> He sat in his usual seat by the window."
+      },
+      {
+        "with": "average",
+        "sense_id": "s2",
+        "distinction": "ordinary 评价作品、餐食时带贬义“平庸”（rather ordinary）；average 是统计意义上的“中等、平均水平”，中性，不暗含失望。",
+        "l1_interference": "*The meal was rather average for the price, I expected better.*（想表达失望）-> The meal was rather ordinary for the price, I expected better."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+1+4+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

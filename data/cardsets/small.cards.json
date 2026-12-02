@@ -1,0 +1,201 @@
+{
+  "headword": "small",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他们住在公园附近一间「小」公寓里。客观描述尺寸用哪个词？",
+      "answer": "small",
+      "distractors": [
+        {
+          "word": "little",
+          "why_wrong": "little 常带感情色彩"
+        },
+        {
+          "word": "tiny",
+          "why_wrong": "tiny 强调极小"
+        },
+        {
+          "word": "short",
+          "why_wrong": "short 指长度或身高"
+        }
+      ],
+      "grading": [
+        "是否答出 small",
+        "a small flat 搭配",
+        "尺寸义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Only a ____ number of people came.",
+      "answer": "small",
+      "distractors": [
+        {
+          "word": "little",
+          "why_wrong": "a little number 搭配不成立"
+        },
+        {
+          "word": "few",
+          "why_wrong": "a few number 搭配不成立"
+        },
+        {
+          "word": "short",
+          "why_wrong": "a short number 语义不符"
+        }
+      ],
+      "grading": [
+        "a small number of 搭配",
+        "数量表达",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这间办公室太小，坐不下四个人。用 small 写一句英文。",
+      "answer": "The office is too small for four people.",
+      "distractors": [],
+      "grading": [
+        "使用 small",
+        "too small for",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这只是个「小」问题，今天就能修好。表示不严重用哪个词？",
+      "answer": "small",
+      "distractors": [
+        {
+          "word": "minor",
+          "why_wrong": "minor 更书面，此处考日常说法"
+        },
+        {
+          "word": "little",
+          "why_wrong": "a little problem 也可，但 small 更中性"
+        },
+        {
+          "word": "short",
+          "why_wrong": "short problem 搭配不成立"
+        }
+      ],
+      "grading": [
+        "是否答出 small",
+        "a small problem 搭配",
+        "轻微义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Winning the case was no ____ achievement.",
+      "answer": "small",
+      "distractors": [
+        {
+          "word": "minor",
+          "why_wrong": "no minor achievement 不如 no small 固定"
+        },
+        {
+          "word": "little",
+          "why_wrong": "no little achievement 搭配少见"
+        },
+        {
+          "word": "short",
+          "why_wrong": "no short achievement 语义不符"
+        }
+      ],
+      "grading": [
+        "no small achievement 搭配",
+        "固定说法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说合同里有个小错误但不影响执行。用 small 写一句英文。",
+      "answer": "There is a small mistake in the contract, but it changes nothing.",
+      "distractors": [],
+      "grading": [
+        "使用 small",
+        "a small mistake",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "她「从小」就立志当医生。表示年幼时用哪个词？",
+      "answer": "small",
+      "distractors": [
+        {
+          "word": "little",
+          "why_wrong": "也可 but 此处考 when I was small"
+        },
+        {
+          "word": "young",
+          "why_wrong": "when I was young 也可，但搭配不同"
+        },
+        {
+          "word": "short",
+          "why_wrong": "short 指身高矮"
+        }
+      ],
+      "grading": [
+        "是否答出 small",
+        "when I was small",
+        "年幼义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "____ children should not swim here alone.",
+      "answer": "Small",
+      "distractors": [
+        {
+          "word": "Little",
+          "why_wrong": "little children 也可，但此处考 small"
+        },
+        {
+          "word": "Short",
+          "why_wrong": "short children 指个子矮"
+        },
+        {
+          "word": "Tiny",
+          "why_wrong": "tiny children 强调极小"
+        }
+      ],
+      "grading": [
+        "small children 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说孩子还小，不能一个人在家。用 small 写一句英文。",
+      "answer": "The children are still small, so someone must stay with them.",
+      "distractors": [],
+      "grading": [
+        "使用 small",
+        "be small 表年幼",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

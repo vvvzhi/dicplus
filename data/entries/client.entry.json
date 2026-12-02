@@ -1,0 +1,164 @@
+{
+  "headword": "client",
+  "pos_forms": [
+    {
+      "form": "clients",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈklaɪənt/",
+    "amE": "/ˈklaɪənt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "business and money",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a person who pays a professional person or company for advice or a service",
+      "definition_zh": "委托人、客户（付费请专业人士或公司提供服务）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a client of the firm",
+          "meet a client",
+          "a loyal client"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The lawyer met his client to discuss the case.",
+          "zh": "律师见了委托人，讨论案情。",
+          "context": "法律"
+        },
+        {
+          "en": "We have clients in twelve countries.",
+          "zh": "我们在十二个国家有客户。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "a client of the firm",
+        "meet a client",
+        "a loyal client",
+        "client base"
+      ],
+      "translation_type": "近义词",
+      "note": "client 是请专业人士办事的人（律师、会计、设计师、广告公司）；customer 是买东西、买标准化服务的人。",
+      "memory": {
+        "core_image": "律师办公室里对面坐着、摊开一叠文件的人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a computer or program that connects to a server to use its services",
+      "definition_zh": "（计算机）客户端、客户机（连接服务器取用服务）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "an email client",
+          "the client side",
+          "a client machine"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The email client keeps crashing on startup.",
+          "zh": "这个邮件客户端一启动就崩溃。",
+          "context": "科技"
+        },
+        {
+          "en": "Most of the work happens on the client side.",
+          "zh": "大部分运算发生在客户端。",
+          "context": "开发"
+        }
+      ],
+      "chunks": [
+        "an email client",
+        "the client side",
+        "a client machine",
+        "a thin client"
+      ],
+      "translation_type": "近义词",
+      "note": "IT 语境里 client 是“客户端”，与 server（服务器）相对；说“顾客”不用这个词。",
+      "memory": {
+        "core_image": "发出请求、等着服务器回话的那台机器。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "坐在专业人士对面、把事托付出去的人。",
+    "mnemonic": {
+      "text": "cli（倾斜、倚靠）+ -ent（人）→ 倚靠你为他办事的人：委托人。同族 incline、decline。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "customer",
+        "patron",
+        "account"
+      ],
+      "antonyms": [
+        "provider",
+        "server"
+      ],
+      "hyponyms": [
+        "account",
+        "patron"
+      ],
+      "derivatives": [
+        "clients",
+        "clientele"
+      ],
+      "root_affix": "拉丁 cliens（依附者、被保护人）"
+    },
+    "contrast": [
+      {
+        "with": "customer",
+        "sense_id": "s1",
+        "distinction": "client 请专业人士提供定制服务（律师、会计、设计师的委托人）；customer 在店里买商品或标准化服务（shop customer, bank customer）。",
+        "l1_interference": "*The shop gives a discount to regular clients.*（零售店的常客）-> The shop gives a discount to regular customers."
+      },
+      {
+        "with": "server",
+        "sense_id": "s2",
+        "distinction": "client 是发出请求、取用服务的一方（the client side）；server 是提供数据和服务的另一方。两者是网络两端的角色。",
+        "l1_interference": "*The request is sent from the server to the client, and the client answers.*（方向说反）-> The request is sent from the client to the server, and the server answers."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+2+4+3+3+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

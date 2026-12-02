@@ -1,0 +1,201 @@
+{
+  "headword": "agreement",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "两家公司签署了共用厂房的「协议」。表示谈妥的安排用哪个词？",
+      "answer": "agreement",
+      "distractors": [
+        {
+          "word": "treaty",
+          "why_wrong": "treaty 是国家间的正式条约"
+        },
+        {
+          "word": "contract",
+          "why_wrong": "contract 是有法律强制力的商业合同"
+        },
+        {
+          "word": "convention",
+          "why_wrong": "convention 指公约或惯例"
+        }
+      ],
+      "grading": [
+        "是否答出 agreement",
+        "sign an agreement 搭配",
+        "协议义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "After hours of talks they reached an ____.",
+      "answer": "agreement",
+      "distractors": [
+        {
+          "word": "treaty",
+          "why_wrong": "reach a treaty 搭配少见"
+        },
+        {
+          "word": "contract",
+          "why_wrong": "reach a contract 搭配不自然"
+        },
+        {
+          "word": "convention",
+          "why_wrong": "reach a convention 搭配错误"
+        }
+      ],
+      "grading": [
+        "reach an agreement 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说双方就价格达成了书面协议。用 agreement 写一句英文。",
+      "answer": "The two sides signed a written agreement on the price.",
+      "distractors": [],
+      "grading": [
+        "使用 agreement",
+        "a written agreement",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "大家普遍「同意」这个方案还需完善。表示意见一致用哪个词？",
+      "answer": "agreement",
+      "distractors": [
+        {
+          "word": "consent",
+          "why_wrong": "consent 指许可、同意某人做某事"
+        },
+        {
+          "word": "approval",
+          "why_wrong": "approval 指批准"
+        },
+        {
+          "word": "contract",
+          "why_wrong": "contract 是合同"
+        }
+      ],
+      "grading": [
+        "是否答出 agreement",
+        "general agreement 搭配",
+        "一致义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I am in complete ____ with you on this.",
+      "answer": "agreement",
+      "distractors": [
+        {
+          "word": "consent",
+          "why_wrong": "in consent with 搭配不成立"
+        },
+        {
+          "word": "approval",
+          "why_wrong": "in approval with 搭配不成立"
+        },
+        {
+          "word": "contract",
+          "why_wrong": "in contract with 语义不符"
+        }
+      ],
+      "grading": [
+        "in agreement with 搭配",
+        "不可数用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说你和同事在这点上意见一致。用 agreement 写一句英文。",
+      "answer": "My colleague and I are in agreement on this point.",
+      "distractors": [],
+      "grading": [
+        "使用 agreement",
+        "in agreement 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "检查每个句子的主谓「一致」。表示语法呼应关系用哪个名词？",
+      "answer": "agreement",
+      "distractors": [
+        {
+          "word": "match",
+          "why_wrong": "match 泛指相配，不是语法术语"
+        },
+        {
+          "word": "consistency",
+          "why_wrong": "consistency 指一贯性"
+        },
+        {
+          "word": "accord",
+          "why_wrong": "accord 多指国家间的一致，不是语法术语"
+        }
+      ],
+      "grading": [
+        "是否答出 agreement",
+        "subject-verb agreement",
+        "语法术语义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The results are in ____ with earlier studies.",
+      "answer": "agreement",
+      "distractors": [
+        {
+          "word": "match",
+          "why_wrong": "in match with 搭配不成立"
+        },
+        {
+          "word": "consistency",
+          "why_wrong": "in consistency with 搭配少见"
+        },
+        {
+          "word": "accord",
+          "why_wrong": "in accord with 也可，但此处考 agreement"
+        }
+      ],
+      "grading": [
+        "in agreement with 搭配",
+        "学术语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你提醒同学注意主谓一致。用 agreement 写一句英文。",
+      "answer": "Pay attention to subject-verb agreement in the third person.",
+      "distractors": [],
+      "grading": [
+        "使用 agreement",
+        "subject-verb agreement",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
