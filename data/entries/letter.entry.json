@@ -1,0 +1,210 @@
+{
+  "headword": "letter",
+  "pos_forms": [
+    {
+      "form": "letters",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈletə(r)/",
+    "amE": "/ˈletər/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "media and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a written message sent to someone by post",
+      "definition_zh": "信、书信（寄给某人的书面信息）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "write a letter",
+          "a letter to",
+          "by letter",
+          "a letter of complaint"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She wrote a letter to her grandmother.",
+          "zh": "她给奶奶写了一封信。",
+          "context": "家庭"
+        },
+        {
+          "en": "I received a letter from the bank.",
+          "zh": "我收到了银行的一封信。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "write a letter to",
+        "a letter from",
+        "a letter of complaint",
+        "by letter"
+      ],
+      "translation_type": "等义词",
+      "note": "letter 是有称呼、正文、落款的书信（write a letter to sb）；note 是简短便条；email 是电子邮件。",
+      "memory": {
+        "core_image": "信封上贴着邮票、写着地址。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a sign in writing that represents a sound, such as A or B",
+      "definition_zh": "字母（表示读音的书写符号）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "the letter A",
+          "capital letter",
+          "a silent letter",
+          "in large letters"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Write your name in capital letters.",
+          "zh": "用大写字母写你的名字。",
+          "context": "表格"
+        },
+        {
+          "en": "The word “knight” has a silent letter.",
+          "zh": "knight 这个词里有一个不发音的字母。",
+          "context": "拼写"
+        }
+      ],
+      "chunks": [
+        "capital letters",
+        "a silent letter",
+        "in large letters",
+        "the letter A"
+      ],
+      "translation_type": "近义词",
+      "note": "字母用 letter（capital letter, a silent letter）；character 指字符（汉字、符号），汉字的“字”是 character，不是 letter。",
+      "memory": {
+        "core_image": "练习本上一排排大写的 A B C。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the exact words of a law or agreement",
+      "definition_zh": "（法律、协议的）字面条文",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "the letter of the law",
+          "to the letter",
+          "follow the letter of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He followed the letter of the law but not its spirit.",
+          "zh": "他遵守了法律条文，却没遵守其精神。",
+          "context": "法律"
+        },
+        {
+          "en": "She carried out the instructions to the letter.",
+          "zh": "她一字不差地执行了指示。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "the letter of the law",
+        "to the letter",
+        "follow the letter of"
+      ],
+      "translation_type": "近义词",
+      "note": "the letter of the law 与 the spirit of the law 相对，指“字面条文”；to the letter 是固定说法“一字不差地”。",
+      "memory": {
+        "core_image": "法典上一行行密密麻麻的小字。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "纸上写了一串符号，寄给远方的人。",
+    "mnemonic": {
+      "text": "拉丁 littera（字母）→ letter：先是字母，再是拼成的信。同族 literature、literal、literate。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "note",
+        "message",
+        "character"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "capital letter",
+        "cover letter"
+      ],
+      "derivatives": [
+        "letters",
+        "lettering",
+        "literal"
+      ],
+      "root_affix": "拉丁 littera（字母）"
+    },
+    "contrast": [
+      {
+        "with": "note",
+        "sense_id": "s1",
+        "distinction": "letter 是有称呼、正文、落款的正式书信，通常寄出（write a letter to sb）；note 是简短的便条或留言（leave a note on the table）。",
+        "l1_interference": "*He left a short letter on the kitchen table saying he would be late.*（想说便条）-> He left a short note on the kitchen table saying he would be late."
+      },
+      {
+        "with": "character",
+        "sense_id": "s2",
+        "distinction": "letter 指拼音文字里的字母（capital letter, a silent letter）；character 指字符，包括汉字、符号（Chinese characters, a strange character）。汉字的“字”绝不能说 letter。",
+        "l1_interference": "*He wrote his name in Chinese letters.*（想说汉字）-> He wrote his name in Chinese characters."
+      },
+      {
+        "with": "message",
+        "sense_id": "s3",
+        "distinction": "letter 用于“字面条文”这一固定说法（the letter of the law, to the letter）；message 指传达的信息或主旨（the message of the film），不指条文。",
+        "l1_interference": "*He followed the message of the law but not its spirit.*（想说法条字面）-> He followed the letter of the law but not its spirit."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+1+3+3+3+3)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "headword": "letter",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她给奶奶写了一封「信」。表示寄出的书面信息用哪个词？",
+      "answer": "letter",
+      "distractors": [
+        {
+          "word": "note",
+          "why_wrong": "note 是简短便条"
+        },
+        {
+          "word": "message",
+          "why_wrong": "message 指口头或电子信息"
+        },
+        {
+          "word": "record",
+          "why_wrong": "record 指档案记录"
+        }
+      ],
+      "grading": [
+        "是否答出 letter",
+        "write a letter to",
+        "书信义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She wrote a ____ to her grandmother.",
+      "answer": "letter",
+      "distractors": [
+        {
+          "word": "note",
+          "why_wrong": "a note to her grandmother 指便条"
+        },
+        {
+          "word": "message",
+          "why_wrong": "a message to 指留言"
+        },
+        {
+          "word": "record",
+          "why_wrong": "a record to 搭配不成立"
+        }
+      ],
+      "grading": [
+        "write a letter to",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说收到了银行的一封信。用 letter 写一句英文。",
+      "answer": "I received a letter from the bank.",
+      "distractors": [],
+      "grading": [
+        "使用 letter",
+        "a letter from",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "用大「写字母」写你的名字。表示表示读音的书写符号用哪个词？",
+      "answer": "letter",
+      "distractors": [
+        {
+          "word": "character",
+          "why_wrong": "character 指字符，如汉字"
+        },
+        {
+          "word": "word",
+          "why_wrong": "word 指单词"
+        },
+        {
+          "word": "sign",
+          "why_wrong": "sign 指标志"
+        }
+      ],
+      "grading": [
+        "是否答出 letter",
+        "capital letters",
+        "字母义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Write your name in capital ____.",
+      "answer": "letters",
+      "distractors": [
+        {
+          "word": "characters",
+          "why_wrong": "capital characters 搭配不自然"
+        },
+        {
+          "word": "words",
+          "why_wrong": "capital words 语义不同"
+        },
+        {
+          "word": "signs",
+          "why_wrong": "capital signs 搭配错误"
+        }
+      ],
+      "grading": [
+        "capital letters",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说 knight 里有一个不发音的字母。用 letter 写一句英文。",
+      "answer": "The word “knight” has a silent letter.",
+      "distractors": [],
+      "grading": [
+        "使用 letter",
+        "a silent letter",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "他遵守了法律的「字面条文」。表示条文原文用哪个词？",
+      "answer": "letter",
+      "distractors": [
+        {
+          "word": "message",
+          "why_wrong": "message 指信息主旨"
+        },
+        {
+          "word": "word",
+          "why_wrong": "word 单数不表条文"
+        },
+        {
+          "word": "record",
+          "why_wrong": "record 指记录"
+        }
+      ],
+      "grading": [
+        "是否答出 letter",
+        "the letter of the law",
+        "条文义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He followed the ____ of the law but not its spirit.",
+      "answer": "letter",
+      "distractors": [
+        {
+          "word": "message",
+          "why_wrong": "the message of the law 搭配不自然"
+        },
+        {
+          "word": "words",
+          "why_wrong": "the words of the law 也可，但固定说法用 letter"
+        },
+        {
+          "word": "record",
+          "why_wrong": "the record of the law 语义不符"
+        }
+      ],
+      "grading": [
+        "the letter of the law",
+        "固定说法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说她一字不差地执行了指示。用 letter 写一句英文。",
+      "answer": "She carried out the instructions to the letter.",
+      "distractors": [],
+      "grading": [
+        "使用 letter",
+        "to the letter",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "send for",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "马上派人去「请」医生。表示请人来用哪个短语？",
+      "answer": "send for",
+      "distractors": [
+        {
+          "word": "send off",
+          "why_wrong": "send off 指寄出去"
+        },
+        {
+          "word": "send away",
+          "why_wrong": "send away 指打发走"
+        },
+        {
+          "word": "send up",
+          "why_wrong": "send up 指使上升或讽刺"
+        }
+      ],
+      "grading": [
+        "是否答出 send for",
+        "send for a doctor",
+        "请来义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ a doctor at once.",
+      "answer": "Send for",
+      "distractors": [
+        {
+          "word": "Send off",
+          "why_wrong": "send off 指寄出去"
+        },
+        {
+          "word": "Send away",
+          "why_wrong": "send away 指打发走"
+        },
+        {
+          "word": "Send up",
+          "why_wrong": "send up 语义不符"
+        }
+      ],
+      "grading": [
+        "Send for",
+        "动词短语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说发动机故障时他们去求援了。用 send for 写一句英文。",
+      "answer": "They sent for help when the engine failed.",
+      "distractors": [],
+      "grading": [
+        "使用 sent for",
+        "send for help",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "来函「索取」我们的免费目录。表示写信要东西用哪个短语？",
+      "answer": "send for",
+      "distractors": [
+        {
+          "word": "send off",
+          "why_wrong": "send off 强调把信寄出去"
+        },
+        {
+          "word": "send away",
+          "why_wrong": "send away 指打发走"
+        },
+        {
+          "word": "ask after",
+          "why_wrong": "ask after 指问候"
+        }
+      ],
+      "grading": [
+        "是否答出 send for",
+        "send for a catalogue",
+        "函索义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ our free catalogue today.",
+      "answer": "Send for",
+      "distractors": [
+        {
+          "word": "Send off",
+          "why_wrong": "send off 强调寄出动作"
+        },
+        {
+          "word": "Send away",
+          "why_wrong": "send away 指打发走"
+        },
+        {
+          "word": "Ask after",
+          "why_wrong": "ask after 指问候"
+        }
+      ],
+      "grading": [
+        "Send for",
+        "广告语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她写信索取课程详情。用 send for 写一句英文。",
+      "answer": "She sent for details of the course.",
+      "distractors": [],
+      "grading": [
+        "使用 sent for",
+        "send for details",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

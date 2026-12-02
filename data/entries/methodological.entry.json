@@ -1,0 +1,151 @@
+{
+  "headword": "methodological",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌmeθədəˈlɒdʒɪkl/",
+    "amE": "/ˌmeθədəˈlɑːdʒɪkl/"
+  },
+  "frequency": {
+    "band": "beyond",
+    "cefr": "C1"
+  },
+  "semantic_field": "academic research",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "relating to the set of methods and principles used in a study",
+      "definition_zh": "方法论的、方法上的（关乎研究如何设计与取证的）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "methodological issues",
+          "methodological approach",
+          "methodological weakness"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Reviewers raised methodological concerns about the sample.",
+          "zh": "评审对样本提出了方法上的质疑。",
+          "context": "科研"
+        },
+        {
+          "en": "The paper has a serious methodological weakness.",
+          "zh": "这篇论文有个严重的方法论缺陷。",
+          "context": "科研"
+        }
+      ],
+      "chunks": [
+        "methodological issues",
+        "methodological approach",
+        "methodological weakness"
+      ],
+      "translation_type": "近义词",
+      "note": "methodological 修饰“研究设计与原则”（methodological weakness）；method 是具体做法（a method of sampling），两者层级不同。",
+      "memory": {
+        "core_image": "论文第二章标题：Methodology。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "relating to the study of how research should be done",
+      "definition_zh": "方法论学科的（属于“研究方法学”这门学问的）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "methodological debate",
+          "methodological literature",
+          "methodological framework"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There is a long methodological debate in sociology about this.",
+          "zh": "社会学界对此有长期的方法论争论。",
+          "context": "学术"
+        },
+        {
+          "en": "She works on methodological questions rather than on data.",
+          "zh": "她研究的是方法论问题，而不是数据本身。",
+          "context": "学术"
+        }
+      ],
+      "chunks": [
+        "methodological debate",
+        "methodological literature",
+        "methodological framework"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项指学科层面的“方法论研究”（methodological debate），不是某项研究的具体做法；中文都译“方法论的”，要看修饰对象区分。",
+      "memory": {
+        "core_image": "一本只谈“该怎么研究”的厚书。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "先问“怎么研究”，再动手研究。",
+    "mnemonic": {
+      "text": "methodology（方法论）+ -ical（形容词）→ 方法论的。同族 method、methodology、methodologically。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "procedural",
+        "systematic"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "method",
+        "methodology",
+        "methodologically"
+      ],
+      "root_affix": "希腊 meta（沿着）+ hodos（路）→ methodos（方法）"
+    },
+    "contrast": [
+      {
+        "with": "method",
+        "sense_id": "s1",
+        "distinction": "methodological 修饰整套研究设计与原则（methodological weakness）；method 是具体做法（a method of sampling）。说“方法上的缺陷”用 methodological，说“这个方法不好用”用 method。",
+        "l1_interference": "*The paper has a serious method weakness in how the sample was chosen.*（想说服方法论缺陷）-> The paper has a serious methodological weakness in how the sample was chosen."
+      },
+      {
+        "with": "methodology",
+        "sense_id": "s2",
+        "distinction": "methodological 是形容词，修饰 debate、literature 等（a methodological debate）；methodology 是名词，指那套体系或学科（the methodology of the study）。别用形容词替代名词。",
+        "l1_interference": "*Her book is about methodological, not about data.*（此处需要名词）-> Her book is about methodology, not about data."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(6+1+5+3+4+2)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

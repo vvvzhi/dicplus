@@ -1,0 +1,136 @@
+{
+  "headword": "see off",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我们去车站给她「送行」。表示陪离开的人到站用哪个短语？",
+      "answer": "see off",
+      "distractors": [
+        {
+          "word": "send off",
+          "why_wrong": "send off 强调送走这个动作"
+        },
+        {
+          "word": "see through",
+          "why_wrong": "see through 指看穿"
+        },
+        {
+          "word": "take off",
+          "why_wrong": "take off 指起飞或脱下"
+        }
+      ],
+      "grading": [
+        "是否答出 see off",
+        "see her off at the station",
+        "送行义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We went to the station to ____ her off.",
+      "answer": "see",
+      "distractors": [
+        {
+          "word": "send",
+          "why_wrong": "send her off 也可，但强调送走"
+        },
+        {
+          "word": "take",
+          "why_wrong": "take her off 语义不同"
+        },
+        {
+          "word": "put",
+          "why_wrong": "put her off 指让她分心"
+        }
+      ],
+      "grading": [
+        "see ... off",
+        "送行语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他到机场来送我。用 see off 写一句英文。",
+      "answer": "He came to see me off at the airport.",
+      "distractors": [],
+      "grading": [
+        "使用 see off",
+        "see me off",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他们在首轮「淘汰」了冠军队。表示击败对手用哪个短语？",
+      "answer": "see off",
+      "distractors": [
+        {
+          "word": "send off",
+          "why_wrong": "send off 指罚球员下场"
+        },
+        {
+          "word": "see through",
+          "why_wrong": "see through 指看穿"
+        },
+        {
+          "word": "put off",
+          "why_wrong": "put off 指推迟"
+        }
+      ],
+      "grading": [
+        "是否答出 see off",
+        "see off the champions",
+        "淘汰义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "They ____ off the champions in the first round.",
+      "answer": "saw",
+      "distractors": [
+        {
+          "word": "sent",
+          "why_wrong": "sent off 指罚下"
+        },
+        {
+          "word": "put",
+          "why_wrong": "put off 指推迟"
+        },
+        {
+          "word": "took",
+          "why_wrong": "took off 指起飞"
+        }
+      ],
+      "grading": [
+        "saw ... off",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说保安把闯入者赶出了大楼。用 see off 写一句英文。",
+      "answer": "The guard saw the intruder off the premises.",
+      "distractors": [],
+      "grading": [
+        "使用 saw off",
+        "see sb off the premises",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

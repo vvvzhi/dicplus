@@ -1,0 +1,160 @@
+{
+  "headword": "excellence",
+  "pos_forms": [
+    {
+      "form": "excellences",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈeksələns/",
+    "amE": "/ˈeksələns/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the quality of being extremely good at something",
+      "definition_zh": "卓越、优秀（水平极高这一品质）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "excellence in",
+          "academic excellence",
+          "a centre of excellence"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The school is known for academic excellence.",
+          "zh": "这所学校以学术卓越著称。",
+          "context": "教育"
+        },
+        {
+          "en": "They won an award for excellence in design.",
+          "zh": "他们获得了设计卓越奖。",
+          "context": "设计"
+        }
+      ],
+      "chunks": [
+        "excellence in teaching",
+        "academic excellence",
+        "a centre of excellence"
+      ],
+      "translation_type": "近义词",
+      "note": "excellence 是不可数的“卓越品质”（excellence in teaching）；distinction 多指学业上的优等或具体的荣誉。",
+      "memory": {
+        "core_image": "标准线上方远远甩开的那一档。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a particular thing someone is extremely good at",
+      "definition_zh": "（某项）长处、卓越之处",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "excellences",
+          "his many excellences"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Her chief excellence is patience with beginners.",
+          "zh": "她最大的长处是对初学者有耐心。",
+          "context": "教学"
+        },
+        {
+          "en": "The essay lists the excellences of the design.",
+          "zh": "这篇文章列举了该设计的诸多优点。",
+          "context": "评论"
+        }
+      ],
+      "chunks": [
+        "her chief excellence",
+        "the excellences of"
+      ],
+      "translation_type": "近义词",
+      "note": "excellence 作可数名词表“长处”较少见、偏书面；口语说 strong point 或 strength 更自然。",
+      "memory": {
+        "core_image": "评语栏里列出的那几项“特别出色”。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "站在最高那一级台阶上。",
+    "mnemonic": {
+      "text": "excel（胜过）+ -ence（名词）→ 胜过别人的品质：卓越。同族 excel、excellent、excellently。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "distinction",
+        "brilliance",
+        "quality"
+      ],
+      "antonyms": [
+        "mediocrity",
+        "inferiority"
+      ],
+      "hyponyms": [
+        "academic excellence"
+      ],
+      "derivatives": [
+        "excel",
+        "excellent",
+        "excellently"
+      ],
+      "root_affix": "拉丁 excellere（高出、胜过）"
+    },
+    "contrast": [
+      {
+        "with": "distinction",
+        "sense_id": "s1",
+        "distinction": "excellence 指“卓越”这种品质本身，不可数，常与 in 连用（excellence in teaching）；distinction 指学业上的优等或具体的荣誉（graduate with distinction）。",
+        "l1_interference": "*He is a scientist of excellence, known around the world.*（想说出众的科学家）-> He is a scientist of distinction, known around the world."
+      },
+      {
+        "with": "advantage",
+        "sense_id": "s2",
+        "distinction": "excellence 作可数名词表“长处”偏书面、少见（the excellences of the design）；advantage 是通用说法，指“比别人有利的条件”（a big advantage over rivals）。说某人“长处”口语用 strong point。",
+        "l1_interference": "*Her chief excellence is patience with beginners, as every colleague says.*（口语）-> Her chief strong point is patience with beginners, as every colleague says."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(5+1+5+3+3+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

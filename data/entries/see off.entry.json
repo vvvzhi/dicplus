@@ -1,0 +1,169 @@
+{
+  "headword": "see off",
+  "pos_forms": [
+    {
+      "form": "saw off",
+      "tag": "past"
+    },
+    {
+      "form": "seen off",
+      "tag": "pp"
+    },
+    {
+      "form": "sees off",
+      "tag": "3sg"
+    },
+    {
+      "form": "seeing off",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/siː ɒf/",
+    "amE": "/siː ɔːf/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B1"
+  },
+  "semantic_field": "movement and direction",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to go to the airport or station with someone who is leaving",
+      "definition_zh": "送行、送别（陪要离开的人到机场或车站）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "see sb off",
+          "see sb off at the station",
+          "come to see me off"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We went to the station to see her off.",
+          "zh": "我们去车站给她送行。",
+          "context": "旅行"
+        },
+        {
+          "en": "He came to see me off at the airport.",
+          "zh": "他到机场来送我。",
+          "context": "旅行"
+        }
+      ],
+      "chunks": [
+        "see sb off at the station",
+        "come to see me off",
+        "see off a friend"
+      ],
+      "translation_type": "近义词",
+      "note": "see off 是“到机场、车站送别”（see her off）；send off 也表送行，但更强调“送走、欢送”这个动作本身。",
+      "memory": {
+        "core_image": "站台上一路挥手，直到车尾消失。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "to defeat someone or deal with an opponent so they leave",
+      "definition_zh": "（比赛）击败、淘汰；把……赶走",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "colligation": [
+          "see off the challenge",
+          "see off a rival",
+          "see sb off the premises"
+        ]
+      },
+      "examples": [
+        {
+          "en": "They saw off the champions in the first round.",
+          "zh": "他们在首轮淘汰了冠军队。",
+          "context": "体育"
+        },
+        {
+          "en": "The guard saw the intruder off the premises.",
+          "zh": "保安把闯入者赶出了大楼。",
+          "context": "安保"
+        }
+      ],
+      "chunks": [
+        "see off the champions",
+        "see off a challenge",
+        "see sb off the premises"
+      ],
+      "translation_type": "近义词",
+      "note": "see off 作“击败、赶走”是口语（see off the champions）；defeat 更正式、更泛；说“罚下场”用 send off。",
+      "memory": {
+        "core_image": "对手垂着头走下赛场。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "站在门口看着对方走远。",
+    "mnemonic": {
+      "text": "see（看）+ off（离开）→ 看着对方离开：送行；引申为“看着对手离开”：淘汰。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "send off",
+        "wave off",
+        "defeat"
+      ],
+      "antonyms": [
+        "welcome",
+        "greet"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "see",
+        "seen"
+      ],
+      "root_affix": "古英语 seon（看）"
+    },
+    "contrast": [
+      {
+        "with": "send off",
+        "sense_id": "s1",
+        "distinction": "see off 强调“到机场车站陪着、看着对方走”（see her off at the station）；send off 强调“送走、欢送”这个动作，可以是组织性的（send the team off）。",
+        "l1_interference": "*We went to the station to send her off, and waved until the train left.*（想说陪着送行）-> We went to the station to see her off, and waved until the train left."
+      },
+      {
+        "with": "send off",
+        "sense_id": "s2",
+        "distinction": "比赛里 see off 是“击败、淘汰对手”（see off the champions）；send off 是“把球员红牌罚下”，对象是自己队的球员，别混。",
+        "l1_interference": "*The referee saw the defender off after a second yellow card.*（想说罚下）-> The referee sent the defender off after a second yellow card."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4,
+      "derivation": "mean=(5+2+3+3+4+3)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

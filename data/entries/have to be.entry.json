@@ -1,0 +1,161 @@
+{
+  "headword": "have to be",
+  "pos_forms": [
+    {
+      "form": "has to be",
+      "tag": "3sg"
+    },
+    {
+      "form": "had to be",
+      "tag": "past"
+    }
+  ],
+  "phonetics": {
+    "brE": "/hæv tə biː/",
+    "amE": "/hæv tə biː/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "grammar and function words",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to say something is necessary because of outside rules or circumstances",
+      "definition_zh": "必须、得（因外部要求不得不）",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "colligation": [
+          "have to be + adj./n.",
+          "have to be there",
+          "has to be"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I have to be at the office by nine.",
+          "zh": "我九点前必须到办公室。",
+          "context": "职场"
+        },
+        {
+          "en": "It has to be finished today.",
+          "zh": "这事今天必须做完。",
+          "context": "工作"
+        }
+      ],
+      "chunks": [
+        "have to be there by nine",
+        "has to be finished",
+        "have to be careful"
+      ],
+      "translation_type": "近义词",
+      "note": "have to be 多用于口语，讲外部要求（I have to be there by nine）；must be 多用于书面规定与告示（The form must be signed）。",
+      "memory": {
+        "core_image": "日历上被红笔圈住的九点。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "used to say something is certainly true, in American informal speech",
+      "definition_zh": "（美式口语）肯定是、准是",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "colligation": [
+          "has to be",
+          "that has to be"
+        ]
+      },
+      "examples": [
+        {
+          "en": "That has to be the best meal I have had all year.",
+          "zh": "这准是我今年吃过最好的一顿。",
+          "context": "口语"
+        },
+        {
+          "en": "It has to be a mistake.",
+          "zh": "这肯定是个错误。",
+          "context": "口语"
+        }
+      ],
+      "chunks": [
+        "that has to be",
+        "it has to be a mistake",
+        "this has to be"
+      ],
+      "translation_type": "近义词",
+      "note": "美式口语里 have to be 可表强推断（That has to be a mistake），相当于 must be；正式书面仍用 must be。",
+      "memory": {
+        "core_image": "尝一口就点头：这准是最好的。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "身后有人推着，不能不这么做。",
+    "mnemonic": {
+      "text": "have to（不得不）+ be（是）→ 必须是。否定形式 don’t have to be 是“不必”，与 mustn’t be“禁止”完全相反。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "must be",
+        "need to be",
+        "ought to be"
+      ],
+      "antonyms": [
+        "don’t have to be",
+        "needn’t be"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "have",
+        "has to be",
+        "had to be"
+      ],
+      "root_affix": "古英语 habban（拥有）+ to（朝向）"
+    },
+    "contrast": [
+      {
+        "with": "must be",
+        "sense_id": "s1",
+        "distinction": "have to be 偏口语、讲外部要求（I have to be there by nine）；must be 偏书面规定与告示（The form must be signed）。否定更是两回事：don’t have to 是“不必”，mustn’t 是“禁止”。",
+        "l1_interference": "*You mustn’t finish it today; tomorrow is fine.*（想说不必）-> You don’t have to finish it today; tomorrow is fine."
+      },
+      {
+        "with": "must be",
+        "sense_id": "s2",
+        "distinction": "表强推断时，must be 通用、正式（He must be asleep）；have to be 作推断是美式口语（That has to be a mistake），英式少用。",
+        "l1_interference": "*He is not answering, so he has to be asleep.*（英式、正式）-> He is not answering, so he must be asleep."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+1+4+2+5+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

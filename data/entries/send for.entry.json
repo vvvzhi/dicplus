@@ -1,0 +1,169 @@
+{
+  "headword": "send for",
+  "pos_forms": [
+    {
+      "form": "sent for",
+      "tag": "past"
+    },
+    {
+      "form": "sent for",
+      "tag": "pp"
+    },
+    {
+      "form": "sends for",
+      "tag": "3sg"
+    },
+    {
+      "form": "sending for",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/send fɔː(r)/",
+    "amE": "/send fɔːr/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "movement and direction",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to ask someone to come to you, especially a doctor",
+      "definition_zh": "派人去请（尤指请医生）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "send for a doctor",
+          "send for help",
+          "send for sb"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Send for a doctor at once.",
+          "zh": "马上派人去请医生。",
+          "context": "急救"
+        },
+        {
+          "en": "They sent for help when the engine failed.",
+          "zh": "发动机故障时他们去求援了。",
+          "context": "航海"
+        }
+      ],
+      "chunks": [
+        "send for a doctor",
+        "send for help",
+        "send for the police"
+      ],
+      "translation_type": "近义词",
+      "note": "send for 是“派人去请、去叫”，方向朝自己（send for a doctor）；send off 是“寄出去”，方向朝外；send away 是“打发走”。",
+      "memory": {
+        "core_image": "深夜敲门，让人跑去叫医生。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "to write to ask for something to be sent to you",
+      "definition_zh": "写信索取、函购（寄信要东西）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "send for a catalogue",
+          "send for details",
+          "send for a sample"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Send for our free catalogue.",
+          "zh": "来函索取我们的免费目录。",
+          "context": "广告"
+        },
+        {
+          "en": "She sent for details of the course.",
+          "zh": "她写信索取课程详情。",
+          "context": "教育"
+        }
+      ],
+      "chunks": [
+        "send for a catalogue",
+        "send for details",
+        "send for a sample"
+      ],
+      "translation_type": "近义词",
+      "note": "send for 第二义是“函索”（send for a catalogue），东西朝自己来；send off for 也表函索，但强调“把信寄出去”这个动作。",
+      "memory": {
+        "core_image": "剪下广告页的 coupon，装进信封。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "朝自己这边招手：过来。",
+    "mnemonic": {
+      "text": "send（派）+ for（为了）→ 派人去为了把……弄来：请来、函索。方向与 send off 相反。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "call for",
+        "ask for",
+        "request"
+      ],
+      "antonyms": [
+        "send off",
+        "send away"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "send",
+        "sent"
+      ],
+      "root_affix": "古英语 sendan（送出）"
+    },
+    "contrast": [
+      {
+        "with": "send off",
+        "sense_id": "s1",
+        "distinction": "send for 是“请人来、要来东西”，方向朝自己（send for a doctor）；send off 是“寄出去、送走”，方向朝外（send off a form）。",
+        "l1_interference": "*Send off a doctor at once; the patient is getting worse.*（想说派人去请）-> Send for a doctor at once; the patient is getting worse."
+      },
+      {
+        "with": "send away",
+        "sense_id": "s2",
+        "distinction": "send for 是主动“函索、请来”（send for a catalogue）；send away 是“把人打发走”，带拒绝意味（send the salesman away）。",
+        "l1_interference": "*Send away for our free catalogue and we will post it to you.*（想说来函索取）-> Send for our free catalogue and we will post it to you."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(5+2+3+3+4+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

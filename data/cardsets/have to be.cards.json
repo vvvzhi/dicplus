@@ -1,0 +1,136 @@
+{
+  "headword": "have to be",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我九点前「必须」到办公室。表示外部要求用哪几个词？",
+      "answer": "have to be",
+      "distractors": [
+        {
+          "word": "must be",
+          "why_wrong": "must be 偏书面规定"
+        },
+        {
+          "word": "may be",
+          "why_wrong": "may be 表可能"
+        },
+        {
+          "word": "used to be",
+          "why_wrong": "used to be 表达过去习惯"
+        }
+      ],
+      "grading": [
+        "是否答出 have to be",
+        "外部要求",
+        "必须义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ at the office by nine.",
+      "answer": "have to be",
+      "distractors": [
+        {
+          "word": "must be",
+          "why_wrong": "must be 偏书面"
+        },
+        {
+          "word": "may be",
+          "why_wrong": "may be 表可能"
+        },
+        {
+          "word": "have be",
+          "why_wrong": "have be 语法错误"
+        }
+      ],
+      "grading": [
+        "have to be",
+        "口语表达",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这事今天必须做完。用 have to be 写一句英文。",
+      "answer": "It has to be finished today.",
+      "distractors": [],
+      "grading": [
+        "使用 has to be",
+        "has to be finished",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "美式口语：这「准是」我今年吃过最好的一顿。表示强推断用哪几个词？",
+      "answer": "has to be",
+      "distractors": [
+        {
+          "word": "may be",
+          "why_wrong": "may be 把握小"
+        },
+        {
+          "word": "might be",
+          "why_wrong": "might be 把握更小"
+        },
+        {
+          "word": "can be",
+          "why_wrong": "can be 表能力或允许"
+        }
+      ],
+      "grading": [
+        "是否答出 has to be",
+        "强推断",
+        "肯定是义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "That ____ the best meal I have had all year.",
+      "answer": "has to be",
+      "distractors": [
+        {
+          "word": "may be",
+          "why_wrong": "may be 把握不够"
+        },
+        {
+          "word": "can be",
+          "why_wrong": "can be 语义不符"
+        },
+        {
+          "word": "has be",
+          "why_wrong": "has be 语法错误"
+        }
+      ],
+      "grading": [
+        "has to be",
+        "美式口语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这肯定是个错误。用 have to be 写一句英文。",
+      "answer": "It has to be a mistake.",
+      "distractors": [],
+      "grading": [
+        "使用 has to be",
+        "has to be a mistake",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "excellence",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这所学校以学术「卓越」著称。表示水平极高这一品质用哪个词？",
+      "answer": "excellence",
+      "distractors": [
+        {
+          "word": "distinction",
+          "why_wrong": "distinction 指优等或荣誉"
+        },
+        {
+          "word": "success",
+          "why_wrong": "success 指成功"
+        },
+        {
+          "word": "quality",
+          "why_wrong": "quality 指质量，太泛"
+        }
+      ],
+      "grading": [
+        "是否答出 excellence",
+        "academic excellence",
+        "卓越义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The school is known for academic ____.",
+      "answer": "excellence",
+      "distractors": [
+        {
+          "word": "distinction",
+          "why_wrong": "academic distinction 指学术荣誉"
+        },
+        {
+          "word": "success",
+          "why_wrong": "academic success 指学业成功"
+        },
+        {
+          "word": "quality",
+          "why_wrong": "academic quality 指质量"
+        }
+      ],
+      "grading": [
+        "academic excellence",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他们获得了设计卓越奖。用 excellence 写一句英文。",
+      "answer": "They won an award for excellence in design.",
+      "distractors": [],
+      "grading": [
+        "使用 excellence",
+        "excellence in design",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她最大的「长处」是对初学者有耐心。表示某项特别出色之处用哪个词？",
+      "answer": "excellence",
+      "distractors": [
+        {
+          "word": "strength",
+          "why_wrong": "strength 更口语自然"
+        },
+        {
+          "word": "distinction",
+          "why_wrong": "distinction 指优等或荣誉"
+        },
+        {
+          "word": "talent",
+          "why_wrong": "talent 指天赋"
+        }
+      ],
+      "grading": [
+        "是否答出 excellence",
+        "her chief excellence",
+        "长处的书面义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The essay lists the ____ of the design.",
+      "answer": "excellences",
+      "distractors": [
+        {
+          "word": "strengths",
+          "why_wrong": "strengths 更口语"
+        },
+        {
+          "word": "distinctions",
+          "why_wrong": "distinctions 指荣誉或区别"
+        },
+        {
+          "word": "talents",
+          "why_wrong": "talents 指天赋"
+        }
+      ],
+      "grading": [
+        "the excellences of",
+        "书面用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这篇文章列举了该设计的诸多优点。用 excellence 写一句英文。",
+      "answer": "The essay lists the excellences of the design.",
+      "distractors": [],
+      "grading": [
+        "使用 excellences",
+        "the excellences of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
