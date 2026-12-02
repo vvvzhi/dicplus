@@ -1,0 +1,136 @@
+{
+  "headword": "armoury",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "士兵从「军械库」领步枪。存放武器的地方用哪个名词？",
+      "answer": "armoury",
+      "distractors": [
+        {
+          "word": "magazine",
+          "why_wrong": "magazine 的军事义指旧式火药库"
+        },
+        {
+          "word": "bullet",
+          "why_wrong": "bullet 指子弹本身"
+        },
+        {
+          "word": "arsenal",
+          "why_wrong": "arsenal 更偏国家军备总量"
+        }
+      ],
+      "grading": [
+        "是否答出 armoury",
+        "the base armoury",
+        "军械库义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The soldiers drew their rifles from the ____.",
+      "answer": "armoury",
+      "distractors": [
+        {
+          "word": "magazine",
+          "why_wrong": "指旧式火药库，语域不同"
+        },
+        {
+          "word": "bullet",
+          "why_wrong": "bullet 是子弹"
+        },
+        {
+          "word": "arsenal",
+          "why_wrong": "arsenal 多指军备总量"
+        }
+      ],
+      "grading": [
+        "the armoury",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说警方在谷仓下面发现一处秘密武器库。用 armoury 写一句英文。",
+      "answer": "Police found an armoury hidden under the barn.",
+      "distractors": [],
+      "grading": [
+        "an armoury",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这个团队有一整套应对压力的「办法」。比喻“可动用的全套手段”用哪个词？",
+      "answer": "armoury",
+      "distractors": [
+        {
+          "word": "magazine",
+          "why_wrong": "magazine 指刊物或火药库"
+        },
+        {
+          "word": "bullet",
+          "why_wrong": "bullet 指子弹，不指手段"
+        },
+        {
+          "word": "arsenal",
+          "why_wrong": "arsenal 更偏军备总量，少用于技巧"
+        }
+      ],
+      "grading": [
+        "是否答出 armoury",
+        "an armoury of techniques",
+        "比喻义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The team has a whole ____ of techniques for dealing with stress.",
+      "answer": "armoury",
+      "distractors": [
+        {
+          "word": "magazine",
+          "why_wrong": "magazine of techniques 不成立"
+        },
+        {
+          "word": "bullet",
+          "why_wrong": "bullet 是单件，不能表示一整套"
+        },
+        {
+          "word": "arsenal",
+          "why_wrong": "arsenal 少用于技巧搭配"
+        }
+      ],
+      "grading": [
+        "an armoury of",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说基因编辑是医学手段库中一件有力的新武器。用 armoury 写一句英文。",
+      "answer": "Gene editing is a powerful new weapon in the medical armoury.",
+      "distractors": [],
+      "grading": [
+        "in the medical armoury",
+        "比喻义",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

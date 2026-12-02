@@ -1,0 +1,173 @@
+{
+  "headword": "hesitate",
+  "pos_forms": [
+    {
+      "form": "hesitated",
+      "tag": "past"
+    },
+    {
+      "form": "hesitated",
+      "tag": "pp"
+    },
+    {
+      "form": "hesitating",
+      "tag": "ing"
+    },
+    {
+      "form": "hesitates",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈhezɪteɪt/",
+    "amE": "/ˈhezɪteɪt/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "thinking and knowledge",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to pause before doing something because you are not sure what to do",
+      "definition_zh": "犹豫、迟疑（拿不定主意而停顿）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "hesitate for a moment",
+          "hesitate before doing",
+          "hesitate over sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She hesitated for a moment, then said yes.",
+          "zh": "她犹豫了一下，然后答应了。",
+          "context": "对话"
+        },
+        {
+          "en": "He never hesitates before speaking his mind.",
+          "zh": "他说话从不迟疑。",
+          "context": "评价"
+        }
+      ],
+      "chunks": [
+        "hesitate for a moment",
+        "hesitate before doing",
+        "hesitate over sth"
+      ],
+      "translation_type": "近义词",
+      "note": "hesitate 是“心里拿不定而停顿”，不包含害怕或回避；shrink from 是“因害怕而退缩”，动作上往后躲。犹豫用 hesitate，畏难退缩用 shrink from。",
+      "memory": {
+        "core_image": "手停在半空，迟迟没按下去。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to be unwilling to do something because you think it may be wrong or unpleasant",
+      "definition_zh": "顾虑、不愿（hesitate to do 因不安而不做）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "hesitate to ask",
+          "do not hesitate to contact",
+          "hesitate to say"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do not hesitate to contact me if you have questions.",
+          "zh": "有问题尽管联系我。",
+          "context": "邮件"
+        },
+        {
+          "en": "She hesitated to criticise her own boss.",
+          "zh": "她不敢批评自己的上司。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "hesitate to ask",
+        "do not hesitate to contact",
+        "hesitate to say"
+      ],
+      "translation_type": "近义词",
+      "note": "do not hesitate to ... 是商务邮件里的固定客套，意思是“尽管……”，不是“别犹豫”；hesitate to do 表达的是“有所顾虑而不做”。",
+      "memory": {
+        "core_image": "话到嘴边又咽回去。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "手停在半空，迟迟没按下去。",
+    "mnemonic": {
+      "text": "hesit-（拉丁 haesitare：卡住、粘住）+ -ate → 卡在那儿动不了。同族 hesitation、hesitant。手停在半空按不下去，就是它的画面。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "pause",
+        "waver"
+      ],
+      "antonyms": [
+        "decide",
+        "proceed"
+      ],
+      "hyponyms": [
+        "hesitate to"
+      ],
+      "derivatives": [
+        "hesitation",
+        "hesitant",
+        "hesitantly"
+      ],
+      "root_affix": "拉丁 haesitare（卡住、粘住）"
+    },
+    "contrast": [
+      {
+        "with": "shrink",
+        "sense_id": "s1",
+        "distinction": "hesitate 是拿不定主意而停顿，心里还在权衡；shrink from 是因害怕而退缩、回避，动作上是往后躲。停在门口想该不该进是 hesitate，看见里面就退回去是 shrink from。",
+        "l1_interference": "*He never hesitated from difficult decisions; he simply made them.*（说从不回避）-> He never shrank from difficult decisions; he simply made them."
+      },
+      {
+        "with": "shrink",
+        "sense_id": "s2",
+        "distinction": "hesitate to do 是“有所顾虑、不愿做”（hesitate to criticise）；shrink from doing 是“因畏惧而不敢做”，语气重得多。批评上司用 hesitate，面对危险退缩用 shrink from。",
+        "l1_interference": "*She shrank from criticising her own boss.*（说不好意思批评）-> She hesitated to criticise her own boss."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(4+1+4+3+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

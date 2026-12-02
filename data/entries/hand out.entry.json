@@ -1,0 +1,173 @@
+{
+  "headword": "hand out",
+  "pos_forms": [
+    {
+      "form": "handed out",
+      "tag": "past"
+    },
+    {
+      "form": "handed out",
+      "tag": "pp"
+    },
+    {
+      "form": "handing out",
+      "tag": "ing"
+    },
+    {
+      "form": "hands out",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/hænd ˈaʊt/",
+    "amE": "/hænd ˈaʊt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "distributing and sharing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to give something to each person in a group",
+      "definition_zh": "分发、发放（给每人一份）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "hand out leaflets",
+          "hand out worksheets",
+          "hand sth out"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Volunteers handed out water to the runners.",
+          "zh": "志愿者给跑者分发水。",
+          "context": "赛事"
+        },
+        {
+          "en": "The teacher handed out the worksheets at the start.",
+          "zh": "老师一开始就发了练习纸。",
+          "context": "课堂"
+        }
+      ],
+      "chunks": [
+        "hand out leaflets",
+        "hand out worksheets",
+        "hand sth out"
+      ],
+      "translation_type": "近义词",
+      "note": "hand out 是由上往下发，hand in 是由下往上交，只差一个介词方向相反。代词宾语夹中间：hand them out。",
+      "memory": {
+        "core_image": "一叠纸从讲台传到每张桌子。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "to give advice, criticism or punishment to people, often in a careless way",
+      "definition_zh": "（随口）给予、施加（建议、批评、惩罚）",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "hand out advice",
+          "hand out punishments",
+          "hand out a fine"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He hands out advice to everyone but never follows it.",
+          "zh": "他见谁都给建议，自己一条也不照做。",
+          "context": "日常"
+        },
+        {
+          "en": "The court handed out heavy fines to the company.",
+          "zh": "法院对这家公司处以重罚。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "hand out advice",
+        "hand out punishments",
+        "hand out a fine"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项不是发东西，而是“随口给、随手判”，常带轻率或不容置疑的口气；中文“给建议”听起来中性，英文 hand out advice 有“好为人师”的味道。",
+      "memory": {
+        "core_image": "站着的人挨个拍拍肩膀，说几句。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一叠纸从讲台传到每张桌子。",
+    "mnemonic": {
+      "text": "hand（手）+ out（出去、向外）→ 一份份递出去。与 hand in 方向相反：发下去是 out，交上来是 in。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "distribute",
+        "give out"
+      ],
+      "antonyms": [
+        "hand in",
+        "collect"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "hand（手）+ out（向外）"
+    },
+    "contrast": [
+      {
+        "with": "distribute",
+        "sense_id": "s1",
+        "distinction": "hand out 是口语，强调“一份份递到手上”这个动作（hand out leaflets）；distribute 更正式、规模更大，常用于物流、统计、出版物发行（distribute goods to retailers）。发传单用 hand out，配货用 distribute。",
+        "l1_interference": "*The volunteers distributed water to each runner by hand.*（说逐人递）-> The volunteers handed out water to each runner."
+      },
+      {
+        "with": "hand in",
+        "sense_id": "s1",
+        "distinction": "hand out 是发下去（老师给学生），hand in 是交上来（学生给老师）。同一个 hand，介词决定方向，用反了整句话意思就颠倒。",
+        "l1_interference": "*The teacher handed in the worksheets to the class.*（说分发）-> The teacher handed out the worksheets to the class."
+      },
+      {
+        "with": "distribute",
+        "sense_id": "s2",
+        "distinction": "hand out advice / punishments 是口语的“随口给、随手判”，带轻率口气；distribute 只用于实物或资源的分配，不接 advice、punishment 这类抽象对象。",
+        "l1_interference": "*He distributes advice to everyone but never follows it.*（说好为人师）-> He hands out advice to everyone but never follows it."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(2+4+4+4+4+3)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "gamble",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他一夜之间把积蓄「赌」光了。表示下注赌博用哪个动词？",
+      "answer": "gambled",
+      "distractors": [
+        {
+          "word": "bet",
+          "why_wrong": "bet 多指就某事下具体赌注"
+        },
+        {
+          "word": "played",
+          "why_wrong": "played 太泛，不含赌钱"
+        },
+        {
+          "word": "risked",
+          "why_wrong": "risked 是拿命或名誉冒险"
+        }
+      ],
+      "grading": [
+        "是否答出 gambled",
+        "gamble away",
+        "赌博义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ away his savings in one night.",
+      "answer": "gambled",
+      "distractors": [
+        {
+          "word": "bet",
+          "why_wrong": "bet away 不是固定说法"
+        },
+        {
+          "word": "played",
+          "why_wrong": "played away 意为在外鬼混"
+        },
+        {
+          "word": "risked",
+          "why_wrong": "risked away 不成立"
+        }
+      ],
+      "grading": [
+        "gambled away",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她从不拿自己控制不了的事下注。用 gamble 写一句英文。",
+      "answer": "She never gambles on anything she cannot control.",
+      "distractors": [],
+      "grading": [
+        "gambles on",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "经济衰退时开店是「一场赌博」。表示有风险的决定用哪个名词？",
+      "answer": "gamble",
+      "distractors": [
+        {
+          "word": "lottery",
+          "why_wrong": "lottery 强调全凭运气"
+        },
+        {
+          "word": "bet",
+          "why_wrong": "bet 指具体赌注"
+        },
+        {
+          "word": "risk",
+          "why_wrong": "risk 是一般风险，不是这个决定"
+        }
+      ],
+      "grading": [
+        "是否答出 gamble",
+        "take a gamble",
+        "冒险决定义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Opening a shop during a recession was a ____.",
+      "answer": "gamble",
+      "distractors": [
+        {
+          "word": "lottery",
+          "why_wrong": "lottery 强调结果全凭运气"
+        },
+        {
+          "word": "bet",
+          "why_wrong": "bet 指桌上下注"
+        },
+        {
+          "word": "chance",
+          "why_wrong": "chance 指机会或偶然"
+        }
+      ],
+      "grading": [
+        "a gamble",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他们冒险启用了一位年轻教练。用 gamble 写一句英文。",
+      "answer": "They took a gamble on a young coach.",
+      "distractors": [],
+      "grading": [
+        "took a gamble on",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,13 +1,31 @@
 {
   "headword": "distribute",
   "pos_forms": [
-    { "form": "distributed", "tag": "past" },
-    { "form": "distributed", "tag": "pp" },
-    { "form": "distributes", "tag": "3sg" },
-    { "form": "distributing", "tag": "ing" }
+    {
+      "form": "distributed",
+      "tag": "past"
+    },
+    {
+      "form": "distributed",
+      "tag": "pp"
+    },
+    {
+      "form": "distributes",
+      "tag": "3sg"
+    },
+    {
+      "form": "distributing",
+      "tag": "ing"
+    }
   ],
-  "phonetics": { "brE": "/dɪˈstrɪb.juːt/", "amE": "/dɪˈstrɪb.juːt/" },
-  "frequency": { "band": "top3000", "cefr": "B2" },
+  "phonetics": {
+    "brE": "/dɪˈstrɪb.juːt/",
+    "amE": "/dɪˈstrɪb.juːt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
   "semantic_field": "distributing and sharing",
   "senses": [
     {
@@ -16,10 +34,17 @@
       "is_prototype": true,
       "definition_en": "to give parts of something to each person or place in a group",
       "definition_zh": "分发、分配（把东西按份给到每个人或每个地方）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["distribute sth to sb", "distribute sth among sb", "distribute leaflets", "evenly distributed"]
+        "colligation": [
+          "distribute sth to sb",
+          "distribute sth among sb",
+          "distribute leaflets",
+          "evenly distributed"
+        ]
       },
       "examples": [
         {
@@ -33,7 +58,12 @@
           "context": "宣传"
         }
       ],
-      "chunks": ["distribute sth to sb", "distribute sth among sb", "evenly distributed", "distribute leaflets"],
+      "chunks": [
+        "distribute sth to sb",
+        "distribute sth among sb",
+        "evenly distributed",
+        "distribute leaflets"
+      ],
       "translation_type": "近义词",
       "note": "中文一个「分」盖住两件事：切成几份（divide）和发到每个人手上（distribute）。divide 的结果是几块，distribute 的结果是每个人都拿到。"
     }
@@ -46,10 +76,20 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["hand out", "give out", "allocate"],
-      "antonyms": ["collect", "gather"],
+      "synonyms": [
+        "hand out",
+        "give out",
+        "allocate"
+      ],
+      "antonyms": [
+        "collect",
+        "gather"
+      ],
       "hyponyms": [],
-      "derivatives": ["distribution", "distributor"],
+      "derivatives": [
+        "distribution",
+        "distributor"
+      ],
       "root_affix": "dis-（分开）+ tribut（给予，拉丁 tribuere）"
     },
     "contrast": [
@@ -58,6 +98,12 @@
         "sense_id": "s1",
         "distinction": "deal 作动词主要指「发牌」这一个具体动作；distribute 泛指按份发放，可用于物资、传单、文件。牌桌上说 deal the cards，救灾说 distribute food。",
         "l1_interference": "*They dealt the food to the survivors.* → They distributed the food to the survivors."
+      },
+      {
+        "with": "hand out",
+        "sense_id": "s1",
+        "distinction": "hand out 是口语，强调“一份份递到手上”（hand out leaflets）；distribute 更正式、规模更大，多用于物流、发行、统计（distribute goods to retailers）。发传单用 hand out，配货用 distribute。",
+        "l1_interference": "*The volunteers distributed water to each runner by hand.*（说逐人递）-> The volunteers handed out water to each runner."
       }
     ],
     "difficulty": {

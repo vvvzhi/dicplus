@@ -1,0 +1,201 @@
+{
+  "headword": "foul",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "裁判判防守方「犯规」。犯规动作本身用哪个名词？",
+      "answer": "foul",
+      "distractors": [
+        {
+          "word": "penalty",
+          "why_wrong": "penalty 是犯规后判给的处罚"
+        },
+        {
+          "word": "fault",
+          "why_wrong": "fault 指责任或过错"
+        },
+        {
+          "word": "mistake",
+          "why_wrong": "mistake 指失误，不是犯规"
+        }
+      ],
+      "grading": [
+        "是否答出 foul",
+        "commit a foul",
+        "犯规义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The referee gave a ____ against the defender.",
+      "answer": "foul",
+      "distractors": [
+        {
+          "word": "penalty",
+          "why_wrong": "penalty 是判给的处罚"
+        },
+        {
+          "word": "fault",
+          "why_wrong": "fault 不用于裁判判罚"
+        },
+        {
+          "word": "mistake",
+          "why_wrong": "mistake 与判罚无关"
+        }
+      ],
+      "grading": [
+        "a foul against",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说那是对守门员的一次明显犯规。用 foul 写一句英文。",
+      "answer": "It was a clear foul on the goalkeeper.",
+      "distractors": [],
+      "grading": [
+        "a clear foul on",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "下水道里冒出「一股恶臭」。形容气味难闻用哪个形容词？",
+      "answer": "foul",
+      "distractors": [
+        {
+          "word": "dirty",
+          "why_wrong": "dirty 说不干净，不一定难闻"
+        },
+        {
+          "word": "smelly",
+          "why_wrong": "smelly 口语且程度较轻"
+        },
+        {
+          "word": "stale",
+          "why_wrong": "stale 指不新鲜"
+        }
+      ],
+      "grading": [
+        "是否答出 foul",
+        "a foul smell",
+        "恶臭义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "A ____ smell came from the drains.",
+      "answer": "foul",
+      "distractors": [
+        {
+          "word": "dirty",
+          "why_wrong": "dirty smell 搭配不自然"
+        },
+        {
+          "word": "stale",
+          "why_wrong": "stale 指食物不新鲜"
+        },
+        {
+          "word": "foulest",
+          "why_wrong": "此处不用最高级"
+        }
+      ],
+      "grading": [
+        "a foul smell",
+        "形容词定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说水箱里的水已经发臭了。用 foul 写一句英文。",
+      "answer": "The water in the tank had gone foul.",
+      "distractors": [],
+      "grading": [
+        "gone foul",
+        "系动词后形容词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "警方怀疑他的死有「他杀嫌疑」。用哪个固定说法？",
+      "answer": "foul play",
+      "distractors": [
+        {
+          "word": "foul weather",
+          "why_wrong": "天气义与死亡无关"
+        },
+        {
+          "word": "dirty play",
+          "why_wrong": "dirty play 不是固定说法"
+        },
+        {
+          "word": "fair play",
+          "why_wrong": "fair play 意思相反"
+        }
+      ],
+      "grading": [
+        "是否答出 foul play",
+        "固定搭配",
+        "他杀嫌疑义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The police suspect ____ play in his death.",
+      "answer": "foul",
+      "distractors": [
+        {
+          "word": "dirty",
+          "why_wrong": "dirty play 不是固定搭配"
+        },
+        {
+          "word": "fair",
+          "why_wrong": "fair play 意思相反"
+        },
+        {
+          "word": "bad",
+          "why_wrong": "bad play 不成立"
+        }
+      ],
+      "grading": [
+        "foul play",
+        "固定搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说我们冒着恶劣天气出发。用 foul 写一句英文。",
+      "answer": "We set off in foul weather.",
+      "distractors": [],
+      "grading": [
+        "in foul weather",
+        "形容词定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

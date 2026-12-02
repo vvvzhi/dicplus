@@ -1,0 +1,173 @@
+{
+  "headword": "submit",
+  "pos_forms": [
+    {
+      "form": "submitted",
+      "tag": "past"
+    },
+    {
+      "form": "submitted",
+      "tag": "pp"
+    },
+    {
+      "form": "submitting",
+      "tag": "ing"
+    },
+    {
+      "form": "submits",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/səbˈmɪt/",
+    "amE": "/səbˈmɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "work and execution",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to give a document, plan or piece of work to an official person or group so that they can consider it",
+      "definition_zh": "提交、呈递（正式交给机构审阅）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "submit an application",
+          "submit a report",
+          "submit sth to sb"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please submit your application by 31 March.",
+          "zh": "请在三月三十一日前提交申请。",
+          "context": "招聘"
+        },
+        {
+          "en": "The committee submitted its report to the minister.",
+          "zh": "委员会把报告呈交给了部长。",
+          "context": "政务"
+        }
+      ],
+      "chunks": [
+        "submit an application",
+        "submit a report",
+        "submit sth to sb"
+      ],
+      "translation_type": "近义词",
+      "note": "submit 是最正式的一档，用于申请、标书、报告，常可在线提交；交作业这类当面递交用 hand in，说 hand in your homework 更自然。",
+      "memory": {
+        "core_image": "一份文件被递到办公桌对岸。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to accept the authority of someone or something and stop resisting",
+      "definition_zh": "屈服、顺从（submit to 权威或处境）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "submit to authority",
+          "submit to pressure",
+          "refuse to submit"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The rebels refused to submit to the new government.",
+          "zh": "叛军拒绝向新政府屈服。",
+          "context": "新闻"
+        },
+        {
+          "en": "She would not submit to that kind of treatment.",
+          "zh": "她不会忍受那种对待。",
+          "context": "叙事"
+        }
+      ],
+      "chunks": [
+        "submit to authority",
+        "submit to pressure",
+        "refuse to submit"
+      ],
+      "translation_type": "近义词",
+      "note": "屈服义必须带 to（submit to sth）；不带你就会读成“提交”。give in 是口语的让步，submit 是正式、彻底的归顺。",
+      "memory": {
+        "core_image": "举起的手慢慢放下。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一份文件被递到办公桌对岸。",
+    "mnemonic": {
+      "text": "sub-（在下）+ mit（送，同 mission、transmit）→ 从下往上送：递交文件。把自己放到下面、不再抗争，就是“屈服”。同族 submission、submissive。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "hand in",
+        "surrender"
+      ],
+      "antonyms": [
+        "withdraw",
+        "resist"
+      ],
+      "hyponyms": [
+        "submit to"
+      ],
+      "derivatives": [
+        "submission",
+        "submissive",
+        "submitted"
+      ],
+      "root_affix": "拉丁 sub（在下）+ mittere（送）"
+    },
+    "contrast": [
+      {
+        "with": "hand in",
+        "sense_id": "s1",
+        "distinction": "submit 偏正式，对象多是申请、标书、报告，常可在线操作；hand in 是当面把一份纸东西交到负责人手上，交作业、交表格最常用。课堂场景说 hand in，投标说 submit。",
+        "l1_interference": "*Please submit your homework to me by Friday.*（课堂口语）-> Please hand in your homework by Friday."
+      },
+      {
+        "with": "give in",
+        "sense_id": "s2",
+        "distinction": "submit to 是正式、彻底的归顺，多用于权威、武力、压力；give in 是争到最后不再坚持，日常口语，语气轻得多。写新闻用 submit，说“我懒得吵了”用 give in。",
+        "l1_interference": "*The rebels refused to give in to the new government.*（正式报道）-> The rebels refused to submit to the new government."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+2+3+3+4+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "hesitate",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她「犹豫」了一下，然后答应了。表示拿不定主意而停顿用哪个动词？",
+      "answer": "hesitated",
+      "distractors": [
+        {
+          "word": "shrank",
+          "why_wrong": "shrank 是因害怕而后退"
+        },
+        {
+          "word": "paused",
+          "why_wrong": "paused 只是暂停，不含犹豫"
+        },
+        {
+          "word": "waited",
+          "why_wrong": "waited 是等待"
+        }
+      ],
+      "grading": [
+        "是否答出 hesitated",
+        "hesitate for a moment",
+        "犹豫义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ for a moment, then said yes.",
+      "answer": "hesitated",
+      "distractors": [
+        {
+          "word": "shrank",
+          "why_wrong": "shrank 指畏缩后退"
+        },
+        {
+          "word": "paused",
+          "why_wrong": "paused 不含拿不定主意"
+        },
+        {
+          "word": "waited",
+          "why_wrong": "waited 是等待"
+        }
+      ],
+      "grading": [
+        "hesitated",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他说话从不迟疑。用 hesitate 写一句英文。",
+      "answer": "He never hesitates before speaking his mind.",
+      "distractors": [],
+      "grading": [
+        "hesitates before doing",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "邮件结尾写“有问题尽管联系我”。商务套语用哪个动词？",
+      "answer": "hesitate",
+      "distractors": [
+        {
+          "word": "shrink",
+          "why_wrong": "shrink 含畏缩，语气不合"
+        },
+        {
+          "word": "wait",
+          "why_wrong": "wait 后不接 to contact"
+        },
+        {
+          "word": "bother",
+          "why_wrong": "bother 是打扰，语义相反"
+        }
+      ],
+      "grading": [
+        "是否答出 hesitate",
+        "do not hesitate to contact",
+        "客套用法"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Do not ____ to contact me if you have questions.",
+      "answer": "hesitate",
+      "distractors": [
+        {
+          "word": "shrink",
+          "why_wrong": "shrink 含畏惧，不合商务语气"
+        },
+        {
+          "word": "wait",
+          "why_wrong": "wait to contact 语义不同"
+        },
+        {
+          "word": "bother",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "hesitate to contact",
+        "固定客套",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她不敢批评自己的上司。用 hesitate 写一句英文。",
+      "answer": "She hesitated to criticise her own boss.",
+      "distractors": [],
+      "grading": [
+        "hesitated to criticise",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "headword": "carry away",
+  "pos_forms": [
+    {
+      "form": "carried away",
+      "tag": "past"
+    },
+    {
+      "form": "carried away",
+      "tag": "pp"
+    },
+    {
+      "form": "carrying away",
+      "tag": "ing"
+    },
+    {
+      "form": "carries away",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌkæri əˈweɪ/",
+    "amE": "/ˌkæri əˈweɪ/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "movement and direction",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to take something or someone from a place to another place",
+      "definition_zh": "拿走、带走（把东西或人移到别处）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "carry sth away",
+          "carried away by the current",
+          "carry sb away"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The flood carried away the bridge.",
+          "zh": "洪水把桥冲走了。",
+          "context": "新闻"
+        },
+        {
+          "en": "Workers carried away the fallen branches.",
+          "zh": "工人把倒下的树枝搬走了。",
+          "context": "市政"
+        }
+      ],
+      "chunks": [
+        "carry sth away",
+        "carried away by the current",
+        "carry sb away"
+      ],
+      "translation_type": "近义词",
+      "note": "字面义是“搬走、冲走”，常带“外力带走”的意味（洪水、水流）。与 carry off 的区别：carry off 有人为夺取或强行带走的味道。",
+      "memory": {
+        "core_image": "洪水卷着木板往下游冲。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "to become so excited that you lose control of what you are doing",
+      "definition_zh": "忘乎所以、一时冲动（get carried away）",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "get carried away",
+          "got carried away",
+          "carried away by the applause"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I got carried away and bought three pairs of shoes.",
+          "zh": "我一冲动买了三双鞋。",
+          "context": "购物"
+        },
+        {
+          "en": "He got carried away by the applause and kept talking.",
+          "zh": "他被掌声冲昏了头，一直讲下去。",
+          "context": "演讲"
+        }
+      ],
+      "chunks": [
+        "get carried away",
+        "got carried away",
+        "carried away by the applause"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项几乎只活在 get carried away 里，是“情绪上头、收不住”；中文常说“一激动就……”。不说 *get carried out*。",
+      "memory": {
+        "core_image": "人被掌声托起来，脚离了地。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "洪水卷着木板往下游冲。",
+    "mnemonic": {
+      "text": "carry（搬）+ away（离开）→ 被搬离原地。外力把人搬走，是“冲走”；情绪把人搬走，就是“忘乎所以”。同一个画面，一个说洪水，一个说掌声。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "sweep away"
+      ],
+      "antonyms": [
+        "bring back"
+      ],
+      "hyponyms": [
+        "get carried away"
+      ],
+      "derivatives": [],
+      "root_affix": "carry（搬运）+ away（离开）"
+    },
+    "contrast": [
+      {
+        "with": "carry off",
+        "sense_id": "s1",
+        "distinction": "carry away 多指自然力或外力把人/物卷走（the flood carried away the bridge），也可指顺手拿走；carry off 有人为夺取、强行带走的意味（soldiers carried him off），还能表示“拿下奖项”。",
+        "l1_interference": "*The soldiers carried him away in the middle of the night.*（说被强行带走）-> The soldiers carried him off in the middle of the night."
+      },
+      {
+        "with": "carry out",
+        "sense_id": "s2",
+        "distinction": "get carried away 是情绪上头、收不住；carry out 是按计划执行。两个短语只差一个介词，一个管情绪，一个管任务，写成 *get carried out* 就完全不成立。",
+        "l1_interference": "*He got carried out by the applause and kept talking.*（说忘乎所以）-> He got carried away by the applause and kept talking."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.4,
+      "initial_difficulty": 4.3,
+      "derivation": "mean=(3+4+4+3+5+3)/6=3.67 → D0=1+0.9×3.67=4.30；S0=2.5×e^(-0.35×1.67)=1.40d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

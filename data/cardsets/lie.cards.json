@@ -1,0 +1,201 @@
+{
+  "headword": "lie",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "身体不舒服，想「躺」半小时。表示自己平躺用哪个动词？",
+      "answer": "lie",
+      "distractors": [
+        {
+          "word": "lay",
+          "why_wrong": "lay 是及物，需要宾语"
+        },
+        {
+          "word": "sit",
+          "why_wrong": "sit 是坐，不是平躺"
+        },
+        {
+          "word": "stand",
+          "why_wrong": "stand 是站"
+        }
+      ],
+      "grading": [
+        "是否答出 lie",
+        "lie down",
+        "平躺义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I need to ____ down for half an hour.",
+      "answer": "lie",
+      "distractors": [
+        {
+          "word": "lay",
+          "why_wrong": "lay 后必须接宾语"
+        },
+        {
+          "word": "sit",
+          "why_wrong": "sit down 是坐下"
+        },
+        {
+          "word": "stand",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "lie down",
+        "动词原形",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说狗趴在厨房地板上。用 lie 写一句英文。",
+      "answer": "The dog was lying on the kitchen floor.",
+      "distractors": [],
+      "grading": [
+        "was lying on",
+        "过去进行时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "村子「坐落」在山口下方的山谷里。表示地理位置用哪个动词？",
+      "answer": "lies",
+      "distractors": [
+        {
+          "word": "lays",
+          "why_wrong": "lays 是“放下、铺设”"
+        },
+        {
+          "word": "sits",
+          "why_wrong": "sits 多用于建筑物"
+        },
+        {
+          "word": "stands",
+          "why_wrong": "stands 多用于建筑或树"
+        }
+      ],
+      "grading": [
+        "是否答出 lies",
+        "lie in a valley",
+        "位于义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The village ____ in a valley below the pass.",
+      "answer": "lies",
+      "distractors": [
+        {
+          "word": "lays",
+          "why_wrong": "lays 是及物动词“放下”"
+        },
+        {
+          "word": "lied",
+          "why_wrong": "lied 是说谎"
+        },
+        {
+          "word": "lain",
+          "why_wrong": "lain 是过去分词，不能单独作谓语"
+        }
+      ],
+      "grading": [
+        "lies",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说问题出在双方之间，不在其中一方。用 lie 写一句英文。",
+      "answer": "The fault lies between the two teams.",
+      "distractors": [],
+      "grading": [
+        "lies between",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "他在表格上「谎报」了年龄。表示说假话用哪个动词？",
+      "answer": "lied",
+      "distractors": [
+        {
+          "word": "lay",
+          "why_wrong": "lay 是“躺”的过去式"
+        },
+        {
+          "word": "laid",
+          "why_wrong": "laid 是“放下”的过去式"
+        },
+        {
+          "word": "lain",
+          "why_wrong": "lain 是“躺”的过去分词"
+        }
+      ],
+      "grading": [
+        "是否答出 lied",
+        "lie about sth",
+        "说谎义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He ____ about his age on the form.",
+      "answer": "lied",
+      "distractors": [
+        {
+          "word": "lay",
+          "why_wrong": "lay 是“躺”的过去式"
+        },
+        {
+          "word": "laid",
+          "why_wrong": "laid 是“放下”的过去式"
+        },
+        {
+          "word": "lain",
+          "why_wrong": "lain 不能作谓语"
+        }
+      ],
+      "grading": [
+        "lied",
+        "规则过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说别在截止日期上骗我。用 lie 写一句英文。",
+      "answer": "Do not lie to me about the deadline.",
+      "distractors": [],
+      "grading": [
+        "lie to me about",
+        "否定祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

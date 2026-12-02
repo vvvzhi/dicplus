@@ -1,0 +1,136 @@
+{
+  "headword": "hand out",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "志愿者给跑者「分发」水。逐人递东西用哪个短语？",
+      "answer": "handed out",
+      "distractors": [
+        {
+          "word": "handed in",
+          "why_wrong": "handed in 是交上去，方向相反"
+        },
+        {
+          "word": "gave away",
+          "why_wrong": "gave away 是白送出去"
+        },
+        {
+          "word": "put out",
+          "why_wrong": "put out 是扑灭或摆出"
+        }
+      ],
+      "grading": [
+        "是否答出 handed out",
+        "hand out water",
+        "分发义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Volunteers ____ water to the runners.",
+      "answer": "handed out",
+      "distractors": [
+        {
+          "word": "handed in",
+          "why_wrong": "方向相反：in 是交上去"
+        },
+        {
+          "word": "gave away",
+          "why_wrong": "gave away 强调免费送"
+        },
+        {
+          "word": "put out",
+          "why_wrong": "put out 不表示分发"
+        }
+      ],
+      "grading": [
+        "handed out",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说老师一开始就发了练习纸。用 hand out 写一句英文。",
+      "answer": "The teacher handed out the worksheets at the start.",
+      "distractors": [],
+      "grading": [
+        "handed out",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他见谁都「给」建议，自己一条也不照做。表示随口给建议用哪个短语？",
+      "answer": "hands out",
+      "distractors": [
+        {
+          "word": "hands in",
+          "why_wrong": "hands in 是上交"
+        },
+        {
+          "word": "gives up",
+          "why_wrong": "gives up 是放弃"
+        },
+        {
+          "word": "puts off",
+          "why_wrong": "puts off 是推迟"
+        }
+      ],
+      "grading": [
+        "是否答出 hands out",
+        "hand out advice",
+        "随口给予义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ advice to everyone but never follows it.",
+      "answer": "hands out",
+      "distractors": [
+        {
+          "word": "hands in",
+          "why_wrong": "方向与语义都相反"
+        },
+        {
+          "word": "gives up",
+          "why_wrong": "gives up 是放弃"
+        },
+        {
+          "word": "puts off",
+          "why_wrong": "puts off 是推迟"
+        }
+      ],
+      "grading": [
+        "hands out",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说法院对这家公司处以重罚。用 hand out 写一句英文。",
+      "answer": "The court handed out heavy fines to the company.",
+      "distractors": [],
+      "grading": [
+        "handed out fines",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "headword": "gamble",
+  "pos_forms": [
+    {
+      "form": "gambled",
+      "tag": "past"
+    },
+    {
+      "form": "gambled",
+      "tag": "pp"
+    },
+    {
+      "form": "gambling",
+      "tag": "ing"
+    },
+    {
+      "form": "gambles",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈɡæmbl/",
+    "amE": "/ˈɡæmbl/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "chance and games",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to risk money on the result of a game, race or other uncertain event",
+      "definition_zh": "赌博、下注（拿钱押结果）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "gamble on a horse",
+          "gamble at the casino",
+          "gamble away"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He gambled away his savings in one night.",
+          "zh": "他一夜之间把积蓄赌光了。",
+          "context": "叙事"
+        },
+        {
+          "en": "She never gambles on anything she cannot control.",
+          "zh": "她从不拿自己控制不了的事下注。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "gamble on a horse",
+        "gamble at the casino",
+        "gamble away"
+      ],
+      "translation_type": "近义词",
+      "note": "gamble 是泛指赌博、冒险下注，动词；lottery 是具体的彩票形式，名词。买彩票说 buy a lottery ticket 或 play the lottery，不说 *lottery* 作动词。",
+      "memory": {
+        "core_image": "筹码推到桌子中间。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "an action that involves risk because you do not know what will happen",
+      "definition_zh": "冒险、赌一把（有风险的决定）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "take a gamble",
+          "a big gamble",
+          "a gamble on sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Opening a shop during a recession was a gamble.",
+          "zh": "经济衰退时开店是场赌博。",
+          "context": "商务"
+        },
+        {
+          "en": "They took a gamble on a young coach.",
+          "zh": "他们冒险启用了一位年轻教练。",
+          "context": "体育"
+        }
+      ],
+      "chunks": [
+        "take a gamble",
+        "a big gamble",
+        "a gamble on sth"
+      ],
+      "translation_type": "近义词",
+      "note": "作名词时是“有风险的决定”，常用 take a gamble；不是赌桌上的下注（那是 bet）。中文“赌一把”两个意思都有，英文分开。",
+      "memory": {
+        "core_image": "签字之前停顿的那两秒。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "筹码推到桌子中间。",
+    "mnemonic": {
+      "text": "gamble 与 game（游戏）同源：把游戏玩到押上钱，就是赌博；把人生押上去，就是冒险。同族 gambler、gambling。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "bet",
+        "risk"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "take a gamble"
+      ],
+      "derivatives": [
+        "gambler",
+        "gambling"
+      ],
+      "root_affix": "古英语 gamen（游戏）"
+    },
+    "contrast": [
+      {
+        "with": "lottery",
+        "sense_id": "s1",
+        "distinction": "gamble 是动词，泛指下注、赌博（gamble on a horse, gamble at the casino）；lottery 是名词，指具体的彩票形式（play the lottery）。买彩票是 gamble 的一种，但 lottery 不能当动词用。",
+        "l1_interference": "*He likes to lottery on weekends.*（想说买彩票或赌博）-> He likes to gamble at weekends. / He buys lottery tickets at weekends."
+      },
+      {
+        "with": "lottery",
+        "sense_id": "s2",
+        "distinction": "a gamble 是“自己押上去的风险决定”（take a gamble on a young coach）；a lottery 是“结果全凭运气的事”（Getting a visa is a lottery）。前者有你主动承担风险的意味，后者强调全无掌控。",
+        "l1_interference": "*Hiring him was a lottery, but it worked out.*（说冒险决定）-> Hiring him was a gamble, but it worked out."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(4+3+3+4+4+3)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

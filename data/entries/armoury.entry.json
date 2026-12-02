@@ -1,0 +1,157 @@
+{
+  "headword": "armoury",
+  "pos_forms": [
+    {
+      "form": "armouries",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈɑːməri/",
+    "amE": "/ˈɑːrməri/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "weapons and defence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a place where weapons and military equipment are kept",
+      "definition_zh": "军械库、武器库（存放武器的地方）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a military armoury",
+          "the base armoury",
+          "break into the armoury"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The soldiers drew their rifles from the armoury.",
+          "zh": "士兵从军械库领了步枪。",
+          "context": "军事"
+        },
+        {
+          "en": "Police found an armoury hidden under the barn.",
+          "zh": "警方在谷仓下面发现一处秘密武器库。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "a military armoury",
+        "the base armoury",
+        "break into the armoury"
+      ],
+      "translation_type": "近义词",
+      "note": "armoury 是现代常用的“军械库”，存放武器本身；magazine 指旧式的火药库（a powder magazine），多见于历史文本。美式拼作 armory。",
+      "memory": {
+        "core_image": "一排上锁的枪架。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a large collection of skills, ideas or methods that someone can use",
+      "definition_zh": "（可动用的）整套本领、招数",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "an armoury of skills",
+          "an armoury of techniques",
+          "add to the armoury"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The team has a whole armoury of techniques for dealing with stress.",
+          "zh": "这个团队有一整套应对压力的办法。",
+          "context": "培训"
+        },
+        {
+          "en": "Gene editing is a powerful new weapon in the medical armoury.",
+          "zh": "基因编辑是医学武器库中一件有力的新武器。",
+          "context": "科普"
+        }
+      ],
+      "chunks": [
+        "an armoury of skills",
+        "an armoury of techniques",
+        "add to the armoury"
+      ],
+      "translation_type": "近义词",
+      "note": "比喻义是“可动用的全套手段”，常见搭配 an armoury of skills / techniques；与 weapon 的比喻用法连用时最自然。",
+      "memory": {
+        "core_image": "墙上挂满各式工具，随手可取。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一排上锁的枪架。",
+    "mnemonic": {
+      "text": "armour（盔甲、武器）+ -y（场所）→ 放武器的地方。与 arm（武装）、army（军队）同根。从枪库到“招数库”，保留的都是“备着随时取用”这层意思。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "arsenal"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "military armoury"
+      ],
+      "derivatives": [
+        "arm",
+        "army",
+        "armoured"
+      ],
+      "root_affix": "拉丁 arma（武器）"
+    },
+    "contrast": [
+      {
+        "with": "magazine",
+        "sense_id": "s1",
+        "distinction": "armoury 是现代常用的“军械库”，存放枪械与装备；magazine 的军事义指旧式火药库（a powder magazine），多见于历史与海军文本。现代新闻说武器库用 armoury。",
+        "l1_interference": "*The weapons were kept in the powder armoury behind the camp.*（想说火药库）-> The weapons were kept in the powder magazine behind the camp."
+      },
+      {
+        "with": "bullet",
+        "sense_id": "s2",
+        "distinction": "armoury 作比喻是“整套可动用的手段”（an armoury of techniques）；bullet 的比喻用法只活在 silver bullet“一劳永逸的绝招”里，且是单数。说“有一堆办法”用 armoury，说“没有万能药”用 silver bullet。",
+        "l1_interference": "*There is no armoury that solves every case.*（想说万能药）-> There is no silver bullet that solves every case."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 3,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.32,
+      "initial_difficulty": 4.45,
+      "derivation": "mean=(5+3+5+3+4+3)/6=3.83 → D0=1+0.9×3.83=4.45；S0=2.5×e^(-0.35×1.83)=1.32d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

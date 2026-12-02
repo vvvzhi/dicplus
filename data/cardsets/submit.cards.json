@@ -1,0 +1,136 @@
+{
+  "headword": "submit",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "招聘广告要求三月三十一日前「提交」申请。正式递交文件用哪个动词？",
+      "answer": "submit",
+      "distractors": [
+        {
+          "word": "hand in",
+          "why_wrong": "hand in 偏当面交纸件，语域更轻"
+        },
+        {
+          "word": "give in",
+          "why_wrong": "give in 是让步屈服"
+        },
+        {
+          "word": "send off",
+          "why_wrong": "send off 只强调寄出"
+        }
+      ],
+      "grading": [
+        "是否答出 submit",
+        "submit an application",
+        "正式提交义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Please ____ your application by 31 March.",
+      "answer": "submit",
+      "distractors": [
+        {
+          "word": "hand in",
+          "why_wrong": "语域偏轻，招聘场景不合"
+        },
+        {
+          "word": "give in",
+          "why_wrong": "语义完全不同"
+        },
+        {
+          "word": "put off",
+          "why_wrong": "put off 是推迟"
+        }
+      ],
+      "grading": [
+        "submit",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说委员会把报告呈交给了部长。用 submit 写一句英文。",
+      "answer": "The committee submitted its report to the minister.",
+      "distractors": [],
+      "grading": [
+        "submitted sth to sb",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "叛军拒绝向新政府「屈服」。正式表示归顺用哪个动词？",
+      "answer": "submit",
+      "distractors": [
+        {
+          "word": "give in",
+          "why_wrong": "give in 是口语让步，语气轻"
+        },
+        {
+          "word": "surrender",
+          "why_wrong": "surrender 多指放下武器投降"
+        },
+        {
+          "word": "hand in",
+          "why_wrong": "hand in 是上交东西"
+        }
+      ],
+      "grading": [
+        "是否答出 submit",
+        "submit to authority",
+        "屈服义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The rebels refused to ____ to the new government.",
+      "answer": "submit",
+      "distractors": [
+        {
+          "word": "give in",
+          "why_wrong": "give in to 语域偏口语"
+        },
+        {
+          "word": "hand in",
+          "why_wrong": "hand in 不接 to"
+        },
+        {
+          "word": "put up",
+          "why_wrong": "put up 后要接 with"
+        }
+      ],
+      "grading": [
+        "submit to",
+        "不定式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她不会忍受那种对待。用 submit 写一句英文。",
+      "answer": "She would not submit to that kind of treatment.",
+      "distractors": [],
+      "grading": [
+        "submit to",
+        "情态动词后原形",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
