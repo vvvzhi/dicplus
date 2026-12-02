@@ -1,0 +1,136 @@
+{
+  "headword": "precise",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "能给我「确切」的数字吗？表示细节清楚不含糊用哪个词？",
+      "answer": "precise",
+      "distractors": [
+        {
+          "word": "accurate",
+          "why_wrong": "accurate 强调贴近真实"
+        },
+        {
+          "word": "exact",
+          "why_wrong": "exact 强调分毫不差"
+        },
+        {
+          "word": "correct",
+          "why_wrong": "correct 指对错"
+        }
+      ],
+      "grading": [
+        "是否答出 precise",
+        "precise figures",
+        "确切义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Can you give me the ____ figures?",
+      "answer": "precise",
+      "distractors": [
+        {
+          "word": "accurate",
+          "why_wrong": "accurate figures 强调真实"
+        },
+        {
+          "word": "exact",
+          "why_wrong": "exact figures 也可，但此处考 precise"
+        },
+        {
+          "word": "correct",
+          "why_wrong": "correct figures 指没错"
+        }
+      ],
+      "grading": [
+        "precise figures",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说确切地说是三点十分。用 precise 写一句英文。",
+      "answer": "It was ten past three, to be precise.",
+      "distractors": [],
+      "grading": [
+        "使用 precise",
+        "to be precise",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她把实验步骤交代得「一丝不苟」。表示说明精细到每步用哪个词？",
+      "answer": "precise",
+      "distractors": [
+        {
+          "word": "strict",
+          "why_wrong": "strict 指要求严"
+        },
+        {
+          "word": "careful",
+          "why_wrong": "careful 只强调用心"
+        },
+        {
+          "word": "detailed",
+          "why_wrong": "detailed 指详细，不含精确"
+        }
+      ],
+      "grading": [
+        "是否答出 precise",
+        "precise instructions",
+        "精细义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She gave ____ instructions for the experiment.",
+      "answer": "precise",
+      "distractors": [
+        {
+          "word": "strict",
+          "why_wrong": "strict instructions 指严厉要求"
+        },
+        {
+          "word": "careful",
+          "why_wrong": "careful instructions 搭配少见"
+        },
+        {
+          "word": "detailed",
+          "why_wrong": "detailed 不含精确"
+        }
+      ],
+      "grading": [
+        "precise instructions",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说外科医生的动作又慢又准。用 precise 写一句英文。",
+      "answer": "The surgeon’s movements were slow and precise.",
+      "distractors": [],
+      "grading": [
+        "使用 precise",
+        "precise movements",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

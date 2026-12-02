@@ -1,0 +1,136 @@
+{
+  "headword": "fan",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "成千上万的「球迷」等在体育场外。表示喜欢某队某人的人用哪个词？",
+      "answer": "fans",
+      "distractors": [
+        {
+          "word": "addicts",
+          "why_wrong": "addicts 带病态意味"
+        },
+        {
+          "word": "supporters",
+          "why_wrong": "supporters 偏“支持者”，此处考 fan"
+        },
+        {
+          "word": "customers",
+          "why_wrong": "customers 指顾客"
+        }
+      ],
+      "grading": [
+        "是否答出 fans",
+        "a football fan",
+        "粉丝义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Thousands of ____ waited outside the stadium.",
+      "answer": "fans",
+      "distractors": [
+        {
+          "word": "addicts",
+          "why_wrong": "addicts 带成瘾意味"
+        },
+        {
+          "word": "customers",
+          "why_wrong": "customers 指顾客"
+        },
+        {
+          "word": "audience",
+          "why_wrong": "audience 指在场观众"
+        }
+      ],
+      "grading": [
+        "fans",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说你非常喜欢她早期的作品。用 fan 写一句英文。",
+      "answer": "I am a big fan of her early work.",
+      "distractors": [],
+      "grading": [
+        "使用 fan",
+        "a fan of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "把「风扇」打开，这里热死了。表示转动送风的装置用哪个词？",
+      "answer": "fan",
+      "distractors": [
+        {
+          "word": "addict",
+          "why_wrong": "addict 指人"
+        },
+        {
+          "word": "cooler",
+          "why_wrong": "cooler 指冷风机或冷藏箱"
+        },
+        {
+          "word": "air conditioner",
+          "why_wrong": "指空调，不是风扇"
+        }
+      ],
+      "grading": [
+        "是否答出 fan",
+        "turn on the fan",
+        "风扇义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Turn on the ____, it is boiling in here.",
+      "answer": "fan",
+      "distractors": [
+        {
+          "word": "addict",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "cooler",
+          "why_wrong": "cooler 指冷风机"
+        },
+        {
+          "word": "air conditioner",
+          "why_wrong": "air conditioner 指空调，不是风扇"
+        }
+      ],
+      "grading": [
+        "the fan",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说吊扇发出咔哒声。用 fan 写一句英文。",
+      "answer": "The ceiling fan made a clicking noise.",
+      "distractors": [],
+      "grading": [
+        "使用 fan",
+        "ceiling fan",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

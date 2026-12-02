@@ -1,0 +1,136 @@
+{
+  "headword": "fame",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这支乐队九十年代末「成名」。表示被很多人知道这一状态用哪个词？",
+      "answer": "fame",
+      "distractors": [
+        {
+          "word": "celebrity",
+          "why_wrong": "celebrity 多指名人这个人"
+        },
+        {
+          "word": "famous",
+          "why_wrong": "famous 是形容词"
+        },
+        {
+          "word": "reputation",
+          "why_wrong": "reputation 指评价好坏"
+        }
+      ],
+      "grading": [
+        "是否答出 fame",
+        "rise to fame",
+        "名气义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The band rose to ____ in the late nineties.",
+      "answer": "fame",
+      "distractors": [
+        {
+          "word": "celebrity",
+          "why_wrong": "rise to celebrity 搭配少见"
+        },
+        {
+          "word": "famous",
+          "why_wrong": "词性错误"
+        },
+        {
+          "word": "reputation",
+          "why_wrong": "语义不同"
+        }
+      ],
+      "grading": [
+        "rise to fame",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他看重名气胜过钱。用 fame 写一句英文。",
+      "answer": "He cares more about fame than money.",
+      "distractors": [],
+      "grading": [
+        "使用 fame",
+        "fame than money",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她入选了游泳「名人」堂。表示因成就而得的声誉用哪个词？",
+      "answer": "fame",
+      "distractors": [
+        {
+          "word": "celebrity",
+          "why_wrong": "hall of celebrity 不成立"
+        },
+        {
+          "word": "honour",
+          "why_wrong": "honour 指荣誉"
+        },
+        {
+          "word": "award",
+          "why_wrong": "award 指奖项"
+        }
+      ],
+      "grading": [
+        "是否答出 fame",
+        "hall of fame",
+        "声誉义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She is in the hall of ____ for swimming.",
+      "answer": "fame",
+      "distractors": [
+        {
+          "word": "celebrity",
+          "why_wrong": "固定说法是 hall of fame"
+        },
+        {
+          "word": "honour",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "award",
+          "why_wrong": "搭配不成立"
+        }
+      ],
+      "grading": [
+        "hall of fame",
+        "固定搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这座桥让它的工程师出了名。用 fame 写一句英文。",
+      "answer": "The bridge won fame for its engineer.",
+      "distractors": [],
+      "grading": [
+        "使用 fame",
+        "win fame for",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

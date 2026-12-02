@@ -1,0 +1,201 @@
+{
+  "headword": "fare",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "公交「车费」又涨了。表示乘坐交通工具付的钱用哪个词？",
+      "answer": "fare",
+      "distractors": [
+        {
+          "word": "ticket",
+          "why_wrong": "ticket 指票本身"
+        },
+        {
+          "word": "fee",
+          "why_wrong": "fee 指服务费"
+        },
+        {
+          "word": "price",
+          "why_wrong": "price 太泛"
+        }
+      ],
+      "grading": [
+        "是否答出 fare",
+        "bus fare",
+        "车费义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The bus ____ has gone up again.",
+      "answer": "fare",
+      "distractors": [
+        {
+          "word": "ticket",
+          "why_wrong": "bus ticket 指票，不指价格"
+        },
+        {
+          "word": "fee",
+          "why_wrong": "bus fee 搭配不自然"
+        },
+        {
+          "word": "price",
+          "why_wrong": "bus price 语义不符"
+        }
+      ],
+      "grading": [
+        "bus fare",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说儿童半价乘车。用 fare 写一句英文。",
+      "answer": "Children travel at half fare.",
+      "distractors": [],
+      "grading": [
+        "使用 fare",
+        "half fare",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这家酒馆午餐供应传统「饭菜」。表示某处供应的伙食用哪个词？",
+      "answer": "fare",
+      "distractors": [
+        {
+          "word": "ticket",
+          "why_wrong": "ticket 指票"
+        },
+        {
+          "word": "food",
+          "why_wrong": "food 太泛，缺“供应”意味"
+        },
+        {
+          "word": "menu",
+          "why_wrong": "menu 指菜单"
+        }
+      ],
+      "grading": [
+        "是否答出 fare",
+        "traditional fare",
+        "伙食义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The pub serves traditional ____ at lunchtime.",
+      "answer": "fare",
+      "distractors": [
+        {
+          "word": "ticket",
+          "why_wrong": "语义完全不符"
+        },
+        {
+          "word": "menu",
+          "why_wrong": "menu 指菜单本身"
+        },
+        {
+          "word": "meal",
+          "why_wrong": "meal 指一顿饭"
+        }
+      ],
+      "grading": [
+        "traditional fare",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说会议伙食通常简单但管饱。用 fare 写一句英文。",
+      "answer": "Conference fare is usually plain but filling.",
+      "distractors": [],
+      "grading": [
+        "使用 fare",
+        "conference fare",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "这个频道以轻松的晚间「节目」著称。表示节目内容用哪个词？",
+      "answer": "fare",
+      "distractors": [
+        {
+          "word": "ticket",
+          "why_wrong": "与票无关"
+        },
+        {
+          "word": "content",
+          "why_wrong": "content 更技术化"
+        },
+        {
+          "word": "programme",
+          "why_wrong": "指单个节目"
+        }
+      ],
+      "grading": [
+        "是否答出 fare",
+        "light evening fare",
+        "节目内容义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The channel is known for light evening ____.",
+      "answer": "fare",
+      "distractors": [
+        {
+          "word": "content",
+          "why_wrong": "content 偏技术用语"
+        },
+        {
+          "word": "programme",
+          "why_wrong": "指单个节目"
+        },
+        {
+          "word": "ticket",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "light evening fare",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说读者想要比度假读物更严肃的东西。用 fare 写一句英文。",
+      "answer": "Readers wanted something more serious than holiday fare.",
+      "distractors": [],
+      "grading": [
+        "使用 fare",
+        "holiday fare",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

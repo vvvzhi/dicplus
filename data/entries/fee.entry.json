@@ -1,0 +1,168 @@
+{
+  "headword": "fee",
+  "pos_forms": [
+    {
+      "form": "fees",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/fiː/",
+    "amE": "/fiː/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "money and payment",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "money paid for a service, a place on a course, or the right to enter",
+      "definition_zh": "（服务、课程、入场的）费用、费",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "entrance fee",
+          "tuition fees",
+          "a fee for",
+          "charge a fee"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The entrance fee is ten pounds.",
+          "zh": "门票费十英镑。",
+          "context": "景点"
+        },
+        {
+          "en": "University tuition fees rose again this year.",
+          "zh": "今年大学学费又涨了。",
+          "context": "教育"
+        }
+      ],
+      "chunks": [
+        "entrance fee",
+        "tuition fees",
+        "a fee for",
+        "charge a fee"
+      ],
+      "translation_type": "近义词",
+      "note": "fee 是为服务或资格付的钱（tuition fees, lawyer’s fee）；fare 是交通费；price 是商品标价；charge 是“收费”这个动作或那一笔金额。",
+      "memory": {
+        "core_image": "收据上那一行“服务费”。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "money paid to a professional person for their work",
+      "definition_zh": "（付给专业人士的）酬金、服务费",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a lawyer’s fee",
+          "consultancy fee",
+          "fee for service"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The lawyer charges a hefty fee.",
+          "zh": "这位律师收费不菲。",
+          "context": "法律"
+        },
+        {
+          "en": "Her consultancy fee is paid by the hour.",
+          "zh": "她的咨询费按小时计。",
+          "context": "商务"
+        }
+      ],
+      "chunks": [
+        "a lawyer’s fee",
+        "consultancy fee",
+        "fee for service"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是“专业人士的酬金”（a lawyer’s fee, consultancy fee），常以复数出现；salary 是固定工资，pay 是泛称。",
+      "memory": {
+        "core_image": "账单末尾那一行数字。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一张写着金额的小票。",
+    "mnemonic": {
+      "text": "fee 与古英语 feoh（牲畜、财产）同源——最早付报酬就是用牲畜。同族 fellow（合伙出资的人）、与 finance 的远亲关系。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "charge",
+        "payment",
+        "cost"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "entrance fee",
+        "tuition fee",
+        "consultancy fee"
+      ],
+      "derivatives": [
+        "fees",
+        "fee-paying"
+      ],
+      "root_affix": "古英语 feoh（牲畜、财产）"
+    },
+    "contrast": [
+      {
+        "with": "tax",
+        "sense_id": "s1",
+        "distinction": "fee 是为具体服务或资格付的钱（entrance fee, tuition fees），付了就能享受对应服务；tax 是政府强制征收的税（income tax），不直接对应某项服务。",
+        "l1_interference": "*The government raised the entrance tax to the museum.*（说门票费）-> The government raised the entrance fee to the museum."
+      },
+      {
+        "with": "fare",
+        "sense_id": "s1",
+        "distinction": "fee 用于服务、课程、入场（tuition fees, entrance fee）；fare 专指交通费用（bus fare, air fare）。坐车付 fare，上课付 fee。",
+        "l1_interference": "*The bus fee has gone up again.*（说车费）-> The bus fare has gone up again."
+      },
+      {
+        "with": "charge",
+        "sense_id": "s2",
+        "distinction": "fee 是“应付的那笔钱”（a lawyer’s fee）；charge 是“收费”这个动作或一次收费（a service charge, free of charge）。账单上写的是 charge，报价谈的是 fee。",
+        "l1_interference": "*The hotel adds a service fee of ten percent.*（账单上的服务费）-> The hotel adds a service charge of ten percent."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+3+3+3+4+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

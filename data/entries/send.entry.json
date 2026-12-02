@@ -1,16 +1,31 @@
 {
   "headword": "send",
   "pos_forms": [
-    { "form": "sent", "tag": "past" },
-    { "form": "sent", "tag": "pp" },
-    { "form": "sends", "tag": "3sg" },
-    { "form": "sending", "tag": "ing" }
+    {
+      "form": "sent",
+      "tag": "past"
+    },
+    {
+      "form": "sent",
+      "tag": "pp"
+    },
+    {
+      "form": "sends",
+      "tag": "3sg"
+    },
+    {
+      "form": "sending",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/send/",
     "amE": "/send/"
   },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "transfer and giving",
   "senses": [
     {
@@ -19,10 +34,16 @@
       "is_prototype": true,
       "definition_en": "to make something go or be taken to a place or person",
       "definition_zh": "寄、发送、派去",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["send a message", "send an email", "send sb sth"]
+        "colligation": [
+          "send a message",
+          "send an email",
+          "send sb sth"
+        ]
       },
       "examples": [
         {
@@ -36,7 +57,12 @@
           "context": "旅行"
         }
       ],
-      "chunks": ["send a message", "send an email", "send sb sth", "send for help"],
+      "chunks": [
+        "send a message",
+        "send an email",
+        "send sb sth",
+        "send for help"
+      ],
       "translation_type": "近义词",
       "note": "send 强调发出、派送，不一定保证对方收到或亲手送达；邮件、短信、包裹发出都可用 send。与 deliver 相比，deliver 更强调送达结果。",
       "memory": {
@@ -52,10 +78,24 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["dispatch", "mail", "deliver"],
-      "antonyms": ["receive", "get"],
-      "hyponyms": ["email", "post", "ship"],
-      "derivatives": ["sender", "sending"],
+      "synonyms": [
+        "dispatch",
+        "mail",
+        "deliver"
+      ],
+      "antonyms": [
+        "receive",
+        "get"
+      ],
+      "hyponyms": [
+        "email",
+        "post",
+        "ship"
+      ],
+      "derivatives": [
+        "sender",
+        "sending"
+      ],
       "root_affix": "古英语 sendan（派遣）"
     },
     "contrast": [
@@ -76,6 +116,12 @@
         "sense_id": "s1",
         "distinction": "send 和 receive 是方向相反的动作：send 是发出，receive 是收到。不能把 send 当 receive 用。",
         "l1_interference": "*I sent your email yesterday.*（想说收到）→ I received your email yesterday."
+      },
+      {
+        "with": "post",
+        "sense_id": "s1",
+        "distinction": "send 是宽泛的“寄、发、派”（send an email, send someone）；post 特指“通过邮局寄”（post a letter）。走邮政系统用 post，其余用 send。",
+        "l1_interference": "*Could you send this letter to the address on the form?*（想说要邮寄）-> Could you post this letter to the address on the form?"
       }
     ],
     "difficulty": {

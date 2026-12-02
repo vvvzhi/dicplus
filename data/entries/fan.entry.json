@@ -1,0 +1,164 @@
+{
+  "headword": "fan",
+  "pos_forms": [
+    {
+      "form": "fans",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/fæn/",
+    "amE": "/fæn/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "media and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "someone who likes a particular sport, team or performer very much",
+      "definition_zh": "（球、乐队等的）粉丝、爱好者",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a football fan",
+          "a fan of",
+          "fan base"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Thousands of fans waited outside the stadium.",
+          "zh": "成千上万的球迷等在体育场外。",
+          "context": "体育"
+        },
+        {
+          "en": "I am a big fan of her early work.",
+          "zh": "我非常喜欢她早期的作品。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a football fan",
+        "a fan of",
+        "fan base",
+        "lifelong fan"
+      ],
+      "translation_type": "近义词",
+      "note": "fan 是中性的“喜欢者”（a football fan, a fan of her work）；addict 是自嘲式的“迷”，带失控意味（a coffee addict）；enthusiast 更正式，指对某领域有钻研热情的人。",
+      "memory": {
+        "core_image": "看台上举着牌子的一群人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a machine with blades that moves air to cool or ventilate a room",
+      "definition_zh": "风扇、扇子（转动送风的装置）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "an electric fan",
+          "ceiling fan",
+          "turn on the fan"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Turn on the fan, it is boiling in here.",
+          "zh": "把风扇打开，这里热死了。",
+          "context": "日常"
+        },
+        {
+          "en": "The ceiling fan made a clicking noise.",
+          "zh": "吊扇发出咔哒声。",
+          "context": "居家"
+        }
+      ],
+      "chunks": [
+        "an electric fan",
+        "ceiling fan",
+        "turn on the fan"
+      ],
+      "translation_type": "近义词",
+      "note": "“风扇”是 fan（an electric fan, a ceiling fan）；“空调”是 air conditioner。中文“扇子”手摇的那种也叫 fan，但英文常具体说 a paper fan。",
+      "memory": {
+        "core_image": "叶片转起来，纸被吹得翻页。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一片转动的扇叶；也是举着牌子的人。",
+    "mnemonic": {
+      "text": "fan 有两个来源：风扇来自拉丁 vannus（簸箕、扬谷器）；粉丝是 fanatic（狂热者）的缩写。一个吹风，一个狂热，都带“不停转”的画面。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "supporter",
+        "admirer",
+        "enthusiast"
+      ],
+      "antonyms": [
+        "critic",
+        "opponent"
+      ],
+      "hyponyms": [
+        "football fan",
+        "ceiling fan"
+      ],
+      "derivatives": [
+        "fandom",
+        "fanatic",
+        "fanbase"
+      ],
+      "root_affix": "拉丁 vannus（簸箕）+ fanatic（狂热者）缩写"
+    },
+    "contrast": [
+      {
+        "with": "addict",
+        "sense_id": "s1",
+        "distinction": "fan 是中性的“喜欢者”（a football fan, a fan of her work）；addict 是自嘲式的“迷”，带失控、停不下来的意味（a coffee addict, a gaming addict）。说自己爱喝咖啡用 coffee addict 是自嘲，说别人就要小心。",
+        "l1_interference": "*He is a coffee fan who drinks six cups before noon.*（想说离不开咖啡）-> He is a coffee addict who drinks six cups before noon."
+      },
+      {
+        "with": "addict",
+        "sense_id": "s2",
+        "distinction": "风扇是 fan（an electric fan）；addict 指人，与电器无关。中文“风扇”和“粉丝”同形不同义，英文同形不同源，靠上下文区分。",
+        "l1_interference": "*Turn on the addict, it is boiling in here.*（说开风扇）-> Turn on the fan, it is boiling in here."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+4+3+3+3+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

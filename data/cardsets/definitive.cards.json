@@ -1,0 +1,136 @@
+{
+  "headword": "definitive",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她那本书至今仍是这个时期最「权威」的研究。表示集大成、难以超越用哪个词？",
+      "answer": "definitive",
+      "distractors": [
+        {
+          "word": "final",
+          "why_wrong": "final 只指最后一个"
+        },
+        {
+          "word": "official",
+          "why_wrong": "official 指官方的"
+        },
+        {
+          "word": "detailed",
+          "why_wrong": "detailed 指详细"
+        }
+      ],
+      "grading": [
+        "是否答出 definitive",
+        "the definitive study",
+        "权威义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Her book remains the ____ study of the period.",
+      "answer": "definitive",
+      "distractors": [
+        {
+          "word": "final",
+          "why_wrong": "the final study 指最后一项研究"
+        },
+        {
+          "word": "official",
+          "why_wrong": "official study 指官方研究"
+        },
+        {
+          "word": "detailed",
+          "why_wrong": "detailed 不含权威义"
+        }
+      ],
+      "grading": [
+        "the definitive study",
+        "定语位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这是关于这条海岸线的权威指南。用 definitive 写一句英文。",
+      "answer": "This is the definitive guide to the coast.",
+      "distractors": [],
+      "grading": [
+        "使用 definitive",
+        "the definitive guide",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我们还没得到部里的「明确」答复。表示有定论、不再反复用哪个词？",
+      "answer": "definitive",
+      "distractors": [
+        {
+          "word": "final",
+          "why_wrong": "final answer 指最终版本"
+        },
+        {
+          "word": "clear",
+          "why_wrong": "clear 只指清楚"
+        },
+        {
+          "word": "official",
+          "why_wrong": "official 指官方渠道"
+        }
+      ],
+      "grading": [
+        "是否答出 definitive",
+        "a definitive answer",
+        "定论义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We still have no ____ answer from the ministry.",
+      "answer": "definitive",
+      "distractors": [
+        {
+          "word": "final",
+          "why_wrong": "final answer 指最后提交版"
+        },
+        {
+          "word": "clear",
+          "why_wrong": "clear answer 只指清楚"
+        },
+        {
+          "word": "official",
+          "why_wrong": "official answer 指官方答复"
+        }
+      ],
+      "grading": [
+        "a definitive answer",
+        "定语位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这次扫描给出了确诊。用 definitive 写一句英文。",
+      "answer": "The scan gave a definitive diagnosis.",
+      "distractors": [],
+      "grading": [
+        "使用 definitive",
+        "a definitive diagnosis",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "fee",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「门票」费十英镑。表示为入场或服务付的钱用哪个词？",
+      "answer": "fee",
+      "distractors": [
+        {
+          "word": "fare",
+          "why_wrong": "fare 指交通费"
+        },
+        {
+          "word": "tax",
+          "why_wrong": "tax 指政府征税"
+        },
+        {
+          "word": "price",
+          "why_wrong": "price 指商品标价"
+        }
+      ],
+      "grading": [
+        "是否答出 fee",
+        "entrance fee",
+        "费用义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The entrance ____ is ten pounds.",
+      "answer": "fee",
+      "distractors": [
+        {
+          "word": "fare",
+          "why_wrong": "entrance fare 不成立"
+        },
+        {
+          "word": "tax",
+          "why_wrong": "entrance tax 语义不符"
+        },
+        {
+          "word": "price",
+          "why_wrong": "entrance price 搭配不自然"
+        }
+      ],
+      "grading": [
+        "entrance fee",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说今年大学学费又涨了。用 fee 写一句英文。",
+      "answer": "University tuition fees rose again this year.",
+      "distractors": [],
+      "grading": [
+        "使用 fees",
+        "tuition fees",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这位律师收「费」不菲。表示专业人士的酬金用哪个词？",
+      "answer": "fee",
+      "distractors": [
+        {
+          "word": "salary",
+          "why_wrong": "salary 指固定工资"
+        },
+        {
+          "word": "fare",
+          "why_wrong": "fare 指交通费"
+        },
+        {
+          "word": "tax",
+          "why_wrong": "tax 指税"
+        }
+      ],
+      "grading": [
+        "是否答出 fee",
+        "a lawyer's fee",
+        "酬金义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The lawyer charges a hefty ____.",
+      "answer": "fee",
+      "distractors": [
+        {
+          "word": "salary",
+          "why_wrong": "charges a salary 搭配错误"
+        },
+        {
+          "word": "fare",
+          "why_wrong": "fare 指车费"
+        },
+        {
+          "word": "tax",
+          "why_wrong": "tax 指税"
+        }
+      ],
+      "grading": [
+        "a hefty fee",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她的咨询费按小时计。用 fee 写一句英文。",
+      "answer": "Her consultancy fee is paid by the hour.",
+      "distractors": [],
+      "grading": [
+        "使用 fee",
+        "consultancy fee",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

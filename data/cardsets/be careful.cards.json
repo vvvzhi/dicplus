@@ -1,0 +1,136 @@
+{
+  "headword": "be careful",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「小心！」地板是湿的。表示单独成句的提醒用哪个说法？",
+      "answer": "be careful",
+      "distractors": [
+        {
+          "word": "watch",
+          "why_wrong": "watch 单独用不成立"
+        },
+        {
+          "word": "look",
+          "why_wrong": "look 指看"
+        },
+        {
+          "word": "mind",
+          "why_wrong": "mind 也可，但多用于英式"
+        }
+      ],
+      "grading": [
+        "是否答出 be careful",
+        "单独成句",
+        "提醒义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____! The floor is wet.",
+      "answer": "Be careful",
+      "distractors": [
+        {
+          "word": "Watch",
+          "why_wrong": "Watch 后必须带宾语"
+        },
+        {
+          "word": "Look",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "Care",
+          "why_wrong": "Care 不能单独这样用"
+        }
+      ],
+      "grading": [
+        "Be careful",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你提醒对方小心别吵醒孩子。用 be careful 写一句英文。",
+      "answer": "Be careful not to wake the baby.",
+      "distractors": [],
+      "grading": [
+        "使用 be careful",
+        "be careful not to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她「小心地」把每扇窗都锁好。表示陈述某人留心去做用哪个说法？",
+      "answer": "was careful",
+      "distractors": [
+        {
+          "word": "watched",
+          "why_wrong": "watched 指持续看"
+        },
+        {
+          "word": "looked",
+          "why_wrong": "looked 指看"
+        },
+        {
+          "word": "minded",
+          "why_wrong": "minded 多用于英式口语"
+        }
+      ],
+      "grading": [
+        "是否答出 was careful",
+        "be careful to do",
+        "留心义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ to lock every window.",
+      "answer": "was careful",
+      "distractors": [
+        {
+          "word": "watched",
+          "why_wrong": "watched to lock 不成立"
+        },
+        {
+          "word": "looked",
+          "why_wrong": "looked to lock 语义不同"
+        },
+        {
+          "word": "minded",
+          "why_wrong": "minded to lock 不自然"
+        }
+      ],
+      "grading": [
+        "was careful to",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他们在公开场合说话很谨慎。用 be careful 写一句英文。",
+      "answer": "They were careful about what they said in public.",
+      "distractors": [],
+      "grading": [
+        "使用 were careful",
+        "be careful about",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

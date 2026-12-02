@@ -1,0 +1,331 @@
+{
+  "headword": "post",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我昨天把合同「邮寄」出去了。表示通过邮政系统寄送用哪个词？",
+      "answer": "post",
+      "distractors": [
+        {
+          "word": "send",
+          "why_wrong": "send 更宽，不专指邮政"
+        },
+        {
+          "word": "mail",
+          "why_wrong": "mail 是美式说法"
+        },
+        {
+          "word": "deliver",
+          "why_wrong": "deliver 指投递到户"
+        }
+      ],
+      "grading": [
+        "是否答出 post",
+        "by post",
+        "邮政义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I sent the contract by ____ yesterday.",
+      "answer": "post",
+      "distractors": [
+        {
+          "word": "mail",
+          "why_wrong": "by mail 是美式说法"
+        },
+        {
+          "word": "send",
+          "why_wrong": "by send 不成立"
+        },
+        {
+          "word": "deliver",
+          "why_wrong": "by deliver 不成立"
+        }
+      ],
+      "grading": [
+        "by post",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这个村子九点前就到邮件。用 post 写一句英文。",
+      "answer": "The post arrives before nine in this village.",
+      "distractors": [],
+      "grading": [
+        "使用 post",
+        "the post arrives",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她申请了利兹的一个教「职」。表示具体的职位空缺用哪个词？",
+      "answer": "post",
+      "distractors": [
+        {
+          "word": "position",
+          "why_wrong": "position 偏编制位置"
+        },
+        {
+          "word": "job",
+          "why_wrong": "job 更口语"
+        },
+        {
+          "word": "work",
+          "why_wrong": "work 不可数"
+        }
+      ],
+      "grading": [
+        "是否答出 post",
+        "apply for a post",
+        "职位义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She applied for a teaching ____ in Leeds.",
+      "answer": "post",
+      "distractors": [
+        {
+          "word": "position",
+          "why_wrong": "position 也可，但此处偏招聘用语"
+        },
+        {
+          "word": "work",
+          "why_wrong": "a work 不成立"
+        },
+        {
+          "word": "employ",
+          "why_wrong": "词性错误"
+        }
+      ],
+      "grading": [
+        "a teaching post",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他九月上任。用 post 写一句英文。",
+      "answer": "He took up the post in September.",
+      "distractors": [],
+      "grading": [
+        "使用 post",
+        "take up the post",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "她那篇关于罢工的「帖子」被转了一万次。表示网上发布的内容用哪个词？",
+      "answer": "post",
+      "distractors": [
+        {
+          "word": "article",
+          "why_wrong": "article 指成篇文章"
+        },
+        {
+          "word": "message",
+          "why_wrong": "message 指发给某人的信息"
+        },
+        {
+          "word": "note",
+          "why_wrong": "note 指便条"
+        }
+      ],
+      "grading": [
+        "是否答出 post",
+        "a post on",
+        "帖子义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Her ____ about the strike got ten thousand shares.",
+      "answer": "post",
+      "distractors": [
+        {
+          "word": "article",
+          "why_wrong": "article 偏正式长文"
+        },
+        {
+          "word": "message",
+          "why_wrong": "message 指定向发送"
+        },
+        {
+          "word": "note",
+          "why_wrong": "note 指便条"
+        }
+      ],
+      "grading": [
+        "her post",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说他一小时后删了那条动态。用 post 写一句英文。",
+      "answer": "He deleted the post an hour later.",
+      "distractors": [],
+      "grading": [
+        "使用 post",
+        "delete the post",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "他「发」了一张街道被淹的照片。表示在网上发布用哪个词？",
+      "answer": "posted",
+      "distractors": [
+        {
+          "word": "published",
+          "why_wrong": "published 更正式"
+        },
+        {
+          "word": "uploaded",
+          "why_wrong": "uploaded 只指上传文件"
+        },
+        {
+          "word": "sent",
+          "why_wrong": "sent 指定向发送"
+        }
+      ],
+      "grading": [
+        "是否答出 posted",
+        "post a photo",
+        "发帖义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "He ____ a photo of the flooded street.",
+      "answer": "posted",
+      "distractors": [
+        {
+          "word": "published",
+          "why_wrong": "published 语域过正式"
+        },
+        {
+          "word": "uploaded",
+          "why_wrong": "uploaded 只指上传"
+        },
+        {
+          "word": "sent",
+          "why_wrong": "sent 指发送给人"
+        }
+      ],
+      "grading": [
+        "posted",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "场景：你提醒对方不要在网上发布个人信息。用 post 写一句英文。",
+      "answer": "Do not post personal details online.",
+      "distractors": [],
+      "grading": [
+        "使用 post",
+        "post details online",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s5",
+      "prompt": "能把这个「寄」到表上的地址吗？表示投进邮政系统用哪个词？",
+      "answer": "post",
+      "distractors": [
+        {
+          "word": "send",
+          "why_wrong": "send 更宽泛"
+        },
+        {
+          "word": "deliver",
+          "why_wrong": "deliver 指投递到户"
+        },
+        {
+          "word": "carry",
+          "why_wrong": "carry 指搬运"
+        }
+      ],
+      "grading": [
+        "是否答出 post",
+        "post sth to sb",
+        "寄送义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s5",
+      "prompt": "Could you ____ this to the address on the form?",
+      "answer": "post",
+      "distractors": [
+        {
+          "word": "send",
+          "why_wrong": "send 也可，但此处强调邮政"
+        },
+        {
+          "word": "deliver",
+          "why_wrong": "deliver to 指送到"
+        },
+        {
+          "word": "carry",
+          "why_wrong": "carry 指搬运"
+        }
+      ],
+      "grading": [
+        "post sth to",
+        "及物动词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s5",
+      "prompt": "场景：你说他被派往德国两年。用 post 写一句英文。",
+      "answer": "He was posted to Germany for two years.",
+      "distractors": [],
+      "grading": [
+        "使用 posted",
+        "be posted to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

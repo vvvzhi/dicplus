@@ -1,0 +1,214 @@
+{
+  "headword": "fare",
+  "pos_forms": [
+    {
+      "form": "fares",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/feə/",
+    "amE": "/fer/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B1"
+  },
+  "semantic_field": "money and payment",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the money you pay to travel on a bus, train or plane",
+      "definition_zh": "车费、票价（乘坐公交、火车、飞机的钱）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "bus fare",
+          "pay the fare",
+          "half fare",
+          "fare increase"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The bus fare has gone up again.",
+          "zh": "公交车费又涨了。",
+          "context": "日常"
+        },
+        {
+          "en": "Children travel at half fare.",
+          "zh": "儿童半价乘车。",
+          "context": "交通"
+        }
+      ],
+      "chunks": [
+        "bus fare",
+        "pay the fare",
+        "half fare",
+        "fare increase"
+      ],
+      "translation_type": "近义词",
+      "note": "fare 是“乘车的钱”（bus fare, air fare）；ticket 是“票”本身。你付 fare 买 ticket：问多少钱用 How much is the fare?，问在哪买用 Where can I buy a ticket?",
+      "memory": {
+        "core_image": "投币箱里那一把零钱。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the type of food served in a particular place or at a particular event",
+      "definition_zh": "（某处供应的）饭菜、伙食",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "traditional fare",
+          "pub fare",
+          "simple fare"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The pub serves traditional fare at lunchtime.",
+          "zh": "这家酒馆午餐供应传统饭菜。",
+          "context": "餐饮"
+        },
+        {
+          "en": "Conference fare is usually plain but filling.",
+          "zh": "会议伙食通常简单但管饱。",
+          "context": "会议"
+        }
+      ],
+      "chunks": [
+        "traditional fare",
+        "pub fare",
+        "simple fare"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是书面语，指“某处供应的饭菜”（pub fare, traditional fare），不指具体的某道菜；food 更中性、更宽。",
+      "memory": {
+        "core_image": "黑板上用粉笔写的今日菜单。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the range of things offered in a film, book, TV schedule or similar",
+      "definition_zh": "（节目、作品的）内容、题材",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "TV fare",
+          "light fare",
+          "children’s fare"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The channel is known for light evening fare.",
+          "zh": "这个频道以轻松的晚间节目著称。",
+          "context": "电视"
+        },
+        {
+          "en": "Readers wanted something more serious than holiday fare.",
+          "zh": "读者想要比度假读物更严肃的东西。",
+          "context": "出版"
+        }
+      ],
+      "chunks": [
+        "TV fare",
+        "light fare",
+        "children’s fare"
+      ],
+      "translation_type": "无对应词",
+      "note": "这一义项是把 fare 从“饭菜”引申到“内容、题材”（TV fare, light fare），中文没有单词对应，只能说“节目内容”。",
+      "memory": {
+        "core_image": "一份排得满满的节目单。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一张车票；也是一桌饭菜。",
+    "mnemonic": {
+      "text": "fare 与“旅行”同源（古英语 faran：行走）：出门要付的钱是车费；一路上吃的东西是伙食；再引申为端上来的“内容”。同族 farewell（一路平安）、wayfarer（旅人）。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "ticket price",
+        "food",
+        "charge"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "bus fare",
+        "air fare",
+        "pub fare"
+      ],
+      "derivatives": [
+        "farewell",
+        "wayfarer"
+      ],
+      "root_affix": "古英语 faran（行走、旅行）"
+    },
+    "contrast": [
+      {
+        "with": "ticket",
+        "sense_id": "s1",
+        "distinction": "fare 是“乘车的钱”（bus fare, air fare）；ticket 是“票”这张凭证。你付 fare 买 ticket：How much is the fare? 问价格，Where can I buy a ticket? 问在哪买。",
+        "l1_interference": "*How much is the ticket to London by train?*（问票价）-> How much is the fare to London by train?"
+      },
+      {
+        "with": "ticket",
+        "sense_id": "s2",
+        "distinction": "fare 的“伙食”义（pub fare, traditional fare）与票无关；ticket 没有这个意思。菜单上写 “traditional fare” 不是“传统票”。",
+        "l1_interference": "*The pub serves traditional tickets at lunchtime.*（说传统饭菜）-> The pub serves traditional fare at lunchtime."
+      },
+      {
+        "with": "fee",
+        "sense_id": "s1",
+        "distinction": "fare 专指交通费用（bus fare, taxi fare）；fee 指为某项服务或进入某处付的钱（entrance fee, lawyer’s fee）。坐车付 fare，看医生付 fee。",
+        "l1_interference": "*The entrance fare to the museum is ten pounds.*（门票费）-> The entrance fee to the museum is ten pounds."
+      },
+      {
+        "with": "series",
+        "sense_id": "s3",
+        "distinction": "fare 作“内容”义是不可数的整体定位（light evening fare, children’s fare）；series 是可数的“系列节目或剧集”（a new series, the third series）。说“频道以轻松内容著称”用 fare，说“今晚开播新系列”用 series。",
+        "l1_interference": "*The channel is known for light evening series, not news.*（说整体内容定位）-> The channel is known for light evening fare, not news."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(4+3+4+3+4+3)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

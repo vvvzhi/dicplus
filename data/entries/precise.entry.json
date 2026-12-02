@@ -1,0 +1,165 @@
+{
+  "headword": "precise",
+  "pos_forms": [
+    {
+      "form": "more precise",
+      "tag": "comp"
+    },
+    {
+      "form": "most precise",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/prɪˈsaɪs/",
+    "amE": "/prɪˈsaɪs/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "exact and correct, with every detail stated clearly and nothing vague",
+      "definition_zh": "精确的、确切的（细节清楚、不含糊）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "n/a",
+        "colligation": [
+          "precise figures",
+          "to be precise",
+          "at that precise moment"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Can you give me the precise figures?",
+          "zh": "能给我确切的数字吗？",
+          "context": "商务"
+        },
+        {
+          "en": "It was ten past three, to be precise.",
+          "zh": "确切地说是三点十分。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "precise figures",
+        "to be precise",
+        "at that precise moment"
+      ],
+      "translation_type": "近义词",
+      "note": "precise 强调“说得清楚、不含糊”（precise figures, to be precise）；accurate 强调“贴近真实”（accurate figures）；exact 强调“一模一样、分毫不差”。",
+      "memory": {
+        "core_image": "卡尺夹住零件，读数到百分位。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "careful and exact in the way something is done or described",
+      "definition_zh": "（动作、描述）精细的、一丝不苟的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "n/a",
+        "colligation": [
+          "precise movements",
+          "a precise description",
+          "precise instructions"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The surgeon’s movements were slow and precise.",
+          "zh": "外科医生的动作又慢又准。",
+          "context": "医疗"
+        },
+        {
+          "en": "She gave precise instructions for the experiment.",
+          "zh": "她把实验步骤交代得一丝不苟。",
+          "context": "科研"
+        }
+      ],
+      "chunks": [
+        "precise movements",
+        "a precise description",
+        "precise instructions"
+      ],
+      "translation_type": "近义词",
+      "note": "修饰动作与说明时 precise 指“每个步骤都不含糊”（precise instructions）；careful 只强调用心，不保证细到每一步。",
+      "memory": {
+        "core_image": "一张写满步骤、每步都编号的说明纸。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "刀口切在画好的那条线上。",
+    "mnemonic": {
+      "text": "pre-（预先）+ cise（拉丁 caedere：切）→ 预先切得整整齐齐：精确的。同族 precision、precisely；同族的 decide、scissors 也都是“切”。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "exact",
+        "accurate",
+        "strict"
+      ],
+      "antonyms": [
+        "vague",
+        "rough",
+        "approximate"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "precision",
+        "precisely",
+        "imprecise"
+      ],
+      "root_affix": "拉丁 caedere（切）"
+    },
+    "contrast": [
+      {
+        "with": "accurate",
+        "sense_id": "s1",
+        "distinction": "precise 强调“说得清楚、细到具体数值”（precise figures, to be precise）；accurate 强调“贴近真实”（accurate figures）。可以说 accurate but not precise（都在靶心附近但散得开）。",
+        "l1_interference": "*The machine can make accurate cuts to a tenth of a millimetre.*（强调精细度）-> The machine can make precise cuts to a tenth of a millimetre."
+      },
+      {
+        "with": "strict",
+        "sense_id": "s2",
+        "distinction": "precise 修饰动作与说明，指“每步都不含糊”（precise instructions）；strict 修饰人或规则，指“要求严、不许通融”（a strict teacher, strict rules）。说明写得细用 precise，管得严用 strict。",
+        "l1_interference": "*The teacher gave us strict instructions about the format.*（想说服要求细致）-> The teacher gave us precise instructions about the format."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(4+1+5+3+3+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
