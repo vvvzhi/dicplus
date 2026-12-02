@@ -1,0 +1,136 @@
+{
+  "headword": "lasting",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "那次旅行给她留下了「难忘」的印象。表示长久留存用哪个词？",
+      "answer": "lasting",
+      "distractors": [
+        {
+          "word": "permanent",
+          "why_wrong": "permanent 指永远不变，语气过强"
+        },
+        {
+          "word": "temporary",
+          "why_wrong": "temporary 指临时的"
+        },
+        {
+          "word": "long",
+          "why_wrong": "long 指长度或时长，不修饰印象"
+        }
+      ],
+      "grading": [
+        "是否答出 lasting",
+        "a lasting impression",
+        "持久义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The trip left a ____ impression on her.",
+      "answer": "lasting",
+      "distractors": [
+        {
+          "word": "permanent",
+          "why_wrong": "a permanent impression 搭配不自然"
+        },
+        {
+          "word": "long",
+          "why_wrong": "a long impression 搭配不成立"
+        },
+        {
+          "word": "temporary",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "a lasting impression",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说老师的话对他影响很深。用 lasting 写一句英文。",
+      "answer": "His teacher’s words had a lasting effect on him.",
+      "distractors": [],
+      "grading": [
+        "使用 lasting",
+        "a lasting effect",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "双方都希望实现「持久」和平。表示能长久维持用哪个词？",
+      "answer": "lasting",
+      "distractors": [
+        {
+          "word": "permanent",
+          "why_wrong": "permanent peace 语气过强"
+        },
+        {
+          "word": "temporary",
+          "why_wrong": "temporary 指临时的"
+        },
+        {
+          "word": "long",
+          "why_wrong": "long peace 搭配不自然"
+        }
+      ],
+      "grading": [
+        "是否答出 lasting",
+        "a lasting peace",
+        "长久义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We need a ____ solution, not a quick fix.",
+      "answer": "lasting",
+      "distractors": [
+        {
+          "word": "permanent",
+          "why_wrong": "a permanent solution 语气更绝对"
+        },
+        {
+          "word": "long",
+          "why_wrong": "a long solution 搭配不成立"
+        },
+        {
+          "word": "temporary",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "a lasting solution",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这段关系需要双方长期投入。用 lasting 写一句英文。",
+      "answer": "A lasting relationship takes effort from both sides.",
+      "distractors": [],
+      "grading": [
+        "使用 lasting",
+        "a lasting relationship",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

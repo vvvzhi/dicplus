@@ -1,0 +1,201 @@
+{
+  "headword": "contract",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "签字前仔细读一遍「合同」。表示有法律效力的文书用哪个词？",
+      "answer": "contract",
+      "distractors": [
+        {
+          "word": "agreement",
+          "why_wrong": "agreement 不一定有法律形式"
+        },
+        {
+          "word": "treaty",
+          "why_wrong": "treaty 是国家间的条约"
+        },
+        {
+          "word": "deal",
+          "why_wrong": "deal 偏口语，指交易"
+        }
+      ],
+      "grading": [
+        "是否答出 contract",
+        "sign a contract 搭配",
+        "合同义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company broke the ____ and had to pay.",
+      "answer": "contract",
+      "distractors": [
+        {
+          "word": "agreement",
+          "why_wrong": "break an agreement 也可，但法律赔偿用 contract"
+        },
+        {
+          "word": "treaty",
+          "why_wrong": "treaty 是国家间的"
+        },
+        {
+          "word": "deal",
+          "why_wrong": "break a deal 偏口语"
+        }
+      ],
+      "grading": [
+        "break a contract 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说自己刚和公司签了两年合同。用 contract 写一句英文。",
+      "answer": "I have just signed a two-year contract with the company.",
+      "distractors": [],
+      "grading": [
+        "使用 contract",
+        "sign a contract",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "金属冷却时会「收缩」。表示体积变小用哪个词？",
+      "answer": "contract",
+      "distractors": [
+        {
+          "word": "shrink",
+          "why_wrong": "shrink 多指布料缩水，更口语"
+        },
+        {
+          "word": "reduce",
+          "why_wrong": "reduce 是及物“减少”，不表自缩"
+        },
+        {
+          "word": "narrow",
+          "why_wrong": "narrow 指变窄"
+        }
+      ],
+      "grading": [
+        "是否答出 contract",
+        "metal contracts 搭配",
+        "收缩义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The economy ____ by two percent last year.",
+      "answer": "contracted",
+      "distractors": [
+        {
+          "word": "shrank",
+          "why_wrong": "shrank 多用于具体物体"
+        },
+        {
+          "word": "reduced",
+          "why_wrong": "reduced 需带宾语"
+        },
+        {
+          "word": "narrowed",
+          "why_wrong": "narrowed 指变窄"
+        }
+      ],
+      "grading": [
+        "the economy contracted",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说天冷时金属会缩。用 contract 写一句英文。",
+      "answer": "Metal contracts when the temperature drops.",
+      "distractors": [],
+      "grading": [
+        "使用 contract",
+        "contract when cold",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "他在国外工作时「染上」了疟疾。表示感染重病用哪个词？",
+      "answer": "contract",
+      "distractors": [
+        {
+          "word": "catch",
+          "why_wrong": "catch 多用于日常小病"
+        },
+        {
+          "word": "infect",
+          "why_wrong": "infect 是“传染给别人”"
+        },
+        {
+          "word": "carry",
+          "why_wrong": "carry 指携带病毒"
+        }
+      ],
+      "grading": [
+        "是否答出 contract",
+        "contract malaria 搭配",
+        "染病义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He ____ malaria while working abroad.",
+      "answer": "contracted",
+      "distractors": [
+        {
+          "word": "caught",
+          "why_wrong": "caught malaria 也可，但此处考正式用词"
+        },
+        {
+          "word": "infected",
+          "why_wrong": "infected 需带宾语或被动"
+        },
+        {
+          "word": "carried",
+          "why_wrong": "carried 指携带"
+        }
+      ],
+      "grading": [
+        "contract a disease",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说这种病毒可通过脏水感染。用 contract 写一句英文。",
+      "answer": "The virus can be contracted through dirty water.",
+      "distractors": [],
+      "grading": [
+        "使用 contracted",
+        "be contracted through",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

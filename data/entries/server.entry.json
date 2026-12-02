@@ -1,0 +1,164 @@
+{
+  "headword": "server",
+  "pos_forms": [
+    {
+      "form": "servers",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈsɜːvə(r)/",
+    "amE": "/ˈsɜːrvər/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "computers and technology",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a computer that stores data and provides services to other computers",
+      "definition_zh": "服务器（存储数据、为其他计算机提供服务的电脑）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a web server",
+          "the server is down",
+          "on the server"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The website is hosted on a server in Frankfurt.",
+          "zh": "这个网站托管在法兰克福的一台服务器上。",
+          "context": "科技"
+        },
+        {
+          "en": "The server went down at midnight.",
+          "zh": "服务器在午夜宕机了。",
+          "context": "运维"
+        }
+      ],
+      "chunks": [
+        "a web server",
+        "the server is down",
+        "on the server",
+        "a mail server"
+      ],
+      "translation_type": "近义词",
+      "note": "server 与 client 相对：client 发出请求，server 提供数据与服务；口语里“服务器挂了”说 the server is down。",
+      "memory": {
+        "core_image": "机房里一排闪着绿灯的机柜。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person who brings food and drinks to customers in a restaurant",
+      "definition_zh": "（餐厅）服务员、侍者",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a waiter/server",
+          "ask the server",
+          "the server brought"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The server brought us the wrong dish.",
+          "zh": "服务员给我们上错了菜。",
+          "context": "餐厅"
+        },
+        {
+          "en": "She works as a server at weekends.",
+          "zh": "她周末做服务员。",
+          "context": "兼职"
+        }
+      ],
+      "chunks": [
+        "the server brought",
+        "ask the server",
+        "work as a server"
+      ],
+      "translation_type": "近义词",
+      "note": "server 在美式英语里指餐厅服务员，性别中立；英式多说 waiter/waitress。中文“服务员”在美式餐厅就说 server。",
+      "memory": {
+        "core_image": "端着两盘菜穿过餐厅的那个人。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一方提供、另一方索取。",
+    "mnemonic": {
+      "text": "serve（服务）+ -er（人/物）→ 提供服务的一方：服务器；餐厅里端菜的人也叫 server。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "host",
+        "waiter",
+        "waitress"
+      ],
+      "antonyms": [
+        "client",
+        "customer"
+      ],
+      "hyponyms": [
+        "web server",
+        "mail server"
+      ],
+      "derivatives": [
+        "serve",
+        "service",
+        "server-side"
+      ],
+      "root_affix": "拉丁 servire（服务）"
+    },
+    "contrast": [
+      {
+        "with": "client",
+        "sense_id": "s1",
+        "distinction": "client 是发出请求、取用服务的一方（the client side）；server 是提供数据和服务的另一方。请求从 client 发往 server，回应反向。",
+        "l1_interference": "*The request is sent from the server to the client, and the client answers.*（方向说反）-> The request is sent from the client to the server, and the server answers."
+      },
+      {
+        "with": "waiter",
+        "sense_id": "s2",
+        "distinction": "server 是美式说法，性别中立，餐厅通用；waiter 是英式常见说法，传统上指男性，女性用 waitress。",
+        "l1_interference": "*We asked the waitress for the bill; in American English you would say the waitress too.*（美式更中性）-> We asked the server for the bill; in American English you would say the server."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+2+3+4+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

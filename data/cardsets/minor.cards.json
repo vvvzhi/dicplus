@@ -1,0 +1,201 @@
+{
+  "headword": "minor",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他在车祸中受了「轻」伤。表示伤情不严重用哪个词？",
+      "answer": "minor",
+      "distractors": [
+        {
+          "word": "small",
+          "why_wrong": "small 指尺寸小，不表伤情轻重"
+        },
+        {
+          "word": "little",
+          "why_wrong": "little 带感情色彩，不用于报告"
+        },
+        {
+          "word": "slight",
+          "why_wrong": "slight 也可，但报告常用 minor"
+        }
+      ],
+      "grading": [
+        "是否答出 minor",
+        "minor injuries 搭配",
+        "轻微义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He suffered ____ injuries in the crash.",
+      "answer": "minor",
+      "distractors": [
+        {
+          "word": "small",
+          "why_wrong": "small injuries 搭配不自然"
+        },
+        {
+          "word": "little",
+          "why_wrong": "little injuries 搭配不成立"
+        },
+        {
+          "word": "short",
+          "why_wrong": "short injuries 语义不符"
+        }
+      ],
+      "grading": [
+        "minor injuries 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说只是轻伤，不用住院。用 minor 写一句英文。",
+      "answer": "It was a minor injury, so he did not stay in hospital.",
+      "distractors": [],
+      "grading": [
+        "使用 minor",
+        "a minor injury",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她在这部电影里演的是个「小」角色。表示次要的用哪个词？",
+      "answer": "minor",
+      "distractors": [
+        {
+          "word": "small",
+          "why_wrong": "small role 会被理解成戏份时长短"
+        },
+        {
+          "word": "little",
+          "why_wrong": "little role 搭配不自然"
+        },
+        {
+          "word": "short",
+          "why_wrong": "short role 语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 minor",
+        "a minor role 搭配",
+        "次要义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We made a few ____ changes to the plan.",
+      "answer": "minor",
+      "distractors": [
+        {
+          "word": "small",
+          "why_wrong": "small changes 也可，但不表重要性"
+        },
+        {
+          "word": "little",
+          "why_wrong": "a few little changes 搭配不自然"
+        },
+        {
+          "word": "short",
+          "why_wrong": "short changes 语义不符"
+        }
+      ],
+      "grading": [
+        "minor changes 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说只改了几个小地方，主体不变。用 minor 写一句英文。",
+      "answer": "Only minor changes were made; the main design stays the same.",
+      "distractors": [],
+      "grading": [
+        "使用 minor",
+        "minor changes",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "法律禁止向「未成年人」售酒。表示未成年的法律术语用哪个词？",
+      "answer": "minor",
+      "distractors": [
+        {
+          "word": "major",
+          "why_wrong": "major 指成年人"
+        },
+        {
+          "word": "child",
+          "why_wrong": "child 是日常说法，不是法律术语"
+        },
+        {
+          "word": "teenager",
+          "why_wrong": "teenager 指十几岁的人，非法律概念"
+        }
+      ],
+      "grading": [
+        "是否答出 minor",
+        "sale to minors",
+        "未成年义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The law bans the sale of alcohol to ____.",
+      "answer": "minors",
+      "distractors": [
+        {
+          "word": "majors",
+          "why_wrong": "majors 指成年人"
+        },
+        {
+          "word": "children",
+          "why_wrong": "children 不是法律术语"
+        },
+        {
+          "word": "teenagers",
+          "why_wrong": "teenagers 范围不同"
+        }
+      ],
+      "grading": [
+        "to minors 搭配",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说未成年人签合同需要监护人。用 minor 写一句英文。",
+      "answer": "A minor needs a guardian to sign a contract.",
+      "distractors": [],
+      "grading": [
+        "使用 minor",
+        "a minor 作主语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

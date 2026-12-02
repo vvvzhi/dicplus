@@ -1,0 +1,163 @@
+{
+  "headword": "consistency",
+  "pos_forms": [
+    {
+      "form": "consistencies",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kənˈsɪstənsi/",
+    "amE": "/kənˈsɪstənsi/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the quality of always behaving or happening in the same way",
+      "definition_zh": "一贯性、前后一致（总是同样的做法或标准）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "consistency of approach",
+          "with consistency",
+          "lack consistency"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Parents need consistency when they set rules.",
+          "zh": "家长定规矩要前后一致。",
+          "context": "育儿"
+        },
+        {
+          "en": "His results show remarkable consistency.",
+          "zh": "他的成绩表现出惊人的稳定性。",
+          "context": "体育"
+        }
+      ],
+      "chunks": [
+        "consistency of approach",
+        "lack consistency",
+        "with consistency",
+        "remarkable consistency"
+      ],
+      "translation_type": "近义词",
+      "note": "consistency 指“自身前后一贯”（consistency of approach）；agreement 指“两套数据彼此相符”，方向不同。",
+      "memory": {
+        "core_image": "同一条线画到底、没有跳格。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the thickness or firmness of a liquid or soft substance",
+      "definition_zh": "（液体、糊状物的）稠度、浓度",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "the consistency of the sauce",
+          "thin consistency",
+          "a thick consistency"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Add water until the sauce reaches the right consistency.",
+          "zh": "加水直到酱汁达到合适的稠度。",
+          "context": "烹饪"
+        },
+        {
+          "en": "The mixture should have a thick consistency.",
+          "zh": "这个混合物应该浓稠。",
+          "context": "烹饪"
+        }
+      ],
+      "chunks": [
+        "the consistency of the sauce",
+        "a thick consistency",
+        "a thin consistency",
+        "reach the right consistency"
+      ],
+      "translation_type": "近义词",
+      "note": "讲酱汁、水泥的“稠度”用 consistency，是物理性质；thickness 只讲厚度，不能替代。",
+      "memory": {
+        "core_image": "勺子舀起来、缓缓滴落的那股糊。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "同一条线，从头到尾都不偏。",
+    "mnemonic": {
+      "text": "consist（由……构成、保持一致）+ -ency（名词）→ 各部分始终合得上：一贯性；质地均匀就是稠度。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "steadiness",
+        "uniformity",
+        "thickness"
+      ],
+      "antonyms": [
+        "inconsistency",
+        "variation",
+        "irregularity"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "consistent",
+        "consistently",
+        "inconsistency"
+      ],
+      "root_affix": "拉丁 consistere（站在一起、保持）"
+    },
+    "contrast": [
+      {
+        "with": "agreement",
+        "sense_id": "s1",
+        "distinction": "consistency 是“自身前后一贯、不矛盾”（consistency of style）；agreement 是“两方或多套数据彼此相符”（in agreement with earlier studies）。",
+        "l1_interference": "*The results show great agreement with each other over the three years.*（想说自身一贯）-> The results show great consistency over the three years."
+      },
+      {
+        "with": "thickness",
+        "sense_id": "s2",
+        "distinction": "consistency 指酱汁、水泥等“稠度、软硬程度”（a thick consistency）；thickness 指物体的“厚度”（the thickness of the wall），不指流动性。",
+        "l1_interference": "*Add water until the sauce reaches the right thickness.*（想说稠度）-> Add water until the sauce reaches the right consistency."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 2,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.4,
+      "initial_difficulty": 4.3,
+      "derivation": "mean=(5+2+6+3+3+3)/6=3.67 → D0=1+0.9×3.67=4.30；S0=2.5×e^(-0.35×1.67)=1.40d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

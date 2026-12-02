@@ -1,0 +1,136 @@
+{
+  "headword": "server",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这个网站托管在法兰克福的一台「服务器」上。表示提供数据的计算机用哪个词？",
+      "answer": "server",
+      "distractors": [
+        {
+          "word": "client",
+          "why_wrong": "client 是发出请求的一方"
+        },
+        {
+          "word": "host",
+          "why_wrong": "host 指托管方，不指机器"
+        },
+        {
+          "word": "browser",
+          "why_wrong": "browser 是浏览器"
+        }
+      ],
+      "grading": [
+        "是否答出 server",
+        "on a server 搭配",
+        "服务器义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ went down at midnight.",
+      "answer": "server",
+      "distractors": [
+        {
+          "word": "client",
+          "why_wrong": "the client went down 指客户端"
+        },
+        {
+          "word": "browser",
+          "why_wrong": "browser 不会 go down"
+        },
+        {
+          "word": "host",
+          "why_wrong": "host 指托管方"
+        }
+      ],
+      "grading": [
+        "the server is down",
+        "技术语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说网站挂了，是服务器的问题。用 server 写一句英文。",
+      "answer": "The website is down; it is a server problem.",
+      "distractors": [],
+      "grading": [
+        "使用 server",
+        "server problem",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「服务员」给我们上错了菜。美式餐厅里表示服务员用哪个词？",
+      "answer": "server",
+      "distractors": [
+        {
+          "word": "waiter",
+          "why_wrong": "waiter 是英式说法，传统指男性"
+        },
+        {
+          "word": "client",
+          "why_wrong": "client 是顾客"
+        },
+        {
+          "word": "host",
+          "why_wrong": "host 是领位员"
+        }
+      ],
+      "grading": [
+        "是否答出 server",
+        "the server brought",
+        "服务员义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She works as a ____ at weekends.",
+      "answer": "server",
+      "distractors": [
+        {
+          "word": "client",
+          "why_wrong": "client 是顾客"
+        },
+        {
+          "word": "host",
+          "why_wrong": "host 是领位员"
+        },
+        {
+          "word": "customer",
+          "why_wrong": "customer 是顾客"
+        }
+      ],
+      "grading": [
+        "work as a server",
+        "美式用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说有问题可以叫服务员。用 server 写一句英文。",
+      "answer": "If you need anything, just ask the server.",
+      "distractors": [],
+      "grading": [
+        "使用 server",
+        "ask the server",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

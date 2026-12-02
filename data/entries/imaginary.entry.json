@@ -1,0 +1,157 @@
+{
+  "headword": "imaginary",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪˈmædʒɪnəri/",
+    "amE": "/ɪˈmædʒɪneri/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "mind and thinking",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "existing only in someone’s mind and not real",
+      "definition_zh": "想象中的、虚构的（只存在于头脑里，不是真的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "an imaginary friend",
+          "an imaginary world",
+          "purely imaginary"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Her daughter has an imaginary friend called Lily.",
+          "zh": "她女儿有个叫莉莉的假想朋友。",
+          "context": "育儿"
+        },
+        {
+          "en": "The fear was purely imaginary.",
+          "zh": "那种恐惧完全是想象出来的。",
+          "context": "心理"
+        }
+      ],
+      "chunks": [
+        "an imaginary friend",
+        "an imaginary world",
+        "purely imaginary",
+        "an imaginary line"
+      ],
+      "translation_type": "近义词",
+      "note": "imaginary 是“虚构的、不存在的”（an imaginary friend）；imaginative 是“有想象力的”（an imaginative child），褒贬与所指完全不同。",
+      "memory": {
+        "core_image": "孩子对着空椅子说话的那个“朋友”。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not existing in the real world but used in mathematics or maps",
+      "definition_zh": "（数学、地图上）虚的、假想的（为计算或标注而设）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "an imaginary number",
+          "an imaginary line",
+          "the imaginary axis"
+        ]
+      },
+      "examples": [
+        {
+          "en": "An imaginary number involves the square root of minus one.",
+          "zh": "虚数涉及负一的平方根。",
+          "context": "数学"
+        },
+        {
+          "en": "The equator is an imaginary line around the earth.",
+          "zh": "赤道是环绕地球的一条假想线。",
+          "context": "地理"
+        }
+      ],
+      "chunks": [
+        "an imaginary number",
+        "an imaginary line",
+        "the imaginary axis"
+      ],
+      "translation_type": "近义词",
+      "note": "数学的 imaginary number 是固定术语“虚数”；地理的 imaginary line 指“假想线”，都不是“有想象力”。",
+      "memory": {
+        "core_image": "地图上那条谁也没踩过的虚线。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "只在脑子里成立、摸不到的东西。",
+    "mnemonic": {
+      "text": "imagine（想象）+ -ary（与……有关的）→ 只在想象里的：虚构的。注意与 imaginative（有想象力的）区分。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "unreal",
+        "fictional",
+        "made-up"
+      ],
+      "antonyms": [
+        "real",
+        "actual",
+        "genuine"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "imagine",
+        "imagination",
+        "imaginative"
+      ],
+      "root_affix": "拉丁 imaginarius（想象的）"
+    },
+    "contrast": [
+      {
+        "with": "imaginative",
+        "sense_id": "s1",
+        "distinction": "imaginary 是“虚构的、不存在的”（an imaginary friend）；imaginative 是“有想象力的、别出心裁的”（an imaginative child），一个说真假，一个说能力。",
+        "l1_interference": "*Her daughter has an imaginative friend who lives in the garden.*（想说虚构的朋友）-> Her daughter has an imaginary friend who lives in the garden."
+      },
+      {
+        "with": "fictional",
+        "sense_id": "s2",
+        "distinction": "imaginary 指“某人脑中的、不真实的”（an imaginary illness）；fictional 指“小说影视里虚构的角色或地点”（a fictional town），是作品设定。",
+        "l1_interference": "*Sherlock Holmes lives at an imaginary address in London.*（小说人物）-> Sherlock Holmes lives at a fictional address in London."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(5+1+5+3+5+2)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

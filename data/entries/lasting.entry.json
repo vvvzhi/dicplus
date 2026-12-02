@@ -1,0 +1,156 @@
+{
+  "headword": "lasting",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈlɑːstɪŋ/",
+    "amE": "/ˈlæstɪŋ/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "time and frequency",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "continuing for a long time and not forgotten",
+      "definition_zh": "持久的、难忘的（影响、印象长久留存）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "a lasting impression",
+          "a lasting effect",
+          "leave a lasting mark"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The trip left a lasting impression on her.",
+          "zh": "那次旅行给她留下了难忘的印象。",
+          "context": "旅行"
+        },
+        {
+          "en": "The war had a lasting effect on the region.",
+          "zh": "战争对该地区有持久的影响。",
+          "context": "历史"
+        }
+      ],
+      "chunks": [
+        "a lasting impression",
+        "a lasting effect",
+        "leave a lasting mark",
+        "a lasting memory"
+      ],
+      "translation_type": "近义词",
+      "note": "lasting 修饰影响、印象时指“过了很久还在”（a lasting impression）；permanent 指“永远不会变”，语气更绝对。",
+      "memory": {
+        "core_image": "多年后还挂在墙上的那张合影。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "continuing to exist or work for a long time",
+      "definition_zh": "持久的、能长久维持的（和平、关系、解决方案）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "a lasting peace",
+          "a lasting solution",
+          "a lasting relationship"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Both sides hope for a lasting peace.",
+          "zh": "双方都希望实现持久和平。",
+          "context": "新闻"
+        },
+        {
+          "en": "We need a lasting solution, not a quick fix.",
+          "zh": "我们需要长久的解决办法，不是临时应付。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "a lasting peace",
+        "a lasting solution",
+        "a lasting relationship"
+      ],
+      "translation_type": "近义词",
+      "note": "lasting 修饰和平、方案时指“能维持很久”，但仍可能改变；permanent 是“永久、不打算再变”，承诺更强。",
+      "memory": {
+        "core_image": "一根用了很多年也没松的榫头。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "时间过去很久，痕迹还在。",
+    "mnemonic": {
+      "text": "last（持续）+ -ing（……的）→ 一直持续下去的：持久的。last 作动词就是“持续”。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "enduring",
+        "durable",
+        "long-lasting"
+      ],
+      "antonyms": [
+        "brief",
+        "short-lived",
+        "temporary"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "last",
+        "lastingly"
+      ],
+      "root_affix": "古英语 lǣstan（持续、跟随）"
+    },
+    "contrast": [
+      {
+        "with": "permanent",
+        "sense_id": "s1",
+        "distinction": "lasting 是“持续时间长”（a lasting impression），不排除以后变淡；permanent 是“预计永远不变”（permanent damage），语气绝对。",
+        "l1_interference": "*The accident left him with lasting damage to his spine.*（想说不可逆）-> The accident left him with permanent damage to his spine."
+      },
+      {
+        "with": "temporary",
+        "sense_id": "s2",
+        "distinction": "lasting 指“能维持很久”（a lasting peace）；temporary 指“有期限、会结束”（a temporary job）。一个强调久，一个强调短。",
+        "l1_interference": "*They signed a temporary peace that both sides hope will never end.*（想说长久和平）-> They signed a lasting peace that both sides hope will never end."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(5+1+4+4+3+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

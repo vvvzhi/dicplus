@@ -1,0 +1,136 @@
+{
+  "headword": "imaginary",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她女儿有个「假想」朋友叫莉莉。表示虚构、不存在用哪个词？",
+      "answer": "imaginary",
+      "distractors": [
+        {
+          "word": "imaginative",
+          "why_wrong": "imaginative 指有想象力的"
+        },
+        {
+          "word": "fictional",
+          "why_wrong": "fictional 指小说影视里的"
+        },
+        {
+          "word": "unreal",
+          "why_wrong": "unreal 口语中多表“不真实感”"
+        }
+      ],
+      "grading": [
+        "是否答出 imaginary",
+        "an imaginary friend",
+        "虚构义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Her daughter has an ____ friend called Lily.",
+      "answer": "imaginary",
+      "distractors": [
+        {
+          "word": "imaginative",
+          "why_wrong": "an imaginative friend 指有想象力的朋友"
+        },
+        {
+          "word": "fictional",
+          "why_wrong": "fictional friend 搭配少见"
+        },
+        {
+          "word": "unreal",
+          "why_wrong": "an unreal friend 搭配不自然"
+        }
+      ],
+      "grading": [
+        "an imaginary friend",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说那种恐惧完全是想象出来的。用 imaginary 写一句英文。",
+      "answer": "The fear was purely imaginary; nothing was there.",
+      "distractors": [],
+      "grading": [
+        "使用 imaginary",
+        "purely imaginary",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "赤道是环绕地球的一条「假想」线。表示为标注而设的虚拟线用哪个词？",
+      "answer": "imaginary",
+      "distractors": [
+        {
+          "word": "imaginative",
+          "why_wrong": "imaginative 指有想象力的"
+        },
+        {
+          "word": "fictional",
+          "why_wrong": "fictional 指小说设定的"
+        },
+        {
+          "word": "invisible",
+          "why_wrong": "invisible 指看不见但存在"
+        }
+      ],
+      "grading": [
+        "是否答出 imaginary",
+        "an imaginary line",
+        "假想线义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The equator is an ____ line around the earth.",
+      "answer": "imaginary",
+      "distractors": [
+        {
+          "word": "imaginative",
+          "why_wrong": "an imaginative line 搭配不成立"
+        },
+        {
+          "word": "invisible",
+          "why_wrong": "an invisible line 指看不见的线"
+        },
+        {
+          "word": "fictional",
+          "why_wrong": "a fictional line 搭配不自然"
+        }
+      ],
+      "grading": [
+        "an imaginary line",
+        "地理语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说虚数在工程里很有用。用 imaginary 写一句英文。",
+      "answer": "Imaginary numbers are useful in electrical engineering.",
+      "distractors": [],
+      "grading": [
+        "使用 imaginary",
+        "imaginary numbers",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
