@@ -1,0 +1,107 @@
+{
+  "headword": "faction",
+  "pos_forms": [
+    {
+      "form": "factions",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈfækʃn/",
+    "amE": "/ˈfækʃn/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "groups and collectives",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a small group within a larger group, especially in politics, that has different ideas from the rest",
+      "definition_zh": "派系、小集团（组织内部主张不同的一伙人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a rival faction",
+          "split into factions",
+          "the moderate faction"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The party split into two factions.",
+          "zh": "这个党分裂成两个派系。",
+          "context": "政治"
+        },
+        {
+          "en": "A rival faction blocked the deal.",
+          "zh": "一个对立派系拦下了这笔交易。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "a rival faction",
+        "split into factions",
+        "the moderate faction"
+      ],
+      "translation_type": "近义词",
+      "note": "faction 是组织内部因主张不同而分出的一伙人，常带内斗意味（rival faction, split into factions）；tendency 作「派别」是较中性的思想倾向，多用于欧陆政党语境。",
+      "memory": {
+        "core_image": "同一张长桌，两边的人各自凑近耳语。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "同一张长桌，两边的人各自凑近耳语。",
+    "mnemonic": {
+      "text": "faction 与 fact（事实）、factory（工厂）同出拉丁 facere（做）——原指「一伙做事的人」，后来专指党内抱团的那一拨。同族 factious（好结党倾轧的）。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "factious"
+      ],
+      "root_affix": "拉丁 factio（一伙做事的人），源于 facere（做）"
+    },
+    "contrast": [
+      {
+        "with": "tendency",
+        "sense_id": "s1",
+        "distinction": "faction 是组织内部实际抱团的一伙人，带内斗意味（rival faction, split into factions）；tendency 作「派别」偏中性的思想流派，多用于欧陆政党的思想分野。说「党内两派争权」用 faction，说「党内有两种思潮」用 tendency。",
+        "l1_interference": "*The party split into two tendencies, each fighting for control of the money.*（说争权的两伙人）-> The party split into two factions, each fighting for control of the money."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4,
+      "derivation": "mean=(5+3+4+3+4+1)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/faction"
+    ],
+    "uncertain_fields": []
+  }
+}

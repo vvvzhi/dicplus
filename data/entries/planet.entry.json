@@ -1,0 +1,107 @@
+{
+  "headword": "planet",
+  "pos_forms": [
+    {
+      "form": "planets",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈplænɪt/",
+    "amE": "/ˈplænɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "space and astronomy",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a large round object in space that moves around a star and does not produce its own light",
+      "definition_zh": "行星（绕恒星运行、自己不发光的大天体）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "the planet Mars",
+          "planets around a star",
+          "save the planet"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Mars is a planet that moves around the sun.",
+          "zh": "火星是绕太阳运行的行星。",
+          "context": "科普"
+        },
+        {
+          "en": "Earth is the only planet with life as far as we know.",
+          "zh": "就我们所知，地球是唯一有生命的行星。",
+          "context": "科学"
+        }
+      ],
+      "chunks": [
+        "the planet Mars",
+        "planets around a star",
+        "save the planet"
+      ],
+      "translation_type": "近义词",
+      "note": "planet 自己不发光，绕恒星转（Mars is a planet）；star 自己发光（the sun is a star）。口语里都叫「星」，天文学上必须分开。",
+      "memory": {
+        "core_image": "一条椭圆轨道上，一颗暗球绕着亮球转。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一条椭圆轨道上，一颗暗球绕着亮球转。",
+    "mnemonic": {
+      "text": "planet 来自希腊 planētēs（漫游者）——古人看它在星空中「走来走去」，不像其他星固定。会走的是行星，不动的是恒星。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "planetary"
+      ],
+      "root_affix": "希腊 planētēs（漫游者）"
+    },
+    "contrast": [
+      {
+        "with": "star",
+        "sense_id": "s1",
+        "distinction": "planet 自己不发光，绕恒星运行（Mars is a planet）；star 自己发光发热（the sun is a star）。中文口语把天上亮的都叫「星」，英文必须分：晚上看到的多是 star，望远镜里那个圆面是 planet。",
+        "l1_interference": "*Mars is a star that moves around the sun.*（说行星）-> Mars is a planet that moves around the sun."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+3+3+2+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/planet"
+    ],
+    "uncertain_fields": []
+  }
+}

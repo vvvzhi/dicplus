@@ -1,0 +1,166 @@
+{
+  "headword": "painting",
+  "pos_forms": [
+    {
+      "form": "paintings",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈpeɪntɪŋ/",
+    "amE": "/ˈpeɪntɪŋ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "art and representation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a work of art made with colours on canvas or paper",
+      "definition_zh": "画作（用颜料画的，油画、水彩等）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "an oil painting",
+          "a painting by Monet",
+          "hang a painting"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The museum owns a painting by Monet.",
+          "zh": "博物馆藏有一幅莫奈的画。",
+          "context": "艺术"
+        },
+        {
+          "en": "There is an oil painting above the fireplace.",
+          "zh": "壁炉上方挂着一幅油画。",
+          "context": "居家"
+        }
+      ],
+      "chunks": [
+        "an oil painting",
+        "a painting by Monet",
+        "a watercolour painting"
+      ],
+      "translation_type": "近义词",
+      "note": "painting 是用颜料上色的作品（油画、水彩），可数；只用线条画的是 drawing。中文一个「画」字盖住两者，英文按用不用颜料分。",
+      "memory": {
+        "core_image": "画架上那块涂满颜色的画布。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the art or activity of making works with colours, studied or done as a skill",
+      "definition_zh": "绘画（作为艺术门类或技艺，不可数）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "study painting",
+          "a painting class",
+          "the art of painting"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She is studying painting at art school.",
+          "zh": "她在那所艺术学校学绘画。",
+          "context": "教育"
+        },
+        {
+          "en": "Painting has always been his way of relaxing.",
+          "zh": "绘画一直是他放松的方式。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "study painting",
+        "a painting class",
+        "the art of painting"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项指「绘画」这门艺术，不可数、不加冠词（study painting）；指具体一幅作品时可数（a painting）。",
+      "memory": {
+        "core_image": "画室里一排画架，人人低头在画。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "画架上那块涂满颜色的画布。",
+    "mnemonic": {
+      "text": "paint（涂颜料）+ -ing → 涂出来的东西。既然动词是「涂」，-ing 的形式自然带颜料：painting 是颜料画，drawing 是线条画。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "picture"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "oil painting",
+        "watercolour"
+      ],
+      "derivatives": [],
+      "root_affix": "paint（涂颜料）+ -ing（名词）"
+    },
+    "contrast": [
+      {
+        "with": "drawing",
+        "sense_id": "s1",
+        "distinction": "painting 用颜料上色（油画、水彩），drawing 用铅笔、钢笔这类线条，不上色或少上色。美术馆里那块厚厚的画布是 painting，速写本上那张是 drawing。",
+        "l1_interference": "*She made a beautiful drawing with oil colours.*（用了油画颜料）-> She made a beautiful painting with oil colours."
+      },
+      {
+        "with": "picture",
+        "sense_id": "s1",
+        "distinction": "painting 只指颜料画出来的作品；picture 泛称一切图像，包括照片和印刷图。画册里翻拍那幅油画的那一页是 picture，画本身是 painting。",
+        "l1_interference": "*This is a painting of the museum taken last summer.*（说照片）-> This is a picture of the museum taken last summer."
+      },
+      {
+        "with": "picture",
+        "sense_id": "s2",
+        "distinction": "作不可数名词指「绘画」这门技艺的只有 painting（study painting, a painting class）；picture 永远是可数的具体图像，不能指门类。",
+        "l1_interference": "*She is studying picture at art school.*（说学绘画）-> She is studying painting at art school."
+      },
+      {
+        "with": "drawing",
+        "sense_id": "s2",
+        "distinction": "painting 作为技艺指用颜料的绘画；drawing 作为技艺指用线条的素描。课表上的「绘画课」和「素描课」是两门课，英文也分 painting class 与 drawing class。",
+        "l1_interference": "*He teaches drawing with watercolours at the studio.*（教的是水彩）-> He teaches painting with watercolours at the studio."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+4+3+2+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

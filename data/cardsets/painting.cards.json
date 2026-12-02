@@ -1,0 +1,136 @@
+{
+  "headword": "painting",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「博物馆藏有一幅莫奈的画。」用颜料画的作品用哪个名词？",
+      "answer": "painting",
+      "distractors": [
+        {
+          "word": "drawing",
+          "why_wrong": "drawing 是线条画，不含油画"
+        },
+        {
+          "word": "picture",
+          "why_wrong": "picture 太泛，也可指照片"
+        },
+        {
+          "word": "poster",
+          "why_wrong": "poster 是印刷海报"
+        }
+      ],
+      "grading": [
+        "是否答出 painting",
+        "a painting by Monet",
+        "画作义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The museum owns a ____ by Monet.",
+      "answer": "painting",
+      "distractors": [
+        {
+          "word": "drawing",
+          "why_wrong": "莫奈此作是油画"
+        },
+        {
+          "word": "picture",
+          "why_wrong": "此处指具体画作，用 painting 更准"
+        },
+        {
+          "word": "poster",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "painting",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说壁炉上方挂着一幅油画。用 painting 写一句英文。",
+      "answer": "There is an oil painting above the fireplace.",
+      "distractors": [],
+      "grading": [
+        "an oil painting",
+        "there is 句型",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她在那所艺术学校学绘画。」指绘画这门技艺用哪个名词？",
+      "answer": "painting",
+      "distractors": [
+        {
+          "word": "picture",
+          "why_wrong": "picture 是可数的具体图像"
+        },
+        {
+          "word": "drawing",
+          "why_wrong": "drawing 指线条素描技艺"
+        },
+        {
+          "word": "art",
+          "why_wrong": "art 是艺术总称，太宽"
+        }
+      ],
+      "grading": [
+        "是否答出 painting",
+        "study painting",
+        "门类义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She is studying ____ at art school.",
+      "answer": "painting",
+      "distractors": [
+        {
+          "word": "picture",
+          "why_wrong": "picture 不指学科"
+        },
+        {
+          "word": "drawing",
+          "why_wrong": "那是素描，不是绘画"
+        },
+        {
+          "word": "art",
+          "why_wrong": "art 太泛，不指具体门类"
+        }
+      ],
+      "grading": [
+        "studying painting",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说绘画一直是他放松的方式。用 painting 写一句英文。",
+      "answer": "Painting has always been his way of relaxing.",
+      "distractors": [],
+      "grading": [
+        "Painting 作主语",
+        "现在完成时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

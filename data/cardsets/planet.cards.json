@@ -1,0 +1,71 @@
+{
+  "headword": "planet",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「火星是绕太阳运行的行星。」自己不发光、绕恒星转的天体用哪个名词？",
+      "answer": "planet",
+      "distractors": [
+        {
+          "word": "star",
+          "why_wrong": "star 自己发光，如太阳"
+        },
+        {
+          "word": "moon",
+          "why_wrong": "moon 绕行星转，不绕恒星"
+        },
+        {
+          "word": "comet",
+          "why_wrong": "comet 是拖着尾巴的彗星"
+        }
+      ],
+      "grading": [
+        "是否答出 planet",
+        "moves around the sun",
+        "行星义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Mars is a ____ that moves around the sun.",
+      "answer": "planet",
+      "distractors": [
+        {
+          "word": "star",
+          "why_wrong": "star 自己发光，火星不是"
+        },
+        {
+          "word": "moon",
+          "why_wrong": "moon 绕行星转"
+        },
+        {
+          "word": "comet",
+          "why_wrong": "comet 是彗星"
+        }
+      ],
+      "grading": [
+        "planet",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说地球是唯一有生命的行星。用 planet 写一句英文。",
+      "answer": "Earth is the only planet with life as far as we know.",
+      "distractors": [],
+      "grading": [
+        "the only planet with life",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

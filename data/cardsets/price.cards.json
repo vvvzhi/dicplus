@@ -1,0 +1,201 @@
+{
+  "headword": "price",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这辆车的价格太高了。」买东西要付多少钱用哪个名词？",
+      "answer": "price",
+      "distractors": [
+        {
+          "word": "prize",
+          "why_wrong": "prize 是比赛赢来的奖品"
+        },
+        {
+          "word": "charge",
+          "why_wrong": "charge 是服务方收取的费用"
+        },
+        {
+          "word": "fee",
+          "why_wrong": "fee 是入场、课程这类服务费"
+        }
+      ],
+      "grading": [
+        "是否答出 price",
+        "the price of",
+        "价格义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ of this car is too high.",
+      "answer": "price",
+      "distractors": [
+        {
+          "word": "prize",
+          "why_wrong": "prize 是奖品，不指价钱"
+        },
+        {
+          "word": "charge",
+          "why_wrong": "charge 不与 of this car 搭配"
+        },
+        {
+          "word": "fee",
+          "why_wrong": "fee 指服务费"
+        }
+      ],
+      "grading": [
+        "price",
+        "the price of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说价格里包含早餐。用 price 写一句英文。",
+      "answer": "The price includes breakfast.",
+      "distractors": [],
+      "grading": [
+        "The price includes",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他为成名付出了很大代价。」为得到某物而承受的东西用哪个名词？",
+      "answer": "price",
+      "distractors": [
+        {
+          "word": "charge",
+          "why_wrong": "charge 只指实际收取的费用"
+        },
+        {
+          "word": "fee",
+          "why_wrong": "fee 是服务费，无代价义"
+        },
+        {
+          "word": "cost",
+          "why_wrong": "cost 指成本，不是这里的固定搭配"
+        }
+      ],
+      "grading": [
+        "是否答出 price",
+        "pay a price for",
+        "代价义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "That is the ____ we pay for progress.",
+      "answer": "price",
+      "distractors": [
+        {
+          "word": "charge",
+          "why_wrong": "charge 无抽象代价义"
+        },
+        {
+          "word": "fee",
+          "why_wrong": "fee 指服务费"
+        },
+        {
+          "word": "prize",
+          "why_wrong": "prize 是奖品"
+        }
+      ],
+      "grading": [
+        "the price we pay for",
+        "固定搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他为成名付出了很大代价。用 price 写一句英文。",
+      "answer": "He paid a high price for his fame.",
+      "distractors": [],
+      "grading": [
+        "paid a high price for",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「这双鞋标价八十英镑。」给商品定价、贴价签用哪个动词？",
+      "answer": "priced",
+      "distractors": [
+        {
+          "word": "charged",
+          "why_wrong": "charge 是向人收钱，不是标价"
+        },
+        {
+          "word": "cost",
+          "why_wrong": "cost 的主语是商品，不表定价"
+        },
+        {
+          "word": "paid",
+          "why_wrong": "pay 是付款，不是标价"
+        }
+      ],
+      "grading": [
+        "是否答出 priced",
+        "be priced at",
+        "定价义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The shoes are ____ at eighty pounds.",
+      "answer": "priced",
+      "distractors": [
+        {
+          "word": "charged",
+          "why_wrong": "charge 要接收钱的对象"
+        },
+        {
+          "word": "cost",
+          "why_wrong": "cost 不用于被动此句型"
+        },
+        {
+          "word": "paid",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "are priced at",
+        "被动",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说店里所有东西都标价过高。用 price 写一句英文。",
+      "answer": "Everything in the shop is priced too high.",
+      "distractors": [],
+      "grading": [
+        "is priced too high",
+        "被动",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

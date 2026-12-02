@@ -1,0 +1,136 @@
+{
+  "headword": "picture",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她在墙上挂了一张全家福。」泛指照片、图画用哪个名词？",
+      "answer": "picture",
+      "distractors": [
+        {
+          "word": "drawing",
+          "why_wrong": "drawing 只用线条画，不含照片"
+        },
+        {
+          "word": "painting",
+          "why_wrong": "painting 指颜料画的作品"
+        },
+        {
+          "word": "plan",
+          "why_wrong": "plan 指平面图或计划"
+        }
+      ],
+      "grading": [
+        "是否答出 picture",
+        "a picture of",
+        "图像义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She hung a ____ of her family on the wall.",
+      "answer": "picture",
+      "distractors": [
+        {
+          "word": "drawing",
+          "why_wrong": "照片不能叫 drawing"
+        },
+        {
+          "word": "painting",
+          "why_wrong": "全家福不是颜料画"
+        },
+        {
+          "word": "plan",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "a picture of",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说用手机拍了张日落。用 picture 写一句英文（拍照的固定搭配）。",
+      "answer": "He took a picture of the sunset with his phone.",
+      "distractors": [],
+      "grading": [
+        "took a picture of",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我能想象你戴那顶帽子站在那儿的样子。」在脑中浮现画面用哪个动词？",
+      "answer": "picture",
+      "distractors": [
+        {
+          "word": "think",
+          "why_wrong": "think 只有想法，没有画面"
+        },
+        {
+          "word": "see",
+          "why_wrong": "see 是眼睛真看见"
+        },
+        {
+          "word": "look",
+          "why_wrong": "look 是目光投向，不含想象"
+        }
+      ],
+      "grading": [
+        "是否答出 picture",
+        "picture sb doing sth",
+        "想象义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I can ____ you standing there in that hat.",
+      "answer": "picture",
+      "distractors": [
+        {
+          "word": "think",
+          "why_wrong": "think 不接 sb doing 表想象"
+        },
+        {
+          "word": "see",
+          "why_wrong": "此处不是真看见"
+        },
+        {
+          "word": "look",
+          "why_wrong": "look 不用于此句型"
+        }
+      ],
+      "grading": [
+        "picture",
+        "接 sb doing",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说试着想象一百年前的景象。用 picture 写一句英文。",
+      "answer": "Try to picture the scene as it was a hundred years ago.",
+      "distractors": [],
+      "grading": [
+        "picture the scene",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

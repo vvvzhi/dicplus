@@ -1,0 +1,136 @@
+{
+  "headword": "prescription",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「医生给我开了一张药方。」凭它到药房取药用哪个名词？",
+      "answer": "prescription",
+      "distractors": [
+        {
+          "word": "recipe",
+          "why_wrong": "recipe 是做菜的食谱"
+        },
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是付款收据"
+        },
+        {
+          "word": "invoice",
+          "why_wrong": "invoice 是商业发票"
+        }
+      ],
+      "grading": [
+        "是否答出 prescription",
+        "write a prescription",
+        "处方义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The doctor wrote me a ____ for the medicine.",
+      "answer": "prescription",
+      "distractors": [
+        {
+          "word": "recipe",
+          "why_wrong": "recipe 指食谱"
+        },
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是收据"
+        },
+        {
+          "word": "invoice",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "a prescription for",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这种药必须有处方才能买。用 prescription 写一句英文。",
+      "answer": "You need a prescription to buy this medicine.",
+      "distractors": [],
+      "grading": [
+        "need a prescription",
+        "不定式表目的",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这份报告给出了一套改革方案。」比喻专家开出的对策用哪个名词？",
+      "answer": "prescription",
+      "distractors": [
+        {
+          "word": "recipe",
+          "why_wrong": "recipe 偏口语，多指成败配方"
+        },
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是收据"
+        },
+        {
+          "word": "description",
+          "why_wrong": "description 是描述，不是方案"
+        }
+      ],
+      "grading": [
+        "是否答出 prescription",
+        "a prescription for reform",
+        "对策义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The report offers a ____ for reform.",
+      "answer": "prescription",
+      "distractors": [
+        {
+          "word": "recipe",
+          "why_wrong": "此处语域偏正式"
+        },
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是收据"
+        },
+        {
+          "word": "description",
+          "why_wrong": "description 只描述，不给方案"
+        }
+      ],
+      "grading": [
+        "a prescription for",
+        "正式语域",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说减税不是包治百病的方子。用 prescription 写一句英文。",
+      "answer": "Tax cuts are not a prescription for every problem.",
+      "distractors": [],
+      "grading": [
+        "a prescription for",
+        "否定句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

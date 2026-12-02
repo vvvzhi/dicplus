@@ -1,0 +1,102 @@
+{
+  "headword": "no one",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈnəʊ wʌn/",
+    "amE": "/ˈnoʊ wʌn/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "quantifier polarity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "pron.",
+      "is_prototype": true,
+      "definition_en": "not a single person; used as the subject to say that nobody does or knows something",
+      "definition_zh": "没有人、谁也不（只指人，作主语）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "no one knows",
+          "no one else",
+          "no one in the room"
+        ]
+      },
+      "examples": [
+        {
+          "en": "No one knew the answer.",
+          "zh": "没有人知道答案。",
+          "context": "课堂"
+        },
+        {
+          "en": "No one in the room said a word.",
+          "zh": "屋里没有一个人说话。",
+          "context": "叙事"
+        }
+      ],
+      "chunks": [
+        "no one knows",
+        "no one else",
+        "no one in the room"
+      ],
+      "translation_type": "近义词",
+      "note": "no one 只指人，后面不接 of（*no one of them* 错，要说 none of them）；作主语时谓语用单数（No one knows）。写成 no-one 也对，但 noone 不成立。",
+      "memory": {
+        "core_image": "教室里举起的手，一只也没有。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "教室里举起的手，一只也没有。",
+    "mnemonic": {
+      "text": "no + one（一个人）→ 连一个人都没有。既然含着 no，句子里不能再加 not：*No one didn’t come* 是双重否定。要接 of 就换成 none。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "none"
+      ],
+      "antonyms": [
+        "everyone"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "no（没有）+ one（一个人）"
+    },
+    "contrast": [
+      {
+        "with": "none",
+        "sense_id": "s1",
+        "distinction": "no one 只指人，后面不能接 of（*no one of the students* 错）；none 人物皆可，且正是接 of 的那个（none of the students）。中文「没有人」两种都能译，看后面有没有 of。",
+        "l1_interference": "*No one of the students passed.*（后面有 of）-> None of the students passed."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+3+3+4+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

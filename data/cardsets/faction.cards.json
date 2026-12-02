@@ -1,0 +1,71 @@
+{
+  "headword": "faction",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这个党分裂成两个派系。」组织内主张不同、抱成一团的一伙人用哪个名词？",
+      "answer": "factions",
+      "distractors": [
+        {
+          "word": "tendencies",
+          "why_wrong": "tendency 偏思想流派，不含争权"
+        },
+        {
+          "word": "sections",
+          "why_wrong": "section 指部门或段落"
+        },
+        {
+          "word": "branches",
+          "why_wrong": "branch 指分支机构"
+        }
+      ],
+      "grading": [
+        "是否答出 factions",
+        "split into factions",
+        "派系义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The party split into two ____.",
+      "answer": "factions",
+      "distractors": [
+        {
+          "word": "tendencies",
+          "why_wrong": "此处指争权的两伙人"
+        },
+        {
+          "word": "sections",
+          "why_wrong": "section 指部门或段落"
+        },
+        {
+          "word": "branches",
+          "why_wrong": "branch 指分支机构"
+        }
+      ],
+      "grading": [
+        "factions",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说一个对立派系拦下了这笔交易。用 faction 写一句英文。",
+      "answer": "A rival faction blocked the deal.",
+      "distractors": [],
+      "grading": [
+        "A rival faction",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

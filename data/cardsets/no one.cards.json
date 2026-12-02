@@ -1,0 +1,71 @@
+{
+  "headword": "no one",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「没有人知道答案。」表示一个（人）也没有、作主语用哪个说法？",
+      "answer": "No one",
+      "distractors": [
+        {
+          "word": "None",
+          "why_wrong": "none 后面才接 of"
+        },
+        {
+          "word": "Nothing",
+          "why_wrong": "nothing 指物，不指人"
+        },
+        {
+          "word": "Nobody of",
+          "why_wrong": "nobody 后不接 of"
+        }
+      ],
+      "grading": [
+        "是否答出 No one",
+        "只指人",
+        "主语用法"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ knew the answer.",
+      "answer": "No one",
+      "distractors": [
+        {
+          "word": "None",
+          "why_wrong": "none 作主语少见，且此处指人不自然"
+        },
+        {
+          "word": "Nothing",
+          "why_wrong": "nothing 不能作 know 的主语"
+        },
+        {
+          "word": "Anyone",
+          "why_wrong": "anyone 是任何人，语义相反"
+        }
+      ],
+      "grading": [
+        "No one",
+        "谓语用单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说没有一个人来开会。用 no one 写一句英文。",
+      "answer": "No one came to the meeting.",
+      "distractors": [],
+      "grading": [
+        "No one came",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

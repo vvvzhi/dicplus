@@ -1,0 +1,136 @@
+{
+  "headword": "wrinkle",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她笑起来眼角有细细的纹路。」皮肤上慢慢形成的细纹用哪个名词？",
+      "answer": "wrinkles",
+      "distractors": [
+        {
+          "word": "lines",
+          "why_wrong": "lines 泛指线条，不专指皮肤细纹"
+        },
+        {
+          "word": "creases",
+          "why_wrong": "crease 多指衣服烫出的折痕"
+        },
+        {
+          "word": "folds",
+          "why_wrong": "fold 指折起来的一道，不是细纹"
+        }
+      ],
+      "grading": [
+        "是否答出 wrinkles",
+        "fine wrinkles",
+        "皮肤纹路义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There are fine ____ around her eyes.",
+      "answer": "wrinkles",
+      "distractors": [
+        {
+          "word": "creases",
+          "why_wrong": "crease 是烫出的折痕"
+        },
+        {
+          "word": "folds",
+          "why_wrong": "fold 指折层，不是细纹"
+        },
+        {
+          "word": "lines",
+          "why_wrong": "此处固定用 wrinkles 更准"
+        }
+      ],
+      "grading": [
+        "wrinkles",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这件衬衫洗完全是褶。用 wrinkle 写一句英文。",
+      "answer": "The shirt came out of the wash covered in wrinkles.",
+      "distractors": [],
+      "grading": [
+        "covered in wrinkles",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「听到这个问题，他皱起了眉头。」表示眉头皱起用哪个动词？",
+      "answer": "wrinkled",
+      "distractors": [
+        {
+          "word": "screwed",
+          "why_wrong": "screw up 是把整张脸挤到一起"
+        },
+        {
+          "word": "folded",
+          "why_wrong": "fold 指把东西折起来"
+        },
+        {
+          "word": "crumpled",
+          "why_wrong": "crumple 指揉皱纸或布"
+        }
+      ],
+      "grading": [
+        "是否答出 wrinkled",
+        "wrinkle one’s brow",
+        "皱眉义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ his brow at the question.",
+      "answer": "wrinkled",
+      "distractors": [
+        {
+          "word": "screwed",
+          "why_wrong": "搭配 brow 不用 screw up"
+        },
+        {
+          "word": "folded",
+          "why_wrong": "fold 不与 brow 搭配"
+        },
+        {
+          "word": "crumpled",
+          "why_wrong": "crumple 不用于眉头"
+        }
+      ],
+      "grading": [
+        "wrinkled",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她闻到那味道皱起了鼻子。用 wrinkle 写一句英文。",
+      "answer": "She wrinkled her nose at the smell.",
+      "distractors": [],
+      "grading": [
+        "wrinkled her nose",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

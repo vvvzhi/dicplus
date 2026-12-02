@@ -1,0 +1,71 @@
+{
+  "headword": "ordeal",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「人质讲述了他们的遭遇。」一段漫长而极痛苦的经历用哪个名词？",
+      "answer": "ordeal",
+      "distractors": [
+        {
+          "word": "trial",
+          "why_wrong": "trial 语气轻，多指日常磨难"
+        },
+        {
+          "word": "adventure",
+          "why_wrong": "adventure 带刺激，不含痛苦"
+        },
+        {
+          "word": "incident",
+          "why_wrong": "incident 只是事件，不含煎熬"
+        }
+      ],
+      "grading": [
+        "是否答出 ordeal",
+        "go through an ordeal",
+        "磨难义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The hostages spoke about their ____.",
+      "answer": "ordeal",
+      "distractors": [
+        {
+          "word": "trial",
+          "why_wrong": "此处语气应更重"
+        },
+        {
+          "word": "adventure",
+          "why_wrong": "adventure 不含痛苦义"
+        },
+        {
+          "word": "incident",
+          "why_wrong": "incident 只是事件"
+        }
+      ],
+      "grading": [
+        "ordeal",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这趟旅程对全家是一场折磨。用 ordeal 写一句英文。",
+      "answer": "The journey was a real ordeal for the whole family.",
+      "distractors": [],
+      "grading": [
+        "a real ordeal for",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
