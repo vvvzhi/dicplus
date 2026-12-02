@@ -1,0 +1,157 @@
+{
+  "headword": "bribery",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈbraɪbəri/",
+    "amE": "/ˈbraɪbəri/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "crime and corruption",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the crime of giving money or gifts to someone in power to make them act in your favour",
+      "definition_zh": "行贿、贿赂（给掌权者钱物换取决定的罪行）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "bribery and corruption",
+          "accused of bribery",
+          "bribery charges"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Two officials were arrested on bribery charges.",
+          "zh": "两名官员因受贿指控被捕。",
+          "context": "新闻"
+        },
+        {
+          "en": "The company has a zero-tolerance policy on bribery.",
+          "zh": "公司对贿赂零容忍。",
+          "context": "合规"
+        }
+      ],
+      "chunks": [
+        "bribery and corruption",
+        "accused of bribery",
+        "bribery charges",
+        "bribery scandal"
+      ],
+      "translation_type": "近义词",
+      "note": "bribery 是不可数的罪名，指“给钱换决定”这个行为（bribery charges）；具体那笔钱或礼物是 bribe（take a bribe）。中文“行贿”和“受贿”英文统称 bribery，具体方向要看上下文。",
+      "memory": {
+        "core_image": "信封塞进抽屉的那只手。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the practice of using money or gifts to get unfair advantages, seen as a system",
+      "definition_zh": "贿赂之风、买通的做法（作为一种普遍现象）",
+      "register": [
+        "贬"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "endemic bribery",
+          "petty bribery",
+          "fight bribery"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Petty bribery is still common at checkpoints.",
+          "zh": "检查站的“小意思”仍然普遍。",
+          "context": "报道"
+        },
+        {
+          "en": "They promised to wipe out bribery in the tax office.",
+          "zh": "他们承诺清除税务局的贿赂之风。",
+          "context": "政治"
+        }
+      ],
+      "chunks": [
+        "petty bribery",
+        "endemic bribery",
+        "wipe out bribery"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项不指某一笔交易，而指“风气、普遍做法”，常带 petty / endemic 这类修饰；指单次行为用 s1，指那笔钱用 bribe。",
+      "memory": {
+        "core_image": "排队时人人手里都捏着一个信封。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个装满现金的信封推过桌面。",
+    "mnemonic": {
+      "text": "bribe（贿赂）+ -ery（行为、集合）→ 贿赂这种行为。同族 bribe、bribed；注意 bribe 可数（a bribe），bribery 不可数。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "corruption",
+        "kickbacks",
+        "payoffs"
+      ],
+      "antonyms": [
+        "integrity",
+        "honesty"
+      ],
+      "hyponyms": [
+        "petty bribery"
+      ],
+      "derivatives": [
+        "bribe",
+        "bribed"
+      ],
+      "root_affix": "古法语 bribe（施舍的面包屑）"
+    },
+    "contrast": [
+      {
+        "with": "lobbying",
+        "sense_id": "s1",
+        "distinction": "bribery 是给钱给物换决定，属犯罪（bribery charges）；lobbying 是合法地说服：摆论据、给数据、拉关系（lobbying for a tax cut）。中文“打点”偏 bribery，绝不能译成 lobbying。",
+        "l1_interference": "*The firm was charged with lobbying after handing the minister an envelope of cash.*（想说是行贿）-> The firm was charged with bribery after handing the minister an envelope of cash."
+      },
+      {
+        "with": "corruption",
+        "sense_id": "s2",
+        "distinction": "bribery 专指“用钱物换决定”这一种行为；corruption 范围更大，还包括挪用公款、任人唯亲、吃空饷等一切滥用职权。bribery 是 corruption 的一种。",
+        "l1_interference": "*The report describes bribery at every level, from cash in envelopes to jobs for relatives.*（想涵盖任人唯亲等）-> The report describes corruption at every level, from cash in envelopes to jobs for relatives."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 2,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(5+2+5+3+4+2)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

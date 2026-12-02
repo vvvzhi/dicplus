@@ -1,0 +1,201 @@
+{
+  "headword": "burn",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "壁炉里「燃」着火。表示烧这个动作用哪个词？",
+      "answer": "burn",
+      "distractors": [
+        {
+          "word": "fire",
+          "why_wrong": "fire 是名词，不能作谓语"
+        },
+        {
+          "word": "blaze",
+          "why_wrong": "blaze 指火势很旺，不用于壁炉小火"
+        },
+        {
+          "word": "light",
+          "why_wrong": "light 指点火，不指持续燃烧"
+        }
+      ],
+      "grading": [
+        "是否答出 burn",
+        "a fire burning",
+        "燃烧义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "A fire was ____ in the grate.",
+      "answer": "burning",
+      "distractors": [
+        {
+          "word": "blazing",
+          "why_wrong": "blazing 指火势很旺"
+        },
+        {
+          "word": "lighting",
+          "why_wrong": "lighting 指点火"
+        },
+        {
+          "word": "catching",
+          "why_wrong": "catching 不表燃烧"
+        }
+      ],
+      "grading": [
+        "burning",
+        "进行体",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说谷仓一小时就烧成了灰。用 burn 写一句英文。",
+      "answer": "The barn burnt to the ground in an hour.",
+      "distractors": [],
+      "grading": [
+        "使用 burn/burnt",
+        "burn to the ground",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我的手被烤箱门「烫」了。表示被高温伤到用哪个词？",
+      "answer": "burn",
+      "distractors": [
+        {
+          "word": "scald",
+          "why_wrong": "scald 专指开水蒸汽烫伤"
+        },
+        {
+          "word": "hurt",
+          "why_wrong": "hurt 泛指疼，不含高温"
+        },
+        {
+          "word": "light",
+          "why_wrong": "light 指点火"
+        }
+      ],
+      "grading": [
+        "是否答出 burn",
+        "burn your hand",
+        "烫伤义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I ____ my hand on the oven door.",
+      "answer": "burnt",
+      "distractors": [
+        {
+          "word": "scalded",
+          "why_wrong": "scalded 指开水蒸汽烫伤"
+        },
+        {
+          "word": "hurt",
+          "why_wrong": "hurt 不含高温"
+        },
+        {
+          "word": "injured",
+          "why_wrong": "injured 太泛"
+        }
+      ],
+      "grading": [
+        "burnt",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她的胳膊烫得很重。用 burn 写一句英文。",
+      "answer": "She has a badly burnt arm.",
+      "distractors": [],
+      "grading": [
+        "使用 burnt",
+        "a burnt arm",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "他因脸部和手部「烧伤」接受治疗。表示烫伤伤处用哪个词？",
+      "answer": "burns",
+      "distractors": [
+        {
+          "word": "injuries",
+          "why_wrong": "injuries 是泛称"
+        },
+        {
+          "word": "wounds",
+          "why_wrong": "wounds 指刀枪造成的开放伤"
+        },
+        {
+          "word": "marks",
+          "why_wrong": "marks 指痕迹"
+        }
+      ],
+      "grading": [
+        "是否答出 burns",
+        "burns to his face",
+        "伤处义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He was treated for ____ to his face and hands.",
+      "answer": "burns",
+      "distractors": [
+        {
+          "word": "injuries",
+          "why_wrong": "injuries 太泛，此处特指烧伤"
+        },
+        {
+          "word": "wounds",
+          "why_wrong": "wounds 指开放伤"
+        },
+        {
+          "word": "marks",
+          "why_wrong": "marks 指痕迹"
+        }
+      ],
+      "grading": [
+        "burns",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说壁炉边的地毯上还有烧焦的痕迹。用 burn 写一句英文。",
+      "answer": "The carpet still has burn marks by the fireplace.",
+      "distractors": [],
+      "grading": [
+        "使用 burn",
+        "burn marks",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

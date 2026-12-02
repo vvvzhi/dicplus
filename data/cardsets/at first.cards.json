@@ -1,0 +1,136 @@
+{
+  "headword": "at first",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「起初」我以为他在开玩笑。表示与后来变化相对的开头用哪个说法？",
+      "answer": "at first",
+      "distractors": [
+        {
+          "word": "first",
+          "why_wrong": "first 只讲顺序，不暗示后来变了"
+        },
+        {
+          "word": "at last",
+          "why_wrong": "at last 指终于"
+        },
+        {
+          "word": "at least",
+          "why_wrong": "at least 指至少"
+        }
+      ],
+      "grading": [
+        "是否答出 at first",
+        "at first I thought",
+        "起初义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ I thought he was joking.",
+      "answer": "at first",
+      "distractors": [
+        {
+          "word": "first",
+          "why_wrong": "First I thought 缺转折意味"
+        },
+        {
+          "word": "at last",
+          "why_wrong": "at last 指终于"
+        },
+        {
+          "word": "at least",
+          "why_wrong": "at least 指至少"
+        }
+      ],
+      "grading": [
+        "at first",
+        "句首位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说一开始这活儿看着挺容易，后来才发现难。用 at first 写一句英文。",
+      "answer": "At first the job seemed easy.",
+      "distractors": [],
+      "grading": [
+        "使用 at first",
+        "暗含后来变化",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「乍一看」这两张照片一模一样。表示未细看时的第一印象用哪个说法？",
+      "answer": "at first",
+      "distractors": [
+        {
+          "word": "first",
+          "why_wrong": "first glance 前不能省 at"
+        },
+        {
+          "word": "at last",
+          "why_wrong": "at last 指终于"
+        },
+        {
+          "word": "at once",
+          "why_wrong": "at once 指立刻"
+        }
+      ],
+      "grading": [
+        "是否答出 at first",
+        "at first glance",
+        "乍看义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ glance the two photos look identical.",
+      "answer": "at first",
+      "distractors": [
+        {
+          "word": "first",
+          "why_wrong": "First glance 缺介词"
+        },
+        {
+          "word": "at last",
+          "why_wrong": "at last glance 不成立"
+        },
+        {
+          "word": "at once",
+          "why_wrong": "at once glance 不成立"
+        }
+      ],
+      "grading": [
+        "at first glance",
+        "固定搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说乍看之下这个报价很慷慨。用 at first 写一句英文。",
+      "answer": "At first sight the offer seemed generous.",
+      "distractors": [],
+      "grading": [
+        "使用 at first",
+        "at first sight",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

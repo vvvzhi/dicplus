@@ -1,0 +1,170 @@
+{
+  "headword": "careful",
+  "pos_forms": [
+    {
+      "form": "carefully",
+      "tag": "adv"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈkeəfl/",
+    "amE": "/ˈkerfl/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "giving full attention to what you are doing so that you avoid mistakes",
+      "definition_zh": "小心的、仔细的（注意力全部放在手头的事上）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "n/a",
+        "colligation": [
+          "be careful with",
+          "be careful not to do",
+          "a careful driver",
+          "careful planning"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Be careful with that knife.",
+          "zh": "那把刀小心点。",
+          "context": "日常"
+        },
+        {
+          "en": "Careful planning saved the project.",
+          "zh": "周密的计划救了这个项目。",
+          "context": "工作"
+        }
+      ],
+      "chunks": [
+        "be careful with",
+        "be careful not to",
+        "a careful driver",
+        "careful planning"
+      ],
+      "translation_type": "近义词",
+      "note": "be careful 是最常用的“小心”，可单独成句，也接 with / of / not to do；watch out 更急促、更像喊出来；cautious 更书面，指性格上谨慎、不愿冒险。",
+      "memory": {
+        "core_image": "端着满满一杯水走过地毯。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "done with attention to detail, so that nothing is missed",
+      "definition_zh": "（工作、检查）细致的、周密的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "n/a",
+        "colligation": [
+          "a careful check",
+          "careful attention to detail",
+          "after careful consideration"
+        ]
+      },
+      "examples": [
+        {
+          "en": "After careful consideration, we chose the smaller site.",
+          "zh": "经过慎重考虑，我们选了较小的那块地。",
+          "context": "商务"
+        },
+        {
+          "en": "A careful check found three more errors.",
+          "zh": "仔细核对又找出三处错误。",
+          "context": "校稿"
+        }
+      ],
+      "chunks": [
+        "a careful check",
+        "after careful consideration",
+        "careful attention to detail"
+      ],
+      "translation_type": "近义词",
+      "note": "修饰工作成果时 careful 指“做得细、不漏”（a careful check, careful attention to detail）；thorough 强调“范围上彻底、不留死角”，两者常一起用：a careful and thorough review。",
+      "memory": {
+        "core_image": "一格一格对过的表格。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "两只手稳稳捧着易碎的东西。",
+    "mnemonic": {
+      "text": "care（在意、操心）+ -ful（充满）→ 心里装满了在意：小心的。同族 care、careless、carefully、carefulness。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "cautious",
+        "thorough",
+        "attentive"
+      ],
+      "antonyms": [
+        "careless",
+        "reckless",
+        "sloppy"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "care",
+        "careless",
+        "carefully",
+        "carefulness"
+      ],
+      "root_affix": "古英语 caru（忧虑、关心）"
+    },
+    "contrast": [
+      {
+        "with": "careless",
+        "sense_id": "s1",
+        "distinction": "careful 是“注意力放在事上”，careless 是“该注意却没注意”。两者是同一根上的正反：careful driver 谨慎驾驶，careless driver 疏忽大意。careless 带批评，careful 是中性甚至褒义。",
+        "l1_interference": "*He is a very careless driver, so he never takes risks.*（想说谨慎）-> He is a very careful driver, so he never takes risks."
+      },
+      {
+        "with": "cautious",
+        "sense_id": "s1",
+        "distinction": "careful 是“做事时专注、不出错”（be careful with the knife）；cautious 是“性格或策略上不愿冒险”（a cautious investor, a cautious welcome），常修饰人和态度，不修饰具体动作。",
+        "l1_interference": "*Investors have become careful about new markets after the crash.*（想说态度谨慎）-> Investors have become cautious about new markets after the crash."
+      },
+      {
+        "with": "careless",
+        "sense_id": "s2",
+        "distinction": "a careful check 是“认真核对过”；a careless check 是“草草看了一眼”。修饰工作成果时，careful 表扬细致，careless 指出疏漏。",
+        "l1_interference": "*A careless check found three more errors.*（想说要仔细核对才能发现）-> A careful check found three more errors."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+1+3+4+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

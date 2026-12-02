@@ -1,0 +1,136 @@
+{
+  "headword": "bribery",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "两名官员因「受贿」指控被捕。表示给钱物换决定的罪用哪个词？",
+      "answer": "bribery",
+      "distractors": [
+        {
+          "word": "lobbying",
+          "why_wrong": "lobbying 是合法的游说"
+        },
+        {
+          "word": "bribe",
+          "why_wrong": "bribe 指那笔钱本身，可数"
+        },
+        {
+          "word": "corruption",
+          "why_wrong": "corruption 范围更大"
+        }
+      ],
+      "grading": [
+        "是否答出 bribery",
+        "bribery charges",
+        "罪名义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Two officials were arrested on ____ charges.",
+      "answer": "bribery",
+      "distractors": [
+        {
+          "word": "lobbying",
+          "why_wrong": "lobbying 不构成犯罪"
+        },
+        {
+          "word": "bribe",
+          "why_wrong": "bribe charges 搭配不自然"
+        },
+        {
+          "word": "corruption",
+          "why_wrong": "corruption charges 也可，但此处特指贿赂"
+        }
+      ],
+      "grading": [
+        "bribery charges",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说公司对贿赂零容忍。用 bribery 写一句英文。",
+      "answer": "The company has a zero-tolerance policy on bribery.",
+      "distractors": [],
+      "grading": [
+        "使用 bribery",
+        "policy on bribery",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "检查站的「小意思」仍然普遍。表示贿赂之风用哪个词？",
+      "answer": "bribery",
+      "distractors": [
+        {
+          "word": "bribe",
+          "why_wrong": "bribe 指某一笔，可数"
+        },
+        {
+          "word": "corruption",
+          "why_wrong": "corruption 泛指一切滥权"
+        },
+        {
+          "word": "tip",
+          "why_wrong": "tip 指小费，合法"
+        }
+      ],
+      "grading": [
+        "是否答出 bribery",
+        "petty bribery",
+        "风气义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Petty ____ is still common at checkpoints.",
+      "answer": "bribery",
+      "distractors": [
+        {
+          "word": "bribe",
+          "why_wrong": "petty bribe 指一笔小钱"
+        },
+        {
+          "word": "corruption",
+          "why_wrong": "petty corruption 也可，但此处特指给钱"
+        },
+        {
+          "word": "tip",
+          "why_wrong": "tip 指合法小费"
+        }
+      ],
+      "grading": [
+        "petty bribery",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他们承诺清除税务局的贿赂之风。用 bribery 写一句英文。",
+      "answer": "They promised to wipe out bribery in the tax office.",
+      "distractors": [],
+      "grading": [
+        "使用 bribery",
+        "wipe out bribery",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

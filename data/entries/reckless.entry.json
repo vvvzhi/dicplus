@@ -1,0 +1,155 @@
+{
+  "headword": "reckless",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈrekləs/",
+    "amE": "/ˈrekləs/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "risk and safety",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "doing something dangerous without thinking about the harm it may cause",
+      "definition_zh": "鲁莽的、不顾后果的（明知有风险还照做）",
+      "register": [
+        "贬"
+      ],
+      "grammar": {
+        "countability": "n/a",
+        "colligation": [
+          "reckless driving",
+          "reckless disregard for",
+          "a reckless decision"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He was arrested for reckless driving.",
+          "zh": "他因鲁莽驾驶被捕。",
+          "context": "新闻"
+        },
+        {
+          "en": "The company showed a reckless disregard for safety.",
+          "zh": "这家公司对安全全然不顾。",
+          "context": "报道"
+        }
+      ],
+      "chunks": [
+        "reckless driving",
+        "reckless disregard for",
+        "a reckless decision"
+      ],
+      "translation_type": "近义词",
+      "note": "reckless 是贬义的“明知道有危险还不在乎”，常见于法律与新闻（reckless driving 可入罪）；careless 只是“没留意到”，多是无心之失；risky 是中性的“有风险的”。",
+      "memory": {
+        "core_image": "闭着眼踩下油门。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "said or done without thinking about how other people will feel",
+      "definition_zh": "（言行）轻率的、不顾别人感受的",
+      "register": [
+        "贬"
+      ],
+      "grammar": {
+        "countability": "n/a",
+        "colligation": [
+          "reckless words",
+          "a reckless remark",
+          "reckless behaviour"
+        ]
+      },
+      "examples": [
+        {
+          "en": "A reckless remark cost him the interview.",
+          "zh": "一句轻率的话让他丢了面试。",
+          "context": "职场"
+        },
+        {
+          "en": "She regretted her reckless words at the party.",
+          "zh": "她后悔在聚会上说的那些轻率的话。",
+          "context": "社交"
+        }
+      ],
+      "chunks": [
+        "reckless words",
+        "a reckless remark",
+        "reckless behaviour"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是把“鲁莽”用在言语上，指“话说出口时不考虑后果”；口语更常说 careless remark 或 tactless。",
+      "memory": {
+        "core_image": "话已经出口，收不回来。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "油门踩到底，不看路。",
+    "mnemonic": {
+      "text": "reck（古英语：不顾、不理会）+ -less（无）→ 什么都不顾的：鲁莽。同族 recklessness；reck 在 reckoning（清算）里还留着“算账”的意思。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "careless",
+        "rash",
+        "irresponsible"
+      ],
+      "antonyms": [
+        "cautious",
+        "careful",
+        "prudent"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "recklessly",
+        "recklessness"
+      ],
+      "root_affix": "古英语 recan（在意、照管）+ -less"
+    },
+    "contrast": [
+      {
+        "with": "careless",
+        "sense_id": "s1",
+        "distinction": "reckless 是“明知有风险还不在乎”，贬义重，常与 driving、disregard 连用（reckless driving 可入罪）；careless 只是“该注意却没注意到”，多是无心之失（a careless mistake）。",
+        "l1_interference": "*He was fined for careless driving after speeding through the school zone.*（想说服鲁莽驾驶）-> He was fined for reckless driving after speeding through the school zone."
+      },
+      {
+        "with": "careless",
+        "sense_id": "s2",
+        "distinction": "reckless words 强调“说的时候根本不管会不会伤人”，贬义；careless remark 只是“随口说的、没多想”，批评意味轻得多。",
+        "l1_interference": "*A careless remark about her accent ended the friendship for good.*（想说伤人至深的轻率话）-> A reckless remark about her accent ended the friendship for good."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(5+1+4+3+3+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "privilege",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "俱乐部会员享有特殊「待遇」。表示只有部分人才有的权利用哪个词？",
+      "answer": "privilege",
+      "distractors": [
+        {
+          "word": "advantage",
+          "why_wrong": "advantage 是竞争中的有利条件"
+        },
+        {
+          "word": "right",
+          "why_wrong": "right 是人人应有的权利"
+        },
+        {
+          "word": "honour",
+          "why_wrong": "honour 指荣誉"
+        }
+      ],
+      "grading": [
+        "是否答出 privilege",
+        "special privileges",
+        "特权义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Club members enjoy special ____.",
+      "answer": "privileges",
+      "distractors": [
+        {
+          "word": "advantages",
+          "why_wrong": "advantages 指有利条件"
+        },
+        {
+          "word": "rights",
+          "why_wrong": "rights 指人人权利"
+        },
+        {
+          "word": "honours",
+          "why_wrong": "honours 指荣誉"
+        }
+      ],
+      "grading": [
+        "special privileges",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说开车是种特权，不是权利。用 privilege 写一句英文。",
+      "answer": "Driving is a privilege, not a right.",
+      "distractors": [],
+      "grading": [
+        "使用 privilege",
+        "a privilege, not a right",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "能和她共事是种「荣幸」。表示难得的机会用哪个词？",
+      "answer": "privilege",
+      "distractors": [
+        {
+          "word": "honour",
+          "why_wrong": "honour 更庄重客套"
+        },
+        {
+          "word": "pleasure",
+          "why_wrong": "pleasure 指愉快"
+        },
+        {
+          "word": "advantage",
+          "why_wrong": "advantage 指有利条件"
+        }
+      ],
+      "grading": [
+        "是否答出 privilege",
+        "it is a privilege to do",
+        "荣幸义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I had the ____ of hearing him speak.",
+      "answer": "privilege",
+      "distractors": [
+        {
+          "word": "honour",
+          "why_wrong": "the honour of hearing 也可，但此处考 privilege"
+        },
+        {
+          "word": "pleasure",
+          "why_wrong": "the pleasure of hearing 指愉快"
+        },
+        {
+          "word": "advantage",
+          "why_wrong": "the advantage of hearing 语义不同"
+        }
+      ],
+      "grading": [
+        "have the privilege of",
+        "固定搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说被允许走进后台是难得的机会。用 privilege 写一句英文。",
+      "answer": "It was a privilege to be allowed backstage.",
+      "distractors": [],
+      "grading": [
+        "使用 privilege",
+        "it was a privilege to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

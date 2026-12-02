@@ -1,0 +1,214 @@
+{
+  "headword": "message",
+  "pos_forms": [
+    {
+      "form": "messages",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈmesɪdʒ/",
+    "amE": "/ˈmesɪdʒ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "media and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a piece of written or spoken information sent to someone",
+      "definition_zh": "消息、信息（传给某人的一段话）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "leave a message",
+          "send a message",
+          "take a message",
+          "a message from"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I left a message on her phone.",
+          "zh": "我在她手机上留了言。",
+          "context": "日常"
+        },
+        {
+          "en": "Can I take a message?",
+          "zh": "要我帮您转达吗？",
+          "context": "电话"
+        }
+      ],
+      "chunks": [
+        "leave a message",
+        "take a message",
+        "send a message",
+        "get the message"
+      ],
+      "translation_type": "近义词",
+      "note": "message 是传递的一段信息，可口头、短信、邮件（leave a message）；letter 是成篇的书信；note 是简短便条。",
+      "memory": {
+        "core_image": "手机屏幕上那条未读的小红点。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the main idea that a book, film or speech wants to convey",
+      "definition_zh": "（作品、讲话的）主旨、寓意",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "the message of the film",
+          "get the message across",
+          "a clear message"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The message of the film is that family matters most.",
+          "zh": "这部电影的主旨是家人最重要。",
+          "context": "影评"
+        },
+        {
+          "en": "The ad gets its message across in ten seconds.",
+          "zh": "这则广告十秒内就把意思传达到了。",
+          "context": "广告"
+        }
+      ],
+      "chunks": [
+        "the message of the film",
+        "get the message across",
+        "a clear message"
+      ],
+      "translation_type": "近义词",
+      "note": "作品主旨用 message（the message of the film）；get the message across 是“把意思传达清楚”，固定搭配。",
+      "memory": {
+        "core_image": "片尾字幕前那一句点题的话。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a formal communication sent officially to a group or organization",
+      "definition_zh": "（官方）文告、致辞、讯息",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a message from the president",
+          "a video message",
+          "deliver a message"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The president sent a message of condolence.",
+          "zh": "总统发了吊唁电。",
+          "context": "新闻"
+        },
+        {
+          "en": "She recorded a video message for the conference.",
+          "zh": "她为大会录了一段视频致辞。",
+          "context": "会议"
+        }
+      ],
+      "chunks": [
+        "a message from the president",
+        "a video message",
+        "a message of condolence"
+      ],
+      "translation_type": "近义词",
+      "note": "官方致辞、文告也用 message（a message from the president, a message of condolence），这时比 letter 更简短、更公开。",
+      "memory": {
+        "core_image": "新闻里领导人对着镜头说的那段话。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一句话从一个人手里递到另一个人手里。",
+    "mnemonic": {
+      "text": "拉丁 mittere（送出）+ -age（名词）→ 送出去的东西：消息。同族 send 的远亲 emit、transmit、mission。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "note",
+        "letter",
+        "communication"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "text message",
+        "video message"
+      ],
+      "derivatives": [
+        "messages",
+        "messaging",
+        "messenger"
+      ],
+      "root_affix": "拉丁 mittere（送出）"
+    },
+    "contrast": [
+      {
+        "with": "letter",
+        "sense_id": "s1",
+        "distinction": "message 是传递的一段信息，可口头、短信、语音（leave a message）；letter 是有称呼落款、成篇寄出的书信（write a letter to sb）。",
+        "l1_interference": "*I left a letter on her phone saying I would be late.*（想留语音留言）-> I left a message on her phone saying I would be late."
+      },
+      {
+        "with": "note",
+        "sense_id": "s1",
+        "distinction": "message 可以完全没有纸（短信、语音、口信）；note 一定是写下来的几行字（leave a note on the table）。",
+        "l1_interference": "*Can I take a note for you? He is in a meeting.*（电话里帮转达）-> Can I take a message for you? He is in a meeting."
+      },
+      {
+        "with": "letter",
+        "sense_id": "s2",
+        "distinction": "作品或讲话的“主旨”用 message（the message of the film, get the message across）；letter 只用于“字面条文”这一固定说法（the letter of the law）。",
+        "l1_interference": "*He followed the message of the law but not its spirit.*（想说法条字面）-> He followed the letter of the law but not its spirit."
+      },
+      {
+        "with": "letter",
+        "sense_id": "s3",
+        "distinction": "官方吊唁、致辞这类公开短文用 message（a message of condolence, a video message）；letter 是有称呼落款、点对点寄出的私人书信（a letter of condolence from a friend）。",
+        "l1_interference": "*The president sent a letter of condolence to the nation on television.*（想说公开文告）-> The president sent a message of condolence to the nation on television."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+2+4+3+4+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

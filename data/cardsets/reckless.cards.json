@@ -1,0 +1,136 @@
+{
+  "headword": "reckless",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他因「鲁莽」驾驶被捕。表示明知危险还照做用哪个词？",
+      "answer": "reckless",
+      "distractors": [
+        {
+          "word": "careless",
+          "why_wrong": "careless 只是没留意到"
+        },
+        {
+          "word": "risky",
+          "why_wrong": "risky 指有风险的，中性"
+        },
+        {
+          "word": "dangerous",
+          "why_wrong": "dangerous 指危险的，不指人态度"
+        }
+      ],
+      "grading": [
+        "是否答出 reckless",
+        "reckless driving",
+        "鲁莽义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He was arrested for ____ driving.",
+      "answer": "reckless",
+      "distractors": [
+        {
+          "word": "careless",
+          "why_wrong": "careless driving 指疏忽，定罪较轻"
+        },
+        {
+          "word": "risky",
+          "why_wrong": "risky driving 搭配不自然"
+        },
+        {
+          "word": "dangerous",
+          "why_wrong": "dangerous driving 英式另有一说，此处考 reckless"
+        }
+      ],
+      "grading": [
+        "reckless driving",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这家公司对安全全然不顾。用 reckless 写一句英文。",
+      "answer": "The company showed a reckless disregard for safety.",
+      "distractors": [],
+      "grading": [
+        "使用 reckless",
+        "reckless disregard for",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "一句「轻率」的话让他丢了面试。表示说话不顾后果用哪个词？",
+      "answer": "reckless",
+      "distractors": [
+        {
+          "word": "careless",
+          "why_wrong": "careless 批评意味更轻"
+        },
+        {
+          "word": "impolite",
+          "why_wrong": "impolite 指不礼貌"
+        },
+        {
+          "word": "casual",
+          "why_wrong": "casual 指随意的，中性"
+        }
+      ],
+      "grading": [
+        "是否答出 reckless",
+        "a reckless remark",
+        "言行轻率义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "A ____ remark cost him the interview.",
+      "answer": "reckless",
+      "distractors": [
+        {
+          "word": "careless",
+          "why_wrong": "careless remark 批评更轻"
+        },
+        {
+          "word": "impolite",
+          "why_wrong": "impolite remark 指不礼貌"
+        },
+        {
+          "word": "casual",
+          "why_wrong": "casual remark 指随口一说"
+        }
+      ],
+      "grading": [
+        "a reckless remark",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她后悔在聚会上说的那些轻率的话。用 reckless 写一句英文。",
+      "answer": "She regretted her reckless words at the party.",
+      "distractors": [],
+      "grading": [
+        "使用 reckless",
+        "reckless words",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

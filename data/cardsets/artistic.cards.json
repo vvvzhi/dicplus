@@ -1,0 +1,136 @@
+{
+  "headword": "artistic",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她出身于一个很有「艺术气息」的家庭。表示有艺术天分用哪个词？",
+      "answer": "artistic",
+      "distractors": [
+        {
+          "word": "creative",
+          "why_wrong": "creative 范围更广，不专指艺术"
+        },
+        {
+          "word": "musical",
+          "why_wrong": "musical 专指音乐"
+        },
+        {
+          "word": "beautiful",
+          "why_wrong": "beautiful 指好看"
+        }
+      ],
+      "grading": [
+        "是否答出 artistic",
+        "an artistic family",
+        "艺术天分义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She comes from a very ____ family.",
+      "answer": "artistic",
+      "distractors": [
+        {
+          "word": "creative",
+          "why_wrong": "creative family 也可，但不专指艺术"
+        },
+        {
+          "word": "musical",
+          "why_wrong": "musical family 专指音乐"
+        },
+        {
+          "word": "beautiful",
+          "why_wrong": "a beautiful family 指家庭美好"
+        }
+      ],
+      "grading": [
+        "an artistic family",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这份工作要求艺术天赋，不只是技术。用 artistic 写一句英文。",
+      "answer": "The job calls for artistic talent, not just technique.",
+      "distractors": [],
+      "grading": [
+        "使用 artistic",
+        "artistic talent",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这座建筑有真正的「艺术」价值。表示与艺术本身有关用哪个词？",
+      "answer": "artistic",
+      "distractors": [
+        {
+          "word": "creative",
+          "why_wrong": "creative value 指创意价值"
+        },
+        {
+          "word": "cultural",
+          "why_wrong": "cultural value 指文化价值"
+        },
+        {
+          "word": "aesthetic",
+          "why_wrong": "aesthetic value 指审美价值，侧重观感"
+        }
+      ],
+      "grading": [
+        "是否答出 artistic",
+        "artistic value",
+        "艺术门类义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The building has real ____ value.",
+      "answer": "artistic",
+      "distractors": [
+        {
+          "word": "creative",
+          "why_wrong": "creative value 搭配少见"
+        },
+        {
+          "word": "cultural",
+          "why_wrong": "cultural value 指文化价值"
+        },
+        {
+          "word": "aesthetic",
+          "why_wrong": "aesthetic value 侧重观感"
+        }
+      ],
+      "grading": [
+        "artistic value",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她被任命为剧院艺术总监。用 artistic 写一句英文。",
+      "answer": "She was appointed artistic director of the theatre.",
+      "distractors": [],
+      "grading": [
+        "使用 artistic",
+        "artistic director",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

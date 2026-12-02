@@ -1,0 +1,168 @@
+{
+  "headword": "privilege",
+  "pos_forms": [
+    {
+      "form": "privileges",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈprɪvəlɪdʒ/",
+    "amE": "/ˈprɪvəlɪdʒ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "society and power",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a special right or advantage that only one person or group has",
+      "definition_zh": "特权、特殊待遇（只有某个人或群体才有的权利）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a privilege, not a right",
+          "special privileges",
+          "enjoy privileges"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Club members enjoy special privileges.",
+          "zh": "俱乐部会员享有特殊待遇。",
+          "context": "商业"
+        },
+        {
+          "en": "Driving is a privilege, not a right.",
+          "zh": "开车是种特权，不是权利。",
+          "context": "法律"
+        }
+      ],
+      "chunks": [
+        "a privilege, not a right",
+        "special privileges",
+        "enjoy privileges"
+      ],
+      "translation_type": "近义词",
+      "note": "privilege 是“只有部分人才有的特殊待遇”（a privilege, not a right）；right 是人人应有的权利；advantage 是相对别人的有利条件。",
+      "memory": {
+        "core_image": "门禁卡一刷，只给少数人开的那扇门。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "something you feel lucky and proud to be able to do",
+      "definition_zh": "荣幸、难得的机会（让人感到幸运的事）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "it is a privilege to do",
+          "have the privilege of",
+          "a great privilege"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It was a privilege to work with her.",
+          "zh": "能和她共事是种荣幸。",
+          "context": "职场"
+        },
+        {
+          "en": "I had the privilege of hearing him speak.",
+          "zh": "我有幸听过他讲话。",
+          "context": "回忆"
+        }
+      ],
+      "chunks": [
+        "it is a privilege to do",
+        "have the privilege of",
+        "a great privilege"
+      ],
+      "translation_type": "近义词",
+      "note": "it is a privilege to do 与 it is an honour to do 很接近，但 privilege 更强调“难得的机会”；honour 更庄重、更客套。",
+      "memory": {
+        "core_image": "被允许走进后台的那一刻。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一扇只对少数人开的门。",
+    "mnemonic": {
+      "text": "privi-（私人，同 private）+ leg（法律）→ 为私人单独立的法律：特权。同族 private、privacy、privileged。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "advantage",
+        "right",
+        "honour"
+      ],
+      "antonyms": [
+        "disadvantage",
+        "burden"
+      ],
+      "hyponyms": [
+        "special privilege",
+        "executive privilege"
+      ],
+      "derivatives": [
+        "privileged",
+        "privileges"
+      ],
+      "root_affix": "拉丁 privilegium（私人的法律）"
+    },
+    "contrast": [
+      {
+        "with": "honour",
+        "sense_id": "s2",
+        "distinction": "privilege 强调“难得的机会、别人未必有”（I had the privilege of hearing him speak）；honour 强调“光荣、受尊重”（It is an honour to be here），致辞客套话更常用 honour。",
+        "l1_interference": "*It is an honour to be here tonight, and I am grateful for the chance.*（想说难得机会）-> It is a privilege to be here tonight, and I am grateful for the chance."
+      },
+      {
+        "with": "advantage",
+        "sense_id": "s1",
+        "distinction": "privilege 是制度或身份给的“特殊权利”（members’ privileges, a privilege not a right）；advantage 是竞争中的“有利条件”（a big advantage over rivals），不需要谁授予。",
+        "l1_interference": "*Club members enjoy special advantages such as free parking.*（想说会员特权）-> Club members enjoy special privileges such as free parking."
+      },
+      {
+        "with": "right",
+        "sense_id": "s1",
+        "distinction": "privilege 是“只有部分人享有、可被收回”的特殊待遇（Driving is a privilege, not a right）；right 是人人平等拥有、不可剥夺的权利（the right to vote）。",
+        "l1_interference": "*Voting is a privilege that every adult citizen should have.*（想说是人人权利）-> Voting is a right that every adult citizen should have."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+1+5+3+4+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

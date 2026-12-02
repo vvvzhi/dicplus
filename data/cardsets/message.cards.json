@@ -1,0 +1,201 @@
+{
+  "headword": "message",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我在她手机上留了「言」。表示传给某人的一段话用哪个词？",
+      "answer": "message",
+      "distractors": [
+        {
+          "word": "letter",
+          "why_wrong": "letter 是成篇的书信"
+        },
+        {
+          "word": "note",
+          "why_wrong": "note 是写下来的便条"
+        },
+        {
+          "word": "record",
+          "why_wrong": "record 指档案记录"
+        }
+      ],
+      "grading": [
+        "是否答出 message",
+        "leave a message",
+        "消息义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I left a ____ on her phone.",
+      "answer": "message",
+      "distractors": [
+        {
+          "word": "letter",
+          "why_wrong": "a letter on her phone 搭配错误"
+        },
+        {
+          "word": "note",
+          "why_wrong": "a note on her phone 搭配不自然"
+        },
+        {
+          "word": "record",
+          "why_wrong": "a record on her phone 语义不符"
+        }
+      ],
+      "grading": [
+        "leave a message",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：电话里你说要帮对方转达。用 message 写一句英文。",
+      "answer": "Can I take a message?",
+      "distractors": [],
+      "grading": [
+        "使用 message",
+        "take a message",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这部电影的「主旨」是家人最重要。表示作品想传达的意思用哪个词？",
+      "answer": "message",
+      "distractors": [
+        {
+          "word": "meaning",
+          "why_wrong": "meaning 指词句含义"
+        },
+        {
+          "word": "point",
+          "why_wrong": "point 指要点，搭配不同"
+        },
+        {
+          "word": "letter",
+          "why_wrong": "letter 指书信或字面"
+        }
+      ],
+      "grading": [
+        "是否答出 message",
+        "the message of the film",
+        "主旨义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ____ of the film is that family matters most.",
+      "answer": "message",
+      "distractors": [
+        {
+          "word": "meaning",
+          "why_wrong": "the meaning of the film 偏字面含义"
+        },
+        {
+          "word": "point",
+          "why_wrong": "the point of the film 指目的"
+        },
+        {
+          "word": "letter",
+          "why_wrong": "the letter of the film 语义不符"
+        }
+      ],
+      "grading": [
+        "the message of the film",
+        "作品语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这则广告十秒就把意思传达到了。用 message 写一句英文。",
+      "answer": "The ad gets its message across in ten seconds.",
+      "distractors": [],
+      "grading": [
+        "使用 message",
+        "get the message across",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "总统发了「吊唁电」。表示官方文告用哪个词？",
+      "answer": "message",
+      "distractors": [
+        {
+          "word": "letter",
+          "why_wrong": "a letter of condolence 也可，但偏私人"
+        },
+        {
+          "word": "note",
+          "why_wrong": "note 是便条"
+        },
+        {
+          "word": "record",
+          "why_wrong": "record 指记录"
+        }
+      ],
+      "grading": [
+        "是否答出 message",
+        "a message of condolence",
+        "文告义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The president sent a ____ of condolence.",
+      "answer": "message",
+      "distractors": [
+        {
+          "word": "letter",
+          "why_wrong": "a letter of condolence 也可，但偏私人书信"
+        },
+        {
+          "word": "note",
+          "why_wrong": "a note of condolence 指便条"
+        },
+        {
+          "word": "record",
+          "why_wrong": "a record of condolence 搭配错误"
+        }
+      ],
+      "grading": [
+        "a message of condolence",
+        "官方语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说她为大会录了一段视频致辞。用 message 写一句英文。",
+      "answer": "She recorded a video message for the conference.",
+      "distractors": [],
+      "grading": [
+        "使用 message",
+        "a video message",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "headword": "right",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "你说得「对」，火车时刻就是那样。表示判断符合事实用哪个词？",
+      "answer": "right",
+      "distractors": [
+        {
+          "word": "correct",
+          "why_wrong": "correct 更正式，此处口语用 right"
+        },
+        {
+          "word": "true",
+          "why_wrong": "true 指陈述真实，不用于“说得对”"
+        },
+        {
+          "word": "exact",
+          "why_wrong": "exact 指精确，不指对错"
+        }
+      ],
+      "grading": [
+        "是否答出 right",
+        "be right about",
+        "对错义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "You were ____ about the train times.",
+      "answer": "right",
+      "distractors": [
+        {
+          "word": "correct",
+          "why_wrong": "correct about 较少用于口语说人"
+        },
+        {
+          "word": "true",
+          "why_wrong": "true about 搭配不自然"
+        },
+        {
+          "word": "exact",
+          "why_wrong": "exact about 指精确，不指对错"
+        }
+      ],
+      "grading": [
+        "be right about",
+        "形容词作表语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你告诉朋友，这四个答案里只有一个是对的。用 right 写一句英文。",
+      "answer": "Only one of these four answers is right.",
+      "distractors": [],
+      "grading": [
+        "使用 right",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "人人都有获得公正审判的「权利」。表示法律或道义上该得的东西用哪个词？",
+      "answer": "right",
+      "distractors": [
+        {
+          "word": "power",
+          "why_wrong": "power 指能支配别人的权力"
+        },
+        {
+          "word": "privilege",
+          "why_wrong": "privilege 指少部分人的特殊待遇"
+        },
+        {
+          "word": "duty",
+          "why_wrong": "duty 指必须履行的义务"
+        }
+      ],
+      "grading": [
+        "是否答出 right",
+        "the right to a fair trial",
+        "权利义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Everyone has the ____ to a fair trial.",
+      "answer": "right",
+      "distractors": [
+        {
+          "word": "power",
+          "why_wrong": "the power to a fair trial 搭配错误"
+        },
+        {
+          "word": "privilege",
+          "why_wrong": "privilege 指特殊待遇"
+        },
+        {
+          "word": "duty",
+          "why_wrong": "the duty to a fair trial 语义相反"
+        }
+      ],
+      "grading": [
+        "the right to",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她无权看你的文件。用 right 写一句英文。",
+      "answer": "She has no right to see my files.",
+      "distractors": [],
+      "grading": [
+        "使用 right",
+        "no right to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "银行在「右手边」，过了红绿灯就是。表示右侧用哪个词？",
+      "answer": "right",
+      "distractors": [
+        {
+          "word": "left",
+          "why_wrong": "left 是左边"
+        },
+        {
+          "word": "side",
+          "why_wrong": "side 只指一侧，不指具体哪边"
+        },
+        {
+          "word": "correct",
+          "why_wrong": "correct 指正确"
+        }
+      ],
+      "grading": [
+        "是否答出 right",
+        "on the right",
+        "方位义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The bank is on the ____, just past the lights.",
+      "answer": "right",
+      "distractors": [
+        {
+          "word": "left",
+          "why_wrong": "left 是左边，方向相反"
+        },
+        {
+          "word": "side",
+          "why_wrong": "on the side 指在旁边"
+        },
+        {
+          "word": "correct",
+          "why_wrong": "on the correct 搭配错误"
+        }
+      ],
+      "grading": [
+        "on the right",
+        "方位介词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你指路让对方保持在白线右侧。用 right 写一句英文。",
+      "answer": "Keep to the right of the white line.",
+      "distractors": [],
+      "grading": [
+        "使用 right",
+        "to the right of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "钥匙一分钟前还「就」在这儿。表示恰在某处用哪个词？",
+      "answer": "right",
+      "distractors": [
+        {
+          "word": "just",
+          "why_wrong": "just here 也可，但不如 right 自然"
+        },
+        {
+          "word": "exactly",
+          "why_wrong": "exactly here 偏书面"
+        },
+        {
+          "word": "only",
+          "why_wrong": "only here 指仅此处"
+        }
+      ],
+      "grading": [
+        "是否答出 right",
+        "right here",
+        "强调义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "The keys were ____ here a minute ago.",
+      "answer": "right",
+      "distractors": [
+        {
+          "word": "just",
+          "why_wrong": "just here 稍显勉强"
+        },
+        {
+          "word": "exactly",
+          "why_wrong": "exactly here 不自然"
+        },
+        {
+          "word": "only",
+          "why_wrong": "only here 语义不同"
+        }
+      ],
+      "grading": [
+        "right here",
+        "副词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "场景：你说你刚走她就打来了电话。用 right 写一句英文。",
+      "answer": "She called right after you left.",
+      "distractors": [],
+      "grading": [
+        "使用 right",
+        "right after",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
