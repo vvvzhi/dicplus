@@ -1,0 +1,161 @@
+{
+  "headword": "officer",
+  "pos_forms": [
+    {
+      "form": "officers",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈɒfɪsə(r)/",
+    "amE": "/ˈɔːfɪsər/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "government and authority",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a person with a position of authority in the police or armed forces",
+      "definition_zh": "警官、军官（警察或军队中有职务的人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a police officer",
+          "an army officer",
+          "a senior officer"
+        ]
+      },
+      "examples": [
+        {
+          "en": "A police officer stopped us at the bridge.",
+          "zh": "一名警察在桥边拦住了我们。",
+          "context": "新闻"
+        },
+        {
+          "en": "Her father was an army officer for thirty years.",
+          "zh": "她父亲当了三十年军官。",
+          "context": "家庭"
+        }
+      ],
+      "chunks": [
+        "a police officer",
+        "an army officer",
+        "a senior officer",
+        "an officer of the law"
+      ],
+      "translation_type": "近义词",
+      "note": "officer 指警队或军队里“有职务、带人”的人；普通士兵或警员说 police officer 也可，但 rank and file 用 soldier。",
+      "memory": {
+        "core_image": "肩上扛着军衔标志的那个人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person who holds a senior position in an organization or government",
+      "definition_zh": "（机构或政府的）官员、高级职员",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a customs officer",
+          "a government officer",
+          "a union officer"
+        ]
+      },
+      "examples": [
+        {
+          "en": "A customs officer asked to see our bags.",
+          "zh": "一位海关官员要求检查我们的行李。",
+          "context": "旅行"
+        },
+        {
+          "en": "She is the chief financial officer of the company.",
+          "zh": "她是公司的首席财务官。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "a customs officer",
+        "a government officer",
+        "the chief financial officer"
+      ],
+      "translation_type": "近义词",
+      "note": "officer 用于职位名称时很固定（customs officer, chief financial officer）；一般说“官员”用 official，指政府任命的人。",
+      "memory": {
+        "core_image": "胸牌上印着职务的那张证件。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "穿着制服、胸前挂着职务牌的人。",
+    "mnemonic": {
+      "text": "office（职务）+ -er（人）→ 担任职务的人：军官、警官、官员。同族 official 指“官方的、官员”。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "official",
+        "policeman",
+        "commander"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "policeman",
+        "general"
+      ],
+      "derivatives": [
+        "officers",
+        "official",
+        "office"
+      ],
+      "root_affix": "拉丁 officium（职务、责任）"
+    },
+    "contrast": [
+      {
+        "with": "official",
+        "sense_id": "s2",
+        "distinction": "officer 是“担任职务的具体人”（a customs officer, a police officer）；official 作名词指政府或机构的官员，作形容词是“官方的”。",
+        "l1_interference": "*A government official stopped the car and asked for my licence.*（指具体执法者）-> A government officer stopped the car and asked for my licence."
+      },
+      {
+        "with": "soldier",
+        "sense_id": "s1",
+        "distinction": "officer 是军队里带兵的军官，有军衔、下命令；soldier 是普通士兵。中文“军人”两者都可能，要看职位。",
+        "l1_interference": "*He is a soldier, so he gives orders to the whole company.*（想说军官）-> He is an officer, so he gives orders to the whole company."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+2+4+3+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

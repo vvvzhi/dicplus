@@ -1,0 +1,164 @@
+{
+  "headword": "treaty",
+  "pos_forms": [
+    {
+      "form": "treaties",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈtriːti/",
+    "amE": "/ˈtriːti/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "government and authority",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a formal written agreement between countries, especially one ending a war",
+      "definition_zh": "（国家间的）条约（正式书面协议，尤指结束战争的）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "sign a treaty",
+          "a peace treaty",
+          "a treaty between two countries"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The two sides signed a peace treaty in Paris.",
+          "zh": "双方在巴黎签署了和平条约。",
+          "context": "新闻"
+        },
+        {
+          "en": "The treaty ended nearly a century of conflict.",
+          "zh": "这份条约结束了近一个世纪的冲突。",
+          "context": "历史"
+        }
+      ],
+      "chunks": [
+        "sign a treaty",
+        "a peace treaty",
+        "a treaty between two countries",
+        "under the treaty"
+      ],
+      "translation_type": "近义词",
+      "note": "treaty 是国家之间正式签署、需批准的书面协议（sign a treaty）；agreement 更宽泛，公司个人之间也能用。",
+      "memory": {
+        "core_image": "长桌上摊开、两国代表依次签字的厚文件。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "an international agreement on a particular subject, such as trade or the environment",
+      "definition_zh": "（特定领域的国际）协定、公约",
+      "register": [
+        "正式",
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a trade treaty",
+          "a climate treaty",
+          "a treaty on human rights"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The climate treaty sets targets for cutting emissions.",
+          "zh": "这份气候公约设定了减排目标。",
+          "context": "环境"
+        },
+        {
+          "en": "Negotiators are working on a new trade treaty.",
+          "zh": "谈判代表正在拟定一份新的贸易协定。",
+          "context": "经济"
+        }
+      ],
+      "chunks": [
+        "a trade treaty",
+        "a climate treaty",
+        "a treaty on human rights"
+      ],
+      "translation_type": "近义词",
+      "note": "专门领域的国际协定也叫 treaty（a climate treaty）；convention 指多国共同遵守的公约，语义更偏“共同规范”。",
+      "memory": {
+        "core_image": "封面上印着地球与签约国名单的册子。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "两个国家在一份厚文件上签字，然后握手。",
+    "mnemonic": {
+      "text": "treat（对待、商谈）+ -y（名词）→ 谈妥后写下来的东西：条约。同族 treat、treatment、treatise。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "agreement",
+        "pact",
+        "convention"
+      ],
+      "antonyms": [
+        "conflict",
+        "war"
+      ],
+      "hyponyms": [
+        "peace treaty",
+        "trade treaty"
+      ],
+      "derivatives": [
+        "treaties",
+        "treatise"
+      ],
+      "root_affix": "拉丁 tractare（商谈、处理）"
+    },
+    "contrast": [
+      {
+        "with": "convention",
+        "sense_id": "s2",
+        "distinction": "treaty 是签约国之间具体权利业务的协定（a peace treaty, a trade treaty）；convention 多国共同约定的行为规范或技术标准（the Geneva Convention）。",
+        "l1_interference": "*The two countries signed a peace convention after the war.*（结束战争）-> The two countries signed a peace treaty after the war."
+      },
+      {
+        "with": "agreement",
+        "sense_id": "s1",
+        "distinction": "treaty 必须是国家间正式签署、通常经立法机构批准的文书；agreement 可以是口头或书面的任何一致意见，个人公司之间也能用。",
+        "l1_interference": "*The two companies signed a treaty to share the factory.*（公司之间）-> The two companies signed an agreement to share the factory."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(5+2+3+3+3+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

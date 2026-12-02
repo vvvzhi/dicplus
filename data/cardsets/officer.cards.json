@@ -1,0 +1,136 @@
+{
+  "headword": "officer",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "一名「警察」在桥边拦住了我们。表示警官、军官用哪个词？",
+      "answer": "officer",
+      "distractors": [
+        {
+          "word": "official",
+          "why_wrong": "official 指政府官员或官方的"
+        },
+        {
+          "word": "soldier",
+          "why_wrong": "soldier 是普通士兵"
+        },
+        {
+          "word": "office",
+          "why_wrong": "office 是办公室"
+        }
+      ],
+      "grading": [
+        "是否答出 officer",
+        "a police officer 搭配",
+        "警官义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "A police ____ stopped us at the bridge.",
+      "answer": "officer",
+      "distractors": [
+        {
+          "word": "official",
+          "why_wrong": "a police official 搭配少见"
+        },
+        {
+          "word": "soldier",
+          "why_wrong": "a police soldier 搭配错误"
+        },
+        {
+          "word": "office",
+          "why_wrong": "a police office 指警局"
+        }
+      ],
+      "grading": [
+        "a police officer 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说父亲当了三十年军官。用 officer 写一句英文。",
+      "answer": "Her father was an army officer for thirty years.",
+      "distractors": [],
+      "grading": [
+        "使用 officer",
+        "an army officer 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "一位「海关官员」要求检查我们的行李。表示机构中任职的人用哪个词？",
+      "answer": "officer",
+      "distractors": [
+        {
+          "word": "official",
+          "why_wrong": "customs official 也可，但固定说法是 officer"
+        },
+        {
+          "word": "soldier",
+          "why_wrong": "soldier 是士兵"
+        },
+        {
+          "word": "office",
+          "why_wrong": "office 指办公室或部门，不是人"
+        }
+      ],
+      "grading": [
+        "是否答出 officer",
+        "a customs officer 搭配",
+        "官员义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She is the chief financial ____ of the company.",
+      "answer": "officer",
+      "distractors": [
+        {
+          "word": "official",
+          "why_wrong": "chief financial official 搭配不成立"
+        },
+        {
+          "word": "office",
+          "why_wrong": "office 是部门"
+        },
+        {
+          "word": "soldier",
+          "why_wrong": "soldier 是士兵"
+        }
+      ],
+      "grading": [
+        "chief financial officer 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你介绍自己是公司的首席财务官。用 officer 写一句英文。",
+      "answer": "I am the chief financial officer of a small firm.",
+      "distractors": [],
+      "grading": [
+        "使用 officer",
+        "chief financial officer",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

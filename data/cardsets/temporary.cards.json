@@ -1,0 +1,136 @@
+{
+  "headword": "temporary",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "房子装好前我们住在「临时」住所。表示只持续有限时间用哪个词？",
+      "answer": "temporary",
+      "distractors": [
+        {
+          "word": "permanent",
+          "why_wrong": "permanent 是永久的，意思相反"
+        },
+        {
+          "word": "tentative",
+          "why_wrong": "tentative 指试探性的、暂定的"
+        },
+        {
+          "word": "casual",
+          "why_wrong": "casual 指随意的、零工的"
+        }
+      ],
+      "grading": [
+        "是否答出 temporary",
+        "temporary accommodation 搭配",
+        "暂时义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This is only a ____ solution, not a real fix.",
+      "answer": "temporary",
+      "distractors": [
+        {
+          "word": "permanent",
+          "why_wrong": "permanent solution 与“only”矛盾"
+        },
+        {
+          "word": "tentative",
+          "why_wrong": "tentative solution 指试探性方案"
+        },
+        {
+          "word": "casual",
+          "why_wrong": "casual solution 搭配不自然"
+        }
+      ],
+      "grading": [
+        "a temporary solution 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这只是一个暂时的办法。用 temporary 写一句英文。",
+      "answer": "This is only a temporary measure until we find a better one.",
+      "distractors": [],
+      "grading": [
+        "使用 temporary",
+        "temporary measure 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "一半员工签的是「临时」合同。表示职位非长期用哪个词？",
+      "answer": "temporary",
+      "distractors": [
+        {
+          "word": "casual",
+          "why_wrong": "casual 指按次结算的零工"
+        },
+        {
+          "word": "permanent",
+          "why_wrong": "permanent 指长期合同"
+        },
+        {
+          "word": "tentative",
+          "why_wrong": "tentative 指暂定的，不修饰合同期限"
+        }
+      ],
+      "grading": [
+        "是否答出 temporary",
+        "temporary contract 搭配",
+        "职位临时义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Half the staff are on ____ contracts.",
+      "answer": "temporary",
+      "distractors": [
+        {
+          "word": "casual",
+          "why_wrong": "casual contract 说法少见"
+        },
+        {
+          "word": "permanent",
+          "why_wrong": "permanent contracts 指长期合同"
+        },
+        {
+          "word": "tentative",
+          "why_wrong": "tentative contract 搭配错误"
+        }
+      ],
+      "grading": [
+        "temporary contract 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说自己在大学做一份临时工作。用 temporary 写一句英文。",
+      "answer": "I have a temporary post at the university for one term.",
+      "distractors": [],
+      "grading": [
+        "使用 temporary",
+        "a temporary post 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

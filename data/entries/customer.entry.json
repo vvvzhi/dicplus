@@ -1,0 +1,170 @@
+{
+  "headword": "customer",
+  "pos_forms": [
+    {
+      "form": "customers",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈkʌstəmə(r)/",
+    "amE": "/ˈkʌstəmər/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "business and money",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a person or company that buys goods or services from a shop or business",
+      "definition_zh": "顾客、客户（买东西或服务的人或公司）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a regular customer",
+          "customer service",
+          "lose customers"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The shop gives a discount to regular customers.",
+          "zh": "这家店给老顾客打折。",
+          "context": "购物"
+        },
+        {
+          "en": "We lost a lot of customers after the price rise.",
+          "zh": "涨价后我们流失了很多顾客。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "a regular customer",
+        "customer service",
+        "lose customers",
+        "customer satisfaction"
+      ],
+      "translation_type": "近义词",
+      "note": "customer 是买东西、买服务的人（店、银行、电信公司）；client 多指接受专业服务的委托人（律师、会计）；guest 是酒店餐馆的客人。",
+      "memory": {
+        "core_image": "推开店门、掏出钱包的那个人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person who uses a particular service or product over time",
+      "definition_zh": "（长期）用户、客户（使用某服务或产品的人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a loyal customer",
+          "an existing customer",
+          "a customer of the bank"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She has been a customer of the bank for twenty years.",
+          "zh": "她做这家银行的客户已经二十年了。",
+          "context": "金融"
+        },
+        {
+          "en": "Existing customers can upgrade for free.",
+          "zh": "现有用户可免费升级。",
+          "context": "科技"
+        }
+      ],
+      "chunks": [
+        "a loyal customer",
+        "an existing customer",
+        "a customer of the bank"
+      ],
+      "translation_type": "近义词",
+      "note": "长期使用服务的人也叫 customer（bank customer, phone customer），与“用户”user 有重叠，但 customer 更强调付费关系。",
+      "memory": {
+        "core_image": "一张用了二十年、边角磨白的会员卡。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "店里那个反复回头、认准你家的人。",
+    "mnemonic": {
+      "text": "custom（习惯、惠顾）+ -er（人）→ 习惯来你这儿买东西的人：顾客。同族 custom（习俗）、customs（海关）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "client",
+        "buyer",
+        "shopper"
+      ],
+      "antonyms": [
+        "seller",
+        "supplier"
+      ],
+      "hyponyms": [
+        "shopper",
+        "client"
+      ],
+      "derivatives": [
+        "customers",
+        "custom",
+        "customize"
+      ],
+      "root_affix": "拉丁 consuetudo（习惯）"
+    },
+    "contrast": [
+      {
+        "with": "client",
+        "sense_id": "s1",
+        "distinction": "customer 买商品或标准化服务（shop customer, bank customer）；client 接受专业个性化服务（律师、会计、设计师的委托人）。",
+        "l1_interference": "*The lawyer met his customer to discuss the case.*（律师的委托人）-> The lawyer met his client to discuss the case."
+      },
+      {
+        "with": "guest",
+        "sense_id": "s2",
+        "distinction": "customer 强调付费购买；guest 是酒店、餐馆、节目里的“客人”，礼貌用语，不强调买卖关系。",
+        "l1_interference": "*The hotel treats every customer like family.*（酒店住客）-> The hotel treats every guest like family."
+      },
+      {
+        "with": "regular",
+        "sense_id": "s1",
+        "distinction": "customer 是“买东西的人”；regular 作名词指“常客”（a regular at the bar），作形容词指“定期的、常规的”（a regular customer）。中文“老顾客”用 regular customer。",
+        "l1_interference": "*He is a regular of this bar.*（想说常客）-> He is a regular at this bar."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+3+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

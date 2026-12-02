@@ -1,0 +1,201 @@
+{
+  "headword": "near",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我们住在车站「附近」。表示距离不远但不一定挨着用哪个词？",
+      "answer": "near",
+      "distractors": [
+        {
+          "word": "next",
+          "why_wrong": "next 单用是“下一个”，不表位置"
+        },
+        {
+          "word": "beside",
+          "why_wrong": "beside 是紧挨在旁边"
+        },
+        {
+          "word": "within",
+          "why_wrong": "within 表在内部"
+        }
+      ],
+      "grading": [
+        "是否答出 near",
+        "near the station 搭配",
+        "附近义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There is a good cafe ____ here.",
+      "answer": "near",
+      "distractors": [
+        {
+          "word": "next",
+          "why_wrong": "next here 搭配错误"
+        },
+        {
+          "word": "beside",
+          "why_wrong": "beside here 搭配错误"
+        },
+        {
+          "word": "within",
+          "why_wrong": "within here 搭配错误"
+        }
+      ],
+      "grading": [
+        "near here 搭配",
+        "介词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说自己住得离公司很近。用 near 写一句英文。",
+      "answer": "I live very near the office, so I walk to work.",
+      "distractors": [],
+      "grading": [
+        "使用 near",
+        "near the office 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我们预计「不久」就会有决定。表示时间上近用哪个形容词？",
+      "answer": "near",
+      "distractors": [
+        {
+          "word": "nearly",
+          "why_wrong": "nearly 是副词“几乎”"
+        },
+        {
+          "word": "beside",
+          "why_wrong": "beside 表位置"
+        },
+        {
+          "word": "next",
+          "why_wrong": "next future 搭配错误"
+        }
+      ],
+      "grading": [
+        "是否答出 near",
+        "in the near future 搭配",
+        "时间近义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We expect a decision in the ____ future.",
+      "answer": "near",
+      "distractors": [
+        {
+          "word": "nearly",
+          "why_wrong": "nearly 是副词，不能修饰名词"
+        },
+        {
+          "word": "next",
+          "why_wrong": "in the next future 搭配错误"
+        },
+        {
+          "word": "close",
+          "why_wrong": "in the close future 搭配不自然"
+        }
+      ],
+      "grading": [
+        "in the near future 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说那次险些相撞吓坏了所有人。用 near 写一句英文。",
+      "answer": "The near miss frightened everyone on board.",
+      "distractors": [],
+      "grading": [
+        "使用 near",
+        "a near miss 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "别「靠近」火。表示向近处移动用哪个词？",
+      "answer": "near",
+      "distractors": [
+        {
+          "word": "beside",
+          "why_wrong": "beside 是紧挨在旁边"
+        },
+        {
+          "word": "next",
+          "why_wrong": "next 单用不表位置"
+        },
+        {
+          "word": "nearly",
+          "why_wrong": "nearly 是几乎"
+        }
+      ],
+      "grading": [
+        "是否答出 near",
+        "come near 搭配",
+        "靠近义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The project is ____ completion.",
+      "answer": "near",
+      "distractors": [
+        {
+          "word": "nearly",
+          "why_wrong": "nearly completion 搭配错误"
+        },
+        {
+          "word": "beside",
+          "why_wrong": "beside completion 语义不符"
+        },
+        {
+          "word": "next",
+          "why_wrong": "next completion 搭配错误"
+        }
+      ],
+      "grading": [
+        "near completion 搭配",
+        "副词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说工程快完工了。用 near 写一句英文。",
+      "answer": "The bridge is now near completion.",
+      "distractors": [],
+      "grading": [
+        "使用 near",
+        "near completion 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

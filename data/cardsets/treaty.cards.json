@@ -1,0 +1,136 @@
+{
+  "headword": "treaty",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "双方在巴黎签署了和平「条约」。表示国家间的正式书面协议用哪个词？",
+      "answer": "treaty",
+      "distractors": [
+        {
+          "word": "agreement",
+          "why_wrong": "agreement 更宽泛，个人公司也能用"
+        },
+        {
+          "word": "convention",
+          "why_wrong": "convention 多指共同规范或公约"
+        },
+        {
+          "word": "contract",
+          "why_wrong": "contract 是商业合同"
+        }
+      ],
+      "grading": [
+        "是否答出 treaty",
+        "a peace treaty 搭配",
+        "条约义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The two sides signed a peace ____ in Paris.",
+      "answer": "treaty",
+      "distractors": [
+        {
+          "word": "agreement",
+          "why_wrong": "peace agreement 也可，但正式文书常用 treaty"
+        },
+        {
+          "word": "contract",
+          "why_wrong": "peace contract 搭配不成立"
+        },
+        {
+          "word": "convention",
+          "why_wrong": "peace convention 少见"
+        }
+      ],
+      "grading": [
+        "a peace treaty 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这份条约结束了近一个世纪的冲突。用 treaty 写一句英文。",
+      "answer": "The treaty ended nearly a century of conflict.",
+      "distractors": [],
+      "grading": [
+        "使用 treaty",
+        "The treaty ended ...",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这份气候「公约」设定了减排目标。表示特定领域的国际协定用哪个词？",
+      "answer": "treaty",
+      "distractors": [
+        {
+          "word": "convention",
+          "why_wrong": "convention 更偏共同规范，也可，但此处考 treaty"
+        },
+        {
+          "word": "contract",
+          "why_wrong": "contract 是商业合同"
+        },
+        {
+          "word": "agreement",
+          "why_wrong": "agreement 不够正式具体"
+        }
+      ],
+      "grading": [
+        "是否答出 treaty",
+        "a climate treaty 搭配",
+        "协定义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Negotiators are working on a new trade ____.",
+      "answer": "treaty",
+      "distractors": [
+        {
+          "word": "contract",
+          "why_wrong": "trade contract 指具体商业合同"
+        },
+        {
+          "word": "convention",
+          "why_wrong": "trade convention 多指行业大会"
+        },
+        {
+          "word": "deal",
+          "why_wrong": "deal 偏口语"
+        }
+      ],
+      "grading": [
+        "a trade treaty 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说各国正在谈一份人权公约。用 treaty 写一句英文。",
+      "answer": "The countries are negotiating a treaty on human rights.",
+      "distractors": [],
+      "grading": [
+        "使用 treaty",
+        "a treaty on ...",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

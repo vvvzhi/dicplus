@@ -1,0 +1,136 @@
+{
+  "headword": "versus",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "今晚决赛是意大利「对」法国。表示比赛对阵用哪个词？",
+      "answer": "versus",
+      "distractors": [
+        {
+          "word": "against",
+          "why_wrong": "against 要跟在动词后（play against）"
+        },
+        {
+          "word": "with",
+          "why_wrong": "with 表“和……一起”，不是对阵"
+        },
+        {
+          "word": "among",
+          "why_wrong": "among 表在……之中"
+        }
+      ],
+      "grading": [
+        "是否答出 versus",
+        "A versus B 结构",
+        "对阵义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Tonight it is Italy ____ France in the final.",
+      "answer": "versus",
+      "distractors": [
+        {
+          "word": "against",
+          "why_wrong": "is Italy against France 结构不成立"
+        },
+        {
+          "word": "with",
+          "why_wrong": "with 表合作"
+        },
+        {
+          "word": "among",
+          "why_wrong": "among 表在……之中"
+        }
+      ],
+      "grading": [
+        "Italy versus France 结构",
+        "介词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你在赛程表上写下联队对城队。用 versus 写一句英文。",
+      "answer": "Saturday: United versus City, kick-off at three.",
+      "distractors": [],
+      "grading": [
+        "使用 versus",
+        "A versus B 结构",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这本书讨论的是先天「与」后天之争。表示抽象对比用哪个词？",
+      "answer": "versus",
+      "distractors": [
+        {
+          "word": "against",
+          "why_wrong": "against 表反对或靠着"
+        },
+        {
+          "word": "with",
+          "why_wrong": "with 不表对比"
+        },
+        {
+          "word": "than",
+          "why_wrong": "than 需接比较级"
+        }
+      ],
+      "grading": [
+        "是否答出 versus",
+        "nature versus nurture",
+        "对比义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We weighed quality ____ cost before deciding.",
+      "answer": "versus",
+      "distractors": [
+        {
+          "word": "against",
+          "why_wrong": "weighed quality against cost 也可，但此处考并置结构"
+        },
+        {
+          "word": "than",
+          "why_wrong": "than 需接比较级"
+        },
+        {
+          "word": "with",
+          "why_wrong": "with 不表权衡对比"
+        }
+      ],
+      "grading": [
+        "quality versus cost 结构",
+        "介词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说选方案时权衡了速度和成本。用 versus 写一句英文。",
+      "answer": "We discussed speed versus cost before choosing a plan.",
+      "distractors": [],
+      "grading": [
+        "使用 versus",
+        "A versus B 并置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

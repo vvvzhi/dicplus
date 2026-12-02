@@ -1,0 +1,136 @@
+{
+  "headword": "customer",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这家店给老「顾客」打折。表示买东西的人用哪个词？",
+      "answer": "customer",
+      "distractors": [
+        {
+          "word": "client",
+          "why_wrong": "client 指专业服务的委托人"
+        },
+        {
+          "word": "guest",
+          "why_wrong": "guest 是酒店餐馆的客人"
+        },
+        {
+          "word": "custom",
+          "why_wrong": "custom 是习俗"
+        }
+      ],
+      "grading": [
+        "是否答出 customer",
+        "a regular customer 搭配",
+        "顾客义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We lost a lot of ____ after the price rise.",
+      "answer": "customers",
+      "distractors": [
+        {
+          "word": "clients",
+          "why_wrong": "clients 多指律师会计的委托人"
+        },
+        {
+          "word": "guests",
+          "why_wrong": "guests 是受邀客人"
+        },
+        {
+          "word": "customs",
+          "why_wrong": "customs 是海关"
+        }
+      ],
+      "grading": [
+        "lose customers 搭配",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这家店的服务态度很好。用 customer 写一句英文。",
+      "answer": "The customer service in this shop is excellent.",
+      "distractors": [],
+      "grading": [
+        "使用 customer",
+        "customer service 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她做这家银行的「客户」已经二十年了。表示长期使用服务的人用哪个词？",
+      "answer": "customer",
+      "distractors": [
+        {
+          "word": "client",
+          "why_wrong": "client 多指专业服务委托人"
+        },
+        {
+          "word": "user",
+          "why_wrong": "user 不强调付费关系"
+        },
+        {
+          "word": "guest",
+          "why_wrong": "guest 是受邀客人"
+        }
+      ],
+      "grading": [
+        "是否答出 customer",
+        "a customer of the bank",
+        "长期客户义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Existing ____ can upgrade for free.",
+      "answer": "customers",
+      "distractors": [
+        {
+          "word": "clients",
+          "why_wrong": "clients 多指专业服务委托人"
+        },
+        {
+          "word": "guests",
+          "why_wrong": "guests 是酒店客人"
+        },
+        {
+          "word": "customs",
+          "why_wrong": "customs 是海关"
+        }
+      ],
+      "grading": [
+        "existing customers 搭配",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说自己是这家电信公司的老用户。用 customer 写一句英文。",
+      "answer": "I have been a customer of this phone company for ten years.",
+      "distractors": [],
+      "grading": [
+        "使用 customer",
+        "a customer of 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

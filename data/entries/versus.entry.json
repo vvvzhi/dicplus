@@ -1,0 +1,152 @@
+{
+  "headword": "versus",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈvɜːsəs/",
+    "amE": "/ˈvɜːrsəs/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "position and opposition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "used to show that two teams or players are competing against each other",
+      "definition_zh": "（比赛）对阵、对（两队或两名选手之间）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "Italy versus France",
+          "United versus City",
+          "the final: A versus B"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Tonight it is Italy versus France in the final.",
+          "zh": "今晚决赛是意大利对法国。",
+          "context": "体育"
+        },
+        {
+          "en": "The match is United versus City, not the other way round.",
+          "zh": "这场比赛是联队对城队，别搞反了。",
+          "context": "体育"
+        }
+      ],
+      "chunks": [
+        "Italy versus France",
+        "United versus City",
+        "A versus B in the final"
+      ],
+      "translation_type": "近义词",
+      "note": "versus 用于比赛“甲对乙”，书面常缩写成 vs. 或 v.；口语里说 play against 更自然，不说 *play versus*。",
+      "memory": {
+        "core_image": "赛程表上两支队名中间那个“vs”。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "used to compare two ideas or choices and show they are different",
+      "definition_zh": "与……相对、与……相比（对比两种观点或选择）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "colligation": [
+          "nature versus nurture",
+          "quality versus quantity",
+          "the pros versus the cons"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The book is about nature versus nurture.",
+          "zh": "这本书讨论的是先天与后天之争。",
+          "context": "学术"
+        },
+        {
+          "en": "We weighed quality versus cost before deciding.",
+          "zh": "决定前我们权衡了质量与成本。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "nature versus nurture",
+        "quality versus quantity",
+        "the pros versus the cons"
+      ],
+      "translation_type": "近义词",
+      "note": "versus 表抽象对比时是“甲与乙孰优孰劣”的并列（quality versus cost）；compare with 是动作，不是并置结构。",
+      "memory": {
+        "core_image": "天平两端各放一块砝码。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "两方隔着中线站定，中间写着“vs”。",
+    "mnemonic": {
+      "text": "versus 来自拉丁 vertere（转）→ 两人转身相对：对阵、相对。缩写 vs. 在赛程表上最常见。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "against",
+        "as opposed to",
+        "compared with"
+      ],
+      "antonyms": [
+        "with",
+        "alongside"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "vs.",
+        "v."
+      ],
+      "root_affix": "拉丁 versus（转向、朝着）"
+    },
+    "contrast": [
+      {
+        "with": "against",
+        "sense_id": "s1",
+        "distinction": "versus 用于赛程、标题里的“甲对乙”（Italy versus France），是并置结构；against 跟在动词后表“与……比赛/对抗”（play against France）。",
+        "l1_interference": "*Italy is playing versus France tonight.* -> Italy is playing against France tonight."
+      },
+      {
+        "with": "compared with",
+        "sense_id": "s2",
+        "distinction": "versus 把两个选项并排摆出（quality versus cost），是名词性结构；compared with 是状语，表“与……相比”（Compared with last year, sales rose）。",
+        "l1_interference": "*Versus with last year, sales rose sharply.* -> Compared with last year, sales rose sharply."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 2,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(5+2+5+3+4+2)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
