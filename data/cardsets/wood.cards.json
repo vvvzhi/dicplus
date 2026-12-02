@@ -1,0 +1,71 @@
+{
+  "headword": "wood",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这张桌子是木头做的。」指做家具的材料用哪个不可数名词？",
+      "answer": "wood",
+      "distractors": [
+        {
+          "word": "log",
+          "why_wrong": "log 是一段原木，可数"
+        },
+        {
+          "word": "tree",
+          "why_wrong": "tree 是活着的树"
+        },
+        {
+          "word": "forest",
+          "why_wrong": "forest 是森林"
+        }
+      ],
+      "grading": [
+        "是否答出 wood",
+        "made of wood",
+        "材料义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The table is made of ____.",
+      "answer": "wood",
+      "distractors": [
+        {
+          "word": "log",
+          "why_wrong": "log 可数，且指整段原木"
+        },
+        {
+          "word": "tree",
+          "why_wrong": "tree 指活树"
+        },
+        {
+          "word": "forest",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "made of wood",
+        "不可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他出去劈柴生火。用 wood 写一句英文。",
+      "answer": "He went out to chop wood for the fire.",
+      "distractors": [],
+      "grading": [
+        "chop wood",
+        "不定式表目的",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

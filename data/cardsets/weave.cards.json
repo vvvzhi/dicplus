@@ -1,0 +1,136 @@
+{
+  "headword": "weave",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「妇女们在木架子上织布。」把线交错成布用哪个动词？",
+      "answer": "weave",
+      "distractors": [
+        {
+          "word": "spin",
+          "why_wrong": "spin 是把纤维捻成线"
+        },
+        {
+          "word": "knit",
+          "why_wrong": "knit 是织毛衣，用棒针"
+        },
+        {
+          "word": "sew",
+          "why_wrong": "sew 是缝，把布片连起来"
+        }
+      ],
+      "grading": [
+        "是否答出 weave",
+        "weave cloth",
+        "织布义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The women ____ cloth on wooden frames.",
+      "answer": "weave",
+      "distractors": [
+        {
+          "word": "spin",
+          "why_wrong": "spin 的宾语是羊毛、棉花"
+        },
+        {
+          "word": "sew",
+          "why_wrong": "sew 是缝"
+        },
+        {
+          "word": "draw",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "weave",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这个篮子是用手编的。用 weave 写一句英文。",
+      "answer": "The basket was woven by hand.",
+      "distractors": [],
+      "grading": [
+        "was woven by hand",
+        "被动结构",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她把自己的记忆编进了小说里。」把细节编进作品用哪个动词？",
+      "answer": "wove",
+      "distractors": [
+        {
+          "word": "made",
+          "why_wrong": "make up 是从无到有编造"
+        },
+        {
+          "word": "put",
+          "why_wrong": "put 只表示放置"
+        },
+        {
+          "word": "added",
+          "why_wrong": "add 只表示增加，不含交织"
+        }
+      ],
+      "grading": [
+        "是否答出 wove",
+        "weave sth into sth",
+        "编织义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ her own memories into the novel.",
+      "answer": "wove",
+      "distractors": [
+        {
+          "word": "made",
+          "why_wrong": "make up 表示编造虚假内容"
+        },
+        {
+          "word": "put",
+          "why_wrong": "put into 只表示放进"
+        },
+        {
+          "word": "added",
+          "why_wrong": "add into 搭配不成立"
+        }
+      ],
+      "grading": [
+        "wove into",
+        "不规则过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说导演把事实和虚构编织在一起。用 weave 写一句英文。",
+      "answer": "The director wove fact and fiction together.",
+      "distractors": [],
+      "grading": [
+        "wove together",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

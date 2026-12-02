@@ -1,0 +1,136 @@
+{
+  "headword": "page",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「把书翻到第十二页。」书里一页这个单位用哪个名词？",
+      "answer": "page",
+      "distractors": [
+        {
+          "word": "paper",
+          "why_wrong": "paper 是纸这种材料，不可数"
+        },
+        {
+          "word": "sheet",
+          "why_wrong": "sheet 是一张纸，不指书里的页"
+        },
+        {
+          "word": "leaf",
+          "why_wrong": "leaf 指书页时多用于植物般的比喻"
+        }
+      ],
+      "grading": [
+        "是否答出 page",
+        "turn to page 12",
+        "页义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Open your books at ____ twelve.",
+      "answer": "page",
+      "distractors": [
+        {
+          "word": "paper",
+          "why_wrong": "paper 不可数，不能这样用"
+        },
+        {
+          "word": "sheet",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "note",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "page twelve",
+        "页码前不加 the",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他把名字写在第一页上。用 page 写一句英文。",
+      "answer": "He wrote his name on the first page.",
+      "distractors": [],
+      "grading": [
+        "on the first page",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「价格在首页上。」网站里的一个页面用哪个名词？",
+      "answer": "page",
+      "distractors": [
+        {
+          "word": "site",
+          "why_wrong": "site 是整个网站"
+        },
+        {
+          "word": "screen",
+          "why_wrong": "screen 是屏幕本身"
+        },
+        {
+          "word": "link",
+          "why_wrong": "link 是链接"
+        }
+      ],
+      "grading": [
+        "是否答出 page",
+        "the home page",
+        "页面义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The price is on the home ____.",
+      "answer": "page",
+      "distractors": [
+        {
+          "word": "site",
+          "why_wrong": "home site 不成立，整个站叫 website"
+        },
+        {
+          "word": "screen",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "link",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "home page",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说如果加载不出来就刷新页面。用 page 写一句英文。",
+      "answer": "Refresh the page if it does not load.",
+      "distractors": [],
+      "grading": [
+        "Refresh the page",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "headword": "slow",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这趟火车很慢，每站都停。」速度低用哪个形容词？",
+      "answer": "slow",
+      "distractors": [
+        {
+          "word": "late",
+          "why_wrong": "late 是迟到、晚点，不是速度低"
+        },
+        {
+          "word": "stagnant",
+          "why_wrong": "stagnant 是完全停滞不动"
+        },
+        {
+          "word": "steady",
+          "why_wrong": "steady 是稳定，不一定慢"
+        }
+      ],
+      "grading": [
+        "是否答出 slow",
+        "a slow train",
+        "速度低义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This train is very ____; it stops at every station.",
+      "answer": "slow",
+      "distractors": [
+        {
+          "word": "late",
+          "why_wrong": "晚点与速度低是两件事"
+        },
+        {
+          "word": "stagnant",
+          "why_wrong": "语义过重，火车并非不动"
+        },
+        {
+          "word": "steady",
+          "why_wrong": "steady 不含慢"
+        }
+      ],
+      "grading": [
+        "slow",
+        "形容词作表语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说网络今天特别慢。用 slow 写一句英文。",
+      "answer": "The internet is very slow today.",
+      "distractors": [],
+      "grading": [
+        "is very slow",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「到校门口前你得减速。」表示放慢速度用哪个动词？",
+      "answer": "slow",
+      "distractors": [
+        {
+          "word": "reduce",
+          "why_wrong": "reduce 减少的是数量或价格"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "stop 是完全停下"
+        },
+        {
+          "word": "lower",
+          "why_wrong": "lower 是降低高度或水平"
+        }
+      ],
+      "grading": [
+        "是否答出 slow",
+        "slow down",
+        "减速义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "You should ____ down before the school gate.",
+      "answer": "slow",
+      "distractors": [
+        {
+          "word": "reduce",
+          "why_wrong": "reduce 不接 down 表减速"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "stop down 不成立"
+        },
+        {
+          "word": "lower",
+          "why_wrong": "lower down 指放低位置"
+        }
+      ],
+      "grading": [
+        "slow down",
+        "情态动词后原形",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说车在拐角处慢了下来。用 slow 写一句英文。",
+      "answer": "The car slowed down at the corner.",
+      "distractors": [],
+      "grading": [
+        "slowed down",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「他反应有点慢，你再说一遍。」形容理解慢用哪个形容词？",
+      "answer": "slow",
+      "distractors": [
+        {
+          "word": "dense",
+          "why_wrong": "dense 是英式口语，贬义很重"
+        },
+        {
+          "word": "lazy",
+          "why_wrong": "lazy 是懒，不是理解慢"
+        },
+        {
+          "word": "quiet",
+          "why_wrong": "quiet 是安静"
+        }
+      ],
+      "grading": [
+        "是否答出 slow",
+        "slow to understand",
+        "迟钝义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He is a bit ____ to understand, so please explain again.",
+      "answer": "slow",
+      "distractors": [
+        {
+          "word": "dense",
+          "why_wrong": "此处是中性场合，用 dense 太重"
+        },
+        {
+          "word": "lazy",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "quiet",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "slow to understand",
+        "形容词作表语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说学生们学得慢但很认真。用 slow 写一句英文。",
+      "answer": "The students are slow but careful learners.",
+      "distractors": [],
+      "grading": [
+        "slow but careful",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

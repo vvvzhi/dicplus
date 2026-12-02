@@ -1,0 +1,109 @@
+{
+  "headword": "wood",
+  "pos_forms": [
+    {
+      "form": "woods",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/wʊd/",
+    "amE": "/wʊd/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "materials and substance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the hard material that the trunks and branches of trees are made of",
+      "definition_zh": "木头、木材（不可数，做家具、烧火用的那种材料）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "made of wood",
+          "a piece of wood",
+          "chop wood"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The table is made of wood.",
+          "zh": "这张桌子是木头做的。",
+          "context": "家居"
+        },
+        {
+          "en": "He went out to chop wood for the fire.",
+          "zh": "他出去劈柴生火。",
+          "context": "乡村"
+        }
+      ],
+      "chunks": [
+        "made of wood",
+        "a piece of wood",
+        "chop wood"
+      ],
+      "translation_type": "近义词",
+      "note": "wood 是材料总称，不可数；一根一段的原木是 log（可数），成片的森林是 forest。中文「木」三种都能指，英文必须分开。",
+      "memory": {
+        "core_image": "刚刨过的木板，纹理一圈圈。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "工坊地上堆着刚锯开的木板和刨花。",
+    "mnemonic": {
+      "text": "wood 指「树身上的那层硬东西」——树活着时是它的躯干，砍下来就成了材料。同族 wooden（木制的）保留了这条线：材料是 wood，做成的是 wooden。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "timber"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "wooden",
+        "woody",
+        "woodland"
+      ],
+      "root_affix": "古英语 widu（树、木）"
+    },
+    "contrast": [
+      {
+        "with": "log",
+        "sense_id": "s1",
+        "distinction": "log 是可数的一段原木、一根木柴（put another log on the fire）；wood 是木材总称，不可数（a table made of wood）。烧火时一根一根数用 log，说材质用 wood。",
+        "l1_interference": "*He put another wood on the fire.*（说又添了一根柴）-> He put another log on the fire."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+3+2+2+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

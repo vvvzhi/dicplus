@@ -1,0 +1,167 @@
+{
+  "headword": "unlock",
+  "pos_forms": [
+    {
+      "form": "unlocks",
+      "tag": "3sg"
+    },
+    {
+      "form": "unlocked",
+      "tag": "past"
+    },
+    {
+      "form": "unlocked",
+      "tag": "pp"
+    },
+    {
+      "form": "unlocking",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌʌnˈlɒk/",
+    "amE": "/ˌʌnˈlɑːk/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B1"
+  },
+  "semantic_field": "openness and access",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to open a door, box or case with a key or a secret number",
+      "definition_zh": "开锁（用钥匙或密码把锁打开）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "unlock the door",
+          "unlock a box",
+          "be unlocked"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please unlock the door for me; my hands are full.",
+          "zh": "帮我开下门，我两手都占着。",
+          "context": "日常"
+        },
+        {
+          "en": "The case was unlocked all along.",
+          "zh": "那个箱子一直就没锁。",
+          "context": "叙事"
+        }
+      ],
+      "chunks": [
+        "unlock the door",
+        "unlock a box",
+        "be unlocked"
+      ],
+      "translation_type": "近义词",
+      "note": "unlock 专指解除锁扣这个动作，门开了还得推；open 是通用打开。中文「开门」若重点是开锁，要用 unlock the door。",
+      "memory": {
+        "core_image": "钥匙一转，锁舌退回去。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to make a phone or an account usable by entering a code or password",
+      "definition_zh": "解锁（手机、账户：输入密码后可用）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "unlock your phone",
+          "unlock the screen",
+          "unlock an account"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He unlocked his phone and showed me the photo.",
+          "zh": "他解锁手机，把照片给我看。",
+          "context": "日常"
+        },
+        {
+          "en": "You need to unlock the account before you can log in.",
+          "zh": "你得先解锁账户才能登录。",
+          "context": "网络"
+        }
+      ],
+      "chunks": [
+        "unlock your phone",
+        "unlock the screen",
+        "unlock an account"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是数码场景：手机、屏幕、账户被锁住后重新可用。中文「解锁」几乎原样搬过来，所以中国学生反而不会错；要注意它不表示「开门」。",
+      "memory": {
+        "core_image": "拇指按在屏幕上，六个点连成一条线。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一把钥匙插进锁孔，转到尽头。",
+    "mnemonic": {
+      "text": "un-（相反）+ lock（锁）→ 把锁解开。门上解开是开锁，手机上解开是解锁，两者都是「解除某个锁扣」，所以同一个词从实物用到了屏幕。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "open"
+      ],
+      "antonyms": [
+        "lock"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "unlocked"
+      ],
+      "root_affix": "un-（相反）+ lock（锁）"
+    },
+    "contrast": [
+      {
+        "with": "open",
+        "sense_id": "s1",
+        "distinction": "unlock 只解决「锁」，门本身还得推才开；open 是把门、窗、箱盖整体打开。中文「开门」两个动作都含，英文必须分开：先 unlock the door，再 open the door。",
+        "l1_interference": "*Please open the lock for me.*（说开锁）-> Please unlock the door for me."
+      },
+      {
+        "with": "open",
+        "sense_id": "s2",
+        "distinction": "手机、屏幕、账户被密码锁住，重新可用是 unlock；open 用于打开应用、文件、门窗。中文「打开手机」若指解锁屏幕，英文是 unlock your phone，不是 *open your phone*。",
+        "l1_interference": "*He opened his phone and showed me the photo.*（说解锁手机）-> He unlocked his phone and showed me the photo."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 1,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+3+3+1+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

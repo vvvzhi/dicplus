@@ -1,0 +1,266 @@
+{
+  "headword": "play",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「孩子们在花园里玩了一下午。」为了开心而玩用哪个动词？",
+      "answer": "played",
+      "distractors": [
+        {
+          "word": "funned",
+          "why_wrong": "fun 是名词，没有动词形式"
+        },
+        {
+          "word": "gamed",
+          "why_wrong": "game 是名词，不能这样作谓语"
+        },
+        {
+          "word": "enjoyed",
+          "why_wrong": "enjoy 后面必须带宾语，不能单独表示玩耍"
+        }
+      ],
+      "grading": [
+        "是否答出 played",
+        "play in the garden",
+        "玩耍义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The children ____ in the garden all afternoon.",
+      "answer": "played",
+      "distractors": [
+        {
+          "word": "funned",
+          "why_wrong": "fun 不能作动词"
+        },
+        {
+          "word": "gamed",
+          "why_wrong": "game 不能作动词"
+        },
+        {
+          "word": "enjoyed",
+          "why_wrong": "此处需要一个不及物动词"
+        }
+      ],
+      "grading": [
+        "played",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说孩子们在花园里玩了一下午。用 play 写一句英文。",
+      "answer": "The children played in the garden all afternoon.",
+      "distractors": [],
+      "grading": [
+        "played in the garden",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她每天弹一小时钢琴。」演奏乐器用哪个动词？",
+      "answer": "plays",
+      "distractors": [
+        {
+          "word": "beats",
+          "why_wrong": "beat 指敲打，演奏钢琴不用它"
+        },
+        {
+          "word": "hits",
+          "why_wrong": "hit 是击打，语义不符"
+        },
+        {
+          "word": "draws",
+          "why_wrong": "draw 是画画，语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 plays",
+        "play the piano",
+        "演奏义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ the piano for an hour every day.",
+      "answer": "plays",
+      "distractors": [
+        {
+          "word": "beats",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "hits",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "turns",
+          "why_wrong": "turn 是转动，不指演奏"
+        }
+      ],
+      "grading": [
+        "plays",
+        "第三人称单数",
+        "乐器前加 the"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他给孩子们放了一张唱片。用 play 写一句英文。",
+      "answer": "He played a record for the children.",
+      "distractors": [],
+      "grading": [
+        "played a record",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「我们下周六和二中打一场篮球赛。」参加比赛用哪个动词？",
+      "answer": "play",
+      "distractors": [
+        {
+          "word": "join",
+          "why_wrong": "join 是加入组织，不指参赛"
+        },
+        {
+          "word": "beat",
+          "why_wrong": "beat 是打败对手，不是参赛"
+        },
+        {
+          "word": "match",
+          "why_wrong": "match 作动词是相配，不指参赛"
+        }
+      ],
+      "grading": [
+        "是否答出 play",
+        "play basketball",
+        "参赛义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "We ____ basketball against No.2 Middle School next Saturday.",
+      "answer": "play",
+      "distractors": [
+        {
+          "word": "beat",
+          "why_wrong": "beat 的宾语是对手，不是球类"
+        },
+        {
+          "word": "join",
+          "why_wrong": "join 不接球类运动"
+        },
+        {
+          "word": "do",
+          "why_wrong": "do basketball 不成立"
+        }
+      ],
+      "grading": [
+        "play",
+        "一般现在时表将来",
+        "球类前不加 the"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说他每周六都踢足球。用 play 写一句英文。",
+      "answer": "He plays football every Saturday.",
+      "distractors": [],
+      "grading": [
+        "plays football",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "「我们班演了一出莎士比亚的戏。」指整部戏剧作品用哪个名词？",
+      "answer": "play",
+      "distractors": [
+        {
+          "word": "role",
+          "why_wrong": "role 是其中的一个角色"
+        },
+        {
+          "word": "game",
+          "why_wrong": "game 是比赛或游戏"
+        },
+        {
+          "word": "show",
+          "why_wrong": "show 泛指演出节目，不专指剧本"
+        }
+      ],
+      "grading": [
+        "是否答出 play",
+        "a play by Shakespeare",
+        "戏剧义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "We watched a ____ by Shakespeare at the theatre.",
+      "answer": "play",
+      "distractors": [
+        {
+          "word": "role",
+          "why_wrong": "role 指角色，不能指整部戏"
+        },
+        {
+          "word": "game",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "ticket",
+          "why_wrong": "ticket 是票"
+        }
+      ],
+      "grading": [
+        "a play by Shakespeare",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "场景：你说这出戏有三幕。用 play 写一句英文。",
+      "answer": "The play has three acts.",
+      "distractors": [],
+      "grading": [
+        "The play has",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

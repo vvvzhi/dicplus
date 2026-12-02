@@ -1,0 +1,159 @@
+{
+  "headword": "story",
+  "pos_forms": [
+    {
+      "form": "stories",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈstɔːri/",
+    "amE": "/ˈstɔːri/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "media and publishing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a description of events, real or imagined, that is told or written to interest people",
+      "definition_zh": "故事（讲给人听或写给人看的叙述，可真可假）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "tell a story",
+          "a story about",
+          "a bedtime story"
+        ]
+      },
+      "examples": [
+        {
+          "en": "My grandmother told us a story about a fox and a crow.",
+          "zh": "奶奶给我们讲了个狐狸和乌鸦的故事。",
+          "context": "家庭"
+        },
+        {
+          "en": "The film is based on a true story.",
+          "zh": "这部电影根据真实故事改编。",
+          "context": "影视"
+        }
+      ],
+      "chunks": [
+        "tell a story",
+        "a story about",
+        "a bedtime story"
+      ],
+      "translation_type": "近义词",
+      "note": "story 不必真实，也不必是新闻：童话、小说、 anecdote 都算。讲给谁听用 tell sb a story；自己读的是 read a story。",
+      "memory": {
+        "core_image": "床头灯下，大人翻开一本图画书。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a report in a newspaper or on a news programme about an event",
+      "definition_zh": "（新闻）报道、新闻事件（报纸或电视上的一条）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a front-page story",
+          "run a story",
+          "the story broke"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The paper ran a front-page story about the fire.",
+          "zh": "报纸在头版报道了那场火灾。",
+          "context": "新闻"
+        },
+        {
+          "en": "The story broke just before midnight.",
+          "zh": "这条新闻在午夜前爆出。",
+          "context": "媒体"
+        }
+      ],
+      "chunks": [
+        "a front-page story",
+        "run a story",
+        "the story broke"
+      ],
+      "translation_type": "近义词",
+      "note": "新闻行业里 story 就是「一条报道」，不等于虚构故事；跑新闻叫 run a story，消息爆出叫 the story broke。日常说「一件事」也可用 story，但正式新闻稿更常说 report。",
+      "memory": {
+        "core_image": "头版上占了三栏的那条大标题。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "有人靠着门框，慢慢讲起从前的事。",
+    "mnemonic": {
+      "text": "story 与 history 同源，都来自拉丁 historia（记述、见闻）。最早它只管「记下来的事」，后来分成两支：一支是真实的历史，一支是讲给人听的叙述——所以 story 既可以是童话，也可以是报纸上的一条。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "tale",
+        "account"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "bedtime story"
+      ],
+      "derivatives": [
+        "storyteller",
+        "storyline"
+      ],
+      "root_affix": "拉丁 historia（记述）"
+    },
+    "contrast": [
+      {
+        "with": "news",
+        "sense_id": "s1",
+        "distinction": "story 可以是编的、不必真实（a fairy story）；news 必须是新近发生、被报道出来的真事。给孩子讲狐狸和乌鸦是 story，播报昨天的高速事故是 news。",
+        "l1_interference": "*The TV told a news about a fox and a crow.*（说童话故事）-> The TV told a story about a fox and a crow."
+      },
+      {
+        "with": "version",
+        "sense_id": "s2",
+        "distinction": "story 作「报道」指媒体上那一条新闻本身，是公开的成品；version 指某一个人对同一件事的说法，暗示可能与别人的说法不同。写「警方与目击者说法不同」用 version，写「这条上了头版」用 story。",
+        "l1_interference": "*The police and the driver gave different stories of the crash.*（说各自说法不同）-> The police and the driver gave different versions of the crash."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+3+3+2+3+3)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/story"
+    ],
+    "uncertain_fields": []
+  }
+}

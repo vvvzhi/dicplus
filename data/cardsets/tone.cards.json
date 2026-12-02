@@ -1,0 +1,71 @@
+{
+  "headword": "tone",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她语气友好，但话很硬。」说话透出的态度用哪个名词？",
+      "answer": "tone",
+      "distractors": [
+        {
+          "word": "note",
+          "why_wrong": "note 指某一处透出的意味"
+        },
+        {
+          "word": "voice",
+          "why_wrong": "voice 是嗓音本身，不指态度"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "sound 是声音，语义过宽"
+        }
+      ],
+      "grading": [
+        "是否答出 tone",
+        "in a friendly tone",
+        "语气义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She spoke in a friendly ____, but her words were firm.",
+      "answer": "tone",
+      "distractors": [
+        {
+          "word": "note",
+          "why_wrong": "此处指整段话的基调"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "noise",
+          "why_wrong": "noise 是噪音"
+        }
+      ],
+      "grading": [
+        "in a friendly tone",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这封信的口吻冷淡而公事公办。用 tone 写一句英文。",
+      "answer": "The tone of the letter was cold and official.",
+      "distractors": [],
+      "grading": [
+        "The tone of the letter",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

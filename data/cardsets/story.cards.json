@@ -1,0 +1,136 @@
+{
+  "headword": "story",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「奶奶给我们讲了个狐狸和乌鸦的故事。」讲给人听的叙述用哪个名词？",
+      "answer": "story",
+      "distractors": [
+        {
+          "word": "news",
+          "why_wrong": "news 必须是真的新闻"
+        },
+        {
+          "word": "version",
+          "why_wrong": "version 是某人对事件的说法"
+        },
+        {
+          "word": "record",
+          "why_wrong": "record 是记录、档案"
+        }
+      ],
+      "grading": [
+        "是否答出 story",
+        "tell a story",
+        "故事义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "My grandmother told us a ____ about a fox and a crow.",
+      "answer": "story",
+      "distractors": [
+        {
+          "word": "news",
+          "why_wrong": "news 不可数，且必须是真事"
+        },
+        {
+          "word": "version",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "record",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "a story about",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这部电影根据真实故事改编。用 story 写一句英文。",
+      "answer": "The film is based on a true story.",
+      "distractors": [],
+      "grading": [
+        "a true story",
+        "被动结构",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「报纸在头版报道了那场火灾。」新闻行业里指一条报道用哪个名词？",
+      "answer": "story",
+      "distractors": [
+        {
+          "word": "version",
+          "why_wrong": "version 是个人说法"
+        },
+        {
+          "word": "article",
+          "why_wrong": "article 指文章体裁，新闻行业更常说 story"
+        },
+        {
+          "word": "title",
+          "why_wrong": "title 是标题"
+        }
+      ],
+      "grading": [
+        "是否答出 story",
+        "a front-page story",
+        "报道义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The paper ran a front-page ____ about the fire.",
+      "answer": "story",
+      "distractors": [
+        {
+          "word": "version",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "title",
+          "why_wrong": "title 是标题"
+        },
+        {
+          "word": "note",
+          "why_wrong": "note 是便条"
+        }
+      ],
+      "grading": [
+        "a front-page story",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这条新闻在午夜前爆出。用 story 写一句英文。",
+      "answer": "The story broke just before midnight.",
+      "distractors": [],
+      "grading": [
+        "The story broke",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

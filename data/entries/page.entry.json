@@ -1,0 +1,160 @@
+{
+  "headword": "page",
+  "pos_forms": [
+    {
+      "form": "pages",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/peɪdʒ/",
+    "amE": "/peɪdʒ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "books and reading",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "one side of a sheet in a book, newspaper or document",
+      "definition_zh": "（书、报的）一页（一张纸的一面）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "turn to page 12",
+          "on page 5",
+          "a blank page"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Open your books at page twelve.",
+          "zh": "把书翻到第十二页。",
+          "context": "课堂"
+        },
+        {
+          "en": "He wrote his name on the first page.",
+          "zh": "他把名字写在第一页上。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "turn to page 12",
+        "on page 5",
+        "a blank page"
+      ],
+      "translation_type": "近义词",
+      "note": "page 是「一页」这个单位，有正反两面；paper 是纸这种材料，不可数。说「翻到第五页」用 turn to page 5，页码前不加 the。",
+      "memory": {
+        "core_image": "书页翻过去，边角翘起来。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "one part of a website that you can look at on a screen",
+      "definition_zh": "（网站的）页面",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a web page",
+          "the home page",
+          "refresh the page"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The price is on the home page.",
+          "zh": "价格在首页上。",
+          "context": "网络"
+        },
+        {
+          "en": "Refresh the page if it does not load.",
+          "zh": "如果加载不出来就刷新页面。",
+          "context": "上网"
+        }
+      ],
+      "chunks": [
+        "a web page",
+        "the home page",
+        "refresh the page"
+      ],
+      "translation_type": "近义词",
+      "note": "page 是网站里的一个具体页面；site 或 website 是整个网站。你 visit a site，在它里面打开某个 page。中文「网站」两处都用，英文必须分。",
+      "memory": {
+        "core_image": "屏幕上往下滑，地址栏一直没变。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一本书摊开，中间那道折痕。",
+    "mnemonic": {
+      "text": "page 来自拉丁 pagina（一列文字、一页）——最早指「被排成一列的文字块」。纸是材料，page 是纸上划出来的那一块版面；到了屏幕上，一块块版面还是 page。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "sheet",
+        "leaf"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "home page",
+        "web page"
+      ],
+      "derivatives": [
+        "pagination",
+        "pager"
+      ],
+      "root_affix": "拉丁 pagina（一页、一列）"
+    },
+    "contrast": [
+      {
+        "with": "paper",
+        "sense_id": "s1",
+        "distinction": "page 是书报里「一页」这个单位，可数，有正反两面；paper 是纸这种材料，不可数，也能指报纸。翻到第五页是 page 5，买一令纸是 a ream of paper。",
+        "l1_interference": "*Open your books at the paper five.*（说翻到第五页）-> Open your books at page five."
+      },
+      {
+        "with": "site",
+        "sense_id": "s2",
+        "distinction": "site 或 website 是整个网站，page 是其中某一个页面。说「我在政府网站上看到的」若指整个站用 site，若指某一页用 page；中文「网站」两个都能译，容易一律说成 page。",
+        "l1_interference": "*I found it on a government page.*（想说网站，没指具体哪一页）-> I found it on a government site."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+3+2+2+3+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/page"
+    ],
+    "uncertain_fields": []
+  }
+}

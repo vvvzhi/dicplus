@@ -1,0 +1,136 @@
+{
+  "headword": "wear",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她今天穿着一件红大衣。」表示穿着的状态用哪个动词？",
+      "answer": "wearing",
+      "distractors": [
+        {
+          "word": "putting",
+          "why_wrong": "putting 是穿的动作，且必须加 on"
+        },
+        {
+          "word": "dressing",
+          "why_wrong": "dress 是给自己或别人穿衣，不接具体衣物"
+        },
+        {
+          "word": "carrying",
+          "why_wrong": "carry 是拿着，不是穿着"
+        }
+      ],
+      "grading": [
+        "是否答出 wearing",
+        "is wearing a coat",
+        "状态义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ a red coat today.",
+      "answer": "is wearing",
+      "distractors": [
+        {
+          "word": "is putting",
+          "why_wrong": "put on 才是动作，且不能省 on"
+        },
+        {
+          "word": "is dressing",
+          "why_wrong": "dress 不接具体衣物作宾语"
+        },
+        {
+          "word": "is carrying",
+          "why_wrong": "carry 是拿着"
+        }
+      ],
+      "grading": [
+        "is wearing",
+        "现在进行时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他戴眼镜。用 wear 写一句英文。",
+      "answer": "He wears glasses.",
+      "distractors": [],
+      "grading": [
+        "wears glasses",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「地毯中间磨薄了。」长期使用而磨薄用哪个动词？",
+      "answer": "worn",
+      "distractors": [
+        {
+          "word": "damaged",
+          "why_wrong": "damage 是受外力损坏，不是磨薄"
+        },
+        {
+          "word": "broken",
+          "why_wrong": "break 是破成两半"
+        },
+        {
+          "word": "torn",
+          "why_wrong": "tear 是撕破，多用于布和纸"
+        }
+      ],
+      "grading": [
+        "是否答出 worn",
+        "wear thin",
+        "磨损义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The carpet has ____ thin in the middle.",
+      "answer": "worn",
+      "distractors": [
+        {
+          "word": "damaged",
+          "why_wrong": "此处指磨薄，用 wear 的过去分词"
+        },
+        {
+          "word": "broken",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "torn",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "worn thin",
+        "现在完成时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这条牛仔裤穿旧了。用 wear 写一句英文。",
+      "answer": "These jeans are worn out.",
+      "distractors": [],
+      "grading": [
+        "worn out",
+        "被动结构",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

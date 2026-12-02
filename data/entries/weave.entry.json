@@ -1,0 +1,170 @@
+{
+  "headword": "weave",
+  "pos_forms": [
+    {
+      "form": "weaves",
+      "tag": "3sg"
+    },
+    {
+      "form": "wove",
+      "tag": "past"
+    },
+    {
+      "form": "woven",
+      "tag": "pp"
+    },
+    {
+      "form": "weaving",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/wiːv/",
+    "amE": "/wiːv/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "craft and making",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to make cloth by crossing threads over and under each other on a machine or frame",
+      "definition_zh": "织（把线纵横交错织成布）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "weave cloth",
+          "weave a basket",
+          "woven by hand"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The women weave cloth on wooden frames.",
+          "zh": "妇女们在木架子上织布。",
+          "context": "工艺"
+        },
+        {
+          "en": "The basket was woven by hand.",
+          "zh": "这个篮子是用手编的。",
+          "context": "手工艺"
+        }
+      ],
+      "chunks": [
+        "weave cloth",
+        "weave a basket",
+        "woven by hand"
+      ],
+      "translation_type": "近义词",
+      "note": "weave 是把已有的线交错成布或编成篮子，原料是线、藤；把羊毛、棉花捻成线是 spin，别混。编织毛衣用 knit，不是 weave。",
+      "memory": {
+        "core_image": "梭子从一排经线里穿过去。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to combine different details into a story or a plan in a skilful way",
+      "definition_zh": "（把细节）编织进故事、计划里",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "weave sth into sth",
+          "weave a story",
+          "a woven narrative"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She wove her own memories into the novel.",
+          "zh": "她把自己的记忆编进了小说里。",
+          "context": "文学"
+        },
+        {
+          "en": "The director wove fact and fiction together.",
+          "zh": "导演把事实和虚构编织在一起。",
+          "context": "影视"
+        }
+      ],
+      "chunks": [
+        "weave sth into sth",
+        "weave a story",
+        "a woven narrative"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是比喻：把零散的材料「织」成一个整体，常搭 into、together。它不含「凭空编造」的意思——无中生有是 make up 或 invent。",
+      "memory": {
+        "core_image": "几条不同颜色的线，最后收进同一块布。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "木机上一排绷紧的线，梭子来回穿。",
+    "mnemonic": {
+      "text": "weave 的本义只有一个动作：把线横穿进竖线里。织布是它，编篮子是它，把回忆、事实「穿」进故事也是它——都是让本来分开的东西交错成一片。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "knit",
+        "braid"
+      ],
+      "antonyms": [
+        "unravel"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "weaver",
+        "woven",
+        "weaving"
+      ],
+      "root_affix": "古英语 wefan（编织）"
+    },
+    "contrast": [
+      {
+        "with": "spin",
+        "sense_id": "s1",
+        "distinction": "spin 是「纺」：把松散的羊毛、棉花捻成一根线；weave 是「织」：把已经成形的线交错成布。原料到线用 spin，线到布用 weave，顺序不能倒。",
+        "l1_interference": "*She wove the wool into thread.*（说把羊毛纺成线）-> She spun the wool into thread."
+      },
+      {
+        "with": "make up",
+        "sense_id": "s2",
+        "distinction": "weave 是把真实的、已有的细节编进一个整体（wove her memories into the novel），材料本身不必是假的；make up 是从无到有编造（made up an excuse），内容是假的。写自传体小说用 weave，编借口用 make up。",
+        "l1_interference": "*He wove an excuse about the traffic.*（说编了个借口）-> He made up an excuse about the traffic."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4,
+      "derivation": "mean=(5+2+3+3+4+3)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
