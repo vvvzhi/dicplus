@@ -1,0 +1,136 @@
+{
+  "headword": "such",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我从没见过「这么」漂亮的花园。修饰名词短语用哪个词？",
+      "answer": "such",
+      "distractors": [
+        {
+          "word": "so",
+          "why_wrong": "so 修饰形容词，不接 a + 名词"
+        },
+        {
+          "word": "very",
+          "why_wrong": "very 不能带 a + 名词一起前置"
+        },
+        {
+          "word": "too",
+          "why_wrong": "too 表“太”，语义不同"
+        }
+      ],
+      "grading": [
+        "是否答出 such",
+        "such a beautiful garden",
+        "这种义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I have never seen ____ a beautiful garden.",
+      "answer": "such",
+      "distractors": [
+        {
+          "word": "so",
+          "why_wrong": "so a beautiful garden 搭配错误"
+        },
+        {
+          "word": "very",
+          "why_wrong": "very a beautiful garden 搭配错误"
+        },
+        {
+          "word": "too",
+          "why_wrong": "too a beautiful garden 搭配错误"
+        }
+      ],
+      "grading": [
+        "such a + adj. + n.",
+        "语序",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这种问题在小公司很常见。用 such 写一句英文。",
+      "answer": "Such problems are common in small firms.",
+      "distractors": [],
+      "grading": [
+        "使用 such",
+        "such + 复数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "天气「太」糟了，我们就待在屋里。强调名词短语用哪个词？",
+      "answer": "such",
+      "distractors": [
+        {
+          "word": "so",
+          "why_wrong": "so 修饰形容词 bad"
+        },
+        {
+          "word": "very",
+          "why_wrong": "very bad weather 不能构成结果句"
+        },
+        {
+          "word": "too",
+          "why_wrong": "too bad weather 搭配不成立"
+        }
+      ],
+      "grading": [
+        "是否答出 such",
+        "such bad weather",
+        "强调义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We had ____ bad weather that we stayed in.",
+      "answer": "such",
+      "distractors": [
+        {
+          "word": "so",
+          "why_wrong": "so bad weather 搭配错误"
+        },
+        {
+          "word": "very",
+          "why_wrong": "very bad weather that 不构成结果句"
+        },
+        {
+          "word": "too",
+          "why_wrong": "too bad weather 搭配错误"
+        }
+      ],
+      "grading": [
+        "such + 不可数名词",
+        "such ... that 结构",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说等了这么久才到。用 such 写一句英文。",
+      "answer": "It took such a long time to get here.",
+      "distractors": [],
+      "grading": [
+        "使用 such",
+        "such a long time",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

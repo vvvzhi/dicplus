@@ -1,0 +1,266 @@
+{
+  "headword": "space",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "再放一张桌子就没「地方」了。表示可用空地用哪个词？",
+      "answer": "space",
+      "distractors": [
+        {
+          "word": "place",
+          "why_wrong": "place 指具体地点"
+        },
+        {
+          "word": "room",
+          "why_wrong": "room 更口语，且有“房间”义"
+        },
+        {
+          "word": "gap",
+          "why_wrong": "gap 指缺口"
+        }
+      ],
+      "grading": [
+        "是否答出 space",
+        "enough space",
+        "空间义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There is not enough ____ for another desk.",
+      "answer": "space",
+      "distractors": [
+        {
+          "word": "place",
+          "why_wrong": "enough place 搭配不成立"
+        },
+        {
+          "word": "gap",
+          "why_wrong": "enough gap 语义不符"
+        },
+        {
+          "word": "area",
+          "why_wrong": "enough area 搭配不自然"
+        }
+      ],
+      "grading": [
+        "enough space",
+        "不可数用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说要在地板上清块地方放箱子。用 space 写一句英文。",
+      "answer": "She cleared a space on the floor for the boxes.",
+      "distractors": [],
+      "grading": [
+        "使用 space",
+        "clear a space",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "第一个进入「太空」的人是加加林。表示地球之外的区域用哪个词？",
+      "answer": "space",
+      "distractors": [
+        {
+          "word": "sky",
+          "why_wrong": "sky 指天空"
+        },
+        {
+          "word": "universe",
+          "why_wrong": "universe 指宇宙整体"
+        },
+        {
+          "word": "air",
+          "why_wrong": "air 指空气"
+        }
+      ],
+      "grading": [
+        "是否答出 space",
+        "in space",
+        "太空义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "They are building a new ____ station.",
+      "answer": "space",
+      "distractors": [
+        {
+          "word": "sky",
+          "why_wrong": "sky station 搭配错误"
+        },
+        {
+          "word": "universe",
+          "why_wrong": "universe station 搭配错误"
+        },
+        {
+          "word": "air",
+          "why_wrong": "air station 语义不同"
+        }
+      ],
+      "grading": [
+        "space station 搭配",
+        "名词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说太空旅行还很贵。用 space 写一句英文。",
+      "answer": "Space travel is still far too expensive.",
+      "distractors": [],
+      "grading": [
+        "使用 space",
+        "space travel",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "两行之间留个「空」。表示间隔用哪个词？",
+      "answer": "space",
+      "distractors": [
+        {
+          "word": "gap",
+          "why_wrong": "gap 多指缺口或中断"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place 指地点"
+        },
+        {
+          "word": "room",
+          "why_wrong": "room 不表行间空白"
+        }
+      ],
+      "grading": [
+        "是否答出 space",
+        "leave a space",
+        "间隔义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He wrote three novels in the ____ of two years.",
+      "answer": "space",
+      "distractors": [
+        {
+          "word": "gap",
+          "why_wrong": "in the gap of 搭配不成立"
+        },
+        {
+          "word": "place",
+          "why_wrong": "in the place of 语义不同"
+        },
+        {
+          "word": "room",
+          "why_wrong": "in the room of 搭配错误"
+        }
+      ],
+      "grading": [
+        "in the space of",
+        "时间跨度表达",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说两段之间要空一行。用 space 写一句英文。",
+      "answer": "Leave a space between the two paragraphs.",
+      "distractors": [],
+      "grading": [
+        "使用 space",
+        "leave a space between",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "他需要一些「空间」好好想想。表示个人余地用哪个词？",
+      "answer": "space",
+      "distractors": [
+        {
+          "word": "place",
+          "why_wrong": "place 指地点"
+        },
+        {
+          "word": "gap",
+          "why_wrong": "gap 指缺口"
+        },
+        {
+          "word": "room",
+          "why_wrong": "room 不表心理余地"
+        }
+      ],
+      "grading": [
+        "是否答出 space",
+        "need space",
+        "余地义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "Please respect my personal ____.",
+      "answer": "space",
+      "distractors": [
+        {
+          "word": "place",
+          "why_wrong": "personal place 搭配不成立"
+        },
+        {
+          "word": "room",
+          "why_wrong": "personal room 搭配不自然"
+        },
+        {
+          "word": "gap",
+          "why_wrong": "personal gap 语义不符"
+        }
+      ],
+      "grading": [
+        "personal space 搭配",
+        "固定说法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "场景：你说想一个人待一阵。用 space 写一句英文。",
+      "answer": "I just need some space for a few days.",
+      "distractors": [],
+      "grading": [
+        "使用 space",
+        "need some space",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

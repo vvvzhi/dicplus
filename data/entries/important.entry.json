@@ -1,0 +1,163 @@
+{
+  "headword": "important",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪmˈpɔːtnt/",
+    "amE": "/ɪmˈpɔːrtnt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "having a great effect or value, and needing attention",
+      "definition_zh": "重要的（影响大、值得重视）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "an important decision",
+          "it is important to do",
+          "important for sb"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It is important to check the figures twice.",
+          "zh": "把数字核对两遍很重要。",
+          "context": "职场"
+        },
+        {
+          "en": "This is an important decision for the whole family.",
+          "zh": "这对全家是个重要决定。",
+          "context": "家庭"
+        }
+      ],
+      "chunks": [
+        "an important decision",
+        "it is important to do",
+        "important for sb",
+        "play an important role"
+      ],
+      "translation_type": "近义词",
+      "note": "important 是最通用的“重要”；crucial 指“关键的、决定成败的”，语气更重；significant 多指“有意义的、显著的”，偏统计与书面。",
+      "memory": {
+        "core_image": "待办清单上唯一被圈红的那一条。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "having power or influence in an organization or society",
+      "definition_zh": "（人物）有地位的、有影响力的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "an important person",
+          "an important figure",
+          "important people"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She is an important figure in the industry.",
+          "zh": "她在业内是位重要人物。",
+          "context": "商业"
+        },
+        {
+          "en": "A lot of important people came to the opening.",
+          "zh": "很多有头有脸的人都来参加开幕式。",
+          "context": "社交"
+        }
+      ],
+      "chunks": [
+        "an important figure",
+        "an important person",
+        "important people"
+      ],
+      "translation_type": "近义词",
+      "note": "修饰人时 important 指“有地位、有影响力”（an important figure）；说某人“了不起”用 great，说“有名”用 famous。",
+      "memory": {
+        "core_image": "合影时站在正中间的那个人。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一大堆事里，只有这一件必须做。",
+    "mnemonic": {
+      "text": "im-（进入）+ port（港口、搬运）→ 要搬进港口、必须优先处理的东西：重要的。同族 import、export、portable。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "significant",
+        "crucial",
+        "major"
+      ],
+      "antonyms": [
+        "unimportant",
+        "minor",
+        "trivial"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "importance",
+        "importantly",
+        "unimportant"
+      ],
+      "root_affix": "拉丁 importare（带入、具有重要意义）"
+    },
+    "contrast": [
+      {
+        "with": "crucial",
+        "sense_id": "s1",
+        "distinction": "important 是泛泛的“重要”；crucial 是“关键的、决定成败的”（a crucial moment），语气重得多，不能随便替换。",
+        "l1_interference": "*The next ten minutes were important to the rescue, and any delay would have been fatal.*（想说关键）-> The next ten minutes were crucial to the rescue, and any delay would have been fatal."
+      },
+      {
+        "with": "major",
+        "sense_id": "s2",
+        "distinction": "important 指“有分量、受重视”；major 指“规模大、主要”（a major role）。修饰人物说 important figure，不说 *major figure* 也可但含义偏“主要”。",
+        "l1_interference": "*She is a major figure in the industry, respected by everyone.*（想说重要）-> She is an important figure in the industry, respected by everyone."
+      },
+      {
+        "with": "significant",
+        "sense_id": "s1",
+        "distinction": "important 是日常通用说法；significant 更书面，常指“统计上显著”或“有意义的”（a significant difference），可修饰数据。",
+        "l1_interference": "*The study found an important difference between the two groups, p < 0.05.*（统计显著）-> The study found a significant difference between the two groups, p < 0.05."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+1+5+3+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

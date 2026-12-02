@@ -1,0 +1,201 @@
+{
+  "headword": "visitor",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这家博物馆每年吸引数千名「参观者」。表示短暂来访的人用哪个词？",
+      "answer": "visitor",
+      "distractors": [
+        {
+          "word": "guest",
+          "why_wrong": "guest 是受邀受招待的客人"
+        },
+        {
+          "word": "host",
+          "why_wrong": "host 是主人"
+        },
+        {
+          "word": "user",
+          "why_wrong": "user 指用户"
+        }
+      ],
+      "grading": [
+        "是否答出 visitor",
+        "visitors to the museum",
+        "参观者义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ are asked not to touch the paintings.",
+      "answer": "Visitors",
+      "distractors": [
+        {
+          "word": "Guests",
+          "why_wrong": "guests 指受邀客人"
+        },
+        {
+          "word": "Hosts",
+          "why_wrong": "hosts 是主人"
+        },
+        {
+          "word": "Users",
+          "why_wrong": "users 指用户"
+        }
+      ],
+      "grading": [
+        "Visitors 复数",
+        "公共标识语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这个景点每年接待很多游客。用 visitor 写一句英文。",
+      "answer": "The site receives thousands of visitors every year.",
+      "distractors": [],
+      "grading": [
+        "使用 visitors",
+        "receive visitors",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "医院「探视者」必须在服务台登记。表示探望病人的人用哪个词？",
+      "answer": "visitor",
+      "distractors": [
+        {
+          "word": "guest",
+          "why_wrong": "hospital guest 不如 visitor 固定"
+        },
+        {
+          "word": "customer",
+          "why_wrong": "customer 是顾客"
+        },
+        {
+          "word": "client",
+          "why_wrong": "client 是委托人"
+        }
+      ],
+      "grading": [
+        "是否答出 visitor",
+        "hospital visitors",
+        "探视义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Hospital ____ must sign in at the desk.",
+      "answer": "visitors",
+      "distractors": [
+        {
+          "word": "guests",
+          "why_wrong": "hospital guests 搭配不自然"
+        },
+        {
+          "word": "customers",
+          "why_wrong": "customers 是顾客"
+        },
+        {
+          "word": "clients",
+          "why_wrong": "clients 是委托人"
+        }
+      ],
+      "grading": [
+        "hospital visitors",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说探视时间是下午三点到五点。用 visitor 写一句英文。",
+      "answer": "Visiting hours for visitors are from three to five.",
+      "distractors": [],
+      "grading": [
+        "使用 visitors",
+        "visiting hours",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "该网站上月有两百万独立「访客」。表示网站访问者用哪个词？",
+      "answer": "visitor",
+      "distractors": [
+        {
+          "word": "user",
+          "why_wrong": "user 指注册用户"
+        },
+        {
+          "word": "guest",
+          "why_wrong": "guest 是受邀客人"
+        },
+        {
+          "word": "customer",
+          "why_wrong": "customer 是付费顾客"
+        }
+      ],
+      "grading": [
+        "是否答出 visitor",
+        "unique visitors",
+        "访客义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The site had two million unique ____ last month.",
+      "answer": "visitors",
+      "distractors": [
+        {
+          "word": "users",
+          "why_wrong": "unique users 指独立用户，指标不同"
+        },
+        {
+          "word": "guests",
+          "why_wrong": "guests 不用于网站"
+        },
+        {
+          "word": "customers",
+          "why_wrong": "customers 指付费顾客"
+        }
+      ],
+      "grading": [
+        "unique visitors",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说要追踪访客的浏览路径。用 visitor 写一句英文。",
+      "answer": "We track how visitors move through the pages.",
+      "distractors": [],
+      "grading": [
+        "使用 visitors",
+        "how visitors move",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

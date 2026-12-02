@@ -1,0 +1,266 @@
+{
+  "headword": "test",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我们每周五有拼写「测验」。表示小型考试用哪个词？",
+      "answer": "test",
+      "distractors": [
+        {
+          "word": "exam",
+          "why_wrong": "exam 是正式大考"
+        },
+        {
+          "word": "paper",
+          "why_wrong": "paper 指试卷或论文"
+        },
+        {
+          "word": "class",
+          "why_wrong": "class 是课"
+        }
+      ],
+      "grading": [
+        "是否答出 test",
+        "a spelling test",
+        "测验义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She passed her driving ____ first time.",
+      "answer": "test",
+      "distractors": [
+        {
+          "word": "exam",
+          "why_wrong": "driving exam 不如 driving test 固定"
+        },
+        {
+          "word": "paper",
+          "why_wrong": "driving paper 搭配错误"
+        },
+        {
+          "word": "check",
+          "why_wrong": "driving check 搭配错误"
+        }
+      ],
+      "grading": [
+        "driving test 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说今天有个小测验。用 test 写一句英文。",
+      "answer": "We have a short test on irregular verbs today.",
+      "distractors": [],
+      "grading": [
+        "使用 test",
+        "a test on sth",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「血检」结果正常。表示医学化验用哪个词？",
+      "answer": "test",
+      "distractors": [
+        {
+          "word": "exam",
+          "why_wrong": "blood exam 搭配不成立"
+        },
+        {
+          "word": "check",
+          "why_wrong": "blood check 说法少见"
+        },
+        {
+          "word": "paper",
+          "why_wrong": "paper 与化验无关"
+        }
+      ],
+      "grading": [
+        "是否答出 test",
+        "a blood test",
+        "化验义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The blood ____ came back normal.",
+      "answer": "test",
+      "distractors": [
+        {
+          "word": "exam",
+          "why_wrong": "blood exam 搭配不成立"
+        },
+        {
+          "word": "check",
+          "why_wrong": "blood check 搭配少见"
+        },
+        {
+          "word": "paper",
+          "why_wrong": "blood paper 搭配错误"
+        }
+      ],
+      "grading": [
+        "blood test 搭配",
+        "医疗语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说医生给你做了几项检查。用 test 写一句英文。",
+      "answer": "The doctor ran a few tests to find the cause.",
+      "distractors": [],
+      "grading": [
+        "使用 tests",
+        "run tests",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "他们在志愿者身上「测试」了新药。表示检验效果用哪个词？",
+      "answer": "test",
+      "distractors": [
+        {
+          "word": "try",
+          "why_wrong": "try 是试着用，不强调检验"
+        },
+        {
+          "word": "check",
+          "why_wrong": "check 偏核对"
+        },
+        {
+          "word": "exam",
+          "why_wrong": "exam 是名词考试"
+        }
+      ],
+      "grading": [
+        "是否答出 test",
+        "test the drug",
+        "测试义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "They ____ the new drug on volunteers.",
+      "answer": "tested",
+      "distractors": [
+        {
+          "word": "tried",
+          "why_wrong": "tried 不强调检验效果"
+        },
+        {
+          "word": "checked",
+          "why_wrong": "checked 偏核对"
+        },
+        {
+          "word": "examined",
+          "why_wrong": "examined 指检查身体"
+        }
+      ],
+      "grading": [
+        "test sth on sb",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说先试探一下市场反应。用 test 写一句英文。",
+      "answer": "Let’s test the water before we invest.",
+      "distractors": [],
+      "grading": [
+        "使用 test",
+        "test the water",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "那段攀登是对耐力的真正「考验」。表示显示承受力的事用哪个词？",
+      "answer": "test",
+      "distractors": [
+        {
+          "word": "exam",
+          "why_wrong": "exam 不用于抽象考验"
+        },
+        {
+          "word": "trial",
+          "why_wrong": "trial 语气更重，多指磨难"
+        },
+        {
+          "word": "paper",
+          "why_wrong": "paper 与考验无关"
+        }
+      ],
+      "grading": [
+        "是否答出 test",
+        "a test of endurance",
+        "考验义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "Her design has stood the ____ of time.",
+      "answer": "test",
+      "distractors": [
+        {
+          "word": "exam",
+          "why_wrong": "the exam of time 搭配不成立"
+        },
+        {
+          "word": "trial",
+          "why_wrong": "the trial of time 搭配不成立"
+        },
+        {
+          "word": "check",
+          "why_wrong": "the check of time 搭配错误"
+        }
+      ],
+      "grading": [
+        "stand the test of time",
+        "固定搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "场景：你说这次经历真正考验了团队。用 test 写一句英文。",
+      "answer": "The project was a real test of the team’s patience.",
+      "distractors": [],
+      "grading": [
+        "使用 test",
+        "a test of sth",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

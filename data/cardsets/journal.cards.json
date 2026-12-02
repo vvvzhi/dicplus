@@ -1,0 +1,201 @@
+{
+  "headword": "journal",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他的研究发表在一份医学「期刊」上。表示学术刊物用哪个词？",
+      "answer": "journal",
+      "distractors": [
+        {
+          "word": "magazine",
+          "why_wrong": "magazine 面向大众"
+        },
+        {
+          "word": "newspaper",
+          "why_wrong": "newspaper 是日报"
+        },
+        {
+          "word": "diary",
+          "why_wrong": "diary 是私人日记"
+        }
+      ],
+      "grading": [
+        "是否答出 journal",
+        "a medical journal",
+        "期刊义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ only publishes peer-reviewed papers.",
+      "answer": "journal",
+      "distractors": [
+        {
+          "word": "magazine",
+          "why_wrong": "magazine 一般不发表同行评审论文"
+        },
+        {
+          "word": "newspaper",
+          "why_wrong": "newspaper 是日报"
+        },
+        {
+          "word": "diary",
+          "why_wrong": "diary 是日记"
+        }
+      ],
+      "grading": [
+        "the journal 主语",
+        "学术语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说论文发表在一份国际期刊上。用 journal 写一句英文。",
+      "answer": "The paper was published in an international journal.",
+      "distractors": [],
+      "grading": [
+        "使用 journal",
+        "in a journal",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她记录旅行「日志」。表示逐日记录用哪个词？",
+      "answer": "journal",
+      "distractors": [
+        {
+          "word": "diary",
+          "why_wrong": "diary 更私密日常"
+        },
+        {
+          "word": "magazine",
+          "why_wrong": "magazine 是杂志"
+        },
+        {
+          "word": "log",
+          "why_wrong": "log 多指机器或航行的记录"
+        }
+      ],
+      "grading": [
+        "是否答出 journal",
+        "keep a journal",
+        "日志义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She keeps a ____ of her travels.",
+      "answer": "journal",
+      "distractors": [
+        {
+          "word": "magazine",
+          "why_wrong": "a magazine of her travels 搭配不成立"
+        },
+        {
+          "word": "newspaper",
+          "why_wrong": "newspaper 是报纸"
+        },
+        {
+          "word": "paper",
+          "why_wrong": "a paper of her travels 语义不符"
+        }
+      ],
+      "grading": [
+        "keep a journal",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说自己每晚睡前写日志。用 journal 写一句英文。",
+      "answer": "I write in my journal every night before bed.",
+      "distractors": [],
+      "grading": [
+        "使用 journal",
+        "write in a journal",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "这条新闻登在一份行业「报刊」上。表示行业刊物用哪个词？",
+      "answer": "journal",
+      "distractors": [
+        {
+          "word": "magazine",
+          "why_wrong": "magazine 面向大众"
+        },
+        {
+          "word": "newspaper",
+          "why_wrong": "newspaper 是日报"
+        },
+        {
+          "word": "diary",
+          "why_wrong": "diary 是日记"
+        }
+      ],
+      "grading": [
+        "是否答出 journal",
+        "a trade journal",
+        "行业报刊义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The story was reported in a trade ____.",
+      "answer": "journal",
+      "distractors": [
+        {
+          "word": "magazine",
+          "why_wrong": "trade magazine 也可，但此处考 journal"
+        },
+        {
+          "word": "newspaper",
+          "why_wrong": "trade newspaper 说法少见"
+        },
+        {
+          "word": "diary",
+          "why_wrong": "trade diary 搭配错误"
+        }
+      ],
+      "grading": [
+        "a trade journal",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说她为一家法律报刊撰稿。用 journal 写一句英文。",
+      "answer": "She writes for a legal journal in London.",
+      "distractors": [],
+      "grading": [
+        "使用 journal",
+        "write for a journal",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

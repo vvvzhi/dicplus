@@ -1,0 +1,210 @@
+{
+  "headword": "visitor",
+  "pos_forms": [
+    {
+      "form": "visitors",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈvɪzɪtə(r)/",
+    "amE": "/ˈvɪzɪtər/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "social relations",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a person who comes to see a place or a person for a short time",
+      "definition_zh": "来访者、参观者（短暂到某地或看望某人的人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a visitor to the museum",
+          "visitors are asked to",
+          "a regular visitor"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The museum attracts thousands of visitors a year.",
+          "zh": "这家博物馆每年吸引数千名参观者。",
+          "context": "旅游"
+        },
+        {
+          "en": "Visitors are asked not to touch the paintings.",
+          "zh": "请参观者不要触摸画作。",
+          "context": "美术馆"
+        }
+      ],
+      "chunks": [
+        "a visitor to the museum",
+        "visitors are asked to",
+        "a regular visitor",
+        "visitor numbers"
+      ],
+      "translation_type": "近义词",
+      "note": "visitor 只是“来访、参观”的人，不一定受招待；guest 是受邀而来、被招待的客人，身份更亲。",
+      "memory": {
+        "core_image": "胸前贴着参观证、在展厅里慢慢走的人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person who visits someone in hospital or prison",
+      "definition_zh": "（医院、监狱的）探视者、探望者",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "hospital visitors",
+          "visiting hours",
+          "a visitor pass"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Hospital visitors must sign in at the desk.",
+          "zh": "医院探视者必须在服务台登记。",
+          "context": "医疗"
+        },
+        {
+          "en": "He had no visitors during his stay.",
+          "zh": "他住院期间没人来探望。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "hospital visitors",
+        "visiting hours",
+        "a visitor pass"
+      ],
+      "translation_type": "近义词",
+      "note": "医院、监狱里探望的人叫 visitor（visiting hours 探视时间）；说“客人来家里”用 guest。",
+      "memory": {
+        "core_image": "病房门口挂着“探视时间 3-5 点”的牌子。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person who looks at a website",
+      "definition_zh": "（网站）访客、访问量",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "site visitors",
+          "unique visitors",
+          "visitor traffic"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The site had two million unique visitors last month.",
+          "zh": "该网站上月有两百万独立访客。",
+          "context": "科技"
+        },
+        {
+          "en": "We track how visitors move through the pages.",
+          "zh": "我们追踪访客在页面间的浏览路径。",
+          "context": "运营"
+        }
+      ],
+      "chunks": [
+        "site visitors",
+        "unique visitors",
+        "visitor traffic"
+      ],
+      "translation_type": "近义词",
+      "note": "网站分析里的 visitor 指“访客”，与 user 有重叠；unique visitors 是“独立访客数”，是固定指标名。",
+      "memory": {
+        "core_image": "后台仪表盘上那条起伏的访问曲线。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "来一会儿、看一圈就走的人。",
+    "mnemonic": {
+      "text": "visit（访问）+ -or（人）→ 来访的人。同族 visit、visitation、revisit。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "caller",
+        "tourist",
+        "guest"
+      ],
+      "antonyms": [
+        "host",
+        "resident"
+      ],
+      "hyponyms": [
+        "tourist",
+        "day visitor"
+      ],
+      "derivatives": [
+        "visit",
+        "visitation",
+        "visiting"
+      ],
+      "root_affix": "拉丁 visitare（常去看望）"
+    },
+    "contrast": [
+      {
+        "with": "guest",
+        "sense_id": "s1",
+        "distinction": "visitor 只是“来访、参观”的人（museum visitors），不一定受招待；guest 是受邀而来、被招待的客人（guests for dinner），关系更近。",
+        "l1_interference": "*We had visitors for dinner, so I cooked all afternoon.*（受邀吃饭）-> We had guests for dinner, so I cooked all afternoon."
+      },
+      {
+        "with": "guest",
+        "sense_id": "s2",
+        "distinction": "医院、监狱里探望的人一律叫 visitor（visiting hours）；酒店住客才叫 guest。中文“来客”两种情况要分开。",
+        "l1_interference": "*Hospital guests must sign in at the desk.* -> Hospital visitors must sign in at the desk."
+      },
+      {
+        "with": "user",
+        "sense_id": "s3",
+        "distinction": "网站分析里 visitor 指“访客”（unique visitors 独立访客数）；user 指“注册用户”，强调账号与长期使用。",
+        "l1_interference": "*The site had two million unique users last month, counting anyone who opened it.*（想说服客数）-> The site had two million unique visitors last month, counting anyone who opened it."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+2+4+4+3+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

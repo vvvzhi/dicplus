@@ -1,0 +1,136 @@
+{
+  "headword": "important",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "把数字核对两遍很「重要」。表示影响大、值得重视用哪个词？",
+      "answer": "important",
+      "distractors": [
+        {
+          "word": "crucial",
+          "why_wrong": "crucial 指决定成败，语气更重"
+        },
+        {
+          "word": "significant",
+          "why_wrong": "significant 更书面，偏统计"
+        },
+        {
+          "word": "major",
+          "why_wrong": "major 指规模或重要性，修饰事不如 important 通用"
+        }
+      ],
+      "grading": [
+        "是否答出 important",
+        "it is important to do",
+        "重要义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "It is ____ to check the figures twice.",
+      "answer": "important",
+      "distractors": [
+        {
+          "word": "crucial",
+          "why_wrong": "也可但语气过重"
+        },
+        {
+          "word": "significant",
+          "why_wrong": "it is significant to do 搭配不自然"
+        },
+        {
+          "word": "major",
+          "why_wrong": "it is major to do 搭配错误"
+        }
+      ],
+      "grading": [
+        "it is important to do",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这件事对团队很重要。用 important 写一句英文。",
+      "answer": "This issue is important for the whole team.",
+      "distractors": [],
+      "grading": [
+        "使用 important",
+        "important for sb",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她在业内是位「重要」人物。表示有地位、有影响力用哪个词？",
+      "answer": "important",
+      "distractors": [
+        {
+          "word": "famous",
+          "why_wrong": "famous 指有名"
+        },
+        {
+          "word": "great",
+          "why_wrong": "great 指了不起"
+        },
+        {
+          "word": "major",
+          "why_wrong": "a major figure 也可，但此处考 important"
+        }
+      ],
+      "grading": [
+        "是否答出 important",
+        "an important figure",
+        "有地位义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She is an ____ figure in the industry.",
+      "answer": "important",
+      "distractors": [
+        {
+          "word": "famous",
+          "why_wrong": "a famous figure 指有名的"
+        },
+        {
+          "word": "great",
+          "why_wrong": "a great figure 指伟大的"
+        },
+        {
+          "word": "major",
+          "why_wrong": "a major figure 搭配也可，但不对应“重要人物”"
+        }
+      ],
+      "grading": [
+        "an important figure",
+        "名词搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说开幕式来了很多有头有脸的人。用 important 写一句英文。",
+      "answer": "A lot of important people came to the opening.",
+      "distractors": [],
+      "grading": [
+        "使用 important",
+        "important people",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

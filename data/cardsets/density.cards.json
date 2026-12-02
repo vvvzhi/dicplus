@@ -1,0 +1,136 @@
+{
+  "headword": "density",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "市中心的「人口密度」非常高。表示单位空间内某物的量用哪个词？",
+      "answer": "density",
+      "distractors": [
+        {
+          "word": "thickness",
+          "why_wrong": "thickness 指厚度"
+        },
+        {
+          "word": "consistency",
+          "why_wrong": "consistency 指液体稠度"
+        },
+        {
+          "word": "amount",
+          "why_wrong": "amount 是总量，不表单位空间"
+        }
+      ],
+      "grading": [
+        "是否答出 density",
+        "population density",
+        "密度义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The material has a low ____, so it floats.",
+      "answer": "density",
+      "distractors": [
+        {
+          "word": "thickness",
+          "why_wrong": "thickness 指厚度"
+        },
+        {
+          "word": "consistency",
+          "why_wrong": "consistency 指稠度"
+        },
+        {
+          "word": "weight",
+          "why_wrong": "weight 指重量"
+        }
+      ],
+      "grading": [
+        "low density",
+        "物理语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这一带楼密人多。用 density 写一句英文。",
+      "answer": "This area has a very high population density.",
+      "distractors": [],
+      "grading": [
+        "使用 density",
+        "population density",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "文字「密度」大，读起来很慢。表示信息密集用哪个词？",
+      "answer": "density",
+      "distractors": [
+        {
+          "word": "thickness",
+          "why_wrong": "thickness 指物理厚度"
+        },
+        {
+          "word": "consistency",
+          "why_wrong": "consistency 指一贯性或稠度"
+        },
+        {
+          "word": "difficulty",
+          "why_wrong": "difficulty 指难度"
+        }
+      ],
+      "grading": [
+        "是否答出 density",
+        "the density of the prose",
+        "密集义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He writes with a ____ of detail that rewards rereading.",
+      "answer": "density",
+      "distractors": [
+        {
+          "word": "thickness",
+          "why_wrong": "a thickness of detail 搭配不成立"
+        },
+        {
+          "word": "consistency",
+          "why_wrong": "a consistency of detail 语义不符"
+        },
+        {
+          "word": "difficulty",
+          "why_wrong": "a difficulty of detail 搭配不成立"
+        }
+      ],
+      "grading": [
+        "a density of detail",
+        "文学评论语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这本书信息量非常大。用 density 写一句英文。",
+      "answer": "The book has a remarkable density of information.",
+      "distractors": [],
+      "grading": [
+        "使用 density",
+        "a density of information",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

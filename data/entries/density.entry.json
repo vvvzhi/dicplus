@@ -1,0 +1,164 @@
+{
+  "headword": "density",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈdensəti/",
+    "amE": "/ˈdensəti/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "numbers and measurement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the amount of something in a given space or volume",
+      "definition_zh": "密度（单位空间内某物的量）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "population density",
+          "high density",
+          "the density of a material"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The population density in the city centre is very high.",
+          "zh": "市中心的人口密度非常高。",
+          "context": "城市"
+        },
+        {
+          "en": "The material has a low density, so it floats.",
+          "zh": "这种材料密度低，所以能浮起来。",
+          "context": "物理"
+        }
+      ],
+      "chunks": [
+        "population density",
+        "high density",
+        "the density of a material",
+        "low density"
+      ],
+      "translation_type": "近义词",
+      "note": "density 是测量值“密度”（population density）；thickness 是直观的“厚度”，两者常被中文“密度/厚度”混用。",
+      "memory": {
+        "core_image": "同样大的两个方块，一个实心一个发泡。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the quality of being difficult to see through or understand",
+      "definition_zh": "（文字、思想的）密度大、难懂",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "the density of the prose",
+          "density of information",
+          "a density of detail"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The density of the prose makes it slow reading.",
+          "zh": "文字密度大，读起来很慢。",
+          "context": "书评"
+        },
+        {
+          "en": "He writes with a density of detail that rewards rereading.",
+          "zh": "他写东西细节密集，值得重读。",
+          "context": "文学"
+        }
+      ],
+      "chunks": [
+        "the density of the prose",
+        "density of information",
+        "a density of detail"
+      ],
+      "translation_type": "近义词",
+      "note": "抽象语境的 density 指“信息、细节密集”，偏文学评论用词；说“难懂”更常用 dense，不用 density。",
+      "memory": {
+        "core_image": "一页纸上挤得没有空白的段落。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "同样一格空间里塞了多少东西。",
+    "mnemonic": {
+      "text": "dense（密的）+ -ity（名词）→ 密到什么程度：密度。同族 dense、condense。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "thickness",
+        "concentration",
+        "compactness"
+      ],
+      "antonyms": [
+        "sparseness",
+        "thinness"
+      ],
+      "hyponyms": [
+        "population density"
+      ],
+      "derivatives": [
+        "dense",
+        "densely",
+        "condense"
+      ],
+      "root_affix": "拉丁 densus（稠密的）"
+    },
+    "contrast": [
+      {
+        "with": "thickness",
+        "sense_id": "s1",
+        "distinction": "density 是“单位体积内的量”，是测量值（population density）；thickness 是物体两面的距离（the thickness of the wall），是尺寸。",
+        "l1_interference": "*The thickness of the population in the city centre is very high.*（想说人口密度）-> The density of the population in the city centre is very high."
+      },
+      {
+        "with": "consistency",
+        "sense_id": "s1",
+        "distinction": "density 讲“密不密”（质量/体积）；consistency 讲液体的“稠不稠、流动性”（the consistency of the sauce）。",
+        "l1_interference": "*Add water until the sauce reaches the right density.*（想说稠度）-> Add water until the sauce reaches the right consistency."
+      },
+      {
+        "with": "dense",
+        "sense_id": "s2",
+        "distinction": "density 是名词，指“密度”这一量或性质（the density of the prose）；dense 是形容词，直接修饰文字（dense prose）。不要说 *the prose is full of density*。",
+        "l1_interference": "*The prose is full of density, so it is slow reading.* -> The prose is dense, so it is slow reading."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4,
+      "derivation": "mean=(5+2+4+3+4+2)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
