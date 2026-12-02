@@ -1,0 +1,201 @@
+{
+  "headword": "user",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这款软件新「用户」很容易上手。表示使用者用哪个词？",
+      "answer": "user",
+      "distractors": [
+        {
+          "word": "customer",
+          "why_wrong": "customer 指付钱的顾客"
+        },
+        {
+          "word": "client",
+          "why_wrong": "client 指委托人"
+        },
+        {
+          "word": "visitor",
+          "why_wrong": "visitor 指来访者"
+        }
+      ],
+      "grading": [
+        "是否答出 user",
+        "new users",
+        "使用者义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The software is easy for new ____ to learn.",
+      "answer": "users",
+      "distractors": [
+        {
+          "word": "customers",
+          "why_wrong": "customers 指付费顾客"
+        },
+        {
+          "word": "clients",
+          "why_wrong": "clients 指委托人"
+        },
+        {
+          "word": "visitors",
+          "why_wrong": "visitors 指访客"
+        }
+      ],
+      "grading": [
+        "new users",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说说明书上写着别打开外壳。用 user 写一句英文。",
+      "answer": "The user manual says not to open the casing.",
+      "distractors": [],
+      "grading": [
+        "使用 user",
+        "the user manual",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这款应用有一千万活跃「用户」。表示系统账号用户用哪个词？",
+      "answer": "user",
+      "distractors": [
+        {
+          "word": "visitor",
+          "why_wrong": "visitor 指访客，不强调账号"
+        },
+        {
+          "word": "customer",
+          "why_wrong": "customer 指付费顾客"
+        },
+        {
+          "word": "member",
+          "why_wrong": "member 指会员，语境不同"
+        }
+      ],
+      "grading": [
+        "是否答出 user",
+        "active users",
+        "账号用户义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Enter your ____ name and password.",
+      "answer": "user",
+      "distractors": [
+        {
+          "word": "visitor",
+          "why_wrong": "visitor name 搭配错误"
+        },
+        {
+          "word": "member",
+          "why_wrong": "member name 搭配不自然"
+        },
+        {
+          "word": "customer",
+          "why_wrong": "customer name 语义不同"
+        }
+      ],
+      "grading": [
+        "user name",
+        "登录语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这个网站有十万注册用户。用 user 写一句英文。",
+      "answer": "The site has a hundred thousand registered users.",
+      "distractors": [],
+      "grading": [
+        "使用 users",
+        "registered users",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "这家诊所为「吸毒者」提供支持。公共卫生中性说法用哪个词？",
+      "answer": "user",
+      "distractors": [
+        {
+          "word": "addict",
+          "why_wrong": "addict 带病态标签，语气更重"
+        },
+        {
+          "word": "junkie",
+          "why_wrong": "junkie 是贬义俚语"
+        },
+        {
+          "word": "customer",
+          "why_wrong": "customer 指顾客"
+        }
+      ],
+      "grading": [
+        "是否答出 user",
+        "drug users",
+        "吸毒者义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The clinic offers support for drug ____.",
+      "answer": "users",
+      "distractors": [
+        {
+          "word": "addicts",
+          "why_wrong": "addicts 语气更重，带标签"
+        },
+        {
+          "word": "junkies",
+          "why_wrong": "junkies 是贬义俚语"
+        },
+        {
+          "word": "customers",
+          "why_wrong": "customers 指顾客"
+        }
+      ],
+      "grading": [
+        "drug users",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说干净针具能减少注射者的伤害。用 user 写一句英文。",
+      "answer": "Clean needles reduce harm among injecting users.",
+      "distractors": [],
+      "grading": [
+        "使用 users",
+        "injecting users",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

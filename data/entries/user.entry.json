@@ -1,0 +1,214 @@
+{
+  "headword": "user",
+  "pos_forms": [
+    {
+      "form": "users",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈjuːzə(r)/",
+    "amE": "/ˈjuːzər/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "technology and computing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a person who uses a product, service or machine",
+      "definition_zh": "使用者、用户（使用某产品或服务的人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a user of",
+          "end users",
+          "a user manual",
+          "user-friendly"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The software is easy for new users to learn.",
+          "zh": "这款软件新用户很容易上手。",
+          "context": "科技"
+        },
+        {
+          "en": "End users should not open the casing.",
+          "zh": "最终用户不要打开外壳。",
+          "context": "产品"
+        }
+      ],
+      "chunks": [
+        "end users",
+        "a user manual",
+        "user-friendly",
+        "a user of"
+      ],
+      "translation_type": "近义词",
+      "note": "user 强调“使用者”，可指产品或服务（users of the library）；customer 是付钱买东西的人；client 是接受专业服务的人。",
+      "memory": {
+        "core_image": "手里拿着说明书、正在摆弄机器的人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person with an account on a computer system or website",
+      "definition_zh": "（系统、网站的）用户、账号用户",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a registered user",
+          "user name",
+          "user account",
+          "active users"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The app has ten million active users.",
+          "zh": "这款应用有一千万活跃用户。",
+          "context": "科技"
+        },
+        {
+          "en": "Enter your user name and password.",
+          "zh": "输入用户名和密码。",
+          "context": "登录"
+        }
+      ],
+      "chunks": [
+        "a registered user",
+        "user name",
+        "user account",
+        "active users"
+      ],
+      "translation_type": "近义词",
+      "note": "系统里的 user 指“账号用户”（user name, active users）；网站流量指标用 unique visitors（独立访客），两者不同。",
+      "memory": {
+        "core_image": "登录框里那行用户名。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person who takes illegal drugs",
+      "definition_zh": "（毒品）使用者、吸毒者",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "drug users",
+          "a heroin user",
+          "injecting users"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The clinic offers support for drug users.",
+          "zh": "这家诊所为吸毒者提供支持。",
+          "context": "医疗"
+        },
+        {
+          "en": "Clean needles reduce harm among injecting users.",
+          "zh": "干净针具能减少注射吸毒者的伤害。",
+          "context": "公共卫生"
+        }
+      ],
+      "chunks": [
+        "drug users",
+        "a heroin user",
+        "injecting users"
+      ],
+      "translation_type": "近义词",
+      "note": "公共健康语境说 drug user 是中性专业说法；口语骂人“瘾君子”用 addict 或 junkie（后者带贬义）。",
+      "memory": {
+        "core_image": "诊室门口排队领干净针具的人。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "按下开关、让机器转起来的那双手。",
+    "mnemonic": {
+      "text": "use（使用）+ -er（人）→ 使用的人：用户。同族 use、useful、usage、misuse。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "consumer",
+        "customer",
+        "operator"
+      ],
+      "antonyms": [
+        "provider",
+        "supplier"
+      ],
+      "hyponyms": [
+        "end user",
+        "drug user"
+      ],
+      "derivatives": [
+        "use",
+        "usage",
+        "useful",
+        "misuse"
+      ],
+      "root_affix": "拉丁 uti（使用）"
+    },
+    "contrast": [
+      {
+        "with": "visitor",
+        "sense_id": "s2",
+        "distinction": "网站分析里 user 指“账号用户”（active users），强调注册与长期使用；visitor 指“访客”（unique visitors），只要打开页面就算。",
+        "l1_interference": "*The app has ten million active visitors.*（想说活跃用户）-> The app has ten million active users."
+      },
+      {
+        "with": "customer",
+        "sense_id": "s1",
+        "distinction": "user 是“使用者”，不一定付钱（users of a free app）；customer 是“顾客”，一定买了东西。",
+        "l1_interference": "*The library has more than five thousand customers.*（想说借阅者）-> The library has more than five thousand users."
+      },
+      {
+        "with": "addict",
+        "sense_id": "s3",
+        "distinction": "drug user 是公共卫生里的中性说法（people who use drugs）；addict 指“成瘾者”，带病态标签，语气更重。",
+        "l1_interference": "*The clinic offers clean needles to drug addicts, without judging them.*（中性表述）-> The clinic offers clean needles to drug users, without judging them."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+2+3+4+3+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

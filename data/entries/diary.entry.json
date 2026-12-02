@@ -1,0 +1,164 @@
+{
+  "headword": "diary",
+  "pos_forms": [
+    {
+      "form": "diaries",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈdaɪəri/",
+    "amE": "/ˈdaɪəri/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "A2"
+  },
+  "semantic_field": "media and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a book with a space for each day, in which you write what happens",
+      "definition_zh": "日记本（按天记录发生的事）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "keep a diary",
+          "write in a diary",
+          "a diary entry"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She has kept a diary since she was ten.",
+          "zh": "她十岁起就写日记。",
+          "context": "生活"
+        },
+        {
+          "en": "He wrote the meeting in his diary.",
+          "zh": "他把会议记在了记事本上。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "keep a diary",
+        "write in a diary",
+        "a diary entry"
+      ],
+      "translation_type": "近义词",
+      "note": "diary 是“日记本”，私人记录；journal 更正式，可指日志或学术期刊；英式里 diary 还可指日程本。",
+      "memory": {
+        "core_image": "床头柜上一本带小锁的本子。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a book in which you write appointments and things to do",
+      "definition_zh": "（英式）日程本、记事本",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "in my diary",
+          "put sth in the diary",
+          "check the diary"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I will put it in my diary for Friday.",
+          "zh": "我把它记到周五的日程里。",
+          "context": "职场"
+        },
+        {
+          "en": "Let me check my diary before I say yes.",
+          "zh": "答应之前我先看看日程。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "in my diary",
+        "put sth in the diary",
+        "check the diary"
+      ],
+      "translation_type": "近义词",
+      "note": "英式英语里 diary 常指“日程本、工作日志”（put it in the diary）；美式同样意思说 calendar 或 planner。",
+      "memory": {
+        "core_image": "一格一格的周计划表填满会议。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一天一页，写下今天发生了什么。",
+    "mnemonic": {
+      "text": "di-（天，同 diurnal 每日的）+ -ary（东西）→ 一天一页的本子：日记。同族 diurnal。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "journal",
+        "log",
+        "planner"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "travel diary"
+      ],
+      "derivatives": [
+        "diarist",
+        "diaries"
+      ],
+      "root_affix": "拉丁 dies（日）"
+    },
+    "contrast": [
+      {
+        "with": "journal",
+        "sense_id": "s1",
+        "distinction": "diary 是私人的日记本，记心情与日常；journal 更正式，可指读书日志、工作日志，也指学术期刊。",
+        "l1_interference": "*She published her private diary in a medical journal.*（想说日记）-> She published her private diary in a book about her illness."
+      },
+      {
+        "with": "calendar",
+        "sense_id": "s2",
+        "distinction": "英式 diary 指日程本（put it in the diary）；calendar 指挂历、电子日历，是“日历”本身，不指随身记事本。",
+        "l1_interference": "*I will put the meeting in my calendar so I do not forget.*（英式口语，随身日程本）-> I will put the meeting in my diary so I do not forget."
+      },
+      {
+        "with": "log",
+        "sense_id": "s1",
+        "distinction": "diary 是私人的日记本（keep a diary）；log 是逐条、带时间的正式记录或系统日志（error log, ship’s log），有固定格式。",
+        "l1_interference": "*Check the error diary to see what went wrong with the server.* -> Check the error log to see what went wrong with the server."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(5+1+4+4+3+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

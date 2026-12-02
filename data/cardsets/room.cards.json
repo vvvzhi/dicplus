@@ -1,0 +1,201 @@
+{
+  "headword": "room",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这套公寓有三个「房间」和一个小厨房。表示建筑物内隔出的一间用哪个词？",
+      "answer": "room",
+      "distractors": [
+        {
+          "word": "place",
+          "why_wrong": "place 指地点，不指房间"
+        },
+        {
+          "word": "space",
+          "why_wrong": "space 指空间，不是一间房"
+        },
+        {
+          "word": "area",
+          "why_wrong": "area 指区域"
+        }
+      ],
+      "grading": [
+        "是否答出 room",
+        "three rooms",
+        "房间义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We booked a double ____ for two nights.",
+      "answer": "room",
+      "distractors": [
+        {
+          "word": "place",
+          "why_wrong": "a double place 搭配错误"
+        },
+        {
+          "word": "space",
+          "why_wrong": "a double space 指行距"
+        },
+        {
+          "word": "area",
+          "why_wrong": "a double area 搭配错误"
+        }
+      ],
+      "grading": [
+        "a double room",
+        "订房语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这间房朝南，采光很好。用 room 写一句英文。",
+      "answer": "The room faces south and gets a lot of light.",
+      "distractors": [],
+      "grading": [
+        "使用 room",
+        "the room faces south",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "桌边还能再放一把椅子，还有「地方」。表示可用空处用哪个词？",
+      "answer": "room",
+      "distractors": [
+        {
+          "word": "place",
+          "why_wrong": "place 指具体地点"
+        },
+        {
+          "word": "gap",
+          "why_wrong": "gap 指缺口"
+        },
+        {
+          "word": "area",
+          "why_wrong": "area 指区域面积"
+        }
+      ],
+      "grading": [
+        "是否答出 room",
+        "room for one more chair",
+        "空间义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "There is ____ for one more chair at the table.",
+      "answer": "room",
+      "distractors": [
+        {
+          "word": "a room",
+          "why_wrong": "此处 room 不可数，不加 a"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place for one more chair 需加 s"
+        },
+        {
+          "word": "gap",
+          "why_wrong": "gap 指缺口"
+        }
+      ],
+      "grading": [
+        "room 不可数",
+        "room for",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说车里放不下这些箱子了。用 room 写一句英文。",
+      "answer": "There is not enough room in the car for the boxes.",
+      "distractors": [],
+      "grading": [
+        "使用 room",
+        "enough room",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "报告说还有改进的「余地」。表示可能性空间用哪个词？",
+      "answer": "room",
+      "distractors": [
+        {
+          "word": "chance",
+          "why_wrong": "chance 指机会，不用于此固定搭配"
+        },
+        {
+          "word": "space",
+          "why_wrong": "space for improvement 不是固定说法"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place 指地点"
+        }
+      ],
+      "grading": [
+        "是否答出 room",
+        "room for improvement",
+        "余地义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The report says there is ____ for improvement.",
+      "answer": "room",
+      "distractors": [
+        {
+          "word": "chance",
+          "why_wrong": "chance for improvement 搭配不自然"
+        },
+        {
+          "word": "space",
+          "why_wrong": "space for improvement 不是固定说法"
+        },
+        {
+          "word": "gap",
+          "why_wrong": "gap for improvement 搭配错误"
+        }
+      ],
+      "grading": [
+        "room for improvement",
+        "固定搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说这笔交易几乎没谈判余地。用 room 写一句英文。",
+      "answer": "The deal leaves little room for negotiation.",
+      "distractors": [],
+      "grading": [
+        "使用 room",
+        "leave room for",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

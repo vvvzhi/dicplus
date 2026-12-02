@@ -1,0 +1,136 @@
+{
+  "headword": "diary",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她十岁起就「写日记」。表示按天记录生活的本子用哪个词？",
+      "answer": "diary",
+      "distractors": [
+        {
+          "word": "journal",
+          "why_wrong": "journal 更正式，多指日志或期刊"
+        },
+        {
+          "word": "calendar",
+          "why_wrong": "calendar 是日历"
+        },
+        {
+          "word": "log",
+          "why_wrong": "log 是记录表，多用于工作"
+        }
+      ],
+      "grading": [
+        "是否答出 diary",
+        "keep a diary",
+        "日记本义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She has kept a ____ since she was ten.",
+      "answer": "diary",
+      "distractors": [
+        {
+          "word": "journal",
+          "why_wrong": "keep a journal 也可，但不如 diary 私人"
+        },
+        {
+          "word": "calendar",
+          "why_wrong": "keep a calendar 搭配不自然"
+        },
+        {
+          "word": "log",
+          "why_wrong": "keep a log 指工作记录"
+        }
+      ],
+      "grading": [
+        "keep a diary",
+        "冠词与单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说昨晚在日记里写了这件事。用 diary 写一句英文。",
+      "answer": "I wrote about it in my diary last night.",
+      "distractors": [],
+      "grading": [
+        "使用 diary",
+        "in my diary",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "英式说法：我把它记到周五的「日程」里。表示随身日程本用哪个词？",
+      "answer": "diary",
+      "distractors": [
+        {
+          "word": "calendar",
+          "why_wrong": "calendar 指日历，不是随身本"
+        },
+        {
+          "word": "journal",
+          "why_wrong": "journal 指日志或期刊"
+        },
+        {
+          "word": "schedule",
+          "why_wrong": "schedule 指时间表，不是本子"
+        }
+      ],
+      "grading": [
+        "是否答出 diary",
+        "in my diary",
+        "日程本义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I will put it in my ____ for Friday.",
+      "answer": "diary",
+      "distractors": [
+        {
+          "word": "calendar",
+          "why_wrong": "put it in my calendar 是美式说法"
+        },
+        {
+          "word": "journal",
+          "why_wrong": "journal 不用于日程"
+        },
+        {
+          "word": "schedule",
+          "why_wrong": "in my schedule 搭配不自然"
+        }
+      ],
+      "grading": [
+        "in my diary",
+        "英式说法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说答应前先看看日程。用 diary 写一句英文。",
+      "answer": "Let me check my diary before I say yes.",
+      "distractors": [],
+      "grading": [
+        "使用 diary",
+        "check my diary",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

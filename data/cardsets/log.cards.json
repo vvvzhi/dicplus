@@ -1,0 +1,201 @@
+{
+  "headword": "log",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "船长把风暴记进了航海「日志」。表示逐条记录用哪个词？",
+      "answer": "log",
+      "distractors": [
+        {
+          "word": "diary",
+          "why_wrong": "diary 是私人日记"
+        },
+        {
+          "word": "journal",
+          "why_wrong": "journal 更正式，多指期刊"
+        },
+        {
+          "word": "record",
+          "why_wrong": "record 更泛，不强调逐条"
+        }
+      ],
+      "grading": [
+        "是否答出 log",
+        "the ship’s log",
+        "日志义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Check the error ____ to see what went wrong.",
+      "answer": "log",
+      "distractors": [
+        {
+          "word": "diary",
+          "why_wrong": "error diary 搭配不成立"
+        },
+        {
+          "word": "journal",
+          "why_wrong": "error journal 不如 log 固定"
+        },
+        {
+          "word": "record",
+          "why_wrong": "error record 搭配不自然"
+        }
+      ],
+      "grading": [
+        "error log",
+        "技术语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说所有事件都要在二十四小时内记录。用 log 写一句英文。",
+      "answer": "You must log every incident within 24 hours.",
+      "distractors": [],
+      "grading": [
+        "使用 logged",
+        "must be logged",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他又往火里添了一根「木柴」。表示一段原木用哪个词？",
+      "answer": "log",
+      "distractors": [
+        {
+          "word": "wood",
+          "why_wrong": "wood 是木材总称，不可数"
+        },
+        {
+          "word": "branch",
+          "why_wrong": "branch 指树枝"
+        },
+        {
+          "word": "stick",
+          "why_wrong": "stick 指细枝、棍"
+        }
+      ],
+      "grading": [
+        "是否答出 log",
+        "a log on the fire",
+        "原木义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He put another ____ on the fire.",
+      "answer": "log",
+      "distractors": [
+        {
+          "word": "wood",
+          "why_wrong": "another wood 搭配错误"
+        },
+        {
+          "word": "branch",
+          "why_wrong": "a branch on the fire 不合常理"
+        },
+        {
+          "word": "stick",
+          "why_wrong": "a stick 太细，不用来烧火"
+        }
+      ],
+      "grading": [
+        "another log",
+        "壁炉语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他们在湖边盖了座原木小屋。用 log 写一句英文。",
+      "answer": "They built a log cabin by the lake.",
+      "distractors": [],
+      "grading": [
+        "使用 log",
+        "a log cabin",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "请用公司邮箱「登录」。表示登录系统用哪个词？",
+      "answer": "log",
+      "distractors": [
+        {
+          "word": "record",
+          "why_wrong": "record in 不是登录"
+        },
+        {
+          "word": "enter",
+          "why_wrong": "enter in 搭配不成立"
+        },
+        {
+          "word": "sign",
+          "why_wrong": "sign in 也可，但此处考 log in"
+        }
+      ],
+      "grading": [
+        "是否答出 log",
+        "log in",
+        "登录义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Please ____ in with your company email.",
+      "answer": "log",
+      "distractors": [
+        {
+          "word": "record",
+          "why_wrong": "record in 搭配错误"
+        },
+        {
+          "word": "enter",
+          "why_wrong": "enter in 搭配错误"
+        },
+        {
+          "word": "write",
+          "why_wrong": "write in 语义不同"
+        }
+      ],
+      "grading": [
+        "log in",
+        "动词用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说下班前记得退出系统。用 log 写一句英文。",
+      "answer": "Remember to log out before you leave.",
+      "distractors": [],
+      "grading": [
+        "使用 log out",
+        "log out",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

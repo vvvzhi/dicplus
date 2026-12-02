@@ -1,0 +1,210 @@
+{
+  "headword": "log",
+  "pos_forms": [
+    {
+      "form": "logs",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/lɒɡ/",
+    "amE": "/lɔːɡ/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "technology and computing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "an official written record of events, especially on a ship or for a machine",
+      "definition_zh": "日志、记录（尤指航海或机器的运行记录）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "keep a log",
+          "the ship’s log",
+          "a log of events",
+          "error log"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The captain recorded the storm in the ship’s log.",
+          "zh": "船长把风暴记进了航海日志。",
+          "context": "航海"
+        },
+        {
+          "en": "Check the error log to see what went wrong.",
+          "zh": "查一下错误日志，看看哪里出了问题。",
+          "context": "技术"
+        }
+      ],
+      "chunks": [
+        "keep a log",
+        "the ship’s log",
+        "error log",
+        "a log of events"
+      ],
+      "translation_type": "近义词",
+      "note": "log 是“逐条记录”的日志，常有固定格式（error log, ship’s log）；diary 是私人日记；journal 更正式、可指学术期刊。",
+      "memory": {
+        "core_image": "机房里不停往下滚的那一屏时间戳。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a thick piece of wood cut from a tree",
+      "definition_zh": "原木、圆木（砍下的树干段）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a pile of logs",
+          "put another log on the fire",
+          "log cabin"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He put another log on the fire.",
+          "zh": "他又往火里添了一根木柴。",
+          "context": "居家"
+        },
+        {
+          "en": "They built a log cabin by the lake.",
+          "zh": "他们在湖边盖了一座原木小屋。",
+          "context": "建筑"
+        }
+      ],
+      "chunks": [
+        "put another log on the fire",
+        "a pile of logs",
+        "log cabin"
+      ],
+      "translation_type": "近义词",
+      "note": "log 指砍下的整段树干或木柴（put a log on the fire）；wood 是木材的总称，不可数；branch 是树枝。",
+      "memory": {
+        "core_image": "壁炉边堆着的几段粗木头。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to record events in an official record, or to sign in to a system",
+      "definition_zh": "记录（事件）；登录（系统）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "log in",
+          "log on",
+          "log a call",
+          "log an incident"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Please log in with your company email.",
+          "zh": "请用公司邮箱登录。",
+          "context": "技术"
+        },
+        {
+          "en": "All incidents must be logged within 24 hours.",
+          "zh": "所有事件必须在二十四小时内记录。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "log in",
+        "log on",
+        "log a call",
+        "log an incident"
+      ],
+      "translation_type": "近义词",
+      "note": "log in / log on 是“登录”，log out 是“退出”；record 是泛指的“记录”，不限于系统。",
+      "memory": {
+        "core_image": "屏幕上一行行自动写入的记录。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "船上一笔一笔记下的那本厚册子。",
+    "mnemonic": {
+      "text": "中古英语 logge（粗木头）：早年航海用一段木头测船速并记录 → 记录本。木头义与记录义同源，一起记。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "record",
+        "journal",
+        "diary"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "error log",
+        "ship’s log"
+      ],
+      "derivatives": [
+        "logging",
+        "logged",
+        "logger"
+      ],
+      "root_affix": "中古英语 logge（粗木头）"
+    },
+    "contrast": [
+      {
+        "with": "diary",
+        "sense_id": "s1",
+        "distinction": "log 是逐条、带时间的事件记录（error log, ship’s log），常有固定格式；diary 是私人的日记，记感受。",
+        "l1_interference": "*Check the error diary to see what went wrong.* -> Check the error log to see what went wrong."
+      },
+      {
+        "with": "wood",
+        "sense_id": "s2",
+        "distinction": "log 是可数的“一段原木、木柴”（put a log on the fire）；wood 是木材总称，不可数（a table made of wood）。",
+        "l1_interference": "*He put another wood on the fire.* -> He put another log on the fire."
+      },
+      {
+        "with": "record",
+        "sense_id": "s3",
+        "distinction": "log 作动词强调“逐条写入记录或系统”（log a call, log in）；record 更泛，可指录音、录像、记载任何东西。",
+        "l1_interference": "*Please record in with your company email.*（想说登录）-> Please log in with your company email."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(5+2+2+3+3+4)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,13 +1,31 @@
 {
   "headword": "pause",
   "pos_forms": [
-    { "form": "paused", "tag": "past" },
-    { "form": "paused", "tag": "pp" },
-    { "form": "pauses", "tag": "3sg" },
-    { "form": "pausing", "tag": "ing" }
+    {
+      "form": "paused",
+      "tag": "past"
+    },
+    {
+      "form": "paused",
+      "tag": "pp"
+    },
+    {
+      "form": "pauses",
+      "tag": "3sg"
+    },
+    {
+      "form": "pausing",
+      "tag": "ing"
+    }
   ],
-  "phonetics": { "brE": "/pɔːz/", "amE": "/pɔːz/" },
-  "frequency": { "band": "top3000", "cefr": "B1" },
+  "phonetics": {
+    "brE": "/pɔːz/",
+    "amE": "/pɔːz/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
   "semantic_field": "stopping and pausing",
   "senses": [
     {
@@ -16,10 +34,17 @@
       "is_prototype": true,
       "definition_en": "to stop an activity for a short time and then continue it",
       "definition_zh": "暂停（主动停下，过一会儿再继续）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物/不及物",
-        "colligation": ["pause the video", "pause for a moment", "pause to do sth", "without pausing"]
+        "colligation": [
+          "pause the video",
+          "pause for a moment",
+          "pause to do sth",
+          "without pausing"
+        ]
       },
       "examples": [
         {
@@ -33,7 +58,12 @@
           "context": "对话"
         }
       ],
-      "chunks": ["pause the video", "pause for a moment", "pause to think", "without pausing"],
+      "chunks": [
+        "pause the video",
+        "pause for a moment",
+        "pause to think",
+        "without pausing"
+      ],
       "translation_type": "近义词",
       "note": "中文「暂停」既可以是按暂停键（pause），也可以是活动之间歇一会儿（break）。开会中间歇十分钟是 have a break，不是 have a pause——pause 的前提是「本来在走，被人为按住」。"
     }
@@ -46,10 +76,20 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["halt", "interrupt", "break off"],
-      "antonyms": ["continue", "resume"],
+      "synonyms": [
+        "halt",
+        "interrupt",
+        "break off"
+      ],
+      "antonyms": [
+        "continue",
+        "resume"
+      ],
       "hyponyms": [],
-      "derivatives": ["paused", "pausing"],
+      "derivatives": [
+        "paused",
+        "pausing"
+      ],
       "root_affix": "paus（停止，希腊 pausis）"
     },
     "contrast": [
@@ -58,14 +98,20 @@
         "sense_id": "s1",
         "distinction": "pause 是主动按住某个进程、之后还要继续（按暂停键）；break 是两段活动之间自然插入的一段休息（take a break）。会议中间歇十分钟是 have a break，不是 have a pause。",
         "l1_interference": "*We had a pause for ten minutes in the middle of the meeting.* → We had a break for ten minutes."
-      }
-,
+      },
       {
         "with": "continue",
         "sense_id": "s1",
         "distinction": "pause 是主动按下暂停键、之后还要继续；continue 是接着做。中文「停一下」不能译成 stop，要用 pause 才保留「还会继续」。",
         "l1_interference": "He paused reading without stopping. → He continued reading."
-      }],
+      },
+      {
+        "with": "gap",
+        "sense_id": "s1",
+        "distinction": "pause 是说话或动作中间的短暂停顿（a pause before answering）；gap 是一段时间里完全没事的空档（a two-year gap in his CV），长得多。",
+        "l1_interference": "*There was a long gap before she answered, only a second or two.*（想说短暂停顿）-> There was a pause before she answered, only a second or two."
+      }
+    ],
     "difficulty": {
       "frequency": 2,
       "concreteness": 2,

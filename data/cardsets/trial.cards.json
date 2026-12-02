@@ -1,0 +1,201 @@
+{
+  "headword": "trial",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他因欺诈正在「受审」。表示法庭审理用哪个词？",
+      "answer": "trial",
+      "distractors": [
+        {
+          "word": "test",
+          "why_wrong": "test 指考试或检验"
+        },
+        {
+          "word": "hearing",
+          "why_wrong": "hearing 是听证，不作裁决"
+        },
+        {
+          "word": "case",
+          "why_wrong": "case 指案件本身"
+        }
+      ],
+      "grading": [
+        "是否答出 trial",
+        "stand trial",
+        "审判义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He is standing ____ for fraud.",
+      "answer": "trial",
+      "distractors": [
+        {
+          "word": "test",
+          "why_wrong": "stand test 搭配错误"
+        },
+        {
+          "word": "hearing",
+          "why_wrong": "stand hearing 搭配错误"
+        },
+        {
+          "word": "court",
+          "why_wrong": "stand court 搭配错误"
+        }
+      ],
+      "grading": [
+        "stand trial",
+        "法律搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这场审判持续了六周。用 trial 写一句英文。",
+      "answer": "The trial lasted six weeks.",
+      "distractors": [],
+      "grading": [
+        "使用 trial",
+        "the trial lasted",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这种药仍在「临床试验」阶段。表示一段时间内检验效果用哪个词？",
+      "answer": "trial",
+      "distractors": [
+        {
+          "word": "test",
+          "why_wrong": "clinical test 不如 clinical trial 固定"
+        },
+        {
+          "word": "exam",
+          "why_wrong": "exam 指考试"
+        },
+        {
+          "word": "try",
+          "why_wrong": "try 是动词或口语名词"
+        }
+      ],
+      "grading": [
+        "是否答出 trial",
+        "clinical trial",
+        "试验义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The drug is still in clinical ____.",
+      "answer": "trials",
+      "distractors": [
+        {
+          "word": "tests",
+          "why_wrong": "clinical tests 不如 trials 固定"
+        },
+        {
+          "word": "exams",
+          "why_wrong": "exams 指考试"
+        },
+        {
+          "word": "experiments",
+          "why_wrong": "experiments 偏科研实验室"
+        }
+      ],
+      "grading": [
+        "clinical trials",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这款软件可以免费试用三十天。用 trial 写一句英文。",
+      "answer": "You can try the software free for a thirty-day trial.",
+      "distractors": [],
+      "grading": [
+        "使用 trial",
+        "a thirty-day trial",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "这趟旅程对全家真是场「磨难」。表示折磨人的经历用哪个词？",
+      "answer": "trial",
+      "distractors": [
+        {
+          "word": "test",
+          "why_wrong": "test 不表磨难"
+        },
+        {
+          "word": "ordeal",
+          "why_wrong": "ordeal 语气更重，指极痛苦经历"
+        },
+        {
+          "word": "trouble",
+          "why_wrong": "trouble 不可数，程度轻"
+        }
+      ],
+      "grading": [
+        "是否答出 trial",
+        "a real trial",
+        "磨难义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The journey was a real ____ for the whole family.",
+      "answer": "trial",
+      "distractors": [
+        {
+          "word": "test",
+          "why_wrong": "a real test for 也可，但偏考验能力"
+        },
+        {
+          "word": "trouble",
+          "why_wrong": "a real trouble 搭配错误"
+        },
+        {
+          "word": "exam",
+          "why_wrong": "exam 指考试"
+        }
+      ],
+      "grading": [
+        "a real trial",
+        "磨难语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说独自养三个孩子有不少磨难。用 trial 写一句英文。",
+      "answer": "Raising three children alone has its trials.",
+      "distractors": [],
+      "grading": [
+        "使用 trials",
+        "has its trials",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

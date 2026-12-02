@@ -1,0 +1,201 @@
+{
+  "headword": "significant",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "价格有「显著」上涨。表示大到值得注意用哪个词？",
+      "answer": "significant",
+      "distractors": [
+        {
+          "word": "important",
+          "why_wrong": "important 更泛，不修饰涨幅"
+        },
+        {
+          "word": "large",
+          "why_wrong": "large 只说数值大，不表影响"
+        },
+        {
+          "word": "major",
+          "why_wrong": "major 多指主要、重大事件"
+        }
+      ],
+      "grading": [
+        "是否答出 significant",
+        "a significant increase",
+        "显著义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There has been a ____ increase in prices.",
+      "answer": "significant",
+      "distractors": [
+        {
+          "word": "important",
+          "why_wrong": "an important increase 搭配不自然"
+        },
+        {
+          "word": "large",
+          "why_wrong": "a large increase 也可，但此处考 significant"
+        },
+        {
+          "word": "major",
+          "why_wrong": "a major increase 语义偏"
+        }
+      ],
+      "grading": [
+        "a significant increase",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说会谈取得重大进展。用 significant 写一句英文。",
+      "answer": "The talks made significant progress on trade.",
+      "distractors": [],
+      "grading": [
+        "使用 significant",
+        "significant progress",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她隔着桌子「意味深长」地看了他一眼。表示含未明说的意思用哪个词？",
+      "answer": "significant",
+      "distractors": [
+        {
+          "word": "meaningful",
+          "why_wrong": "meaningful 指有意义的，不带暗示"
+        },
+        {
+          "word": "important",
+          "why_wrong": "an important look 语义不同"
+        },
+        {
+          "word": "serious",
+          "why_wrong": "a serious look 指严肃"
+        }
+      ],
+      "grading": [
+        "是否答出 significant",
+        "a significant look",
+        "意味深长义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She gave him a ____ look across the table.",
+      "answer": "significant",
+      "distractors": [
+        {
+          "word": "meaningful",
+          "why_wrong": "a meaningful look 也可，但不强调暗示"
+        },
+        {
+          "word": "serious",
+          "why_wrong": "a serious look 指严肃"
+        },
+        {
+          "word": "large",
+          "why_wrong": "a large look 搭配错误"
+        }
+      ],
+      "grading": [
+        "a significant look",
+        "名词搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他回答前意味深长地停了一下。用 significant 写一句英文。",
+      "answer": "There was a significant pause before he answered.",
+      "distractors": [],
+      "grading": [
+        "使用 significant",
+        "a significant pause",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "研究发现存在「统计显著」差异。表示不太可能出于偶然用哪个词？",
+      "answer": "significant",
+      "distractors": [
+        {
+          "word": "large",
+          "why_wrong": "statistically large 不是术语"
+        },
+        {
+          "word": "important",
+          "why_wrong": "statistically important 不是术语"
+        },
+        {
+          "word": "major",
+          "why_wrong": "statistically major 不是术语"
+        }
+      ],
+      "grading": [
+        "是否答出 significant",
+        "statistically significant",
+        "统计术语义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The study found a statistically ____ difference.",
+      "answer": "significant",
+      "distractors": [
+        {
+          "word": "large",
+          "why_wrong": "statistically large 搭配不成立"
+        },
+        {
+          "word": "important",
+          "why_wrong": "statistically important 不是术语"
+        },
+        {
+          "word": "major",
+          "why_wrong": "statistically major 不是术语"
+        }
+      ],
+      "grading": [
+        "statistically significant",
+        "统计语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说结果在百分之五水平上显著。用 significant 写一句英文。",
+      "answer": "The result was significant at the five percent level.",
+      "distractors": [],
+      "grading": [
+        "使用 significant",
+        "significant at p < 0.05",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

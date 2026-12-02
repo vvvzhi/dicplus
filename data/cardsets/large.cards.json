@@ -1,0 +1,136 @@
+{
+  "headword": "large",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他们拥有一「大」片农田。表示面积引用哪个词？",
+      "answer": "large",
+      "distractors": [
+        {
+          "word": "big",
+          "why_wrong": "big 更口语，修饰面积不如 large 正式"
+        },
+        {
+          "word": "great",
+          "why_wrong": "great 多讲程度好"
+        },
+        {
+          "word": "major",
+          "why_wrong": "major 指重要性"
+        }
+      ],
+      "grading": [
+        "是否答出 large",
+        "a large area",
+        "面积义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "A ____ number of people signed the petition.",
+      "answer": "large",
+      "distractors": [
+        {
+          "word": "big",
+          "why_wrong": "a big number 口语但不如 large 正式"
+        },
+        {
+          "word": "great",
+          "why_wrong": "a great number 也可，但此处考 large"
+        },
+        {
+          "word": "major",
+          "why_wrong": "a major number 搭配错误"
+        }
+      ],
+      "grading": [
+        "a large number of",
+        "数量表达",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这片湖区面积很大。用 large 写一句英文。",
+      "answer": "The lake covers a large area of the valley.",
+      "distractors": [],
+      "grading": [
+        "使用 large",
+        "a large area",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这个项目是「大规模」进行的。表示规模用哪个词？",
+      "answer": "large",
+      "distractors": [
+        {
+          "word": "big",
+          "why_wrong": "on a big scale 口语但不如 large 正式"
+        },
+        {
+          "word": "great",
+          "why_wrong": "on a great scale 语义不同"
+        },
+        {
+          "word": "major",
+          "why_wrong": "on a major scale 搭配不自然"
+        }
+      ],
+      "grading": [
+        "是否答出 large",
+        "on a large scale",
+        "规模义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He left a ____ sum of money to the school.",
+      "answer": "large",
+      "distractors": [
+        {
+          "word": "big",
+          "why_wrong": "a big sum 口语但不如 large 正式"
+        },
+        {
+          "word": "great",
+          "why_wrong": "a great sum 搭配少见"
+        },
+        {
+          "word": "major",
+          "why_wrong": "a major sum 搭配错误"
+        }
+      ],
+      "grading": [
+        "a large sum of money",
+        "金额表达",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这是一家大公司。用 large 写一句英文。",
+      "answer": "It is a large company with offices in ten countries.",
+      "distractors": [],
+      "grading": [
+        "使用 large",
+        "a large company",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
