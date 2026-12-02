@@ -1,0 +1,201 @@
+{
+  "headword": "paint",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她把墙刷成了蓝色。」用颜料涂刷用哪个动词？",
+      "answer": "painted",
+      "distractors": [
+        {
+          "word": "drew",
+          "why_wrong": "draw 用笔勾线条，不上色"
+        },
+        {
+          "word": "coloured",
+          "why_wrong": "colour 泛指上色，不含涂刷动作"
+        },
+        {
+          "word": "filled",
+          "why_wrong": "fill 是填满，语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 painted",
+        "paint the wall",
+        "涂刷义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ the wall blue.",
+      "answer": "painted",
+      "distractors": [
+        {
+          "word": "drew",
+          "why_wrong": "墙面涂色用 paint"
+        },
+        {
+          "word": "coloured",
+          "why_wrong": "搭配不自然"
+        },
+        {
+          "word": "filled",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "painted",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他画了一幅港口的油画。用 paint 写一句英文。",
+      "answer": "He painted a picture of the harbour.",
+      "distractors": [],
+      "grading": [
+        "painted a picture of",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我们还需要一罐白漆。」刷墙刷物的液体材料用哪个名词？",
+      "answer": "paint",
+      "distractors": [
+        {
+          "word": "painting",
+          "why_wrong": "painting 是画出来的作品"
+        },
+        {
+          "word": "colour",
+          "why_wrong": "colour 指颜色本身"
+        },
+        {
+          "word": "ink",
+          "why_wrong": "ink 是墨水"
+        }
+      ],
+      "grading": [
+        "是否答出 paint",
+        "a tin of paint",
+        "油漆义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We need another tin of white ____.",
+      "answer": "paint",
+      "distractors": [
+        {
+          "word": "painting",
+          "why_wrong": "一罐里装的是材料"
+        },
+        {
+          "word": "colour",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "ink",
+          "why_wrong": "刷墙不用墨水"
+        }
+      ],
+      "grading": [
+        "a tin of paint",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说小心门上的油漆还没干。用 paint 写一句英文。",
+      "answer": "Mind the wet paint on the door.",
+      "distractors": [],
+      "grading": [
+        "wet paint",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「这份报告把这个行业描绘得很灰暗。」用文字让人浮出画面用哪个动词？",
+      "answer": "paints",
+      "distractors": [
+        {
+          "word": "describes",
+          "why_wrong": "describe 只客观陈述，无画面感"
+        },
+        {
+          "word": "draws",
+          "why_wrong": "draw a picture of 也可，但此处固定用 paint"
+        },
+        {
+          "word": "shows",
+          "why_wrong": "show 是显示，不含渲染"
+        }
+      ],
+      "grading": [
+        "是否答出 paints",
+        "paint a grim picture",
+        "描绘义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The report ____ a grim picture of the industry.",
+      "answer": "paints",
+      "distractors": [
+        {
+          "word": "describes",
+          "why_wrong": "此处固定搭配 paint a picture"
+        },
+        {
+          "word": "shows",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "tells",
+          "why_wrong": "tell a picture 不成立"
+        }
+      ],
+      "grading": [
+        "paints",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说他们把他描绘成英雄。用 paint 写一句英文。",
+      "answer": "They painted him as a hero.",
+      "distractors": [],
+      "grading": [
+        "painted him as",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

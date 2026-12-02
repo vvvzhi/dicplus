@@ -1,0 +1,156 @@
+{
+  "headword": "soldier",
+  "pos_forms": [
+    {
+      "form": "soldiers",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈsəʊldʒə(r)/",
+    "amE": "/ˈsoʊldʒər/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "people and roles",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a member of an army, especially one who is not an officer",
+      "definition_zh": "士兵、兵（军队里的普通成员，不是军官）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a young soldier",
+          "soldiers and officers",
+          "serve as a soldier"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Two soldiers guarded the bridge.",
+          "zh": "两名士兵守着那座桥。",
+          "context": "军事"
+        },
+        {
+          "en": "He was a soldier for ten years before he became an officer.",
+          "zh": "他当了十年兵才升为军官。",
+          "context": "履历"
+        }
+      ],
+      "chunks": [
+        "a young soldier",
+        "soldiers and officers",
+        "serve as a soldier"
+      ],
+      "translation_type": "近义词",
+      "note": "soldier 多指陆军的普通一兵；officer 是带兵的军官，有军衔、下命令。中文「军人」两者都能译，但英文里层级分明。",
+      "memory": {
+        "core_image": "队列里站得笔直、背着步枪的那个年轻人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a loyal person who works hard for an organization or a cause and does what is asked",
+      "definition_zh": "（比喻）忠实的干将、听话出力的人",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a good soldier",
+          "a loyal soldier of the party",
+          "soldier on"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She is a good soldier and never questions an order.",
+          "zh": "她是个听话的干将，从不质疑命令。",
+          "context": "职场"
+        },
+        {
+          "en": "He was a loyal soldier of the party for forty years.",
+          "zh": "他为党忠诚效力了四十年。",
+          "context": "政治"
+        }
+      ],
+      "chunks": [
+        "a good soldier",
+        "a loyal soldier",
+        "soldier on"
+      ],
+      "translation_type": "无对应词",
+      "note": "a good soldier 是英语里的固定比喻，指「听命办事、不抱怨」的人，不是夸他打仗好。动词短语 soldier on 是「咬牙坚持下去」。中文没有对应说法，不能直译成「好士兵」。",
+      "memory": {
+        "core_image": "不管什么任务，接过来就办的那个人。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "队列里站得笔直、背着步枪的那个年轻人。",
+    "mnemonic": {
+      "text": "soldier 来自拉丁 solidus（一种金币）——古罗马发饷用这种钱，拿饷当兵的人就被叫成「领金币的人」。同族 solid、solidarity 都带「实在、牢靠」的意思。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "trooper"
+      ],
+      "antonyms": [
+        "officer",
+        "civilian"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "拉丁 solidus（金币）→ 领饷的兵"
+    },
+    "contrast": [
+      {
+        "with": "officer",
+        "sense_id": "s1",
+        "distinction": "soldier 是队列里的普通一兵，执行命令；officer 是有军衔、带兵下命令的军官。中文「军人」两者都译，英文却不能互换：说「他手下有一百人」用 officer。",
+        "l1_interference": "*He is a soldier, so he gives orders to the whole company.*（想说军官）-> He is an officer, so he gives orders to the whole company."
+      },
+      {
+        "with": "officer",
+        "sense_id": "s2",
+        "distinction": "比喻义「听话的干将」只用 a good soldier / a loyal soldier；officer 没有这层用法。夸同事可靠说 She is a good soldier，不是 *She is a good officer*。",
+        "l1_interference": "*She is a good officer and never questions an order.*（夸她听命办事）-> She is a good soldier and never questions an order."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+4+3+3+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/soldier"
+    ],
+    "uncertain_fields": []
+  }
+}

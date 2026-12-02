@@ -1,0 +1,136 @@
+{
+  "headword": "parasite",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这条鱼的肠道里有寄生虫。」吸附在别的生物身上取食的生物用哪个名词？",
+      "answer": "parasite",
+      "distractors": [
+        {
+          "word": "host",
+          "why_wrong": "host 是提供养分的宿主"
+        },
+        {
+          "word": "worm",
+          "why_wrong": "worm 泛指虫，不指寄生关系"
+        },
+        {
+          "word": "bacteria",
+          "why_wrong": "bacteria 是细菌，不是寄生物"
+        }
+      ],
+      "grading": [
+        "是否答出 parasite",
+        "a parasite in the gut",
+        "寄生物义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The fish carries a ____ in its gut.",
+      "answer": "parasite",
+      "distractors": [
+        {
+          "word": "host",
+          "why_wrong": "方向反了，宿主是鱼"
+        },
+        {
+          "word": "worm",
+          "why_wrong": "此处强调寄生关系"
+        },
+        {
+          "word": "bacteria",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "parasite",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说有些寄生物能改变宿主的行为。用 parasite 写一句英文。",
+      "answer": "Some parasites can change the behaviour of their host.",
+      "distractors": [],
+      "grading": [
+        "parasites ... host",
+        "情态动词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他管自己的小舅子叫寄生虫。」骂白吃白喝的人用哪个名词？",
+      "answer": "parasite",
+      "distractors": [
+        {
+          "word": "host",
+          "why_wrong": "host 没有贬义用法"
+        },
+        {
+          "word": "guest",
+          "why_wrong": "guest 是客人，不含贬义"
+        },
+        {
+          "word": "stranger",
+          "why_wrong": "stranger 只是陌生人"
+        }
+      ],
+      "grading": [
+        "是否答出 parasite",
+        "a social parasite",
+        "贬义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He calls his brother-in-law a ____ because he never pays.",
+      "answer": "parasite",
+      "distractors": [
+        {
+          "word": "host",
+          "why_wrong": "host 无此贬义"
+        },
+        {
+          "word": "guest",
+          "why_wrong": "guest 是客人"
+        },
+        {
+          "word": "stranger",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "parasite",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他们把富人看成社会的寄生虫。用 parasite 写一句英文。",
+      "answer": "They see the rich as parasites on society.",
+      "distractors": [],
+      "grading": [
+        "parasites on society",
+        "see sb as",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

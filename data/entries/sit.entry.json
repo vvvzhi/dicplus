@@ -1,0 +1,168 @@
+{
+  "headword": "sit",
+  "pos_forms": [
+    {
+      "form": "sits",
+      "tag": "3sg"
+    },
+    {
+      "form": "sat",
+      "tag": "past"
+    },
+    {
+      "form": "sat",
+      "tag": "pp"
+    },
+    {
+      "form": "sitting",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/sɪt/",
+    "amE": "/sɪt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "position and movement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to rest your weight on your bottom, on a chair or on the ground",
+      "definition_zh": "坐（屁股承重、身体立起来）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "sit down",
+          "sit on a chair",
+          "sit at the table"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She sat down on the chair.",
+          "zh": "她在椅子上坐下了。",
+          "context": "日常"
+        },
+        {
+          "en": "Come and sit at the table.",
+          "zh": "过来坐到桌边。",
+          "context": "家庭"
+        }
+      ],
+      "chunks": [
+        "sit down",
+        "sit on a chair",
+        "sit at the table"
+      ],
+      "translation_type": "近义词",
+      "note": "sit 是人自己坐下（sat, sat）；set 是把别的东西安置好（set, set）。两个词方向相反，过去式也极易互串：*She set down on the chair* 应为 sat。",
+      "memory": {
+        "core_image": "椅子被压下去的那一声轻响。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to have a meeting, or to hold a session in a court or parliament",
+      "definition_zh": "（议会、法庭）开会、开庭；担任（议员、法官）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "the court sits",
+          "sit in parliament",
+          "sit as a judge"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The court sits again on Monday.",
+          "zh": "法庭周一再次开庭。",
+          "context": "法律"
+        },
+        {
+          "en": "She sits in parliament for a northern seat.",
+          "zh": "她是北部某选区的议员。",
+          "context": "政治"
+        }
+      ],
+      "chunks": [
+        "the court sits",
+        "sit in parliament",
+        "sit as a judge"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是机构「开会、开庭」，主语是 court、parliament、committee，不是人。说「法官开庭审案」也可用 sit（The judge sat on the case）。",
+      "memory": {
+        "core_image": "法官落座，法槌敲下。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "椅子被压下去的那一声轻响。",
+    "mnemonic": {
+      "text": "sit 与 set 只差一个字母，方向却相反：sit 自己坐（过去式 sat），set 把东西放好（过去式仍是 set）。记法：i 短、sat 短——自己坐只要一秒钟；set 不变形，像「摆定」了不动。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [],
+      "antonyms": [
+        "stand"
+      ],
+      "hyponyms": [
+        "sit down"
+      ],
+      "derivatives": [
+        "sitting",
+        "sitter"
+      ],
+      "root_affix": "古英语 sittan（坐）"
+    },
+    "contrast": [
+      {
+        "with": "set",
+        "sense_id": "s1",
+        "distinction": "sit 是人自己坐下（sat, sat）；set 是把别的东西安置好（set, set），方向相反。*He set down and rested* 要改成 sat down。过去式也容易互串：*I set on the sofa* 想说的是 sat。",
+        "l1_interference": "*She set down on the chair.*（自己坐下）-> She sat down on the chair."
+      },
+      {
+        "with": "set",
+        "sense_id": "s2",
+        "distinction": "机构「开会、开庭」用 sit（The court sits on Monday）；set 没有这个用法。说「法庭周一开庭」不能用 set。",
+        "l1_interference": "*The court sets again on Monday.*（说开庭）-> The court sits again on Monday."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+3+2+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

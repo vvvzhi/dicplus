@@ -1,0 +1,136 @@
+{
+  "headword": "soldier",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「两名士兵守着那座桥。」军队里的普通一兵用哪个名词？",
+      "answer": "soldiers",
+      "distractors": [
+        {
+          "word": "officers",
+          "why_wrong": "officer 是带兵的军官"
+        },
+        {
+          "word": "guards",
+          "why_wrong": "guard 是保安，不是军人"
+        },
+        {
+          "word": "troops",
+          "why_wrong": "troops 指部队整体，少用于「两名」"
+        }
+      ],
+      "grading": [
+        "是否答出 soldiers",
+        "a young soldier",
+        "士兵义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Two ____ guarded the bridge.",
+      "answer": "soldiers",
+      "distractors": [
+        {
+          "word": "officers",
+          "why_wrong": "守桥的是普通兵"
+        },
+        {
+          "word": "guards",
+          "why_wrong": "guard 多指保安"
+        },
+        {
+          "word": "troops",
+          "why_wrong": "two troops 指两个骑兵队"
+        }
+      ],
+      "grading": [
+        "soldiers",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他当了十年兵才升为军官。用 soldier 写一句英文。",
+      "answer": "He was a soldier for ten years before he became an officer.",
+      "distractors": [],
+      "grading": [
+        "a soldier for ten years",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她是个听话的干将，从不质疑命令。」英语里用哪个词比喻听命办事的人？",
+      "answer": "soldier",
+      "distractors": [
+        {
+          "word": "officer",
+          "why_wrong": "officer 无此比喻义"
+        },
+        {
+          "word": "worker",
+          "why_wrong": "worker 不含听命意味"
+        },
+        {
+          "word": "servant",
+          "why_wrong": "servant 指仆役，语气不同"
+        }
+      ],
+      "grading": [
+        "是否答出 soldier",
+        "a good soldier",
+        "比喻义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She is a good ____ and never questions an order.",
+      "answer": "soldier",
+      "distractors": [
+        {
+          "word": "officer",
+          "why_wrong": "比喻义不用 officer"
+        },
+        {
+          "word": "worker",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "servant",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "a good soldier",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他咬牙坚持把项目做完了。用 soldier 的短语写一句英文。",
+      "answer": "He soldiered on and finished the project.",
+      "distractors": [],
+      "grading": [
+        "soldiered on",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

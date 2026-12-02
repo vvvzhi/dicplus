@@ -1,0 +1,160 @@
+{
+  "headword": "music",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈmjuːzɪk/",
+    "amE": "/ˈmjuːzɪk/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "art and representation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "sounds arranged in patterns of rhythm and melody that people enjoy listening to",
+      "definition_zh": "音乐（总称，不可数）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "listen to music",
+          "live music",
+          "a piece of music"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I listen to music on the way to work.",
+          "zh": "我上班路上听音乐。",
+          "context": "通勤"
+        },
+        {
+          "en": "The bar has live music on Fridays.",
+          "zh": "这家酒吧周五有现场音乐。",
+          "context": "娱乐"
+        }
+      ],
+      "chunks": [
+        "listen to music",
+        "live music",
+        "a piece of music"
+      ],
+      "translation_type": "近义词",
+      "note": "music 是不可数的总称，不能说 *a music*；要说「一首」用 a piece of music 或 a song。中文「音乐」也不带量词，这一点正好对上。",
+      "memory": {
+        "core_image": "耳机里那层铺满整个背景的声音。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the written symbols that tell a performer which notes to play",
+      "definition_zh": "乐谱（写下来的一串音符）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "read music",
+          "sheet music",
+          "write the music for"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She can read music but cannot play by ear.",
+          "zh": "她识谱，但不会凭耳朵弹。",
+          "context": "音乐课"
+        },
+        {
+          "en": "He wrote the music for the film.",
+          "zh": "这部电影的配乐是他写的。",
+          "context": "影视"
+        }
+      ],
+      "chunks": [
+        "read music",
+        "sheet music",
+        "write the music for"
+      ],
+      "translation_type": "近义词",
+      "note": "「识谱」是 read music，「乐谱纸」是 sheet music，都不加冠词。这一义项仍是不可数，不能说 *a music*。",
+      "memory": {
+        "core_image": "谱架上那几行黑色的小蝌蚪。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "耳机里那层铺满整个背景的声音。",
+    "mnemonic": {
+      "text": "music 出自希腊 Mousa（缪斯，掌管文艺的女神）——「属于缪斯的东西」。同族 museum（缪斯的殿堂）也是这个词根，两词一起记。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [],
+      "antonyms": [
+        "silence"
+      ],
+      "hyponyms": [
+        "live music",
+        "sheet music"
+      ],
+      "derivatives": [
+        "musical",
+        "musician"
+      ],
+      "root_affix": "希腊 mousikē（缪斯的技艺）"
+    },
+    "contrast": [
+      {
+        "with": "song",
+        "sense_id": "s1",
+        "distinction": "music 是不可数的总称（listen to music）；song 是可数的一首具体的歌，有词可唱（a beautiful song）。想夸某一首说 What a lovely song，不是 *What a lovely music*。",
+        "l1_interference": "*I listened to a beautiful music.*（说一首好听的音乐）-> I listened to a beautiful song."
+      },
+      {
+        "with": "song",
+        "sense_id": "s2",
+        "distinction": "写下来的音符叫 music（read music, sheet music）；song 指有词可唱的那一首。说「他会识谱」用 read music，不说 *read songs*。",
+        "l1_interference": "*She can read songs but cannot play by ear.*（说识谱）-> She can read music but cannot play by ear."
+      },
+      {
+        "with": "score",
+        "sense_id": "s1",
+        "distinction": "music 是不可数的总称，什么音乐都能指（listen to music）；score 特指为某部影视、戏剧、芭蕾专门写的配乐或整份总谱（the film score）。说「我喜欢音乐」用 music，说「这部电影的配乐」用 score。",
+        "l1_interference": "*The film won an award for its music written for the whole orchestra.*（说该片的配乐总谱）-> The film won an award for its score."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+2+3+2+3+2)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/music"
+    ],
+    "uncertain_fields": []
+  }
+}

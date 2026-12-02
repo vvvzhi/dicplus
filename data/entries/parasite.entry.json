@@ -1,0 +1,158 @@
+{
+  "headword": "parasite",
+  "pos_forms": [
+    {
+      "form": "parasites",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈpærəsaɪt/",
+    "amE": "/ˈpærəsaɪt/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "animals and nature",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a small animal or plant that lives on or inside another and feeds from it",
+      "definition_zh": "寄生物、寄生虫（附在别的生物身上吸取养分）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a parasite in the gut",
+          "carry a parasite",
+          "host of the parasite"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The fish carries a parasite in its gut.",
+          "zh": "这条鱼的肠道里有寄生虫。",
+          "context": "生物"
+        },
+        {
+          "en": "Some parasites can change the behaviour of their host.",
+          "zh": "有些寄生物能改变宿主的行为。",
+          "context": "科普"
+        }
+      ],
+      "chunks": [
+        "a parasite in the gut",
+        "carry a parasite",
+        "the host of the parasite"
+      ],
+      "translation_type": "近义词",
+      "note": "parasite 本身是「寄生的那一方」，提供养分的是 host（宿主），方向不能倒：parasite 吸 host，不是反过来。",
+      "memory": {
+        "core_image": "鱼鳃下面缠着的那条细白虫。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person who lives off other people and gives nothing back",
+      "definition_zh": "（贬）白吃白喝的人、靠别人养的人",
+      "register": [
+        "贬"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a social parasite",
+          "a parasite on",
+          "live like a parasite"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He calls his brother-in-law a parasite.",
+          "zh": "他管自己的小舅子叫寄生虫。",
+          "context": "家庭"
+        },
+        {
+          "en": "They see the rich as parasites on society.",
+          "zh": "他们把富人看成社会的寄生虫。",
+          "context": "评论"
+        }
+      ],
+      "chunks": [
+        "a social parasite",
+        "a parasite on society",
+        "live like a parasite"
+      ],
+      "translation_type": "近义词",
+      "note": "骂人「寄生虫」是这层意思，语气很重、当面说会翻脸，只适合转述或在评论文章里用。日常抱怨更常说过得去的 freeloader。",
+      "memory": {
+        "core_image": "沙发上那个人，住了半年没交过一分钱。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "鱼鳃下面缠着的那条细白虫。",
+    "mnemonic": {
+      "text": "para-（在旁边）+ sitos（食物，希腊语）→ 凑在别人饭桌边吃的人。生物学上指吸附在宿主身上取食的生物，骂人时指白吃白喝的那位。同族 parasitism。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "freeloader"
+      ],
+      "antonyms": [
+        "host"
+      ],
+      "hyponyms": [
+        "social parasite"
+      ],
+      "derivatives": [
+        "parasitic",
+        "parasitism"
+      ],
+      "root_affix": "para-（旁）+ 希腊 sitos（食物）"
+    },
+    "contrast": [
+      {
+        "with": "host",
+        "sense_id": "s1",
+        "distinction": "parasite 是吸附取食的那一方（the parasite feeds on the host），host 是提供养分、被吸附的那一方。方向一颠倒，整句话就反了——中文两个词都含「寄生」，最容易混。",
+        "l1_interference": "*The parasite provides food for the worm living inside it.*（说反了）-> The host provides food for the parasite living inside it."
+      },
+      {
+        "with": "host",
+        "sense_id": "s2",
+        "distinction": "骂人「寄生虫」用 parasite，语气很重；host 只作生物学或「主人、主办方」义，没有贬义用法。当面说 He is a parasite 等于撕破脸，不能换成 host。",
+        "l1_interference": "*He calls his brother-in-law a host because he never pays.*（想骂白吃白喝）-> He calls his brother-in-law a parasite because he never pays."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(5+3+4+3+4+2)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

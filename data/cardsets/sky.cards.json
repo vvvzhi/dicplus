@@ -1,0 +1,136 @@
+{
+  "headword": "sky",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「天上一片云也没有。」抬头看到的那一片用哪个名词？",
+      "answer": "sky",
+      "distractors": [
+        {
+          "word": "space",
+          "why_wrong": "space 是大气层外的太空"
+        },
+        {
+          "word": "air",
+          "why_wrong": "air 是空气，不是那片天"
+        },
+        {
+          "word": "heaven",
+          "why_wrong": "heaven 多指宗教里的天国"
+        }
+      ],
+      "grading": [
+        "是否答出 sky",
+        "in the sky",
+        "天空义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There was not a cloud in the ____.",
+      "answer": "sky",
+      "distractors": [
+        {
+          "word": "space",
+          "why_wrong": "云不在太空里"
+        },
+        {
+          "word": "air",
+          "why_wrong": "in the air 不指那片天"
+        },
+        {
+          "word": "heaven",
+          "why_wrong": "语域不符"
+        }
+      ],
+      "grading": [
+        "in the sky",
+        "单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说一架飞机掠过天空。用 sky 写一句英文。",
+      "answer": "A plane flew across the sky.",
+      "distractors": [],
+      "grading": [
+        "across the sky",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「预报说整个周末都是晴天。」天气简报里的复数说法用哪个名词？",
+      "answer": "skies",
+      "distractors": [
+        {
+          "word": "spaces",
+          "why_wrong": "space 没有天气义"
+        },
+        {
+          "word": "airs",
+          "why_wrong": "air 无此复数用法"
+        },
+        {
+          "word": "weathers",
+          "why_wrong": "weather 通常不可数"
+        }
+      ],
+      "grading": [
+        "是否答出 skies",
+        "clear skies",
+        "天象义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The forecast says clear ____ all weekend.",
+      "answer": "skies",
+      "distractors": [
+        {
+          "word": "spaces",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "airs",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "weathers",
+          "why_wrong": "weather 不用复数"
+        }
+      ],
+      "grading": [
+        "clear skies",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说比赛在晴空下进行。用 sky 写一句英文。",
+      "answer": "The match was played under sunny skies.",
+      "distractors": [],
+      "grading": [
+        "under sunny skies",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

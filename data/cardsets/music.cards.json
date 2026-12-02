@@ -1,0 +1,136 @@
+{
+  "headword": "music",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我上班路上听音乐。」表示音乐这个总称用哪个名词？",
+      "answer": "music",
+      "distractors": [
+        {
+          "word": "song",
+          "why_wrong": "song 是一首具体的歌，可数"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "sound 指任何声音"
+        },
+        {
+          "word": "noise",
+          "why_wrong": "noise 多指噪音"
+        }
+      ],
+      "grading": [
+        "是否答出 music",
+        "listen to music",
+        "音乐总称"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I listen to ____ on the way to work.",
+      "answer": "music",
+      "distractors": [
+        {
+          "word": "song",
+          "why_wrong": "此处是总称，song 要加冠词"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "sound 指声音，不是音乐"
+        },
+        {
+          "word": "noise",
+          "why_wrong": "noise 是噪音"
+        }
+      ],
+      "grading": [
+        "listen to music",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这家酒吧周五有现场音乐。用 music 写一句英文。",
+      "answer": "The bar has live music on Fridays.",
+      "distractors": [],
+      "grading": [
+        "live music",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她识谱，但不会凭耳朵弹。」写下来的音符用哪个名词？",
+      "answer": "music",
+      "distractors": [
+        {
+          "word": "song",
+          "why_wrong": "song 指有词的那一首"
+        },
+        {
+          "word": "score",
+          "why_wrong": "score 是配乐或总谱，此处固定用 read music"
+        },
+        {
+          "word": "note",
+          "why_wrong": "note 是单个音符"
+        }
+      ],
+      "grading": [
+        "是否答出 music",
+        "read music",
+        "乐谱义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She can read ____ but cannot play by ear.",
+      "answer": "music",
+      "distractors": [
+        {
+          "word": "song",
+          "why_wrong": "read songs 不是固定说法"
+        },
+        {
+          "word": "score",
+          "why_wrong": "read score 不地道"
+        },
+        {
+          "word": "notes",
+          "why_wrong": "read notes 指读笔记"
+        }
+      ],
+      "grading": [
+        "read music",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这部电影的配乐是他写的。用 music 写一句英文。",
+      "answer": "He wrote the music for the film.",
+      "distractors": [],
+      "grading": [
+        "wrote the music for",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

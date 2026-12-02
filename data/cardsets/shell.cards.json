@@ -1,0 +1,201 @@
+{
+  "headword": "shell",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「炮兵向港口发射炮弹。」由火炮发射、内装炸药的用哪个名词？",
+      "answer": "shells",
+      "distractors": [
+        {
+          "word": "bullets",
+          "why_wrong": "bullet 是枪弹，不装炸药"
+        },
+        {
+          "word": "bombs",
+          "why_wrong": "bomb 多指飞机投下的炸弹"
+        },
+        {
+          "word": "shots",
+          "why_wrong": "shot 指射击动作或弹丸，不指炮弹"
+        }
+      ],
+      "grading": [
+        "是否答出 shells",
+        "artillery shells",
+        "炮弹义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The artillery fired ____ at the harbour.",
+      "answer": "shells",
+      "distractors": [
+        {
+          "word": "bullets",
+          "why_wrong": "火炮不发射子弹"
+        },
+        {
+          "word": "bombs",
+          "why_wrong": "此处是炮击，用 shells"
+        },
+        {
+          "word": "shots",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "shells",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说一发炮弹击中了学校屋顶。用 shell 写一句英文。",
+      "answer": "A shell hit the roof of the school.",
+      "distractors": [],
+      "grading": [
+        "A shell hit",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她在海滩上捡贝壳。」蛋壳、贝壳这类天然硬壳用哪个名词？",
+      "answer": "shells",
+      "distractors": [
+        {
+          "word": "skins",
+          "why_wrong": "skin 指皮，不是硬壳"
+        },
+        {
+          "word": "peels",
+          "why_wrong": "peel 指剥下来的果皮"
+        },
+        {
+          "word": "cases",
+          "why_wrong": "case 指箱盒或外壳，不指贝壳"
+        }
+      ],
+      "grading": [
+        "是否答出 shells",
+        "shells on the beach",
+        "硬壳义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Put the egg ____ in the bin.",
+      "answer": "shells",
+      "distractors": [
+        {
+          "word": "skins",
+          "why_wrong": "蛋没有 skin"
+        },
+        {
+          "word": "peels",
+          "why_wrong": "peel 指果皮"
+        },
+        {
+          "word": "cases",
+          "why_wrong": "搭配不成立"
+        }
+      ],
+      "grading": [
+        "egg shells",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她在海滩上捡贝壳。用 shell 写一句英文。",
+      "answer": "She collects shells on the beach.",
+      "distractors": [],
+      "grading": [
+        "collects shells",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「我奶奶在门廊上剥豌豆。」去掉豆荚、坚果的硬壳用哪个动词？",
+      "answer": "shelled",
+      "distractors": [
+        {
+          "word": "peeled",
+          "why_wrong": "peel 剥的是软皮"
+        },
+        {
+          "word": "skinned",
+          "why_wrong": "skin 指去皮，多用于动物"
+        },
+        {
+          "word": "opened",
+          "why_wrong": "open 只是打开，不含去壳"
+        }
+      ],
+      "grading": [
+        "是否答出 shelled",
+        "shell peas",
+        "剥壳义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "My grandmother ____ peas on the porch.",
+      "answer": "shelled",
+      "distractors": [
+        {
+          "word": "peeled",
+          "why_wrong": "豌豆不用 peel"
+        },
+        {
+          "word": "skinned",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "opened",
+          "why_wrong": "不含去壳义"
+        }
+      ],
+      "grading": [
+        "shelled",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说这个菜谱要用去壳的虾。用 shell 的形容词形式写一句英文。",
+      "answer": "The recipe calls for shelled prawns.",
+      "distractors": [],
+      "grading": [
+        "shelled prawns",
+        "过去分词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

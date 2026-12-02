@@ -1,0 +1,201 @@
+{
+  "headword": "press",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「记者们受邀参加了记者会。」指整个新闻界和记者群体用哪个词？",
+      "answer": "press",
+      "distractors": [
+        {
+          "word": "newspaper",
+          "why_wrong": "newspaper 指某份具体报纸"
+        },
+        {
+          "word": "media",
+          "why_wrong": "media 含电视网络，范围更宽"
+        },
+        {
+          "word": "journal",
+          "why_wrong": "journal 指学术期刊"
+        }
+      ],
+      "grading": [
+        "是否答出 press",
+        "the press",
+        "新闻界义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ were invited to the press conference.",
+      "answer": "press",
+      "distractors": [
+        {
+          "word": "newspaper",
+          "why_wrong": "单数 newspaper 不指记者群体"
+        },
+        {
+          "word": "journal",
+          "why_wrong": "journal 不指记者群体"
+        },
+        {
+          "word": "media",
+          "why_wrong": "此处固定用 the press"
+        }
+      ],
+      "grading": [
+        "the press",
+        "集合名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说新闻自由受法律保护。用 press 写一句英文。",
+      "answer": "Freedom of the press is protected by law.",
+      "distractors": [],
+      "grading": [
+        "freedom of the press",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「按一下按钮开门。」向下施力按住用哪个动词？",
+      "answer": "Press",
+      "distractors": [
+        {
+          "word": "Push",
+          "why_wrong": "push 是往前推"
+        },
+        {
+          "word": "Pull",
+          "why_wrong": "pull 是拉"
+        },
+        {
+          "word": "Touch",
+          "why_wrong": "touch 只是碰到，不含用力"
+        }
+      ],
+      "grading": [
+        "是否答出 Press",
+        "press the button",
+        "按压义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ the button to open the door.",
+      "answer": "Press",
+      "distractors": [
+        {
+          "word": "Push",
+          "why_wrong": "按钮不往前推"
+        },
+        {
+          "word": "Pull",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "Touch",
+          "why_wrong": "不含用力按下"
+        }
+      ],
+      "grading": [
+        "Press",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她把手贴在窗上。用 press 写一句英文。",
+      "answer": "She pressed her hand against the window.",
+      "distractors": [],
+      "grading": [
+        "pressed against",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「这本书由利兹的一家小出版社出版。」印书出书的机构用哪个词？",
+      "answer": "press",
+      "distractors": [
+        {
+          "word": "publisher",
+          "why_wrong": "publisher 更常指出版社，但此处与 a small 搭配 press 也成立"
+        },
+        {
+          "word": "printer",
+          "why_wrong": "printer 只负责印刷"
+        },
+        {
+          "word": "library",
+          "why_wrong": "library 是图书馆"
+        }
+      ],
+      "grading": [
+        "是否答出 press",
+        "a small press",
+        "出版社义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The book was published by a small ____ in Leeds.",
+      "answer": "press",
+      "distractors": [
+        {
+          "word": "printer",
+          "why_wrong": "printer 只管印刷"
+        },
+        {
+          "word": "library",
+          "why_wrong": "library 不出版书"
+        },
+        {
+          "word": "journal",
+          "why_wrong": "journal 是期刊"
+        }
+      ],
+      "grading": [
+        "a small press",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说她在一家大学出版社工作。用 press 写一句英文。",
+      "answer": "She works for a university press.",
+      "distractors": [],
+      "grading": [
+        "a university press",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

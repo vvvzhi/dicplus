@@ -1,0 +1,136 @@
+{
+  "headword": "sit",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她在椅子上坐下了。」人自己坐下用哪个动词？",
+      "answer": "sat",
+      "distractors": [
+        {
+          "word": "set",
+          "why_wrong": "set 是把东西安置好"
+        },
+        {
+          "word": "seated",
+          "why_wrong": "seat 是及物，要带宾语"
+        },
+        {
+          "word": "laid",
+          "why_wrong": "lay 是放下，且要带宾语"
+        }
+      ],
+      "grading": [
+        "是否答出 sat",
+        "sit down",
+        "坐定义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ down on the chair.",
+      "answer": "sat",
+      "distractors": [
+        {
+          "word": "set",
+          "why_wrong": "set down 是放下东西"
+        },
+        {
+          "word": "seated",
+          "why_wrong": "seated 要带宾语"
+        },
+        {
+          "word": "laid",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "sat",
+        "不规则过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说过来坐到桌边。用 sit 写一句英文。",
+      "answer": "Come and sit at the table.",
+      "distractors": [],
+      "grading": [
+        "sit at the table",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「法庭周一再次开庭。」机构开会、开庭用哪个动词？",
+      "answer": "sits",
+      "distractors": [
+        {
+          "word": "sets",
+          "why_wrong": "set 没有开庭义"
+        },
+        {
+          "word": "opens",
+          "why_wrong": "open 只说开门，不含开庭"
+        },
+        {
+          "word": "meets",
+          "why_wrong": "meet 是碰面，不用于法庭"
+        }
+      ],
+      "grading": [
+        "是否答出 sits",
+        "the court sits",
+        "开庭义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The court ____ again on Monday.",
+      "answer": "sits",
+      "distractors": [
+        {
+          "word": "sets",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "opens",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "meets",
+          "why_wrong": "法庭开庭固定用 sit"
+        }
+      ],
+      "grading": [
+        "sits",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她是北部某选区的议员。用 sit 写一句英文。",
+      "answer": "She sits in parliament for a northern seat.",
+      "distractors": [],
+      "grading": [
+        "sits in parliament",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "headword": "score",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「最终比分是二比一。」一场比赛双方各得多少分用哪个名词？",
+      "answer": "score",
+      "distractors": [
+        {
+          "word": "record",
+          "why_wrong": "record 是历史最好成绩"
+        },
+        {
+          "word": "point",
+          "why_wrong": "point 是单次的一分"
+        },
+        {
+          "word": "result",
+          "why_wrong": "result 指胜负结果，不含数字"
+        }
+      ],
+      "grading": [
+        "是否答出 score",
+        "the final score",
+        "比分义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The final ____ was two one.",
+      "answer": "score",
+      "distractors": [
+        {
+          "word": "record",
+          "why_wrong": "比分不是纪录"
+        },
+        {
+          "word": "point",
+          "why_wrong": "point 是单次一分"
+        },
+        {
+          "word": "result",
+          "why_wrong": "result 后不接数字"
+        }
+      ],
+      "grading": [
+        "the final score",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说没人记分。用 score 写一句英文。",
+      "answer": "Nobody was keeping score.",
+      "distractors": [],
+      "grading": [
+        "keeping score",
+        "过去进行时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这部电影的配乐获了奖。」为影视戏剧写的音乐用哪个名词？",
+      "answer": "score",
+      "distractors": [
+        {
+          "word": "music",
+          "why_wrong": "music 是总称，不专指配乐"
+        },
+        {
+          "word": "song",
+          "why_wrong": "song 是一首有词的歌"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "sound 指声音"
+        }
+      ],
+      "grading": [
+        "是否答出 score",
+        "the film score",
+        "配乐义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The film won an award for its ____.",
+      "answer": "score",
+      "distractors": [
+        {
+          "word": "music",
+          "why_wrong": "此处指专为该片写的配乐"
+        },
+        {
+          "word": "song",
+          "why_wrong": "song 是一首歌"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "score",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这部芭蕾的配乐是她写的。用 score 写一句英文。",
+      "answer": "She wrote the score for the ballet.",
+      "distractors": [],
+      "grading": [
+        "the score for",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「他在下半场进了两球。」自己拿到分、把球送进门用哪个动词？",
+      "answer": "scored",
+      "distractors": [
+        {
+          "word": "won",
+          "why_wrong": "win 是赢下整场比赛"
+        },
+        {
+          "word": "beat",
+          "why_wrong": "beat 是打败对手"
+        },
+        {
+          "word": "got",
+          "why_wrong": "get 不与 twice 这样搭配"
+        }
+      ],
+      "grading": [
+        "是否答出 scored",
+        "score twice",
+        "得分义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He ____ twice in the second half.",
+      "answer": "scored",
+      "distractors": [
+        {
+          "word": "won",
+          "why_wrong": "won twice 指赢了两场"
+        },
+        {
+          "word": "beat",
+          "why_wrong": "beat 后要接对手"
+        },
+        {
+          "word": "got",
+          "why_wrong": "搭配不成立"
+        }
+      ],
+      "grading": [
+        "scored",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说她打进了制胜球。用 score 写一句英文。",
+      "answer": "She scored the winning goal.",
+      "distractors": [],
+      "grading": [
+        "scored the winning goal",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
