@@ -1,0 +1,136 @@
+{
+  "headword": "fictitious",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这部小说设定在德文郡一个虚构的村庄。」为举例或写故事编出来的用哪个形容词？",
+      "answer": "fictitious",
+      "distractors": [
+        {
+          "word": "fictional",
+          "why_wrong": "fictional 指虚构作品的，讲文学更常用它"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "imaginary 指只存在于想象中的"
+        },
+        {
+          "word": "artificial",
+          "why_wrong": "artificial 指人造的实物"
+        }
+      ],
+      "grading": [
+        "是否答出 fictitious",
+        "a fictitious village",
+        "假想义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The novel is set in a ____ village in Devon.",
+      "answer": "fictitious",
+      "distractors": [
+        {
+          "word": "artificial",
+          "why_wrong": "artificial 指人造物"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "imaginary 侧重只存在于想象"
+        },
+        {
+          "word": "false",
+          "why_wrong": "false 带错误、假的判断"
+        }
+      ],
+      "grading": [
+        "fictitious",
+        "定语位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说我们举个假想的例子来说明。用 fictitious 写一句英文。",
+      "answer": "Let us take a fictitious example to make it clear.",
+      "distractors": [],
+      "grading": [
+        "a fictitious example",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他给警察报了个假名字和假地址。」编出来骗人用哪个形容词？",
+      "answer": "fictitious",
+      "distractors": [
+        {
+          "word": "fictional",
+          "why_wrong": "fictional 不含骗人的贬义"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "imaginary 不指有意欺骗"
+        },
+        {
+          "word": "artistic",
+          "why_wrong": "artistic 是艺术的，语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 fictitious",
+        "a fictitious name",
+        "伪造义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He gave the police a ____ name and address.",
+      "answer": "fictitious",
+      "distractors": [
+        {
+          "word": "fictional",
+          "why_wrong": "此处强调骗人，用 fictitious"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "imaginary 无欺骗义"
+        },
+        {
+          "word": "artistic",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "a fictitious name",
+        "定语位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这家公司凭伪造的发票拿到了钱。用 fictitious 写一句英文。",
+      "answer": "The company was paid on the basis of fictitious invoices.",
+      "distractors": [],
+      "grading": [
+        "fictitious invoices",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

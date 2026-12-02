@@ -1,0 +1,152 @@
+{
+  "headword": "improvised",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈɪmprəvaɪzd/",
+    "amE": "/ˈɪmprəvaɪzd/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "creation and design",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "done or made suddenly without any preparation, using whatever is available",
+      "definition_zh": "即兴的、当场编的（没准备，临时发挥）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "an improvised speech",
+          "improvised music",
+          "improvised comedy"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He gave an improvised speech at the dinner.",
+          "zh": "他在晚宴上即兴讲了几句。",
+          "context": "宴会"
+        },
+        {
+          "en": "The whole scene was improvised by the actors.",
+          "zh": "整场戏都是演员即兴演的。",
+          "context": "影视"
+        }
+      ],
+      "chunks": [
+        "an improvised speech",
+        "improvised music",
+        "improvised comedy"
+      ],
+      "translation_type": "近义词",
+      "note": "improvised 是当场即兴、事先没有稿子；occasional 作「应景的」恰恰相反——事先为某个场合专门写好。有稿子念的就不是 improvised。",
+      "memory": {
+        "core_image": "台上没有稿子，话一句接一句冒出来。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "made quickly from whatever is at hand because the proper thing is not available",
+      "definition_zh": "临时拼凑的、凑合用的（拿手边东西临时做）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "an improvised shelter",
+          "an improvised weapon",
+          "improvised bandage"
+        ]
+      },
+      "examples": [
+        {
+          "en": "They built an improvised shelter from branches.",
+          "zh": "他们用树枝搭了个临时棚子。",
+          "context": "野外"
+        },
+        {
+          "en": "The prisoners used an improvised weapon.",
+          "zh": "囚犯用了一件临时拼凑的武器。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "an improvised shelter",
+        "an improvised weapon",
+        "improvised bandage"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「手边有什么就用什么」的临时凑合，常搭 shelter、weapon、bandage。中文「土办法做的」最贴，不是「随便做的」。",
+      "memory": {
+        "core_image": "几根树枝加一块塑料布，就是个棚。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "台上没有稿子，话一句接一句冒出来。",
+    "mnemonic": {
+      "text": "im-（不）+ pro-（预先）+ vis（看，同 vision、visible）→ 没有预先看到、没有事先准备。同族 improvise、improvisation，也常见于爵士乐里的即兴。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "unrehearsed"
+      ],
+      "antonyms": [
+        "rehearsed",
+        "prepared"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "improvise",
+        "improvisation"
+      ],
+      "root_affix": "拉丁 improvisus（未预见的）"
+    },
+    "contrast": [
+      {
+        "with": "occasional",
+        "sense_id": "s1",
+        "distinction": "improvised 是当场即兴、事先没有准备；occasional 作「应景的」恰恰相反，指事先为某个特定场合专门写的（occasional poetry for a wedding）。有稿子、有准备就不是 improvised。",
+        "l1_interference": "*He improvised a poem for the wedding and read it from his notebook.*（有稿子，自相矛盾）-> He wrote occasional verse for the wedding and read it aloud."
+      },
+      {
+        "with": "occasional",
+        "sense_id": "s2",
+        "distinction": "「临时拼凑的实物」用 improvised（an improvised shelter）；occasional 只修饰为场合而作的作品，不能修饰棚子、武器这类东西。搭棚子用 improvised，写应景诗用 occasional。",
+        "l1_interference": "*They built an occasional shelter from branches.*（说临时棚子）-> They built an improvised shelter from branches."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 2,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(5+2+5+3+4+2)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

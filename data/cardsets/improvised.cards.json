@@ -1,0 +1,136 @@
+{
+  "headword": "improvised",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「他在晚宴上即兴讲了几句。」没准备、当场发挥用哪个形容词？",
+      "answer": "improvised",
+      "distractors": [
+        {
+          "word": "occasional",
+          "why_wrong": "occasional 指为特定场合事先写的"
+        },
+        {
+          "word": "casual",
+          "why_wrong": "casual 指随意、非正式"
+        },
+        {
+          "word": "temporary",
+          "why_wrong": "temporary 指时间上暂时的"
+        }
+      ],
+      "grading": [
+        "是否答出 improvised",
+        "an improvised speech",
+        "即兴义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He gave an ____ speech at the dinner.",
+      "answer": "improvised",
+      "distractors": [
+        {
+          "word": "occasional",
+          "why_wrong": "语义相反，那是事先写的"
+        },
+        {
+          "word": "casual",
+          "why_wrong": "casual 不指即兴"
+        },
+        {
+          "word": "temporary",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "improvised",
+        "定语位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说整场戏都是演员即兴演的。用 improvised 写一句英文。",
+      "answer": "The whole scene was improvised by the actors.",
+      "distractors": [],
+      "grading": [
+        "was improvised by",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他们用树枝搭了个临时棚子。」手边东西凑合着做用哪个形容词？",
+      "answer": "improvised",
+      "distractors": [
+        {
+          "word": "occasional",
+          "why_wrong": "occasional 不修饰实物"
+        },
+        {
+          "word": "permanent",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "artificial",
+          "why_wrong": "artificial 指人造的，不含凑合"
+        }
+      ],
+      "grading": [
+        "是否答出 improvised",
+        "an improvised shelter",
+        "临时拼凑义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "They built an ____ shelter from branches.",
+      "answer": "improvised",
+      "distractors": [
+        {
+          "word": "occasional",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "permanent",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "artificial",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "an improvised shelter",
+        "定语位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说囚犯用了一件临时拼凑的武器。用 improvised 写一句英文。",
+      "answer": "The prisoners used an improvised weapon.",
+      "distractors": [],
+      "grading": [
+        "an improvised weapon",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

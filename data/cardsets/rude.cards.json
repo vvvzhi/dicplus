@@ -1,0 +1,201 @@
+{
+  "headword": "rude",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「在餐厅里大喊大叫非常没礼貌。」说话做事冒犯人用哪个形容词？",
+      "answer": "rude",
+      "distractors": [
+        {
+          "word": "common",
+          "why_wrong": "common 作贬义是英式旧式说法"
+        },
+        {
+          "word": "strange",
+          "why_wrong": "strange 指奇怪，不指无礼"
+        },
+        {
+          "word": "careless",
+          "why_wrong": "careless 指粗心"
+        }
+      ],
+      "grading": [
+        "是否答出 rude",
+        "be rude to sb",
+        "无礼义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Shouting in a restaurant is very ____.",
+      "answer": "rude",
+      "distractors": [
+        {
+          "word": "common",
+          "why_wrong": "common 此处会被读成「常见」"
+        },
+        {
+          "word": "strange",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "careless",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "rude",
+        "形容词作表语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他对服务员很无礼。用 rude 写一句英文。",
+      "answer": "He was rude to the waiter.",
+      "distractors": [],
+      "grading": [
+        "rude to the waiter",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「有人在墙上画了下流的画。」涉及不雅内容用哪个形容词？",
+      "answer": "rude",
+      "distractors": [
+        {
+          "word": "common",
+          "why_wrong": "common 没有下流义"
+        },
+        {
+          "word": "dirty",
+          "why_wrong": "dirty 指脏，也可指下流但不如 rude 准"
+        },
+        {
+          "word": "bad",
+          "why_wrong": "bad 太笼统"
+        }
+      ],
+      "grading": [
+        "是否答出 rude",
+        "rude drawings",
+        "下流义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Someone had drawn ____ pictures on the wall.",
+      "answer": "rude",
+      "distractors": [
+        {
+          "word": "common",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "strange",
+          "why_wrong": "strange 指奇怪"
+        },
+        {
+          "word": "bad",
+          "why_wrong": "bad 太笼统"
+        }
+      ],
+      "grading": [
+        "rude pictures",
+        "定语位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他讲了个下流笑话，没人笑。用 rude 写一句英文。",
+      "answer": "He told a rude joke and nobody laughed.",
+      "distractors": [],
+      "grading": [
+        "a rude joke",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「在这里过的第一个冬天让人一下子清醒了。」突然而令人不适的变化用哪个形容词？",
+      "answer": "rude",
+      "distractors": [
+        {
+          "word": "common",
+          "why_wrong": "common 无此用法"
+        },
+        {
+          "word": "sudden",
+          "why_wrong": "sudden 只说突然，不含不适"
+        },
+        {
+          "word": "hard",
+          "why_wrong": "hard 不进入这个固定搭配"
+        }
+      ],
+      "grading": [
+        "是否答出 rude",
+        "a rude awakening",
+        "突然猛烈义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The first winter here was a ____ awakening.",
+      "answer": "rude",
+      "distractors": [
+        {
+          "word": "common",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "sudden",
+          "why_wrong": "固定搭配用 rude"
+        },
+        {
+          "word": "hard",
+          "why_wrong": "搭配不成立"
+        }
+      ],
+      "grading": [
+        "a rude awakening",
+        "固定搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说知道真相时那是个不小的打击。用 rude 写一句英文。",
+      "answer": "It came as a rude shock to learn the truth.",
+      "distractors": [],
+      "grading": [
+        "a rude shock",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

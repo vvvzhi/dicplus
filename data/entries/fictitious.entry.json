@@ -1,0 +1,153 @@
+{
+  "headword": "fictitious",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/fɪkˈtɪʃəs/",
+    "amE": "/fɪkˈtɪʃəs/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "reporting and pretence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "invented for a story or an example, and not existing in real life",
+      "definition_zh": "虚构的、假想的（为了举例或写故事编出来的）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a fictitious character",
+          "a fictitious place",
+          "entirely fictitious"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The novel is set in a fictitious village in Devon.",
+          "zh": "这部小说设定在德文郡一个虚构的村庄。",
+          "context": "文学"
+        },
+        {
+          "en": "Let us take a fictitious example to make it clear.",
+          "zh": "我们举个假想的例子来说明。",
+          "context": "课堂"
+        }
+      ],
+      "chunks": [
+        "a fictitious character",
+        "a fictitious place",
+        "entirely fictitious"
+      ],
+      "translation_type": "近义词",
+      "note": "fictitious 用于举例、教学、法律假设里的「编出来的」，中性偏正式；写小说、电影里的人物更常说 fictional。",
+      "memory": {
+        "core_image": "地图上标出来的那个村子，实地找不到。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "false, and invented in order to deceive someone",
+      "definition_zh": "伪造的、假的（编出来骗人的）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a fictitious name",
+          "fictitious invoices",
+          "fictitious claims"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He gave the police a fictitious name and address.",
+          "zh": "他给警察报了个假名字和假地址。",
+          "context": "新闻"
+        },
+        {
+          "en": "The company was paid on the basis of fictitious invoices.",
+          "zh": "这家公司凭伪造的发票拿到了钱。",
+          "context": "财经"
+        }
+      ],
+      "chunks": [
+        "a fictitious name",
+        "fictitious invoices",
+        "fictitious claims"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项带「编造来骗人」的负面意味，常搭 name、address、invoice、claim。法律和新闻文本里用 fictitious 而不用 fictional。",
+      "memory": {
+        "core_image": "登记表上那个查无此人的名字。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "地图上标出来的那个村子，实地找不到。",
+    "mnemonic": {
+      "text": "fict-（捏、塑，同 fiction、figment）+ -itious（形容词后缀）→ 被捏出来的。捏一个村子当背景是中性虚构，捏一个名字骗人就是伪造。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "imaginary"
+      ],
+      "antonyms": [
+        "real",
+        "genuine"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "fiction",
+        "fictional",
+        "fictitiousness"
+      ],
+      "root_affix": "拉丁 fingere（捏造、塑造）"
+    },
+    "contrast": [
+      {
+        "with": "fictional",
+        "sense_id": "s1",
+        "distinction": "fictional 是中性的「虚构作品的」，说小说人物、故事设定（a fictional detective）；fictitious 偏正式，多用于举例、假设（a fictitious example）。讲文学用 fictional，讲案例用 fictitious。",
+        "l1_interference": "*The course uses several fictional examples to explain the rule.*（教学举例）-> The course uses several fictitious examples to explain the rule."
+      },
+      {
+        "with": "fictional",
+        "sense_id": "s2",
+        "distinction": "带「骗人」意味时只能用 fictitious（a fictitious name, fictitious invoices）；fictional 没有这层贬义，它只说明「属于虚构作品」。给警察报假名是 fictitious。",
+        "l1_interference": "*He gave the police a fictional name and address.*（想骗人）-> He gave the police a fictitious name and address."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4,
+      "derivation": "mean=(5+1+5+3+4+2)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

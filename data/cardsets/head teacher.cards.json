@@ -1,0 +1,71 @@
+{
+  "headword": "head teacher",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「小学校长对家长们讲了话。」英式英语里中小学校长用哪个说法？",
+      "answer": "head teacher",
+      "distractors": [
+        {
+          "word": "principal",
+          "why_wrong": "principal 是美式说法"
+        },
+        {
+          "word": "headmaster",
+          "why_wrong": "headmaster 多指私立学校校长，且渐少用"
+        },
+        {
+          "word": "director",
+          "why_wrong": "director 指公司或机构主管"
+        }
+      ],
+      "grading": [
+        "是否答出 head teacher",
+        "英式用法",
+        "校长义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ of the primary school spoke to the parents.",
+      "answer": "head teacher",
+      "distractors": [
+        {
+          "word": "principal",
+          "why_wrong": "英式语境下不指小学校长"
+        },
+        {
+          "word": "director",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "professor",
+          "why_wrong": "professor 是大学教授"
+        }
+      ],
+      "grading": [
+        "head teacher",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她去年升任校长。用 head teacher 写一句英文。",
+      "answer": "She was promoted to head teacher last year.",
+      "distractors": [],
+      "grading": [
+        "promoted to head teacher",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
