@@ -1,0 +1,136 @@
+{
+  "headword": "exam",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她下周有三场「考试」。表示正式的学校测验用哪个词？",
+      "answer": "exam",
+      "distractors": [
+        {
+          "word": "paper",
+          "why_wrong": "paper 指某科试卷，不指整场"
+        },
+        {
+          "word": "test",
+          "why_wrong": "test 规模更小更日常"
+        },
+        {
+          "word": "class",
+          "why_wrong": "class 是课"
+        }
+      ],
+      "grading": [
+        "是否答出 exam",
+        "three exams",
+        "考试义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He failed the entrance ____ twice.",
+      "answer": "exam",
+      "distractors": [
+        {
+          "word": "paper",
+          "why_wrong": "entrance paper 指入学试卷"
+        },
+        {
+          "word": "test",
+          "why_wrong": "entrance test 也可，但此处考 exam"
+        },
+        {
+          "word": "class",
+          "why_wrong": "entrance class 搭配错误"
+        }
+      ],
+      "grading": [
+        "entrance exam 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说自己下个月要参加资格考试。用 exam 写一句英文。",
+      "answer": "I am taking a professional exam next month.",
+      "distractors": [],
+      "grading": [
+        "使用 exam",
+        "take an exam",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他上周五做了眼睛「检查」。表示医疗检查用哪个词？",
+      "answer": "exam",
+      "distractors": [
+        {
+          "word": "test",
+          "why_wrong": "eye test 也可，但医疗检查常用 exam"
+        },
+        {
+          "word": "check",
+          "why_wrong": "check 需说 check-up"
+        },
+        {
+          "word": "paper",
+          "why_wrong": "paper 与检查无关"
+        }
+      ],
+      "grading": [
+        "是否答出 exam",
+        "an eye exam",
+        "检查义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He had an eye ____ last Friday.",
+      "answer": "exam",
+      "distractors": [
+        {
+          "word": "paper",
+          "why_wrong": "eye paper 搭配错误"
+        },
+        {
+          "word": "check",
+          "why_wrong": "eye check 说法少见"
+        },
+        {
+          "word": "class",
+          "why_wrong": "eye class 搭配错误"
+        }
+      ],
+      "grading": [
+        "an eye exam",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说医生给你做了快速体检。用 exam 写一句英文。",
+      "answer": "The doctor gave me a quick medical exam.",
+      "distractors": [],
+      "grading": [
+        "使用 exam",
+        "a medical exam",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

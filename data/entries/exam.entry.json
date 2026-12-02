@@ -1,0 +1,170 @@
+{
+  "headword": "exam",
+  "pos_forms": [
+    {
+      "form": "exams",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪɡˈzæm/",
+    "amE": "/ɪɡˈzæm/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "education and learning",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a formal test of knowledge, taken at school or for a qualification",
+      "definition_zh": "考试（学校或资格认证的正式测验）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "take an exam",
+          "pass an exam",
+          "fail an exam",
+          "sit an exam"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She has three exams next week.",
+          "zh": "她下周有三场考试。",
+          "context": "学校"
+        },
+        {
+          "en": "He failed the entrance exam twice.",
+          "zh": "他入学考试挂了两次。",
+          "context": "教育"
+        }
+      ],
+      "chunks": [
+        "take an exam",
+        "pass an exam",
+        "fail an exam",
+        "sit an exam",
+        "an entrance exam"
+      ],
+      "translation_type": "近义词",
+      "note": "exam 是英式常用词，指正式考试（take/sit an exam）；test 规模小、更日常（a spelling test）；英式里“某科试卷”说 paper。",
+      "memory": {
+        "core_image": "考场门口贴着座位号的那张纸。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a medical check of part of your body",
+      "definition_zh": "（身体）检查（医生对某部位的检查）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a medical exam",
+          "an eye exam",
+          "a dental exam"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He had an eye exam last Friday.",
+          "zh": "他上周五做了眼睛检查。",
+          "context": "医疗"
+        },
+        {
+          "en": "The doctor gave her a quick exam and sent her home.",
+          "zh": "医生简单检查后让她回家了。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "a medical exam",
+        "an eye exam",
+        "a dental exam",
+        "a physical exam"
+      ],
+      "translation_type": "近义词",
+      "note": "身体的检查也可说 exam（an eye exam, a medical exam），完整说法是 examination；体检美式常说 physical。",
+      "memory": {
+        "core_image": "诊室里医生举着小灯看喉咙。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一张卷子、一支笔、一个计时器。",
+    "mnemonic": {
+      "text": "exam 是 examination 的口语缩略：ex-（彻底）+ amen（检验）→ 彻底检验：考试、体检。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "test",
+        "examination",
+        "assessment"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "entrance exam",
+        "final exam"
+      ],
+      "derivatives": [
+        "exams",
+        "examine",
+        "examination"
+      ],
+      "root_affix": "拉丁 examinare（称量、检验）"
+    },
+    "contrast": [
+      {
+        "with": "paper",
+        "sense_id": "s1",
+        "distinction": "exam 指整场考试（take an exam）；paper 在英式英语里指那一份试卷或某科考试（the history paper）。说“下周有两场考试”用 exams。",
+        "l1_interference": "*I have two papers next week, one in history and one in maths.*（想说两场考试）-> I have two exams next week, one in history and one in maths."
+      },
+      {
+        "with": "test",
+        "sense_id": "s1",
+        "distinction": "exam 是正式、规模大的考试，有成绩与资格（take an exam）；test 规模小、更日常（a spelling test, a driving test），也可指各种检测。",
+        "l1_interference": "*She passed the driving exam on her first try.*（驾照考试固定说法）-> She passed the driving test on her first try."
+      },
+      {
+        "with": "check-up",
+        "sense_id": "s2",
+        "distinction": "exam 指医生对某个部位的具体检查（an eye exam, a medical exam）；check-up 指常规全面体检（an annual check-up），不针对单一部位。",
+        "l1_interference": "*He had a check-up on his eyes last Friday.*（单一部位）-> He had an eye exam last Friday."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+2+3+4+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

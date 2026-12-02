@@ -1,0 +1,163 @@
+{
+  "headword": "waiter",
+  "pos_forms": [
+    {
+      "form": "waiters",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈweɪtə(r)/",
+    "amE": "/ˈweɪtər/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "jobs and work",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a man whose job is to bring food and drinks to tables in a restaurant",
+      "definition_zh": "（男）服务员、侍者（餐厅端菜送饮料的人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a waiter in a restaurant",
+          "ask the waiter",
+          "the waiter brought"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The waiter brought us the wrong dish.",
+          "zh": "服务员给我们上错了菜。",
+          "context": "餐厅"
+        },
+        {
+          "en": "He worked as a waiter while at college.",
+          "zh": "他上大学时做服务员。",
+          "context": "兼职"
+        }
+      ],
+      "chunks": [
+        "the waiter brought",
+        "ask the waiter",
+        "work as a waiter"
+      ],
+      "translation_type": "近义词",
+      "note": "waiter 传统上指男性服务员，女性用 waitress；美式英语用性别中立的 server，服务与点单两性都适用。",
+      "memory": {
+        "core_image": "一手托三只盘子、穿过餐厅的那个人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person employed to serve food and drink to people in a hotel or at an event",
+      "definition_zh": "（酒店、宴会上的）侍应、服务人员",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a wine waiter",
+          "a silver waiter",
+          "waiters at the wedding"
+        ]
+      },
+      "examples": [
+        {
+          "en": "A wine waiter came over with the list.",
+          "zh": "一位斟酒侍者拿着酒单走过来。",
+          "context": "餐厅"
+        },
+        {
+          "en": "Waiters moved among the guests with trays.",
+          "zh": "侍者端着托盘在宾客间穿梭。",
+          "context": "宴会"
+        }
+      ],
+      "chunks": [
+        "a wine waiter",
+        "waiters at the wedding",
+        "a waiter in a hotel"
+      ],
+      "translation_type": "近义词",
+      "note": "酒店、宴会里的服务人员也叫 waiter（a wine waiter 专管斟酒）；这类岗位常按职责细分，不限于“端盘子”。",
+      "memory": {
+        "core_image": "宴会厅里托着香槟绕行的那一排人。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "站在桌边等客人开口的那个人。",
+    "mnemonic": {
+      "text": "wait（等候、侍候）+ -er（人）→ 在桌边等着招呼客人的人：服务员。female 形式是 waitress。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "server",
+        "waitress",
+        "steward"
+      ],
+      "antonyms": [
+        "customer",
+        "guest"
+      ],
+      "hyponyms": [
+        "wine waiter",
+        "head waiter"
+      ],
+      "derivatives": [
+        "waiters",
+        "waitress",
+        "wait"
+      ],
+      "root_affix": "古法语 waitier（看守、侍候）"
+    },
+    "contrast": [
+      {
+        "with": "server",
+        "sense_id": "s1",
+        "distinction": "waiter 是英式常见说法，传统上指男性，女性用 waitress；server 是美式说法，性别中立，任何性别的餐厅服务员都能用。",
+        "l1_interference": "*The waitress brought our food, and the waitress asked if we needed anything.*（美式中性说法）-> The server brought our food and asked if we needed anything."
+      },
+      {
+        "with": "host",
+        "sense_id": "s2",
+        "distinction": "waiter 负责点单、上菜；host 在餐厅门口迎客、安排座位，不端菜。两者在餐厅里是不同岗位。",
+        "l1_interference": "*The waiter at the door showed us to a table and then went back to the front.*（门口迎客）-> The host at the door showed us to a table and then went back to the front."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+2+3+4+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

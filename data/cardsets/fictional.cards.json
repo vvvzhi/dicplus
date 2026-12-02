@@ -1,0 +1,136 @@
+{
+  "headword": "fictional",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "福尔摩斯住在伦敦一个「虚构」的地址。表示作品设定用哪个词？",
+      "answer": "fictional",
+      "distractors": [
+        {
+          "word": "imaginary",
+          "why_wrong": "imaginary 指脑中虚构，不一定有作品"
+        },
+        {
+          "word": "fictitious",
+          "why_wrong": "fictitious 常指编造骗人的"
+        },
+        {
+          "word": "unreal",
+          "why_wrong": "unreal 多表“不真实感”"
+        }
+      ],
+      "grading": [
+        "是否答出 fictional",
+        "a fictional address",
+        "虚构义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The town in the novel is entirely ____.",
+      "answer": "fictional",
+      "distractors": [
+        {
+          "word": "imaginary",
+          "why_wrong": "imaginary 不专指小说设定"
+        },
+        {
+          "word": "fictitious",
+          "why_wrong": "fictitious 带“伪造”意味"
+        },
+        {
+          "word": "unreal",
+          "why_wrong": "unreal 搭配不自然"
+        }
+      ],
+      "grading": [
+        "entirely fictional",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这个人物完全是作者编出来的。用 fictional 写一句英文。",
+      "answer": "The character is entirely fictional; no such person ever lived.",
+      "distractors": [],
+      "grading": [
+        "使用 fictional",
+        "entirely fictional",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她在大学教「小说」写作。表示虚构文学体裁用哪个词？",
+      "answer": "fictional",
+      "distractors": [
+        {
+          "word": "imaginary",
+          "why_wrong": "imaginary 不指体裁"
+        },
+        {
+          "word": "fictitious",
+          "why_wrong": "fictitious 带贬义"
+        },
+        {
+          "word": "novel",
+          "why_wrong": "novel 是可数名词“小说”"
+        }
+      ],
+      "grading": [
+        "是否答出 fictional",
+        "fictional writing",
+        "小说体裁义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The line between ____ and factual writing is often blurred.",
+      "answer": "fictional",
+      "distractors": [
+        {
+          "word": "imaginary",
+          "why_wrong": "imaginary writing 搭配不成立"
+        },
+        {
+          "word": "fictitious",
+          "why_wrong": "fictitious writing 带贬义"
+        },
+        {
+          "word": "novel",
+          "why_wrong": "novel writing 搭配不自然"
+        }
+      ],
+      "grading": [
+        "fictional writing 搭配",
+        "文学批评语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这门课讲虚构作品的叙事手法。用 fictional 写一句英文。",
+      "answer": "The course looks at narrative techniques in fictional works.",
+      "distractors": [],
+      "grading": [
+        "使用 fictional",
+        "fictional works",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

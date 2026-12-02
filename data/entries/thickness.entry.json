@@ -1,0 +1,154 @@
+{
+  "headword": "thickness",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈθɪknəs/",
+    "amE": "/ˈθɪknəs/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "size and measurement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the distance between the two opposite sides of something",
+      "definition_zh": "厚度（物体两面的距离）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数/不可数",
+        "colligation": [
+          "the thickness of the wall",
+          "ten centimetres in thickness",
+          "double thickness"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The wall is about twenty centimetres in thickness.",
+          "zh": "这堵墙大约二十厘米厚。",
+          "context": "建筑"
+        },
+        {
+          "en": "Measure the thickness of the glass before you cut.",
+          "zh": "裁之前先量玻璃的厚度。",
+          "context": "装修"
+        }
+      ],
+      "chunks": [
+        "the thickness of the wall",
+        "in thickness",
+        "double thickness"
+      ],
+      "translation_type": "近义词",
+      "note": "thickness 是物体的“厚度”（the thickness of the wall）；density 是“密度”，consistency 是液体的“稠度”。",
+      "memory": {
+        "core_image": "游标卡尺夹住那块钢板。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the state of being thick, or a layer of something",
+      "definition_zh": "（毛发、植被的）浓密；（物质）厚厚的一层",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "the thickness of her hair",
+          "a thickness of dust",
+          "in the thickness of the forest"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I was struck by the thickness of her hair.",
+          "zh": "她头发的浓密让我吃了一惊。",
+          "context": "日常"
+        },
+        {
+          "en": "A thickness of dust covered every shelf.",
+          "zh": "每层架子上都积了厚厚一层灰。",
+          "context": "居家"
+        }
+      ],
+      "chunks": [
+        "the thickness of her hair",
+        "a thickness of dust",
+        "the thickness of the forest"
+      ],
+      "translation_type": "近义词",
+      "note": "thickness 还可指毛发、树丛的“浓密”或灰尘的“厚厚一层”，这类抽象用法不能换成 consistency。",
+      "memory": {
+        "core_image": "梳子插进头发里就看不见齿。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "两块面之间的距离，用尺子量出来。",
+    "mnemonic": {
+      "text": "thick（厚的）+ -ness（名词）→ 厚的程度：厚度。同族 thicken、thickly。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "width",
+        "depth",
+        "density"
+      ],
+      "antonyms": [
+        "thinness"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "thick",
+        "thicken",
+        "thickly"
+      ],
+      "root_affix": "古英语 þicce（厚的）"
+    },
+    "contrast": [
+      {
+        "with": "consistency",
+        "sense_id": "s1",
+        "distinction": "thickness 是物体的“厚度”（the thickness of the wall）或毛发浓密；consistency 是液体、糊状物的“稠度”（the consistency of the sauce）。一个量固体，一个说流动性。",
+        "l1_interference": "*Add water until the sauce reaches the right thickness.*（想说稠度）-> Add water until the sauce reaches the right consistency."
+      },
+      {
+        "with": "density",
+        "sense_id": "s2",
+        "distinction": "thickness 讲“厚”或“浓密”的直观程度；density 是“密度”，单位体积内的质量或数量（population density），是测量值不是观感。",
+        "l1_interference": "*The thickness of the population in the city centre is very high.*（想说人口密度）-> The density of the population in the city centre is very high."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 2,
+      "spelling": 5,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.4,
+      "initial_difficulty": 4.3,
+      "derivation": "mean=(5+2+5+4+3+3)/6=3.67 → D0=1+0.9×3.67=4.30；S0=2.5×e^(-0.35×1.67)=1.40d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

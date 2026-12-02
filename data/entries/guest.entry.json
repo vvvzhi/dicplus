@@ -1,0 +1,216 @@
+{
+  "headword": "guest",
+  "pos_forms": [
+    {
+      "form": "guests",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɡest/",
+    "amE": "/ɡest/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "social relations",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a person invited to your home or to an event",
+      "definition_zh": "客人、宾客（受邀到家里或参加活动的人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "invite guests",
+          "a guest at the wedding",
+          "house guest"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We are having guests for dinner tonight.",
+          "zh": "今晚我们有客人来吃饭。",
+          "context": "家庭"
+        },
+        {
+          "en": "She was the only guest who arrived on time.",
+          "zh": "她是唯一准时到的客人。",
+          "context": "宴会"
+        }
+      ],
+      "chunks": [
+        "invite guests",
+        "a guest at the wedding",
+        "house guest",
+        "be my guest"
+      ],
+      "translation_type": "近义词",
+      "note": "guest 是受邀而来的客人（邀请在先）；customer 是付费购买的顾客，visitor 是来访者，三者身份不同。",
+      "memory": {
+        "core_image": "门口被迎进来、外套被接过去的那个人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person staying at a hotel or eating in a restaurant",
+      "definition_zh": "（酒店）住客、（餐厅）客人（服务业的礼貌称呼）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "hotel guests",
+          "guests at the hotel",
+          "a guest room"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Hotel guests can use the pool for free.",
+          "zh": "酒店住客可免费使用泳池。",
+          "context": "旅行"
+        },
+        {
+          "en": "The restaurant treats every guest like family.",
+          "zh": "这家餐厅把每位客人都当家人。",
+          "context": "餐饮"
+        }
+      ],
+      "chunks": [
+        "hotel guests",
+        "a guest room",
+        "guests at the hotel"
+      ],
+      "translation_type": "近义词",
+      "note": "酒店、餐厅把顾客称 guest 是礼貌用语，不强调买卖关系；说“住客”用 hotel guest，不说 *hotel customer*。",
+      "memory": {
+        "core_image": "前台递出的那张房卡。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a famous person who appears on a show or at an event",
+      "definition_zh": "（节目、活动的）嘉宾、特邀来宾",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a guest on the show",
+          "guest speaker",
+          "special guest"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She was a guest on the show last night.",
+          "zh": "她昨晚是节目的嘉宾。",
+          "context": "电视"
+        },
+        {
+          "en": "The guest speaker talked about climate policy.",
+          "zh": "特邀演讲者讲了气候政策。",
+          "context": "会议"
+        }
+      ],
+      "chunks": [
+        "a guest on the show",
+        "guest speaker",
+        "special guest"
+      ],
+      "translation_type": "近义词",
+      "note": "媒体、会议里 guest 指“嘉宾”（a guest on the show, guest speaker），是受邀出场的人，与“付费顾客”无关。",
+      "memory": {
+        "core_image": "演播室里坐在主持人右边的那把椅子。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "被请进门、坐在主位旁边的人。",
+    "mnemonic": {
+      "text": "guest 与 host 同源（古印欧语“陌生人、客人”）：host 请客，guest 做客。be my guest = 请便。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "visitor",
+        "caller",
+        "patron"
+      ],
+      "antonyms": [
+        "host",
+        "owner"
+      ],
+      "hyponyms": [
+        "house guest",
+        "guest speaker"
+      ],
+      "derivatives": [
+        "guests",
+        "guesthouse"
+      ],
+      "root_affix": "古诺斯语 gestr（陌生人、客人）"
+    },
+    "contrast": [
+      {
+        "with": "customer",
+        "sense_id": "s2",
+        "distinction": "hotel、餐厅把顾客称 guest 是礼貌用语，带“受招待”意味；customer 强调付费购买关系。酒店住客说 hotel guest，不说 hotel customer。",
+        "l1_interference": "*The hotel treats every customer like family.*（酒店住客）-> The hotel treats every guest like family."
+      },
+      {
+        "with": "visitor",
+        "sense_id": "s1",
+        "distinction": "guest 是“受邀而来、被招待”的人；visitor 只是“来访者”，可能是参观、探视、公务，不一定受招待。",
+        "l1_interference": "*We had visitors for dinner, so I cooked all afternoon.*（受邀吃饭）-> We had guests for dinner, so I cooked all afternoon."
+      },
+      {
+        "with": "host",
+        "sense_id": "s1",
+        "distinction": "guest 是做客的一方；host 是请客、招待的一方。同一个晚宴，主人是 host，来客是 guest。",
+        "l1_interference": "*As the guest, she welcomed everyone at the door and took their coats.*（想说主人）-> As the host, she welcomed everyone at the door and took their coats."
+      },
+      {
+        "with": "host",
+        "sense_id": "s3",
+        "distinction": "节目里 guest 是受邀出场的嘉宾（a guest on the show）；host 是主持节目的人。嘉宾接受采访，主持人提问。",
+        "l1_interference": "*She was the host on the show last night, answering questions about her new film.*（接受采访）-> She was a guest on the show last night, answering questions about her new film."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+2+3+4+3+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

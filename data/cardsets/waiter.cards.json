@@ -1,0 +1,136 @@
+{
+  "headword": "waiter",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「服务员」给我们上错了菜。表示男侍者用哪个词？",
+      "answer": "waiter",
+      "distractors": [
+        {
+          "word": "server",
+          "why_wrong": "server 是美式中性说法"
+        },
+        {
+          "word": "host",
+          "why_wrong": "host 是门口领位"
+        },
+        {
+          "word": "customer",
+          "why_wrong": "customer 是顾客"
+        }
+      ],
+      "grading": [
+        "是否答出 waiter",
+        "the waiter brought",
+        "侍者义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He worked as a ____ while at college.",
+      "answer": "waiter",
+      "distractors": [
+        {
+          "word": "server",
+          "why_wrong": "server 也可，但此处考英式 waiter"
+        },
+        {
+          "word": "host",
+          "why_wrong": "host 指领位员"
+        },
+        {
+          "word": "customer",
+          "why_wrong": "customer 是顾客"
+        }
+      ],
+      "grading": [
+        "work as a waiter",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说那家餐厅的服务员很周到。用 waiter 写一句英文。",
+      "answer": "The waiter at that restaurant was very attentive.",
+      "distractors": [],
+      "grading": [
+        "使用 waiter",
+        "the waiter was",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "一位「斟酒侍者」拿着酒单走过来。表示酒店宴会的服务人员用哪个词？",
+      "answer": "waiter",
+      "distractors": [
+        {
+          "word": "host",
+          "why_wrong": "host 是领位员"
+        },
+        {
+          "word": "customer",
+          "why_wrong": "customer 是顾客"
+        },
+        {
+          "word": "guest",
+          "why_wrong": "guest 是宾客"
+        }
+      ],
+      "grading": [
+        "是否答出 waiter",
+        "a wine waiter",
+        "侍应义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ moved among the guests with trays.",
+      "answer": "Waiters",
+      "distractors": [
+        {
+          "word": "Hosts",
+          "why_wrong": "hosts 在门口迎客"
+        },
+        {
+          "word": "Guests",
+          "why_wrong": "guests 是宾客"
+        },
+        {
+          "word": "Customers",
+          "why_wrong": "customers 是顾客"
+        }
+      ],
+      "grading": [
+        "Waiters 复数",
+        "宴会语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说婚宴上有很多侍者。用 waiter 写一句英文。",
+      "answer": "There were twenty waiters at the wedding.",
+      "distractors": [],
+      "grading": [
+        "使用 waiters",
+        "at the wedding",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

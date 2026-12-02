@@ -1,0 +1,136 @@
+{
+  "headword": "thickness",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这堵墙大约二十厘米「厚」。表示物体两面距离用哪个词？",
+      "answer": "thickness",
+      "distractors": [
+        {
+          "word": "consistency",
+          "why_wrong": "consistency 指液体稠度"
+        },
+        {
+          "word": "density",
+          "why_wrong": "density 指密度"
+        },
+        {
+          "word": "width",
+          "why_wrong": "width 指宽度"
+        }
+      ],
+      "grading": [
+        "是否答出 thickness",
+        "in thickness 搭配",
+        "厚度义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The wall is about twenty centimetres in ____.",
+      "answer": "thickness",
+      "distractors": [
+        {
+          "word": "consistency",
+          "why_wrong": "in consistency 语义不符"
+        },
+        {
+          "word": "density",
+          "why_wrong": "in density 搭配不成立"
+        },
+        {
+          "word": "width",
+          "why_wrong": "in width 指宽度"
+        }
+      ],
+      "grading": [
+        "in thickness 搭配",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这块玻璃厚五毫米。用 thickness 写一句英文。",
+      "answer": "The glass has a thickness of five millimetres.",
+      "distractors": [],
+      "grading": [
+        "使用 thickness",
+        "a thickness of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "每层架子上都积了「厚厚一层」灰。表示厚厚一层用哪个词？",
+      "answer": "thickness",
+      "distractors": [
+        {
+          "word": "consistency",
+          "why_wrong": "consistency 指稠度"
+        },
+        {
+          "word": "density",
+          "why_wrong": "density 指密度"
+        },
+        {
+          "word": "layer",
+          "why_wrong": "layer 是“层”，需搭配"
+        }
+      ],
+      "grading": [
+        "是否答出 thickness",
+        "a thickness of dust",
+        "厚层义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "A ____ of dust covered every shelf.",
+      "answer": "thickness",
+      "distractors": [
+        {
+          "word": "consistency",
+          "why_wrong": "a consistency of dust 搭配不成立"
+        },
+        {
+          "word": "density",
+          "why_wrong": "a density of dust 语义不符"
+        },
+        {
+          "word": "layer",
+          "why_wrong": "a layer of dust 更常见，但此处考 thickness"
+        }
+      ],
+      "grading": [
+        "a thickness of dust",
+        "名词用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她头发很浓密。用 thickness 写一句英文。",
+      "answer": "I was struck by the thickness of her hair.",
+      "distractors": [],
+      "grading": [
+        "使用 thickness",
+        "the thickness of her hair",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

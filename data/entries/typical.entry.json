@@ -1,0 +1,157 @@
+{
+  "headword": "typical",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈtɪpɪkl/",
+    "amE": "/ˈtɪpɪkl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "having the usual qualities of a particular kind of person or thing",
+      "definition_zh": "典型的、有代表性的（具备该类事物的通常特征）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "a typical example",
+          "be typical of",
+          "typical British weather"
+        ]
+      },
+      "examples": [
+        {
+          "en": "This is a typical example of his early work.",
+          "zh": "这是他早期作品的典型例子。",
+          "context": "艺术"
+        },
+        {
+          "en": "The pub is typical of the area: dark wood and open fires.",
+          "zh": "这家酒馆很有当地特色：深色木饰加壁炉。",
+          "context": "旅行"
+        }
+      ],
+      "chunks": [
+        "a typical example",
+        "be typical of",
+        "typical British weather",
+        "a typical day"
+      ],
+      "translation_type": "近义词",
+      "note": "typical 指“具有该类特征、有代表性”（be typical of），讲特征；average 讲数值上的中等水平，ordinary 讲不特别。",
+      "memory": {
+        "core_image": "标本盒里贴着标签的那一只。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "happening in the usual way; behaving as you would expect",
+      "definition_zh": "一贯如此的、不出所料的（按老样子）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "typical of sb to do",
+          "it is typical of sb",
+          "typically"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It was typical of him to forget the keys.",
+          "zh": "忘带钥匙，这很像他。",
+          "context": "日常"
+        },
+        {
+          "en": "Typical! The bus is late again.",
+          "zh": "又是这样！公交又晚了。",
+          "context": "口语"
+        }
+      ],
+      "chunks": [
+        "typical of sb to do",
+        "it is typical of sb",
+        "Typical!"
+      ],
+      "translation_type": "近义词",
+      "note": "typical of sb 常带轻微抱怨语气（It was typical of him to forget），说“真像他的作风”。单独说 Typical! 是口语感叹。",
+      "memory": {
+        "core_image": "又一次踩点冲进会议室的那个人。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一整类东西里最标准的那一个。",
+    "mnemonic": {
+      "text": "type（类型）+ -ical（……的）→ 符合这一类型的：典型的。be typical of = 是……的典型。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "characteristic",
+        "representative",
+        "average"
+      ],
+      "antonyms": [
+        "atypical",
+        "unusual",
+        "exceptional"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "typically",
+        "atypical",
+        "type"
+      ],
+      "root_affix": "希腊 typos（印记、模型）"
+    },
+    "contrast": [
+      {
+        "with": "average",
+        "sense_id": "s1",
+        "distinction": "typical 讲“具有该类特征、有代表性”（typical of the area）；average 讲数值上的中等水平（above average）。一个是特征，一个是数字。",
+        "l1_interference": "*This pub is average of the area, with dark wood and open fires.*（想说典型）-> This pub is typical of the area, with dark wood and open fires."
+      },
+      {
+        "with": "unusual",
+        "sense_id": "s2",
+        "distinction": "typical 表“一贯如此、不出所料”；unusual 表“不寻常、少见”，是直接对立面。",
+        "l1_interference": "*It was unusual of him to forget the keys; he always does.*（想说很像他）-> It was typical of him to forget the keys; he always does."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+1+4+3+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

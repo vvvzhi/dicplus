@@ -1,0 +1,136 @@
+{
+  "headword": "typical",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这是他早期作品的「典型」例子。表示有代表性用哪个词？",
+      "answer": "typical",
+      "distractors": [
+        {
+          "word": "average",
+          "why_wrong": "average 指数值上中等水平"
+        },
+        {
+          "word": "ordinary",
+          "why_wrong": "ordinary 指不特别"
+        },
+        {
+          "word": "usual",
+          "why_wrong": "usual 指某人一贯如此"
+        }
+      ],
+      "grading": [
+        "是否答出 typical",
+        "a typical example",
+        "典型义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The pub is ____ of the area: dark wood and open fires.",
+      "answer": "typical",
+      "distractors": [
+        {
+          "word": "average",
+          "why_wrong": "average of the area 搭配不成立"
+        },
+        {
+          "word": "ordinary",
+          "why_wrong": "ordinary of 搭配不成立"
+        },
+        {
+          "word": "usual",
+          "why_wrong": "usual of 搭配不成立"
+        }
+      ],
+      "grading": [
+        "be typical of 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这天气很符合当地特点。用 typical 写一句英文。",
+      "answer": "Rain in July is typical of this region.",
+      "distractors": [],
+      "grading": [
+        "使用 typical",
+        "be typical of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "忘带钥匙，这很「像他」。表示一贯如此、不出所料用哪个词？",
+      "answer": "typical",
+      "distractors": [
+        {
+          "word": "usual",
+          "why_wrong": "usual 也可，但 typical of sb 更地道"
+        },
+        {
+          "word": "normal",
+          "why_wrong": "normal 指符合常态"
+        },
+        {
+          "word": "ordinary",
+          "why_wrong": "ordinary 指不特别"
+        }
+      ],
+      "grading": [
+        "是否答出 typical",
+        "typical of sb",
+        "惯常义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "It was ____ of him to forget the keys.",
+      "answer": "typical",
+      "distractors": [
+        {
+          "word": "usual",
+          "why_wrong": "usual of him 搭配不成立"
+        },
+        {
+          "word": "normal",
+          "why_wrong": "normal of him 搭配不自然"
+        },
+        {
+          "word": "ordinary",
+          "why_wrong": "ordinary of him 搭配错误"
+        }
+      ],
+      "grading": [
+        "typical of sb to do",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：公交又晚点，你抱怨“真是一贯如此”。用 typical 写一句英文。",
+      "answer": "Typical! The bus is late again.",
+      "distractors": [],
+      "grading": [
+        "使用 Typical!",
+        "口语感叹",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "headword": "major",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "交通是这座城市的「大」问题。表示重大、主要用哪个词？",
+      "answer": "major",
+      "distractors": [
+        {
+          "word": "minor",
+          "why_wrong": "minor 指轻微、次要"
+        },
+        {
+          "word": "big",
+          "why_wrong": "big 讲尺寸体积"
+        },
+        {
+          "word": "great",
+          "why_wrong": "great 多讲程度好"
+        }
+      ],
+      "grading": [
+        "是否答出 major",
+        "a major problem",
+        "重大义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The film had a ____ influence on my generation.",
+      "answer": "major",
+      "distractors": [
+        {
+          "word": "big",
+          "why_wrong": "a big influence 也可，但此处考 major"
+        },
+        {
+          "word": "minor",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "large",
+          "why_wrong": "a large influence 搭配不自然"
+        }
+      ],
+      "grading": [
+        "a major influence",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这次改版是重大变化。用 major 写一句英文。",
+      "answer": "The redesign brings major changes to the app.",
+      "distractors": [],
+      "grading": [
+        "使用 major",
+        "major changes",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他的膝盖需要做「大」手术。表示手术严重程度用哪个词？",
+      "answer": "major",
+      "distractors": [
+        {
+          "word": "big",
+          "why_wrong": "big surgery 搭配不成立"
+        },
+        {
+          "word": "serious",
+          "why_wrong": "serious 泛指严重，不如 major 专业"
+        },
+        {
+          "word": "minor",
+          "why_wrong": "minor surgery 是“小手术”"
+        }
+      ],
+      "grading": [
+        "是否答出 major",
+        "major surgery 搭配",
+        "大手术义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She is recovering from a ____ operation.",
+      "answer": "major",
+      "distractors": [
+        {
+          "word": "big",
+          "why_wrong": "a big operation 搭配不自然"
+        },
+        {
+          "word": "serious",
+          "why_wrong": "a serious operation 也可，但固定说法是 major"
+        },
+        {
+          "word": "minor",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "a major operation",
+        "医疗语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说爷爷去年做了一次大手术。用 major 写一句英文。",
+      "answer": "My grandfather had major surgery last year.",
+      "distractors": [],
+      "grading": [
+        "使用 major",
+        "major surgery",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "她的「主修专业」是计算机科学。表示大学主修用哪个词？",
+      "answer": "major",
+      "distractors": [
+        {
+          "word": "minor",
+          "why_wrong": "minor 是辅修专业"
+        },
+        {
+          "word": "subject",
+          "why_wrong": "subject 泛指科目"
+        },
+        {
+          "word": "degree",
+          "why_wrong": "degree 指学位"
+        }
+      ],
+      "grading": [
+        "是否答出 major",
+        "her major is",
+        "主修义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He changed his ____ in his second year.",
+      "answer": "major",
+      "distractors": [
+        {
+          "word": "minor",
+          "why_wrong": "changed his minor 指换辅修"
+        },
+        {
+          "word": "subject",
+          "why_wrong": "subject 搭配也可，但美式说 major"
+        },
+        {
+          "word": "degree",
+          "why_wrong": "changed his degree 语义不符"
+        }
+      ],
+      "grading": [
+        "change your major",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说自己主修历史、辅修经济。用 major 写一句英文。",
+      "answer": "I major in history and have a minor in economics.",
+      "distractors": [],
+      "grading": [
+        "使用 major",
+        "major in",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

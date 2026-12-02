@@ -1,0 +1,157 @@
+{
+  "headword": "fictional",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈfɪkʃənl/",
+    "amE": "/ˈfɪkʃənl/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "literature and art",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "existing only in stories or films, not in real life",
+      "definition_zh": "虚构的、小说影视里的（故事设定，现实中不存在）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "a fictional character",
+          "a fictional town",
+          "purely fictional"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Sherlock Holmes lives at a fictional address in London.",
+          "zh": "福尔摩斯住在伦敦一个虚构的地址。",
+          "context": "文学"
+        },
+        {
+          "en": "The town in the novel is entirely fictional.",
+          "zh": "小说里的小镇完全是虚构的。",
+          "context": "阅读"
+        }
+      ],
+      "chunks": [
+        "a fictional character",
+        "a fictional town",
+        "purely fictional",
+        "a fictional world"
+      ],
+      "translation_type": "近义词",
+      "note": "fictional 指作品里的虚构设定（a fictional town）；imaginary 指某人脑中虚构、不真实（an imaginary friend）；fictitious 多指伪造的假信息。",
+      "memory": {
+        "core_image": "地图册上没有、小说里却画得很细的那座城。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "relating to stories and novels as a type of writing",
+      "definition_zh": "小说的、虚构文学的（与纪实相对）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "fictional writing",
+          "a fictional narrative",
+          "fictional works"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She teaches fictional writing at the university.",
+          "zh": "她在大学教小说写作。",
+          "context": "教育"
+        },
+        {
+          "en": "The line between fictional and factual writing is often blurred.",
+          "zh": "小说与纪实写作的界线常常模糊。",
+          "context": "文学批评"
+        }
+      ],
+      "chunks": [
+        "fictional writing",
+        "a fictional narrative",
+        "fictional works"
+      ],
+      "translation_type": "近义词",
+      "note": "说“小说类作品”用 fiction 或 fictional works；fictional writing 指虚构文学这一体裁，不是“假的写作”。",
+      "memory": {
+        "core_image": "书架上一整排标着“小说”的标签。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "纸上搭出来、现实里找不到的世界。",
+    "mnemonic": {
+      "text": "fiction（虚构、小说）+ -al（……的）→ 属于虚构作品的。同族 fictitious 偏“伪造的”。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "made-up",
+        "invented",
+        "imaginary"
+      ],
+      "antonyms": [
+        "real",
+        "factual",
+        "true"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "fiction",
+        "fictionalize",
+        "non-fiction"
+      ],
+      "root_affix": "拉丁 fingere（捏造、塑造）"
+    },
+    "contrast": [
+      {
+        "with": "imaginary",
+        "sense_id": "s1",
+        "distinction": "fictional 是“作品设定的虚构”（a fictional town），有作者、有文本；imaginary 是“某人脑中虚构、不真实”（an imaginary illness），不一定有作品。",
+        "l1_interference": "*The town in the novel is entirely imaginary.*（小说设定）-> The town in the novel is entirely fictional."
+      },
+      {
+        "with": "fictitious",
+        "sense_id": "s2",
+        "distinction": "fictional 是中性的“虚构作品设定”；fictitious 常带“编造来骗人的”意味（a fictitious name, fictitious invoice），偏负面。",
+        "l1_interference": "*He gave the police a fictional name and address.*（想骗人）-> He gave the police a fictitious name and address."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4,
+      "derivation": "mean=(5+1+5+3+4+2)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

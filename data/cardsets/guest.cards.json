@@ -1,0 +1,201 @@
+{
+  "headword": "guest",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "今晚我们有「客人」来吃饭。表示受邀来访的人用哪个词？",
+      "answer": "guest",
+      "distractors": [
+        {
+          "word": "customer",
+          "why_wrong": "customer 是付费顾客"
+        },
+        {
+          "word": "visitor",
+          "why_wrong": "visitor 只是来访者，不一定受招待"
+        },
+        {
+          "word": "host",
+          "why_wrong": "host 是主人"
+        }
+      ],
+      "grading": [
+        "是否答出 guest",
+        "have guests for dinner",
+        "客人的义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She was the only ____ who arrived on time.",
+      "answer": "guest",
+      "distractors": [
+        {
+          "word": "customer",
+          "why_wrong": "customer 是付费顾客"
+        },
+        {
+          "word": "visitor",
+          "why_wrong": "visitor 不一定受邀"
+        },
+        {
+          "word": "host",
+          "why_wrong": "host 是主人"
+        }
+      ],
+      "grading": [
+        "the only guest",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说周末家里有客人来。用 guest 写一句英文。",
+      "answer": "We have guests staying with us this weekend.",
+      "distractors": [],
+      "grading": [
+        "使用 guests",
+        "guests staying",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "酒店「住客」可免费使用泳池。表示受招待的顾客用哪个词？",
+      "answer": "guest",
+      "distractors": [
+        {
+          "word": "customer",
+          "why_wrong": "hotel customer 不如 hotel guest 礼貌"
+        },
+        {
+          "word": "visitor",
+          "why_wrong": "visitor 不指住客"
+        },
+        {
+          "word": "client",
+          "why_wrong": "client 指专业服务委托人"
+        }
+      ],
+      "grading": [
+        "是否答出 guest",
+        "hotel guests",
+        "住客义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Hotel ____ can use the pool for free.",
+      "answer": "guests",
+      "distractors": [
+        {
+          "word": "customers",
+          "why_wrong": "hotel customers 搭配不礼貌"
+        },
+        {
+          "word": "visitors",
+          "why_wrong": "visitors 不指住客"
+        },
+        {
+          "word": "clients",
+          "why_wrong": "clients 指委托人"
+        }
+      ],
+      "grading": [
+        "hotel guests 搭配",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这家餐厅把客人当家人。用 guest 写一句英文。",
+      "answer": "The restaurant treats every guest like family.",
+      "distractors": [],
+      "grading": [
+        "使用 guest",
+        "treat sb like family",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "她昨晚是节目的「嘉宾」。表示受邀出场的人用哪个词？",
+      "answer": "guest",
+      "distractors": [
+        {
+          "word": "host",
+          "why_wrong": "host 是主持人"
+        },
+        {
+          "word": "visitor",
+          "why_wrong": "visitor 不指嘉宾"
+        },
+        {
+          "word": "customer",
+          "why_wrong": "customer 是顾客"
+        }
+      ],
+      "grading": [
+        "是否答出 guest",
+        "a guest on the show",
+        "嘉宾义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The ____ speaker talked about climate policy.",
+      "answer": "guest",
+      "distractors": [
+        {
+          "word": "host",
+          "why_wrong": "host speaker 搭配错误"
+        },
+        {
+          "word": "visitor",
+          "why_wrong": "visitor speaker 搭配错误"
+        },
+        {
+          "word": "customer",
+          "why_wrong": "customer speaker 语义不符"
+        }
+      ],
+      "grading": [
+        "guest speaker 搭配",
+        "名词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说下周会有一位特邀演讲者。用 guest 写一句英文。",
+      "answer": "We will have a guest speaker from the ministry next week.",
+      "distractors": [],
+      "grading": [
+        "使用 guest",
+        "guest speaker",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

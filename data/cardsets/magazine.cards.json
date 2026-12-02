@@ -1,0 +1,201 @@
+{
+  "headword": "magazine",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她给一本月「刊」写长篇特稿。表示图文期刊用哪个词？",
+      "answer": "magazine",
+      "distractors": [
+        {
+          "word": "newspaper",
+          "why_wrong": "newspaper 多为日报，讲时事"
+        },
+        {
+          "word": "journal",
+          "why_wrong": "journal 是学术期刊"
+        },
+        {
+          "word": "book",
+          "why_wrong": "book 是书，不定期"
+        }
+      ],
+      "grading": [
+        "是否答出 magazine",
+        "a monthly magazine",
+        "期刊义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I read about it in a travel ____.",
+      "answer": "magazine",
+      "distractors": [
+        {
+          "word": "newspaper",
+          "why_wrong": "travel newspaper 搭配少见"
+        },
+        {
+          "word": "journal",
+          "why_wrong": "travel journal 多指旅行日记"
+        },
+        {
+          "word": "book",
+          "why_wrong": "in a travel book 也可，但此处考 magazine"
+        }
+      ],
+      "grading": [
+        "in a magazine",
+        "名词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说自己在时尚杂志工作。用 magazine 写一句英文。",
+      "answer": "I work for a fashion magazine in Shanghai.",
+      "distractors": [],
+      "grading": [
+        "使用 magazine",
+        "a fashion magazine",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他卸下空「弹匣」重新装弹。表示装子弹的部件用哪个词？",
+      "answer": "magazine",
+      "distractors": [
+        {
+          "word": "bullet",
+          "why_wrong": "bullet 是子弹本身"
+        },
+        {
+          "word": "gun",
+          "why_wrong": "gun 是枪"
+        },
+        {
+          "word": "trigger",
+          "why_wrong": "trigger 是扳机"
+        }
+      ],
+      "grading": [
+        "是否答出 magazine",
+        "an empty magazine",
+        "弹匣义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He dropped the empty ____ and reloaded.",
+      "answer": "magazine",
+      "distractors": [
+        {
+          "word": "bullet",
+          "why_wrong": "empty bullet 指空弹壳"
+        },
+        {
+          "word": "trigger",
+          "why_wrong": "trigger 不能 drop 后 reload"
+        },
+        {
+          "word": "gun",
+          "why_wrong": "gun 是整支枪"
+        }
+      ],
+      "grading": [
+        "an empty magazine",
+        "军事语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这支步枪的弹匣能装十发。用 magazine 写一句英文。",
+      "answer": "The rifle holds a magazine of ten rounds.",
+      "distractors": [],
+      "grading": [
+        "使用 magazine",
+        "a magazine of ten rounds",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「火药库」被迁到了营地之外。表示存放弹药的场所用哪个词？",
+      "answer": "magazine",
+      "distractors": [
+        {
+          "word": "bullet",
+          "why_wrong": "bullet 是子弹"
+        },
+        {
+          "word": "store",
+          "why_wrong": "store 是泛指商店"
+        },
+        {
+          "word": "camp",
+          "why_wrong": "camp 是营地"
+        }
+      ],
+      "grading": [
+        "是否答出 magazine",
+        "a powder magazine",
+        "弹药库义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The powder ____ was moved away from the camp.",
+      "answer": "magazine",
+      "distractors": [
+        {
+          "word": "store",
+          "why_wrong": "powder store 说法少见"
+        },
+        {
+          "word": "camp",
+          "why_wrong": "powder camp 搭配错误"
+        },
+        {
+          "word": "bullet",
+          "why_wrong": "powder bullet 搭配错误"
+        }
+      ],
+      "grading": [
+        "a powder magazine",
+        "历史军事语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说弹药库爆炸毁掉了补给。用 magazine 写一句英文。",
+      "answer": "An explosion at the magazine destroyed the supplies.",
+      "distractors": [],
+      "grading": [
+        "使用 magazine",
+        "at the magazine",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
