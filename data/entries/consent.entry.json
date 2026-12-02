@@ -1,0 +1,177 @@
+{
+  "headword": "consent",
+  "pos_forms": [
+    {
+      "form": "consented",
+      "tag": "past"
+    },
+    {
+      "form": "consented",
+      "tag": "pp"
+    },
+    {
+      "form": "consenting",
+      "tag": "ing"
+    },
+    {
+      "form": "consents",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kənˈsent/",
+    "amE": "/kənˈsent/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "law and entitlement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "official permission for something to happen, given by someone with the right to give it",
+      "definition_zh": "同意、准许（有权者作出的正式许可）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "without my consent",
+          "parental consent",
+          "written consent",
+          "consent form"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The surgery cannot go ahead without your consent.",
+          "zh": "没有你的同意，手术不能进行。",
+          "context": "医疗"
+        },
+        {
+          "en": "Children under 16 need parental consent.",
+          "zh": "16 岁以下需要家长同意。",
+          "context": "规定"
+        }
+      ],
+      "chunks": [
+        "without my consent",
+        "parental consent",
+        "written consent",
+        "consent form"
+      ],
+      "translation_type": "近义词",
+      "note": "consent 是“有权者给出的正式许可”，常带权力关系（parental consent, without my consent）；permission 更日常、更宽（ask permission to leave）；agreement 是“看法一致”。",
+      "memory": {
+        "core_image": "签字栏上那一笔。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to agree to something being done, especially by giving formal permission",
+      "definition_zh": "同意、准许（对某件事表示许可）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "consent to sth",
+          "consent to do",
+          "refuse to consent"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Her parents consented to the trip.",
+          "zh": "她父母同意了这次旅行。",
+          "context": "家庭"
+        },
+        {
+          "en": "He refused to consent to the search.",
+          "zh": "他拒不同意搜查。",
+          "context": "法律"
+        }
+      ],
+      "chunks": [
+        "consent to sth",
+        "consent to do",
+        "refuse to consent"
+      ],
+      "translation_type": "近义词",
+      "note": "consent 作动词只接 to（consent to the search），不能直接接宾语说 *consent the search*；agree 可接 to / with / that，范围更广。",
+      "memory": {
+        "core_image": "点头之后，把名字写上。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一份表格，签字栏写着“我同意”。",
+    "mnemonic": {
+      "text": "con-（共同）+ sent（拉丁 sentire：感觉、认为）→ 一起认为可以：同意。同族 sense、sentence、assent（赞同）——都是“感觉、判断”的家族。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "permission",
+        "approval",
+        "assent"
+      ],
+      "antonyms": [
+        "refusal",
+        "objection"
+      ],
+      "hyponyms": [
+        "parental consent",
+        "informed consent"
+      ],
+      "derivatives": [
+        "consenting",
+        "consensual",
+        "consensus"
+      ],
+      "root_affix": "拉丁 consentire（一致同意）"
+    },
+    "contrast": [
+      {
+        "with": "agreement",
+        "sense_id": "s1",
+        "distinction": "consent 是“有权者准许某事发生”，含权力关系（parental consent, without my consent）；agreement 是“双方看法相同”（in agreement with sb）。医生要的是 consent，谈判要的是 agreement。",
+        "l1_interference": "*The surgeon needs your agreement before the operation.*（说手术同意书）-> The surgeon needs your consent before the operation."
+      },
+      {
+        "with": "agreement",
+        "sense_id": "s2",
+        "distinction": "consent to sth 是“准许某事被做”（consent to the search），主语是有权者；agree to sth 是“接受某个提议”，双方地位更平等（agree to the terms）。",
+        "l1_interference": "*Her parents agreed the trip without asking any questions.*（说准许）-> Her parents consented to the trip without asking any questions."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4,
+      "derivation": "mean=(4+2+5+3+4+2)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

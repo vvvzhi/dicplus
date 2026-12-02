@@ -1,0 +1,136 @@
+{
+  "headword": "remaining",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「剩下」的座位半价出售。表示放在名词前的剩余用哪个词？",
+      "answer": "remaining",
+      "distractors": [
+        {
+          "word": "left",
+          "why_wrong": "left 只能后置或作表语"
+        },
+        {
+          "word": "rest",
+          "why_wrong": "rest 是名词，需接 of"
+        },
+        {
+          "word": "last",
+          "why_wrong": "last 指最后一个"
+        }
+      ],
+      "grading": [
+        "是否答出 remaining",
+        "the remaining seats",
+        "剩余义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ seats sell at half price.",
+      "answer": "remaining",
+      "distractors": [
+        {
+          "word": "left",
+          "why_wrong": "left 不能前置修饰名词"
+        },
+        {
+          "word": "rest",
+          "why_wrong": "rest 需接 of"
+        },
+        {
+          "word": "last",
+          "why_wrong": "语义不同"
+        }
+      ],
+      "grading": [
+        "the remaining seats",
+        "前置定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说你们把剩余的预算花在了培训上。用 remaining 写一句英文。",
+      "answer": "We spent the remaining budget on training.",
+      "distractors": [],
+      "grading": [
+        "使用 remaining",
+        "the remaining budget",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「余下」的问题下周解决。表示尚待处理的事项用哪个词？",
+      "answer": "remaining",
+      "distractors": [
+        {
+          "word": "left",
+          "why_wrong": "left 不能前置"
+        },
+        {
+          "word": "rest",
+          "why_wrong": "rest 需接 of"
+        },
+        {
+          "word": "other",
+          "why_wrong": "other 指别的，不含剩余"
+        }
+      ],
+      "grading": [
+        "是否答出 remaining",
+        "the remaining issues",
+        "待办义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ____ issues will be settled next week.",
+      "answer": "remaining",
+      "distractors": [
+        {
+          "word": "left",
+          "why_wrong": "left 不能前置"
+        },
+        {
+          "word": "rest",
+          "why_wrong": "rest 需接 of"
+        },
+        {
+          "word": "other",
+          "why_wrong": "语义不同"
+        }
+      ],
+      "grading": [
+        "the remaining issues",
+        "前置定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说签字前还有两个问题要答复。用 remaining 写一句英文。",
+      "answer": "Two remaining questions need answers before we sign.",
+      "distractors": [],
+      "grading": [
+        "使用 remaining",
+        "remaining questions",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

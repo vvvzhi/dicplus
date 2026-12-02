@@ -1,0 +1,155 @@
+{
+  "headword": "remaining",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/rɪˈmeɪnɪŋ/",
+    "amE": "/rɪˈmeɪnɪŋ/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "quantity and amount",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "still present or available after the rest has been used or has gone",
+      "definition_zh": "剩余的、剩下的（放在名词前，指还没用完的那部分）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "n/a",
+        "colligation": [
+          "the remaining time",
+          "the remaining seats",
+          "the remaining budget"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The remaining seats sell at half price.",
+          "zh": "剩下的座位半价出售。",
+          "context": "售票"
+        },
+        {
+          "en": "We spent the remaining budget on training.",
+          "zh": "我们把剩余的预算花在了培训上。",
+          "context": "财务"
+        }
+      ],
+      "chunks": [
+        "the remaining time",
+        "the remaining seats",
+        "the remaining budget"
+      ],
+      "translation_type": "近义词",
+      "note": "remaining 只能放在名词前（the remaining time）；left 只能后置或作表语（no time left）。两者意思相同，位置不能互换。",
+      "memory": {
+        "core_image": "盘子里没动的那几块。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "still to be dealt with or settled, out of a set of matters",
+      "definition_zh": "（事项）尚待处理的、余下的",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "n/a",
+        "colligation": [
+          "the remaining issues",
+          "the remaining questions",
+          "remaining concerns"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The remaining issues will be settled next week.",
+          "zh": "余下的问题下周解决。",
+          "context": "会议"
+        },
+        {
+          "en": "Two remaining questions need answers before we sign.",
+          "zh": "签字前还有两个问题要答复。",
+          "context": "谈判"
+        }
+      ],
+      "chunks": [
+        "the remaining issues",
+        "the remaining questions",
+        "remaining concerns"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项的对象是“待办事项”，中文说“余下的、剩下的问题”；left 不能这样前置。outstanding 也指“未解决的”，但更强调“悬而未决”。",
+      "memory": {
+        "core_image": "清单上还没打勾的那几行。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一摞文件里最后那几张。",
+    "mnemonic": {
+      "text": "remain（留下、剩下）+ -ing（形容词）→ 剩下的。remain 的名词形是 remains（遗迹）；注意 remaining 只作定语，不能作表语说 *The seats are remaining*。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "left",
+        "residual",
+        "outstanding"
+      ],
+      "antonyms": [
+        "used up",
+        "spent"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "remain",
+        "remains",
+        "remainder"
+      ],
+      "root_affix": "拉丁 remanere（留在后面）"
+    },
+    "contrast": [
+      {
+        "with": "left",
+        "sense_id": "s1",
+        "distinction": "remaining 只能前置修饰名词（the remaining time, the remaining seats）；left 只能后置或作表语（no time left, what is left）。两者意思一样，位置不能互换。",
+        "l1_interference": "*We only have left time for one question.*（想说剩下的时间）-> We only have the remaining time for one question."
+      },
+      {
+        "with": "rest",
+        "sense_id": "s2",
+        "distinction": "remaining 是形容词，必须带名词（the remaining issues）；the rest 是名词短语，用 of 连接（the rest of the issues），后面不加名词时单独说 the rest。",
+        "l1_interference": "*The remaining of the issues will be settled next week.*（想说其余问题）-> The remaining issues will be settled next week."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(4+1+5+3+4+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

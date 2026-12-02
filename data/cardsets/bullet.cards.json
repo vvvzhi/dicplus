@@ -1,0 +1,136 @@
+{
+  "headword": "bullet",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "墙上全是「弹」孔。表示从枪里射出的金属弹头用哪个词？",
+      "answer": "bullet",
+      "distractors": [
+        {
+          "word": "magazine",
+          "why_wrong": "magazine 指弹匣"
+        },
+        {
+          "word": "shell",
+          "why_wrong": "shell 指炮弹或弹壳"
+        },
+        {
+          "word": "gun",
+          "why_wrong": "gun 指枪"
+        }
+      ],
+      "grading": [
+        "是否答出 bullet",
+        "bullet holes",
+        "子弹义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The wall was full of ____ holes.",
+      "answer": "bullet",
+      "distractors": [
+        {
+          "word": "magazine",
+          "why_wrong": "magazine holes 不成立"
+        },
+        {
+          "word": "shell",
+          "why_wrong": "shell holes 指炮弹坑"
+        },
+        {
+          "word": "gun",
+          "why_wrong": "gun holes 不成立"
+        }
+      ],
+      "grading": [
+        "bullet holes",
+        "名词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他因腿部枪伤接受治疗。用 bullet 写一句英文。",
+      "answer": "He was treated for a bullet wound to the leg.",
+      "distractors": [],
+      "grading": [
+        "使用 bullet",
+        "a bullet wound",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "幻灯片控制在五个「要点」以内。表示列表前的圆点符号用哪个词？",
+      "answer": "bullet",
+      "distractors": [
+        {
+          "word": "magazine",
+          "why_wrong": "magazine 与排版无关"
+        },
+        {
+          "word": "point",
+          "why_wrong": "point 只是“点”，不含符号"
+        },
+        {
+          "word": "number",
+          "why_wrong": "number 指编号"
+        }
+      ],
+      "grading": [
+        "是否答出 bullet",
+        "bullet points",
+        "项目符号义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Keep the slides to five ____ points.",
+      "answer": "bullet",
+      "distractors": [
+        {
+          "word": "magazine",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "number",
+          "why_wrong": "number points 不成立"
+        },
+        {
+          "word": "dot",
+          "why_wrong": "dot points 英式也用，但此处考 bullet"
+        }
+      ],
+      "grading": [
+        "bullet points",
+        "排版术语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说步骤用项目符号列表。用 bullet 写一句英文。",
+      "answer": "Use a bulleted list for the steps.",
+      "distractors": [],
+      "grading": [
+        "使用 bulleted",
+        "a bulleted list",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

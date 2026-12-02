@@ -1,0 +1,136 @@
+{
+  "headword": "asterisk",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "带「星号」的项目是选做的。表示文字里的 * 符号用哪个词？",
+      "answer": "asterisk",
+      "distractors": [
+        {
+          "word": "star",
+          "why_wrong": "star 指五角星图形"
+        },
+        {
+          "word": "bullet",
+          "why_wrong": "bullet 指列表圆点"
+        },
+        {
+          "word": "symbol",
+          "why_wrong": "symbol 太泛"
+        }
+      ],
+      "grading": [
+        "是否答出 asterisk",
+        "an asterisk",
+        "星号义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Items marked with an ____ are optional.",
+      "answer": "asterisk",
+      "distractors": [
+        {
+          "word": "star",
+          "why_wrong": "with a star 语感不符"
+        },
+        {
+          "word": "bullet",
+          "why_wrong": "bullet 指圆点"
+        },
+        {
+          "word": "symbol",
+          "why_wrong": "symbol 语义太宽泛，不指具体符号"
+        }
+      ],
+      "grading": [
+        "an asterisk",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说在必填项旁边打星号。用 asterisk 写一句英文。",
+      "answer": "Put an asterisk next to the compulsory fields.",
+      "distractors": [],
+      "grading": [
+        "使用 asterisk",
+        "next to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "那些数字「打」了星号，表示是估算值。表示用 * 标出用哪个词？",
+      "answer": "asterisked",
+      "distractors": [
+        {
+          "word": "starred",
+          "why_wrong": "starred 指主演或加星"
+        },
+        {
+          "word": "marked",
+          "why_wrong": "marked 太泛"
+        },
+        {
+          "word": "bulleted",
+          "why_wrong": "bulleted 指加圆点"
+        }
+      ],
+      "grading": [
+        "是否答出 asterisked",
+        "asterisked figures",
+        "打星号义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The figures were ____ to show they were estimates.",
+      "answer": "asterisked",
+      "distractors": [
+        {
+          "word": "starred",
+          "why_wrong": "starred 多指主演"
+        },
+        {
+          "word": "marked",
+          "why_wrong": "marked 缺具体符号"
+        },
+        {
+          "word": "bulleted",
+          "why_wrong": "bulleted 指圆点"
+        }
+      ],
+      "grading": [
+        "asterisked",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说看不清的项目打个星号。用 asterisk 写一句英文。",
+      "answer": "Asterisk the items you cannot read.",
+      "distractors": [],
+      "grading": [
+        "使用 Asterisk",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

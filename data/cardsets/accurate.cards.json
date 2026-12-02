@@ -1,0 +1,136 @@
+{
+  "headword": "accurate",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "决定之前我们需要「准确」的数字。表示贴近真实用哪个词？",
+      "answer": "accurate",
+      "distractors": [
+        {
+          "word": "correct",
+          "why_wrong": "correct 指对错，不讲精确度"
+        },
+        {
+          "word": "precise",
+          "why_wrong": "precise 强调精细到小数点"
+        },
+        {
+          "word": "true",
+          "why_wrong": "true 指真实，不修饰数字"
+        }
+      ],
+      "grading": [
+        "是否答出 accurate",
+        "accurate figures",
+        "准确义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We need ____ figures before we decide.",
+      "answer": "accurate",
+      "distractors": [
+        {
+          "word": "correct",
+          "why_wrong": "correct figures 也可，但不讲精确度"
+        },
+        {
+          "word": "precise",
+          "why_wrong": "precise 强调精细，语感不同"
+        },
+        {
+          "word": "true",
+          "why_wrong": "true figures 语感不符"
+        }
+      ],
+      "grading": [
+        "accurate figures",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她对那人的描述准确得惊人。用 accurate 写一句英文。",
+      "answer": "Her description of the man was remarkably accurate.",
+      "distractors": [],
+      "grading": [
+        "使用 accurate",
+        "an accurate description",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他第一枪就「精准」命中。表示命中目标用哪个词？",
+      "answer": "accurate",
+      "distractors": [
+        {
+          "word": "precise",
+          "why_wrong": "precise 指动作精细，不强调命中"
+        },
+        {
+          "word": "correct",
+          "why_wrong": "correct 不用于射击命中"
+        },
+        {
+          "word": "sharp",
+          "why_wrong": "sharp 指锋利或敏锐"
+        }
+      ],
+      "grading": [
+        "是否答出 accurate",
+        "an accurate shot",
+        "精准义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "His first shot was deadly ____.",
+      "answer": "accurate",
+      "distractors": [
+        {
+          "word": "precise",
+          "why_wrong": "precise shot 搭配少见"
+        },
+        {
+          "word": "correct",
+          "why_wrong": "correct shot 不成立"
+        },
+        {
+          "word": "sharp",
+          "why_wrong": "sharp 不表命中"
+        }
+      ],
+      "grading": [
+        "deadly accurate",
+        "固定搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这支球队以传球精准著称。用 accurate 写一句英文。",
+      "answer": "The team is known for accurate passing.",
+      "distractors": [],
+      "grading": [
+        "使用 accurate",
+        "accurate passing",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

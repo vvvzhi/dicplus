@@ -1,0 +1,155 @@
+{
+  "headword": "asterisk",
+  "pos_forms": [
+    {
+      "form": "asterisks",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈæstərɪsk/",
+    "amE": "/ˈæstərɪsk/"
+  },
+  "frequency": {
+    "band": "beyond",
+    "cefr": "C1"
+  },
+  "semantic_field": "writing and symbols",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the star-shaped symbol * used in writing to mark a note or a footnote",
+      "definition_zh": "星号（* 这个符号，用于标注或脚注）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "mark with an asterisk",
+          "an asterisk beside",
+          "asterisked items"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Items marked with an asterisk are optional.",
+          "zh": "带星号的项目是选做的。",
+          "context": "表单"
+        },
+        {
+          "en": "Put an asterisk next to the compulsory fields.",
+          "zh": "在必填项旁边打星号。",
+          "context": "软件"
+        }
+      ],
+      "chunks": [
+        "mark with an asterisk",
+        "an asterisk beside",
+        "asterisked items"
+      ],
+      "translation_type": "近义词",
+      "note": "asterisk 是文字里的星号 *（mark it with an asterisk）；star 是五角星这种图形（a five-star hotel）。中文“星号”对应 asterisk，“星星”对应 star。",
+      "memory": {
+        "core_image": "表格右上角那个小小的 *。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to mark a word or figure with the symbol *",
+      "definition_zh": "给……打星号（用 * 标出）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "asterisk a word",
+          "asterisked figures",
+          "be asterisked"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The figures were asterisked to show they were estimates.",
+          "zh": "那些数字打了星号，表示是估算值。",
+          "context": "报告"
+        },
+        {
+          "en": "Asterisk the items you cannot read.",
+          "zh": "看不清的项目打个星号。",
+          "context": "校对"
+        }
+      ],
+      "chunks": [
+        "asterisk a word",
+        "asterisked figures",
+        "be asterisked"
+      ],
+      "translation_type": "近义词",
+      "note": "作动词时常用被动（be asterisked）或分词作定语（asterisked items）；中文说“打星号”，不能用 star 代替。",
+      "memory": {
+        "core_image": "红笔在数字右上角补一个小小的 *。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "文字右上角那个小小的星。",
+    "mnemonic": {
+      "text": "aster（希腊 aster：星）+ -isk（小）→ 小星星：星号。同族 asteroid（小行星）、astronomy、disaster（星位不正→灾）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "star",
+        "symbol"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "asterisks",
+        "asterisked"
+      ],
+      "root_affix": "希腊 aster（星）"
+    },
+    "contrast": [
+      {
+        "with": "star",
+        "sense_id": "s1",
+        "distinction": "asterisk 是文字里的星号符号（mark it with an asterisk, *）；star 是五角星这类图形（a five-star hotel, a star on the flag）。中文“星号”对应 asterisk，“星星”对应 star。",
+        "l1_interference": "*Mark the compulsory fields with a star.*（想说打星号）-> Mark the compulsory fields with an asterisk."
+      },
+      {
+        "with": "star",
+        "sense_id": "s2",
+        "distinction": "动词“打星号”用 asterisk（asterisk the items）；star 作动词是“主演”（star in a film）或“用星标出”（美式也用 star，但技术文档统一用 asterisk）。",
+        "l1_interference": "*Star the items you cannot read.*（校对时打星号）-> Asterisk the items you cannot read."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 4,
+      "spelling": 5,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.17,
+      "initial_difficulty": 4.75,
+      "derivation": "mean=(6+4+6+4+3+2)/6=4.17 → D0=1+0.9×4.17=4.75；S0=2.5×e^(-0.35×2.17)=1.17d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

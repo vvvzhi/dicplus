@@ -1,0 +1,201 @@
+{
+  "headword": "compound",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "水是氢和氧的「化合物」。表示不同元素化合成的物质用哪个词？",
+      "answer": "compound",
+      "distractors": [
+        {
+          "word": "element",
+          "why_wrong": "element 指单一元素"
+        },
+        {
+          "word": "mixture",
+          "why_wrong": "mixture 指混合但未化合"
+        },
+        {
+          "word": "substance",
+          "why_wrong": "substance 太泛"
+        }
+      ],
+      "grading": [
+        "是否答出 compound",
+        "a compound of",
+        "化合物义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Water is a ____ of hydrogen and oxygen.",
+      "answer": "compound",
+      "distractors": [
+        {
+          "word": "element",
+          "why_wrong": "element of 语义相反"
+        },
+        {
+          "word": "mixture",
+          "why_wrong": "mixture 指物理混合"
+        },
+        {
+          "word": "substance",
+          "why_wrong": "a substance of 搭配不自然"
+        }
+      ],
+      "grading": [
+        "a compound of",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说实验室检测土壤中的有机化合物。用 compound 写一句英文。",
+      "answer": "The lab tests for organic compounds in the soil.",
+      "distractors": [],
+      "grading": [
+        "使用 compounds",
+        "organic compounds",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "bedroom 是个「复合词」。表示两个词合成的词用哪个词？",
+      "answer": "compound",
+      "distractors": [
+        {
+          "word": "element",
+          "why_wrong": "element 是化学元素"
+        },
+        {
+          "word": "phrase",
+          "why_wrong": "phrase 指词组，不是词"
+        },
+        {
+          "word": "syllable",
+          "why_wrong": "syllable 指音节"
+        }
+      ],
+      "grading": [
+        "是否答出 compound",
+        "a compound noun",
+        "复合词义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "“Bedroom” is a ____ noun.",
+      "answer": "compound",
+      "distractors": [
+        {
+          "word": "element",
+          "why_wrong": "an element noun 不成立"
+        },
+        {
+          "word": "phrase",
+          "why_wrong": "a phrase noun 不成立"
+        },
+        {
+          "word": "simple",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "compound noun",
+        "语法术语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说英语很爱用复合名词。用 compound 写一句英文。",
+      "answer": "English loves compound nouns.",
+      "distractors": [],
+      "grading": [
+        "使用 compound",
+        "compound nouns",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "恶劣天气让延误「雪上加霜」。表示使问题加剧用哪个词？",
+      "answer": "compounded",
+      "distractors": [
+        {
+          "word": "worsened",
+          "why_wrong": "worsened 更中性，也正确"
+        },
+        {
+          "word": "increased",
+          "why_wrong": "increased 指数量增加"
+        },
+        {
+          "word": "added",
+          "why_wrong": "added 搭配不对"
+        }
+      ],
+      "grading": [
+        "是否答出 compounded",
+        "compound the problem",
+        "加剧义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Bad weather ____ the delays.",
+      "answer": "compounded",
+      "distractors": [
+        {
+          "word": "worsened",
+          "why_wrong": "worsened 也可，但此处考 compound"
+        },
+        {
+          "word": "increased",
+          "why_wrong": "increased 指数量"
+        },
+        {
+          "word": "added",
+          "why_wrong": "added 搭配错误"
+        }
+      ],
+      "grading": [
+        "compounded",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说这个错误又被第二个错误加剧了。用 compound 写一句英文。",
+      "answer": "The error was compounded by a second mistake.",
+      "distractors": [],
+      "grading": [
+        "使用 compounded",
+        "be compounded by",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

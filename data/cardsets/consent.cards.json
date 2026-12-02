@@ -1,0 +1,136 @@
+{
+  "headword": "consent",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "没有你的「同意」，手术不能进行。表示有权者的正式许可用哪个词？",
+      "answer": "consent",
+      "distractors": [
+        {
+          "word": "agreement",
+          "why_wrong": "agreement 指看法一致"
+        },
+        {
+          "word": "permission",
+          "why_wrong": "permission 更日常，此处偏正式"
+        },
+        {
+          "word": "approval",
+          "why_wrong": "approval 指批准，主语多为机构"
+        }
+      ],
+      "grading": [
+        "是否答出 consent",
+        "without my consent",
+        "许可义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The surgery cannot go ahead without your ____.",
+      "answer": "consent",
+      "distractors": [
+        {
+          "word": "agreement",
+          "why_wrong": "without your agreement 语感不对"
+        },
+        {
+          "word": "permission",
+          "why_wrong": "permission 更口语，此处用 consent"
+        },
+        {
+          "word": "approval",
+          "why_wrong": "approval 多指机构批准"
+        }
+      ],
+      "grading": [
+        "without your consent",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说 16 岁以下需要家长同意。用 consent 写一句英文。",
+      "answer": "Children under 16 need parental consent.",
+      "distractors": [],
+      "grading": [
+        "使用 consent",
+        "parental consent",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她父母「同意」了这次旅行。表示对某事表示许可用哪个词？",
+      "answer": "consented",
+      "distractors": [
+        {
+          "word": "agreed",
+          "why_wrong": "agreed 需接 to，且不含权力关系"
+        },
+        {
+          "word": "approved",
+          "why_wrong": "approved 及物，不接 to"
+        },
+        {
+          "word": "allowed",
+          "why_wrong": "allowed 结构不同"
+        }
+      ],
+      "grading": [
+        "是否答出 consented",
+        "consent to sth",
+        "准许义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Her parents ____ to the trip.",
+      "answer": "consented",
+      "distractors": [
+        {
+          "word": "agreed",
+          "why_wrong": "agreed to 也可，但不含权力关系"
+        },
+        {
+          "word": "approved",
+          "why_wrong": "approved to 不成立"
+        },
+        {
+          "word": "allowed",
+          "why_wrong": "allowed to 结构不同"
+        }
+      ],
+      "grading": [
+        "consented to",
+        "不及物动词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他拒不同意搜查。用 consent 写一句英文。",
+      "answer": "He refused to consent to the search.",
+      "distractors": [],
+      "grading": [
+        "使用 consent",
+        "refuse to consent to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

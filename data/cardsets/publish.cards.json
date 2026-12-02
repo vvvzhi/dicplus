@@ -1,0 +1,201 @@
+{
+  "headword": "publish",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这部小说于 1998 年「出版」。表示书刊面世发行用哪个词？",
+      "answer": "publish",
+      "distractors": [
+        {
+          "word": "print",
+          "why_wrong": "print 只指印刷工序"
+        },
+        {
+          "word": "issue",
+          "why_wrong": "issue 多用于证件、声明"
+        },
+        {
+          "word": "bring out",
+          "why_wrong": "bring out 更口语，指推出上市"
+        }
+      ],
+      "grading": [
+        "是否答出 publish",
+        "publish a book",
+        "出版义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The novel was ____ in 1998.",
+      "answer": "published",
+      "distractors": [
+        {
+          "word": "printed",
+          "why_wrong": "printed 只指印刷"
+        },
+        {
+          "word": "issued",
+          "why_wrong": "issued 多指签发"
+        },
+        {
+          "word": "brought out",
+          "why_wrong": "更口语，此处用 published"
+        }
+      ],
+      "grading": [
+        "published",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你问对方的下一本集子由谁出版。用 publish 写一句英文。",
+      "answer": "Who is publishing her next collection?",
+      "distractors": [],
+      "grading": [
+        "使用 publishing",
+        "publish a collection",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "该团队在三月「发表」了研究结果。表示正式见刊发表用哪个词？",
+      "answer": "publish",
+      "distractors": [
+        {
+          "word": "release",
+          "why_wrong": "release 指放出、发行"
+        },
+        {
+          "word": "put out",
+          "why_wrong": "put out 偏新闻口语"
+        },
+        {
+          "word": "issue",
+          "why_wrong": "issue 多用于证件"
+        }
+      ],
+      "grading": [
+        "是否答出 publish",
+        "publish findings",
+        "发表义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The team ____ its findings in March.",
+      "answer": "published",
+      "distractors": [
+        {
+          "word": "released",
+          "why_wrong": "released 偏“放出”"
+        },
+        {
+          "word": "put out",
+          "why_wrong": "时态不符且偏口语"
+        },
+        {
+          "word": "issued",
+          "why_wrong": "issued findings 搭配少见"
+        }
+      ],
+      "grading": [
+        "published",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这些数据是在没有预告的情况下公布的。用 publish 写一句英文。",
+      "answer": "The figures were published without warning.",
+      "distractors": [],
+      "grading": [
+        "使用 published",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "她每周在博客上「发」两篇文章。表示在网上发布内容用哪个词？",
+      "answer": "publishes",
+      "distractors": [
+        {
+          "word": "prints",
+          "why_wrong": "prints 指印刷"
+        },
+        {
+          "word": "issues",
+          "why_wrong": "issues 多指签发"
+        },
+        {
+          "word": "posts",
+          "why_wrong": "posts 更口语，也可但此处考 publish"
+        }
+      ],
+      "grading": [
+        "是否答出 publishes",
+        "publish on her blog",
+        "网上发布义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "She ____ two articles a week on her blog.",
+      "answer": "publishes",
+      "distractors": [
+        {
+          "word": "prints",
+          "why_wrong": "prints 指印刷"
+        },
+        {
+          "word": "issues",
+          "why_wrong": "搭配不自然"
+        },
+        {
+          "word": "posts",
+          "why_wrong": "posts 更口语"
+        }
+      ],
+      "grading": [
+        "publishes",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说视频中午发布到了频道上。用 publish 写一句英文。",
+      "answer": "The video was published to the channel at noon.",
+      "distractors": [],
+      "grading": [
+        "使用 published",
+        "publish to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

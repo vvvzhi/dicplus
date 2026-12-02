@@ -1,0 +1,136 @@
+{
+  "headword": "coin",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她把一「枚硬币」投进铁罐里。表示金属小圆片货币用哪个词？",
+      "answer": "coin",
+      "distractors": [
+        {
+          "word": "change",
+          "why_wrong": "change 指零钱，不可数"
+        },
+        {
+          "word": "cash",
+          "why_wrong": "cash 是现金总称"
+        },
+        {
+          "word": "note",
+          "why_wrong": "note 指纸币"
+        }
+      ],
+      "grading": [
+        "是否答出 coin",
+        "可数",
+        "硬币义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She dropped a ____ into the tin.",
+      "answer": "coin",
+      "distractors": [
+        {
+          "word": "change",
+          "why_wrong": "a change 指一次变化"
+        },
+        {
+          "word": "cash",
+          "why_wrong": "a cash 不成立"
+        },
+        {
+          "word": "note",
+          "why_wrong": "a note 指纸币或便条"
+        }
+      ],
+      "grading": [
+        "a coin",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他们抛硬币决定谁先来。用 coin 写一句英文。",
+      "answer": "They tossed a coin to decide who went first.",
+      "distractors": [],
+      "grading": [
+        "使用 coin",
+        "toss a coin",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "“博客”这个词最早是谁「造」的？表示创造新词用哪个词？",
+      "answer": "coined",
+      "distractors": [
+        {
+          "word": "invented",
+          "why_wrong": "invent 多用于实物"
+        },
+        {
+          "word": "created",
+          "why_wrong": "created 太泛"
+        },
+        {
+          "word": "made",
+          "why_wrong": "made 太泛"
+        }
+      ],
+      "grading": [
+        "是否答出 coined",
+        "coin a term",
+        "造词义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Who first ____ the term “blog”?",
+      "answer": "coined",
+      "distractors": [
+        {
+          "word": "invented",
+          "why_wrong": "invented the term 也可，但造词用 coined 更准"
+        },
+        {
+          "word": "created",
+          "why_wrong": "created 太泛"
+        },
+        {
+          "word": "built",
+          "why_wrong": "built 搭配错误"
+        }
+      ],
+      "grading": [
+        "coined",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她造了一个流传开来的说法。用 coin 写一句英文。",
+      "answer": "She coined a phrase that stuck.",
+      "distractors": [],
+      "grading": [
+        "使用 coined",
+        "coin a phrase",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

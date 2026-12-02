@@ -1,0 +1,165 @@
+{
+  "headword": "accurate",
+  "pos_forms": [
+    {
+      "form": "more accurate",
+      "tag": "comp"
+    },
+    {
+      "form": "most accurate",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈækjərət/",
+    "amE": "/ˈækjərət/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "giving facts that are true in every detail, with nothing added or left out",
+      "definition_zh": "准确的、精确的（细节与事实完全吻合）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "n/a",
+        "colligation": [
+          "accurate figures",
+          "an accurate description",
+          "accurate to within"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We need accurate figures before we decide.",
+          "zh": "决定之前我们需要准确的数字。",
+          "context": "商务"
+        },
+        {
+          "en": "Her description of the man was remarkably accurate.",
+          "zh": "她对那人的描述准确得惊人。",
+          "context": "调查"
+        }
+      ],
+      "chunks": [
+        "accurate figures",
+        "an accurate description",
+        "accurate to within"
+      ],
+      "translation_type": "近义词",
+      "note": "accurate 讲“贴近真实”的程度（accurate figures, an accurate description）；correct 是“对错”二分（the correct answer）；precise 强调“精细到小数点”（precise measurements）。",
+      "memory": {
+        "core_image": "标尺上的刻度正好对齐。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "able to hit or reach exactly the point aimed at",
+      "definition_zh": "（射击、投掷）精准的、命中目标的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "n/a",
+        "colligation": [
+          "an accurate shot",
+          "an accurate throw",
+          "accurate fire"
+        ]
+      },
+      "examples": [
+        {
+          "en": "His first shot was deadly accurate.",
+          "zh": "他第一枪就精准命中。",
+          "context": "体育"
+        },
+        {
+          "en": "The team is known for accurate passing.",
+          "zh": "这支球队以传球精准著称。",
+          "context": "足球"
+        }
+      ],
+      "chunks": [
+        "an accurate shot",
+        "an accurate throw",
+        "accurate passing"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项指“命中率”，中文说“准”（枪法准、传球准）；precise 指动作精细、分毫不差（a precise movement），不强调命中结果。",
+      "memory": {
+        "core_image": "球进网的那一声。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "箭正插在靶心。",
+    "mnemonic": {
+      "text": "ac-（加强）+ cur（拉丁 cura：care，用心）+ -ate → 用心做出来的：准确的。同族 accuracy、accurately、cure（照护）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "precise",
+        "exact",
+        "correct"
+      ],
+      "antonyms": [
+        "inaccurate",
+        "wrong",
+        "rough"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "accuracy",
+        "accurately",
+        "inaccurate"
+      ],
+      "root_affix": "拉丁 cura（关心、照护）"
+    },
+    "contrast": [
+      {
+        "with": "correct",
+        "sense_id": "s1",
+        "distinction": "accurate 讲“贴近真实”的程度，允许有微小误差但要求不歪（accurate figures, an accurate description）；correct 是“符合标准答案”的对错判断（the correct answer）。数据讲准确度，答案讲对错。",
+        "l1_interference": "*Please write the accurate answer in the box.*（考卷指令）-> Please write the correct answer in the box."
+      },
+      {
+        "with": "precise",
+        "sense_id": "s2",
+        "distinction": "accurate 强调“命中、不偏离事实”（an accurate shot, accurate figures）；precise 强调“精细、分毫不差”（precise measurements down to a tenth of a millimetre）。可以说 accurate but not precise（都落在靶心附近，但散得开）。",
+        "l1_interference": "*The machine can make accurate cuts to a tenth of a millimetre.*（强调精细度）-> The machine can make precise cuts to a tenth of a millimetre."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+1+5+3+4+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

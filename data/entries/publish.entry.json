@@ -1,0 +1,228 @@
+{
+  "headword": "publish",
+  "pos_forms": [
+    {
+      "form": "published",
+      "tag": "past"
+    },
+    {
+      "form": "published",
+      "tag": "pp"
+    },
+    {
+      "form": "publishing",
+      "tag": "ing"
+    },
+    {
+      "form": "publishes",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈpʌblɪʃ/",
+    "amE": "/ˈpʌblɪʃ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "media and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to produce a book, magazine or newspaper and make it available to readers",
+      "definition_zh": "出版（书刊、报纸，使其面世发行）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "publish a book",
+          "be published by",
+          "publish in hardback"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The novel was published in 1998.",
+          "zh": "这部小说于 1998 年出版。",
+          "context": "出版"
+        },
+        {
+          "en": "Who is publishing her next collection?",
+          "zh": "她的下一本集子由谁出版？",
+          "context": "出版"
+        }
+      ],
+      "chunks": [
+        "publish a book",
+        "be published by",
+        "publish in hardback"
+      ],
+      "translation_type": "近义词",
+      "note": "publish 的宾语是书刊这类成品（publish a book）；print 是“印刷”这个工序；put out 更口语，可用于数据、声明、专辑。",
+      "memory": {
+        "core_image": "新书从印厂出来，塑封还没拆。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to make research, figures or an official statement known to the public",
+      "definition_zh": "发表、公布（研究、数据、官方声明）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "publish the results",
+          "publish a study",
+          "publish findings"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The team published its findings in March.",
+          "zh": "该团队在三月发表了研究结果。",
+          "context": "科研"
+        },
+        {
+          "en": "The figures were published without warning.",
+          "zh": "这些数据是在没有预告的情况下公布的。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "publish the results",
+        "publish a study",
+        "publish findings"
+      ],
+      "translation_type": "近义词",
+      "note": "publish 在这里是“正式发表、见刊”（publish a study）；release 是“放出、发行”（release the figures）；put out 偏新闻口语。学术语境优先 publish。",
+      "memory": {
+        "core_image": "期刊目录上出现自己的名字。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to put writing or other content on a website or social platform",
+      "definition_zh": "（在网上）发布、刊登内容",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "publish a post",
+          "publish on the site",
+          "publish to a channel"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She publishes two articles a week on her blog.",
+          "zh": "她每周在博客上发两篇文章。",
+          "context": "自媒体"
+        },
+        {
+          "en": "The video was published to the channel at noon.",
+          "zh": "视频中午发布到了频道上。",
+          "context": "运营"
+        }
+      ],
+      "chunks": [
+        "publish a post",
+        "publish on the site",
+        "publish to a channel"
+      ],
+      "translation_type": "近义词",
+      "note": "网上发布也说 post 或 upload（post a video）；publish 更强调“正式对外可见”，常用于平台后台的按钮文字。",
+      "memory": {
+        "core_image": "点了那个“发布”按钮。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一份稿子被推到公众面前。",
+    "mnemonic": {
+      "text": "publ-（拉丁 publicus：公众的）+ -ish（使成为）→ 使成为公众可见的：出版、发表。同族 public、publicity、publication。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "release",
+        "print",
+        "issue"
+      ],
+      "antonyms": [
+        "withhold",
+        "suppress"
+      ],
+      "hyponyms": [
+        "self-publish",
+        "pre-publish"
+      ],
+      "derivatives": [
+        "publication",
+        "publisher",
+        "published",
+        "unpublished"
+      ],
+      "root_affix": "拉丁 publicare（使公开）"
+    },
+    "contrast": [
+      {
+        "with": "put out",
+        "sense_id": "s2",
+        "distinction": "publish 更正式，指论文见刊、著作出版或官方正式发表（publish a study）；put out 偏口语与新闻体，可用于数据、声明、专辑（put out new figures）。学术写作优先 publish。",
+        "l1_interference": "*Her paper was put out in a leading journal last spring.*（说论文发表）-> Her paper was published in a leading journal last spring."
+      },
+      {
+        "with": "bring out",
+        "sense_id": "s1",
+        "distinction": "publish 是“出版发行”这个行为，主体是出版社或作者（publish a book）；bring out 更口语，强调“推出上市”（bring out a new edition），也可指“使显出”。前者是行业术语，后者是商业说法。",
+        "l1_interference": "*The press will bring out her memoir in autumn.*（说出版社要出版）-> The press will publish her memoir in autumn."
+      },
+      {
+        "with": "issue",
+        "sense_id": "s2",
+        "distinction": "publish 用于书刊、研究、内容（publish a book, publish findings）；issue 用于官方“发放、签发”（issue a passport, issue a statement）。政府“发布声明”两者都能说，但“签发证件”只能用 issue。",
+        "l1_interference": "*The office published him a new passport.*（说签发护照）-> The office issued him a new passport."
+      },
+      {
+        "with": "post",
+        "sense_id": "s3",
+        "distinction": "publish 是正式“对外可见”（publish an article, publish to a channel），平台后台的按钮用语；post 更口语、更轻，发一张图、一句话都用 post（post a photo）。",
+        "l1_interference": "*She posted two articles a week on her professional blog.*（说正式刊发）-> She published two articles a week on her professional blog."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+2+4+3+4+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

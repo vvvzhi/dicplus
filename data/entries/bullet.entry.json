@@ -1,0 +1,166 @@
+{
+  "headword": "bullet",
+  "pos_forms": [
+    {
+      "form": "bullets",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈbʊlɪt/",
+    "amE": "/ˈbʊlɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "weapons and defence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a small piece of metal that is fired from a gun",
+      "definition_zh": "子弹（从枪里射出的金属弹头）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a bullet wound",
+          "bullet holes",
+          "dodge a bullet"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The wall was full of bullet holes.",
+          "zh": "墙上全是弹孔。",
+          "context": "新闻"
+        },
+        {
+          "en": "He was treated for a bullet wound to the leg.",
+          "zh": "他因腿部枪伤接受治疗。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "a bullet wound",
+        "bullet holes",
+        "dodge a bullet",
+        "a stray bullet"
+      ],
+      "translation_type": "近义词",
+      "note": "bullet 是“子弹”本身；magazine 是装子弹的“弹匣”这个部件；shell 是“炮弹”或“弹壳”。中文“子弹/弹匣/弹壳”三个词，英文三个不同词。",
+      "memory": {
+        "core_image": "墙上的那个小圆孔。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a small solid circle used to mark items in a list",
+      "definition_zh": "（列表前的）项目符号、圆点",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "bullet points",
+          "a bulleted list",
+          "add bullets"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Keep the slides to five bullet points.",
+          "zh": "幻灯片控制在五个要点以内。",
+          "context": "演示"
+        },
+        {
+          "en": "Use a bulleted list for the steps.",
+          "zh": "步骤用项目符号列表。",
+          "context": "文档"
+        }
+      ],
+      "chunks": [
+        "bullet points",
+        "a bulleted list",
+        "add bullets"
+      ],
+      "translation_type": "无对应词",
+      "note": "这一义项是排版术语，来自“弹丸”的形状（bullet point）；中文说“项目符号”或“圆点”，不译“子弹”。",
+      "memory": {
+        "core_image": "屏幕上那一排小黑点。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一小块金属，飞出去。",
+    "mnemonic": {
+      "text": "bullet 来自法语 boulette（小球），与 ball 同源——原本只是“小圆球”。列表的圆点正是这个形状，所以也叫 bullet point。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "round",
+        "shot",
+        "projectile"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "rubber bullet",
+        "stray bullet"
+      ],
+      "derivatives": [
+        "bullets",
+        "bulleted"
+      ],
+      "root_affix": "法语 boulette（小球），与 ball 同源"
+    },
+    "contrast": [
+      {
+        "with": "magazine",
+        "sense_id": "s1",
+        "distinction": "bullet 是“子弹”本身，一发一发地装；magazine 是枪上装子弹的“弹匣”这个部件。换弹匣是 change the magazine，不是 change the bullet。",
+        "l1_interference": "*He changed the bullet and kept firing.*（想说服弹匣）-> He changed the magazine and kept firing."
+      },
+      {
+        "with": "shell",
+        "sense_id": "s1",
+        "distinction": "bullet 是从枪里射出的弹头；shell 是炮弹（由炮发射，内部常装炸药），也可指射击后留下的弹壳。手枪讲 bullet，火炮讲 shell。",
+        "l1_interference": "*The artillery fired bullets at the harbour.*（说炮击）-> The artillery fired shells at the harbour."
+      },
+      {
+        "with": "magazine",
+        "sense_id": "s2",
+        "distinction": "排版里的 bullet 是列表圆点（bullet points），与枪弹无关；magazine 也没有这个用法。技术文档里 bullet point 不能直译成“子弹点”。",
+        "l1_interference": "*Keep the slides to five magazines.*（说五个要点）-> Keep the slides to five bullet points."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4,
+      "derivation": "mean=(3+4+4+4+3+2)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

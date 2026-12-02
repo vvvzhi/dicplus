@@ -1,0 +1,221 @@
+{
+  "headword": "compound",
+  "pos_forms": [
+    {
+      "form": "compounds",
+      "tag": "pl"
+    },
+    {
+      "form": "compounded",
+      "tag": "past"
+    },
+    {
+      "form": "compounded",
+      "tag": "pp"
+    },
+    {
+      "form": "compounding",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈkɒmpaʊnd/",
+    "amE": "/ˈkɑːmpaʊnd/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "science and measurement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a substance formed by two or more chemical elements joined together",
+      "definition_zh": "化合物（两种或以上元素化合成的物质）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a chemical compound",
+          "an organic compound",
+          "a compound of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Water is a compound of hydrogen and oxygen.",
+          "zh": "水是氢和氧的化合物。",
+          "context": "化学"
+        },
+        {
+          "en": "The lab tests for organic compounds in the soil.",
+          "zh": "实验室检测土壤中的有机化合物。",
+          "context": "科研"
+        }
+      ],
+      "chunks": [
+        "a chemical compound",
+        "an organic compound",
+        "a compound of"
+      ],
+      "translation_type": "近义词",
+      "note": "compound 是“不同元素化合而成”（water, salt）；element 是“只含一种原子”的基本物质（oxygen）；mixture 是“混在一起但没化合”，成分可以再分开。",
+      "memory": {
+        "core_image": "两个瓶子倒在一起，变成了新东西。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a word made of two or more words joined together",
+      "definition_zh": "复合词（由两个或以上词合成的词）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a compound noun",
+          "a compound word",
+          "compound adjective"
+        ]
+      },
+      "examples": [
+        {
+          "en": "“Bedroom” is a compound.",
+          "zh": "bedroom 是个复合词。",
+          "context": "语言"
+        },
+        {
+          "en": "English loves compound nouns.",
+          "zh": "英语很爱用复合名词。",
+          "context": "教学"
+        }
+      ],
+      "chunks": [
+        "a compound noun",
+        "a compound word",
+        "compound adjective"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是语法术语，指 bedroom、toothbrush 这类合成词；中文“复合词”对应，不要与“合成词素”混。",
+      "memory": {
+        "core_image": "两个词被一根连字符拴在一起。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to make a problem or difficulty worse by adding to it",
+      "definition_zh": "使（问题、困难）加剧、雪上加霜",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "compound the problem",
+          "be compounded by",
+          "compound the error"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Bad weather compounded the delays.",
+          "zh": "恶劣天气让延误雪上加霜。",
+          "context": "交通"
+        },
+        {
+          "en": "The error was compounded by a second mistake.",
+          "zh": "这个错误又被第二个错误加剧了。",
+          "context": "复盘"
+        }
+      ],
+      "chunks": [
+        "compound the problem",
+        "be compounded by",
+        "compound the error"
+      ],
+      "translation_type": "近义词",
+      "note": "compound 作动词是“使更糟”（compound the problem），常与 problem、error、difficulty 连用；worsen 更中性、更通用。",
+      "memory": {
+        "core_image": "本来就漏水的船，又下起雨。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "几样东西被压成一个整体。",
+    "mnemonic": {
+      "text": "com-（一起）+ pound（拉丁 ponere：放）→ 放在一起：化合物、复合词；把问题堆在一起就是“加剧”。同族 component、compose、deposit——都是“放”的家族。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "mixture",
+        "combination",
+        "worsen"
+      ],
+      "antonyms": [
+        "element",
+        "simple"
+      ],
+      "hyponyms": [
+        "chemical compound",
+        "compound noun"
+      ],
+      "derivatives": [
+        "compounds",
+        "compounded",
+        "compounding"
+      ],
+      "root_affix": "拉丁 componere（放在一起）"
+    },
+    "contrast": [
+      {
+        "with": "element",
+        "sense_id": "s1",
+        "distinction": "element 是化学元素，只含一种原子（oxygen, carbon）；compound 是化合物，由不同元素化合而成（water, salt）。元素是基本单位，化合物是组合物，不能互换。",
+        "l1_interference": "*Water is an element of hydrogen and oxygen.*（说水是化合物）-> Water is a compound of hydrogen and oxygen."
+      },
+      {
+        "with": "compound",
+        "sense_id": "s2",
+        "distinction": "这一义项是语法概念（compound noun），与 s1 的化学概念同形不同域，靠修饰语区分：chemical compound / compound noun。",
+        "l1_interference": "*“Bedroom” is a chemical compound.*（说复合词）-> “Bedroom” is a compound noun."
+      },
+      {
+        "with": "element",
+        "sense_id": "s3",
+        "distinction": "compound 作动词是“使问题更糟”（compound the problem），宾语多为 problem、error；element 是名词，没有这个用法。中文“加剧”要译成 compound 或 worsen。",
+        "l1_interference": "*Bad weather eleged the delays.*（想说加剧）-> Bad weather compounded the delays."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 3,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(4+3+5+3+3+3)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "headword": "coin",
+  "pos_forms": [
+    {
+      "form": "coins",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kɔɪn/",
+    "amE": "/kɔɪn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "money and payment",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a piece of metal money, usually round and flat",
+      "definition_zh": "硬币（金属制成的小圆片货币）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a ten-pence coin",
+          "a pile of coins",
+          "toss a coin"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She dropped a coin into the tin.",
+          "zh": "她把一枚硬币投进铁罐里。",
+          "context": "募捐"
+        },
+        {
+          "en": "They tossed a coin to decide who went first.",
+          "zh": "他们抛硬币决定谁先来。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a ten-pence coin",
+        "toss a coin",
+        "a pile of coins",
+        "coin-operated"
+      ],
+      "translation_type": "近义词",
+      "note": "coin 是可数的“一枚硬币”（two coins）；change 表“零钱”时不可数（keep the change），不能换成硬币；cash 是现金的总称，含纸币。",
+      "memory": {
+        "core_image": "口袋里叮当作响的那几枚。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to invent a new word or phrase that people then start using",
+      "definition_zh": "创造（新词、新说法）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "coin a term",
+          "coin a phrase",
+          "a coined word"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Who first coined the term “blog”?",
+          "zh": "“博客”这个词最早是谁造的？",
+          "context": "语言"
+        },
+        {
+          "en": "She coined a phrase that stuck.",
+          "zh": "她造了一个流传开来的说法。",
+          "context": "写作"
+        }
+      ],
+      "chunks": [
+        "coin a term",
+        "coin a phrase",
+        "a coined word"
+      ],
+      "translation_type": "近义词",
+      "note": "coin 作动词的宾语只能是词或说法（coin a term），不能是实物；invent 可指发明实物，也可指编造借口（invent an excuse）。",
+      "memory": {
+        "core_image": "像压硬币一样，把一个新词压出来。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一枚硬币在桌面上转着圈停下。",
+    "mnemonic": {
+      "text": "coin 与“楔子”（拉丁 cuneus）同源——铸币的模具像个楔子。造词义是比喻：像铸币一样把新词“打”出来。同族 coinage（铸币；新造词）。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "change",
+        "cash",
+        "invent"
+      ],
+      "antonyms": [
+        "note",
+        "bill"
+      ],
+      "hyponyms": [
+        "gold coin",
+        "coin-operated"
+      ],
+      "derivatives": [
+        "coinage",
+        "coins",
+        "coined"
+      ],
+      "root_affix": "拉丁 cuneus（楔子）"
+    },
+    "contrast": [
+      {
+        "with": "change",
+        "sense_id": "s1",
+        "distinction": "coin 是可数的一枚硬币（two coins, a pile of coins）；change 表“零钱、找零”时不可数（keep the change, small change）。中文“零钱”两种都能译，英文一个可数一个不可数。",
+        "l1_interference": "*He gave me three changes back.*（想说三枚硬币）-> He gave me three coins back."
+      },
+      {
+        "with": "invent",
+        "sense_id": "s2",
+        "distinction": "coin 的宾语只能是词或说法（coin a term, coin a phrase）；invent 可指发明实物（invent a machine），也可指编造（invent an excuse）。造词用 coin，造东西用 invent。",
+        "l1_interference": "*Who invented the term “blog”?*（说造词）-> Who coined the term “blog”?"
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(3+4+3+4+3+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
