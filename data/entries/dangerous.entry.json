@@ -1,0 +1,164 @@
+{
+  "headword": "dangerous",
+  "pos_forms": [
+    {
+      "form": "more dangerous",
+      "tag": "comp"
+    },
+    {
+      "form": "most dangerous",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈdeɪndʒərəs/",
+    "amE": "/ˈdeɪndʒərəs/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "risk and safety",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "likely to hurt or harm someone",
+      "definition_zh": "危险的（有可能伤到人的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "n/a",
+        "colligation": [
+          "dangerous to do",
+          "a dangerous road",
+          "it is dangerous for sb"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The road is dangerous in the rain.",
+          "zh": "这条路下雨天很危险。",
+          "context": "交通"
+        },
+        {
+          "en": "It is dangerous to swim here.",
+          "zh": "在这儿游泳很危险。",
+          "context": "安全提示"
+        }
+      ],
+      "chunks": [
+        "a dangerous road",
+        "dangerous to do",
+        "dangerous for children"
+      ],
+      "translation_type": "近义词",
+      "note": "dangerous 是“可能会伤人”，程度中等（a dangerous road）；lethal 是“足以致命”，程度高得多（a lethal dose）；risky 是“有失败或损失的可能”，多用于商业与决定。",
+      "memory": {
+        "core_image": "路边那块黄色警告牌。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "likely to cause serious problems or harm to something abstract",
+      "definition_zh": "（对抽象事物）有危害的、危险的",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "n/a",
+        "colligation": [
+          "dangerous ideas",
+          "dangerous to democracy",
+          "a dangerous precedent"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The ruling sets a dangerous precedent.",
+          "zh": "这一裁决开了一个危险的先例。",
+          "context": "法律"
+        },
+        {
+          "en": "He called the proposal dangerous to democracy.",
+          "zh": "他称这项提议对民主有危害。",
+          "context": "政治"
+        }
+      ],
+      "chunks": [
+        "a dangerous precedent",
+        "dangerous to democracy",
+        "dangerous ideas"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项不指身体受伤，而是“会带来严重后果”（a dangerous precedent, dangerous ideas）；中文也说“危险”，但英文常与 precedent、idea 这类抽象名词搭配。",
+      "memory": {
+        "core_image": "第一个破例的人推开了那扇门。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "悬崖边没有护栏的一段路。",
+    "mnemonic": {
+      "text": "danger（危险）+ -ous（充满）→ 充满危险的。同族 danger、dangerously；注意拼写里 e 后接 ous，别漏掉 danger 的 e。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "risky",
+        "hazardous",
+        "unsafe"
+      ],
+      "antonyms": [
+        "safe",
+        "harmless",
+        "secure"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "danger",
+        "dangerously"
+      ],
+      "root_affix": "古法语 dangier（支配、权力）"
+    },
+    "contrast": [
+      {
+        "with": "lethal",
+        "sense_id": "s1",
+        "distinction": "dangerous 只是“有受伤的可能”，程度中等（a dangerous road, a dangerous dog）；lethal 是“足以致死”，程度高得多（a lethal dose, lethal force）。湿滑地面 dangerous，一枪打中要害 lethal。",
+        "l1_interference": "*The dose he took was dangerous and killed him within hours.*（想说服量足以致死）-> The dose he took was lethal and killed him within hours."
+      },
+      {
+        "with": "reckless",
+        "sense_id": "s2",
+        "distinction": "dangerous 描述“事物本身有危害”（a dangerous precedent）；reckless 描述“人的态度鲁莽、不顾后果”（a reckless decision）。先例危险是 dangerous，做决定的人鲁莽是 reckless。",
+        "l1_interference": "*He made a dangerous decision without reading the contract.*（想批评他不顾后果）-> He made a reckless decision without reading the contract."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+1+4+4+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

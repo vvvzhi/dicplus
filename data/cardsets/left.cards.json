@@ -1,0 +1,266 @@
+{
+  "headword": "left",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他用「左」手写字。表示心脏那一侧用哪个词？",
+      "answer": "left",
+      "distractors": [
+        {
+          "word": "right",
+          "why_wrong": "right 是右边"
+        },
+        {
+          "word": "side",
+          "why_wrong": "side 只指一侧"
+        },
+        {
+          "word": "west",
+          "why_wrong": "west 指西方"
+        }
+      ],
+      "grading": [
+        "是否答出 left",
+        "the left hand",
+        "左侧义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He writes with his ____ hand.",
+      "answer": "left",
+      "distractors": [
+        {
+          "word": "right",
+          "why_wrong": "方向相反"
+        },
+        {
+          "word": "side",
+          "why_wrong": "his side hand 不成立"
+        },
+        {
+          "word": "west",
+          "why_wrong": "his west hand 不成立"
+        }
+      ],
+      "grading": [
+        "the left hand",
+        "定语位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你指路说到桥那儿走左边那条岔路。用 left 写一句英文。",
+      "answer": "Take the left fork at the bridge.",
+      "distractors": [],
+      "grading": [
+        "使用 left",
+        "the left fork",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "在第二个红绿灯「左转」。表示朝左方向用哪个词？",
+      "answer": "left",
+      "distractors": [
+        {
+          "word": "right",
+          "why_wrong": "right 是右转"
+        },
+        {
+          "word": "west",
+          "why_wrong": "west 指西方，不用于指令"
+        },
+        {
+          "word": "side",
+          "why_wrong": "side 不表方向"
+        }
+      ],
+      "grading": [
+        "是否答出 left",
+        "turn left",
+        "方向义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Turn ____ at the second lights.",
+      "answer": "left",
+      "distractors": [
+        {
+          "word": "to left",
+          "why_wrong": "多加了 to，是高频错误"
+        },
+        {
+          "word": "the left",
+          "why_wrong": "多加了 the"
+        },
+        {
+          "word": "right",
+          "why_wrong": "方向相反"
+        }
+      ],
+      "grading": [
+        "turn left",
+        "不加介词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你提醒对方过马路前先往左看。用 left 写一句英文。",
+      "answer": "Look left before you cross.",
+      "distractors": [],
+      "grading": [
+        "使用 left",
+        "look left",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "邮局在「左手边」。表示那一侧的位置用哪个词？",
+      "answer": "left",
+      "distractors": [
+        {
+          "word": "right",
+          "why_wrong": "right 是右手边"
+        },
+        {
+          "word": "side",
+          "why_wrong": "on the side 指在旁边"
+        },
+        {
+          "word": "west",
+          "why_wrong": "west 指西方"
+        }
+      ],
+      "grading": [
+        "是否答出 left",
+        "on the left",
+        "方位义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The post office is on the ____.",
+      "answer": "left",
+      "distractors": [
+        {
+          "word": "right",
+          "why_wrong": "方向相反"
+        },
+        {
+          "word": "side",
+          "why_wrong": "on the side 语义不同"
+        },
+        {
+          "word": "west",
+          "why_wrong": "on the west 搭配错误"
+        }
+      ],
+      "grading": [
+        "on the left",
+        "方位介词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说车是从左边过来的。用 left 写一句英文。",
+      "answer": "The car came from the left.",
+      "distractors": [],
+      "grading": [
+        "使用 left",
+        "from the left",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "没时间「剩」了。表示还剩下、未被用掉的用哪个词？",
+      "answer": "left",
+      "distractors": [
+        {
+          "word": "remaining",
+          "why_wrong": "remaining 一般前置修饰"
+        },
+        {
+          "word": "leftover",
+          "why_wrong": "leftover 是名词或定语"
+        },
+        {
+          "word": "last",
+          "why_wrong": "last 指最后一个"
+        }
+      ],
+      "grading": [
+        "是否答出 left",
+        "no time left",
+        "剩余义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "There is no time ____.",
+      "answer": "left",
+      "distractors": [
+        {
+          "word": "remaining",
+          "why_wrong": "time remaining 也可，但更书面"
+        },
+        {
+          "word": "leftover",
+          "why_wrong": "leftover 位置不对"
+        },
+        {
+          "word": "last",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "time left",
+        "后置定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "场景：你说你们吃了晚饭剩下的菜。用 left 写一句英文。",
+      "answer": "We ate the food left over from dinner.",
+      "distractors": [],
+      "grading": [
+        "使用 left over",
+        "left over from",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

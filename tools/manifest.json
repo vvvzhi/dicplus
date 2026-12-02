@@ -1,7 +1,7 @@
 {
   "description": "批次注册中心。tools/ 下每份词表都必须在这里登记；CI 与 sample-all 只认这份清单，新增一批 = 加一行 + 加一份词表文件，不再手改 ci.yml。",
   "version": 1,
-  "currentBatch": 90,
+  "currentBatch": 91,
   "lists": [
     {
       "id": "sample50",
@@ -1130,6 +1130,19 @@
         "判断与风险",
         "艺术与时序",
         "火与贪腐"
+      ]
+    },
+    {
+      "id": "batch91",
+      "file": "tools/batch91.json",
+      "kind": "extension",
+      "batch": 91,
+      "words": 9,
+      "dimensions": [
+        "谨慎与正确",
+        "权力与诚实",
+        "腐败与灭火",
+        "左右与危险"
       ]
     }
   ]

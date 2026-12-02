@@ -1,0 +1,136 @@
+{
+  "headword": "dangerous",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这条路下雨天很「危险」。表示有可能伤到人用哪个词？",
+      "answer": "dangerous",
+      "distractors": [
+        {
+          "word": "lethal",
+          "why_wrong": "lethal 指足以致命，程度过重"
+        },
+        {
+          "word": "risky",
+          "why_wrong": "risky 多指决定有失败风险"
+        },
+        {
+          "word": "reckless",
+          "why_wrong": "reckless 指人的态度鲁莽"
+        }
+      ],
+      "grading": [
+        "是否答出 dangerous",
+        "a dangerous road",
+        "危险义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The road is ____ in the rain.",
+      "answer": "dangerous",
+      "distractors": [
+        {
+          "word": "lethal",
+          "why_wrong": "lethal 语意过重"
+        },
+        {
+          "word": "risky",
+          "why_wrong": "risky 多修饰决定"
+        },
+        {
+          "word": "reckless",
+          "why_wrong": "reckless 修饰人"
+        }
+      ],
+      "grading": [
+        "dangerous",
+        "形容词作表语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说在这儿游泳很危险。用 dangerous 写一句英文。",
+      "answer": "It is dangerous to swim here.",
+      "distractors": [],
+      "grading": [
+        "使用 dangerous",
+        "it is dangerous to do",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这一裁决开了一个「危险」的先例。表示对抽象事物有危害用哪个词？",
+      "answer": "dangerous",
+      "distractors": [
+        {
+          "word": "lethal",
+          "why_wrong": "lethal 指致死"
+        },
+        {
+          "word": "reckless",
+          "why_wrong": "reckless 指人的鲁莽"
+        },
+        {
+          "word": "harmful",
+          "why_wrong": "harmful 多指对健康有害"
+        }
+      ],
+      "grading": [
+        "是否答出 dangerous",
+        "a dangerous precedent",
+        "危害义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ruling sets a ____ precedent.",
+      "answer": "dangerous",
+      "distractors": [
+        {
+          "word": "lethal",
+          "why_wrong": "a lethal precedent 不成立"
+        },
+        {
+          "word": "reckless",
+          "why_wrong": "a reckless precedent 搭配不当"
+        },
+        {
+          "word": "harmful",
+          "why_wrong": "a harmful precedent 也可，但不如 dangerous 常见"
+        }
+      ],
+      "grading": [
+        "a dangerous precedent",
+        "抽象搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他称这项提议对民主有危害。用 dangerous 写一句英文。",
+      "answer": "He called the proposal dangerous to democracy.",
+      "distractors": [],
+      "grading": [
+        "使用 dangerous",
+        "dangerous to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

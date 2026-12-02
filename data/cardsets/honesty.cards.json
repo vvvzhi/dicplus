@@ -1,0 +1,136 @@
+{
+  "headword": "honesty",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他的「诚实」让面试官印象深刻。表示说真话的品质用哪个词？",
+      "answer": "honesty",
+      "distractors": [
+        {
+          "word": "truth",
+          "why_wrong": "truth 指真相本身"
+        },
+        {
+          "word": "openness",
+          "why_wrong": "openness 指愿意敞开的态度"
+        },
+        {
+          "word": "integrity",
+          "why_wrong": "integrity 更重，指一贯正直"
+        }
+      ],
+      "grading": [
+        "是否答出 honesty",
+        "不可数",
+        "诚实义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "His ____ impressed everyone at the interview.",
+      "answer": "honesty",
+      "distractors": [
+        {
+          "word": "truth",
+          "why_wrong": "his truth 语义不符"
+        },
+        {
+          "word": "openness",
+          "why_wrong": "openness 指思想开放"
+        },
+        {
+          "word": "integrity",
+          "why_wrong": "integrity 也可，但此处指说真话"
+        }
+      ],
+      "grading": [
+        "honesty",
+        "不可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她质疑那些数字是否可靠。用 honesty 写一句英文。",
+      "answer": "She questioned the honesty of the figures.",
+      "distractors": [],
+      "grading": [
+        "使用 honesty",
+        "the honesty of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「说实话」，我一直不喜欢这个方案。表示坦白讲用哪个词？",
+      "answer": "honesty",
+      "distractors": [
+        {
+          "word": "truth",
+          "why_wrong": "in all truth 不是固定说法"
+        },
+        {
+          "word": "frank",
+          "why_wrong": "frank 是形容词"
+        },
+        {
+          "word": "honest",
+          "why_wrong": "honest 是形容词，此处需要名词"
+        }
+      ],
+      "grading": [
+        "是否答出 honesty",
+        "in all honesty",
+        "坦白义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "In all ____, I never liked the plan.",
+      "answer": "honesty",
+      "distractors": [
+        {
+          "word": "truth",
+          "why_wrong": "in all truth 不成立"
+        },
+        {
+          "word": "frank",
+          "why_wrong": "词性错误"
+        },
+        {
+          "word": "honest",
+          "why_wrong": "词性错误"
+        }
+      ],
+      "grading": [
+        "in all honesty",
+        "固定插入语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说老实说你必须承认自己错了。用 honesty 写一句英文。",
+      "answer": "Honesty compels me to admit I was wrong.",
+      "distractors": [],
+      "grading": [
+        "使用 honesty",
+        "honesty compels me",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

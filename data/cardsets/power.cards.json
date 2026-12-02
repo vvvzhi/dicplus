@@ -1,0 +1,201 @@
+{
+  "headword": "power",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "经理有「权」聘用和解雇。表示能支配别人的力量用哪个词？",
+      "answer": "power",
+      "distractors": [
+        {
+          "word": "right",
+          "why_wrong": "right 指该得的权利"
+        },
+        {
+          "word": "force",
+          "why_wrong": "force 指物理力或武力"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "strength 指力气强度"
+        }
+      ],
+      "grading": [
+        "是否答出 power",
+        "the power to hire and fire",
+        "权力义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Managers have the ____ to hire and fire.",
+      "answer": "power",
+      "distractors": [
+        {
+          "word": "right",
+          "why_wrong": "the right to hire 指合法权利"
+        },
+        {
+          "word": "force",
+          "why_wrong": "the force to hire 搭配错误"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "the strength to hire 语义不符"
+        }
+      ],
+      "grading": [
+        "the power to",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这个党已经执政十年了。用 power 写一句英文。",
+      "answer": "The party has been in power for ten years.",
+      "distractors": [],
+      "grading": [
+        "使用 power",
+        "in power",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "改截止日期超出我的「能力」范围。表示做成难事的本领用哪个词？",
+      "answer": "power",
+      "distractors": [
+        {
+          "word": "ability",
+          "why_wrong": "ability 更中性，但 beyond my ability 也可"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "strength 指力气"
+        },
+        {
+          "word": "force",
+          "why_wrong": "force 指力"
+        }
+      ],
+      "grading": [
+        "是否答出 power",
+        "beyond my power",
+        "能力义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "It is beyond my ____ to change the deadline.",
+      "answer": "power",
+      "distractors": [
+        {
+          "word": "ability",
+          "why_wrong": "beyond my ability 也可，但此处考固定说法"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "beyond my strength 指体力"
+        },
+        {
+          "word": "force",
+          "why_wrong": "beyond my force 不成立"
+        }
+      ],
+      "grading": [
+        "beyond my power",
+        "固定搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她的专注力惊人。用 power 写一句英文。",
+      "answer": "She has amazing powers of concentration.",
+      "distractors": [],
+      "grading": [
+        "使用 powers",
+        "powers of concentration",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "暴风雨让半个镇子停了「电」。表示供应到户的电力用哪个词？",
+      "answer": "power",
+      "distractors": [
+        {
+          "word": "force",
+          "why_wrong": "force 不用于电力"
+        },
+        {
+          "word": "energy",
+          "why_wrong": "energy 指能源，不指供电"
+        },
+        {
+          "word": "electric",
+          "why_wrong": "electric 是形容词"
+        }
+      ],
+      "grading": [
+        "是否答出 power",
+        "cut the power",
+        "电力义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The storm cut the ____ to half the town.",
+      "answer": "power",
+      "distractors": [
+        {
+          "word": "force",
+          "why_wrong": "cut the force 不成立"
+        },
+        {
+          "word": "energy",
+          "why_wrong": "cut the energy 语义不同"
+        },
+        {
+          "word": "electric",
+          "why_wrong": "词性错误"
+        }
+      ],
+      "grading": [
+        "cut the power",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说这个场地靠太阳能供电。用 power 写一句英文。",
+      "answer": "The site runs on solar power.",
+      "distractors": [],
+      "grading": [
+        "使用 power",
+        "solar power",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

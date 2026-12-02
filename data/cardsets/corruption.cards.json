@@ -1,0 +1,201 @@
+{
+  "headword": "corruption",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "三名官员面临「腐败」指控。表示滥用职权谋私的总称用哪个词？",
+      "answer": "corruption",
+      "distractors": [
+        {
+          "word": "bribery",
+          "why_wrong": "bribery 只是其中一种行为"
+        },
+        {
+          "word": "fraud",
+          "why_wrong": "fraud 指诈骗"
+        },
+        {
+          "word": "crime",
+          "why_wrong": "crime 太泛"
+        }
+      ],
+      "grading": [
+        "是否答出 corruption",
+        "corruption charges",
+        "腐败义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Three officials face ____ charges.",
+      "answer": "corruption",
+      "distractors": [
+        {
+          "word": "bribery",
+          "why_wrong": "bribery charges 只指行受贿"
+        },
+        {
+          "word": "fraud",
+          "why_wrong": "fraud charges 指诈骗"
+        },
+        {
+          "word": "crime",
+          "why_wrong": "crime charges 不成立"
+        }
+      ],
+      "grading": [
+        "corruption charges",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说新法旨在打击采购环节的腐败。用 corruption 写一句英文。",
+      "answer": "The new law is meant to fight corruption in procurement.",
+      "distractors": [],
+      "grading": [
+        "使用 corruption",
+        "fight corruption",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "一次断电导致数据库「损坏」。表示数据出错用哪个词？",
+      "answer": "corruption",
+      "distractors": [
+        {
+          "word": "bribery",
+          "why_wrong": "bribery 与数据无关"
+        },
+        {
+          "word": "damage",
+          "why_wrong": "damage 指物理损坏"
+        },
+        {
+          "word": "error",
+          "why_wrong": "error 指单处错误"
+        }
+      ],
+      "grading": [
+        "是否答出 corruption",
+        "data corruption",
+        "数据损坏义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "A power cut caused ____ of the database.",
+      "answer": "corruption",
+      "distractors": [
+        {
+          "word": "bribery",
+          "why_wrong": "语义完全不符"
+        },
+        {
+          "word": "damage",
+          "why_wrong": "damage of 搭配少见"
+        },
+        {
+          "word": "error",
+          "why_wrong": "error of 语义不同"
+        }
+      ],
+      "grading": [
+        "corruption of",
+        "技术语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说文件打开全是乱码，是文件损坏了。用 corruption 写一句英文。",
+      "answer": "The file opens as gibberish because of file corruption.",
+      "distractors": [],
+      "grading": [
+        "使用 corruption",
+        "file corruption",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "这部小说讲一个年轻理想主义者如何「堕落」。表示道德败坏用哪个词？",
+      "answer": "corruption",
+      "distractors": [
+        {
+          "word": "bribery",
+          "why_wrong": "bribery 指行贿罪"
+        },
+        {
+          "word": "failure",
+          "why_wrong": "failure 指失败"
+        },
+        {
+          "word": "decline",
+          "why_wrong": "decline 指衰退，不含道德"
+        }
+      ],
+      "grading": [
+        "是否答出 corruption",
+        "the corruption of a young idealist",
+        "堕落义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The novel is about the ____ of a young idealist.",
+      "answer": "corruption",
+      "distractors": [
+        {
+          "word": "bribery",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "failure",
+          "why_wrong": "the failure of 指失败"
+        },
+        {
+          "word": "decline",
+          "why_wrong": "the decline of 指衰落"
+        }
+      ],
+      "grading": [
+        "the corruption of",
+        "书面语域",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说批评者把孩子的道德败坏归咎于电视。用 corruption 写一句英文。",
+      "answer": "Critics blamed television for the moral corruption of children.",
+      "distractors": [],
+      "grading": [
+        "使用 corruption",
+        "moral corruption",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

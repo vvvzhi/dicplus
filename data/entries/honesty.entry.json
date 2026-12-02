@@ -1,0 +1,153 @@
+{
+  "headword": "honesty",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈɒnəsti/",
+    "amE": "/ˈɑːnəsti/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "character and morals",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the quality of telling the truth and not cheating",
+      "definition_zh": "诚实、正直（说真话、不欺骗的品质）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "honesty and integrity",
+          "in all honesty",
+          "the honesty of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "His honesty impressed everyone at the interview.",
+          "zh": "他的诚实让面试官印象深刻。",
+          "context": "求职"
+        },
+        {
+          "en": "She questioned the honesty of the figures.",
+          "zh": "她质疑那些数字是否可靠。",
+          "context": "审计"
+        }
+      ],
+      "chunks": [
+        "honesty and integrity",
+        "in all honesty",
+        "the honesty of"
+      ],
+      "translation_type": "近义词",
+      "note": "honesty 管的是“说真话”，不可数（His honesty impressed us）；truth 指“真相”本身；integrity 更重，指原则上一贯正直、不受腐蚀。",
+      "memory": {
+        "core_image": "摊开的手掌，什么也没藏。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "used to introduce a frank opinion, even if it is unpleasant",
+      "definition_zh": "（in all honesty）说实话、坦白讲",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "in all honesty",
+          "honesty compels me to say"
+        ]
+      },
+      "examples": [
+        {
+          "en": "In all honesty, I never liked the plan.",
+          "zh": "说实话，我一直不喜欢这个方案。",
+          "context": "讨论"
+        },
+        {
+          "en": "Honesty compels me to admit I was wrong.",
+          "zh": "老实说我必须承认自己错了。",
+          "context": "道歉"
+        }
+      ],
+      "chunks": [
+        "in all honesty",
+        "honesty compels me to"
+      ],
+      "translation_type": "近义词",
+      "note": "in all honesty 是句首插入语，等于“说实话”，用来引出一句不太好听的实话；to be honest 更口语。别按字面译成“在全部诚实中”。",
+      "memory": {
+        "core_image": "话到嘴边，还是说了实话。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一枚硬币正面朝上，没有翻过来。",
+    "mnemonic": {
+      "text": "honest（诚实）+ -y（名词）→ 诚实的品质。同族 honest、honestly、dishonest；注意 h 不发音，读 /ˈɒnəsti/。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "integrity",
+        "truthfulness",
+        "candour"
+      ],
+      "antonyms": [
+        "dishonesty",
+        "deceit"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "honest",
+        "honestly",
+        "dishonest"
+      ],
+      "root_affix": "拉丁 honestus（体面的）"
+    },
+    "contrast": [
+      {
+        "with": "openness",
+        "sense_id": "s1",
+        "distinction": "honesty 是“说真话、不骗人”，管内容真假；openness 是“愿意敞开、愿意听”，管姿态。一个人可以诚实但封闭（只说该说的真话），也可以开放但不全说。",
+        "l1_interference": "*Her honesty to new ideas helped the team adapt.*（想说愿意接受新想法）-> Her openness to new ideas helped the team adapt."
+      },
+      {
+        "with": "actually",
+        "sense_id": "s2",
+        "distinction": "in all honesty / to be honest 是“说实话”，用来引出与自己或对方预期相反的大实话，语气坦白；actually 是“其实”，用来纠正一个事实或预期。两者都常放句首，但 honesty 说的是“我不藏着”，actually 说的是“事实不是那样”。",
+        "l1_interference": "*Actually, I never liked the plan, and I am telling you plainly.*（想强调坦白）-> In all honesty, I never liked the plan."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+1+5+3+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

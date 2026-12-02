@@ -1,0 +1,206 @@
+{
+  "headword": "corruption",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/kəˈrʌpʃn/",
+    "amE": "/kəˈrʌpʃn/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "crime and corruption",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the illegal use of power for personal gain, such as taking bribes",
+      "definition_zh": "贪污、腐败（滥用职权谋取私利）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "corruption charges",
+          "fight corruption",
+          "corruption scandal",
+          "endemic corruption"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Three officials face corruption charges.",
+          "zh": "三名官员面临腐败指控。",
+          "context": "新闻"
+        },
+        {
+          "en": "The new law is meant to fight corruption in procurement.",
+          "zh": "新法旨在打击采购环节的腐败。",
+          "context": "政治"
+        }
+      ],
+      "chunks": [
+        "corruption charges",
+        "fight corruption",
+        "corruption scandal",
+        "endemic corruption"
+      ],
+      "translation_type": "近义词",
+      "note": "corruption 是“滥用职权谋私”的总称，涵盖受贿、挪用、任人唯亲（corruption charges）；bribery 只指其中“用钱物换决定”这一种。",
+      "memory": {
+        "core_image": "公章盖在一份不该批的文件上。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the process of changing a text or data so it contains mistakes or is no longer original",
+      "definition_zh": "（文本、数据的）讹误、篡改（变得不准确或被改动）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "data corruption",
+          "corruption of the text",
+          "file corruption"
+        ]
+      },
+      "examples": [
+        {
+          "en": "A power cut caused corruption of the database.",
+          "zh": "一次断电导致数据库损坏。",
+          "context": "IT"
+        },
+        {
+          "en": "Scribes were blamed for corruption of the original text.",
+          "zh": "抄写员被指把原文抄错了。",
+          "context": "文献"
+        }
+      ],
+      "chunks": [
+        "data corruption",
+        "file corruption",
+        "corruption of the text"
+      ],
+      "translation_type": "无对应词",
+      "note": "这一义项是技术、文献领域的“讹误、损坏”（data corruption），中文常说“损坏/出错”，不说“腐败”。计算机语境里 corruption 与 damage 近义。",
+      "memory": {
+        "core_image": "文件打开全是乱码。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the state of being decayed or morally ruined",
+      "definition_zh": "腐化、堕落（道德或组织的败坏）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "moral corruption",
+          "the corruption of youth",
+          "corruption of the soul"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The novel is about the corruption of a young idealist.",
+          "zh": "这部小说讲一个年轻理想主义者如何堕落。",
+          "context": "文学"
+        },
+        {
+          "en": "Critics blamed television for the moral corruption of children.",
+          "zh": "批评者把孩子的道德败坏归咎于电视。",
+          "context": "评论"
+        }
+      ],
+      "chunks": [
+        "moral corruption",
+        "the corruption of youth",
+        "corruption of the soul"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项偏书面、偏道德评价（moral corruption, the corruption of youth），不带法律指控；指犯罪用 s1，指数据出错用 s2。",
+      "memory": {
+        "core_image": "新鲜的水果从里面开始烂。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "原本清亮的水，一点点变浑。",
+    "mnemonic": {
+      "text": "cor-（加强）+ rupt（拉丁 rumpere：断裂）→ 整个断裂、坏透：腐败。同族 corrupt、erupt（爆出）、interrupt（打断）——都是“断”的家族。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "bribery",
+        "fraud",
+        "decay"
+      ],
+      "antonyms": [
+        "integrity",
+        "honesty"
+      ],
+      "hyponyms": [
+        "petty corruption",
+        "data corruption"
+      ],
+      "derivatives": [
+        "corrupt",
+        "corrupted",
+        "corruptible"
+      ],
+      "root_affix": "拉丁 rumpere（断裂）"
+    },
+    "contrast": [
+      {
+        "with": "bribery",
+        "sense_id": "s1",
+        "distinction": "corruption 是滥用职权的总称，还包括挪用公款、任人唯亲、吃空饷；bribery 只是其中“用钱物换决定”这一种。所有 bribery 都是 corruption，反之不然。",
+        "l1_interference": "*The report describes bribery at every level, from cash in envelopes to jobs for relatives.*（想涵盖任人唯亲等）-> The report describes corruption at every level, from cash in envelopes to jobs for relatives."
+      },
+      {
+        "with": "bribery",
+        "sense_id": "s2",
+        "distinction": "这一义项说的是“数据或文本出错”（data corruption）；bribery 与数据无关。技术文档里 corruption 常与 damage、error 互换，不能译成“贿赂”。",
+        "l1_interference": "*A power cut caused bribery of the database.*（想说数据损坏）-> A power cut caused corruption of the database."
+      },
+      {
+        "with": "bribery",
+        "sense_id": "s3",
+        "distinction": "corruption 的“堕落”义（moral corruption）是道德评价，不带指控；bribery 是可被起诉的罪名。评论文章说“道德的败坏”用 corruption，法庭上说“行贿”用 bribery。",
+        "l1_interference": "*Critics blamed television for the bribery of children.*（想说道德败坏）-> Critics blamed television for the moral corruption of children."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(4+1+5+3+3+3)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

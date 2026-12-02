@@ -1,0 +1,169 @@
+{
+  "headword": "scald",
+  "pos_forms": [
+    {
+      "form": "scalded",
+      "tag": "past"
+    },
+    {
+      "form": "scalded",
+      "tag": "pp"
+    },
+    {
+      "form": "scalding",
+      "tag": "ing"
+    },
+    {
+      "form": "scalds",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/skɔːld/",
+    "amE": "/skɔːld/"
+  },
+  "frequency": {
+    "band": "beyond",
+    "cefr": "C1"
+  },
+  "semantic_field": "fire and heat",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to hurt someone with very hot liquid or steam",
+      "definition_zh": "（被开水、蒸汽等湿热）烫伤",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "scald yourself",
+          "be scalded by steam",
+          "scalding water"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She scalded her foot with boiling water.",
+          "zh": "她的脚被开水烫了。",
+          "context": "厨房"
+        },
+        {
+          "en": "He was scalded by steam from the kettle.",
+          "zh": "他被水壶喷出的蒸汽烫伤。",
+          "context": "事故"
+        }
+      ],
+      "chunks": [
+        "scald yourself",
+        "be scalded by",
+        "scalding water"
+      ],
+      "translation_type": "近义词",
+      "note": "scald 专指被开水、蒸汽、热汤这类“湿热”烫伤；burn 泛指一切高温（火、烤箱、热金属）。中文“烫”两种都覆盖，英文要分干湿。",
+      "memory": {
+        "core_image": "开水泼到脚背，皮肤立刻发红。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to heat a liquid until it is almost boiling",
+      "definition_zh": "把（牛奶等液体）加热到将沸",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "scald the milk",
+          "scalded cream"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Scald the milk, then let it cool slightly.",
+          "zh": "把牛奶加热到将沸，再稍放凉。",
+          "context": "烹饪"
+        },
+        {
+          "en": "The recipe calls for scalded cream.",
+          "zh": "这个食谱要用加热到将沸的奶油。",
+          "context": "烘焙"
+        }
+      ],
+      "chunks": [
+        "scald the milk",
+        "scalded cream"
+      ],
+      "translation_type": "无对应词",
+      "note": "这一义项是烹饪术语，指“加热到将沸但没滚”（scald the milk）；boil 是“煮沸”。中文没有对应单词，只能说“加热到将沸”。",
+      "memory": {
+        "core_image": "锅边冒起第一圈小泡。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一锅开水泼出来的那一瞬间。",
+    "mnemonic": {
+      "text": "scald 与 scold（责骂）只差一个字母，但都带“猛烈”的味道：scold 是嘴上猛烈，scald 是热水猛烈。记住 sc-a-ld 里的 a 像“啊”的一声——被烫到会叫。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "burn",
+        "blanch",
+        "singe"
+      ],
+      "antonyms": [
+        "freeze",
+        "chill"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "scalding",
+        "scalded"
+      ],
+      "root_affix": "拉丁 excaldare（用热水洗）"
+    },
+    "contrast": [
+      {
+        "with": "burn",
+        "sense_id": "s1",
+        "distinction": "scald 专指湿热（开水、蒸汽、热汤）造成的烫伤；burn 泛指一切高温（火、烤箱门、热锅）。被开水浇到用 scald 更精确，被烤箱门烫到用 burn。",
+        "l1_interference": "*She burnt her foot with boiling water.*（想说是开水烫的）-> She scalded her foot with boiling water."
+      },
+      {
+        "with": "burn",
+        "sense_id": "s2",
+        "distinction": "scald 作烹饪术语是“加热到将沸”（scald the milk）；burn 是“烧焦、烧糊”（burn the milk）。一个是恰到火候，一个是过了火，结果相反。",
+        "l1_interference": "*Burn the milk, then let it cool slightly.*（食谱里要求加热到将沸）-> Scald the milk, then let it cool slightly."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.48,
+      "initial_difficulty": 4.15,
+      "derivation": "mean=(6+2+4+3+4+2)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×1.50)=1.48d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

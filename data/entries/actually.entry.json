@@ -5,7 +5,10 @@
     "brE": "/ˈæk.tʃu.ə.li/",
     "amE": "/ˈæk.tʃu.ə.li/"
   },
-  "frequency": { "band": "top3000", "cefr": "B1" },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
   "semantic_field": "discourse markers",
   "senses": [
     {
@@ -14,9 +17,15 @@
       "is_prototype": true,
       "definition_en": "used to correct a misunderstanding, or to say that something is surprising or unexpected",
       "definition_zh": "其实、实际上（纠正对方的预期或误解）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["Actually, 句子", "句子, actually.", "actually + 动词"]
+        "colligation": [
+          "Actually, 句子",
+          "句子, actually.",
+          "actually + 动词"
+        ]
       },
       "examples": [
         {
@@ -30,7 +39,12 @@
           "context": "购物"
         }
       ],
-      "chunks": ["Actually, ...", "but actually", "actually not", "well, actually"],
+      "chunks": [
+        "Actually, ...",
+        "but actually",
+        "actually not",
+        "well, actually"
+      ],
       "translation_type": "近义词",
       "note": "中文最常见的误译是把 actually 当成「目前、当前」——那是 currently / at the moment。Actually 的核心是**纠正预期**：对方以为 A，你说其实是 B。所以它常与 but 连用，或放在句首引出反转。另有一个位置差异：句首 Actually, he's my brother 是「其实他是我哥」（纠正误解）；句中 He actually bought it 是「他居然真的买了」（表意外）。位置不改词，只改语气，这一点中文要分两句说。"
     },
@@ -40,9 +54,14 @@
       "is_prototype": false,
       "definition_en": "used to be polite when you disagree, or to soften a correction",
       "definition_zh": "（委婉地）其实……（在表示不同意见前缓和语气）",
-      "register": ["口语"],
+      "register": [
+        "口语"
+      ],
       "grammar": {
-        "colligation": ["Actually, ...", "Well, actually ..."]
+        "colligation": [
+          "Actually, ...",
+          "Well, actually ..."
+        ]
       },
       "examples": [
         {
@@ -56,7 +75,11 @@
           "context": "剧院"
         }
       ],
-      "chunks": ["Well, actually ...", "Actually, I think ...", "actually, no"],
+      "chunks": [
+        "Well, actually ...",
+        "Actually, I think ...",
+        "actually, no"
+      ],
       "translation_type": "近义词",
       "note": "这个义项与 s1 是同一个词，但功能不同：它不纠正事实，而是**缓和异议**。在英语文化里，直接说 You are wrong 很冲，先说 Actually 就把「你错了」变成「我这边的情况是」。对上级、客户提不同意见时，这个缓冲几乎必备。中文没有完全对应的词——「其实」硬了一点，「不好意思」又太软，所以学习者往往直接省略，结果句子显得生硬。"
     }
@@ -69,10 +92,20 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["in fact", "as a matter of fact", "really"],
-      "antonyms": ["supposedly", "allegedly"],
+      "synonyms": [
+        "in fact",
+        "as a matter of fact",
+        "really"
+      ],
+      "antonyms": [
+        "supposedly",
+        "allegedly"
+      ],
       "hyponyms": [],
-      "derivatives": ["actual", "actuality"],
+      "derivatives": [
+        "actual",
+        "actuality"
+      ],
       "root_affix": "act（做）+ -ual → actual「已做成的、实际的」"
     },
     "contrast": [
@@ -99,6 +132,12 @@
         "sense_id": "s1",
         "distinction": "actually 纠正「事实与预期的差」（你以为八点，其实九点），literally 纠正「字面与比喻的差」（不是比喻，而是真的背在背上）。两者在口语里都被当强调词滥用，混用后句子会同时失去这两种精度——一个是真假，一个是读法。",
         "l1_interference": "*He actually carried the team on his back.* （想说明不是比喻）→ He literally carried the team on his back."
+      },
+      {
+        "with": "honesty",
+        "sense_id": "s2",
+        "distinction": "actually 是“其实”，用来纠正事实或预期（It is actually cheaper than it looks）；in all honesty / to be honest 是“说实话”，用来表明自己坦白、不藏话。想强调“我说的是心里话”用 honesty，想强调“事实不是你以为的那样”用 actually。",
+        "l1_interference": "*Honesty, the train is cheaper than the bus.*（想纠正价格预期）-> Actually, the train is cheaper than the bus."
       }
     ],
     "difficulty": {
@@ -111,7 +150,7 @@
     },
     "srs_seed": {
       "initial_stability": 1.57,
-      "initial_difficulty": 4.00,
+      "initial_difficulty": 4,
       "derivation": "mean=(2+5+3+4+5+2)/6=3.50 → D0=1+0.9×3.50=4.15；S0=2.5×e^(-0.35×(3.50-2))=1.48d，取 1.57d"
     }
   },

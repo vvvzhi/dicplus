@@ -1,0 +1,136 @@
+{
+  "headword": "scald",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她的脚被开水「烫」了。表示被开水蒸汽烫伤用哪个词？",
+      "answer": "scald",
+      "distractors": [
+        {
+          "word": "burn",
+          "why_wrong": "burn 泛指高温，不含湿热"
+        },
+        {
+          "word": "boil",
+          "why_wrong": "boil 指煮沸"
+        },
+        {
+          "word": "hurt",
+          "why_wrong": "hurt 太泛"
+        }
+      ],
+      "grading": [
+        "是否答出 scald",
+        "scald your foot",
+        "湿热烫伤义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ her foot with boiling water.",
+      "answer": "scalded",
+      "distractors": [
+        {
+          "word": "burnt",
+          "why_wrong": "burnt 泛指高温，此处指开水"
+        },
+        {
+          "word": "boiled",
+          "why_wrong": "boiled 指煮沸"
+        },
+        {
+          "word": "hurt",
+          "why_wrong": "hurt 不含高温"
+        }
+      ],
+      "grading": [
+        "scalded",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他被水壶喷出的蒸汽烫伤。用 scald 写一句英文。",
+      "answer": "He was scalded by steam from the kettle.",
+      "distractors": [],
+      "grading": [
+        "使用 scalded",
+        "be scalded by",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "把牛奶「加热到将沸」，再稍放凉。表示加热到将沸用哪个词？",
+      "answer": "scald",
+      "distractors": [
+        {
+          "word": "boil",
+          "why_wrong": "boil 指煮沸"
+        },
+        {
+          "word": "burn",
+          "why_wrong": "burn 指烧糊"
+        },
+        {
+          "word": "warm",
+          "why_wrong": "warm 只指温热"
+        }
+      ],
+      "grading": [
+        "是否答出 scald",
+        "scald the milk",
+        "加热到将沸义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____ the milk, then let it cool slightly.",
+      "answer": "Scald",
+      "distractors": [
+        {
+          "word": "Boil",
+          "why_wrong": "Boil 指煮沸，火候过了"
+        },
+        {
+          "word": "Burn",
+          "why_wrong": "Burn 指烧糊"
+        },
+        {
+          "word": "Warm",
+          "why_wrong": "Warm 只指温热"
+        }
+      ],
+      "grading": [
+        "Scald",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这个食谱要用加热到将沸的奶油。用 scald 写一句英文。",
+      "answer": "The recipe calls for scalded cream.",
+      "distractors": [],
+      "grading": [
+        "使用 scalded",
+        "scalded cream",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
