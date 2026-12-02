@@ -1,7 +1,7 @@
 {
   "description": "批次注册中心。tools/ 下每份词表都必须在这里登记；CI 与 sample-all 只认这份清单，新增一批 = 加一行 + 加一份词表文件，不再手改 ci.yml。",
   "version": 1,
-  "currentBatch": 79,
+  "currentBatch": 80,
   "lists": [
     {
       "id": "sample50",
@@ -987,6 +987,19 @@
         "机遇与目标",
         "构造与强弱",
         "痕迹与名声"
+      ]
+    },
+    {
+      "id": "batch80",
+      "file": "tools/batch80.json",
+      "kind": "extension",
+      "batch": 80,
+      "words": 9,
+      "dimensions": [
+        "频率与顺序",
+        "目标与强化",
+        "建筑与语气",
+        "官方与对抗"
       ]
     }
   ]

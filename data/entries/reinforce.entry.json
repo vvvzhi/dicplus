@@ -1,0 +1,225 @@
+{
+  "headword": "reinforce",
+  "pos_forms": [
+    {
+      "form": "reinforces",
+      "tag": "3sg"
+    },
+    {
+      "form": "reinforced",
+      "tag": "past"
+    },
+    {
+      "form": "reinforced",
+      "tag": "pp"
+    },
+    {
+      "form": "reinforcing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌriːɪnˈfɔːs/",
+    "amE": "/ˌriːɪnˈfɔːrs/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "change and condition",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to make a structure or material stronger by adding something to it",
+      "definition_zh": "加固、增强（用额外材料使结构更结实）",
+      "register": [
+        "中性",
+        "术语"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "reinforce a wall",
+          "reinforced concrete",
+          "reinforce the structure"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The walls were reinforced with steel bars.",
+          "zh": "墙体用钢筋加固过。",
+          "context": "工程"
+        },
+        {
+          "en": "They reinforced the bridge before the storm.",
+          "zh": "暴风雨来临前他们加固了那座桥。",
+          "context": "工程"
+        }
+      ],
+      "chunks": [
+        "reinforce a wall",
+        "reinforced concrete",
+        "reinforce the structure"
+      ],
+      "translation_type": "近义词",
+      "note": "reinforce 强调“加东西去加固”（reinforced concrete）；strengthen 更泛，可指身体、关系、信念变强。",
+      "memory": {
+        "core_image": "往墙里插进去的一排钢筋。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to make an idea, feeling, or belief stronger",
+      "definition_zh": "强化、加深（看法、感觉、信念）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "reinforce the idea",
+          "reinforce stereotypes",
+          "reinforce a belief"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The film reinforces the idea that hard work pays off.",
+          "zh": "这部电影强化了“努力就有回报”这一观念。",
+          "context": "影评"
+        },
+        {
+          "en": "Such jokes reinforce stereotypes about women.",
+          "zh": "这类笑话加深了对女性的刻板印象。",
+          "context": "社会"
+        }
+      ],
+      "chunks": [
+        "reinforce the idea",
+        "reinforce stereotypes",
+        "reinforce a belief"
+      ],
+      "translation_type": "近义词",
+      "note": "reinforce 用于观念时带“越加强化、越固化”的意味（reinforce stereotypes），常含批评；strengthen 更中性。",
+      "memory": {
+        "core_image": "同一句话被重复贴满整面墙。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to give more support to an army, a group, or an effort",
+      "definition_zh": "增援、加强（兵力或力量）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "reinforce the troops",
+          "reinforce the police",
+          "send troops to reinforce"
+        ]
+      },
+      "examples": [
+        {
+          "en": "More troops were sent to reinforce the border.",
+          "zh": "更多部队被派去增援边境。",
+          "context": "军事"
+        },
+        {
+          "en": "Police were reinforced by officers from nearby towns.",
+          "zh": "附近城镇的警员增援了警力。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "reinforce the troops",
+        "reinforce the border",
+        "send troops to reinforce"
+      ],
+      "translation_type": "近义词",
+      "note": "reinforce 用于军事时指“增派力量去支援”（reinforce the border）；中文“增援”不要写成 increase the army，那是“扩军”。",
+      "memory": {
+        "core_image": "开往前线的增援车队。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "往里再加一层，让它更结实、更牢固。",
+    "mnemonic": {
+      "text": "re-（再）+ in-（进入）+ force（力量）→ 再注入一股力量：加固、强化、增援。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "strengthen",
+        "support",
+        "bolster"
+      ],
+      "antonyms": [
+        "weaken",
+        "undermine"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "reinforcement",
+        "reinforced"
+      ],
+      "root_affix": "拉丁 fortis（强壮）"
+    },
+    "contrast": [
+      {
+        "with": "strengthen",
+        "sense_id": "s1",
+        "distinction": "reinforce 强调“加额外的东西去加固”（reinforced concrete）；strengthen 更泛，可指身体、结构、关系变强。",
+        "l1_interference": "*The walls were strengthened with steel bars.*（强调加入钢筋）-> The walls were reinforced with steel bars."
+      },
+      {
+        "with": "strengthen",
+        "sense_id": "s2",
+        "distinction": "reinforce 用于观念时常含“越加固化、更难改变”的批评意味（reinforce stereotypes）；strengthen 更中性，只表示变强。",
+        "l1_interference": "*Such jokes strengthen stereotypes about women.*（含批评意味）-> Such jokes reinforce stereotypes about women."
+      },
+      {
+        "with": "weaken",
+        "sense_id": "s3",
+        "distinction": "reinforce 是增援、加强力量；weaken 是削弱、使变弱，两者方向相反。",
+        "l1_interference": "*More troops were sent to weaken the border.*（方向反了）-> More troops were sent to reinforce the border."
+      },
+      {
+        "with": "undermine",
+        "sense_id": "s2",
+        "distinction": "reinforce 让某种观念更牢固（reinforce stereotypes）；undermine 让信任、权威一点点瓦解（undermine trust），两者方向相反。",
+        "l1_interference": "*Such jokes undermine stereotypes about women, so they keep spreading.*（方向反了）-> Such jokes reinforce stereotypes about women, so they keep spreading."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(4+2+5+3+3+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

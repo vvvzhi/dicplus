@@ -1,0 +1,136 @@
+{
+  "headword": "official",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "政府就这起事故发表了「官方」声明。表示由有权机构发布用哪个形容词？",
+      "answer": "official",
+      "distractors": [
+        {
+          "word": "formal",
+          "why_wrong": "formal 强调合乎形式与程序"
+        },
+        {
+          "word": "casual",
+          "why_wrong": "casual 是随便的"
+        },
+        {
+          "word": "regular",
+          "why_wrong": "regular 是定期的"
+        }
+      ],
+      "grading": [
+        "是否答出 official",
+        "an official statement 搭配",
+        "官方义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ figures show unemployment is falling.",
+      "answer": "Official",
+      "distractors": [
+        {
+          "word": "Formal",
+          "why_wrong": "formal figures 语义不符"
+        },
+        {
+          "word": "Casual",
+          "why_wrong": "casual figures 语义不符"
+        },
+        {
+          "word": "Regular",
+          "why_wrong": "regular figures 指定期数据"
+        }
+      ],
+      "grading": [
+        "official figures 搭配",
+        "形容词位置",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这条消息来自官方渠道。用 official 写一句英文。",
+      "answer": "The news comes from an official source.",
+      "distractors": [],
+      "grading": [
+        "使用 official",
+        "an official source 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "一位高级「官员」证实了这一消息。指机构或政府中有职位的人用哪个名词？",
+      "answer": "official",
+      "distractors": [
+        {
+          "word": "officer",
+          "why_wrong": "officer 多指军警或公司高级职员"
+        },
+        {
+          "word": "clerk",
+          "why_wrong": "clerk 是职员，不带职位权威"
+        },
+        {
+          "word": "employer",
+          "why_wrong": "employer 是雇主"
+        }
+      ],
+      "grading": [
+        "是否答出 official",
+        "a senior official 搭配",
+        "官员义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Union ____ met the management yesterday.",
+      "answer": "officials",
+      "distractors": [
+        {
+          "word": "officers",
+          "why_wrong": "union officers 不如 officials 常用"
+        },
+        {
+          "word": "clerks",
+          "why_wrong": "clerks 是职员"
+        },
+        {
+          "word": "employers",
+          "why_wrong": "employers 是雇主"
+        }
+      ],
+      "grading": [
+        "union officials 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说一位政府官员确认了新政策。用 official 写一句英文。",
+      "answer": "A government official confirmed the new policy.",
+      "distractors": [],
+      "grading": [
+        "使用 official",
+        "a government official 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

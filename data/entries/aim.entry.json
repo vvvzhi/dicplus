@@ -1,0 +1,202 @@
+{
+  "headword": "aim",
+  "pos_forms": [
+    {
+      "form": "aims",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/eɪm/",
+    "amE": "/eɪm/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "goals and intention",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "what you are trying to achieve; a purpose",
+      "definition_zh": "目标、目的（想达成的事）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "the aim of sth",
+          "with the aim of doing",
+          "achieve an aim"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The aim of the course is to improve your writing.",
+          "zh": "这门课的目标是提高你的写作。",
+          "context": "教育"
+        },
+        {
+          "en": "They met with the aim of reaching an agreement.",
+          "zh": "他们会面是为了达成协议。",
+          "context": "谈判"
+        }
+      ],
+      "chunks": [
+        "the aim of sth",
+        "with the aim of doing",
+        "achieve your aim"
+      ],
+      "translation_type": "近义词",
+      "note": "aim 指想达成的方向（the aim of the course）；goal 更具体、更像可量化的里程碑（score a goal, set a goal）；target 强调数字指标。",
+      "memory": {
+        "core_image": "靶心上那个红点。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to try or plan to achieve something",
+      "definition_zh": "旨在、力求做（想做某事）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "aim to do sth",
+          "aim at doing sth",
+          "be aimed at"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We aim to finish the report by Friday.",
+          "zh": "我们力求周五前完成报告。",
+          "context": "职场"
+        },
+        {
+          "en": "The campaign is aimed at young voters.",
+          "zh": "这场活动针对年轻选民。",
+          "context": "政治"
+        }
+      ],
+      "chunks": [
+        "aim to do sth",
+        "aim at doing sth",
+        "be aimed at"
+      ],
+      "translation_type": "近义词",
+      "note": "aim 接不定式（aim to do）或 at doing；不能说 *aim doing*。intend 更强调心里已定的意图，aim 更强调努力方向。",
+      "memory": {
+        "core_image": "举枪前眯起的那只眼。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to point a weapon or object towards a target",
+      "definition_zh": "瞄准、对准（把武器或镜头对着目标）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "aim sth at sb",
+          "aim a camera at",
+          "aim carefully"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He aimed the camera at the bird.",
+          "zh": "他把镜头对准了那只鸟。",
+          "context": "摄影"
+        },
+        {
+          "en": "Never aim a gun at anyone, even as a joke.",
+          "zh": "绝不要把枪口对准任何人，开玩笑也不行。",
+          "context": "安全"
+        }
+      ],
+      "chunks": [
+        "aim sth at sb",
+        "aim a camera at",
+        "aim carefully"
+      ],
+      "translation_type": "近义词",
+      "note": "aim 作“瞄准”必须带 at（aim the camera at the bird）；中文“瞄准某人”不能写成 *aim sb*。",
+      "memory": {
+        "core_image": "准星和靶心连成一条线。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "把视线和准星对准靶心。",
+    "mnemonic": {
+      "text": "aim 的核心画面是“对准”：对准目标就是想达成的事（aim），对准靶心就是瞄准（aim at）。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "goal",
+        "purpose",
+        "intend"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "aimless",
+        "aimlessly"
+      ],
+      "root_affix": "古法语 esmer（估量、瞄准）"
+    },
+    "contrast": [
+      {
+        "with": "object",
+        "sense_id": "s1",
+        "distinction": "aim 更通用，指想努力达成的方向（the aim of the course）；object 作“目标”多见于学术与说明文（the object of the study）。",
+        "l1_interference": "*The object of the course is to improve your writing.*（日常说法）-> The aim of the course is to improve your writing."
+      },
+      {
+        "with": "intend",
+        "sense_id": "s2",
+        "distinction": "aim 强调努力的方向，后接 to do（aim to finish）；intend 强调心里已定的意图，更正式，也可接 that 从句或名词。",
+        "l1_interference": "*We intend finishing the report by Friday.*（此处更常用 aim）-> We aim to finish the report by Friday."
+      },
+      {
+        "with": "against",
+        "sense_id": "s3",
+        "distinction": "“瞄准”用 aim at（aim the camera at the bird）；against 是“反对、靠着”，不能表示瞄准的方向。中文“对准”容易被误写成 against。",
+        "l1_interference": "*He aimed the camera against the bird.* -> He aimed the camera at the bird."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+2+3+4+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

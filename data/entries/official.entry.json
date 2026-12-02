@@ -1,0 +1,163 @@
+{
+  "headword": "official",
+  "pos_forms": [
+    {
+      "form": "officials",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əˈfɪʃl/",
+    "amE": "/əˈfɪʃl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "government and authority",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "approved by or coming from someone in a position of authority",
+      "definition_zh": "官方的、正式的（由有权机构发布或认可的）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "an official statement",
+          "official figures",
+          "the official website"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The government gave an official statement about the accident.",
+          "zh": "政府就这起事故发表了官方声明。",
+          "context": "新闻"
+        },
+        {
+          "en": "Official figures show unemployment is falling.",
+          "zh": "官方数据显示失业率在下降。",
+          "context": "经济"
+        }
+      ],
+      "chunks": [
+        "an official statement",
+        "official figures",
+        "the official website",
+        "official sources"
+      ],
+      "translation_type": "近义词",
+      "note": "official 强调“来自官方机构的”（an official statement）；formal 强调“合乎形式与程序”（a formal agreement），两者不能互换。",
+      "memory": {
+        "core_image": "印着国徽的新闻稿抬头。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person who holds a position of authority in an organization or government",
+      "definition_zh": "官员、负责人（机构或政府中有职位的人）",
+      "register": [
+        "中性",
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a government official",
+          "a senior official",
+          "union officials"
+        ]
+      },
+      "examples": [
+        {
+          "en": "A senior official confirmed the news.",
+          "zh": "一位高级官员证实了这一消息。",
+          "context": "新闻"
+        },
+        {
+          "en": "Union officials met the management yesterday.",
+          "zh": "工会负责人昨天与管理层会面。",
+          "context": "劳资"
+        }
+      ],
+      "chunks": [
+        "a government official",
+        "a senior official",
+        "union officials"
+      ],
+      "translation_type": "近义词",
+      "note": "official 作名词指“有职位的负责人”（a government official）；officer 多指军警或公司里的高级职员，两者不通用。",
+      "memory": {
+        "core_image": "发布会前排那排深色西装。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "盖了官方印章的那一份。",
+    "mnemonic": {
+      "text": "office（职务、机关）+ -ial → 跟机关职务有关的：官方的；有职务的人就是 official。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "formal",
+        "authorized",
+        "officer"
+      ],
+      "antonyms": [
+        "unofficial",
+        "informal",
+        "casual"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "officially",
+        "unofficial"
+      ],
+      "root_affix": "拉丁 officium（职务、责任）"
+    },
+    "contrast": [
+      {
+        "with": "formal",
+        "sense_id": "s1",
+        "distinction": "official 强调“来自官方机构”（an official statement）；formal 强调“合乎形式与程序”（a formal agreement）。官方发言未必 formal，formal 协议也未必出自官方。",
+        "l1_interference": "*The two sides reached an official agreement after long talks.*（强调走完程序）-> The two sides reached a formal agreement after long talks."
+      },
+      {
+        "with": "officer",
+        "sense_id": "s2",
+        "distinction": "official 指政府或机构里的负责人（a government official）；officer 多指军警或公司高级职员（a police officer, a bank officer）。",
+        "l1_interference": "*A police official stopped us at the checkpoint.*（指警员）-> A police officer stopped us at the checkpoint."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+1+4+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

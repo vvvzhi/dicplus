@@ -1,0 +1,136 @@
+{
+  "headword": "building",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这栋办公「楼」有二十层。表示有屋顶和墙的实体建筑用哪个词？",
+      "answer": "building",
+      "distractors": [
+        {
+          "word": "structure",
+          "why_wrong": "structure 偏工程、技术说法"
+        },
+        {
+          "word": "construction",
+          "why_wrong": "construction 指建造过程或工地"
+        },
+        {
+          "word": "architecture",
+          "why_wrong": "architecture 指建筑学或风格"
+        }
+      ],
+      "grading": [
+        "是否答出 building",
+        "an office building 搭配",
+        "建筑物义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Several ____ were damaged in the storm.",
+      "answer": "buildings",
+      "distractors": [
+        {
+          "word": "structures",
+          "why_wrong": "structures 偏工程说法"
+        },
+        {
+          "word": "constructions",
+          "why_wrong": "constructions 指建造物时少见"
+        },
+        {
+          "word": "architectures",
+          "why_wrong": "architecture 不可数"
+        }
+      ],
+      "grading": [
+        "buildings 搭配",
+        "名词复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你描述小区里新盖了一栋高楼。用 building 写一句英文。",
+      "answer": "A new tall building has gone up in our neighbourhood.",
+      "distractors": [],
+      "grading": [
+        "使用 building",
+        "a tall building 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "新医院的「建造」花了四年。表示施工这件事用哪个词？",
+      "answer": "building",
+      "distractors": [
+        {
+          "word": "structure",
+          "why_wrong": "structure 指结构或建筑物"
+        },
+        {
+          "word": "architecture",
+          "why_wrong": "architecture 指建筑学"
+        },
+        {
+          "word": "occasion",
+          "why_wrong": "occasion 是场合"
+        }
+      ],
+      "grading": [
+        "是否答出 building",
+        "the building of sth 搭配",
+        "建造义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ____ of the new hospital took four years.",
+      "answer": "building",
+      "distractors": [
+        {
+          "word": "structure",
+          "why_wrong": "the structure of the hospital 指结构"
+        },
+        {
+          "word": "architecture",
+          "why_wrong": "the architecture of the hospital 指风格"
+        },
+        {
+          "word": "occasion",
+          "why_wrong": "the occasion of the hospital 语义不符"
+        }
+      ],
+      "grading": [
+        "the building of sth 搭配",
+        "不可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说施工明年春天开始。用 building 写一句英文。",
+      "answer": "Building work will start next spring.",
+      "distractors": [],
+      "grading": [
+        "使用 building",
+        "building work 搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
