@@ -1,0 +1,167 @@
+{
+  "headword": "hearing",
+  "pos_forms": [
+    {
+      "form": "hearings",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈhɪərɪŋ/",
+    "amE": "/ˈhɪrɪŋ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "law and justice",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the ability to notice sounds with your ears",
+      "definition_zh": "听力、听觉（听声音的能力）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "good hearing",
+          "lose your hearing",
+          "hearing aid",
+          "hard of hearing"
+        ]
+      },
+      "examples": [
+        {
+          "en": "His hearing has got worse with age.",
+          "zh": "他的听力随年龄变差了。",
+          "context": "医疗"
+        },
+        {
+          "en": "She wears a hearing aid in one ear.",
+          "zh": "她一只耳朵戴助听器。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "good hearing",
+        "lose your hearing",
+        "a hearing aid",
+        "hard of hearing"
+      ],
+      "translation_type": "近义词",
+      "note": "hearing 是“听觉”这一能力，不可数（lose your hearing）；listening 是“听”这个动作。说“听力不好”用 have bad hearing 或 hard of hearing。",
+      "memory": {
+        "core_image": "测听室里戴耳机、按按钮的那一刻。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "an official meeting where facts are discussed before a decision",
+      "definition_zh": "听证会、庭前聆讯（正式听取意见的会议）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a court hearing",
+          "a public hearing",
+          "hold a hearing",
+          "at the hearing"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The court will hold a hearing next month.",
+          "zh": "法院下个月将举行听证。",
+          "context": "法律"
+        },
+        {
+          "en": "Residents spoke at the public hearing.",
+          "zh": "居民在公开听证会上发了言。",
+          "context": "市政"
+        }
+      ],
+      "chunks": [
+        "a court hearing",
+        "a public hearing",
+        "hold a hearing",
+        "at the hearing"
+      ],
+      "translation_type": "近义词",
+      "note": "hearing 是听证会、庭前聆讯，只听取意见不作最终裁决；trial 是完整审理并判罪。",
+      "memory": {
+        "core_image": "长桌一侧坐着委员会，另一侧是发言人。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "耳朵接住声音的那一下。",
+    "mnemonic": {
+      "text": "hear（听）+ -ing（名词）→ 听的能力，或一场“听取意见”的会。同族 hear、heard、overhear。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "listening",
+        "audition",
+        "inquiry"
+      ],
+      "antonyms": [
+        "deafness"
+      ],
+      "hyponyms": [
+        "court hearing",
+        "public hearing"
+      ],
+      "derivatives": [
+        "hear",
+        "heard",
+        "overhear",
+        "hearing aid"
+      ],
+      "root_affix": "古英语 hieran（听）"
+    },
+    "contrast": [
+      {
+        "with": "listening",
+        "sense_id": "s1",
+        "distinction": "hearing 是“听觉”这种能力（lose your hearing, good hearing）；listening 是主动“听”的动作（listening practice）。能力不能说 *lose your listening*。",
+        "l1_interference": "*His listening has got worse with age.*（想说听力）-> His hearing has got worse with age."
+      },
+      {
+        "with": "trial",
+        "sense_id": "s2",
+        "distinction": "hearing 是听证会或庭前聆讯，只听取意见，不作最终裁决；trial 是完整审理并作出判决（stand trial）。",
+        "l1_interference": "*He is standing hearing for fraud next month.*（想说受审）-> He is standing trial for fraud next month."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+2+4+4+3+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

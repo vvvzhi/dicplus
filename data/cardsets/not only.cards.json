@@ -1,0 +1,136 @@
+{
+  "headword": "not only",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她是好医生，「不仅」如此，也是好老师。表示递进用哪个短语？",
+      "answer": "not only",
+      "distractors": [
+        {
+          "word": "more than",
+          "why_wrong": "more than 语气更轻，不带 but also 呼应"
+        },
+        {
+          "word": "as well as",
+          "why_wrong": "as well as 表并列，不强调递进"
+        },
+        {
+          "word": "only",
+          "why_wrong": "only 表“只是”，方向相反"
+        }
+      ],
+      "grading": [
+        "是否答出 not only",
+        "not only ... but also",
+        "递进义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She is ____ a good doctor but also a fine teacher.",
+      "answer": "not only",
+      "distractors": [
+        {
+          "word": "more than",
+          "why_wrong": "more than 不接 but also"
+        },
+        {
+          "word": "as well as",
+          "why_wrong": "as well as 不与 but also 搭配"
+        },
+        {
+          "word": "only",
+          "why_wrong": "only 表“只是”"
+        }
+      ],
+      "grading": [
+        "not only ... but also",
+        "搭配呼应",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这个方案既省钱又省时间。用 not only 写一句英文。",
+      "answer": "The plan is not only cheaper but also faster.",
+      "distractors": [],
+      "grading": [
+        "使用 not only",
+        "not only ... but also",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "句首强调「他不仅完成了报告」，后面要用什么结构？",
+      "answer": "Not only did he",
+      "distractors": [
+        {
+          "word": "Not only he",
+          "why_wrong": "句首不倒装不合语法"
+        },
+        {
+          "word": "Not only does he",
+          "why_wrong": "finished 是过去式，助动词用 did"
+        },
+        {
+          "word": "Not only has he",
+          "why_wrong": "时态不与 finished 匹配"
+        }
+      ],
+      "grading": [
+        "是否答出 Not only did he",
+        "部分倒装",
+        "时态一致"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Not only ____ finish the report, but he also checked every figure.",
+      "answer": "did he",
+      "distractors": [
+        {
+          "word": "he did",
+          "why_wrong": "语序未倒装"
+        },
+        {
+          "word": "he",
+          "why_wrong": "缺少助动词"
+        },
+        {
+          "word": "does he",
+          "why_wrong": "时态不符"
+        }
+      ],
+      "grading": [
+        "Not only did he",
+        "部分倒装",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这趟行程不仅晚点，行李还丢了。用 not only 写一句英文。",
+      "answer": "Not only was the trip late, but the luggage was lost.",
+      "distractors": [],
+      "grading": [
+        "使用 Not only",
+        "was 提前倒装",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "headword": "compared with",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/kəmˈpeəd wɪð/",
+    "amE": "/kəmˈperd wɪð/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "comparison and contrast",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to introduce the second thing you are comparing something to",
+      "definition_zh": "与……相比（引出被比较的另一方）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "compared with last year",
+          "compared with the average",
+          "be compared with"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Compared with last year, sales are up by ten percent.",
+          "zh": "与去年相比，销售额上升了百分之十。",
+          "context": "商业"
+        },
+        {
+          "en": "The figure is low compared with the national average.",
+          "zh": "与全国平均水平相比，这个数字偏低。",
+          "context": "统计"
+        }
+      ],
+      "chunks": [
+        "compared with last year",
+        "compared with the national average",
+        "be compared with"
+      ],
+      "translation_type": "近义词",
+      "note": "compared with 和 compared to 都可表“与……相比”；versus 多用于比赛对阵或两种选择的对立；than 必须跟在比较级后面（higher than）。",
+      "memory": {
+        "core_image": "两张报表并排摊在桌上，一张高一张低。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "把两样东西放到同一把尺子下面量。",
+    "mnemonic": {
+      "text": "compare（比较）+ -ed（过去分词）+ with（和……一起）→ 拿去和……比。分词短语作状语，主语与比较对象要同类。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "compared to",
+        "in comparison with",
+        "versus"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "compare",
+        "comparison",
+        "comparable"
+      ],
+      "root_affix": "拉丁 comparare（使成对、比较）"
+    },
+    "contrast": [
+      {
+        "with": "than",
+        "sense_id": "s1",
+        "distinction": "compared with 是独立的状语短语，可放在句首或句末（Compared with last year, sales rose.）；than 必须紧紧跟在比较级后面（higher than last year），不能单独引导比较。",
+        "l1_interference": "*Higher compared with last year, sales rose by ten percent.*（混用两种结构）-> Compared with last year, sales rose by ten percent."
+      },
+      {
+        "with": "versus",
+        "sense_id": "s1",
+        "distinction": "compared with 引出被比较的另一方，重点在“差异有多大”；versus 多用于比赛对阵（Arsenal versus Chelsea）或两种方案的对立，偏“对哪一个”。",
+        "l1_interference": "*Tonight it is Arsenal compared with Chelsea at the stadium.*（对阵）-> Tonight it is Arsenal versus Chelsea at the stadium."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+1+5+3+4+1)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

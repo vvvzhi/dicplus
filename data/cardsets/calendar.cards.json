@@ -1,0 +1,136 @@
+{
+  "headword": "calendar",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "厨房墙上挂着一本「日历」。表示按日期排列的图表用哪个词？",
+      "answer": "calendar",
+      "distractors": [
+        {
+          "word": "diary",
+          "why_wrong": "diary 是日记本或日程本"
+        },
+        {
+          "word": "schedule",
+          "why_wrong": "schedule 是时间安排表"
+        },
+        {
+          "word": "clock",
+          "why_wrong": "clock 是钟"
+        }
+      ],
+      "grading": [
+        "是否答出 calendar",
+        "a wall calendar",
+        "日历义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There is a ____ on the kitchen wall.",
+      "answer": "calendar",
+      "distractors": [
+        {
+          "word": "diary",
+          "why_wrong": "diary 一般随身携带"
+        },
+        {
+          "word": "schedule",
+          "why_wrong": "a schedule on the wall 指时刻表"
+        },
+        {
+          "word": "clock",
+          "why_wrong": "clock 是钟"
+        }
+      ],
+      "grading": [
+        "a calendar on the wall",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这个日期在日历上圈出来了。用 calendar 写一句英文。",
+      "answer": "The date is circled on the calendar.",
+      "distractors": [],
+      "grading": [
+        "使用 calendar",
+        "on the calendar",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "大多数国家使用公「历」。表示历法用哪个词？",
+      "answer": "calendar",
+      "distractors": [
+        {
+          "word": "schedule",
+          "why_wrong": "schedule 指时间表"
+        },
+        {
+          "word": "diary",
+          "why_wrong": "diary 指日记本"
+        },
+        {
+          "word": "date",
+          "why_wrong": "date 指具体日期"
+        }
+      ],
+      "grading": [
+        "是否答出 calendar",
+        "the Gregorian calendar",
+        "历法义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The academic ____ starts in September.",
+      "answer": "calendar",
+      "distractors": [
+        {
+          "word": "schedule",
+          "why_wrong": "the academic schedule 偏具体课表"
+        },
+        {
+          "word": "diary",
+          "why_wrong": "the academic diary 指记事本"
+        },
+        {
+          "word": "date",
+          "why_wrong": "date 指日期"
+        }
+      ],
+      "grading": [
+        "the academic calendar",
+        "机构安排语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说农历新年通常在二月。用 calendar 写一句英文。",
+      "answer": "Lunar New Year falls in February on the lunar calendar.",
+      "distractors": [],
+      "grading": [
+        "使用 lunar calendar",
+        "on the lunar calendar",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

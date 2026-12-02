@@ -1,0 +1,136 @@
+{
+  "headword": "may be",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他「可能」因为堵车要迟到。表示推测用哪两个词？",
+      "answer": "may be",
+      "distractors": [
+        {
+          "word": "maybe",
+          "why_wrong": "maybe 是副词，不能直接作谓语"
+        },
+        {
+          "word": "must be",
+          "why_wrong": "must be 表一定，把握更大"
+        },
+        {
+          "word": "can be",
+          "why_wrong": "can be 表能力或允许"
+        }
+      ],
+      "grading": [
+        "是否答出 may be",
+        "作谓语",
+        "推测义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ late because of the traffic.",
+      "answer": "may be",
+      "distractors": [
+        {
+          "word": "maybe",
+          "why_wrong": "maybe 是副词，不能作谓语"
+        },
+        {
+          "word": "must be",
+          "why_wrong": "must be 表确定"
+        },
+        {
+          "word": "may",
+          "why_wrong": "may 后缺 be"
+        }
+      ],
+      "grading": [
+        "may be 两个词",
+        "情态动词 + be",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说文件可能是被删掉了。用 may be 写一句英文。",
+      "answer": "It may be that the file was deleted.",
+      "distractors": [],
+      "grading": [
+        "使用 may be",
+        "it may be that",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "航班「可能被」取消。表示推测的被动用哪两个词？",
+      "answer": "may be",
+      "distractors": [
+        {
+          "word": "may",
+          "why_wrong": "may cancelled 缺 be"
+        },
+        {
+          "word": "maybe",
+          "why_wrong": "maybe 是副词"
+        },
+        {
+          "word": "must be",
+          "why_wrong": "must be 表确定"
+        }
+      ],
+      "grading": [
+        "是否答出 may be",
+        "may be + 过去分词",
+        "被动推测义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The flight ____ cancelled because of the storm.",
+      "answer": "may be",
+      "distractors": [
+        {
+          "word": "may",
+          "why_wrong": "may cancelled 语法错误"
+        },
+        {
+          "word": "maybe",
+          "why_wrong": "maybe 不能作谓语"
+        },
+        {
+          "word": "may have",
+          "why_wrong": "may have cancelled 是主动完成"
+        }
+      ],
+      "grading": [
+        "may be cancelled",
+        "被动结构",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：合同上写着可能需要付押金。用 may be 写一句英文。",
+      "answer": "A deposit may be required.",
+      "distractors": [],
+      "grading": [
+        "使用 may be",
+        "may be required",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -5,7 +5,10 @@
     "brE": "/ðæn/",
     "amE": "/ðæn/"
   },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "comparison and degree",
   "senses": [
     {
@@ -14,9 +17,16 @@
       "is_prototype": true,
       "definition_en": "used after a comparative adjective or adverb to introduce the second thing being compared",
       "definition_zh": "比（跟在比较级后，引出被比较的对象）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["比较级 + than", "more ... than ...", "rather than", "no sooner ... than ..."]
+        "colligation": [
+          "比较级 + than",
+          "more ... than ...",
+          "rather than",
+          "no sooner ... than ..."
+        ]
       },
       "examples": [
         {
@@ -30,7 +40,13 @@
           "context": "夸人"
         }
       ],
-      "chunks": ["more ... than ...", "rather than", "no sooner ... than ...", "no more than", "better than"],
+      "chunks": [
+        "more ... than ...",
+        "rather than",
+        "no sooner ... than ...",
+        "no more than",
+        "better than"
+      ],
       "translation_type": "近义词",
       "note": "三条。一是**than 前必须是比较级**：*more better*（双重比较级）与 *very better* 都不成立，应为 much better。二是**than 后的代词用主格**（正式）或宾格（口语）：taller than I / taller than me，考试写主格更稳。三是别与 then 混：than 有 a，管比较。"
     },
@@ -40,9 +56,16 @@
       "is_prototype": false,
       "definition_en": "used to say that one thing is not the same as another in a particular way",
       "definition_zh": "（than 后接名词或短语，省略动词）比……",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["比较级 + than + 名词", "more than + 数字", "other than", "none other than"]
+        "colligation": [
+          "比较级 + than + 名词",
+          "more than + 数字",
+          "other than",
+          "none other than"
+        ]
       },
       "examples": [
         {
@@ -51,7 +74,12 @@
           "context": "讲路况"
         }
       ],
-      "chunks": ["more than + 数字", "other than", "less than", "none other than"],
+      "chunks": [
+        "more than + 数字",
+        "other than",
+        "less than",
+        "none other than"
+      ],
       "translation_type": "近义词",
       "note": "than 后面直接接名词时，被比较的动词通常省略：It took more than three hours (it took)。more than + 数字是「超过」，less than 是「少于」，这两个组合里的 than 不能换成 then。other than 是「除了」，是另一个固定说法。"
     }
@@ -64,8 +92,13 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["compared with", "rather than"],
-      "antonyms": ["as"],
+      "synonyms": [
+        "compared with",
+        "rather than"
+      ],
+      "antonyms": [
+        "as"
+      ],
       "hyponyms": [],
       "derivatives": [],
       "root_affix": "古英语 thonne（那时，与 then 同源，后分化出比较义）"
@@ -106,6 +139,12 @@
         "sense_id": "s1",
         "distinction": "比较级用 than（better than），但 superior / inferior / senior / junior / prefer 后面用 to（superior to、prefer A to B）。这两组不能互换：*superior than* 与 *prefer A than B* 都是把词套错了公式。",
         "l1_interference": "*This model is superior than the old one.* → This model is superior to the old one."
+      },
+      {
+        "with": "compared with",
+        "sense_id": "s1",
+        "distinction": "than 必须紧跟在比较级后面引出对象（higher than last year）；compared with 是独立状语短语，可放句首（Compared with last year, sales rose.），两者不能混在一句里。",
+        "l1_interference": "*Higher compared with last year, sales rose by ten percent.*（混用）-> Compared with last year, sales rose by ten percent."
       }
     ],
     "difficulty": {

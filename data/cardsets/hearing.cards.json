@@ -1,0 +1,136 @@
+{
+  "headword": "hearing",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他的「听力」随年龄变差了。表示听声音的能力用哪个词？",
+      "answer": "hearing",
+      "distractors": [
+        {
+          "word": "listening",
+          "why_wrong": "listening 指听的动作"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "sound 指声音本身"
+        },
+        {
+          "word": "ear",
+          "why_wrong": "ear 指耳朵器官"
+        }
+      ],
+      "grading": [
+        "是否答出 hearing",
+        "lose your hearing",
+        "听力义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "His ____ has got worse with age.",
+      "answer": "hearing",
+      "distractors": [
+        {
+          "word": "listening",
+          "why_wrong": "listening 是动作，不表能力"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "sound 指声音"
+        },
+        {
+          "word": "ears",
+          "why_wrong": "ears 指器官"
+        }
+      ],
+      "grading": [
+        "hearing 不可数",
+        "能力语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她一只耳朵戴助听器。用 hearing 写一句英文。",
+      "answer": "She wears a hearing aid in one ear.",
+      "distractors": [],
+      "grading": [
+        "使用 hearing",
+        "a hearing aid",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "法院下月将举行「听证」。表示正式听取意见的会用哪个词？",
+      "answer": "hearing",
+      "distractors": [
+        {
+          "word": "trial",
+          "why_wrong": "trial 是完整审理并判罪"
+        },
+        {
+          "word": "meeting",
+          "why_wrong": "meeting 是普通会议"
+        },
+        {
+          "word": "court",
+          "why_wrong": "court 指法院本身"
+        }
+      ],
+      "grading": [
+        "是否答出 hearing",
+        "a court hearing",
+        "听证义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The court will hold a ____ next month.",
+      "answer": "hearing",
+      "distractors": [
+        {
+          "word": "trial",
+          "why_wrong": "a trial 是完整审理"
+        },
+        {
+          "word": "meeting",
+          "why_wrong": "a meeting 太泛"
+        },
+        {
+          "word": "court",
+          "why_wrong": "hold a court 搭配不成立"
+        }
+      ],
+      "grading": [
+        "hold a hearing",
+        "法律语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说居民在公开听证会上发了言。用 hearing 写一句英文。",
+      "answer": "Residents spoke at the public hearing.",
+      "distractors": [],
+      "grading": [
+        "使用 hearing",
+        "at the public hearing",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

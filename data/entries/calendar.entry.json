@@ -1,0 +1,159 @@
+{
+  "headword": "calendar",
+  "pos_forms": [
+    {
+      "form": "calendars",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈkælɪndə(r)/",
+    "amE": "/ˈkælɪndər/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "A2"
+  },
+  "semantic_field": "time and scheduling",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a chart showing the days, weeks and months of a year",
+      "definition_zh": "日历、挂历（按日期排列的图表）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a wall calendar",
+          "the calendar year",
+          "mark it on the calendar"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There is a calendar on the kitchen wall.",
+          "zh": "厨房墙上挂着一本日历。",
+          "context": "居家"
+        },
+        {
+          "en": "The fiscal year does not follow the calendar year.",
+          "zh": "财年并不按日历年计算。",
+          "context": "财务"
+        }
+      ],
+      "chunks": [
+        "a wall calendar",
+        "the calendar year",
+        "mark it on the calendar"
+      ],
+      "translation_type": "近义词",
+      "note": "calendar 是按日期排列的“日历”（a wall calendar, the calendar year）；diary 在英式里指随身日程本；schedule 指时间安排表。",
+      "memory": {
+        "core_image": "墙上那本一天撕一页的挂历。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a system for organizing the days of the year, or a list of planned events",
+      "definition_zh": "历法；日程表、活动安排",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "the Gregorian calendar",
+          "the academic calendar",
+          "a busy calendar"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The Gregorian calendar is used in most countries.",
+          "zh": "大多数国家使用公历。",
+          "context": "历史"
+        },
+        {
+          "en": "The academic calendar starts in September.",
+          "zh": "校历从九月开始。",
+          "context": "教育"
+        }
+      ],
+      "chunks": [
+        "the Gregorian calendar",
+        "the academic calendar",
+        "a busy calendar"
+      ],
+      "translation_type": "近义词",
+      "note": "calendar 也可指“历法”（the lunar calendar 农历）或机构的活动安排（the academic calendar）；电子日历说 calendar app。",
+      "memory": {
+        "core_image": "一张标满学期、假期和考试周的年度表。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一格一格的日期，排成一张网。",
+    "mnemonic": {
+      "text": "拉丁 calendae（每月初一）+ -arium（东西）→ 记初一的本子：日历。同族 calends。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "diary",
+        "planner",
+        "schedule"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "lunar calendar",
+        "academic calendar"
+      ],
+      "derivatives": [
+        "calendars",
+        "calendrical"
+      ],
+      "root_affix": "拉丁 calendae（每月初一）"
+    },
+    "contrast": [
+      {
+        "with": "diary",
+        "sense_id": "s1",
+        "distinction": "calendar 是日历本身（a wall calendar, the calendar year）；英式 diary 指随身携带的日程本，用来记约见（put it in the diary）。",
+        "l1_interference": "*I will put the meeting in my calendar so I do not forget.*（英式，随身日程本）-> I will put the meeting in my diary so I do not forget."
+      },
+      {
+        "with": "schedule",
+        "sense_id": "s2",
+        "distinction": "calendar 指日历或整年的活动安排（the academic calendar）；schedule 指具体的时间表、进度表（a tight schedule, train schedule），可细到几点。",
+        "l1_interference": "*The academic schedule starts in September and lists all term dates.*（想指校历）-> The academic calendar starts in September and lists all term dates."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4,
+      "derivation": "mean=(5+1+5+4+3+2)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

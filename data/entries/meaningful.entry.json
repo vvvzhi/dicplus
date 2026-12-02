@@ -1,0 +1,157 @@
+{
+  "headword": "meaningful",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈmiːnɪŋfl/",
+    "amE": "/ˈmiːnɪŋfl/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "having a serious, important or useful purpose or effect",
+      "definition_zh": "有意义的、有价值的（有实际作用或分量）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "a meaningful relationship",
+          "meaningful work",
+          "a meaningful change"
+        ]
+      },
+      "examples": [
+        {
+          "en": "They had a meaningful conversation about their future.",
+          "zh": "他们就未来进行了一次有意义的谈话。",
+          "context": "生活"
+        },
+        {
+          "en": "The job gives her meaningful work.",
+          "zh": "这份工作让她做有意义的事。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "a meaningful conversation",
+        "meaningful work",
+        "a meaningful relationship"
+      ],
+      "translation_type": "近义词",
+      "note": "meaningful 指“有实际价值、有分量”（meaningful work）；significant 多指“重大、显著”，修饰眼神时是“意味深长”。",
+      "memory": {
+        "core_image": "谈完以后真的改变了决定的那次对话。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "having a clear meaning that can be understood",
+      "definition_zh": "意思清楚的、可理解的（不含糊）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "a meaningful sentence",
+          "a meaningful look",
+          "meaningful data"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Write a meaningful sentence with each new word.",
+          "zh": "用每个新词写一个意思清楚的句子。",
+          "context": "教学"
+        },
+        {
+          "en": "The data is only meaningful if we know the sample size.",
+          "zh": "只有知道样本量，这些数据才有意义。",
+          "context": "科研"
+        }
+      ],
+      "chunks": [
+        "a meaningful sentence",
+        "a meaningful look",
+        "meaningful data"
+      ],
+      "translation_type": "近义词",
+      "note": "meaningful 在语言教学里指“句子有意义、说得通”（a meaningful sentence），与 grammatically correct 相对；不是“重要”。",
+      "memory": {
+        "core_image": "学生造的句子终于不再是一串乱词。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一句话说完，对方真的懂了、也记住了。",
+    "mnemonic": {
+      "text": "meaning（意思）+ -ful（充满）→ 有意义的。同族 mean、meaning、meaningless。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "significant",
+        "valuable",
+        "purposeful"
+      ],
+      "antonyms": [
+        "meaningless",
+        "pointless",
+        "empty"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "meaning",
+        "mean",
+        "meaningfully",
+        "meaningless"
+      ],
+      "root_affix": "古英语 mænan（意指）"
+    },
+    "contrast": [
+      {
+        "with": "significant",
+        "sense_id": "s1",
+        "distinction": "meaningful 强调“有实际价值、让人有收获”（a meaningful conversation）；significant 强调“重大、显著”，修饰眼神时是“意味深长”，暗示有话没说。",
+        "l1_interference": "*Deepak and I had a significant conversation about our future, which helped us both.*（想说有收获的谈话）-> Deepak and I had a meaningful conversation about our future, which helped us both."
+      },
+      {
+        "with": "important",
+        "sense_id": "s2",
+        "distinction": "meaningful 在语言与数据语境指“意思清楚、说得通”（a meaningful sentence）；important 只表“重要”，不表说得通。",
+        "l1_interference": "*Write an important sentence with each new word.*（想说意思清楚的句子）-> Write a meaningful sentence with each new word."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(5+1+5+3+3+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

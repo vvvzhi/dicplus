@@ -1,0 +1,201 @@
+{
+  "headword": "thick",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "墙有两英尺「厚」。表示两面之间距离大用哪个词？",
+      "answer": "thick",
+      "distractors": [
+        {
+          "word": "dense",
+          "why_wrong": "dense 指密集"
+        },
+        {
+          "word": "wide",
+          "why_wrong": "wide 指宽度"
+        },
+        {
+          "word": "deep",
+          "why_wrong": "deep 指深度"
+        }
+      ],
+      "grading": [
+        "是否答出 thick",
+        "two feet thick",
+        "厚度义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The walls are two feet ____.",
+      "answer": "thick",
+      "distractors": [
+        {
+          "word": "thickness",
+          "why_wrong": "此处需形容词"
+        },
+        {
+          "word": "wide",
+          "why_wrong": "wide 指横向宽度"
+        },
+        {
+          "word": "deep",
+          "why_wrong": "deep 指深度"
+        }
+      ],
+      "grading": [
+        "two feet thick",
+        "形容词作表语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说出门前要穿厚外套。用 thick 写一句英文。",
+      "answer": "Put on a thick coat before you go out.",
+      "distractors": [],
+      "grading": [
+        "使用 thick",
+        "a thick coat",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "汤太「稠」了，倒不出来。表示不易流动用哪个词？",
+      "answer": "thick",
+      "distractors": [
+        {
+          "word": "dense",
+          "why_wrong": "dense 不修饰汤的稠度"
+        },
+        {
+          "word": "heavy",
+          "why_wrong": "heavy 指重量大"
+        },
+        {
+          "word": "strong",
+          "why_wrong": "strong 指味道浓烈"
+        }
+      ],
+      "grading": [
+        "是否答出 thick",
+        "thick soup",
+        "浓稠义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The room was ____ with smoke.",
+      "answer": "thick",
+      "distractors": [
+        {
+          "word": "dense",
+          "why_wrong": "dense with smoke 不如 thick 自然"
+        },
+        {
+          "word": "heavy",
+          "why_wrong": "heavy with smoke 语义偏"
+        },
+        {
+          "word": "full",
+          "why_wrong": "full with 搭配错误"
+        }
+      ],
+      "grading": [
+        "thick with smoke",
+        "介词搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说雾很大，看不清路。用 thick 写一句英文。",
+      "answer": "Thick fog made it hard to see the road.",
+      "distractors": [],
+      "grading": [
+        "使用 thick",
+        "thick fog",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "他有点「笨」，但很努力。英式口语表示迟钝用哪个词？",
+      "answer": "thick",
+      "distractors": [
+        {
+          "word": "dense",
+          "why_wrong": "dense 也可，但此处考英式口语"
+        },
+        {
+          "word": "slow",
+          "why_wrong": "slow 更中性，贬义弱"
+        },
+        {
+          "word": "heavy",
+          "why_wrong": "heavy 不表笨"
+        }
+      ],
+      "grading": [
+        "是否答出 thick",
+        "a bit thick",
+        "迟钝义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He is a bit ____, but he tries hard.",
+      "answer": "thick",
+      "distractors": [
+        {
+          "word": "slow",
+          "why_wrong": "a bit slow 也可，但贬义较弱"
+        },
+        {
+          "word": "dense",
+          "why_wrong": "a bit dense 更书面"
+        },
+        {
+          "word": "stupid",
+          "why_wrong": "stupid 语气过重"
+        }
+      ],
+      "grading": [
+        "a bit thick",
+        "口语语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你半开玩笑说对方不至于那么笨。用 thick 写一句英文。",
+      "answer": "You cannot be that thick.",
+      "distractors": [],
+      "grading": [
+        "使用 thick",
+        "that thick",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

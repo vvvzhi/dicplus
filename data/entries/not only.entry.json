@@ -1,0 +1,151 @@
+{
+  "headword": "not only",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/nɒt ˈəʊnli/",
+    "amE": "/nɑːt ˈoʊnli/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "grammar and function words",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to say that something is true in addition to something else",
+      "definition_zh": "不仅……（而且）（表示递进，后常接 but also）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "not only ... but also",
+          "not only A but B too",
+          "not only for"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She is not only a good doctor but also a fine teacher.",
+          "zh": "她不仅是好医生，也是好老师。",
+          "context": "职场"
+        },
+        {
+          "en": "The plan saves money and not only time.",
+          "zh": "这个方案省时间，也不只是省时间（还省钱）。",
+          "context": "会议"
+        }
+      ],
+      "chunks": [
+        "not only ... but also",
+        "not only A but B too",
+        "not only because"
+      ],
+      "translation_type": "近义词",
+      "note": "not only 是递进“不仅”，后面必须有 but also / but ... too 呼应；more than 表“不只是”，语气更轻，不带固定呼应。",
+      "memory": {
+        "core_image": "话说到一半，抬手再添一条。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "placed at the beginning of a sentence, it triggers inversion of subject and verb",
+      "definition_zh": "（置于句首）引起部分倒装",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "colligation": [
+          "Not only did he ...",
+          "Not only was it ...",
+          "Not only has she ..."
+        ]
+      },
+      "examples": [
+        {
+          "en": "Not only did he finish the report, but he also checked every figure.",
+          "zh": "他不仅完成了报告，还把每个数字都核对了。",
+          "context": "职场"
+        },
+        {
+          "en": "Not only was the trip late, but the luggage was lost.",
+          "zh": "这趟行程不仅晚点，行李还丢了。",
+          "context": "旅行"
+        }
+      ],
+      "chunks": [
+        "Not only did he ...",
+        "Not only was it ...",
+        "Not only has she ..."
+      ],
+      "translation_type": "近义词",
+      "note": "not only 放句首要部分倒装（Not only did he come, but ...）；不倒装是中文学习者最常犯的错，写 *Not only he came* 不对。",
+      "memory": {
+        "core_image": "句首一开门，助动词先跳出来。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一份清单，划掉一项又添一项。",
+    "mnemonic": {
+      "text": "not（不）+ only（只）→ 不止这一个，还有下一个。看到它就往后面找 but also。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "more than",
+        "as well as",
+        "besides"
+      ],
+      "antonyms": [
+        "only",
+        "merely"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "only"
+      ],
+      "root_affix": "古英语 anlic（唯一的）"
+    },
+    "contrast": [
+      {
+        "with": "more than",
+        "sense_id": "s1",
+        "distinction": "not only 是明确的递进，后面要有 but also 呼应（not only A but also B）；more than 表“不只是”，语气更轻，后面不接 but also。",
+        "l1_interference": "*He is more than a teacher but also a friend to us.*（混用）-> He is not only a teacher but also a friend to us."
+      },
+      {
+        "with": "also",
+        "sense_id": "s2",
+        "distinction": "句首的 not only 必须部分倒装（Not only did he come）；also 只是普通副词，不倒装，位置在实义动词前或 be 后。",
+        "l1_interference": "*Not only he came late, but he also forgot the file.* -> Not only did he come late, but he also forgot the file."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+1+3+2+5+1)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
