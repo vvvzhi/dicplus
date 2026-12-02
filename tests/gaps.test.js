@@ -206,6 +206,46 @@ test('gaps：词条自引与超长串被忽略', () => {
   assert.equal(scanGaps(fakeCorpus(entries)).missing.length, 0);
 });
 
+test('gaps：屈折变体不是待建词头', () => {
+  // 辨析里写 shelves / opened / catched 是在讲拼写与变形，不是要建一个叫
+  // shelves 的词条。之前每个变体都在缺口列表里留一条永远建不出来的假缺口。
+  const entries = [
+    entry('shelf', { contrast: [{ with: 'shelves' }] }),
+    entry('open', { contrast: [{ with: 'opened' }] }),
+    entry('catch', { contrast: [{ with: 'catched' }] }),
+    entry('run', { contrast: [{ with: 'running' }] }),
+    entry('big', { contrast: [{ with: 'bigger' }] }),
+    entry('make', { contrast: [{ with: 'making' }] }),
+    entry('wolf', { contrast: [{ with: 'wolves' }] }),
+  ];
+  const g = scanGaps(fakeCorpus(entries));
+  assert.deepEqual(g.missing.map((m) => m.word), [], '全部是屈折变体，不该留缺口');
+});
+
+test('gaps：屈折过滤不误吃真正的新词', () => {
+  // 宁可漏判也不误删：这些看似词尾变化，实为独立词条。
+  const entries = [
+    entry('car', { contrast: [{ with: 'carpet' }] }),
+    entry('bee', { contrast: [{ with: 'beetle' }] }),
+    entry('own', { contrast: [{ with: 'owner' }] }), // owner 未建档，且是独立词
+    entry('pot', { contrast: [{ with: 'pots' }] }),
+  ];
+  const g = scanGaps(fakeCorpus(entries));
+  const words = g.missing.map((m) => m.word);
+  assert.ok(words.includes('carpet'), 'carpet 与 car 无关，不能被吞掉');
+  assert.ok(words.includes('beetle'), 'beetle 与 bee 无关，不能被吞掉');
+  assert.ok(!words.includes('pots'), 'pots 是 pot 的复数，应被过滤');
+});
+
+test('gaps：pos_forms 里声明过的形式不算缺口', () => {
+  const entries = [
+    { ...entry('go'), pos_forms: [{ form: 'went', tag: 'past' }] },
+    entry('say', { contrast: [{ with: 'went' }] }),
+  ];
+  const g = scanGaps(fakeCorpus(entries));
+  assert.deepEqual(g.missing.map((m) => m.word), []);
+});
+
 test('gaps：孤立条目与辨析不对称', () => {
   const entries = [
     entry('a', { contrast: [{ with: 'b' }] }),

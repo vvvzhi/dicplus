@@ -50,6 +50,62 @@ function referencesOf(entry) {
 }
 
 /**
+ * 屈折变体不是待建词头。
+ *
+ * 辨析里写 `shelves`、`opened`、`catched` 是在讲拼写与变形（`*three shelfs*` →
+ * `three shelves`），不是为了让人去建一个叫 shelves 的词条。这类引用每出现一次，
+ * 缺口列表里就多一条永远建不出来的假缺口，把「还需补多少个词」这个数字彻底稀释。
+ *
+ * 只在**单token**上判断，短语（`carry out`）不参与；且词本身没建档才丢，
+ * 已建档的词照常出现在 missing 之外。
+ *
+ * 判据是「去掉常见屈折后缀后能还原到一个已知词头」：s / es / ies / ed / ied /
+ * ing / er / est / ves，外加双写辅音（running → run）与词尾 e（making → make）。
+ * 宁可漏判也不误删——宁可留一条假缺口，也不要吃掉一个真正的新词。
+ */
+function isInflectionOfKnown(word, known) {
+  if (word.includes(' ') || word.includes('-')) return false;
+  if (known.has(word)) return false;
+  const n = word.length;
+  if (n < 4) return false;
+
+  const stems = new Set();
+  const addStem = (x) => {
+    if (!x || x.length < 3) return;
+    stems.add(x);
+    stems.add(x + 'e');
+    // 双写辅音：running → run，stopped → stop，bigger → big
+    if (x.length >= 3 && x.at(-1) === x.at(-2)) stems.add(x.slice(0, -1));
+  };
+
+  if (word.endsWith('ies')) stems.add(word.slice(0, -3) + 'y');
+  if (word.endsWith('ied')) stems.add(word.slice(0, -3) + 'y');
+  if (word.endsWith('es')) addStem(word.slice(0, -2));
+  if (word.endsWith('s') && !word.endsWith('ss')) addStem(word.slice(0, -1));
+  if (word.endsWith('ed')) addStem(word.slice(0, -2));
+  if (word.endsWith('ing')) addStem(word.slice(0, -3));
+  if (word.endsWith('est')) addStem(word.slice(0, -3));
+  if (word.endsWith('er')) addStem(word.slice(0, -2));
+  if (word.endsWith('ves')) {
+    stems.add(word.slice(0, -3) + 'f');
+    stems.add(word.slice(0, -3) + 'fe');
+  }
+
+  for (const st of stems) if (known.has(st)) return true;
+  return false;
+}
+
+/** 声明过的屈折形式（pos_forms）也一并视为「已知」 */
+function declaredFormsOf(entry) {
+  const out = [];
+  for (const f of entry?.pos_forms ?? []) {
+    const v = String(f?.form ?? '').trim().toLowerCase();
+    if (v) out.push(v);
+  }
+  return out;
+}
+
+/**
  * 引用权重：**只用于展示**，不参与排序。
  *
  * 早先用「加权分」排序（contrast 3 分 / network 1 分），但加法做不到它想做的事：
@@ -125,8 +181,14 @@ export function scanGaps(corpus) {
     }
   }
 
+  // 屈折变体与 pos_forms 里声明过的形式都不是待建词头
+  const declared = new Set();
+  for (const entry of entries) for (const f of declaredFormsOf(entry)) declared.add(f);
+
   const missing = [...acc.entries()]
     .filter(([word]) => !known.has(word))
+    .filter(([word]) => !declared.has(word))
+    .filter(([word]) => !isInflectionOfKnown(word, known))
     .map(([word, rec]) => ({
       word,
       count: rec.count,
