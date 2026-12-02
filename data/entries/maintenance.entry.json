@@ -1,0 +1,155 @@
+{
+  "headword": "maintenance",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈmeɪntənəns/",
+    "amE": "/ˈmeɪntənəns/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "repair and maintenance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the work of keeping a building, machine or road in good condition by checking it regularly",
+      "definition_zh": "维护、保养（定期检查使不出故障）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "routine maintenance",
+          "under maintenance",
+          "maintenance work"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The road is closed for maintenance.",
+          "zh": "这条路因维护而封闭。",
+          "context": "市政"
+        },
+        {
+          "en": "Routine maintenance keeps the lifts safe.",
+          "zh": "定期保养让电梯保持安全。",
+          "context": "物业"
+        }
+      ],
+      "chunks": [
+        "routine maintenance",
+        "under maintenance",
+        "maintenance work"
+      ],
+      "translation_type": "近义词",
+      "note": "maintenance 是“还没坏就定期保养”，不可数；repair 是“坏了以后修”，可数。汽车每五千公里做 maintenance，刹车坏了才做 repair。",
+      "memory": {
+        "core_image": "检修牌挂在电梯门口。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the money paid regularly to support a spouse or a child after a separation",
+      "definition_zh": "（离婚后的）赡养费、抚养费",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "pay maintenance",
+          "maintenance payments",
+          "child maintenance"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He pays maintenance for two children.",
+          "zh": "他要付两个孩子的抚养费。",
+          "context": "法律"
+        },
+        {
+          "en": "She applied for an increase in maintenance.",
+          "zh": "她申请提高抚养费。",
+          "context": "法庭"
+        }
+      ],
+      "chunks": [
+        "pay maintenance",
+        "maintenance payments",
+        "child maintenance"
+      ],
+      "translation_type": "近义词",
+      "note": "英式法律文本里 maintenance 指离婚后的抚养费；美式多说 child support 或 alimony。",
+      "memory": {
+        "core_image": "每月固定转出的那笔钱。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "检修牌挂在电梯门口。",
+    "mnemonic": {
+      "text": "main（手，同 manual）+ ten（握住，同 tenant、retain）+ -ance → 用手一直握着、不让它掉下去：维护。同族 maintain、maintainable。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "upkeep",
+        "servicing"
+      ],
+      "antonyms": [
+        "neglect"
+      ],
+      "hyponyms": [
+        "routine maintenance",
+        "child maintenance"
+      ],
+      "derivatives": [
+        "maintain",
+        "maintainable"
+      ],
+      "root_affix": "拉丁 manu tenere（用手握住）"
+    },
+    "contrast": [
+      {
+        "with": "repair",
+        "sense_id": "s1",
+        "distinction": "maintenance 是定期保养，东西还好好的就做，目的是不出故障；repair 是坏了以后的修复。汽车每五千公里做 maintenance，刹车坏了才做 repair。",
+        "l1_interference": "*The car is in repair.*（说车在修）-> The car is under repair."
+      },
+      {
+        "with": "repair",
+        "sense_id": "s2",
+        "distinction": "抚养费义只有 maintenance（英式法律用语），repair 与钱无关。写家事法庭文书时别把 maintenance 换成 repair。",
+        "l1_interference": "*He pays repair for two children after the divorce.*（说抚养费）-> He pays maintenance for two children after the divorce."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4,
+      "derivation": "mean=(4+2+5+3+3+3)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

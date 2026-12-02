@@ -1,0 +1,146 @@
+{
+  "headword": "except that",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪkˈsept ðət/",
+    "amE": "/ɪkˈsept ðət/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "similarity and exception",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conj.",
+      "is_prototype": true,
+      "definition_en": "used before a clause to say that the only thing that is different is what follows",
+      "definition_zh": "只是、除了……这一点（接完整从句）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "except that I have to work",
+          "except that it was raining",
+          "except that he was late"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I would come except that I have to work.",
+          "zh": "我本来会来，只是我得上班。",
+          "context": "邀约"
+        },
+        {
+          "en": "The trip was fine except that it rained every day.",
+          "zh": "旅途不错，只是天天下雨。",
+          "context": "旅行"
+        }
+      ],
+      "chunks": [
+        "except that I have to work",
+        "except that it rained",
+        "except that he was late"
+      ],
+      "translation_type": "近义词",
+      "note": "后面跟的必须是完整从句（主语 + 谓语）；只接名词或短语时用 except（except Monday, except me），不能加 that。",
+      "memory": {
+        "core_image": "整扇门都关着，只留一条缝。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "conj.",
+      "is_prototype": false,
+      "definition_en": "used to add a remark that slightly corrects or limits what you have just said",
+      "definition_zh": "（补充修正）只不过、要说有什么不同",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "except that it costs more",
+          "except that nobody asked"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It is the same car, except that this one is blue.",
+          "zh": "是同一款车，只不过这辆是蓝色的。",
+          "context": "购物"
+        },
+        {
+          "en": "Nothing has changed, except that he no longer calls.",
+          "zh": "什么都没变，只不过他不再打电话了。",
+          "context": "叙事"
+        }
+      ],
+      "chunks": [
+        "except that this one is blue",
+        "except that nobody asked"
+      ],
+      "translation_type": "近义词",
+      "note": "这一层是“大体如此，只这一点不同”的补充修正，常放在句末；中文“只不过”最贴，语气比 but 轻。",
+      "memory": {
+        "core_image": "两份文件并排，只差一行。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "整扇门都关着，只留一条缝。",
+    "mnemonic": {
+      "text": "except（除外）+ that（引导从句）→ 除外的是一整句话。口诀：后面有主谓，才补 that；后面只是个名词，直接 except + 名词。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "apart from the fact that"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "except"
+      ],
+      "root_affix": "except（除外）+ that（从句引导词）"
+    },
+    "contrast": [
+      {
+        "with": "except",
+        "sense_id": "s1",
+        "distinction": "except 后面接名词或短语（except Monday, except me, except for the rain）；except that 后面必须跟完整从句（except that it rained）。判断方法：把后面的部分单独拿出来，能不能成句——能成句就用 except that。",
+        "l1_interference": "*I would come except I have to work.*（书面语）-> I would come except that I have to work."
+      },
+      {
+        "with": "but",
+        "sense_id": "s2",
+        "distinction": "but 是并列转折，两边分量相当（It is small but comfortable）；except that 是先承认整体、再补一个例外（It is fine except that it is far）。中文“但是”和“只不过”的差别就在这里。",
+        "l1_interference": "*The flat is nice, but it is a bit far from the station.*（先肯定整体再补一点）-> The flat is nice, except that it is a bit far from the station."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+1+4+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

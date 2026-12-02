@@ -1,0 +1,166 @@
+{
+  "headword": "meet with",
+  "pos_forms": [
+    {
+      "form": "met with",
+      "tag": "past"
+    },
+    {
+      "form": "met with",
+      "tag": "pp"
+    },
+    {
+      "form": "meeting with",
+      "tag": "ing"
+    },
+    {
+      "form": "meets with",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/miːt wɪð/",
+    "amE": "/miːt wɪð/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "social relations",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to have a formal meeting with someone to discuss something",
+      "definition_zh": "与……会面商谈（正式、有议题）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "meet with the client",
+          "meet with the board",
+          "met with the minister"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The director met with the unions on Monday.",
+          "zh": "主管周一会见了工会。",
+          "context": "新闻"
+        },
+        {
+          "en": "I am meeting with the client at ten.",
+          "zh": "我十点要和客户会面。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "meet with the client",
+        "meet with the board",
+        "met with the minister"
+      ],
+      "translation_type": "近义词",
+      "note": "meet with sb 是正式会面、有议题要谈；日常见朋友说 meet sb 或 meet up with sb。约人喝咖啡用 meet for coffee。",
+      "memory": {
+        "core_image": "会议室的门关上，桌上摊着议程。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "to experience something, especially something unpleasant",
+      "definition_zh": "遭遇、遇到（多指不好的事）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "meet with an accident",
+          "meet with resistance",
+          "met with opposition"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The plan met with strong opposition.",
+          "zh": "这个计划遭到强烈反对。",
+          "context": "新闻"
+        },
+        {
+          "en": "He met with an accident on the way home.",
+          "zh": "他在回家路上出了事故。",
+          "context": "叙事"
+        }
+      ],
+      "chunks": [
+        "meet with an accident",
+        "meet with resistance",
+        "met with opposition"
+      ],
+      "translation_type": "近义词",
+      "note": "“遭遇”义的宾语多是抽象阻力或意外（opposition, resistance, an accident），不能说 *meet with a friend* 来表达这层意思。",
+      "memory": {
+        "core_image": "迎面撞上一堵看不见的墙。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "会议室的门关上，桌上摊着议程。",
+    "mnemonic": {
+      "text": "meet（碰面）+ with（与……一起）→ 与某人坐下来谈。把 with 换成抽象对象（opposition, an accident），碰的就不是人，而是麻烦。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "have a meeting with",
+        "encounter"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "meet"
+      ],
+      "root_affix": "meet（碰面）+ with（与）"
+    },
+    "contrast": [
+      {
+        "with": "meet",
+        "sense_id": "s1",
+        "distinction": "meet sb 只是见到某人，可以是偶然相遇；meet with sb 是坐下来正式谈，有议题、有议程。约朋友用 meet，见客户用 meet with。",
+        "l1_interference": "*Let’s meet with coffee at three.*（想约着喝咖啡）-> Let’s meet for coffee at three."
+      },
+      {
+        "with": "meet",
+        "sense_id": "s2",
+        "distinction": "“遭遇”义只能用 meet with（meet with an accident, meet with opposition）；meet an accident 不是地道说法。这一层 with 不能省。",
+        "l1_interference": "*The plan met strong opposition from the board.*（说遭到反对）-> The plan met with strong opposition from the board."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+2+3+3+4+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

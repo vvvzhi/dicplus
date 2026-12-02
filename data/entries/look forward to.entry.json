@@ -1,0 +1,162 @@
+{
+  "headword": "look forward to",
+  "pos_forms": [
+    {
+      "form": "looked forward to",
+      "tag": "past"
+    },
+    {
+      "form": "looking forward to",
+      "tag": "ing"
+    },
+    {
+      "form": "looks forward to",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌlʊk ˈfɔːwəd tuː/",
+    "amE": "/ˌlʊk ˈfɔːrwərd tuː/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "emotion and desire",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to feel happy and excited about something that is going to happen",
+      "definition_zh": "期待、盼望（高兴地等将要发生的好事）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "look forward to sth",
+          "look forward to doing",
+          "look forward to hearing from you"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I am looking forward to the holiday.",
+          "zh": "我很期待这次假期。",
+          "context": "日常"
+        },
+        {
+          "en": "We look forward to hearing from you.",
+          "zh": "期待您的回复。",
+          "context": "邮件"
+        }
+      ],
+      "chunks": [
+        "look forward to sth",
+        "look forward to doing",
+        "look forward to hearing from you"
+      ],
+      "translation_type": "近义词",
+      "note": "to 是介词，后面接名词或动名词（look forward to hearing），不接动词原形。语气轻松，事情大概率会来；渴望够不着的东西用 long for。",
+      "memory": {
+        "core_image": "日历上圈出来的那一天，还没到。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "used in formal letters to say politely that you are waiting for a reply",
+      "definition_zh": "（商务套语）期待回复、恭候回音",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "look forward to your reply",
+          "look forward to hearing from you soon"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I look forward to your reply.",
+          "zh": "期待您的回复。",
+          "context": "邮件"
+        },
+        {
+          "en": "We look forward to working with you again.",
+          "zh": "期待与您再次合作。",
+          "context": "商务"
+        }
+      ],
+      "chunks": [
+        "look forward to your reply",
+        "look forward to hearing from you soon"
+      ],
+      "translation_type": "近义词",
+      "note": "这是邮件收尾的固定客套，几乎成了格式；日常口语里说得少，说 I can’t wait 更自然。",
+      "memory": {
+        "core_image": "邮件末尾那一行客套话。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "日历上圈出来的那一天，还没到。",
+    "mnemonic": {
+      "text": "look（看）+ forward（向前）+ to（朝向）→ 眼睛往前看，等着那件事来。to 是介词不是不定式符号，所以后面接 -ing：look forward to seeing you。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "anticipate",
+        "can't wait"
+      ],
+      "antonyms": [
+        "dread"
+      ],
+      "hyponyms": [
+        "look forward to doing"
+      ],
+      "derivatives": [],
+      "root_affix": "look forward（向前看）+ to（朝向）"
+    },
+    "contrast": [
+      {
+        "with": "long for",
+        "sense_id": "s1",
+        "distinction": "look forward to 是期待即将到来的好事，语气轻松、事情大概率会来（look forward to the holiday）；long for 是渴望够不着或已经失去的东西，含失落（long for home）。等假期用前者，思念故乡用后者。",
+        "l1_interference": "*I am longing for my holiday next week.*（下周就去，语气太悲情）-> I am looking forward to my holiday next week."
+      },
+      {
+        "with": "long for",
+        "sense_id": "s2",
+        "distinction": "邮件里那句客套只能是 look forward to，用 long for 会把商务信写成情书。long for 不用于正式函件。",
+        "l1_interference": "*We long for your reply.*（商务邮件）-> We look forward to your reply."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(2+2+4+4+4+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

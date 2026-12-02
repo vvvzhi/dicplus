@@ -1,0 +1,136 @@
+{
+  "headword": "meet with",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "主管周一会见了「工会」，有议题要谈。正式会面用哪个短语？",
+      "answer": "met with",
+      "distractors": [
+        {
+          "word": "met",
+          "why_wrong": "met 只是见到，不含商谈"
+        },
+        {
+          "word": "met up",
+          "why_wrong": "met up 偏朋友相聚"
+        },
+        {
+          "word": "ran into",
+          "why_wrong": "ran into 是偶遇"
+        }
+      ],
+      "grading": [
+        "是否答出 met with",
+        "meet with the unions",
+        "会面商谈义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The director ____ the unions on Monday.",
+      "answer": "met with",
+      "distractors": [
+        {
+          "word": "met",
+          "why_wrong": "不含正式商谈"
+        },
+        {
+          "word": "met up",
+          "why_wrong": "语域偏随意"
+        },
+        {
+          "word": "ran into",
+          "why_wrong": "ran into 是偶遇"
+        }
+      ],
+      "grading": [
+        "met with",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说十点要和客户会面。用 meet with 写一句英文。",
+      "answer": "I am meeting with the client at ten.",
+      "distractors": [],
+      "grading": [
+        "meeting with the client",
+        "现在进行时表将来",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "这个计划「遭到」强烈反对。表示遭遇阻力用哪个短语？",
+      "answer": "met with",
+      "distractors": [
+        {
+          "word": "met",
+          "why_wrong": "met 不接 opposition"
+        },
+        {
+          "word": "came across",
+          "why_wrong": "came across 是偶然遇到"
+        },
+        {
+          "word": "ran into",
+          "why_wrong": "ran into 多用于人或麻烦"
+        }
+      ],
+      "grading": [
+        "是否答出 met with",
+        "meet with opposition",
+        "遭遇义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The plan ____ strong opposition.",
+      "answer": "met with",
+      "distractors": [
+        {
+          "word": "met",
+          "why_wrong": "meet opposition 不是常用搭配"
+        },
+        {
+          "word": "came across",
+          "why_wrong": "语义偏偶然"
+        },
+        {
+          "word": "ran into",
+          "why_wrong": "搭配不自然"
+        }
+      ],
+      "grading": [
+        "met with",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他在回家路上出了事故。用 meet with 写一句英文。",
+      "answer": "He met with an accident on the way home.",
+      "distractors": [],
+      "grading": [
+        "met with an accident",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

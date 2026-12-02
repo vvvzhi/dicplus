@@ -1,0 +1,201 @@
+{
+  "headword": "history",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这是有记载以来最严重的一次洪水，属于「历史」上的事。用哪个名词？",
+      "answer": "history",
+      "distractors": [
+        {
+          "word": "record",
+          "why_wrong": "record 指被记下的档案"
+        },
+        {
+          "word": "past",
+          "why_wrong": "the past 不与 in recorded 搭配"
+        },
+        {
+          "word": "story",
+          "why_wrong": "story 指讲出来的故事"
+        }
+      ],
+      "grading": [
+        "是否答出 history",
+        "in recorded history",
+        "历史义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This is the worst flood in recorded ____.",
+      "answer": "history",
+      "distractors": [
+        {
+          "word": "record",
+          "why_wrong": "recorded record 重复且不成立"
+        },
+        {
+          "word": "past",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "story",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "in recorded history",
+        "不可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她教这个地区的历史。用 history 写一句英文。",
+      "answer": "She teaches the history of the region.",
+      "distractors": [],
+      "grading": [
+        "the history of",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他大学学的是「历史」这个学科。用哪个名词？",
+      "answer": "history",
+      "distractors": [
+        {
+          "word": "record",
+          "why_wrong": "record 不能指学科"
+        },
+        {
+          "word": "past",
+          "why_wrong": "the past 不指学科"
+        },
+        {
+          "word": "story",
+          "why_wrong": "story 不指学科"
+        }
+      ],
+      "grading": [
+        "是否答出 history",
+        "study history",
+        "学科义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He studied ____ at university.",
+      "answer": "history",
+      "distractors": [
+        {
+          "word": "record",
+          "why_wrong": "record 不是学科"
+        },
+        {
+          "word": "past",
+          "why_wrong": "study the past 可以但不指学位"
+        },
+        {
+          "word": "story",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "studied history",
+        "学科名不加冠词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说周一上午有历史课。用 history 写一句英文。",
+      "answer": "I have history on Monday morning.",
+      "distractors": [],
+      "grading": [
+        "have history",
+        "学科不加冠词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "这位病人有「心脏病史」。表示个人病史用哪个词？",
+      "answer": "history",
+      "distractors": [
+        {
+          "word": "record",
+          "why_wrong": "record 是纸质记录，不指病史本身"
+        },
+        {
+          "word": "past",
+          "why_wrong": "the past 太笼统"
+        },
+        {
+          "word": "story",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 history",
+        "a history of heart problems",
+        "病史义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The patient has a ____ of heart problems.",
+      "answer": "history",
+      "distractors": [
+        {
+          "word": "record",
+          "why_wrong": "a record of 强调书面记录"
+        },
+        {
+          "word": "past",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "story",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "a history of",
+        "可数用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说家族有糖尿病史。用 history 写一句英文。",
+      "answer": "There is a family history of diabetes.",
+      "distractors": [],
+      "grading": [
+        "a family history of",
+        "there is 句型",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

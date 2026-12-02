@@ -1,0 +1,136 @@
+{
+  "headword": "maintenance",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "这条路因「维护」而封闭。表示定期保养用哪个名词？",
+      "answer": "maintenance",
+      "distractors": [
+        {
+          "word": "repair",
+          "why_wrong": "repair 是坏了以后修"
+        },
+        {
+          "word": "service",
+          "why_wrong": "service 指服务本身"
+        },
+        {
+          "word": "construction",
+          "why_wrong": "construction 是施工建造"
+        }
+      ],
+      "grading": [
+        "是否答出 maintenance",
+        "under maintenance",
+        "保养义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The road is closed for ____.",
+      "answer": "maintenance",
+      "distractors": [
+        {
+          "word": "repair",
+          "why_wrong": "此处指例行保养，不是抢修"
+        },
+        {
+          "word": "service",
+          "why_wrong": "for service 语义不同"
+        },
+        {
+          "word": "construction",
+          "why_wrong": "construction 指新建"
+        }
+      ],
+      "grading": [
+        "for maintenance",
+        "不可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说定期保养让电梯保持安全。用 maintenance 写一句英文。",
+      "answer": "Routine maintenance keeps the lifts safe.",
+      "distractors": [],
+      "grading": [
+        "routine maintenance",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "离婚后他每月付两个孩子的「抚养费」。英式法律用语是哪个词？",
+      "answer": "maintenance",
+      "distractors": [
+        {
+          "word": "repair",
+          "why_wrong": "repair 与钱无关"
+        },
+        {
+          "word": "fee",
+          "why_wrong": "fee 是服务费"
+        },
+        {
+          "word": "fine",
+          "why_wrong": "fine 是罚款"
+        }
+      ],
+      "grading": [
+        "是否答出 maintenance",
+        "pay maintenance",
+        "抚养费义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He pays ____ for two children.",
+      "answer": "maintenance",
+      "distractors": [
+        {
+          "word": "repair",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "fee",
+          "why_wrong": "fee 是服务费用"
+        },
+        {
+          "word": "fine",
+          "why_wrong": "fine 是罚款"
+        }
+      ],
+      "grading": [
+        "pays maintenance",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她申请提高抚养费。用 maintenance 写一句英文。",
+      "answer": "She applied for an increase in maintenance.",
+      "distractors": [],
+      "grading": [
+        "an increase in maintenance",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

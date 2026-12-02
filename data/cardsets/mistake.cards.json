@@ -1,0 +1,136 @@
+{
+  "headword": "mistake",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "我在报告里「出了个错」。表示具体的错处用哪个名词？",
+      "answer": "mistake",
+      "distractors": [
+        {
+          "word": "screw up",
+          "why_wrong": "screw up 是动词短语"
+        },
+        {
+          "word": "fault",
+          "why_wrong": "fault 指责任归属"
+        },
+        {
+          "word": "problem",
+          "why_wrong": "problem 指待解决的难题"
+        }
+      ],
+      "grading": [
+        "是否答出 mistake",
+        "make a mistake",
+        "错处义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I made a ____ in the report.",
+      "answer": "mistake",
+      "distractors": [
+        {
+          "word": "screw up",
+          "why_wrong": "词性不对，且不与 make 搭配"
+        },
+        {
+          "word": "fault",
+          "why_wrong": "make a fault 不成立"
+        },
+        {
+          "word": "problem",
+          "why_wrong": "make a problem 不自然"
+        }
+      ],
+      "grading": [
+        "make a mistake",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这一页有三个拼写错误。用 mistake 写一句英文。",
+      "answer": "There are three spelling mistakes on this page.",
+      "distractors": [],
+      "grading": [
+        "spelling mistakes",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我把他「当成」了他哥哥。表示认错对象用哪个动词？",
+      "answer": "mistook",
+      "distractors": [
+        {
+          "word": "screwed",
+          "why_wrong": "screw up 是把事办砸"
+        },
+        {
+          "word": "confused",
+          "why_wrong": "confused 要接 with"
+        },
+        {
+          "word": "thought",
+          "why_wrong": "thought 缺 for 的句型"
+        }
+      ],
+      "grading": [
+        "是否答出 mistook",
+        "mistake A for B",
+        "误认义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I ____ him for his brother.",
+      "answer": "mistook",
+      "distractors": [
+        {
+          "word": "mistaked",
+          "why_wrong": "过去式是 mistook"
+        },
+        {
+          "word": "screwed",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "confused",
+          "why_wrong": "confused 后接 with"
+        }
+      ],
+      "grading": [
+        "mistook ... for",
+        "不规则过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说别把沉默当成同意。用 mistake 写一句英文。",
+      "answer": "Do not mistake silence for agreement.",
+      "distractors": [],
+      "grading": [
+        "mistake sth for sth",
+        "否定祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

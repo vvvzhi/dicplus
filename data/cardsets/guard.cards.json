@@ -1,0 +1,201 @@
+{
+  "headword": "guard",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "商场入口查包的「保安」用哪个词？",
+      "answer": "guard",
+      "distractors": [
+        {
+          "word": "policeman",
+          "why_wrong": "policeman 是有执法权的警察"
+        },
+        {
+          "word": "officer",
+          "why_wrong": "officer 单独用时多指警官或军官"
+        },
+        {
+          "word": "watchman",
+          "why_wrong": "watchman 多指夜间巡守的人"
+        }
+      ],
+      "grading": [
+        "是否答出 guard",
+        "security guard",
+        "保安义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The security ____ checked my bag at the entrance.",
+      "answer": "guard",
+      "distractors": [
+        {
+          "word": "policeman",
+          "why_wrong": "security policeman 不是常用搭配"
+        },
+        {
+          "word": "officer",
+          "why_wrong": "security officer 语域不同"
+        },
+        {
+          "word": "watchman",
+          "why_wrong": "搭配不成立"
+        }
+      ],
+      "grading": [
+        "security guard",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说一名警卫整夜守在门外。用 guard 写一句英文。",
+      "answer": "A guard stood outside the door all night.",
+      "distractors": [],
+      "grading": [
+        "A guard stood",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "两名士兵「守着」入口。表示守卫某处用哪个动词？",
+      "answer": "guarded",
+      "distractors": [
+        {
+          "word": "policed",
+          "why_wrong": "policed 多指警方巡查管控"
+        },
+        {
+          "word": "watched",
+          "why_wrong": "watched 只是看，不含保护"
+        },
+        {
+          "word": "kept",
+          "why_wrong": "kept 不含守卫义"
+        }
+      ],
+      "grading": [
+        "是否答出 guarded",
+        "guard the entrance",
+        "守卫义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Two soldiers ____ the entrance.",
+      "answer": "guarded",
+      "distractors": [
+        {
+          "word": "policed",
+          "why_wrong": "语域与搭配都不合"
+        },
+        {
+          "word": "watched",
+          "why_wrong": "不含保护意味"
+        },
+        {
+          "word": "kept",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "guarded",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说洗手以防感染。用 guard 写一句英文。",
+      "answer": "Wash your hands to guard against infection.",
+      "distractors": [],
+      "grading": [
+        "guard against",
+        "不定式表目的",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "打球时戴的「护齿」用哪个词？",
+      "answer": "guard",
+      "distractors": [
+        {
+          "word": "protector",
+          "why_wrong": "protector 不用于护齿"
+        },
+        {
+          "word": "cover",
+          "why_wrong": "cover 指覆盖物"
+        },
+        {
+          "word": "shield",
+          "why_wrong": "shield 多指盾牌或挡板"
+        }
+      ],
+      "grading": [
+        "是否答出 guard",
+        "a mouth guard",
+        "护具义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Wear a mouth ____ when you play.",
+      "answer": "guard",
+      "distractors": [
+        {
+          "word": "protector",
+          "why_wrong": "mouth protector 不是常用说法"
+        },
+        {
+          "word": "cover",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "shield",
+          "why_wrong": "搭配不自然"
+        }
+      ],
+      "grading": [
+        "mouth guard",
+        "复合名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说开机前护罩必须到位。用 guard 写一句英文。",
+      "answer": "The blade guard must be in place before you start.",
+      "distractors": [],
+      "grading": [
+        "blade guard",
+        "must be in place",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

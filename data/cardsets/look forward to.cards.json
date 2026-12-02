@@ -1,0 +1,136 @@
+{
+  "headword": "look forward to",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我很期待这次假期。」表示高兴地等将要来的好事用哪个短语？",
+      "answer": "looking forward to",
+      "distractors": [
+        {
+          "word": "longing for",
+          "why_wrong": "long for 含够不着的失落"
+        },
+        {
+          "word": "waiting",
+          "why_wrong": "waiting 不含期待的高兴"
+        },
+        {
+          "word": "hoping",
+          "why_wrong": "hoping 只是希望，语气弱"
+        }
+      ],
+      "grading": [
+        "是否答出 looking forward to",
+        "look forward to sth",
+        "期待义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I am ____ the holiday.",
+      "answer": "looking forward to",
+      "distractors": [
+        {
+          "word": "longing for",
+          "why_wrong": "long for 语气太悲情"
+        },
+        {
+          "word": "waiting",
+          "why_wrong": "waiting 不含期待义"
+        },
+        {
+          "word": "hoping",
+          "why_wrong": "hoping 后面不直接接名词"
+        }
+      ],
+      "grading": [
+        "looking forward to",
+        "现在进行时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说很期待见到他们。用 look forward to 写一句英文（注意 to 后接 -ing）。",
+      "answer": "I look forward to seeing them.",
+      "distractors": [],
+      "grading": [
+        "look forward to seeing",
+        "to 后接动名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "商务邮件结尾「期待您的回复」用哪个短语？",
+      "answer": "look forward to",
+      "distractors": [
+        {
+          "word": "long for",
+          "why_wrong": "long for 不用于商务函件"
+        },
+        {
+          "word": "wait for",
+          "why_wrong": "wait for 太直白，不是套语"
+        },
+        {
+          "word": "hope for",
+          "why_wrong": "hope for 语气不合"
+        }
+      ],
+      "grading": [
+        "是否答出 look forward to",
+        "商务套语",
+        "正式语域"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I ____ your reply.",
+      "answer": "look forward to",
+      "distractors": [
+        {
+          "word": "long for",
+          "why_wrong": "语域不合"
+        },
+        {
+          "word": "wait for",
+          "why_wrong": "不是邮件套语"
+        },
+        {
+          "word": "hope for",
+          "why_wrong": "hope for your reply 不自然"
+        }
+      ],
+      "grading": [
+        "look forward to",
+        "现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说期待与对方再次合作。用 look forward to 写一句英文。",
+      "answer": "We look forward to working with you again.",
+      "distractors": [],
+      "grading": [
+        "look forward to working",
+        "动名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

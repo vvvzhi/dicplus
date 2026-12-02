@@ -1,0 +1,171 @@
+{
+  "headword": "crumple",
+  "pos_forms": [
+    {
+      "form": "crumpled",
+      "tag": "past"
+    },
+    {
+      "form": "crumpled",
+      "tag": "pp"
+    },
+    {
+      "form": "crumpling",
+      "tag": "ing"
+    },
+    {
+      "form": "crumples",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈkrʌmpl/",
+    "amE": "/ˈkrʌmpl/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "breaking and repairing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to press paper or cloth so that it becomes full of folds and no longer flat",
+      "definition_zh": "压皱、揉皱（纸、布变得不齐整）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "crumple the paper",
+          "crumple up",
+          "crumpled clothes"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He crumpled the letter and threw it away.",
+          "zh": "他把信揉皱扔了。",
+          "context": "叙事"
+        },
+        {
+          "en": "Her dress was crumpled after the long drive.",
+          "zh": "长途车坐下来，她的裙子皱得不成样子。",
+          "context": "旅行"
+        }
+      ],
+      "chunks": [
+        "crumple the paper",
+        "crumple up",
+        "crumpled clothes"
+      ],
+      "translation_type": "近义词",
+      "note": "crumple 是把纸、布压出褶皱，语域中性、书面口语都能用；screw up 更强调拧成紧实的一团，口语色彩更重。",
+      "memory": {
+        "core_image": "手掌合拢，纸变成一团。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to fall down suddenly because you are injured or weak",
+      "definition_zh": "（因受伤或虚弱）瘫倒、倒下",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "crumple to the ground",
+          "crumpled in a heap",
+          "crumple under the blow"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He crumpled to the ground after the tackle.",
+          "zh": "被撞之后他瘫倒在地。",
+          "context": "体育"
+        },
+        {
+          "en": "She crumpled into the chair and started to cry.",
+          "zh": "她瘫进椅子里哭了起来。",
+          "context": "叙事"
+        }
+      ],
+      "chunks": [
+        "crumple to the ground",
+        "crumpled in a heap",
+        "crumple under the blow"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是“整个人像纸一样塌下去”，常搭 to the ground、into a chair、in a heap，用于人突然失去支撑。",
+      "memory": {
+        "core_image": "人像纸团一样塌下来。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "手掌合拢，纸变成一团。",
+    "mnemonic": {
+      "text": "crumple 与 crump（咔嚓咬）、crunch（嘎吱）同族，都带“压碎”的拟声感。纸被压皱是 crumple，人被击垮塌下去也是 crumple——身体像纸一样失去支撑。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "crease",
+        "wrinkle"
+      ],
+      "antonyms": [
+        "smooth",
+        "flatten"
+      ],
+      "hyponyms": [
+        "crumple up"
+      ],
+      "derivatives": [
+        "crumpled"
+      ],
+      "root_affix": "中古英语 crumpen（弯曲）"
+    },
+    "contrast": [
+      {
+        "with": "screw up",
+        "sense_id": "s1",
+        "distinction": "crumple 是压出褶皱，纸、布、衣服都能用，语域中性；screw up 更强调拧成紧实的一团，且是英式口语里更常见的说法。写作用 crumple，口语说 screw up。",
+        "l1_interference": "*He crumpled the paper up into a tight ball.*（口语里更常说）-> He screwed the paper up into a tight ball."
+      },
+      {
+        "with": "screw up",
+        "sense_id": "s2",
+        "distinction": "人瘫倒在地用 crumple（crumpled to the ground），screw up 没有这个用法——screw up 只管“把事办砸”和“揉成一团”。",
+        "l1_interference": "*He screwed up to the ground after the tackle.*（说瘫倒）-> He crumpled to the ground after the tackle."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4,
+      "derivation": "mean=(5+3+4+3+3+2)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

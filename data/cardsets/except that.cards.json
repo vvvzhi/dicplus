@@ -1,0 +1,136 @@
+{
+  "headword": "except that",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我本来会来，只是我得上班。」后面跟完整句子时用哪个说法？",
+      "answer": "except that",
+      "distractors": [
+        {
+          "word": "except",
+          "why_wrong": "except 后不能直接跟完整从句"
+        },
+        {
+          "word": "besides",
+          "why_wrong": "besides 是“另外还有”"
+        },
+        {
+          "word": "apart",
+          "why_wrong": "apart 要搭 from 才能用"
+        }
+      ],
+      "grading": [
+        "是否答出 except that",
+        "后接完整从句",
+        "例外义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I would come ____ I have to work.",
+      "answer": "except that",
+      "distractors": [
+        {
+          "word": "except",
+          "why_wrong": "except 后不接完整从句"
+        },
+        {
+          "word": "besides",
+          "why_wrong": "besides 语义相反"
+        },
+        {
+          "word": "apart",
+          "why_wrong": "apart 必须搭 from"
+        }
+      ],
+      "grading": [
+        "except that",
+        "引导从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说旅途不错，只是天天下雨。用 except that 写一句英文。",
+      "answer": "The trip was fine except that it rained every day.",
+      "distractors": [],
+      "grading": [
+        "except that 引导从句",
+        "过去时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「是同一款车，只不过这辆是蓝色的。」补充修正用哪个说法？",
+      "answer": "except that",
+      "distractors": [
+        {
+          "word": "except",
+          "why_wrong": "except 后不接从句"
+        },
+        {
+          "word": "in case",
+          "why_wrong": "in case 是“以防”"
+        },
+        {
+          "word": "as if",
+          "why_wrong": "as if 是“好像”"
+        }
+      ],
+      "grading": [
+        "是否答出 except that",
+        "补充修正义",
+        "句末位置"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "It is the same car, ____ this one is blue.",
+      "answer": "except that",
+      "distractors": [
+        {
+          "word": "except",
+          "why_wrong": "缺 that 不能接从句"
+        },
+        {
+          "word": "in case",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "as if",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "except that",
+        "句末补充",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说什么都没变，只不过他不再打电话了。用 except that 写一句英文。",
+      "answer": "Nothing has changed, except that he no longer calls.",
+      "distractors": [],
+      "grading": [
+        "except that 从句",
+        "现在完成时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

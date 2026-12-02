@@ -1,0 +1,136 @@
+{
+  "headword": "crumple",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他把信「揉皱」扔了。表示把纸压出褶皱用哪个动词？",
+      "answer": "crumpled",
+      "distractors": [
+        {
+          "word": "screwed",
+          "why_wrong": "screw up 更强调拧成一团，偏口语"
+        },
+        {
+          "word": "folded",
+          "why_wrong": "folded 是整齐折叠"
+        },
+        {
+          "word": "tore",
+          "why_wrong": "tore 是撕开"
+        }
+      ],
+      "grading": [
+        "是否答出 crumpled",
+        "crumple the paper",
+        "揉皱义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ the letter and threw it away.",
+      "answer": "crumpled",
+      "distractors": [
+        {
+          "word": "folded",
+          "why_wrong": "folded 是整齐折起来"
+        },
+        {
+          "word": "tore",
+          "why_wrong": "tore 是撕"
+        },
+        {
+          "word": "pressed",
+          "why_wrong": "pressed 是压平"
+        }
+      ],
+      "grading": [
+        "crumpled",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说长途车坐下来她的裙子皱得不成样子。用 crumple 写一句英文。",
+      "answer": "Her dress was crumpled after the long drive.",
+      "distractors": [],
+      "grading": [
+        "was crumpled",
+        "被动/形容词用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "被撞之后他「瘫倒」在地。表示人像纸一样塌下去用哪个动词？",
+      "answer": "crumpled",
+      "distractors": [
+        {
+          "word": "screwed",
+          "why_wrong": "screw up 没有瘫倒义"
+        },
+        {
+          "word": "fell",
+          "why_wrong": "fell 只说倒下，缺“塌”的形象"
+        },
+        {
+          "word": "dropped",
+          "why_wrong": "dropped 多指物体掉落"
+        }
+      ],
+      "grading": [
+        "是否答出 crumpled",
+        "crumple to the ground",
+        "瘫倒义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ to the ground after the tackle.",
+      "answer": "crumpled",
+      "distractors": [
+        {
+          "word": "screwed",
+          "why_wrong": "无此用法"
+        },
+        {
+          "word": "dropped",
+          "why_wrong": "dropped to the ground 多用于物体"
+        },
+        {
+          "word": "broke",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "crumpled to the ground",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她瘫进椅子里哭了起来。用 crumple 写一句英文。",
+      "answer": "She crumpled into the chair and started to cry.",
+      "distractors": [],
+      "grading": [
+        "crumpled into the chair",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

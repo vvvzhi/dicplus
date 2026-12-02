@@ -1,0 +1,223 @@
+{
+  "headword": "guard",
+  "pos_forms": [
+    {
+      "form": "guards",
+      "tag": "pl"
+    },
+    {
+      "form": "guarded",
+      "tag": "past"
+    },
+    {
+      "form": "guarded",
+      "tag": "pp"
+    },
+    {
+      "form": "guarding",
+      "tag": "ing"
+    },
+    {
+      "form": "guards",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɡɑːd/",
+    "amE": "/ɡɑːrd/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "people and roles",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a person whose job is to protect a place or a person",
+      "definition_zh": "保安、警卫、守卫（守某处的人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a security guard",
+          "a prison guard",
+          "the guard at the gate"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The security guard checked my bag at the entrance.",
+          "zh": "保安在入口检查了我的包。",
+          "context": "商场"
+        },
+        {
+          "en": "A guard stood outside the door all night.",
+          "zh": "一名警卫整夜守在门外。",
+          "context": "叙事"
+        }
+      ],
+      "chunks": [
+        "a security guard",
+        "a prison guard",
+        "the guard at the gate"
+      ],
+      "translation_type": "近义词",
+      "note": "guard 是保安、警卫，负责守某处或某人，不一定有执法权；policeman / police officer 是警察，有执法权。商场门口的是 guard，路上查驾照的是 police officer。",
+      "memory": {
+        "core_image": "门口那个穿制服、拿着对讲机的人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to protect a place or person from danger or attack",
+      "definition_zh": "守卫、看守（保护某处不受侵害）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "guard the entrance",
+          "guard against",
+          "heavily guarded"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Two soldiers guarded the entrance.",
+          "zh": "两名士兵守着入口。",
+          "context": "军事"
+        },
+        {
+          "en": "Wash your hands to guard against infection.",
+          "zh": "洗手以防感染。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "guard the entrance",
+        "guard against",
+        "heavily guarded"
+      ],
+      "translation_type": "近义词",
+      "note": "guard against sth 是“防范某事发生”，比 prevent 更强调“守着不让它进来”；guard 后直接接地点是“守着某处”。",
+      "memory": {
+        "core_image": "身体横在门口，谁也别想进。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a piece of equipment that protects part of your body or a machine",
+      "definition_zh": "护具、防护罩（保护身体或机器的部件）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a mouth guard",
+          "a blade guard",
+          "wear shin guards"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Wear a mouth guard when you play.",
+          "zh": "打球时戴上护齿。",
+          "context": "运动"
+        },
+        {
+          "en": "The blade guard must be in place before you start.",
+          "zh": "开机前护罩必须到位。",
+          "context": "车间"
+        }
+      ],
+      "chunks": [
+        "a mouth guard",
+        "a blade guard",
+        "wear shin guards"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是“护具、护罩”，常以复合名词出现（mouth guard, shin guards, blade guard），与人无关。",
+      "memory": {
+        "core_image": "牙齿上那层透明的东西。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "门口那个穿制服、拿着对讲机的人。",
+    "mnemonic": {
+      "text": "guard 与 ward（看守）、warden（看守人）同源，都是“看着、守住”。守地方的人叫 guard，守住这个动作也叫 guard，护住身体的那块东西还叫 guard。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "watchman",
+        "protect"
+      ],
+      "antonyms": [
+        "attack"
+      ],
+      "hyponyms": [
+        "security guard",
+        "mouth guard"
+      ],
+      "derivatives": [
+        "guarded",
+        "guarding",
+        "guardian"
+      ],
+      "root_affix": "古法语 garder（看守）"
+    },
+    "contrast": [
+      {
+        "with": "policeman",
+        "sense_id": "s1",
+        "distinction": "guard 是保安、警卫，受雇守某个地方，没有普遍执法权；policeman / police officer 是警察，有执法权，能开罚单、能逮捕。商场门口查包的是 guard，路上查驾照的是 police officer。",
+        "l1_interference": "*The policeman at the mall checked my bag.*（其实是保安）-> The security guard at the mall checked my bag."
+      },
+      {
+        "with": "policeman",
+        "sense_id": "s2",
+        "distinction": "guard 作动词是“守着一个具体地点或人”（guard the entrance）；policeman 只作名词，没有动词用法。守门用 guard，说“警察在维持秩序”要用 police。",
+        "l1_interference": "*Two soldiers policemanned the entrance.*（说守着入口）-> Two soldiers guarded the entrance."
+      },
+      {
+        "with": "police",
+        "sense_id": "s3",
+        "distinction": "护具义的 guard 是具体物件（mouth guard, shin guards），police 与物件无关。这一义项永远不指人。",
+        "l1_interference": "*Wear a police when you play.*（说护齿）-> Wear a mouth guard when you play."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(2+4+3+3+3+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
