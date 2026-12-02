@@ -1,0 +1,201 @@
+{
+  "headword": "dig",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "孩子们在沙子里「挖」了个洞。用哪个动词？",
+      "answer": "digging",
+      "distractors": [
+        {
+          "word": "burrowing",
+          "why_wrong": "burrow 多指动物打洞"
+        },
+        {
+          "word": "mining",
+          "why_wrong": "mine 指开矿，规模大"
+        },
+        {
+          "word": "digging up",
+          "why_wrong": "up 表示挖出来，此处只是挖洞"
+        }
+      ],
+      "grading": [
+        "是否答出 digging",
+        "dig a hole",
+        "挖土义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The children were ____ a hole in the sand.",
+      "answer": "digging",
+      "distractors": [
+        {
+          "word": "burrowing",
+          "why_wrong": "burrow 多用于动物"
+        },
+        {
+          "word": "mining",
+          "why_wrong": "mining 指采矿"
+        },
+        {
+          "word": "picking",
+          "why_wrong": "picking 指采摘或挑选"
+        }
+      ],
+      "grading": [
+        "digging a hole",
+        "过去进行时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他们挖水，什么也没挖到。用 dig 写一句英文。",
+      "answer": "They dug for water but found nothing.",
+      "distractors": [],
+      "grading": [
+        "dug for water",
+        "过去式 dug",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "把埋着的土豆从土里「挖出来」。用哪个短语动词？",
+      "answer": "dig up",
+      "distractors": [
+        {
+          "word": "dig in",
+          "why_wrong": "dig in 是开始吃或扎营"
+        },
+        {
+          "word": "dig out",
+          "why_wrong": "dig out 多指从里面挖出"
+        },
+        {
+          "word": "pick up",
+          "why_wrong": "pick up 是捡起，不动土"
+        }
+      ],
+      "grading": [
+        "是否答出 dig up",
+        "dig up potatoes",
+        "挖出义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We ____ up the whole lawn to lay pipes.",
+      "answer": "dug",
+      "distractors": [
+        {
+          "word": "digged",
+          "why_wrong": "dig 的过去式是 dug"
+        },
+        {
+          "word": "dig",
+          "why_wrong": "此处需要过去式"
+        },
+        {
+          "word": "dug out",
+          "why_wrong": "out 与 up 语义不同"
+        }
+      ],
+      "grading": [
+        "dug up",
+        "不规则过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他们在花园里挖出一枚旧硬币。用 dig 写一句英文。",
+      "answer": "They dug out an old coin in the garden.",
+      "distractors": [],
+      "grading": [
+        "dug out",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "报告「深挖」了项目失败的原因。表示刨根问底用哪个短语？",
+      "answer": "digs into",
+      "distractors": [
+        {
+          "word": "digs up",
+          "why_wrong": "dig up 是挖出实物或翻旧事"
+        },
+        {
+          "word": "digs in",
+          "why_wrong": "dig in 是开始吃或坚持立场"
+        },
+        {
+          "word": "looks after",
+          "why_wrong": "look after 是照看"
+        }
+      ],
+      "grading": [
+        "是否答出 digs into",
+        "dig into the data",
+        "探究义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The report ____ into why the project failed.",
+      "answer": "digs",
+      "distractors": [
+        {
+          "word": "dig",
+          "why_wrong": "主语第三人称单数，要加 s"
+        },
+        {
+          "word": "dug",
+          "why_wrong": "此处是现在时陈述"
+        },
+        {
+          "word": "digging",
+          "why_wrong": "缺助动词"
+        }
+      ],
+      "grading": [
+        "digs into",
+        "第三人称单数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说下结论之前要再深挖一点。用 dig 写一句英文。",
+      "answer": "We need to dig deeper before we decide.",
+      "distractors": [],
+      "grading": [
+        "dig deeper",
+        "比较级",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

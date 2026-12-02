@@ -1,0 +1,162 @@
+{
+  "headword": "check-up",
+  "pos_forms": [
+    {
+      "form": "check-ups",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈtʃek ʌp/",
+    "amE": "/ˈtʃek ʌp/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B1"
+  },
+  "semantic_field": "health and medicine",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a general medical examination to make sure you are healthy",
+      "definition_zh": "（常规全面）体检",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "an annual check-up",
+          "a routine check-up",
+          "go for a check-up"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I have an annual check-up every spring.",
+          "zh": "我每年春天做一次体检。",
+          "context": "医疗"
+        },
+        {
+          "en": "The doctor gave him a full check-up.",
+          "zh": "医生给他做了全面体检。",
+          "context": "诊室"
+        }
+      ],
+      "chunks": [
+        "an annual check-up",
+        "a routine check-up",
+        "go for a check-up"
+      ],
+      "translation_type": "近义词",
+      "note": "check-up 是全身性的常规体检，不针对单一部位（an annual check-up）；exam 指针对某个部位的具体检查（an eye exam）；test 指化验（a blood test）。",
+      "memory": {
+        "core_image": "一年一次，从头查到脚。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a short examination of a machine or system to see if it is working properly",
+      "definition_zh": "（机器、系统的）检查、检修",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a check-up on the car",
+          "a safety check-up",
+          "a service check-up"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The car needs a check-up before the long drive.",
+          "zh": "长途之前车子得检查一下。",
+          "context": "修车"
+        },
+        {
+          "en": "Engineers ran a check-up on the backup system.",
+          "zh": "工程师对备用系统做了一次检查。",
+          "context": "技术"
+        }
+      ],
+      "chunks": [
+        "a check-up on the car",
+        "a safety check-up",
+        "a service check-up"
+      ],
+      "translation_type": "近义词",
+      "note": "用于机器、系统时也是“全面过一遍”的意思，不针对单个零件；查某个具体零件用 check（a check on the brakes）。",
+      "memory": {
+        "core_image": "车开上举升机，技师绕一圈。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一年一次，从头查到脚。",
+    "mnemonic": {
+      "text": "check（核对）+ up（彻底）→ 从头到尾过一遍。连字符不能省：check-up 是名词，check up on 是动词短语“查一查某人”。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "examination"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "annual check-up",
+        "routine check-up"
+      ],
+      "derivatives": [
+        "check up"
+      ],
+      "root_affix": "check（核对）+ up（彻底）"
+    },
+    "contrast": [
+      {
+        "with": "exam",
+        "sense_id": "s1",
+        "distinction": "check-up 是全身性的常规体检（an annual check-up），没有具体症状也做；exam 多指针对某个部位的具体检查（an eye exam, a medical exam），有明确查什么。",
+        "l1_interference": "*He had a check-up on his eyes last Friday.*（查单一部位）-> He had an eye exam last Friday."
+      },
+      {
+        "with": "test",
+        "sense_id": "s1",
+        "distinction": "check-up 是医生动手做的整体评估；test 是针对某项指标的化验（a blood test, a urine test），出的是数据。体检里会包含几项 test，但 test 本身不等于体检。",
+        "l1_interference": "*I go for a blood check-up every year.*（说验血）-> I have a blood test every year."
+      },
+      {
+        "with": "exam",
+        "sense_id": "s2",
+        "distinction": "机器、系统做整体检查也是 check-up（a check-up on the car）；exam 只用于人或医学，不用于机器。",
+        "l1_interference": "*The car needs an exam before the long drive.*（说车检）-> The car needs a check-up before the long drive."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(4+3+3+3+4+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

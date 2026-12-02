@@ -1,0 +1,143 @@
+{
+  "headword": "forget it",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/fəˈɡet ɪt/",
+    "amE": "/fərˈɡet ɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "register and politeness",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to tell someone that something does not matter and they should not worry about it",
+      "definition_zh": "没事、别放在心上（回应道歉，语气随意）",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "— Sorry! — Forget it.",
+          "forget it, no problem"
+        ]
+      },
+      "examples": [
+        {
+          "en": "“Sorry I’m late.” “Forget it, we only just sat down.”",
+          "zh": "“抱歉我迟到了。”“没事，我们也才刚坐下。”",
+          "context": "朋友聚会"
+        },
+        {
+          "en": "Forget it, it was my mistake too.",
+          "zh": "没事，我也有错。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "— Sorry. — Forget it.",
+        "forget it, no problem"
+      ],
+      "translation_type": "近义词",
+      "note": "回应熟人道歉很自然；对客户、上级或正式场合偏冷淡，改用 Never mind 或 That’s all right 更稳。",
+      "memory": {
+        "core_image": "摆摆手，话头就此打住。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "used to say that a plan or suggestion should be dropped and not discussed further",
+      "definition_zh": "算了、别提了（放弃某个提议或话题）",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "Forget it, let’s go home.",
+          "just forget it"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Forget it, the shop is closed anyway.",
+          "zh": "算了，反正店也关了。",
+          "context": "日常"
+        },
+        {
+          "en": "I tried to explain, but he said “just forget it”.",
+          "zh": "我想解释，他说“别提了”。",
+          "context": "争执"
+        }
+      ],
+      "chunks": [
+        "Forget it, let’s go home.",
+        "just forget it"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是“放弃、不谈了”，可带一点不耐烦；中文“算了”最贴。第一义项是回应道歉，这一义项是主动叫停。",
+      "memory": {
+        "core_image": "手一摆，把话头掐掉。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "摆摆手，话头就此打住。",
+    "mnemonic": {
+      "text": "forget（忘掉）+ it（这件事）→ 把它忘了。字面是“忘了这事”，实际功能是叫停：要么叫对方别放在心上，要么叫双方别再谈。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "never mind",
+        "no worries"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "forget（忘记）+ it（指代前文的事）"
+    },
+    "contrast": [
+      {
+        "with": "never mind",
+        "sense_id": "s1",
+        "distinction": "never mind 主要用来接受道歉、安抚对方，语气温和稳妥，对谁都能说；forget it 更随意，还能带“算了不说了”的不耐烦。别人道歉用 never mind 最安全。",
+        "l1_interference": "*“Sorry I’m late.” “Forget it.”*（对客户说）-> “Sorry I’m late.” “Never mind, we only just sat down.”"
+      },
+      {
+        "with": "never mind",
+        "sense_id": "s2",
+        "distinction": "主动叫停一个计划、一个话题时用 forget it（Forget it, the shop is closed）；never mind 是“别在意”，不用于放弃计划。",
+        "l1_interference": "*Never mind, the shop is closed anyway, let’s go home.*（说算了不去）-> Forget it, the shop is closed anyway, let’s go home."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(2+2+3+4+4+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

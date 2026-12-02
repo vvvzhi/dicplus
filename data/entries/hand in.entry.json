@@ -1,0 +1,178 @@
+{
+  "headword": "hand in",
+  "pos_forms": [
+    {
+      "form": "handed in",
+      "tag": "past"
+    },
+    {
+      "form": "handed in",
+      "tag": "pp"
+    },
+    {
+      "form": "handing in",
+      "tag": "ing"
+    },
+    {
+      "form": "hands in",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/hænd ˈɪn/",
+    "amE": "/hænd ˈɪn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "work and execution",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to give a piece of work, a form or an object to someone in authority",
+      "definition_zh": "上交、递交（把作业、表格、证件交给负责人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "hand in your homework",
+          "hand in a report",
+          "hand sth in"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Hand in your essays by Friday, please.",
+          "zh": "请在周五前交论文。",
+          "context": "课堂"
+        },
+        {
+          "en": "He handed in his resignation on Monday.",
+          "zh": "他周一递交了辞呈。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "hand in your homework",
+        "hand in a report",
+        "hand sth in"
+      ],
+      "translation_type": "近义词",
+      "note": "hand in 是“往上交给负责人”，方向由下往上；hand out 是“分发”，方向由上往下。代词宾语夹中间：hand it in。",
+      "memory": {
+        "core_image": "把作业本放到讲台那一摞上。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "to give something you have found back to the police or the place it belongs",
+      "definition_zh": "（把拾到的东西）交给、上交",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "hand in a wallet",
+          "hand sth in to the police",
+          "hand in lost property"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She handed in the wallet she found on the bus.",
+          "zh": "她把在公交车上捡到的钱包交了。",
+          "context": "日常"
+        },
+        {
+          "en": "Please hand in any lost property at the front desk.",
+          "zh": "拾到失物请交到前台。",
+          "context": "公共场所"
+        }
+      ],
+      "chunks": [
+        "hand in a wallet",
+        "hand sth in to the police",
+        "hand in lost property"
+      ],
+      "translation_type": "近义词",
+      "note": "拾到东西交给警察或失物处也用 hand in（英式常见）；美式多说 turn in。两义都是“交上去”，区别只在交的是自己的作业还是捡来的东西。",
+      "memory": {
+        "core_image": "钱包放到前台的失物盒里。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "把作业本放到讲台那一摞上。",
+    "mnemonic": {
+      "text": "hand（手）+ in（往里、交进去）→ 亲手交进去。与之相对 hand out 是“分发出去”。方向记牢：交上去是 in，发下来是 out。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "submit",
+        "turn in"
+      ],
+      "antonyms": [
+        "hand out"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "hand（手）+ in（进入）"
+    },
+    "contrast": [
+      {
+        "with": "give in",
+        "sense_id": "s1",
+        "distinction": "两义都表示“上交”，hand in 是通用说法（英式美式都用），give in 偏英式且更口语；但 give in 更常见的义项是“让步、屈服”，看到它先别急着理解成交作业。",
+        "l1_interference": "*Students must give in their forms to the office.*（正式通知里）-> Students must hand in their forms to the office."
+      },
+      {
+        "with": "hand out",
+        "sense_id": "s1",
+        "distinction": "hand in 是学生交给老师（往上），hand out 是老师发给学生（往下）。只差一个介词，方向完全相反。",
+        "l1_interference": "*The teacher handed in the worksheets to the class.*（说分发）-> The teacher handed out the worksheets to the class."
+      },
+      {
+        "with": "submit",
+        "sense_id": "s1",
+        "distinction": "submit 更正式，多用于投标、申请、正式文件，常可在线提交；hand in 是当面交一份纸东西。交作业说 hand in，提交标书说 submit。",
+        "l1_interference": "*Please submit your homework to me by Friday.*（课堂口语）-> Please hand in your homework by Friday."
+      },
+      {
+        "with": "give in",
+        "sense_id": "s2",
+        "distinction": "拾到东西交给警察：英式 hand in，美式 turn in；give in 不作这个用。",
+        "l1_interference": "*She gave in the wallet she found on the bus.*（说交失物）-> She handed in the wallet she found on the bus."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 4,
+      "spelling": 3,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(2+4+3+4+4+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

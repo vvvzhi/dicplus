@@ -1,0 +1,136 @@
+{
+  "headword": "forget it",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "朋友迟到道歉，你随口说「没事」。对熟人用哪个短语？",
+      "answer": "Forget it",
+      "distractors": [
+        {
+          "word": "Never mind",
+          "why_wrong": "也能用，但更正式稳妥"
+        },
+        {
+          "word": "No problem",
+          "why_wrong": "偏服务行业口吻"
+        },
+        {
+          "word": "Don't mention it",
+          "why_wrong": "多用于回应感谢"
+        }
+      ],
+      "grading": [
+        "是否答出 Forget it",
+        "回应道歉",
+        "随意语气"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "“Sorry I’m late.” “____, we only just sat down.”",
+      "answer": "Forget it",
+      "distractors": [
+        {
+          "word": "Never mind",
+          "why_wrong": "也能用，但不是最随意的选择"
+        },
+        {
+          "word": "Not at all",
+          "why_wrong": "用于回应感谢"
+        },
+        {
+          "word": "Don't mention it",
+          "why_wrong": "用于回应感谢"
+        }
+      ],
+      "grading": [
+        "Forget it",
+        "回应道歉",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说没事，我也有错。用 forget it 写一句英文。",
+      "answer": "Forget it, it was my mistake too.",
+      "distractors": [],
+      "grading": [
+        "Forget it 开头",
+        "安抚语气",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "店已经关了，你说「算了」，不去了。用哪个短语？",
+      "answer": "Forget it",
+      "distractors": [
+        {
+          "word": "Never mind",
+          "why_wrong": "never mind 是别在意，不用于放弃计划"
+        },
+        {
+          "word": "Give up",
+          "why_wrong": "give up 是放弃努力，语气更重"
+        },
+        {
+          "word": "Take it easy",
+          "why_wrong": "take it easy 是放轻松"
+        }
+      ],
+      "grading": [
+        "是否答出 Forget it",
+        "放弃提议",
+        "算了义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "____, the shop is closed anyway, let’s go home.",
+      "answer": "Forget it",
+      "distractors": [
+        {
+          "word": "Never mind",
+          "why_wrong": "不用于叫停计划"
+        },
+        {
+          "word": "Give up",
+          "why_wrong": "give up 语义过重"
+        },
+        {
+          "word": "Take it easy",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "Forget it",
+        "叫停提议",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你想解释，对方说「别提了」。用 forget it 写一句英文。",
+      "answer": "I tried to explain, but he said “just forget it”.",
+      "distractors": [],
+      "grading": [
+        "just forget it",
+        "叫停话题",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

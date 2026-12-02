@@ -1,0 +1,172 @@
+{
+  "headword": "mail",
+  "pos_forms": [
+    {
+      "form": "mailed",
+      "tag": "past"
+    },
+    {
+      "form": "mailed",
+      "tag": "pp"
+    },
+    {
+      "form": "mailing",
+      "tag": "ing"
+    },
+    {
+      "form": "mails",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/meɪl/",
+    "amE": "/meɪl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "media and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the system for sending letters and packages, or the letters and packages themselves",
+      "definition_zh": "邮政、邮件（寄送系统；一批信件）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "by mail",
+          "the mail",
+          "in the mail",
+          "junk mail"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Send the form by mail, not by fax.",
+          "zh": "表格用邮寄，别用传真。",
+          "context": "行政"
+        },
+        {
+          "en": "The mail arrives around ten every morning.",
+          "zh": "邮件每天早上十点左右到。",
+          "context": "办公室"
+        }
+      ],
+      "chunks": [
+        "by mail",
+        "the mail",
+        "in the mail"
+      ],
+      "translation_type": "近义词",
+      "note": "英式日常多说 post（by post），美式说 mail（by mail）；the mail 指“一批信件”时不可数，不说 *a mail*。",
+      "memory": {
+        "core_image": "门口地垫上那一叠信。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to send a letter or package to someone using the postal system",
+      "definition_zh": "邮寄（美式，相当于英式 post）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "mail sth to sb",
+          "mail a letter",
+          "mail sb sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I mailed the contract to their office yesterday.",
+          "zh": "我昨天把合同寄到他们办公室了。",
+          "context": "商务"
+        },
+        {
+          "en": "Could you mail these photos to my parents?",
+          "zh": "能把这些照片寄给我父母吗？",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "mail sth to sb",
+        "mail a letter",
+        "mail sb sth"
+      ],
+      "translation_type": "近义词",
+      "note": "美式用 mail，英式用 post；句型都是 mail/post sth to sb，也可以说 mail sb sth。",
+      "memory": {
+        "core_image": "把信封塞进街角的邮筒。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "门口地垫上那叠信，和塞进邮筒的那一下。",
+    "mnemonic": {
+      "text": "mail 与古法语 male（袋子）同源：一袋信件 → 邮政系统。同族 mailbox、mailman、airmail。与 post 的分工只是地域：美国说 mail，英国说 post。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "post",
+        "letter"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "airmail",
+        "junk mail"
+      ],
+      "derivatives": [
+        "mailed",
+        "mailing",
+        "mailbox"
+      ],
+      "root_affix": "古法语 male（袋子）"
+    },
+    "contrast": [
+      {
+        "with": "post",
+        "sense_id": "s1",
+        "distinction": "同一套系统两个词：英式说 post（by post, the post），美式说 mail（by mail, the mail）。写一篇作文要前后统一，不能一句 by post 一句 by mail。",
+        "l1_interference": "*I sent it by post, and it should arrive with today’s mail.*（英美混用）-> I sent it by post, and it should arrive with today’s post."
+      },
+      {
+        "with": "post",
+        "sense_id": "s2",
+        "distinction": "作动词时 mail 是美式、post 是英式，句型完全一样（mail/post sth to sb）。选哪个只看你在写美式还是英式文本。",
+        "l1_interference": "*I will post it to you, then mail the receipt separately.*（同一段里混用）-> I will mail it to you, then send the receipt separately."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+3+2+3+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

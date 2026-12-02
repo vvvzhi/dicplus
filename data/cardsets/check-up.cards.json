@@ -1,0 +1,136 @@
+{
+  "headword": "check-up",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "每年做一次的「全身常规体检」，用哪个名词？",
+      "answer": "check-up",
+      "distractors": [
+        {
+          "word": "exam",
+          "why_wrong": "exam 多指针对单一部位的检查"
+        },
+        {
+          "word": "test",
+          "why_wrong": "test 指某项化验"
+        },
+        {
+          "word": "treatment",
+          "why_wrong": "treatment 是治疗，不是检查"
+        }
+      ],
+      "grading": [
+        "是否答出 check-up",
+        "an annual check-up",
+        "体检义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I have an annual ____ every spring.",
+      "answer": "check-up",
+      "distractors": [
+        {
+          "word": "exam",
+          "why_wrong": "annual exam 不是常规说法"
+        },
+        {
+          "word": "test",
+          "why_wrong": "annual test 指年度测验"
+        },
+        {
+          "word": "treatment",
+          "why_wrong": "treatment 是治疗"
+        }
+      ],
+      "grading": [
+        "annual check-up",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说医生给他做了全面体检。用 check-up 写一句英文。",
+      "answer": "The doctor gave him a full check-up.",
+      "distractors": [],
+      "grading": [
+        "a full check-up",
+        "give sb a check-up",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "长途之前给车做一次「检查」，用哪个名词？",
+      "answer": "check-up",
+      "distractors": [
+        {
+          "word": "exam",
+          "why_wrong": "exam 只用于人或医学"
+        },
+        {
+          "word": "repair",
+          "why_wrong": "repair 是修理，不是检查"
+        },
+        {
+          "word": "service",
+          "why_wrong": "service 指保养服务本身"
+        }
+      ],
+      "grading": [
+        "是否答出 check-up",
+        "a check-up on the car",
+        "检修义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The car needs a ____ before the long drive.",
+      "answer": "check-up",
+      "distractors": [
+        {
+          "word": "exam",
+          "why_wrong": "exam 不用于机器"
+        },
+        {
+          "word": "repair",
+          "why_wrong": "repair 是坏了的修理"
+        },
+        {
+          "word": "test",
+          "why_wrong": "a test 指单项测试"
+        }
+      ],
+      "grading": [
+        "a check-up",
+        "机器语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说工程师对备用系统做了一次检查。用 check-up 写一句英文。",
+      "answer": "Engineers ran a check-up on the backup system.",
+      "distractors": [],
+      "grading": [
+        "ran a check-up on",
+        "check-up 作名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

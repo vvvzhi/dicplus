@@ -1,0 +1,136 @@
+{
+  "headword": "evil",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "一个以别人痛苦为乐的人，道德上「邪恶」。用哪个形容词？",
+      "answer": "evil",
+      "distractors": [
+        {
+          "word": "bad",
+          "why_wrong": "bad 只是一般性的差，程度轻"
+        },
+        {
+          "word": "dirty",
+          "why_wrong": "dirty 指手段不光彩"
+        },
+        {
+          "word": "rude",
+          "why_wrong": "rude 指没礼貌"
+        }
+      ],
+      "grading": [
+        "是否答出 evil",
+        "an evil person",
+        "邪恶义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He is an ____ man who takes pleasure in others’ pain.",
+      "answer": "evil",
+      "distractors": [
+        {
+          "word": "awful",
+          "why_wrong": "awful 指糟糕，不含道德判断"
+        },
+        {
+          "word": "dirty",
+          "why_wrong": "dirty 修饰人时指下流"
+        },
+        {
+          "word": "nasty",
+          "why_wrong": "nasty 指令人不快，程度不够"
+        }
+      ],
+      "grading": [
+        "an evil man",
+        "道德判断",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这个计划从一开始就是恶毒的。用 evil 写一句英文。",
+      "answer": "It was an evil plan from the start.",
+      "distractors": [],
+      "grading": [
+        "an evil plan",
+        "evil 作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "故事讲「善与恶」的斗争。与 good 对举的抽象名词用哪个词？",
+      "answer": "evil",
+      "distractors": [
+        {
+          "word": "bad",
+          "why_wrong": "bad 不能与 good 对举"
+        },
+        {
+          "word": "wrong",
+          "why_wrong": "wrong 指错误，不是恶"
+        },
+        {
+          "word": "harm",
+          "why_wrong": "harm 指伤害，不构成对立面"
+        }
+      ],
+      "grading": [
+        "是否答出 evil",
+        "good and evil",
+        "抽象名词义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The story is about the struggle between good and ____.",
+      "answer": "evil",
+      "distractors": [
+        {
+          "word": "bad",
+          "why_wrong": "good and bad 不是固定对举"
+        },
+        {
+          "word": "wrong",
+          "why_wrong": "wrong 不与 good 对举"
+        },
+        {
+          "word": "harm",
+          "why_wrong": "harm 不构成对立面"
+        }
+      ],
+      "grading": [
+        "good and evil",
+        "不可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他们相信有股邪恶的东西进了这栋房子。用 evil 写一句英文。",
+      "answer": "They believed a great evil had entered the house.",
+      "distractors": [],
+      "grading": [
+        "a great evil",
+        "evil 作名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

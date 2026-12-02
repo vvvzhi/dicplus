@@ -1,0 +1,136 @@
+{
+  "headword": "mail",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "美式英语里「邮件、邮政」用哪个名词？（英式常说 post）",
+      "answer": "mail",
+      "distractors": [
+        {
+          "word": "post",
+          "why_wrong": "post 是英式说法"
+        },
+        {
+          "word": "letter",
+          "why_wrong": "letter 指一封具体的信"
+        },
+        {
+          "word": "message",
+          "why_wrong": "message 指口信或短讯"
+        }
+      ],
+      "grading": [
+        "是否答出 mail",
+        "by mail 搭配",
+        "邮政系统义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Send the form by ____, not by fax.",
+      "answer": "mail",
+      "distractors": [
+        {
+          "word": "post",
+          "why_wrong": "英式说法，与上下文不统一"
+        },
+        {
+          "word": "letter",
+          "why_wrong": "by letter 不是固定说法"
+        },
+        {
+          "word": "message",
+          "why_wrong": "by message 不自然"
+        }
+      ],
+      "grading": [
+        "by mail",
+        "不可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说邮件每天早上十点左右到。用 mail 写一句英文。",
+      "answer": "The mail arrives around ten every morning.",
+      "distractors": [],
+      "grading": [
+        "the mail 作主语",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "美式「把信寄出去」用哪个动词？",
+      "answer": "mailed",
+      "distractors": [
+        {
+          "word": "posted",
+          "why_wrong": "posted 是英式说法"
+        },
+        {
+          "word": "delivered",
+          "why_wrong": "delivered 强调送达"
+        },
+        {
+          "word": "sent",
+          "why_wrong": "sent 更宽泛，不特指邮寄"
+        }
+      ],
+      "grading": [
+        "是否答出 mailed",
+        "mail sth to sb",
+        "邮寄义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I ____ the contract to their office yesterday.",
+      "answer": "mailed",
+      "distractors": [
+        {
+          "word": "posted",
+          "why_wrong": "英式说法，与美式语境不合"
+        },
+        {
+          "word": "delivered",
+          "why_wrong": "delivered 是送到，不是寄出"
+        },
+        {
+          "word": "carried",
+          "why_wrong": "carried 是随身携带"
+        }
+      ],
+      "grading": [
+        "mailed ... to",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你请对方把这些照片寄给你父母。用 mail 写一句英文。",
+      "answer": "Could you mail these photos to my parents?",
+      "distractors": [],
+      "grading": [
+        "mail sth to sb",
+        "请求句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "headword": "dig",
+  "pos_forms": [
+    {
+      "form": "dug",
+      "tag": "past"
+    },
+    {
+      "form": "dug",
+      "tag": "pp"
+    },
+    {
+      "form": "digging",
+      "tag": "ing"
+    },
+    {
+      "form": "digs",
+      "tag": "3sg"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dɪɡ/",
+    "amE": "/dɪɡ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "movement and force",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to make a hole in the ground using your hands, a tool or a machine",
+      "definition_zh": "挖、掘（在地上挖洞或翻土）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "dig a hole",
+          "dig the garden",
+          "dig for gold"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The children were digging a hole in the sand.",
+          "zh": "孩子们在沙子里挖洞。",
+          "context": "海边"
+        },
+        {
+          "en": "They dug for water but found nothing.",
+          "zh": "他们挖水，什么也没挖到。",
+          "context": "工地"
+        }
+      ],
+      "chunks": [
+        "dig a hole",
+        "dig the garden",
+        "dig for gold"
+      ],
+      "translation_type": "近义词",
+      "note": "dig 是“挖”这个动作本身；undermine 是从下面掏空、让结构不稳，重点在结果。挖土用 dig，掏空桥基用 undermine。",
+      "memory": {
+        "core_image": "铁锹插进土里，翻出一铲泥。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to get something out of the ground by making a hole",
+      "definition_zh": "挖出、掘得（把埋着的东西取出来）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "dig up potatoes",
+          "dig out a tree",
+          "dig up the road"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We dug up the whole lawn to lay pipes.",
+          "zh": "为了铺管道，我们把整片草坪都挖开了。",
+          "context": "施工"
+        },
+        {
+          "en": "They dug out an old coin in the garden.",
+          "zh": "他们在花园里挖出一枚旧硬币。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "dig up potatoes",
+        "dig out a tree",
+        "dig up the road"
+      ],
+      "translation_type": "近义词",
+      "note": "dig up 是“把埋着的东西挖出来”，也可引申为“翻出旧事”（dig up the past）；dig out 是从里面挖出来。",
+      "memory": {
+        "core_image": "土里露出半个土豆。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to try hard to find out more about something by looking closely at the details",
+      "definition_zh": "深挖、刨根问底（dig into）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "dig into the data",
+          "dig deeper",
+          "dig into the past"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The report digs into why the project failed.",
+          "zh": "这份报告深挖了项目失败的原因。",
+          "context": "报告"
+        },
+        {
+          "en": "We need to dig deeper before we decide.",
+          "zh": "下结论之前我们得再深挖一点。",
+          "context": "会议"
+        }
+      ],
+      "chunks": [
+        "dig into the data",
+        "dig deeper",
+        "dig into the past"
+      ],
+      "translation_type": "近义词",
+      "note": "dig into 是“深入查、刨根问底”，比 investigate 口语，常带“越挖越深”的画面感。",
+      "memory": {
+        "core_image": "一层层翻开旧档案。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "铁锹插进土里，翻出一段旧事。",
+    "mnemonic": {
+      "text": "dig 是日耳曼语固有词，与 dike（堤）、ditch（沟）同源——都是“挖出来的沟”。从挖土到挖数据，动作没变，只是对象越来越抽象。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "excavate"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "dig up",
+        "dig into"
+      ],
+      "derivatives": [
+        "digger",
+        "digging"
+      ],
+      "root_affix": "中古英语 diggen（挖）"
+    },
+    "contrast": [
+      {
+        "with": "undermine",
+        "sense_id": "s1",
+        "distinction": "dig 只是挖这个动作，挖完不一定出事；undermine 是从下面把地基掏空，结果是结构可能塌。中文都说“挖”，英文一个说动作，一个说后果。",
+        "l1_interference": "*The river had dug the foundations of the bridge.*（说掏空桥基）-> The river had undermined the foundations of the bridge."
+      },
+      {
+        "with": "find",
+        "sense_id": "s2",
+        "distinction": "dig up 是“从土里挖出来”，必须动土；find 只是“找到”，可能就在桌上。强调过程要挖用 dig up，强调结果找到用 find。",
+        "l1_interference": "*We found the potatoes out of the ground one by one.*（说挖出来）-> We dug up the potatoes one by one."
+      },
+      {
+        "with": "investigate",
+        "sense_id": "s3",
+        "distinction": "dig into 是口语的“刨根问底”，可以是一个人翻资料；investigate 是正式的调查，多由机构进行，用于案件、事故、投诉。写报告用 investigate，写“我又翻了翻数据”用 dig into。",
+        "l1_interference": "*I investigated the data for a couple of hours last night.*（说随便翻查）-> I dug into the data for a couple of hours last night."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 4,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(3+4+2+4+3+3)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

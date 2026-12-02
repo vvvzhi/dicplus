@@ -1,0 +1,158 @@
+{
+  "headword": "evil",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈiːvəl/",
+    "amE": "/ˈiːvəl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "character and morals",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "extremely cruel and morally wrong, and enjoying it",
+      "definition_zh": "邪恶的、恶毒的（道德上极坏）",
+      "register": [
+        "贬"
+      ],
+      "grammar": {
+        "countability": "n/a",
+        "colligation": [
+          "an evil person",
+          "evil intentions",
+          "an evil smile"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He is an evil man who takes pleasure in others’ pain.",
+          "zh": "他是个以别人的痛苦为乐的邪恶之徒。",
+          "context": "叙事"
+        },
+        {
+          "en": "It was an evil plan from the start.",
+          "zh": "这个计划从一开始就是恶毒的。",
+          "context": "评价"
+        }
+      ],
+      "chunks": [
+        "an evil person",
+        "evil intentions",
+        "an evil smile"
+      ],
+      "translation_type": "近义词",
+      "note": "evil 是道德层面的重判，指人、动机本身坏（an evil person, evil intentions），常带“以恶为乐”的意味；bad 只是“不好、差”，轻重完全不同。",
+      "memory": {
+        "core_image": "阴影里那个笑着的人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a force or action that is extremely wrong and harmful",
+      "definition_zh": "邪恶、恶行（抽象的力量或行为）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "the forces of evil",
+          "good and evil",
+          "an evil"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The story is about the struggle between good and evil.",
+          "zh": "这个故事讲的是善与恶的斗争。",
+          "context": "文学"
+        },
+        {
+          "en": "They believed a great evil had entered the house.",
+          "zh": "他们相信有股邪恶的东西进了这栋房子。",
+          "context": "叙事"
+        }
+      ],
+      "chunks": [
+        "good and evil",
+        "the forces of evil",
+        "a great evil"
+      ],
+      "translation_type": "近义词",
+      "note": "作名词时多不可数（good and evil, the forces of evil），指某一件具体的恶行时可数（a great evil）。",
+      "memory": {
+        "core_image": "天平两端，一端压得极低。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "阴影里那个笑着的人，和天平压得极低的那一端。",
+    "mnemonic": {
+      "text": "把 live 倒过来拼就是 evil——生活被颠倒过来，就是它的画面。这是个字形助记，只用来记住拼写与“恶”的联想，不解释词源（evil 与 live 没有词源关系）。",
+      "strategy": "谐音",
+      "reliability": "低"
+    },
+    "network": {
+      "synonyms": [
+        "wicked"
+      ],
+      "antonyms": [
+        "good"
+      ],
+      "hyponyms": [
+        "good and evil"
+      ],
+      "derivatives": [
+        "evilly"
+      ],
+      "root_affix": "古英语 yfel（坏）"
+    },
+    "contrast": [
+      {
+        "with": "bad",
+        "sense_id": "s1",
+        "distinction": "bad 是“不好、差”，可以形容天气、成绩、心情，程度轻、范围广；evil 只用于道德判断，指人、动机本身坏，常带“以恶为乐”。中文一个“坏”字覆盖两头，英文差着好几个量级。",
+        "l1_interference": "*He is a bad person who enjoys hurting others.*（想说道德上邪恶）-> He is an evil person who enjoys hurting others."
+      },
+      {
+        "with": "dirty",
+        "sense_id": "s1",
+        "distinction": "dirty 说手段不光彩（a dirty trick），是“不讲规矩”，还能改回来；evil 说人、动机道德败坏（an evil plan），是根本性的恶。取消订单是 dirty，蓄意害人是 evil。",
+        "l1_interference": "*That was an evil trick to cancel at the last minute.*（说手段不光彩）-> That was a dirty trick to cancel at the last minute."
+      },
+      {
+        "with": "bad",
+        "sense_id": "s2",
+        "distinction": "作名词时 evil 是抽象的“恶”，与 good 对立（good and evil, the forces of evil）；bad 作名词只在 the bad 这类少数说法里，不能与 good 对举成“善与恶”。",
+        "l1_interference": "*The story is about the struggle between good and bad.*（说善与恶）-> The story is about the struggle between good and evil."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+1+2+4+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "headword": "charge",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "酒店账单上多出来的那笔「服务费」，用哪个名词？",
+      "answer": "charge",
+      "distractors": [
+        {
+          "word": "fee",
+          "why_wrong": "fee 是为服务或资格本身付的钱"
+        },
+        {
+          "word": "price",
+          "why_wrong": "price 是商品标价，不是附加收费"
+        },
+        {
+          "word": "bill",
+          "why_wrong": "bill 是整张账单，不是其中一项"
+        }
+      ],
+      "grading": [
+        "是否答出 charge",
+        "a service charge 搭配",
+        "费用义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There is a small ____ for using the pool.",
+      "answer": "charge",
+      "distractors": [
+        {
+          "word": "fee",
+          "why_wrong": "fee 多指为资格或课程付的钱"
+        },
+        {
+          "word": "bill",
+          "why_wrong": "bill 指整张账单"
+        },
+        {
+          "word": "price",
+          "why_wrong": "price 指商品标价"
+        }
+      ],
+      "grading": [
+        "a small charge",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说五十英镑以上的订单免运费。用 charge 写一句英文。",
+      "answer": "Delivery is free of charge on orders over fifty pounds.",
+      "distractors": [],
+      "grading": [
+        "使用 free of charge",
+        "charge 作名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "修车行「收」了我八十英镑。表示向某人要钱用哪个动词？",
+      "answer": "charged",
+      "distractors": [
+        {
+          "word": "paid",
+          "why_wrong": "paid 是付钱方掏钱"
+        },
+        {
+          "word": "cost",
+          "why_wrong": "cost 的主语是东西，不是人"
+        },
+        {
+          "word": "spent",
+          "why_wrong": "spent 是花钱方主动花掉"
+        }
+      ],
+      "grading": [
+        "是否答出 charged",
+        "charge sb for sth",
+        "收费义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The garage ____ me eighty pounds for the repair.",
+      "answer": "charged",
+      "distractors": [
+        {
+          "word": "paid",
+          "why_wrong": "方向相反：付钱的是我"
+        },
+        {
+          "word": "cost",
+          "why_wrong": "cost 不接双宾语"
+        },
+        {
+          "word": "took",
+          "why_wrong": "took 不含收费义"
+        }
+      ],
+      "grading": [
+        "charged me ... for",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他们送货不收费。用 charge 写一句英文。",
+      "answer": "They do not charge for delivery.",
+      "distractors": [],
+      "grading": [
+        "charge for delivery",
+        "不及物用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "警方正式「指控」他诈骗。法律程序上的控告用哪个动词？",
+      "answer": "charged",
+      "distractors": [
+        {
+          "word": "accused",
+          "why_wrong": "accused 接 of，且不必走法律程序"
+        },
+        {
+          "word": "blamed",
+          "why_wrong": "blamed 是责怪，不是起诉"
+        },
+        {
+          "word": "condemned",
+          "why_wrong": "condemned 是公开谴责"
+        }
+      ],
+      "grading": [
+        "是否答出 charged",
+        "charge sb with",
+        "指控义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He was ____ with fraud last month.",
+      "answer": "charged",
+      "distractors": [
+        {
+          "word": "accused",
+          "why_wrong": "accused 要接 of，不接 with"
+        },
+        {
+          "word": "blamed",
+          "why_wrong": "blamed 语义与介词都不对"
+        },
+        {
+          "word": "condemned",
+          "why_wrong": "condemned 是谴责，不是起诉"
+        }
+      ],
+      "grading": [
+        "charged with fraud",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说她因危险驾驶被起诉。用 charge 写一句英文。",
+      "answer": "The police charged her with dangerous driving.",
+      "distractors": [],
+      "grading": [
+        "charged her with",
+        "罪名作宾语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s4",
+      "prompt": "手机没电了，出门前要先「充电」。用哪个动词？",
+      "answer": "charge",
+      "distractors": [
+        {
+          "word": "power",
+          "why_wrong": "power 多作名词指电力"
+        },
+        {
+          "word": "fill",
+          "why_wrong": "fill 用于装液体，不用于电"
+        },
+        {
+          "word": "load",
+          "why_wrong": "load 是装货或加载数据"
+        }
+      ],
+      "grading": [
+        "是否答出 charge",
+        "charge your phone",
+        "充电义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s4",
+      "prompt": "I need to ____ my phone before we leave.",
+      "answer": "charge",
+      "distractors": [
+        {
+          "word": "power",
+          "why_wrong": "此处不用 power 作动词"
+        },
+        {
+          "word": "fill",
+          "why_wrong": "fill 不用于电"
+        },
+        {
+          "word": "load",
+          "why_wrong": "load 不表示充电"
+        }
+      ],
+      "grading": [
+        "charge my phone",
+        "动词原形",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s4",
+      "prompt": "场景：你说这块电池要充两个小时。用 charge 写一句英文。",
+      "answer": "The battery takes two hours to charge.",
+      "distractors": [],
+      "grading": [
+        "take ... to charge",
+        "不及物用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s5",
+      "prompt": "她「负责」整个部门。表示掌管某摊事用哪个说法？",
+      "answer": "in charge",
+      "distractors": [
+        {
+          "word": "in control",
+          "why_wrong": "in control 强调掌控得住"
+        },
+        {
+          "word": "on duty",
+          "why_wrong": "on duty 指值班"
+        },
+        {
+          "word": "in place",
+          "why_wrong": "in place 指就位、到位"
+        }
+      ],
+      "grading": [
+        "是否答出 in charge",
+        "be in charge of",
+        "负责义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s5",
+      "prompt": "She is ____ of the whole department.",
+      "answer": "in charge",
+      "distractors": [
+        {
+          "word": "in control",
+          "why_wrong": "in control of 强调控制力"
+        },
+        {
+          "word": "on duty",
+          "why_wrong": "on duty 不接 of"
+        },
+        {
+          "word": "in place",
+          "why_wrong": "in place of 是“代替”"
+        }
+      ],
+      "grading": [
+        "in charge of",
+        "固定搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s5",
+      "prompt": "场景：你问现场这里谁负责。用 charge 写一句英文。",
+      "answer": "Who is in charge here?",
+      "distractors": [],
+      "grading": [
+        "in charge 作表语",
+        "疑问句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
