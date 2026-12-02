@@ -1,0 +1,201 @@
+{
+  "headword": "note",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "她听讲座时记了「笔记」。表示随手记下帮自己回忆用哪个词？",
+      "answer": "note",
+      "distractors": [
+        {
+          "word": "record",
+          "why_wrong": "record 是正式留存的档案"
+        },
+        {
+          "word": "diary",
+          "why_wrong": "diary 是日记本"
+        },
+        {
+          "word": "memo",
+          "why_wrong": "memo 是机构内部通知"
+        }
+      ],
+      "grading": [
+        "是否答出 note",
+        "take notes",
+        "笔记义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She took ____ during the lecture.",
+      "answer": "notes",
+      "distractors": [
+        {
+          "word": "records",
+          "why_wrong": "took records 搭配不自然"
+        },
+        {
+          "word": "diaries",
+          "why_wrong": "took diaries 搭配错误"
+        },
+        {
+          "word": "memos",
+          "why_wrong": "took memos 搭配不自然"
+        }
+      ],
+      "grading": [
+        "take notes",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说要把对方的号码记一下。用 note 写一句英文。",
+      "answer": "Let me make a note of your number.",
+      "distractors": [],
+      "grading": [
+        "使用 note",
+        "make a note of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "他在厨房桌上留了张「便条」。表示简短留言用哪个词？",
+      "answer": "note",
+      "distractors": [
+        {
+          "word": "letter",
+          "why_wrong": "letter 是正式书信"
+        },
+        {
+          "word": "record",
+          "why_wrong": "record 是档案"
+        },
+        {
+          "word": "notice",
+          "why_wrong": "notice 是公告"
+        }
+      ],
+      "grading": [
+        "是否答出 note",
+        "leave a note",
+        "便条义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He left a ____ on the kitchen table.",
+      "answer": "note",
+      "distractors": [
+        {
+          "word": "letter",
+          "why_wrong": "a letter 一般指正式书信"
+        },
+        {
+          "word": "record",
+          "why_wrong": "a record 指记录或唱片"
+        },
+        {
+          "word": "notice",
+          "why_wrong": "a notice 指公告"
+        }
+      ],
+      "grading": [
+        "leave a note",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说晚宴后她寄了封感谢函。用 note 写一句英文。",
+      "answer": "She sent a thank-you note after the dinner.",
+      "distractors": [],
+      "grading": [
+        "使用 note",
+        "a thank-you note",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "她话里带着警告的「意味」。表示语气里透出的意味用哪个词？",
+      "answer": "note",
+      "distractors": [
+        {
+          "word": "tone",
+          "why_wrong": "tone 指整体语调"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "sound 指声音"
+        },
+        {
+          "word": "voice",
+          "why_wrong": "voice 指嗓音"
+        }
+      ],
+      "grading": [
+        "是否答出 note",
+        "a note of warning",
+        "语气义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "There was a ____ of warning in her voice.",
+      "answer": "note",
+      "distractors": [
+        {
+          "word": "tone",
+          "why_wrong": "a tone of warning 也可，但此处考 note"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "a sound of warning 搭配不自然"
+        },
+        {
+          "word": "voice",
+          "why_wrong": "a voice of warning 语义不同"
+        }
+      ],
+      "grading": [
+        "a note of warning",
+        "介词搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说换个轻松的话题，蛋糕很好吃。用 note 写一句英文。",
+      "answer": "On a lighter note, the cake was excellent.",
+      "distractors": [],
+      "grading": [
+        "使用 note",
+        "on a lighter note",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "addict",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他吸海洛因「成瘾」十年。表示已经上瘾的人用哪个词？",
+      "answer": "addict",
+      "distractors": [
+        {
+          "word": "user",
+          "why_wrong": "user 是中性说法，不等于成瘾"
+        },
+        {
+          "word": "patient",
+          "why_wrong": "patient 指病人"
+        },
+        {
+          "word": "victim",
+          "why_wrong": "victim 指受害者"
+        }
+      ],
+      "grading": [
+        "是否答出 addict",
+        "a heroin addict",
+        "成瘾者义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He was a heroin ____ for ten years.",
+      "answer": "addict",
+      "distractors": [
+        {
+          "word": "user",
+          "why_wrong": "a heroin user 不强调成瘾"
+        },
+        {
+          "word": "patient",
+          "why_wrong": "a heroin patient 搭配错误"
+        },
+        {
+          "word": "victim",
+          "why_wrong": "a heroin victim 搭配不自然"
+        }
+      ],
+      "grading": [
+        "a heroin addict",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这个中心帮康复中的成瘾者找工作。用 addict 写一句英文。",
+      "answer": "The centre helps recovering addicts find work.",
+      "distractors": [],
+      "grading": [
+        "使用 addicts",
+        "recovering addicts",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "我是个咖啡「迷」，中午前要喝三杯。口语自嘲用哪个词？",
+      "answer": "addict",
+      "distractors": [
+        {
+          "word": "fan",
+          "why_wrong": "fan 更中性，不带失控感"
+        },
+        {
+          "word": "lover",
+          "why_wrong": "lover 指恋人"
+        },
+        {
+          "word": "user",
+          "why_wrong": "user 指使用者"
+        }
+      ],
+      "grading": [
+        "是否答出 addict",
+        "a coffee addict",
+        "迷义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I am a coffee ____ — three cups before noon.",
+      "answer": "addict",
+      "distractors": [
+        {
+          "word": "fan",
+          "why_wrong": "a coffee fan 较少这么说"
+        },
+        {
+          "word": "lover",
+          "why_wrong": "a coffee lover 也可，但不带自嘲"
+        },
+        {
+          "word": "drinker",
+          "why_wrong": "a coffee drinker 太平淡"
+        }
+      ],
+      "grading": [
+        "a coffee addict",
+        "口语语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他是个电视迷，每晚看五小时。用 addict 写一句英文。",
+      "answer": "He is a TV addict and watches five hours a night.",
+      "distractors": [],
+      "grading": [
+        "使用 addict",
+        "a TV addict",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

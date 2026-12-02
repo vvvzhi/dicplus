@@ -1,0 +1,219 @@
+{
+  "headword": "schedule",
+  "pos_forms": [
+    {
+      "form": "schedules",
+      "tag": "pl"
+    },
+    {
+      "form": "scheduled",
+      "tag": "past"
+    },
+    {
+      "form": "scheduled",
+      "tag": "pp"
+    },
+    {
+      "form": "scheduling",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈʃedjuːl/",
+    "amE": "/ˈskedʒuːl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "time and scheduling",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a plan of things to be done and when they will happen",
+      "definition_zh": "时间表、进度安排（哪件事什么时候做）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "on schedule",
+          "a tight schedule",
+          "ahead of schedule",
+          "behind schedule"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The project is running on schedule.",
+          "zh": "项目按计划进行。",
+          "context": "工程"
+        },
+        {
+          "en": "We are working to a very tight schedule.",
+          "zh": "我们的时间安排非常紧。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "on schedule",
+        "a tight schedule",
+        "ahead of schedule",
+        "behind schedule"
+      ],
+      "translation_type": "近义词",
+      "note": "schedule 强调“按时间的进度安排”（on schedule, behind schedule）；timetable 多指车次、课程表；calendar 指日历或整年安排。",
+      "memory": {
+        "core_image": "白板上一条从今天排到月底的横线。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a list of times when trains, buses or planes leave and arrive",
+      "definition_zh": "（车次、航班的）时刻表",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a train schedule",
+          "flight schedule",
+          "check the schedule"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Check the bus schedule before you leave.",
+          "zh": "出发前查一下公交时刻表。",
+          "context": "出行"
+        },
+        {
+          "en": "The winter flight schedule starts in October.",
+          "zh": "冬季航班时刻表十月开始施行。",
+          "context": "航空"
+        }
+      ],
+      "chunks": [
+        "a train schedule",
+        "the flight schedule",
+        "check the schedule"
+      ],
+      "translation_type": "近义词",
+      "note": "美式常说 bus/train schedule，英式多说 timetable；两者都指“时刻表”，不能换成 calendar。",
+      "memory": {
+        "core_image": "站台上那面翻动的时刻表屏。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to arrange for something to happen at a particular time",
+      "definition_zh": "安排（在某个时间）；把……排进日程",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "schedule a meeting",
+          "be scheduled for",
+          "be scheduled to do"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The meeting is scheduled for Tuesday morning.",
+          "zh": "会议定在周二上午。",
+          "context": "职场"
+        },
+        {
+          "en": "The flight is scheduled to leave at six.",
+          "zh": "航班定于六点起飞。",
+          "context": "出行"
+        }
+      ],
+      "chunks": [
+        "schedule a meeting",
+        "be scheduled for",
+        "be scheduled to do"
+      ],
+      "translation_type": "近义词",
+      "note": "schedule 作动词常用被动（be scheduled for, be scheduled to do），比 plan 更强调“已确定时间”。",
+      "memory": {
+        "core_image": "日历上一格一格被填进会议。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一张表，左边是时间，右边是事。",
+    "mnemonic": {
+      "text": "拉丁 schedula（一小张纸）→ 写在纸上的安排：时间表。同族 schematic（示意的）。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "timetable",
+        "plan",
+        "calendar"
+      ],
+      "antonyms": [],
+      "hyponyms": [
+        "train schedule",
+        "flight schedule"
+      ],
+      "derivatives": [
+        "scheduled",
+        "scheduling",
+        "reschedule"
+      ],
+      "root_affix": "拉丁 schedula（小纸片）"
+    },
+    "contrast": [
+      {
+        "with": "calendar",
+        "sense_id": "s1",
+        "distinction": "schedule 是具体到时间点的进度安排（on schedule, a tight schedule）；calendar 是日历本身或整年的活动安排（the academic calendar）。",
+        "l1_interference": "*The project is running on calendar, so we will finish on time.* -> The project is running on schedule, so we will finish on time."
+      },
+      {
+        "with": "timetable",
+        "sense_id": "s2",
+        "distinction": "美式说 train/bus schedule，英式说 timetable；timetable 还固定指学校的课程表。说“时刻表”两者都可，但课程表只用 timetable。",
+        "l1_interference": "*Our school schedule has maths first on Monday.*（想说课程表）-> Our school timetable has maths first on Monday."
+      },
+      {
+        "with": "plan",
+        "sense_id": "s3",
+        "distinction": "schedule 作动词强调“把时间定下来”（be scheduled for Tuesday）；plan 强调“事先想好怎么做”（plan a trip），时间可以不定。",
+        "l1_interference": "*The meeting is planned for Tuesday morning at nine, as agreed last week.*（想说已定时间）-> The meeting is scheduled for Tuesday morning at nine, as agreed last week."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 5,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(3+2+5+3+3+3)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

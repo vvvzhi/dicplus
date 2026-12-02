@@ -1,16 +1,31 @@
 {
   "headword": "turn",
   "pos_forms": [
-    { "form": "turned", "tag": "past" },
-    { "form": "turned", "tag": "pp" },
-    { "form": "turns", "tag": "3sg" },
-    { "form": "turning", "tag": "ing" }
+    {
+      "form": "turned",
+      "tag": "past"
+    },
+    {
+      "form": "turned",
+      "tag": "pp"
+    },
+    {
+      "form": "turns",
+      "tag": "3sg"
+    },
+    {
+      "form": "turning",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/tɜːn/",
     "amE": "/tɜːrn/"
   },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "movement and action",
   "senses": [
     {
@@ -19,10 +34,16 @@
       "is_prototype": true,
       "definition_en": "to move around a central point, or to move your body or part of your body so that you face a different direction",
       "definition_zh": "转动；转向",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物/不及物",
-        "colligation": ["turn around", "turn left/right", "turn the page"]
+        "colligation": [
+          "turn around",
+          "turn left/right",
+          "turn the page"
+        ]
       },
       "examples": [
         {
@@ -36,7 +57,12 @@
           "context": "日常动作"
         }
       ],
-      "chunks": ["turn around", "turn left", "turn the page", "turn the corner"],
+      "chunks": [
+        "turn around",
+        "turn left",
+        "turn the page",
+        "turn the corner"
+      ],
       "translation_type": "近义词",
       "note": "turn 最基本的意思是转动、转向，可指身体、方向、物体。",
       "memory": {
@@ -49,10 +75,16 @@
       "is_prototype": false,
       "definition_en": "to change and become something different",
       "definition_zh": "变成；变得",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "系动词",
-        "colligation": ["turn red", "turn cold", "turn into"]
+        "colligation": [
+          "turn red",
+          "turn cold",
+          "turn into"
+        ]
       },
       "examples": [
         {
@@ -66,7 +98,11 @@
           "context": "变化"
         }
       ],
-      "chunks": ["turn red", "turn into", "turn cold"],
+      "chunks": [
+        "turn red",
+        "turn into",
+        "turn cold"
+      ],
       "translation_type": "近义词",
       "note": "turn 作系动词表示变化，常接颜色、天气等（turn red/cold）；turn into 强调变成另一种事物。",
       "memory": {
@@ -82,10 +118,24 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["rotate", "become", "change"],
-      "antonyms": ["stay"],
-      "hyponyms": ["spin", "twist", "turn into"],
-      "derivatives": ["turning", "turnover", "U-turn"],
+      "synonyms": [
+        "rotate",
+        "become",
+        "change"
+      ],
+      "antonyms": [
+        "stay"
+      ],
+      "hyponyms": [
+        "spin",
+        "twist",
+        "turn into"
+      ],
+      "derivatives": [
+        "turning",
+        "turnover",
+        "U-turn"
+      ],
       "root_affix": "拉丁 tornare"
     },
     "contrast": [
@@ -100,6 +150,12 @@
         "sense_id": "s1",
         "distinction": "turn 是一般转动；spin 强调快速持续旋转。turn the key，spin the wheel。",
         "l1_interference": "*The earth turns fast on its axis.*（强调高速旋转时）→ The earth spins on its axis."
+      },
+      {
+        "with": "change",
+        "sense_id": "s2",
+        "distinction": "turn 强调“转变成另一状态”，多接形容词或 into（turn red, turn into ice）；change 可带宾语，说“改变主意、改变计划”用 change your mind / plan。",
+        "l1_interference": "*She turned her mind at the last minute.*（想说改变主意）-> She changed her mind at the last minute."
       }
     ],
     "difficulty": {

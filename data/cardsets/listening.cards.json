@@ -1,0 +1,136 @@
+{
+  "headword": "listening",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "好好「听」，是好好谈话的一半。表示主动倾听用哪个名词？",
+      "answer": "listening",
+      "distractors": [
+        {
+          "word": "hearing",
+          "why_wrong": "hearing 指听觉能力"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "sound 指声音"
+        },
+        {
+          "word": "ear",
+          "why_wrong": "ear 指耳朵"
+        }
+      ],
+      "grading": [
+        "是否答出 listening",
+        "good listening",
+        "倾听义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Good ____ is half of a good conversation.",
+      "answer": "listening",
+      "distractors": [
+        {
+          "word": "hearing",
+          "why_wrong": "hearing 不指主动倾听"
+        },
+        {
+          "word": "sound",
+          "why_wrong": "sound 指声音"
+        },
+        {
+          "word": "listen",
+          "why_wrong": "此处需要名词"
+        }
+      ],
+      "grading": [
+        "listening 作名词",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这份工作需要耐心和仔细倾听。用 listening 写一句英文。",
+      "answer": "The job calls for patience and careful listening.",
+      "distractors": [],
+      "grading": [
+        "使用 listening",
+        "careful listening",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "考试里的「听力」部分大约三十分钟。表示听力题部分用哪个词？",
+      "answer": "listening",
+      "distractors": [
+        {
+          "word": "hearing",
+          "why_wrong": "hearing 指听觉或听证会"
+        },
+        {
+          "word": "listen",
+          "why_wrong": "listen 是动词"
+        },
+        {
+          "word": "audio",
+          "why_wrong": "audio 指音频设备或声音"
+        }
+      ],
+      "grading": [
+        "是否答出 listening",
+        "the listening section",
+        "听力题义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ____ section lasts about thirty minutes.",
+      "answer": "listening",
+      "distractors": [
+        {
+          "word": "hearing",
+          "why_wrong": "the hearing section 语义不符"
+        },
+        {
+          "word": "listen",
+          "why_wrong": "the listen section 语法错误"
+        },
+        {
+          "word": "audio",
+          "why_wrong": "the audio section 不如 listening 固定"
+        }
+      ],
+      "grading": [
+        "the listening section",
+        "考试语境",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她因为口音在听力上丢了分。用 listening 写一句英文。",
+      "answer": "She lost marks in listening because of the accent.",
+      "distractors": [],
+      "grading": [
+        "使用 listening",
+        "in listening",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

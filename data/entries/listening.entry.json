@@ -1,0 +1,157 @@
+{
+  "headword": "listening",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈlɪsnɪŋ/",
+    "amE": "/ˈlɪsənɪŋ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "language and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the act of paying attention to sounds or to what someone says",
+      "definition_zh": "听、倾听（把注意力放在声音或对方话上的动作）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "listening skills",
+          "active listening",
+          "listening practice"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Good listening is half of a good conversation.",
+          "zh": "好好听，是好好谈话的一半。",
+          "context": "沟通"
+        },
+        {
+          "en": "The job calls for patience and careful listening.",
+          "zh": "这份工作需要耐心和仔细倾听。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "listening skills",
+        "active listening",
+        "careful listening"
+      ],
+      "translation_type": "近义词",
+      "note": "listening 是主动“听”的动作，可训练、可练习（listening practice）；hearing 是“听觉”这一能力，丢了就难恢复。",
+      "memory": {
+        "core_image": "身体前倾、眼睛看着对方的那个人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the part of a language test in which you hear recordings and answer questions",
+      "definition_zh": "（考试中的）听力部分",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "the listening paper",
+          "listening section",
+          "listening test"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The listening section lasts about thirty minutes.",
+          "zh": "听力部分大约三十分钟。",
+          "context": "考试"
+        },
+        {
+          "en": "She lost marks in listening because of the accent.",
+          "zh": "她因为口音在听力上丢了分。",
+          "context": "考试"
+        }
+      ],
+      "chunks": [
+        "the listening section",
+        "a listening test",
+        "the listening paper"
+      ],
+      "translation_type": "等义词",
+      "note": "考试科目名称用 listening（listening test, listening section）；“听力不好”说 have poor listening skills，不说 *my listening is bad* 更自然。",
+      "memory": {
+        "core_image": "耳机里放着录音，卷子上涂着选项。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "耳朵朝前，别的都关掉。",
+    "mnemonic": {
+      "text": "listen（听）+ -ing（名词）→ 听这件事。listen 里的 t 不发音，但 listening 拼写保留 t。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "hearing",
+        "attention",
+        "audience"
+      ],
+      "antonyms": [
+        "ignoring",
+        "deafness"
+      ],
+      "hyponyms": [
+        "active listening"
+      ],
+      "derivatives": [
+        "listen",
+        "listener",
+        "listened"
+      ],
+      "root_affix": "古英语 hlysnan（倾听）"
+    },
+    "contrast": [
+      {
+        "with": "hearing",
+        "sense_id": "s1",
+        "distinction": "listening 是主动把注意力转过去的动作，可以练、可以考（listening practice）；hearing 是耳朵接收声音的能力（lose your hearing），不可数、不可练。",
+        "l1_interference": "*His listening has got worse with age, so he needs an aid.*（想说听觉）-> His hearing has got worse with age, so he needs an aid."
+      },
+      {
+        "with": "hear",
+        "sense_id": "s2",
+        "distinction": "listening 是名词，指考试的一个部分或这种活动；hear 是动词，指声音进到耳朵里（I can hear you）。考试说 the listening section，不说 *the hear section*。",
+        "l1_interference": "*The hear section lasts about thirty minutes.* -> The listening section lasts about thirty minutes."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(3+2+4+4+4+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

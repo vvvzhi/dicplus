@@ -1,0 +1,201 @@
+{
+  "headword": "change",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "天气有很大「变化」。表示变得不一样这件事用哪个词？",
+      "answer": "change",
+      "distractors": [
+        {
+          "word": "difference",
+          "why_wrong": "difference 指两者不同"
+        },
+        {
+          "word": "turn",
+          "why_wrong": "turn 多指转向或变成"
+        },
+        {
+          "word": "shift",
+          "why_wrong": "shift 多指位置或倾向移动"
+        }
+      ],
+      "grading": [
+        "是否答出 change",
+        "a change in the weather",
+        "变化义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "There has been a big ____ in the weather.",
+      "answer": "change",
+      "distractors": [
+        {
+          "word": "difference",
+          "why_wrong": "a difference in the weather 指两地不同"
+        },
+        {
+          "word": "turn",
+          "why_wrong": "a turn in the weather 指转折"
+        },
+        {
+          "word": "shift",
+          "why_wrong": "a shift in the weather 搭配少见"
+        }
+      ],
+      "grading": [
+        "a change in",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说计划的改变让所有人意外。用 change 写一句英文。",
+      "answer": "The change of plan surprised everyone.",
+      "distractors": [],
+      "grading": [
+        "使用 change",
+        "a change of plan",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "她最后一刻「改变」了主意。表示使不同用哪个动词？",
+      "answer": "change",
+      "distractors": [
+        {
+          "word": "turn",
+          "why_wrong": "turn 不接“主意”作宾语"
+        },
+        {
+          "word": "become",
+          "why_wrong": "become 是系动词，不能带宾语"
+        },
+        {
+          "word": "shift",
+          "why_wrong": "shift 多指位置移动"
+        }
+      ],
+      "grading": [
+        "是否答出 change",
+        "change your mind",
+        "改变义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ her mind at the last minute.",
+      "answer": "changed",
+      "distractors": [
+        {
+          "word": "turned",
+          "why_wrong": "turned her mind 搭配错误"
+        },
+        {
+          "word": "became",
+          "why_wrong": "became her mind 搭配错误"
+        },
+        {
+          "word": "shifted",
+          "why_wrong": "shifted her mind 搭配不自然"
+        }
+      ],
+      "grading": [
+        "changed her mind",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说毛毛虫变成蝴蝶。用 change 写一句英文。",
+      "answer": "The caterpillar changes into a butterfly.",
+      "distractors": [],
+      "grading": [
+        "使用 change into",
+        "changes into",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「零钱」不用找了。表示找回的钱用哪个词？",
+      "answer": "change",
+      "distractors": [
+        {
+          "word": "coins",
+          "why_wrong": "coins 指硬币本身"
+        },
+        {
+          "word": "money",
+          "why_wrong": "money 是钱的总称"
+        },
+        {
+          "word": "cash",
+          "why_wrong": "cash 指现金"
+        }
+      ],
+      "grading": [
+        "是否答出 change",
+        "keep the change",
+        "零钱义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Keep the ____.",
+      "answer": "change",
+      "distractors": [
+        {
+          "word": "coins",
+          "why_wrong": "keep the coins 也可，但不是固定说法"
+        },
+        {
+          "word": "money",
+          "why_wrong": "keep the money 指把钱留下"
+        },
+        {
+          "word": "cash",
+          "why_wrong": "keep the cash 指留下现金"
+        }
+      ],
+      "grading": [
+        "keep the change",
+        "不可数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你问对方有没有坐公交的零钱。用 change 写一句英文。",
+      "answer": "Do you have any small change for the bus?",
+      "distractors": [],
+      "grading": [
+        "使用 change",
+        "small change",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "headword": "must be",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/mʌst biː/",
+    "amE": "/mʌst biː/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "grammar and function words",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to say that something is very likely true, based on evidence",
+      "definition_zh": "一定是、想必是（有依据的强推断）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "colligation": [
+          "must be + adj./n.",
+          "must be joking",
+          "it must be"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He is not answering, so he must be asleep.",
+          "zh": "他不接电话，一定是睡着了。",
+          "context": "日常"
+        },
+        {
+          "en": "You must be joking.",
+          "zh": "你一定是在开玩笑。",
+          "context": "口语"
+        }
+      ],
+      "chunks": [
+        "must be asleep",
+        "must be joking",
+        "it must be"
+      ],
+      "translation_type": "近义词",
+      "note": "must be 表“有依据的强推断”（一定是）；may be 表“有可能”，把握小得多；can’t be 表“不可能是”。",
+      "memory": {
+        "core_image": "把线索摆一桌，最后只能得出一个结论。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "used to say something is required or obligatory",
+      "definition_zh": "必须是、务必（规定或要求）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "colligation": [
+          "must be + done",
+          "must be signed",
+          "must be paid"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The form must be signed by a parent.",
+          "zh": "表格必须由家长签字。",
+          "context": "行政"
+        },
+        {
+          "en": "Payment must be made within thirty days.",
+          "zh": "款项必须在三十天内支付。",
+          "context": "合同"
+        }
+      ],
+      "chunks": [
+        "must be signed",
+        "must be paid",
+        "must be returned"
+      ],
+      "translation_type": "近义词",
+      "note": "must be + 过去分词表“必须被……”（must be signed）；表规定时比 should be 强，违反会有后果。",
+      "memory": {
+        "core_image": "表格底部那行加粗的“必须签字”。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "证据摆在眼前，只能点头：一定如此。",
+    "mnemonic": {
+      "text": "must（必须、一定）+ be（是）→ 一定是。同族 must、might、may。语气强弱：must be > may be > might be。",
+      "strategy": "语义联想",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "have to be",
+        "certainly be",
+        "surely be"
+      ],
+      "antonyms": [
+        "cannot be",
+        "may not be"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "must",
+        "mustn’t",
+        "must have"
+      ],
+      "root_affix": "古英语 moste（被允许、必须）"
+    },
+    "contrast": [
+      {
+        "with": "may be",
+        "sense_id": "s1",
+        "distinction": "must be 是“有依据的强推断，几乎确定”（He must be asleep）；may be 只是“有可能”（He may be asleep），把握小得多。",
+        "l1_interference": "*He is not answering, so he may be asleep — I am sure of it.*（想表确定）-> He is not answering, so he must be asleep."
+      },
+      {
+        "with": "have to be",
+        "sense_id": "s2",
+        "distinction": "must be 多用于书面规定、告示（The form must be signed）；have to be 多用于口语，讲外部要求（I have to be there by nine）。否定意义也不同：mustn’t 是“禁止”，don’t have to 是“不必”。",
+        "l1_interference": "*You mustn’t finish it today; tomorrow is fine.*（想说不必）-> You don’t have to finish it today; tomorrow is fine."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+1+3+2+5+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

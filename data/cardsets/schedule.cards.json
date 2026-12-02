@@ -1,0 +1,201 @@
+{
+  "headword": "schedule",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "项目「按计划」进行。表示按时间进度安排用哪个词？",
+      "answer": "schedule",
+      "distractors": [
+        {
+          "word": "calendar",
+          "why_wrong": "calendar 指日历或整年安排"
+        },
+        {
+          "word": "plan",
+          "why_wrong": "on plan 不是固定说法"
+        },
+        {
+          "word": "timetable",
+          "why_wrong": "timetable 多指车次或课程表"
+        }
+      ],
+      "grading": [
+        "是否答出 schedule",
+        "on schedule",
+        "进度义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The project is running on ____.",
+      "answer": "schedule",
+      "distractors": [
+        {
+          "word": "calendar",
+          "why_wrong": "on calendar 搭配不成立"
+        },
+        {
+          "word": "plan",
+          "why_wrong": "on plan 不是固定说法"
+        },
+        {
+          "word": "time",
+          "why_wrong": "on time 指准时，语义不同"
+        }
+      ],
+      "grading": [
+        "on schedule",
+        "固定短语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说我们的时间安排非常紧。用 schedule 写一句英文。",
+      "answer": "We are working to a very tight schedule.",
+      "distractors": [],
+      "grading": [
+        "使用 schedule",
+        "a tight schedule",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "出发前查一下公交「时刻表」。表示车次到达离开时间用哪个词？",
+      "answer": "schedule",
+      "distractors": [
+        {
+          "word": "calendar",
+          "why_wrong": "calendar 指日历"
+        },
+        {
+          "word": "diary",
+          "why_wrong": "diary 指日记本"
+        },
+        {
+          "word": "plan",
+          "why_wrong": "plan 指计划"
+        }
+      ],
+      "grading": [
+        "是否答出 schedule",
+        "the bus schedule",
+        "时刻表义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Check the bus ____ before you leave.",
+      "answer": "schedule",
+      "distractors": [
+        {
+          "word": "calendar",
+          "why_wrong": "the bus calendar 搭配错误"
+        },
+        {
+          "word": "diary",
+          "why_wrong": "the bus diary 搭配错误"
+        },
+        {
+          "word": "plan",
+          "why_wrong": "the bus plan 语义不同"
+        }
+      ],
+      "grading": [
+        "the bus schedule",
+        "美式说法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说冬季航班时刻表十月开始。用 schedule 写一句英文。",
+      "answer": "The winter flight schedule starts in October.",
+      "distractors": [],
+      "grading": [
+        "使用 schedule",
+        "the flight schedule",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "会议「定在」周二上午。表示把时间定下来用哪个动词？",
+      "answer": "schedule",
+      "distractors": [
+        {
+          "word": "plan",
+          "why_wrong": "plan 不强调定下时间"
+        },
+        {
+          "word": "calendar",
+          "why_wrong": "calendar 是名词"
+        },
+        {
+          "word": "book",
+          "why_wrong": "book 多指预订座位"
+        }
+      ],
+      "grading": [
+        "是否答出 schedule",
+        "be scheduled for",
+        "安排义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The meeting is ____ for Tuesday morning.",
+      "answer": "scheduled",
+      "distractors": [
+        {
+          "word": "planned",
+          "why_wrong": "planned for 也可，但不强调已定时间"
+        },
+        {
+          "word": "booked",
+          "why_wrong": "booked for 多指预订"
+        },
+        {
+          "word": "calendared",
+          "why_wrong": "calendared 不是常用词"
+        }
+      ],
+      "grading": [
+        "be scheduled for",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说航班定于六点起飞。用 schedule 写一句英文。",
+      "answer": "The flight is scheduled to leave at six.",
+      "distractors": [],
+      "grading": [
+        "使用 scheduled",
+        "be scheduled to do",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

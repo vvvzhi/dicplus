@@ -1,13 +1,31 @@
 {
   "headword": "hear",
   "pos_forms": [
-    { "form": "heard", "tag": "past" },
-    { "form": "heard", "tag": "pp" },
-    { "form": "hears", "tag": "3sg" },
-    { "form": "hearing", "tag": "ing" }
+    {
+      "form": "heard",
+      "tag": "past"
+    },
+    {
+      "form": "heard",
+      "tag": "pp"
+    },
+    {
+      "form": "hears",
+      "tag": "3sg"
+    },
+    {
+      "form": "hearing",
+      "tag": "ing"
+    }
   ],
-  "phonetics": { "brE": "/hɪə/", "amE": "/hɪr/" },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "phonetics": {
+    "brE": "/hɪə/",
+    "amE": "/hɪr/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "speech and communication",
   "senses": [
     {
@@ -16,16 +34,36 @@
       "is_prototype": true,
       "definition_en": "to receive sound through the ears, either intentionally or by chance",
       "definition_zh": "听见、听到（声音传进耳朵，可有意也可无意）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["hear a noise", "hear sb do sth", "hear sb doing sth", "hear about sth"]
+        "colligation": [
+          "hear a noise",
+          "hear sb do sth",
+          "hear sb doing sth",
+          "hear about sth"
+        ]
       },
       "examples": [
-        { "en": "I heard a strange noise in the kitchen.", "zh": "我听见厨房里有奇怪的响声。", "context": "家里" },
-        { "en": "I heard him singing in the shower.", "zh": "我听见他在浴室里唱歌。", "context": "日常" }
+        {
+          "en": "I heard a strange noise in the kitchen.",
+          "zh": "我听见厨房里有奇怪的响声。",
+          "context": "家里"
+        },
+        {
+          "en": "I heard him singing in the shower.",
+          "zh": "我听见他在浴室里唱歌。",
+          "context": "日常"
+        }
       ],
-      "chunks": ["hear a noise", "hear sb do sth", "hear sb doing sth", "hear about sth"],
+      "chunks": [
+        "hear a noise",
+        "hear sb do sth",
+        "hear sb doing sth",
+        "hear about sth"
+      ],
       "translation_type": "近义词",
       "note": "法律语境里 try a case 是「审理案件」，含判决；hear a case 是「开庭听审」，只指听取陈述。中文报道常把两者都译成「审理」，英文分工明确。"
     }
@@ -38,10 +76,20 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["listen to", "overhear"],
-      "antonyms": ["ignore"],
-      "hyponyms": ["overhear"],
-      "derivatives": ["hearing", "heard"],
+      "synonyms": [
+        "listen to",
+        "overhear"
+      ],
+      "antonyms": [
+        "ignore"
+      ],
+      "hyponyms": [
+        "overhear"
+      ],
+      "derivatives": [
+        "hearing",
+        "heard"
+      ],
       "root_affix": "hear（听见，古英语 hīeran）"
     },
     "contrast": [
@@ -56,20 +104,39 @@
         "sense_id": "s1",
         "distinction": "法律语境里 try a case 是「审理案件」，含判决；hear a case 是「开庭听审」，只指听取陈述。中文都译「审理」，英文分工明确。",
         "l1_interference": "*The case was heard and the defendant was sentenced.*（想说一路审到判决）→ The case was tried and the defendant was sentenced."
-      }
-,
+      },
       {
         "with": "eavesdrop",
         "sense_id": "s1",
         "distinction": "hear 是声音传进耳朵，最中性、常无意；eavesdrop 需要主动躲起来听。中文「听见」不说明意图，英文按是否刻意分。",
         "l1_interference": "I heard on their private talk deliberately. → I eavesdropped on their private talk."
-      }],
-    "difficulty": { "frequency": 1, "concreteness": 2, "spelling": 2, "semantic_transparency": 3, "interference": 5, "polysemy": 3 },
+      },
+      {
+        "with": "listening",
+        "sense_id": "s1",
+        "distinction": "hear 是动词，指声音进到耳朵里（I can hear you）；listening 是名词，指主动倾听这件事或考试的听力部分（listening practice, the listening section）。",
+        "l1_interference": "*The hear section lasts about thirty minutes.* -> The listening section lasts about thirty minutes."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
     "srs_seed": {
       "initial_stability": 1.98,
       "initial_difficulty": 3.4,
       "derivation": "mean=(1+2+2+3+5+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
     }
   },
-  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
 }

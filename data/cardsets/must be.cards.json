@@ -1,0 +1,136 @@
+{
+  "headword": "must be",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "他不接电话，「一定」是睡着了。表示有依据的强推断用哪两个词？",
+      "answer": "must be",
+      "distractors": [
+        {
+          "word": "may be",
+          "why_wrong": "may be 表可能，把握小"
+        },
+        {
+          "word": "can be",
+          "why_wrong": "can be 表能力或允许"
+        },
+        {
+          "word": "might be",
+          "why_wrong": "might be 把握更小"
+        }
+      ],
+      "grading": [
+        "是否答出 must be",
+        "强推断",
+        "一定义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He is not answering, so he ____ asleep.",
+      "answer": "must be",
+      "distractors": [
+        {
+          "word": "may be",
+          "why_wrong": "may be 把握不够"
+        },
+        {
+          "word": "must",
+          "why_wrong": "must 后缺 be"
+        },
+        {
+          "word": "maybe",
+          "why_wrong": "maybe 是副词，不能作谓语"
+        }
+      ],
+      "grading": [
+        "must be 两个词",
+        "情态动词 + be",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你惊讶地说对方一定是在开玩笑。用 must be 写一句英文。",
+      "answer": "You must be joking.",
+      "distractors": [],
+      "grading": [
+        "使用 must be",
+        "must be joking",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "表格「必须」由家长签字。表示规定要求用哪两个词？",
+      "answer": "must be",
+      "distractors": [
+        {
+          "word": "may be",
+          "why_wrong": "may be 表可能"
+        },
+        {
+          "word": "should be",
+          "why_wrong": "should be 语气较弱"
+        },
+        {
+          "word": "can be",
+          "why_wrong": "can be 表允许"
+        }
+      ],
+      "grading": [
+        "是否答出 must be",
+        "must be + 过去分词",
+        "规定义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The form ____ signed by a parent.",
+      "answer": "must be",
+      "distractors": [
+        {
+          "word": "must",
+          "why_wrong": "must signed 语法错误"
+        },
+        {
+          "word": "may be",
+          "why_wrong": "may be 语气不符规定"
+        },
+        {
+          "word": "should",
+          "why_wrong": "should signed 语法错误"
+        }
+      ],
+      "grading": [
+        "must be signed",
+        "被动结构",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：合同上写着款项须在三十天内支付。用 must be 写一句英文。",
+      "answer": "Payment must be made within thirty days.",
+      "distractors": [],
+      "grading": [
+        "使用 must be",
+        "must be made",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

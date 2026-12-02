@@ -1,0 +1,162 @@
+{
+  "headword": "addict",
+  "pos_forms": [
+    {
+      "form": "addicts",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈædɪkt/",
+    "amE": "/ˈædɪkt/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "health and medicine",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a person who cannot stop using a drug",
+      "definition_zh": "成瘾者、吸毒成瘾的人",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a drug addict",
+          "a heroin addict",
+          "a recovering addict"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The centre helps recovering addicts find work.",
+          "zh": "这个中心帮康复中的成瘾者找工作。",
+          "context": "社会"
+        },
+        {
+          "en": "He was a heroin addict for ten years.",
+          "zh": "他吸海洛因成瘾十年。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "a drug addict",
+        "a heroin addict",
+        "a recovering addict"
+      ],
+      "translation_type": "近义词",
+      "note": "addict 指“已上瘾的人”，带病态标签；公共卫生中性说法是 drug user（people who use drugs）。junkie 是贬义俚语。",
+      "memory": {
+        "core_image": "手臂上一排针眼，眼神发直。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person who likes something so much that they do it very often",
+      "definition_zh": "（口语）……迷、狂热爱好者",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a TV addict",
+          "a coffee addict",
+          "a fitness addict"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I am a coffee addict — three cups before noon.",
+          "zh": "我是个咖啡迷，中午前要喝三杯。",
+          "context": "日常"
+        },
+        {
+          "en": "He is a TV addict and watches five hours a night.",
+          "zh": "他是个电视迷，每晚看五小时。",
+          "context": "生活"
+        }
+      ],
+      "chunks": [
+        "a TV addict",
+        "a coffee addict",
+        "a fitness addict"
+      ],
+      "translation_type": "近义词",
+      "note": "口语里 …… addict 是自嘲式的“迷、控”（a coffee addict）；fan 更中性，enthusiast 更正式。",
+      "memory": {
+        "core_image": "桌上三个空咖啡杯，手里还端着第四个。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "被一根看不见的线牵着，走不开。",
+    "mnemonic": {
+      "text": "拉丁 addictus（判给、交给）→ 把自己交给某样东西，就难以脱身：成瘾者。同族 addicted、addiction、addictive。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "user",
+        "junkie",
+        "enthusiast"
+      ],
+      "antonyms": [
+        "abstainer"
+      ],
+      "hyponyms": [
+        "drug addict",
+        "coffee addict"
+      ],
+      "derivatives": [
+        "addicted",
+        "addiction",
+        "addictive"
+      ],
+      "root_affix": "拉丁 addictus（判归、交付）"
+    },
+    "contrast": [
+      {
+        "with": "user",
+        "sense_id": "s1",
+        "distinction": "addict 是“已经成瘾、停不下来的人”，带病态标签；drug user 是公共卫生的中性说法，只说明“在使用”，不等于成瘾。",
+        "l1_interference": "*The clinic offers clean needles to addicts, without judging them.*（中性表述）-> The clinic offers clean needles to drug users, without judging them."
+      },
+      {
+        "with": "fan",
+        "sense_id": "s2",
+        "distinction": "…… addict 是自嘲式的“迷”，带一点失控的意味（a coffee addict）；fan 更中性，指喜欢某个人或事物的人（a football fan）。",
+        "l1_interference": "*I am a big coffee fan; I drink three cups before noon.*（想自嘲上瘾）-> I am a coffee addict; I drink three cups before noon."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4,
+      "derivation": "mean=(5+1+4+3+4+3)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}
