@@ -1,0 +1,136 @@
+{
+  "headword": "safe",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这个街区晚上很安全。」没有危险，用哪个形容词？",
+      "answer": "safe",
+      "distractors": [
+        {
+          "word": "dangerous",
+          "why_wrong": "dangerous 是危险的"
+        },
+        {
+          "word": "secure",
+          "why_wrong": "secure 是有保障的"
+        },
+        {
+          "word": "harm",
+          "why_wrong": "harm 是伤害"
+        }
+      ],
+      "grading": [
+        "是否答出 safe",
+        "a safe place",
+        "安全义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This neighbourhood is ____ at night.",
+      "answer": "safe",
+      "distractors": [
+        {
+          "word": "dangerous",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "secure",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "harm",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "safe",
+        "is safe",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你问这水喝起来安全吗。用 safe 写一句英文。",
+      "answer": "Is it safe to drink this water?",
+      "distractors": [],
+      "grading": [
+        "safe to drink",
+        "疑问句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「孩子们被找到时安然无恙。」没有受伤、平安，用哪个形容词？",
+      "answer": "safe",
+      "distractors": [
+        {
+          "word": "harm",
+          "why_wrong": "harm 是伤害"
+        },
+        {
+          "word": "dangerous",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "secure",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "是否答出 safe",
+        "safe and sound",
+        "平安义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The children were found ____ and sound.",
+      "answer": "safe",
+      "distractors": [
+        {
+          "word": "harm",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "dangerous",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "secure",
+          "why_wrong": "搭配不符"
+        }
+      ],
+      "grading": [
+        "safe",
+        "safe and sound",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说长途驾驶后我们平安到达。用 safe 写一句英文。",
+      "answer": "We arrived safe after the long drive.",
+      "distractors": [],
+      "grading": [
+        "arrived safe",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "acquire",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这家公司去年收购了一个较小的竞争对手。」逐渐得到或买下，用哪个动词？",
+      "answer": "acquire",
+      "distractors": [
+        {
+          "word": "obtain",
+          "why_wrong": "obtain 偏申请得到"
+        },
+        {
+          "word": "gain",
+          "why_wrong": "gain 偏增加"
+        },
+        {
+          "word": "learn",
+          "why_wrong": "learn 是学习"
+        }
+      ],
+      "grading": [
+        "是否答出 acquire",
+        "acquire a company",
+        "收购义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company ____ a smaller rival last year.",
+      "answer": "acquired",
+      "distractors": [
+        {
+          "word": "obtained",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "gained",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "learned",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "acquired",
+        "acquire a company",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他在拍卖会上购得了这幅画。用 acquire 写一句英文。",
+      "answer": "He acquired the painting at an auction.",
+      "distractors": [],
+      "grading": [
+        "acquired the painting",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「儿童不用正式上课就能习得语言。」逐渐掌握技能、语言，用哪个动词？",
+      "answer": "acquire",
+      "distractors": [
+        {
+          "word": "learn",
+          "why_wrong": "learn 强调学习过程"
+        },
+        {
+          "word": "study",
+          "why_wrong": "study 是花时间研读"
+        },
+        {
+          "word": "obtain",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 acquire",
+        "acquire a language",
+        "习得义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Children ____ language without formal lessons.",
+      "answer": "acquire",
+      "distractors": [
+        {
+          "word": "learn",
+          "why_wrong": "语义接近但本题强调习得结果"
+        },
+        {
+          "word": "study",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "obtain",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "acquire",
+        "acquire language",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她养成了睡前阅读的习惯。用 acquire 写一句英文。",
+      "answer": "She acquired the habit of reading before bed.",
+      "distractors": [],
+      "grading": [
+        "acquired the habit",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "headword": "weak",
+  "pos_forms": [
+    {
+      "form": "weaker",
+      "tag": "comp"
+    },
+    {
+      "form": "weakest",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/wiːk/",
+    "amE": "/wiːk/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "strength and weakness",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "not physically strong",
+      "definition_zh": "虚弱的、无力的（身体力量小）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "feel weak",
+          "weak from illness",
+          "too weak to stand"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He felt weak after the operation.",
+          "zh": "手术后他感到很虚弱。",
+          "context": "医疗"
+        },
+        {
+          "en": "The old dog was too weak to walk far.",
+          "zh": "这只老狗太虚弱，走不远。",
+          "context": "宠物"
+        }
+      ],
+      "chunks": [
+        "feel weak",
+        "weak from illness",
+        "too weak to stand"
+      ],
+      "translation_type": "近义词",
+      "note": "weak 是「身体没力气」，反义 strong。weak from illness 是「因病虚弱」，from 表示原因。",
+      "memory": {
+        "core_image": "一个人扶着墙慢慢走，腿在发抖。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not strong or effective, easy to break or defeat",
+      "definition_zh": "薄弱的、不牢固的（易损坏或易被击败）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a weak argument",
+          "a weak team",
+          "a weak bridge"
+        ]
+      },
+      "examples": [
+        {
+          "en": "That is a weak argument and will not convince anyone.",
+          "zh": "这个论点很薄弱，说服不了任何人。",
+          "context": "讨论"
+        },
+        {
+          "en": "The team looked weak in the second half.",
+          "zh": "球队下半场显得很弱。",
+          "context": "体育"
+        }
+      ],
+      "chunks": [
+        "a weak argument",
+        "a weak team",
+        "a weak bridge"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项可指「论证不充分」「队伍实力差」「结构不牢」。a weak point 是弱点，a weak spot 也是弱点。",
+      "memory": {
+        "core_image": "一张纸桥被一枚硬币压塌。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一根细树枝被轻轻一折就断了。",
+    "mnemonic": {
+      "text": "weak 的核心是「经不住」：人没力气（s1），论证、队伍、结构经不住考验（s2）。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "feeble",
+        "fragile",
+        "faint"
+      ],
+      "antonyms": [
+        "strong",
+        "powerful",
+        "sturdy"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "weakly",
+        "weakness",
+        "weaken"
+      ],
+      "root_affix": "古诺尔斯语 veikr（柔软的、无力的）"
+    },
+    "contrast": [
+      {
+        "with": "strong",
+        "sense_id": "s1",
+        "distinction": "weak 是「虚弱无力」，strong 是「力气大」，正好相反。feel weak / feel strong。",
+        "l1_interference": "*After the illness he felt strong and could not stand up.*（想说虚弱）-> After the illness he felt weak and could not stand up."
+      },
+      {
+        "with": "strong",
+        "sense_id": "s2",
+        "distinction": "weak argument 是「站不住脚的论证」，strong argument 是「有力的论证」；weak team 是弱队，strong team 是强队。",
+        "l1_interference": "*That is a strong argument and will not convince anyone.*（想说薄弱）-> That is a weak argument and will not convince anyone."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/weak"
+    ],
+    "uncertain_fields": []
+  }
+}

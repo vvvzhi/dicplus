@@ -1,0 +1,71 @@
+{
+  "headword": "obtain",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「在这里拍摄前必须获得许可。」通过努力或申请得到，用哪个动词？",
+      "answer": "obtain",
+      "distractors": [
+        {
+          "word": "acquire",
+          "why_wrong": "acquire 偏逐渐获得"
+        },
+        {
+          "word": "gain",
+          "why_wrong": "gain 偏获得、增加"
+        },
+        {
+          "word": "secure",
+          "why_wrong": "secure 偏争取到手"
+        }
+      ],
+      "grading": [
+        "是否答出 obtain",
+        "obtain permission",
+        "获得义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "You must ____ permission before filming here.",
+      "answer": "obtain",
+      "distractors": [
+        {
+          "word": "acquire",
+          "why_wrong": "搭配不够自然"
+        },
+        {
+          "word": "gain",
+          "why_wrong": "搭配不够自然"
+        },
+        {
+          "word": "secure",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "obtain",
+        "obtain permission",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她取得了法学学位。用 obtain 写一句英文。",
+      "answer": "She obtained a degree in law.",
+      "distractors": [],
+      "grading": [
+        "obtained a degree",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

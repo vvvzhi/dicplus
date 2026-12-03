@@ -1,0 +1,185 @@
+{
+  "headword": "triumph",
+  "pos_forms": [
+    {
+      "form": "triumphed",
+      "tag": "past"
+    },
+    {
+      "form": "triumphed",
+      "tag": "pp"
+    },
+    {
+      "form": "triumphs",
+      "tag": "3sg"
+    },
+    {
+      "form": "triumphing",
+      "tag": "ing"
+    },
+    {
+      "form": "triumphs",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈtraɪʌmf/",
+    "amE": "/ˈtraɪʌmf/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "success and failure",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a great success or victory",
+      "definition_zh": "巨大成功、胜利（令人瞩目的成就）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": [
+          "a triumph over",
+          "a personal triumph",
+          "in triumph"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The new bridge is a triumph of engineering.",
+          "zh": "这座新桥是工程上的一大成就。",
+          "context": "工程"
+        },
+        {
+          "en": "Her recovery was a personal triumph.",
+          "zh": "她的康复是个人一次巨大的胜利。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "a triumph over",
+        "a personal triumph",
+        "in triumph"
+      ],
+      "translation_type": "近义词",
+      "note": "triumph 语气比 success 重，强调「了不起的成就或胜利」。a triumph over sth 是「对……的胜利」。",
+      "memory": {
+        "core_image": "凯旋的队伍穿过拱门，花瓣从空中落下。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to win a great victory or succeed despite difficulty",
+      "definition_zh": "战胜、获胜（克服困难取得胜利）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "triumph over",
+          "triumph in the end",
+          "triumph against"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She triumphed over her fears and gave the speech.",
+          "zh": "她战胜恐惧，发表了演讲。",
+          "context": "演讲"
+        },
+        {
+          "en": "The small team triumphed against all odds.",
+          "zh": "这支小球队克服重重困难获胜。",
+          "context": "体育"
+        }
+      ],
+      "chunks": [
+        "triumph over",
+        "triumph in the end",
+        "triumph against"
+      ],
+      "translation_type": "近义词",
+      "note": "triumph 作动词不及物，常与 over 搭配：triumph over difficulties 是「战胜困难」。",
+      "memory": {
+        "core_image": "一个人从泥泞里爬起来，举起双臂。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一辆战车驶过凯旋门，人群欢呼。",
+    "mnemonic": {
+      "text": "triumph 来自拉丁 triumphus（凯旋）→ 大胜。名词是了不起的成就（s1），动词是战胜困难（s2）。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "victory",
+        "success",
+        "win"
+      ],
+      "antonyms": [
+        "defeat",
+        "failure",
+        "loss"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "triumphant",
+        "triumphantly"
+      ],
+      "root_affix": "拉丁 triumphus（凯旋式），可能源自希腊 thriambos"
+    },
+    "contrast": [
+      {
+        "with": "victory",
+        "sense_id": "s1",
+        "distinction": "victory 多指「比赛、战争中的胜利」，triumph 语气更重，指「巨大成功、凯旋」。a narrow victory / a triumph of engineering。",
+        "l1_interference": "*The election result was a triumph for the party.*（想说胜利）-> The election result was a victory for the party."
+      },
+      {
+        "with": "success",
+        "sense_id": "s1",
+        "distinction": "triumph 是「巨大成功」，语气比 success 重；success 可大可小。a great success / a triumph。",
+        "l1_interference": "*Finishing the report on time was a triumph for the whole office.*（想说普通成功）-> Finishing the report on time was a success for the whole office."
+      },
+      {
+        "with": "defeat",
+        "sense_id": "s2",
+        "distinction": "triumph 是「战胜、获胜」，defeat 是「击败、失败」。triumph over an enemy / defeat an enemy。",
+        "l1_interference": "*The small team defeated against all odds and lifted the cup.*（想说获胜）-> The small team triumphed against all odds and lifted the cup."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(4+2+4+3+4+2)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/triumph"
+    ],
+    "uncertain_fields": []
+  }
+}

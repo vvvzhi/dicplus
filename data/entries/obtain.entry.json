@@ -1,0 +1,140 @@
+{
+  "headword": "obtain",
+  "pos_forms": [
+    {
+      "form": "obtained",
+      "tag": "past"
+    },
+    {
+      "form": "obtained",
+      "tag": "pp"
+    },
+    {
+      "form": "obtains",
+      "tag": "3sg"
+    },
+    {
+      "form": "obtaining",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əbˈteɪn/",
+    "amE": "/əbˈteɪn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "getting and achieving",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to get something, especially by making an effort",
+      "definition_zh": "获得、得到（尤指通过努力或申请）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "obtain permission",
+          "obtain a degree",
+          "obtain information"
+        ]
+      },
+      "examples": [
+        {
+          "en": "You must obtain permission before filming here.",
+          "zh": "在这里拍摄前必须获得许可。",
+          "context": "规则"
+        },
+        {
+          "en": "She obtained a degree in law.",
+          "zh": "她取得了法学学位。",
+          "context": "教育"
+        }
+      ],
+      "chunks": [
+        "obtain permission",
+        "obtain a degree",
+        "obtain information"
+      ],
+      "translation_type": "近义词",
+      "note": "obtain 偏正式，常与 permission、information、degree、approval 搭配。日常口语说 get 更自然。",
+      "memory": {
+        "core_image": "一个人递上申请，窗口里递回一张盖章的许可证。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一只手从高处取下一个盒子，终于拿到手。",
+    "mnemonic": {
+      "text": "ob-（朝向）+ tain（握，同 hold）→ 握到手里。通过努力或申请拿到，就是 obtain。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "get",
+        "acquire",
+        "gain"
+      ],
+      "antonyms": [
+        "lose",
+        "forfeit",
+        "give up"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "obtainable",
+        "obtained"
+      ],
+      "root_affix": "拉丁 obtinere（握住），ob- + tenere（握）"
+    },
+    "contrast": [
+      {
+        "with": "acquire",
+        "sense_id": "s1",
+        "distinction": "obtain 偏「申请、努力后得到」，常接 permission、degree；acquire 偏「逐渐获得或购得」，常接 skills、property。",
+        "l1_interference": "*She acquired permission from the council to build the shed.*（想说申请到许可）-> She obtained permission from the council to build the shed."
+      },
+      {
+        "with": "gain",
+        "sense_id": "s1",
+        "distinction": "obtain 是「得到某个具体东西」，gain 是「获得、增加」，常接 experience、weight、support。obtain a visa / gain experience。",
+        "l1_interference": "*He obtained a lot of experience during the internship.*（想获得经验）-> He gained a lot of experience during the internship."
+      },
+      {
+        "with": "secure",
+        "sense_id": "s1",
+        "distinction": "secure 强调「努力争取到手并保住」，常指名次、资金；obtain 更中性，指「得到」。secure a place / obtain a copy。",
+        "l1_interference": "*The team obtained funding for the project after a long campaign.*（想说争取到资金）-> The team secured funding for the project after a long campaign."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(3+1+4+2+3+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/obtain"
+    ],
+    "uncertain_fields": []
+  }
+}

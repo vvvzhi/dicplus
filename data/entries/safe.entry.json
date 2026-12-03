@@ -1,0 +1,173 @@
+{
+  "headword": "safe",
+  "pos_forms": [
+    {
+      "form": "safer",
+      "tag": "comp"
+    },
+    {
+      "form": "safest",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/seɪf/",
+    "amE": "/seɪf/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "safety and security",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "not likely to cause or suffer harm",
+      "definition_zh": "安全的、没有危险的（不会造成或受到伤害）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a safe place",
+          "safe to use",
+          "keep sb safe"
+        ]
+      },
+      "examples": [
+        {
+          "en": "This neighbourhood is safe at night.",
+          "zh": "这个街区晚上很安全。",
+          "context": "城市"
+        },
+        {
+          "en": "Is it safe to drink this water?",
+          "zh": "这水喝起来安全吗？",
+          "context": "旅行"
+        }
+      ],
+      "chunks": [
+        "a safe place",
+        "safe to use",
+        "keep sb safe"
+      ],
+      "translation_type": "近义词",
+      "note": "safe 是「没有危险」，常用 It is safe to do sth。safe from sth 是「免受……伤害」。",
+      "memory": {
+        "core_image": "一把伞把落下的石头挡在外面。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not harmed or damaged",
+      "definition_zh": "平安的、无恙的（没有受伤或受损）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "safe and sound",
+          "arrive safe",
+          "come back safe"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The children were found safe and sound.",
+          "zh": "孩子们被找到时安然无恙。",
+          "context": "新闻"
+        },
+        {
+          "en": "We arrived safe after the long drive.",
+          "zh": "长途驾驶后我们平安到达。",
+          "context": "旅行"
+        }
+      ],
+      "chunks": [
+        "safe and sound",
+        "arrive safe",
+        "come back safe"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「结果平安」，常说 safe and sound。arrive safe 里 safe 作主语补足语，不是副词。",
+      "memory": {
+        "core_image": "一家人下了飞机，在接机口紧紧拥抱。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一道厚墙把风雨挡在外面，屋内灯光明亮。",
+    "mnemonic": {
+      "text": "safe 来自拉丁 salvus（完好的）→ 没受伤、没危险。环境没危险（s1），人平安无事（s2）。",
+      "strategy": "词源理据",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "secure",
+        "protected",
+        "harmless"
+      ],
+      "antonyms": [
+        "dangerous",
+        "risky",
+        "unsafe"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "safely",
+        "safety",
+        "safeguard"
+      ],
+      "root_affix": "拉丁 salvus（健康的、完好的），同 save、salvation"
+    },
+    "contrast": [
+      {
+        "with": "dangerous",
+        "sense_id": "s1",
+        "distinction": "safe 是「没有危险」，dangerous 是「有危险」，正好相反。a safe road / a dangerous road。",
+        "l1_interference": "*This road is dangerous, so you can walk alone at night.*（想说安全）-> This road is safe, so you can walk alone at night."
+      },
+      {
+        "with": "secure",
+        "sense_id": "s1",
+        "distinction": "safe 是「没有危险」，secure 是「受到保护、有保障」，常指锁、工作、未来。a safe place / a secure job。",
+        "l1_interference": "*She has a safe job with a good pension.*（想说有保障）-> She has a secure job with a good pension."
+      },
+      {
+        "with": "harm",
+        "sense_id": "s2",
+        "distinction": "safe 是「平安、未受伤害」，harm 是「伤害、损害」。come back safe / suffer harm。",
+        "l1_interference": "*The children came back without safe after the storm.*（想说平安）-> The children came back safe after the storm."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/safe"
+    ],
+    "uncertain_fields": []
+  }
+}

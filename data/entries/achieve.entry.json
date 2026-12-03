@@ -1,0 +1,135 @@
+{
+  "headword": "achieve",
+  "pos_forms": [
+    {
+      "form": "achieved",
+      "tag": "past"
+    },
+    {
+      "form": "achieved",
+      "tag": "pp"
+    },
+    {
+      "form": "achieves",
+      "tag": "3sg"
+    },
+    {
+      "form": "achieving",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əˈtʃiːv/",
+    "amE": "/əˈtʃiːv/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "getting and achieving",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to succeed in reaching a goal after effort",
+      "definition_zh": "实现、达到（经过努力达成目标或成绩）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "achieve a goal",
+          "achieve success",
+          "achieve a result"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She achieved her goal of running a marathon.",
+          "zh": "她实现了跑马拉松的目标。",
+          "context": "运动"
+        },
+        {
+          "en": "The team achieved excellent results this year.",
+          "zh": "团队今年取得了优异成绩。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "achieve a goal",
+        "achieve success",
+        "achieve a result"
+      ],
+      "translation_type": "近义词",
+      "note": "achieve 强调「经过努力达成目标」，宾语常是 goal、success、result。不能接人：不说 achieve him。",
+      "memory": {
+        "core_image": "一个人爬上山顶，把手放在写着「目标」的旗子上。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "终点线被冲过，计时牌亮起新的纪录。",
+    "mnemonic": {
+      "text": "a-（向）+ chief（头、顶端）→ 走到顶端。努力达到目标，就是 achieve。",
+      "strategy": "词源理据",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "reach",
+        "accomplish",
+        "attain"
+      ],
+      "antonyms": [
+        "fail",
+        "miss",
+        "lose"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "achievement",
+        "achievable",
+        "achiever"
+      ],
+      "root_affix": "古法语 achever（完成），a- + chief（头、端）"
+    },
+    "contrast": [
+      {
+        "with": "reach",
+        "sense_id": "s1",
+        "distinction": "reach 强调「到达某个地点或数量」，achieve 强调「达成目标、取得成绩」。reach the station / achieve a goal。",
+        "l1_interference": "*She reached her goal of running a marathon.*（想实现目标）-> She achieved her goal of running a marathon."
+      },
+      {
+        "with": "gain",
+        "sense_id": "s1",
+        "distinction": "gain 是「获得具体东西或增加」，achieve 是「达成目标」。gain experience / achieve success。",
+        "l1_interference": "*The team gained excellent results this year.*（想取得成绩）-> The team achieved excellent results this year."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(3+1+4+2+3+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/achieve"
+    ],
+    "uncertain_fields": []
+  }
+}

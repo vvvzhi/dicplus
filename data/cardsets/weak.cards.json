@@ -1,0 +1,136 @@
+{
+  "headword": "weak",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「手术后他感到很虚弱。」身体力量小，用哪个形容词？",
+      "answer": "weak",
+      "distractors": [
+        {
+          "word": "strong",
+          "why_wrong": "strong 是强壮的"
+        },
+        {
+          "word": "durable",
+          "why_wrong": "durable 是耐用的"
+        },
+        {
+          "word": "secure",
+          "why_wrong": "secure 是安全的"
+        }
+      ],
+      "grading": [
+        "是否答出 weak",
+        "feel weak",
+        "虚弱义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He felt ____ after the operation.",
+      "answer": "weak",
+      "distractors": [
+        {
+          "word": "strong",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "durable",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "secure",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "weak",
+        "feel weak",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这只老狗太虚弱，走不远。用 weak 写一句英文。",
+      "answer": "The old dog was too weak to walk far.",
+      "distractors": [],
+      "grading": [
+        "too weak to",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这个论点很薄弱，说服不了任何人。」不牢靠、易被驳倒，用哪个形容词？",
+      "answer": "weak",
+      "distractors": [
+        {
+          "word": "strong",
+          "why_wrong": "strong 是有力的"
+        },
+        {
+          "word": "durable",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "secure",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 weak",
+        "a weak argument",
+        "薄弱义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "That is a ____ argument and will not convince anyone.",
+      "answer": "weak",
+      "distractors": [
+        {
+          "word": "strong",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "durable",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "secure",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "weak",
+        "a weak argument",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说球队下半场显得很弱。用 weak 写一句英文。",
+      "answer": "The team looked weak in the second half.",
+      "distractors": [],
+      "grading": [
+        "looked weak",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

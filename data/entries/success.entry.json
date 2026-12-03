@@ -1,0 +1,171 @@
+{
+  "headword": "success",
+  "pos_forms": [
+    {
+      "form": "successes",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/səkˈses/",
+    "amE": "/səkˈses/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "success and failure",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the fact of reaching a goal or doing well",
+      "definition_zh": "成功、成就（把目标做成、做得出色）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "不可数",
+        "colligation": [
+          "achieve success",
+          "a great success",
+          "the key to success"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Hard work is the key to success.",
+          "zh": "努力是成功的关键。",
+          "context": "励志"
+        },
+        {
+          "en": "The project was a great success.",
+          "zh": "这个项目非常成功。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "achieve success",
+        "a great success",
+        "the key to success"
+      ],
+      "translation_type": "近义词",
+      "note": "success 作「成功」多不可数，但 a success 可指「一件成功的事」。the key to success 中 to 是介词。",
+      "memory": {
+        "core_image": "一个人站在领奖台上，胸前挂着奖牌。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a person or thing that does well",
+      "definition_zh": "成功的人或事（取得好结果的具体对象）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": [
+          "a big success",
+          "a success story",
+          "make a success of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The film was a big success.",
+          "zh": "这部电影大获成功。",
+          "context": "影视"
+        },
+        {
+          "en": "She made a success of the small business.",
+          "zh": "她把这门小生意做成功了。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "a big success",
+        "a success story",
+        "make a success of"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项可数：a big success、a success story。make a success of sth 是「把某事做成功」。",
+      "memory": {
+        "core_image": "剧院门口排起长队，海报上写着「场场爆满」。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一扇门被推开，门外是掌声和灯光。",
+    "mnemonic": {
+      "text": "suc-（在下、紧接着）+ cess（走）→ 顺利走下去。走到目标（s1），做成的具体事（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "victory",
+        "triumph",
+        "achievement"
+      ],
+      "antonyms": [
+        "failure",
+        "defeat",
+        "loss"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "successful",
+        "successfully",
+        "succeed"
+      ],
+      "root_affix": "拉丁 succedere（接着走、成功），sub- + cedere（走）"
+    },
+    "contrast": [
+      {
+        "with": "victory",
+        "sense_id": "s1",
+        "distinction": "victory 是「战胜对手、赢得比赛或战争」，success 是「达成目标、做得好」。win a victory / achieve success。",
+        "l1_interference": "*The team celebrated its success over the rival school.*（想说战胜对手）-> The team celebrated its victory over the rival school."
+      },
+      {
+        "with": "triumph",
+        "sense_id": "s1",
+        "distinction": "triumph 是「巨大成功、凯旋」，语气比 success 重；success 可大可小。a great success / a triumph。",
+        "l1_interference": "*Finishing the report on time was a triumph for the whole office.*（想说普通成功）-> Finishing the report on time was a success for the whole office."
+      },
+      {
+        "with": "defeat",
+        "sense_id": "s2",
+        "distinction": "success 是「成功的人或事」，defeat 是「失败、败北」。The film was a success / The army suffered a defeat。",
+        "l1_interference": "*The film was a big defeat and made a lot of money.*（想说成功）-> The film was a big success and made a lot of money."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+1+3+3+4+3)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/success"
+    ],
+    "uncertain_fields": []
+  }
+}

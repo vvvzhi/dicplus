@@ -1,0 +1,136 @@
+{
+  "headword": "triumph",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这座新桥是工程上的一大成就。」令人瞩目的巨大成功，用哪个名词？",
+      "answer": "triumph",
+      "distractors": [
+        {
+          "word": "victory",
+          "why_wrong": "victory 是战胜对手"
+        },
+        {
+          "word": "success",
+          "why_wrong": "success 语气较轻"
+        },
+        {
+          "word": "defeat",
+          "why_wrong": "defeat 是失败"
+        }
+      ],
+      "grading": [
+        "是否答出 triumph",
+        "a triumph of",
+        "巨大成就义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The new bridge is a ____ of engineering.",
+      "answer": "triumph",
+      "distractors": [
+        {
+          "word": "victory",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "success",
+          "why_wrong": "语义较轻"
+        },
+        {
+          "word": "defeat",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "triumph",
+        "a triumph of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她的康复是个人一次巨大的胜利。用 triumph 写一句英文。",
+      "answer": "Her recovery was a personal triumph.",
+      "distractors": [],
+      "grading": [
+        "a personal triumph",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她战胜恐惧，发表了演讲。」克服困难取得胜利，用哪个动词？",
+      "answer": "triumph",
+      "distractors": [
+        {
+          "word": "defeat",
+          "why_wrong": "defeat 是击败别人"
+        },
+        {
+          "word": "victory",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "success",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "是否答出 triumph",
+        "triumph over",
+        "战胜义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ over her fears and gave the speech.",
+      "answer": "triumphed",
+      "distractors": [
+        {
+          "word": "defeated",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "victoried",
+          "why_wrong": "victory 不作动词"
+        },
+        {
+          "word": "succeded",
+          "why_wrong": "拼写和搭配都不符"
+        }
+      ],
+      "grading": [
+        "triumphed",
+        "triumph over",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这支小球队克服重重困难获胜。用 triumph 写一句英文。",
+      "answer": "The small team triumphed against all odds.",
+      "distractors": [],
+      "grading": [
+        "triumphed against all odds",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
