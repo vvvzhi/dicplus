@@ -1,0 +1,170 @@
+{
+  "headword": "belief",
+  "pos_forms": [
+    {
+      "form": "beliefs",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/bɪˈliːf/",
+    "amE": "/bɪˈliːf/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "belief and agreement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a strong feeling that something is true or real",
+      "definition_zh": "信念、信仰（坚信某事为真或存在）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数/不可数",
+        "colligation": [
+          "a belief in",
+          "religious beliefs",
+          "hold a belief"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She has a strong belief in the value of education.",
+          "zh": "她坚信教育的价值。",
+          "context": "教育"
+        },
+        {
+          "en": "People should respect different religious beliefs.",
+          "zh": "人们应该尊重不同的宗教信仰。",
+          "context": "社会"
+        }
+      ],
+      "chunks": [
+        "a belief in",
+        "religious beliefs",
+        "hold a belief"
+      ],
+      "translation_type": "近义词",
+      "note": "belief in sth 是「相信某事有价值/存在」。religious beliefs 是「宗教信仰」，常用复数。",
+      "memory": {
+        "core_image": "一个人双手合十，心里认定一件看不见的事。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the opinion that something is true",
+      "definition_zh": "看法、相信（认为某事实为真）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": [
+          "my belief is that",
+          "beyond belief",
+          "in the belief that"
+        ]
+      },
+      "examples": [
+        {
+          "en": "My belief is that the plan will work.",
+          "zh": "我认为这个计划会成功。",
+          "context": "讨论"
+        },
+        {
+          "en": "He acted in the belief that he was right.",
+          "zh": "他以为自己是对的才那样做。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "my belief is that",
+        "beyond belief",
+        "in the belief that"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「认为某事是真的」，常出现在 my belief is that、in the belief that 里。",
+      "memory": {
+        "core_image": "一个人指着地图上的一点，认定答案就在那里。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一颗种子埋在土里，虽然看不见，却相信它会发芽。",
+    "mnemonic": {
+      "text": "be-（使）+ lieve（爱、相信，同 love）→ 心里认定。长期认定是信念（s1），对某事实的判断是看法（s2）。",
+      "strategy": "词源理据",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "trust",
+        "opinion",
+        "conviction"
+      ],
+      "antonyms": [
+        "doubt",
+        "disbelief"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "believe",
+        "believer",
+        "believable"
+      ],
+      "root_affix": "古英语 gelēafa（信念），与 believe 同源"
+    },
+    "contrast": [
+      {
+        "with": "trust",
+        "sense_id": "s1",
+        "distinction": "belief 指「相信某事为真或有价值」，trust 指「信任某人、依赖某人」。a belief in education / trust a friend。",
+        "l1_interference": "*She has a strong trust in the value of education.*（想表达信念）-> She has a strong belief in the value of education."
+      },
+      {
+        "with": "opinion",
+        "sense_id": "s2",
+        "distinction": "belief 强调「认定某事为真」，语气比 opinion 强；opinion 只是个人看法。my belief is that / in my opinion。",
+        "l1_interference": "*My opinion is that the plan will work, and I am certain of it.*（想表达坚信）-> My belief is that the plan will work."
+      },
+      {
+        "with": "view",
+        "sense_id": "s2",
+        "distinction": "belief 偏「相信某事为真」，view 偏「从某个角度看问题」。my belief is that / from my point of view。",
+        "l1_interference": "*From my belief, the plan will work.*（想表达看法）-> My belief is that the plan will work."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+1+4+2+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/belief"
+    ],
+    "uncertain_fields": []
+  }
+}

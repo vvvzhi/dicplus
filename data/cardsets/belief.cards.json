@@ -1,0 +1,136 @@
+{
+  "headword": "belief",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她坚信教育的价值。」坚信某事有价值，用哪个名词？",
+      "answer": "belief",
+      "distractors": [
+        {
+          "word": "trust",
+          "why_wrong": "trust 是信任某人"
+        },
+        {
+          "word": "opinion",
+          "why_wrong": "opinion 是个人看法"
+        },
+        {
+          "word": "view",
+          "why_wrong": "view 是视角"
+        }
+      ],
+      "grading": [
+        "是否答出 belief",
+        "a belief in",
+        "信念义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She has a strong ____ in the value of education.",
+      "answer": "belief",
+      "distractors": [
+        {
+          "word": "trust",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "opinion",
+          "why_wrong": "搭配不够自然"
+        },
+        {
+          "word": "view",
+          "why_wrong": "搭配不符"
+        }
+      ],
+      "grading": [
+        "belief",
+        "a belief in",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说人们应该尊重不同的宗教信仰。用 belief 写一句英文。",
+      "answer": "People should respect different religious beliefs.",
+      "distractors": [],
+      "grading": [
+        "religious beliefs",
+        "情态动词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我认为这个计划会成功。」认为某事实为真，用哪个名词？",
+      "answer": "belief",
+      "distractors": [
+        {
+          "word": "opinion",
+          "why_wrong": "opinion 语气较弱"
+        },
+        {
+          "word": "view",
+          "why_wrong": "view 偏视角"
+        },
+        {
+          "word": "trust",
+          "why_wrong": "trust 是信任"
+        }
+      ],
+      "grading": [
+        "是否答出 belief",
+        "my belief is that",
+        "看法义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "My ____ is that the plan will work.",
+      "answer": "belief",
+      "distractors": [
+        {
+          "word": "opinion",
+          "why_wrong": "语义接近但搭配稍弱"
+        },
+        {
+          "word": "view",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "trust",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "belief",
+        "my belief is that",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他以为自己是对的才那样做。用 belief 写一句英文。",
+      "answer": "He acted in the belief that he was right.",
+      "distractors": [],
+      "grading": [
+        "in the belief that",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

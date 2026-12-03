@@ -1,0 +1,71 @@
+{
+  "headword": "answerable",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「部长们须向议会负责。」须向某人交代，用哪个形容词？",
+      "answer": "answerable",
+      "distractors": [
+        {
+          "word": "responsible",
+          "why_wrong": "responsible 更泛指负责"
+        },
+        {
+          "word": "duty",
+          "why_wrong": "duty 是名词"
+        },
+        {
+          "word": "integrity",
+          "why_wrong": "integrity 是正直"
+        }
+      ],
+      "grading": [
+        "是否答出 answerable",
+        "answerable to",
+        "负责义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Ministers are ____ to Parliament.",
+      "answer": "answerable",
+      "distractors": [
+        {
+          "word": "responsible",
+          "why_wrong": "语义接近但搭配稍弱"
+        },
+        {
+          "word": "duty",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "integrity",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "answerable",
+        "answerable to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他对团队的安全负责。用 answerable 写一句英文。",
+      "answer": "He is answerable for the safety of the team.",
+      "distractors": [],
+      "grading": [
+        "answerable for",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

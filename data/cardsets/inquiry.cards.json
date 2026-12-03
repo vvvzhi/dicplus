@@ -1,0 +1,136 @@
+{
+  "headword": "inquiry",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她询问了火车时刻。」为获取信息而提问，用哪个名词？",
+      "answer": "inquiry",
+      "distractors": [
+        {
+          "word": "question",
+          "why_wrong": "question 指具体问题"
+        },
+        {
+          "word": "investigate",
+          "why_wrong": "investigate 是动词"
+        },
+        {
+          "word": "research",
+          "why_wrong": "research 是研究"
+        }
+      ],
+      "grading": [
+        "是否答出 inquiry",
+        "make an inquiry",
+        "询问义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She made an ____ about train times.",
+      "answer": "inquiry",
+      "distractors": [
+        {
+          "word": "question",
+          "why_wrong": "搭配不够自然"
+        },
+        {
+          "word": "investigate",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "research",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "inquiry",
+        "make an inquiry",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说所有询问请通过电子邮件发送。用 inquiry 写一句英文。",
+      "answer": "All inquiries should be sent by email.",
+      "distractors": [],
+      "grading": [
+        "All inquiries",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「政府对这起事故进行了公开调查。」官方查明事实，用哪个名词？",
+      "answer": "inquiry",
+      "distractors": [
+        {
+          "word": "investigate",
+          "why_wrong": "investigate 是动词"
+        },
+        {
+          "word": "question",
+          "why_wrong": "question 是问题"
+        },
+        {
+          "word": "research",
+          "why_wrong": "research 是研究"
+        }
+      ],
+      "grading": [
+        "是否答出 inquiry",
+        "a public inquiry",
+        "调查义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The government held a public ____ into the accident.",
+      "answer": "inquiry",
+      "distractors": [
+        {
+          "word": "investigate",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "question",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "research",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "inquiry",
+        "hold an inquiry into",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说警方对失踪的钱展开了调查。用 inquiry 写一句英文。",
+      "answer": "Police launched an inquiry into the missing money.",
+      "distractors": [],
+      "grading": [
+        "launched an inquiry",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

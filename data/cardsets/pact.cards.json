@@ -1,0 +1,71 @@
+{
+  "headword": "pact",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「两国签署了和平协定。」国家之间的正式约定，用哪个名词？",
+      "answer": "pact",
+      "distractors": [
+        {
+          "word": "agreement",
+          "why_wrong": "agreement 范围更广"
+        },
+        {
+          "word": "contract",
+          "why_wrong": "contract 是法律合同"
+        },
+        {
+          "word": "consensus",
+          "why_wrong": "consensus 是共识"
+        }
+      ],
+      "grading": [
+        "是否答出 pact",
+        "a peace pact",
+        "协定义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The two countries signed a peace ____.",
+      "answer": "pact",
+      "distractors": [
+        {
+          "word": "agreement",
+          "why_wrong": "语义接近但不够庄重"
+        },
+        {
+          "word": "contract",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "consensus",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "pact",
+        "a peace pact",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他们约定彼此永不说谎。用 pact 写一句英文。",
+      "answer": "They made a pact never to lie to each other.",
+      "distractors": [],
+      "grading": [
+        "made a pact",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

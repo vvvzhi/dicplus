@@ -1,0 +1,136 @@
+{
+  "headword": "expose",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「报纸揭露了该市严重的腐败。」把秘密或错误公之于众，用哪个动词？",
+      "answer": "expose",
+      "distractors": [
+        {
+          "word": "reveal",
+          "why_wrong": "reveal 语气较中性"
+        },
+        {
+          "word": "disclose",
+          "why_wrong": "disclose 偏公开信息"
+        },
+        {
+          "word": "hide",
+          "why_wrong": "hide 是隐藏"
+        }
+      ],
+      "grading": [
+        "是否答出 expose",
+        "expose corruption",
+        "揭露义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The newspaper ____ serious corruption in the city.",
+      "answer": "exposed",
+      "distractors": [
+        {
+          "word": "revealed",
+          "why_wrong": "语义接近但语气较弱"
+        },
+        {
+          "word": "disclosed",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "hid",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "exposed",
+        "expose corruption",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他被揭穿是个骗子。用 expose 写一句英文。",
+      "answer": "He was exposed as a liar.",
+      "distractors": [],
+      "grading": [
+        "was exposed as",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「孩子应该尽早接触好书。」让人经历或接触某事，用哪个动词？",
+      "answer": "expose",
+      "distractors": [
+        {
+          "word": "cover",
+          "why_wrong": "cover 是盖住"
+        },
+        {
+          "word": "hide",
+          "why_wrong": "hide 是藏起来"
+        },
+        {
+          "word": "reveal",
+          "why_wrong": "reveal 是透露"
+        }
+      ],
+      "grading": [
+        "是否答出 expose",
+        "expose sb to sth",
+        "接触义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Children should be ____ to good books early.",
+      "answer": "exposed",
+      "distractors": [
+        {
+          "word": "covered",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "hidden",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "revealed",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "exposed",
+        "be exposed to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说工人们接触了危险化学品。用 expose 写一句英文。",
+      "answer": "Workers were exposed to dangerous chemicals.",
+      "distractors": [],
+      "grading": [
+        "were exposed to",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

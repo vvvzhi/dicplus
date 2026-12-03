@@ -1,0 +1,164 @@
+{
+  "headword": "inquiry",
+  "pos_forms": [
+    {
+      "form": "inquiries",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪnˈkwaɪəri/",
+    "amE": "/ˈɪnkwəri/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "cases and inquiries",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a question asked to get information",
+      "definition_zh": "询问、打听（为获取信息而提问）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": [
+          "make an inquiry",
+          "a telephone inquiry",
+          "an inquiry about"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She made an inquiry about train times.",
+          "zh": "她询问了火车时刻。",
+          "context": "出行"
+        },
+        {
+          "en": "All inquiries should be sent by email.",
+          "zh": "所有询问请通过电子邮件发送。",
+          "context": "商务"
+        }
+      ],
+      "chunks": [
+        "make an inquiry",
+        "a telephone inquiry",
+        "an inquiry about"
+      ],
+      "translation_type": "近义词",
+      "note": "inquiry 比 question 正式，常指「询问、查询」。make an inquiry about sth 是「打听某事」。",
+      "memory": {
+        "core_image": "一个人走到服务台前，开口问了一句话。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "an official investigation to find out the facts",
+      "definition_zh": "调查（官方查明事实的正式审查）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": [
+          "a public inquiry",
+          "hold an inquiry into",
+          "launch an inquiry"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The government held a public inquiry into the accident.",
+          "zh": "政府对这起事故进行了公开调查。",
+          "context": "官方"
+        },
+        {
+          "en": "Police launched an inquiry into the missing money.",
+          "zh": "警方对失踪的钱展开了调查。",
+          "context": "执法"
+        }
+      ],
+      "chunks": [
+        "a public inquiry",
+        "hold an inquiry into",
+        "launch an inquiry"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「官方调查」，常搭配 hold/launch an inquiry into sth。比 investigate 更正式、更名词化。",
+      "memory": {
+        "core_image": "一间听证室里，证人一个接一个被询问。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个人举着放大镜，在文件堆里找线索。",
+    "mnemonic": {
+      "text": "in-（向内）+ quir（寻求，同 query）→ 深入问。问信息是询问（s1），正式查事实是调查（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "question",
+        "investigation",
+        "research"
+      ],
+      "antonyms": [
+        "answer",
+        "reply"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "inquire",
+        "inquirer",
+        "inquiries"
+      ],
+      "root_affix": "拉丁 inquirere（追问），in- + quaerere（寻求）"
+    },
+    "contrast": [
+      {
+        "with": "question",
+        "sense_id": "s1",
+        "distinction": "question 指「具体的一个问题」，inquiry 指「询问、查询这件事」，更正式。ask a question / make an inquiry。",
+        "l1_interference": "*She made a question about train times at the desk.*（想说询问）-> She made an inquiry about train times at the desk."
+      },
+      {
+        "with": "investigate",
+        "sense_id": "s2",
+        "distinction": "investigate 是动词「调查」，inquiry 是名词「调查」。police investigate a case / hold an inquiry into a case。",
+        "l1_interference": "*The police investigated into the accident for months.*（想用名词说调查）-> The police held an inquiry into the accident for months."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+1+4+2+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/inquiry"
+    ],
+    "uncertain_fields": []
+  }
+}

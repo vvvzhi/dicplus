@@ -1,0 +1,167 @@
+{
+  "headword": "examination",
+  "pos_forms": [
+    {
+      "form": "examinations",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪɡˌzæmɪˈneɪʃn/",
+    "amE": "/ɪɡˌzæmɪˈneɪʃn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "cases and inquiries",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a formal test of knowledge or ability",
+      "definition_zh": "考试（正式的知识或能力测验）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": [
+          "sit an examination",
+          "pass an examination",
+          "an entrance examination"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Students must pass a written examination.",
+          "zh": "学生必须通过笔试。",
+          "context": "教育"
+        },
+        {
+          "en": "She sat the entrance examination in June.",
+          "zh": "她六月参加了入学考试。",
+          "context": "升学"
+        }
+      ],
+      "chunks": [
+        "sit an examination",
+        "pass an examination",
+        "an entrance examination"
+      ],
+      "translation_type": "近义词",
+      "note": "examination 比 exam 正式，多用于书面或正式场合。sit an examination 是「参加考试」。",
+      "memory": {
+        "core_image": "考场里一排排桌子，试卷被翻开。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a careful look or check of something or someone",
+      "definition_zh": "检查、审查（仔细查看某物或某人）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": [
+          "a medical examination",
+          "a close examination",
+          "under examination"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The doctor gave him a full medical examination.",
+          "zh": "医生给他做了全面体检。",
+          "context": "医疗"
+        },
+        {
+          "en": "The plan is still under examination.",
+          "zh": "这项计划仍在审查中。",
+          "context": "官方"
+        }
+      ],
+      "chunks": [
+        "a medical examination",
+        "a close examination",
+        "under examination"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「仔细检查」，常搭配 medical、close、under examination。比 check 更正式、更仔细。",
+      "memory": {
+        "core_image": "医生拿着小手电，仔细查看病人的喉咙。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一张试卷被红笔批改，旁边还有一份体检报告。",
+    "mnemonic": {
+      "text": "examine（检查）+ -ation（名词）→ 检查这件事。查知识就是考试（s1），查身体或文件就是检查（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "exam",
+        "test",
+        "check"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "examine",
+        "examiner",
+        "examined"
+      ],
+      "root_affix": "拉丁 examinare（称量、检查），examen（天平指针）"
+    },
+    "contrast": [
+      {
+        "with": "test",
+        "sense_id": "s1",
+        "distinction": "test 更日常，可指小测或检验；examination 更正式，多指大型考试。a maths test / a formal examination。",
+        "l1_interference": "*Students must pass a written test at the end of the formal course.*（想正式说考试）-> Students must pass a written examination."
+      },
+      {
+        "with": "exam",
+        "sense_id": "s1",
+        "distinction": "exam 是 examination 的口语缩略，更随意；正式文件多用 examination。an exam / a written examination。",
+        "l1_interference": "*She sat the entrance exam in June, according to the official record.*（想正式）-> She sat the entrance examination in June."
+      },
+      {
+        "with": "check",
+        "sense_id": "s2",
+        "distinction": "check 是「快速核对」，examination 是「仔细、正式的检查」。a quick check / a full medical examination。",
+        "l1_interference": "*The doctor gave him a quick check of his whole body and wrote a long report.*（想正式说体检）-> The doctor gave him a full medical examination."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 5,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+2+5+2+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/examination"
+    ],
+    "uncertain_fields": []
+  }
+}

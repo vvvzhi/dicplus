@@ -1,0 +1,160 @@
+{
+  "headword": "integrity",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪnˈteɡrəti/",
+    "amE": "/ɪnˈteɡrəti/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "honesty and responsibility",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the quality of being honest and having strong moral principles",
+      "definition_zh": "正直、诚实（为人守信、有原则）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "不可数",
+        "colligation": [
+          "personal integrity",
+          "a man of integrity",
+          "academic integrity"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She is respected for her personal integrity.",
+          "zh": "她因个人正直而受人尊敬。",
+          "context": "职场"
+        },
+        {
+          "en": "The school takes academic integrity seriously.",
+          "zh": "学校非常重视学术诚信。",
+          "context": "教育"
+        }
+      ],
+      "chunks": [
+        "personal integrity",
+        "a man of integrity",
+        "academic integrity"
+      ],
+      "translation_type": "近义词",
+      "note": "integrity 指「为人正直、守信」，不可数。a man of integrity 是「一个正直的人」。",
+      "memory": {
+        "core_image": "一个人面对诱惑，仍然把支票推了回去。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the state of being whole and not damaged or divided",
+      "definition_zh": "完整性（未被破坏或分割）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "不可数",
+        "colligation": [
+          "data integrity",
+          "the integrity of the system",
+          "territorial integrity"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The software checks the integrity of every file.",
+          "zh": "软件会检查每个文件的完整性。",
+          "context": "计算机"
+        },
+        {
+          "en": "The country defended its territorial integrity.",
+          "zh": "该国捍卫了领土完整。",
+          "context": "政治"
+        }
+      ],
+      "chunks": [
+        "data integrity",
+        "the integrity of the system",
+        "territorial integrity"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「完整、未受损」，常见于 data integrity（数据完整性）、territorial integrity（领土完整）。",
+      "memory": {
+        "core_image": "一只瓷碗被检查了一圈，确认没有裂纹。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一块完整的玉石，没有裂缝，也没有被切走一角。",
+    "mnemonic": {
+      "text": "in-（不）+ teg（触碰，同 touch）+ -rity → 不被碰坏。做人不被诱惑碰坏（s1），东西不被破坏（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "honesty",
+        "wholeness",
+        "principle"
+      ],
+      "antonyms": [
+        "dishonesty",
+        "corruption",
+        "damage"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "integral",
+        "integrate",
+        "integration"
+      ],
+      "root_affix": "拉丁 integritas（完整），integer（完整的）"
+    },
+    "contrast": [
+      {
+        "with": "principle",
+        "sense_id": "s1",
+        "distinction": "integrity 是「正直、守信的品质」，principle 是「行为准则、原则」。personal integrity / moral principles。",
+        "l1_interference": "*She is respected for her personal principle.*（想说正直品质）-> She is respected for her personal integrity."
+      },
+      {
+        "with": "complete",
+        "sense_id": "s2",
+        "distinction": "integrity 是名词，指「完整、未受损」，complete 是形容词「完整的」。data integrity / a complete set。",
+        "l1_interference": "*The software checks the complete of every file.*（想说完整性）-> The software checks the integrity of every file."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(4+1+5+2+4+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/integrity"
+    ],
+    "uncertain_fields": []
+  }
+}

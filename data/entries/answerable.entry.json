@@ -1,0 +1,116 @@
+{
+  "headword": "answerable",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈɑːnsərəbl/",
+    "amE": "/ˈænsərəbl/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "honesty and responsibility",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "having to explain your actions to someone or being responsible for something",
+      "definition_zh": "应负责的、须作出解释的（须向某人交代或对某事负责）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "be answerable to sb",
+          "be answerable for sth",
+          "directly answerable"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Ministers are answerable to Parliament.",
+          "zh": "部长们须向议会负责。",
+          "context": "政治"
+        },
+        {
+          "en": "He is answerable for the safety of the team.",
+          "zh": "他对团队的安全负责。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "be answerable to sb",
+        "be answerable for sth",
+        "directly answerable"
+      ],
+      "translation_type": "近义词",
+      "note": "answerable to sb 是「向某人负责」，answerable for sth 是「对某事负责」。比 responsible 更强调「要作出解释」。",
+      "memory": {
+        "core_image": "一个人站在质询席上，必须回答每一个问题。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一根线把负责人和上级的手连在一起，随时被拉去解释。",
+    "mnemonic": {
+      "text": "answer（回答）+ -able（能……的）→ 必须回答的。要向人交代、对事负责，就是 answerable。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "responsible",
+        "accountable",
+        "liable"
+      ],
+      "antonyms": [
+        "irresponsible",
+        "unaccountable"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "answer",
+        "answerability"
+      ],
+      "root_affix": "answer（回答）+ -able（能……的）"
+    },
+    "contrast": [
+      {
+        "with": "responsible",
+        "sense_id": "s1",
+        "distinction": "answerable 强调「须向某人解释、交代」，responsible 更泛指「负责或作为原因」。answerable to Parliament / responsible for the mistake。",
+        "l1_interference": "*Ministers are responsible to Parliament and must explain their decisions.*（想强调须交代）-> Ministers are answerable to Parliament."
+      },
+      {
+        "with": "duty",
+        "sense_id": "s1",
+        "distinction": "answerable 是形容词「应负责的」，duty 是名词「责任、义务」。be answerable for sth / do your duty。",
+        "l1_interference": "*He is duty for the safety of the team.*（想说他负责）-> He is answerable for the safety of the team."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(5+1+5+2+4+1)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/answerable"
+    ],
+    "uncertain_fields": []
+  }
+}

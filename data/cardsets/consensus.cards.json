@@ -1,0 +1,71 @@
+{
+  "headword": "consensus",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「小组两小时后达成了共识。」群体中大家都同意的看法，用哪个名词？",
+      "answer": "consensus",
+      "distractors": [
+        {
+          "word": "agreement",
+          "why_wrong": "agreement 可指协议"
+        },
+        {
+          "word": "deal",
+          "why_wrong": "deal 是交易"
+        },
+        {
+          "word": "belief",
+          "why_wrong": "belief 是信念"
+        }
+      ],
+      "grading": [
+        "是否答出 consensus",
+        "reach a consensus",
+        "共识义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The group reached a ____ after two hours.",
+      "answer": "consensus",
+      "distractors": [
+        {
+          "word": "agreement",
+          "why_wrong": "语义接近但不够准确"
+        },
+        {
+          "word": "deal",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "belief",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "consensus",
+        "reach a consensus",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说在气候行动上正形成越来越广泛的共识。用 consensus 写一句英文。",
+      "answer": "There is a growing consensus on climate action.",
+      "distractors": [],
+      "grading": [
+        "a growing consensus",
+        "there is",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

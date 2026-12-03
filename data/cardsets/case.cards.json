@@ -1,0 +1,201 @@
+{
+  "headword": "case",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「法院下个月审理此案。」法律上审理的事，用哪个名词？",
+      "answer": "case",
+      "distractors": [
+        {
+          "word": "problem",
+          "why_wrong": "problem 是难题"
+        },
+        {
+          "word": "matter",
+          "why_wrong": "matter 是要处理的事"
+        },
+        {
+          "word": "bag",
+          "why_wrong": "bag 是包"
+        }
+      ],
+      "grading": [
+        "是否答出 case",
+        "a court case",
+        "案件义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The court will hear the ____ next month.",
+      "answer": "case",
+      "distractors": [
+        {
+          "word": "problem",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "matter",
+          "why_wrong": "搭配不够自然"
+        },
+        {
+          "word": "bag",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "case",
+        "hear the case",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这是一个明显的计划不周的例子。用 case 写一句英文。",
+      "answer": "This is a clear case of poor planning.",
+      "distractors": [],
+      "grading": [
+        "a clear case of",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「那样的话，我们应该取消旅行。」某种具体局面，用哪个名词？",
+      "answer": "case",
+      "distractors": [
+        {
+          "word": "matter",
+          "why_wrong": "matter 是事情"
+        },
+        {
+          "word": "problem",
+          "why_wrong": "problem 是难题"
+        },
+        {
+          "word": "bag",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 case",
+        "in that case",
+        "情形义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "In that ____, we should cancel the trip.",
+      "answer": "case",
+      "distractors": [
+        {
+          "word": "matter",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "problem",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "bag",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "case",
+        "in that case",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说那是时机不巧的情况。用 case 写一句英文。",
+      "answer": "It was a case of bad timing.",
+      "distractors": [],
+      "grading": [
+        "a case of",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「她把笔放在铅笔盒里。」装东西的容器，用哪个名词？",
+      "answer": "case",
+      "distractors": [
+        {
+          "word": "bag",
+          "why_wrong": "bag 是软包"
+        },
+        {
+          "word": "matter",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "problem",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 case",
+        "a pencil case",
+        "箱盒义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "She keeps her pens in a pencil ____.",
+      "answer": "case",
+      "distractors": [
+        {
+          "word": "bag",
+          "why_wrong": "搭配不够自然"
+        },
+        {
+          "word": "matter",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "problem",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "case",
+        "a pencil case",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说他们为聚会订了一箱葡萄酒。用 case 写一句英文。",
+      "answer": "They ordered a case of wine for the party.",
+      "distractors": [],
+      "grading": [
+        "a case of wine",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

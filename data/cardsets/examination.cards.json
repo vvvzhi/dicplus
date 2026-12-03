@@ -1,0 +1,136 @@
+{
+  "headword": "examination",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「学生必须通过笔试。」正式的知识或能力测验，用哪个名词？",
+      "answer": "examination",
+      "distractors": [
+        {
+          "word": "test",
+          "why_wrong": "test 更日常"
+        },
+        {
+          "word": "exam",
+          "why_wrong": "exam 更口语"
+        },
+        {
+          "word": "check",
+          "why_wrong": "check 是核对"
+        }
+      ],
+      "grading": [
+        "是否答出 examination",
+        "a written examination",
+        "考试义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Students must pass a written ____.",
+      "answer": "examination",
+      "distractors": [
+        {
+          "word": "test",
+          "why_wrong": "语义接近但不够正式"
+        },
+        {
+          "word": "exam",
+          "why_wrong": "语义接近但不够正式"
+        },
+        {
+          "word": "check",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "examination",
+        "a written examination",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她六月参加了入学考试。用 examination 写一句英文。",
+      "answer": "She sat the entrance examination in June.",
+      "distractors": [],
+      "grading": [
+        "sat the examination",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「医生给他做了全面体检。」仔细查看某人，用哪个名词？",
+      "answer": "examination",
+      "distractors": [
+        {
+          "word": "check",
+          "why_wrong": "check 是快速核对"
+        },
+        {
+          "word": "test",
+          "why_wrong": "test 偏测验"
+        },
+        {
+          "word": "exam",
+          "why_wrong": "exam 偏考试"
+        }
+      ],
+      "grading": [
+        "是否答出 examination",
+        "a medical examination",
+        "检查义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The doctor gave him a full medical ____.",
+      "answer": "examination",
+      "distractors": [
+        {
+          "word": "check",
+          "why_wrong": "语义不够正式"
+        },
+        {
+          "word": "test",
+          "why_wrong": "搭配不够准确"
+        },
+        {
+          "word": "exam",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "examination",
+        "a medical examination",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这项计划仍在审查中。用 examination 写一句英文。",
+      "answer": "The plan is still under examination.",
+      "distractors": [],
+      "grading": [
+        "under examination",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
