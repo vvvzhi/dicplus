@@ -1,0 +1,136 @@
+{
+  "headword": "partial",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我们只收到了一部分付款。」只包含一部分，用哪个形容词？",
+      "answer": "partial",
+      "distractors": [
+        {
+          "word": "entire",
+          "why_wrong": "entire 是全部的"
+        },
+        {
+          "word": "whole",
+          "why_wrong": "whole 是整个的"
+        },
+        {
+          "word": "fair",
+          "why_wrong": "fair 是公平的"
+        }
+      ],
+      "grading": [
+        "是否答出 partial",
+        "partial payment",
+        "部分义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We only received a ____ payment.",
+      "answer": "partial",
+      "distractors": [
+        {
+          "word": "entire",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "whole",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "fair",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "partial",
+        "partial payment",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说部分成功鼓舞了团队。用 partial 写一句英文。",
+      "answer": "The partial success encouraged the team.",
+      "distractors": [],
+      "grading": [
+        "partial success",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「法官不能偏袒任何一方。」偏向一方，用哪个形容词？",
+      "answer": "partial",
+      "distractors": [
+        {
+          "word": "fair",
+          "why_wrong": "fair 是公平的"
+        },
+        {
+          "word": "entire",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "whole",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 partial",
+        "partial to",
+        "偏袒义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "A judge must not be ____ to either side.",
+      "answer": "partial",
+      "distractors": [
+        {
+          "word": "fair",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "entire",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "whole",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "partial",
+        "be partial to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她偏爱甜咖啡。用 partial 写一句英文。",
+      "answer": "She is partial to sweet coffee.",
+      "distractors": [],
+      "grading": [
+        "is partial to",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

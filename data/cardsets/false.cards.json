@@ -1,0 +1,136 @@
+{
+  "headword": "false",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这篇报道基于不实信息。」与事实不符，用哪个形容词？",
+      "answer": "false",
+      "distractors": [
+        {
+          "word": "true",
+          "why_wrong": "true 是真实的"
+        },
+        {
+          "word": "correct",
+          "why_wrong": "correct 是正确的"
+        },
+        {
+          "word": "real",
+          "why_wrong": "real 是真的"
+        }
+      ],
+      "grading": [
+        "是否答出 false",
+        "false information",
+        "错误义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The report was based on ____ information.",
+      "answer": "false",
+      "distractors": [
+        {
+          "word": "true",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "correct",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "real",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "false",
+        "false information",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说后来的研究证明这个理论是错误的。用 false 写一句英文。",
+      "answer": "The theory was proved false by later research.",
+      "distractors": [],
+      "grading": [
+        "proved false",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他向警方报了个假名。」人造的、非真实的，用哪个形容词？",
+      "answer": "false",
+      "distractors": [
+        {
+          "word": "fake",
+          "why_wrong": "fake 更口语"
+        },
+        {
+          "word": "real",
+          "why_wrong": "real 是真的"
+        },
+        {
+          "word": "true",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "是否答出 false",
+        "a false name",
+        "假义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He gave a ____ name to the police.",
+      "answer": "false",
+      "distractors": [
+        {
+          "word": "fake",
+          "why_wrong": "语义接近但搭配稍弱"
+        },
+        {
+          "word": "real",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "true",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "false",
+        "a false name",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她戴着假睫毛去参加聚会。用 false 写一句英文。",
+      "answer": "She wore false eyelashes to the party.",
+      "distractors": [],
+      "grading": [
+        "false eyelashes",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "extreme",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这个地区去年夏天遭遇了极端天气。」程度非常强，用哪个形容词？",
+      "answer": "extreme",
+      "distractors": [
+        {
+          "word": "moderate",
+          "why_wrong": "moderate 是适度的"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe 偏严厉、严重"
+        },
+        {
+          "word": "partial",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 extreme",
+        "extreme weather",
+        "极端义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The region suffered ____ weather last summer.",
+      "answer": "extreme",
+      "distractors": [
+        {
+          "word": "moderate",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "语义接近但搭配稍弱"
+        },
+        {
+          "word": "partial",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "extreme",
+        "extreme weather",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他的观点对大多数选民来说太极端了。用 extreme 写一句英文。",
+      "answer": "His views are too extreme for most voters.",
+      "distractors": [],
+      "grading": [
+        "too extreme",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

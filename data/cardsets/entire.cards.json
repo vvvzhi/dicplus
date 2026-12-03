@@ -1,0 +1,71 @@
+{
+  "headword": "entire",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她花了一整天打扫房子。」包含所有部分，用哪个形容词？",
+      "answer": "entire",
+      "distractors": [
+        {
+          "word": "whole",
+          "why_wrong": "whole 更口语"
+        },
+        {
+          "word": "partial",
+          "why_wrong": "partial 是部分的"
+        },
+        {
+          "word": "complete",
+          "why_wrong": "complete 强调完整无缺"
+        }
+      ],
+      "grading": [
+        "是否答出 entire",
+        "the entire day",
+        "全部义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She spent the ____ day cleaning the house.",
+      "answer": "entire",
+      "distractors": [
+        {
+          "word": "whole",
+          "why_wrong": "语义接近但本题要求更正式"
+        },
+        {
+          "word": "partial",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "complete",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "entire",
+        "the entire day",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说整个团队都同意这个方案。用 entire 写一句英文。",
+      "answer": "The entire team agreed with the plan.",
+      "distractors": [],
+      "grading": [
+        "The entire team",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

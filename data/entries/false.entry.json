@@ -1,0 +1,176 @@
+{
+  "headword": "false",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/fɔːls/",
+    "amE": "/fɔːls/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "truth and falsehood",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "not true or not correct",
+      "definition_zh": "错误的、不真实的（与事实不符）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a false statement",
+          "prove false",
+          "false information"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The report was based on false information.",
+          "zh": "这篇报道基于不实信息。",
+          "context": "新闻"
+        },
+        {
+          "en": "The theory was proved false by later research.",
+          "zh": "后来的研究证明这个理论是错误的。",
+          "context": "科研"
+        }
+      ],
+      "chunks": [
+        "a false statement",
+        "prove false",
+        "false information"
+      ],
+      "translation_type": "近义词",
+      "note": "false 是「与事实不符」，反义 true。false alarm 是「虚惊一场」，不是「假警报器」。",
+      "memory": {
+        "core_image": "一张写着「已核实」的纸被红笔划掉。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not real, but made to look real",
+      "definition_zh": "假的、人造的（做出真物的样子）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "false teeth",
+          "a false name",
+          "false eyelashes"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He gave a false name to the police.",
+          "zh": "他向警方报了个假名。",
+          "context": "执法"
+        },
+        {
+          "en": "She wore false eyelashes to the party.",
+          "zh": "她戴着假睫毛去参加聚会。",
+          "context": "化妆"
+        }
+      ],
+      "chunks": [
+        "false teeth",
+        "a false name",
+        "false eyelashes"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「人造的、假的」，反义 real。false teeth 是假牙，false name 是化名。",
+      "memory": {
+        "core_image": "一副假牙放在玻璃杯里。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一块写着「真」的牌子被翻过来，背面写着「假」。",
+    "mnemonic": {
+      "text": "false 来自拉丁 falsus（欺骗的）→ 不真。话不真（s1），东西不真（s2）。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "wrong",
+        "fake",
+        "untrue"
+      ],
+      "antonyms": [
+        "true",
+        "correct",
+        "real"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "falsely",
+        "falsehood",
+        "falsify"
+      ],
+      "root_affix": "拉丁 falsus（欺骗的），fallere（欺骗）"
+    },
+    "contrast": [
+      {
+        "with": "true",
+        "sense_id": "s1",
+        "distinction": "false 是「与事实不符」，true 是「符合事实」，正好相反。a false statement / a true statement。",
+        "l1_interference": "*The report was based on true information that had been made up.*（想说虚假）-> The report was based on false information that had been made up."
+      },
+      {
+        "with": "correct",
+        "sense_id": "s1",
+        "distinction": "false 是「错的、不真实的」，correct 是「正确的」。a false answer / a correct answer。",
+        "l1_interference": "*The theory was proved correct by later research, so scientists rejected it.*（想说服错误）-> The theory was proved false by later research, so scientists rejected it."
+      },
+      {
+        "with": "fake",
+        "sense_id": "s2",
+        "distinction": "false 多用于「假牙、假名、假睫毛」等固定搭配，fake 更口语，强调「仿造的、冒充的」。false teeth / a fake watch。",
+        "l1_interference": "*He gave a fake name to the police.*（想说假名）-> He gave a false name to the police."
+      },
+      {
+        "with": "real",
+        "sense_id": "s2",
+        "distinction": "false 是「假的、人造的」，real 是「真的」，正好相反。false teeth / real teeth。",
+        "l1_interference": "*She wore real eyelashes to the party, not her own.*（想说假睫毛）-> She wore false eyelashes to the party, not her own."
+      },
+      {
+        "with": "factual",
+        "sense_id": "s1",
+        "distinction": "false 是「与事实不符」，factual 是「基于事实」，正好相反。false claims / factual claims。",
+        "l1_interference": "*The witness gave false testimony that matched the records.*（想说符合事实）-> The witness gave factual testimony that matched the records."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+3+3+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/false"
+    ],
+    "uncertain_fields": []
+  }
+}

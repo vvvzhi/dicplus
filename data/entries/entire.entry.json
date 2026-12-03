@@ -1,0 +1,123 @@
+{
+  "headword": "entire",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪnˈtaɪə/",
+    "amE": "/ɪnˈtaɪr/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "whole and partial",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "including every part of something",
+      "definition_zh": "整个的、全部的（包含所有部分）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "the entire day",
+          "the entire team",
+          "an entire year"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She spent the entire day cleaning the house.",
+          "zh": "她花了一整天打扫房子。",
+          "context": "家务"
+        },
+        {
+          "en": "The entire team agreed with the plan.",
+          "zh": "整个团队都同意这个方案。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "the entire day",
+        "the entire team",
+        "an entire year"
+      ],
+      "translation_type": "近义词",
+      "note": "entire 比 whole 正式，强调「全部、无一例外」。the entire day 和 the whole day 意思相同。",
+      "memory": {
+        "core_image": "一个圆被完整地涂满颜色，没有留白。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一整个披萨被端上桌，一块都没少。",
+    "mnemonic": {
+      "text": "en-（使）+ tire（完整，同 integrate）→ 使完整。所有部分都在，就是 entire。",
+      "strategy": "词源理据",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "whole",
+        "complete",
+        "full"
+      ],
+      "antonyms": [
+        "partial",
+        "incomplete",
+        "part"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "entirely",
+        "entirety"
+      ],
+      "root_affix": "古法语 entier（完整的），源自拉丁 integer（完整的）"
+    },
+    "contrast": [
+      {
+        "with": "whole",
+        "sense_id": "s1",
+        "distinction": "entire 更正式，强调「全部、无一例外」；whole 更口语。the entire day / the whole day。",
+        "l1_interference": "*She spent the whole entire day cleaning the house.*（想说一整天）-> She spent the entire day cleaning the house."
+      },
+      {
+        "with": "complete",
+        "sense_id": "s1",
+        "distinction": "complete 强调「完整无缺、该有的都有」，entire 强调「全部范围」。a complete set / the entire team。",
+        "l1_interference": "*The entire set has all twelve volumes.*（想说完整的一套）-> The complete set has all twelve volumes."
+      },
+      {
+        "with": "partial",
+        "sense_id": "s1",
+        "distinction": "entire 是「全部的」，partial 是「部分的」，正好相反。the entire report / a partial report。",
+        "l1_interference": "*We only received a partial payment, not the entire amount.*（想说部分）-> We only received a partial payment, not the entire amount."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(3+1+3+2+3+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/entire"
+    ],
+    "uncertain_fields": []
+  }
+}

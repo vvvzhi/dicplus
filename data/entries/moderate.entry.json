@@ -1,0 +1,181 @@
+{
+  "headword": "moderate",
+  "pos_forms": [
+    {
+      "form": "moderated",
+      "tag": "past"
+    },
+    {
+      "form": "moderated",
+      "tag": "pp"
+    },
+    {
+      "form": "moderates",
+      "tag": "3sg"
+    },
+    {
+      "form": "moderating",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈmɒdərət/",
+    "amE": "/ˈmɑːdərət/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "degree and moderation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "neither very large nor very small, and not extreme",
+      "definition_zh": "适度的、中等的（不过分、不极端）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "moderate exercise",
+          "moderate views",
+          "a moderate price"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Moderate exercise is good for the heart.",
+          "zh": "适度运动对心脏有好处。",
+          "context": "健康"
+        },
+        {
+          "en": "She holds moderate views on the issue.",
+          "zh": "她在这个问题上持温和观点。",
+          "context": "政治"
+        }
+      ],
+      "chunks": [
+        "moderate exercise",
+        "moderate views",
+        "a moderate price"
+      ],
+      "translation_type": "近义词",
+      "note": "moderate 形容程度「适中」，形容观点「温和」，反义 extreme。",
+      "memory": {
+        "core_image": "温度计的指针停在刻度中间。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to make something less strong or less extreme",
+      "definition_zh": "缓和、使减轻（让强度或情绪降下来）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "moderate the tension",
+          "moderate the speed",
+          "moderate a debate"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He tried to moderate the tension between the two sides.",
+          "zh": "他试图缓和高涨的双方紧张关系。",
+          "context": "谈判"
+        },
+        {
+          "en": "The doctor moderated the dose.",
+          "zh": "医生调低了剂量。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "moderate the tension",
+        "moderate the speed",
+        "moderate a debate"
+      ],
+      "translation_type": "近义词",
+      "note": "moderate 作动词偏正式，指「使缓和、调低」，常与 tension、speed、debate 搭配。",
+      "memory": {
+        "core_image": "一只手把音量旋钮慢慢往回转。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一壶沸水被兑入凉水，温度刚刚好。",
+    "mnemonic": {
+      "text": "mod（尺度，同 mode）+ -erate → 按尺度来。程度适中（s1），把过头的东西调回来（s2）。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "mild",
+        "reasonable",
+        "temperate"
+      ],
+      "antonyms": [
+        "extreme",
+        "severe",
+        "radical"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "moderation",
+        "moderately",
+        "moderator"
+      ],
+      "root_affix": "拉丁 moderare（控制、调节），modus（尺度）"
+    },
+    "contrast": [
+      {
+        "with": "extreme",
+        "sense_id": "s1",
+        "distinction": "moderate 是「适度的、温和的」，extreme 是「极端的、偏激的」，正好相反。moderate views / extreme views。",
+        "l1_interference": "*His views are too moderate for most voters, and few support him.*（想说极端）-> His views are too extreme for most voters, and few support him."
+      },
+      {
+        "with": "severe",
+        "sense_id": "s1",
+        "distinction": "moderate 是「中等、不过分」，severe 是「严重、严厉」。moderate pain / severe pain。",
+        "l1_interference": "*The patient complained of moderate pain, the worst he had ever felt.*（想说严重）-> The patient complained of severe pain, the worst he had ever felt."
+      },
+      {
+        "with": "reduce",
+        "sense_id": "s2",
+        "distinction": "moderate 强调「把强度调低、使缓和」，reduce 强调「数量或程度减少」。moderate the tension / reduce the cost。",
+        "l1_interference": "*The doctor reduced the dose to make it gentler.*（想说调低剂量）-> The doctor moderated the dose to make it gentler."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+1+4+2+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/moderate"
+    ],
+    "uncertain_fields": []
+  }
+}

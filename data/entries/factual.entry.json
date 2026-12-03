@@ -1,0 +1,123 @@
+{
+  "headword": "factual",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈfæktʃuəl/",
+    "amE": "/ˈfæktʃuəl/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "truth and falsehood",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "based on facts and not on opinions or feelings",
+      "definition_zh": "事实的、根据事实的（不凭观点或感觉）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a factual report",
+          "factual information",
+          "factual accuracy"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The article gives a factual account of the event.",
+          "zh": "这篇文章对事件作了事实性的叙述。",
+          "context": "新闻"
+        },
+        {
+          "en": "We need factual information, not rumours.",
+          "zh": "我们需要事实信息，不是谣言。",
+          "context": "调查"
+        }
+      ],
+      "chunks": [
+        "a factual report",
+        "factual information",
+        "factual accuracy"
+      ],
+      "translation_type": "近义词",
+      "note": "factual 强调「以事实为依据」，不是「真实的」这么简单。factual error 是事实错误。",
+      "memory": {
+        "core_image": "一份文件上每一句话后面都贴着一条证据。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一张表格里填满日期、数字和可核对的事实。",
+    "mnemonic": {
+      "text": "fact（事实）+ -ual（……的）→ 以事实为准的。不带个人观点，就是 factual。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "true",
+        "accurate",
+        "objective"
+      ],
+      "antonyms": [
+        "false",
+        "fictional",
+        "subjective"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "factually",
+        "factuality"
+      ],
+      "root_affix": "拉丁 factum（做过的事），facere（做）"
+    },
+    "contrast": [
+      {
+        "with": "true",
+        "sense_id": "s1",
+        "distinction": "factual 强调「以事实为依据、可核对」，true 强调「符合事实、不是假的」。a factual report / a true story。",
+        "l1_interference": "*The report is true and based on official records.*（想说事实性的）-> The report is factual and based on official records."
+      },
+      {
+        "with": "accurate",
+        "sense_id": "s1",
+        "distinction": "factual 强调「内容属于事实」，accurate 强调「准确无误」。factual information / accurate figures。",
+        "l1_interference": "*The figures are factual to the last decimal place.*（想说准确）-> The figures are accurate to the last decimal place."
+      },
+      {
+        "with": "false",
+        "sense_id": "s1",
+        "distinction": "factual 是「基于事实」，false 是「与事实不符」，正好相反。factual claims / false claims。",
+        "l1_interference": "*The witness gave false testimony that matched the records.*（想说符合事实）-> The witness gave factual testimony that matched the records."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(4+1+4+2+3+1)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/factual"
+    ],
+    "uncertain_fields": []
+  }
+}

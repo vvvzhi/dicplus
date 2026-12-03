@@ -1,0 +1,71 @@
+{
+  "headword": "donate",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她把一半奖金捐给了慈善机构。」把钱物无偿给需要的人，用哪个动词？",
+      "answer": "donate",
+      "distractors": [
+        {
+          "word": "give",
+          "why_wrong": "give 太通用"
+        },
+        {
+          "word": "provide",
+          "why_wrong": "provide 是提供"
+        },
+        {
+          "word": "collect",
+          "why_wrong": "collect 是收集"
+        }
+      ],
+      "grading": [
+        "是否答出 donate",
+        "donate to charity",
+        "捐赠义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ half her prize money to charity.",
+      "answer": "donated",
+      "distractors": [
+        {
+          "word": "gave",
+          "why_wrong": "语义不够正式"
+        },
+        {
+          "word": "provided",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "collected",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "donated",
+        "donate to charity",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说事故发生后许多人献了血。用 donate 写一句英文。",
+      "answer": "Many people donated blood after the accident.",
+      "distractors": [],
+      "grading": [
+        "donated blood",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

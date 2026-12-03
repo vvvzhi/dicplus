@@ -1,0 +1,181 @@
+{
+  "headword": "collect",
+  "pos_forms": [
+    {
+      "form": "collected",
+      "tag": "past"
+    },
+    {
+      "form": "collected",
+      "tag": "pp"
+    },
+    {
+      "form": "collects",
+      "tag": "3sg"
+    },
+    {
+      "form": "collecting",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kəˈlekt/",
+    "amE": "/kəˈlekt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "collecting and giving",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to bring things together from different places",
+      "definition_zh": "收集、搜集（把各处的东西聚到一起）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "collect stamps",
+          "collect data",
+          "collect evidence"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He collects stamps from many countries.",
+          "zh": "他收集许多国家的邮票。",
+          "context": "爱好"
+        },
+        {
+          "en": "The team collected data for two years.",
+          "zh": "团队收集了两年的数据。",
+          "context": "科研"
+        }
+      ],
+      "chunks": [
+        "collect stamps",
+        "collect data",
+        "collect evidence"
+      ],
+      "translation_type": "近义词",
+      "note": "collect 是「收集、聚拢」，宾语常是 stamps、data、evidence。collect 也可指「领取」，见 s2。",
+      "memory": {
+        "core_image": "一个盒子里整整齐齐码着来自各地的邮票。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to go and get something that is waiting for you",
+      "definition_zh": "领取、接走（去把等着的东西或人取回来）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "collect a parcel",
+          "collect a child",
+          "collect tickets"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I need to collect a parcel from the post office.",
+          "zh": "我得去邮局取个包裹。",
+          "context": "日常"
+        },
+        {
+          "en": "She collected her son from school.",
+          "zh": "她去学校接了儿子。",
+          "context": "家庭"
+        }
+      ],
+      "chunks": [
+        "collect a parcel",
+        "collect a child",
+        "collect tickets"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「去取、去接」，英式英语常用；美式英语多说 pick up。",
+      "memory": {
+        "core_image": "一个人拿着取件码，从柜台接过包裹。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一只手把散落各地的卡片收进一个盒子。",
+    "mnemonic": {
+      "text": "col-（一起）+ lect（选、收）→ 收到一起。把东西聚起来（s1），把等着的东西取回来（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "gather",
+        "pick up",
+        "assemble"
+      ],
+      "antonyms": [
+        "distribute",
+        "hand out",
+        "scatter"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "collection",
+        "collector",
+        "collected"
+      ],
+      "root_affix": "拉丁 colligere（收在一起），com- + legere（选、读）"
+    },
+    "contrast": [
+      {
+        "with": "distribute",
+        "sense_id": "s1",
+        "distinction": "collect 是「收集到一起」，distribute 是「分发出去」，方向相反。collect data / distribute leaflets。",
+        "l1_interference": "*The team distributed data from many schools into one database.*（想说收集）-> The team collected data from many schools into one database."
+      },
+      {
+        "with": "hand out",
+        "sense_id": "s1",
+        "distinction": "collect 是「收进来」，hand out 是「发出去」。collect forms / hand out forms。",
+        "l1_interference": "*Please hand out the forms from the students at the end of class.*（想说收上来）-> Please collect the forms from the students at the end of class."
+      },
+      {
+        "with": "deliver",
+        "sense_id": "s2",
+        "distinction": "collect 是「去取、去接」，deliver 是「送达、送来」，方向相反。collect a parcel / deliver a parcel。",
+        "l1_interference": "*The shop will collect the parcel to your home tomorrow.*（想说送货）-> The shop will deliver the parcel to your home tomorrow."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+2+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/collect"
+    ],
+    "uncertain_fields": []
+  }
+}

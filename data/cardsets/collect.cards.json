@@ -1,0 +1,136 @@
+{
+  "headword": "collect",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「他收集许多国家的邮票。」把各处的东西聚到一起，用哪个动词？",
+      "answer": "collect",
+      "distractors": [
+        {
+          "word": "distribute",
+          "why_wrong": "distribute 是分发"
+        },
+        {
+          "word": "hand out",
+          "why_wrong": "hand out 是发出去"
+        },
+        {
+          "word": "deliver",
+          "why_wrong": "deliver 是送达"
+        }
+      ],
+      "grading": [
+        "是否答出 collect",
+        "collect stamps",
+        "收集义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ stamps from many countries.",
+      "answer": "collects",
+      "distractors": [
+        {
+          "word": "distributes",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "hands out",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "delivers",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "collects",
+        "collect stamps",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说团队收集了两年的数据。用 collect 写一句英文。",
+      "answer": "The team collected data for two years.",
+      "distractors": [],
+      "grading": [
+        "collected data",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我得去邮局取个包裹。」去把等着的东西取回来，用哪个动词？",
+      "answer": "collect",
+      "distractors": [
+        {
+          "word": "deliver",
+          "why_wrong": "deliver 是送达"
+        },
+        {
+          "word": "distribute",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "hand out",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 collect",
+        "collect a parcel",
+        "领取义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I need to ____ a parcel from the post office.",
+      "answer": "collect",
+      "distractors": [
+        {
+          "word": "deliver",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "distribute",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "hand out",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "collect",
+        "collect a parcel",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她去学校接了儿子。用 collect 写一句英文。",
+      "answer": "She collected her son from school.",
+      "distractors": [],
+      "grading": [
+        "collected her son",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

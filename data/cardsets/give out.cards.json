@@ -1,0 +1,136 @@
+{
+  "headword": "give out",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「志愿者给无家可归者分发食物。」把东西分给一群人，用哪个短语？",
+      "answer": "give out",
+      "distractors": [
+        {
+          "word": "distribute",
+          "why_wrong": "distribute 更正式"
+        },
+        {
+          "word": "hand out",
+          "why_wrong": "hand out 基本同义"
+        },
+        {
+          "word": "break down",
+          "why_wrong": "break down 是故障"
+        }
+      ],
+      "grading": [
+        "是否答出 give out",
+        "give out food",
+        "分发义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Volunteers ____ food to the homeless.",
+      "answer": "gave out",
+      "distractors": [
+        {
+          "word": "distributed",
+          "why_wrong": "语义接近但不够口语"
+        },
+        {
+          "word": "handed out",
+          "why_wrong": "语义接近"
+        },
+        {
+          "word": "broke down",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "gave out",
+        "give out food",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说老师分发了试卷。用 give out 写一句英文。",
+      "answer": "The teacher gave out the exam papers.",
+      "distractors": [],
+      "grading": [
+        "gave out",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「发动机在半山腰熄火了。」机器停止运转，用哪个短语？",
+      "answer": "give out",
+      "distractors": [
+        {
+          "word": "break down",
+          "why_wrong": "break down 多指车辆抛锚"
+        },
+        {
+          "word": "hand out",
+          "why_wrong": "hand out 是分发"
+        },
+        {
+          "word": "distribute",
+          "why_wrong": "distribute 是分发"
+        }
+      ],
+      "grading": [
+        "是否答出 give out",
+        "gave out",
+        "失灵义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The engine ____ halfway up the hill.",
+      "answer": "gave out",
+      "distractors": [
+        {
+          "word": "broke down",
+          "why_wrong": "语义接近但搭配稍弱"
+        },
+        {
+          "word": "handed out",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "distributed",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "gave out",
+        "the engine gave out",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说三天后我们的补给用完了。用 give out 写一句英文。",
+      "answer": "Our supplies gave out after three days.",
+      "distractors": [],
+      "grading": [
+        "gave out",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

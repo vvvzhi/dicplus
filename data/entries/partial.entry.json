@@ -1,0 +1,163 @@
+{
+  "headword": "partial",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈpɑːʃl/",
+    "amE": "/ˈpɑːrʃl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "whole and partial",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "not complete or not including everything",
+      "definition_zh": "部分的、不完整的（只包含一部分）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a partial answer",
+          "partial payment",
+          "partial success"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We only received a partial payment.",
+          "zh": "我们只收到了一部分付款。",
+          "context": "商务"
+        },
+        {
+          "en": "The partial success encouraged the team.",
+          "zh": "部分成功鼓舞了团队。",
+          "context": "项目"
+        }
+      ],
+      "chunks": [
+        "a partial answer",
+        "partial payment",
+        "partial success"
+      ],
+      "translation_type": "近义词",
+      "note": "partial 是「部分的」，反义 entire。a partial answer 是「不完整的答案」。",
+      "memory": {
+        "core_image": "一块拼图缺了几片，图画只露出大半。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "supporting one side more than another",
+      "definition_zh": "偏袒的、有偏见的（偏向一方）",
+      "register": [
+        "贬"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a partial judge",
+          "be partial to",
+          "partial treatment"
+        ]
+      },
+      "examples": [
+        {
+          "en": "A judge must not be partial to either side.",
+          "zh": "法官不能偏袒任何一方。",
+          "context": "法律"
+        },
+        {
+          "en": "She is partial to sweet coffee.",
+          "zh": "她偏爱甜咖啡。",
+          "context": "饮食"
+        }
+      ],
+      "chunks": [
+        "a partial judge",
+        "be partial to",
+        "partial treatment"
+      ],
+      "translation_type": "近义词",
+      "note": "be partial to sth 是「偏爱某物」，不带贬义；形容裁判、法官「偏袒」时带贬义，反义 fair。",
+      "memory": {
+        "core_image": "裁判把哨子吹向一边，另一队举手抗议。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一块蛋糕只被切走一角，剩下的还在盘里。",
+    "mnemonic": {
+      "text": "part（部分）+ -ial（……的）→ 只占一部分。数量上不完整（s1），立场上偏向一边（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "incomplete",
+        "biased",
+        "one-sided"
+      ],
+      "antonyms": [
+        "entire",
+        "complete",
+        "fair"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "partially",
+        "partiality"
+      ],
+      "root_affix": "拉丁 partialis，pars（部分）"
+    },
+    "contrast": [
+      {
+        "with": "entire",
+        "sense_id": "s1",
+        "distinction": "partial 是「部分的」，entire 是「全部的」，正好相反。a partial answer / the entire answer。",
+        "l1_interference": "*We only received a partial payment, not the entire amount.*（想说部分）-> We only received a partial payment, not the entire amount."
+      },
+      {
+        "with": "whole",
+        "sense_id": "s1",
+        "distinction": "partial 是「不完整」，whole 是「整个的」。a partial report / the whole report。",
+        "l1_interference": "*The partial report covers every chapter, unlike the summary.*（想说完整）-> The whole report covers every chapter, unlike the summary."
+      },
+      {
+        "with": "fair",
+        "sense_id": "s2",
+        "distinction": "partial 形容裁判「偏袒一方」，fair 是「公平的」，正好相反。a partial judge / a fair judge。",
+        "l1_interference": "*A fair judge must not favour either side.*（想说不偏袒）-> A judge must not be partial to either side."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(3+1+3+2+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/partial"
+    ],
+    "uncertain_fields": []
+  }
+}

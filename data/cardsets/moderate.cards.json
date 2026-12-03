@@ -1,0 +1,136 @@
+{
+  "headword": "moderate",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「适度运动对心脏有好处。」程度适中、不过分，用哪个形容词？",
+      "answer": "moderate",
+      "distractors": [
+        {
+          "word": "extreme",
+          "why_wrong": "extreme 是极端的"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "severe 是严重的"
+        },
+        {
+          "word": "reduce",
+          "why_wrong": "reduce 是动词"
+        }
+      ],
+      "grading": [
+        "是否答出 moderate",
+        "moderate exercise",
+        "适度义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ exercise is good for the heart.",
+      "answer": "Moderate",
+      "distractors": [
+        {
+          "word": "Extreme",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "Severe",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "Reduce",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "Moderate",
+        "moderate exercise",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她在这个问题上持温和观点。用 moderate 写一句英文。",
+      "answer": "She holds moderate views on the issue.",
+      "distractors": [],
+      "grading": [
+        "moderate views",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他试图缓和高涨的双方紧张关系。」让强度降下来，用哪个动词？",
+      "answer": "moderate",
+      "distractors": [
+        {
+          "word": "reduce",
+          "why_wrong": "reduce 偏数量减少"
+        },
+        {
+          "word": "extreme",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "是否答出 moderate",
+        "moderate the tension",
+        "缓和义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He tried to ____ the tension between the two sides.",
+      "answer": "moderate",
+      "distractors": [
+        {
+          "word": "reduce",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "extreme",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "severe",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "moderate",
+        "moderate the tension",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说医生调低了剂量。用 moderate 写一句英文。",
+      "answer": "The doctor moderated the dose.",
+      "distractors": [],
+      "grading": [
+        "moderated the dose",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

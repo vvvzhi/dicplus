@@ -1,0 +1,71 @@
+{
+  "headword": "factual",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这篇文章对事件作了事实性的叙述。」以事实为依据，用哪个形容词？",
+      "answer": "factual",
+      "distractors": [
+        {
+          "word": "true",
+          "why_wrong": "true 强调符合事实"
+        },
+        {
+          "word": "accurate",
+          "why_wrong": "accurate 强调准确"
+        },
+        {
+          "word": "false",
+          "why_wrong": "false 是虚假的"
+        }
+      ],
+      "grading": [
+        "是否答出 factual",
+        "a factual account",
+        "事实义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The article gives a ____ account of the event.",
+      "answer": "factual",
+      "distractors": [
+        {
+          "word": "true",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "accurate",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "false",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "factual",
+        "a factual account",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说我们需要事实信息，不是谣言。用 factual 写一句英文。",
+      "answer": "We need factual information, not rumours.",
+      "distractors": [],
+      "grading": [
+        "factual information",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

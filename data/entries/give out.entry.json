@@ -1,0 +1,193 @@
+{
+  "headword": "give out",
+  "pos_forms": [
+    {
+      "form": "gave out",
+      "tag": "past"
+    },
+    {
+      "form": "given out",
+      "tag": "pp"
+    },
+    {
+      "form": "gives out",
+      "tag": "3sg"
+    },
+    {
+      "form": "giving out",
+      "tag": "ing"
+    },
+    {
+      "form": "gave",
+      "tag": "past"
+    },
+    {
+      "form": "given",
+      "tag": "pp"
+    },
+    {
+      "form": "gives",
+      "tag": "3sg"
+    },
+    {
+      "form": "giving",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌɡɪv ˈaʊt/",
+    "amE": "/ˌɡɪv ˈaʊt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "collecting and giving",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to give something to each person in a group",
+      "definition_zh": "分发（把东西分给一群人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "give out leaflets",
+          "give out forms",
+          "give out food"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Volunteers gave out food to the homeless.",
+          "zh": "志愿者给无家可归者分发食物。",
+          "context": "慈善"
+        },
+        {
+          "en": "The teacher gave out the exam papers.",
+          "zh": "老师分发了试卷。",
+          "context": "学校"
+        }
+      ],
+      "chunks": [
+        "give out leaflets",
+        "give out forms",
+        "give out food"
+      ],
+      "translation_type": "近义词",
+      "note": "give out 是「分发」，和 hand out 基本同义。宾语可放中间：give the forms out。",
+      "memory": {
+        "core_image": "一双手把传单一张张递到路人手里。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "to stop working or to be used up",
+      "definition_zh": "失灵、用完（机器停止运转或供应耗尽）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "the engine gave out",
+          "supplies gave out",
+          "his legs gave out"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The engine gave out halfway up the hill.",
+          "zh": "发动机在半山腰熄火了。",
+          "context": "驾驶"
+        },
+        {
+          "en": "Our supplies gave out after three days.",
+          "zh": "三天后我们的补给用完了。",
+          "context": "探险"
+        }
+      ],
+      "chunks": [
+        "the engine gave out",
+        "supplies gave out",
+        "his legs gave out"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「撑不住、耗尽」，主语常是 engine、supplies、legs。和 break down 都可指机器坏掉。",
+      "memory": {
+        "core_image": "一辆车的仪表盘灯全灭，车停在路边。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一摞传单被分发出去，最后一张也递完了。",
+    "mnemonic": {
+      "text": "give out 有两个方向：把东西发出去（s1），东西发完了、撑不住了（s2）。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "hand out",
+        "distribute",
+        "break down"
+      ],
+      "antonyms": [
+        "collect",
+        "gather",
+        "keep"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "give（给）+ out（向外）"
+    },
+    "contrast": [
+      {
+        "with": "distribute",
+        "sense_id": "s1",
+        "distinction": "give out 更口语，和 hand out 接近；distribute 更正式，强调「按计划分配」。give out food / distribute resources。",
+        "l1_interference": "*The government distributed food to the homeless in an informal way.*（想口语说分发）-> Volunteers gave out food to the homeless."
+      },
+      {
+        "with": "hand out",
+        "sense_id": "s1",
+        "distinction": "give out 和 hand out 基本同义，give out 还可指「用完、失灵」。hand out 只表示「分发」。",
+        "l1_interference": "*The old car handed out on the motorway.*（想说熄火失灵）-> The old car gave out on the motorway."
+      },
+      {
+        "with": "break down",
+        "sense_id": "s2",
+        "distinction": "break down 多指车辆、机器「故障抛锚」，give out 可指机器停转，也可指供应、体力耗尽。the car broke down / supplies gave out。",
+        "l1_interference": "*Our supplies broke down after three days in the desert.*（想说补给耗尽）-> Our supplies gave out after three days in the desert."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+2+3+3+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/give"
+    ],
+    "uncertain_fields": []
+  }
+}

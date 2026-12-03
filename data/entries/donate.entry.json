@@ -1,0 +1,135 @@
+{
+  "headword": "donate",
+  "pos_forms": [
+    {
+      "form": "donated",
+      "tag": "past"
+    },
+    {
+      "form": "donated",
+      "tag": "pp"
+    },
+    {
+      "form": "donates",
+      "tag": "3sg"
+    },
+    {
+      "form": "donating",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dəʊˈneɪt/",
+    "amE": "/ˈdoʊneɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "collecting and giving",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to give money or goods to help a person or organization",
+      "definition_zh": "捐赠、捐献（把钱物给需要的人或机构）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "donate money",
+          "donate to charity",
+          "donate blood"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She donated half her prize money to charity.",
+          "zh": "她把一半奖金捐给了慈善机构。",
+          "context": "慈善"
+        },
+        {
+          "en": "Many people donated blood after the accident.",
+          "zh": "事故发生后许多人献了血。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "donate money",
+        "donate to charity",
+        "donate blood"
+      ],
+      "translation_type": "近义词",
+      "note": "donate 强调「捐赠给公益、慈善」，比 give 正式。donate sth to sth 中 to 不能省。",
+      "memory": {
+        "core_image": "一只手把纸币投进写着「捐款」的透明箱。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一箱衣物被贴上「捐赠」标签，搬上货车。",
+    "mnemonic": {
+      "text": "don（给，同 donor）+ -ate（做）→ 给出去。把钱物无偿给需要的人，就是 donate。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "give",
+        "contribute",
+        "provide"
+      ],
+      "antonyms": [
+        "receive",
+        "take",
+        "keep"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "donation",
+        "donor",
+        "donated"
+      ],
+      "root_affix": "拉丁 donare（给予），donum（礼物）"
+    },
+    "contrast": [
+      {
+        "with": "give",
+        "sense_id": "s1",
+        "distinction": "donate 强调「捐赠给公益、慈善」，比 give 正式；give 最通用。donate to charity / give a gift。",
+        "l1_interference": "*She gave half her prize money to charity.*（想正式说捐赠）-> She donated half her prize money to charity."
+      },
+      {
+        "with": "provide",
+        "sense_id": "s1",
+        "distinction": "donate 是「无偿捐出」，provide 是「提供、供应」，不一定无偿。donate books / provide books for the class。",
+        "l1_interference": "*The company provided old computers to the school as a gift.*（想捐赠）-> The company donated old computers to the school as a gift."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(3+2+2+2+3+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/donate"
+    ],
+    "uncertain_fields": []
+  }
+}
