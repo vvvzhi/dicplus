@@ -1,0 +1,136 @@
+{
+  "headword": "certainty",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我可以确定地说，文件已经发出去了。」介词 with 后面接「确定」的名词形式，用哪个词？",
+      "answer": "certainty",
+      "distractors": [
+        {
+          "word": "certainly",
+          "why_wrong": "certainly 是副词，不能作介词宾语"
+        },
+        {
+          "word": "certain",
+          "why_wrong": "certain 是形容词"
+        },
+        {
+          "word": "doubt",
+          "why_wrong": "doubt 意思相反"
+        }
+      ],
+      "grading": [
+        "是否答出 certainty",
+        "with certainty",
+        "确定义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I can say with ____ that the file was sent.",
+      "answer": "certainty",
+      "distractors": [
+        {
+          "word": "certainly",
+          "why_wrong": "介词后不能用副词"
+        },
+        {
+          "word": "certain",
+          "why_wrong": "形容词不能作介词宾语"
+        },
+        {
+          "word": "doubt",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "certainty",
+        "with certainty",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这个方案能不能成谁也说不准。用 certainty 写一句英文。",
+      "answer": "There is no certainty that the plan will work.",
+      "distractors": [],
+      "grading": [
+        "no certainty that",
+        "同位语从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她所在的队进决赛是板上钉钉的事。」指某件一定发生的事，用哪个名词？",
+      "answer": "certainty",
+      "distractors": [
+        {
+          "word": "possibility",
+          "why_wrong": "possibility 只是有可能"
+        },
+        {
+          "word": "chance",
+          "why_wrong": "chance 带偶然性"
+        },
+        {
+          "word": "doubt",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "是否答出 certainty",
+        "a certainty for",
+        "必然义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Her team is a ____ for the final.",
+      "answer": "certainty",
+      "distractors": [
+        {
+          "word": "possibility",
+          "why_wrong": "语气弱，不是板上钉钉"
+        },
+        {
+          "word": "chance",
+          "why_wrong": "语义偏移"
+        },
+        {
+          "word": "doubt",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "a certainty",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说唯一能确定的是物价还会涨。用 certainty 写一句英文。",
+      "answer": "The only certainty is that prices will rise.",
+      "distractors": [],
+      "grading": [
+        "The only certainty",
+        "表语从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

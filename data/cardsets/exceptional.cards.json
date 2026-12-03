@@ -1,0 +1,136 @@
+{
+  "headword": "exceptional",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她在语言方面天赋出众。」远好于一般水平，用哪个形容词？",
+      "answer": "exceptional",
+      "distractors": [
+        {
+          "word": "average",
+          "why_wrong": "average 是一般水平"
+        },
+        {
+          "word": "typical",
+          "why_wrong": "typical 是典型、常态"
+        },
+        {
+          "word": "common",
+          "why_wrong": "common 是常见"
+        }
+      ],
+      "grading": [
+        "是否答出 exceptional",
+        "exceptional talent",
+        "出众义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She has ____ talent for languages.",
+      "answer": "exceptional",
+      "distractors": [
+        {
+          "word": "average",
+          "why_wrong": "意思相反"
+        },
+        {
+          "word": "typical",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "common",
+          "why_wrong": "common talent 是常见的天赋"
+        }
+      ],
+      "grading": [
+        "exceptional",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这支队伍在决赛中表现非常出色。用 exceptional 写一句英文。",
+      "answer": "The team gave an exceptional performance in the final.",
+      "distractors": [],
+      "grading": [
+        "an exceptional performance",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「在特殊情况下这笔费用可以免除。」可破例的特殊情况，用哪个形容词？",
+      "answer": "exceptional",
+      "distractors": [
+        {
+          "word": "except",
+          "why_wrong": "except 是介词，不能修饰名词"
+        },
+        {
+          "word": "typical",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "common",
+          "why_wrong": "common circumstances 是常见情况"
+        }
+      ],
+      "grading": [
+        "是否答出 exceptional",
+        "exceptional circumstances",
+        "例外义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The fee can be waived in ____ circumstances.",
+      "answer": "exceptional",
+      "distractors": [
+        {
+          "word": "except",
+          "why_wrong": "介词不能作定语"
+        },
+        {
+          "word": "typical",
+          "why_wrong": "意思相反"
+        },
+        {
+          "word": "common",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "exceptional",
+        "固定搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说只有例外情况才允许进入。用 exceptional 写一句英文。",
+      "answer": "Entry is allowed only in exceptional cases.",
+      "distractors": [],
+      "grading": [
+        "in exceptional cases",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

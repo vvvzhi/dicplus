@@ -1,0 +1,187 @@
+{
+  "headword": "increase",
+  "pos_forms": [
+    {
+      "form": "increases",
+      "tag": "3sg"
+    },
+    {
+      "form": "increased",
+      "tag": "past"
+    },
+    {
+      "form": "increased",
+      "tag": "pp"
+    },
+    {
+      "form": "increasing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪnˈkriːs/",
+    "amE": "/ɪnˈkriːs/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "change in quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to become larger in amount, number or degree",
+      "definition_zh": "增加、上升（数量或程度自己变大，不及物）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "prices increase",
+          "increase by ten per cent",
+          "increase sharply"
+        ]
+      },
+      "examples": [
+        {
+          "en": "House prices increased by eight per cent last year.",
+          "zh": "去年房价上涨了百分之八。",
+          "context": "经济"
+        },
+        {
+          "en": "The number of visitors has increased sharply.",
+          "zh": "游客数量急剧上升。",
+          "context": "旅游"
+        }
+      ],
+      "chunks": [
+        "prices increase",
+        "increase by ten per cent",
+        "increase sharply"
+      ],
+      "translation_type": "近义词",
+      "note": "不及物的 increase 是「自己变大」（prices increased），后接 by 表幅度、to 表终点。要让别的东西变大得用及物的 raise（raise prices），这两个词方向不同，不能互换。",
+      "memory": {
+        "core_image": "温度计里的水银柱一路往上爬。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a rise in the amount, number or degree of something",
+      "definition_zh": "增长、上涨（名词，指涨幅本身）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a sharp increase in",
+          "an increase of ten per cent",
+          "on the increase"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There has been a sharp increase in reports of theft.",
+          "zh": "盗窃报案数量大幅上升。",
+          "context": "新闻"
+        },
+        {
+          "en": "We are seeing an increase of about twenty cases a week.",
+          "zh": "我们每周大约多出二十例。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "a sharp increase in",
+        "an increase of ten per cent",
+        "on the increase"
+      ],
+      "translation_type": "近义词",
+      "note": "名词多与 in 搭配表「哪方面增长」（an increase in sales），与 of 搭配表幅度（an increase of ten per cent）。重音也跟着变：动词在第二音节，名词在第一音节。",
+      "memory": {
+        "core_image": "折线图的末端翘起来，标着向上的箭头。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一根柱状图的柱子，比上个月高出一截。",
+    "mnemonic": {
+      "text": "in-（向内、向上）+ crescere（生长，同 crescent 弯月、create）→ 往上长。同根词还有 concrete（长在一起）、recruit（新长出来的兵）。记住「往上长」这一个画面，动词和名词两个义项就都通了。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "rise",
+        "grow",
+        "go up"
+      ],
+      "antonyms": [
+        "decrease",
+        "decline",
+        "reduce"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "increasing",
+        "increasingly",
+        "increment"
+      ],
+      "root_affix": "拉丁 increscere（往上长）"
+    },
+    "contrast": [
+      {
+        "with": "raise",
+        "sense_id": "s1",
+        "distinction": "increase 不及物，是「自己变大」（prices increased）；raise 及物，是「把别的东西抬高」（raise prices），必须有宾语。中文「提高」两个字都能翻，所以 *Prices raised* 是最常见的错。",
+        "l1_interference": "*Prices raised by eight per cent last year.*（价格自己上涨）-> Prices increased by eight per cent last year."
+      },
+      {
+        "with": "reduce",
+        "sense_id": "s1",
+        "distinction": "increase 是往上走，reduce 是往下调，方向相反，且 reduce 及物（reduce costs）。写报告时数据方向说反，整段结论就废了，所以这两个词必须配着记。",
+        "l1_interference": "*We need to increase our costs before the audit.*（想说要削减成本）-> We need to reduce our costs before the audit."
+      },
+      {
+        "with": "gain",
+        "sense_id": "s2",
+        "distinction": "an increase 是中性的「涨幅」，谁涨的都行；a gain 强调「多得到的好处」，常与 profit、weight 搭配（a gain in weight）。说「销量上升」用 an increase in sales，说「净赚」用 a gain。",
+        "l1_interference": "*The company reported a sharp gain in sales volume.*（只说销量上升）-> The company reported a sharp increase in sales volume."
+      },
+      {
+        "with": "decline",
+        "sense_id": "s1",
+        "distinction": "decline 是「下降、衰退」，和 increase 是同一根轴的两端。decline 还能表示「婉拒」（decline an offer），increase 没有这层意思，别把两个词的范围搞混。",
+        "l1_interference": "*Sales increased sharply last quarter, falling by a third.*（想说下降）-> Sales declined sharply last quarter, falling by a third."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+2+3+2+5+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/increase"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "increase",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「去年房价上涨了百分之八。」数量自己变大、不带宾语，用哪个动词？",
+      "answer": "increased",
+      "distractors": [
+        {
+          "word": "raised",
+          "why_wrong": "raise 及物，必须有宾语"
+        },
+        {
+          "word": "rose",
+          "why_wrong": "rise 也可，但此处考 increase 的搭配"
+        },
+        {
+          "word": "gained",
+          "why_wrong": "gain 强调获得好处"
+        }
+      ],
+      "grading": [
+        "是否答出 increased",
+        "increase by",
+        "上升义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "House prices ____ by eight per cent last year.",
+      "answer": "increased",
+      "distractors": [
+        {
+          "word": "raised",
+          "why_wrong": "raise 需要宾语"
+        },
+        {
+          "word": "gained",
+          "why_wrong": "语义偏移"
+        },
+        {
+          "word": "reduced",
+          "why_wrong": "方向相反"
+        }
+      ],
+      "grading": [
+        "increased",
+        "不及物用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说游客数量急剧上升。用 increase 写一句英文。",
+      "answer": "The number of visitors has increased sharply.",
+      "distractors": [],
+      "grading": [
+        "has increased sharply",
+        "现在完成时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「盗窃报案数量大幅上升。」指涨幅本身的名词，用哪个词？",
+      "answer": "increase",
+      "distractors": [
+        {
+          "word": "gain",
+          "why_wrong": "gain 强调多得到的好处"
+        },
+        {
+          "word": "raise",
+          "why_wrong": "raise 多指加薪"
+        },
+        {
+          "word": "growth",
+          "why_wrong": "growth 侧重成长过程"
+        }
+      ],
+      "grading": [
+        "是否答出 increase",
+        "a sharp increase in",
+        "涨幅义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "There has been a sharp ____ in reports of theft.",
+      "answer": "increase",
+      "distractors": [
+        {
+          "word": "gain",
+          "why_wrong": "语义偏移"
+        },
+        {
+          "word": "raise",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "growth",
+          "why_wrong": "此处习惯用 increase"
+        }
+      ],
+      "grading": [
+        "increase",
+        "a sharp increase in",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说每周大约多出二十例。用 an increase of 写一句英文。",
+      "answer": "We are seeing an increase of about twenty cases a week.",
+      "distractors": [],
+      "grading": [
+        "an increase of",
+        "现在进行时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

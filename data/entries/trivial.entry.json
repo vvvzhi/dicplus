@@ -1,0 +1,167 @@
+{
+  "headword": "trivial",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈtrɪviəl/",
+    "amE": "/ˈtrɪviəl/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "of little value or importance, so it is not worth much attention",
+      "definition_zh": "琐碎的、无足轻重的（小到不值得花心思）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a trivial matter",
+          "trivial details",
+          "far from trivial"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Do not waste the meeting on trivial details.",
+          "zh": "别把会议时间浪费在琐碎细节上。",
+          "context": "工作"
+        },
+        {
+          "en": "What looks trivial in the contract can cost you later.",
+          "zh": "合同里看着不起眼的地方，日后可能让你吃亏。",
+          "context": "法律"
+        }
+      ],
+      "chunks": [
+        "a trivial matter",
+        "trivial details",
+        "far from trivial"
+      ],
+      "translation_type": "近义词",
+      "note": "trivial 带明显的贬义色彩——不只是「不重要」，还暗示「不值得讨论」。说一件事不重要用 not important 更中性；说对方关心的事 trivial，等于在贬低他。",
+      "memory": {
+        "core_image": "会议桌上一堆便签，全是无关紧要的小事。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "used in mathematics for the simplest case, which needs no real work to solve",
+      "definition_zh": "（数学术语）平凡的、显然的（最简情形，不需真正求解）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "the trivial solution",
+          "a trivial case"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Setting x to zero gives the trivial solution.",
+          "zh": "让 x 等于零得到的是平凡解。",
+          "context": "数学"
+        },
+        {
+          "en": "We ignore the trivial case and focus on the general one.",
+          "zh": "我们跳过平凡情形，直接看一般情形。",
+          "context": "论文"
+        }
+      ],
+      "chunks": [
+        "the trivial solution",
+        "a trivial case"
+      ],
+      "translation_type": "无对应词",
+      "note": "这一义项是数学行话，中文译作「平凡的」，跟「不重要」不是一回事：平凡解是真实存在的最简解，只是没有研究价值。论文里看到 trivial 别按日常义理解成「没意义的」。",
+      "memory": {
+        "core_image": "方程两边的未知数全部取零，一眼就成立。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "地上几粒沙子，没人会弯腰去捡。",
+    "mnemonic": {
+      "text": "trivial 出自拉丁 trivium——三条路交汇的地方，也就是街口。街口聊的都是家长里短，于是这个词从中世纪起就带上了「街头闲话、不值一提」的味道，一路沿用至今。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "unimportant",
+        "minor",
+        "insignificant"
+      ],
+      "antonyms": [
+        "crucial",
+        "important",
+        "serious"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "trivially",
+        "triviality"
+      ],
+      "root_affix": "拉丁 trivium（三岔路口）"
+    },
+    "contrast": [
+      {
+        "with": "unimportant",
+        "sense_id": "s1",
+        "distinction": "unimportant 只是「分量轻」，是中性的判断；trivial 还多一层「不值得花心思」的贬义。写报告说 a relatively unimportant detail 很稳，说 a trivial detail 就带上了不耐烦。",
+        "l1_interference": "*The client raised a trivial point, so we will answer it carefully.*（想中性地说「不太重要的点」）-> The client raised a relatively unimportant point, so we will answer it carefully."
+      },
+      {
+        "with": "minor",
+        "sense_id": "s1",
+        "distinction": "minor 是同类里分量轻、不严重，常修饰伤、病、改动（a minor injury）；trivial 说的是「琐碎到不值得管」，只用于事情和细节，不用于伤情。轻伤是 a minor injury，不是 *a trivial injury*。",
+        "l1_interference": "*He suffered trivial injuries in the crash.*（说轻伤）-> He suffered minor injuries in the crash."
+      },
+      {
+        "with": "crucial",
+        "sense_id": "s1",
+        "distinction": "crucial 是「决定成败的关键」，trivial 是「小到不值得管」，正好是同一判断的两端。far from trivial 是常见搭配，意思是「绝不是小事」，用来纠正别人低估某件事。",
+        "l1_interference": "*This decision is trivial to our future.*（想说至关重要）-> This decision is crucial to our future."
+      },
+      {
+        "with": "important",
+        "sense_id": "s2",
+        "distinction": "数学里的 trivial 是「最简情形、无需真正求解」的术语（the trivial solution），跟重要性无关；日常的 important 说的是影响大小。把术语 trivial 读成「不重要」，会漏掉它其实是一个正经解。",
+        "l1_interference": "*The paper only studies an important solution, so it is not serious.*（把 trivial solution 误读成「重要的解」）-> The paper only studies the trivial solution, so the real problem is still open."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.66,
+      "initial_difficulty": 3.85,
+      "derivation": "mean=(4+1+4+4+3+3)/6=3.17 → D0=1+0.9×3.17=3.85；S0=2.5×e^(-0.35×1.17)=1.66d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/trivial"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -5,7 +5,10 @@
     "brE": "/ˈrɑː.ðər/",
     "amE": "/ˈræð.ɚ/"
   },
-  "frequency": { "band": "top1000", "cefr": "B1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
   "semantic_field": "degree and intensity",
   "senses": [
     {
@@ -14,9 +17,15 @@
       "is_prototype": true,
       "definition_en": "to a fairly large degree, often when something is surprising or unwelcome",
       "definition_zh": "相当、有点（程度偏高，常带意外或不满）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["rather + 形容词", "rather a + 形容词 + 名词", "rather too + 形容词"]
+        "colligation": [
+          "rather + 形容词",
+          "rather a + 形容词 + 名词",
+          "rather too + 形容词"
+        ]
       },
       "examples": [
         {
@@ -30,7 +39,12 @@
           "context": "办公室"
         }
       ],
-      "chunks": ["rather long", "rather cold", "rather a good idea", "rather too late"],
+      "chunks": [
+        "rather long",
+        "rather cold",
+        "rather a good idea",
+        "rather too late"
+      ],
       "translation_type": "近义词",
       "note": "rather 与 quite 都能译「相当」，但 rather 常暗示说话人不太满意或有点意外：rather cold 是「偏冷、我不太喜欢」。要中性地说「挺冷」用 quite cold 或 pretty cold。另外 rather 可直接加比较级（rather better），quite 不能。"
     },
@@ -40,9 +54,15 @@
       "is_prototype": false,
       "definition_en": "used with would to express preference",
       "definition_zh": "（would rather）宁愿、更想",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["would rather do sth", "would rather do A than do B", "would rather sb did sth"]
+        "colligation": [
+          "would rather do sth",
+          "would rather do A than do B",
+          "would rather sb did sth"
+        ]
       },
       "examples": [
         {
@@ -56,7 +76,12 @@
           "context": "电话里"
         }
       ],
-      "chunks": ["would rather", "rather than", "would rather not", "I'd rather you didn't"],
+      "chunks": [
+        "would rather",
+        "rather than",
+        "would rather not",
+        "I'd rather you didn't"
+      ],
       "translation_type": "近义词",
       "note": "would rather 后面跟动词原形，不加 to：*I'd rather to stay* 是错的。比较结构是 would rather do A than do B——than 后面也是原形，不是 to do。中文「宁愿……也不愿……」是两个分句，英文是一个 than 结构。"
     }
@@ -69,8 +94,17 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["fairly", "quite", "pretty", "preferably"],
-      "antonyms": ["slightly", "hardly", "very"],
+      "synonyms": [
+        "fairly",
+        "quite",
+        "pretty",
+        "preferably"
+      ],
+      "antonyms": [
+        "slightly",
+        "hardly",
+        "very"
+      ],
       "hyponyms": [],
       "derivatives": [],
       "root_affix": "古英语 hraþor「更快地」，是 rathe「早的」的比较级，后引申为「更愿意」"
@@ -99,6 +133,12 @@
         "sense_id": "s1",
         "distinction": "fairly 是中性偏保守的评价（fairly good = 还算好），常用来避免把话说满；rather 常带不满或意外。想留余地用 fairly，想表达勉强接受用 rather。",
         "l1_interference": "*The room is rather clean.* （想客观评价）→ The room is fairly clean."
+      },
+      {
+        "with": "slightly",
+        "sense_id": "s1",
+        "distinction": "rather 表示程度偏高，常带意外或不满（rather expensive 有点太贵了）；slightly 表示程度很低，感情中性。换成 rather，语气就从「略贵」变成「挺贵的」。",
+        "l1_interference": "*The hotel was slightly expensive, so we looked elsewhere.*（想说不便宜）-> The hotel was rather expensive, so we looked elsewhere."
       }
     ],
     "difficulty": {
@@ -111,7 +151,7 @@
     },
     "srs_seed": {
       "initial_stability": 1.39,
-      "initial_difficulty": 4.30,
+      "initial_difficulty": 4.3,
       "derivation": "mean=(2+4+3+4+5+4)/6=3.67 → D0=1+0.9×3.67=4.30；S0=2.5×e^(-0.35×(3.67-2))=1.39d"
     }
   },

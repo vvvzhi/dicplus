@@ -1,7 +1,7 @@
 {
   "description": "批次注册中心。tools/ 下每份词表都必须在这里登记；CI 与 sample-all 只认这份清单，新增一批 = 加一行 + 加一份词表文件，不再手改 ci.yml。",
   "version": 1,
-  "currentBatch": 103,
+  "currentBatch": 104,
   "lists": [
     {
       "id": "sample50",
@@ -1299,6 +1299,19 @@
         "钟点与宽慰",
         "强弱与账目",
         "肯定与轻重"
+      ]
+    },
+    {
+      "id": "batch104",
+      "file": "tools/batch104.json",
+      "kind": "extension",
+      "batch": 104,
+      "words": 9,
+      "dimensions": [
+        "确定与评价",
+        "移走与缝补",
+        "尺寸与程度",
+        "增减与姿态"
       ]
     }
   ]

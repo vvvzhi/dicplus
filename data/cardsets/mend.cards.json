@@ -1,0 +1,136 @@
+{
+  "headword": "mend",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她五分钟就把他袜子上的洞补好了。」用针线补布上的洞，用哪个动词？",
+      "answer": "mended",
+      "distractors": [
+        {
+          "word": "repaired",
+          "why_wrong": "repair 用于机器、建筑"
+        },
+        {
+          "word": "fixed",
+          "why_wrong": "fix 更泛，此处要专指针线活"
+        },
+        {
+          "word": "darned",
+          "why_wrong": "darn 是其中一种织补针法"
+        }
+      ],
+      "grading": [
+        "是否答出 mended",
+        "mend a sock",
+        "缝补义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ the hole in his sock in five minutes.",
+      "answer": "mended",
+      "distractors": [
+        {
+          "word": "repaired",
+          "why_wrong": "repair 不用于衣物破洞"
+        },
+        {
+          "word": "fixed",
+          "why_wrong": "语域不符"
+        },
+        {
+          "word": "cured",
+          "why_wrong": "cure 是治愈，不用于衣物"
+        }
+      ],
+      "grading": [
+        "mended",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说得趁这个口子还没变大补上。用 mend 写一句英文。",
+      "answer": "I need to mend this tear before it gets worse.",
+      "distractors": [],
+      "grading": [
+        "mend this tear",
+        "before 从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「医生说骨头长得不错。」伤口、骨头自己愈合，用哪个动词？",
+      "answer": "mending",
+      "distractors": [
+        {
+          "word": "repairing",
+          "why_wrong": "repair 不用于骨头自己长好"
+        },
+        {
+          "word": "fixing",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "treating",
+          "why_wrong": "treat 是治疗，不是自愈"
+        }
+      ],
+      "grading": [
+        "是否答出 mending",
+        "the bone is mending",
+        "愈合义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The bone is ____ nicely, the doctor said.",
+      "answer": "mending",
+      "distractors": [
+        {
+          "word": "repairing",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "treating",
+          "why_wrong": "treat 需要宾语，是医生做的"
+        },
+        {
+          "word": "curing",
+          "why_wrong": "cure 需要宾语"
+        }
+      ],
+      "grading": [
+        "mending",
+        "不及物用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她的手腕六周才长好。用 mend 写一句英文。",
+      "answer": "Her wrist took six weeks to mend.",
+      "distractors": [],
+      "grading": [
+        "took six weeks to mend",
+        "不定式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "trivial",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「别把会议时间浪费在琐碎细节上。」小到不值得花心思，用哪个形容词？",
+      "answer": "trivial",
+      "distractors": [
+        {
+          "word": "minor",
+          "why_wrong": "minor 多修饰伤、病、改动"
+        },
+        {
+          "word": "unimportant",
+          "why_wrong": "unimportant 中性，不带「不值得」"
+        },
+        {
+          "word": "crucial",
+          "why_wrong": "意思相反"
+        }
+      ],
+      "grading": [
+        "是否答出 trivial",
+        "trivial details",
+        "琐碎义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Do not waste the meeting on ____ details.",
+      "answer": "trivial",
+      "distractors": [
+        {
+          "word": "minor",
+          "why_wrong": "此处强调不值一提"
+        },
+        {
+          "word": "crucial",
+          "why_wrong": "意思相反"
+        },
+        {
+          "word": "serious",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "trivial",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这不是小事，会影响整个项目。用 far from trivial 写一句英文。",
+      "answer": "This is far from trivial; it could affect the whole project.",
+      "distractors": [],
+      "grading": [
+        "far from trivial",
+        "分号连接",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「让 x 等于零得到的是平凡解。」数学里最简情形、无需真正求解，用哪个形容词？",
+      "answer": "trivial",
+      "distractors": [
+        {
+          "word": "important",
+          "why_wrong": "数学术语里不表示重要性"
+        },
+        {
+          "word": "minor",
+          "why_wrong": "minor 不是数学术语"
+        },
+        {
+          "word": "unimportant",
+          "why_wrong": "不是这个术语的译法"
+        }
+      ],
+      "grading": [
+        "是否答出 trivial",
+        "trivial solution",
+        "术语义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Setting x to zero gives the ____ solution.",
+      "answer": "trivial",
+      "distractors": [
+        {
+          "word": "important",
+          "why_wrong": "术语不这么搭配"
+        },
+        {
+          "word": "minor",
+          "why_wrong": "术语不这么搭配"
+        },
+        {
+          "word": "general",
+          "why_wrong": "general solution 是一般解"
+        }
+      ],
+      "grading": [
+        "trivial solution",
+        "术语搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：论文里说跳过平凡情形，直接看一般情形。用 trivial 写一句英文。",
+      "answer": "We ignore the trivial case and focus on the general one.",
+      "distractors": [],
+      "grading": [
+        "the trivial case",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

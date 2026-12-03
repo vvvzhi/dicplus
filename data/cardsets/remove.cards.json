@@ -1,0 +1,201 @@
+{
+  "headword": "remove",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「进门前请脱鞋。」告示里正式说「把鞋从脚上弄走」，用哪个动词？",
+      "answer": "remove",
+      "distractors": [
+        {
+          "word": "take",
+          "why_wrong": "take 要配 away，且更口语"
+        },
+        {
+          "word": "put",
+          "why_wrong": "put 是把东西放上去"
+        },
+        {
+          "word": "carry",
+          "why_wrong": "carry 是带着走"
+        }
+      ],
+      "grading": [
+        "是否答出 remove",
+        "remove your shoes",
+        "移开义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Please ____ your shoes before entering.",
+      "answer": "remove",
+      "distractors": [
+        {
+          "word": "put",
+          "why_wrong": "方向相反"
+        },
+        {
+          "word": "carry",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "take",
+          "why_wrong": "此处要接 off 才成立"
+        }
+      ],
+      "grading": [
+        "remove",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说说明书要求使用前取下盖子。用 remove 写一句英文。",
+      "answer": "Remove the lid from the box before use.",
+      "distractors": [],
+      "grading": [
+        "Remove the lid from",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「进入大厅请脱帽。」礼仪告示里正式说脱下衣物，用哪个动词？",
+      "answer": "remove",
+      "distractors": [
+        {
+          "word": "take",
+          "why_wrong": "口语要说 take off"
+        },
+        {
+          "word": "put",
+          "why_wrong": "方向相反"
+        },
+        {
+          "word": "wear",
+          "why_wrong": "wear 是穿着"
+        }
+      ],
+      "grading": [
+        "是否答出 remove",
+        "remove their hats",
+        "脱下义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Visitors are asked to ____ their hats inside the hall.",
+      "answer": "remove",
+      "distractors": [
+        {
+          "word": "put",
+          "why_wrong": "方向相反"
+        },
+        {
+          "word": "wear",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "carry",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "remove",
+        "被动结构",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他脱下外套，挂在门边。用 remove 写一句英文。",
+      "answer": "He removed his jacket and hung it by the door.",
+      "distractors": [],
+      "grading": [
+        "removed his jacket",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「审计之后，那名经理被免职了。」制度性免职用哪个动词？",
+      "answer": "removed",
+      "distractors": [
+        {
+          "word": "fired",
+          "why_wrong": "fire 更口语，公文里偏随意"
+        },
+        {
+          "word": "taken",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "moved",
+          "why_wrong": "move 只是调动位置"
+        }
+      ],
+      "grading": [
+        "是否答出 removed",
+        "removed from his post",
+        "免职义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The manager was ____ from his post after the audit.",
+      "answer": "removed",
+      "distractors": [
+        {
+          "word": "fired",
+          "why_wrong": "此处是正式公文语域"
+        },
+        {
+          "word": "moved",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "taken",
+          "why_wrong": "搭配不成立"
+        }
+      ],
+      "grading": [
+        "removed",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说部长在丑闻之后被免职。用 remove 写一句英文。",
+      "answer": "The minister was removed from office after the scandal.",
+      "distractors": [],
+      "grading": [
+        "removed from office",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

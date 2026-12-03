@@ -1,0 +1,71 @@
+{
+  "headword": "slightly",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「第二个版本稍微便宜一点。」差一点点、程度很轻，用哪个副词？",
+      "answer": "slightly",
+      "distractors": [
+        {
+          "word": "quite",
+          "why_wrong": "quite 是相当，程度高得多"
+        },
+        {
+          "word": "extremely",
+          "why_wrong": "extremely 是到顶"
+        },
+        {
+          "word": "rather",
+          "why_wrong": "rather 程度偏高，还带不满"
+        }
+      ],
+      "grading": [
+        "是否答出 slightly",
+        "slightly cheaper",
+        "略微义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The second version is ____ cheaper.",
+      "answer": "slightly",
+      "distractors": [
+        {
+          "word": "quite",
+          "why_wrong": "quite 不修饰比较级"
+        },
+        {
+          "word": "extremely",
+          "why_wrong": "程度过强"
+        },
+        {
+          "word": "rather",
+          "why_wrong": "程度偏高"
+        }
+      ],
+      "grading": [
+        "slightly",
+        "修饰比较级",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他比其他人到得稍晚一点。用 slightly 写一句英文。",
+      "answer": "He arrived slightly later than the others.",
+      "distractors": [],
+      "grading": [
+        "slightly later than",
+        "比较级",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

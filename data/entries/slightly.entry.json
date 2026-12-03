@@ -1,0 +1,119 @@
+{
+  "headword": "slightly",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈslaɪtli/",
+    "amE": "/ˈslaɪtli/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "degree and intensity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "a little; used to say that something is true only to a small degree",
+      "definition_zh": "稍微、略微（程度很小，只差一点点）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "slightly different",
+          "slightly higher",
+          "slightly later"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The second version is slightly cheaper.",
+          "zh": "第二个版本稍微便宜一点。",
+          "context": "购物"
+        },
+        {
+          "en": "He arrived slightly later than the others.",
+          "zh": "他比其他人到得稍晚一点。",
+          "context": "会议"
+        }
+      ],
+      "chunks": [
+        "slightly different",
+        "slightly higher",
+        "slightly later"
+      ],
+      "translation_type": "近义词",
+      "note": "slightly 几乎只修饰比较级和「不同、变化」类形容词（slightly different, slightly higher），程度很轻。修饰原级形容词不自然：*slightly big* 应说 a little big。",
+      "memory": {
+        "core_image": "两杯水并排，左边那杯高出一点点。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "尺子上两毫米的差距，被红笔圈出来。",
+    "mnemonic": {
+      "text": "slight（轻微的）+ -ly（副词后缀）→ 轻微地。它的搭配范围很窄，基本只跟比较级和「不同」类词走：slightly better、slightly different。记住这个固定搭档，就不会写出 *slightly good*。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "a little",
+        "marginally"
+      ],
+      "antonyms": [
+        "extremely",
+        "greatly"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "slight",
+        "slightest"
+      ],
+      "root_affix": "slight（轻微的）+ -ly"
+    },
+    "contrast": [
+      {
+        "with": "quite",
+        "sense_id": "s1",
+        "distinction": "slightly 是「差一点点」，quite 是「相当」，程度差了好几级：slightly better 只略好一点，quite good 是挺好。中文「还行」「有点」分不清这两档，英文里差一级就是差一级。",
+        "l1_interference": "*The second version is quite cheaper.*（想说只便宜一点）-> The second version is slightly cheaper."
+      },
+      {
+        "with": "rather",
+        "sense_id": "s1",
+        "distinction": "rather 表示程度偏高，常带意外或不满（rather expensive 有点太贵了）；slightly 表示程度很低，感情中性。把 slightly 换成 rather，语气就从「略贵」变成「挺贵的」。",
+        "l1_interference": "*The hotel was slightly expensive, so we looked elsewhere.*（想说不便宜）-> The hotel was rather expensive, so we looked elsewhere."
+      },
+      {
+        "with": "extremely",
+        "sense_id": "s1",
+        "distinction": "extremely 是程度到顶（extremely difficult），slightly 是程度极低（slightly difficult），正好是两个极端。写数据报告时这一对最容易写反，结论会完全颠倒。",
+        "l1_interference": "*The two results were extremely different, almost identical.*（想说几乎一样）-> The two results were slightly different, almost identical."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+1+4+2+4+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "headword": "mend",
+  "pos_forms": [
+    {
+      "form": "mends",
+      "tag": "3sg"
+    },
+    {
+      "form": "mended",
+      "tag": "past"
+    },
+    {
+      "form": "mended",
+      "tag": "pp"
+    },
+    {
+      "form": "mending",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/mend/",
+    "amE": "/mend/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "repair and maintenance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to repair a hole or a tear in cloth with a needle and thread",
+      "definition_zh": "缝补、补（用针线把布或衣物上的破洞补好）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "mend a sock",
+          "mend the tear",
+          "have sth mended"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She mended the hole in his sock in five minutes.",
+          "zh": "她五分钟就把他袜子上的洞补好了。",
+          "context": "家务"
+        },
+        {
+          "en": "I need to mend this tear before it gets worse.",
+          "zh": "我得趁这个口子还没变大补上。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "mend a sock",
+        "mend the tear",
+        "have sth mended"
+      ],
+      "translation_type": "近义词",
+      "note": "mend 专指针线活：袜子、衣服、窗帘上的破洞。修机器、修水管用 repair 或 fix，不说 *mend the car*。英式英语里 mend 还指「伤口愈合」，美式多用 heal。",
+      "memory": {
+        "core_image": "一盏台灯下，针线在袜子上走了一圈。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to become healthy again, especially a broken bone or a wound",
+      "definition_zh": "（伤口、骨头）愈合、长好",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "the bone is mending",
+          "mend well",
+          "mend slowly"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The bone is mending nicely, the doctor said.",
+          "zh": "医生说骨头长得不错。",
+          "context": "就医"
+        },
+        {
+          "en": "Her wrist took six weeks to mend.",
+          "zh": "她的手腕六周才长好。",
+          "context": "康复"
+        }
+      ],
+      "chunks": [
+        "the bone is mending",
+        "mend well",
+        "mend slowly"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项不及物，主语是伤口或骨头本身，「自己长好」。英式英语常用 mend，美式英语更常说 heal；说「医生治好我」不能用 mend，那是 treat 或 cure。",
+      "memory": {
+        "core_image": "X 光片上，裂缝边缘慢慢合拢。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一只补过三次的袜子，脚后跟有一圈细密的针脚。",
+    "mnemonic": {
+      "text": "mend 是古英语 menden 的短化形，本来就和「修补」同义，跟 amend（修正）是同一个词根。它的用法范围窄得很清楚：布上的洞、身上的伤——都是「原本连在一起的东西重新连上」。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "repair",
+        "patch",
+        "fix"
+      ],
+      "antonyms": [
+        "tear",
+        "break"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "mending",
+        "amendment",
+        "amend"
+      ],
+      "root_affix": "古英语 menden（修补）"
+    },
+    "contrast": [
+      {
+        "with": "repair",
+        "sense_id": "s1",
+        "distinction": "repair 用于机器、建筑、道路这类硬东西（repair the engine）；mend 专用于布和衣物（mend a sock）。中文「修」一个字管所有，所以最容易写出 *mend the car*。",
+        "l1_interference": "*He mended the car himself last weekend.*（修车）-> He repaired the car himself last weekend."
+      },
+      {
+        "with": "fix",
+        "sense_id": "s1",
+        "distinction": "fix 最口语、范围最广，几乎什么都能修（fix the bike, fix the wifi）；mend 只针对布和伤口，语域也偏英式。修拉链说 fix the zip，补袜子说 mend the sock。",
+        "l1_interference": "*Can you mend my laptop? It will not start.*（修电脑）-> Can you fix my laptop? It will not start."
+      },
+      {
+        "with": "darn",
+        "sense_id": "s1",
+        "distinction": "darn 是 mend 的一种具体针法——用交叉线把洞织补起来，常见于袜子；mend 是泛指「补好」。说广义的补衣服用 mend，强调那种织补针法才用 darn。",
+        "l1_interference": "*She darned the tear in his shirt with a simple stitch.*（只做了简单缝补）-> She mended the tear in his shirt with a simple stitch."
+      },
+      {
+        "with": "break",
+        "sense_id": "s2",
+        "distinction": "break 是「断掉」，mend 是断口重新长好，两者是同一过程的两头。骨头断了说 break a bone，长好说 the bone is mending。中文「骨折」和「愈合」是两个词，英文这层对应要靠动词选对。",
+        "l1_interference": "*His leg broke again after the operation.*（想说愈合）-> His leg mended well after the operation."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 3,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(4+3+3+2+4+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/mend"
+    ],
+    "uncertain_fields": []
+  }
+}

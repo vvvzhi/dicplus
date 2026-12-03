@@ -1,0 +1,201 @@
+{
+  "headword": "stand",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她在窗边站了很久。」双脚着地、身体竖直，用哪个动词？",
+      "answer": "stood",
+      "distractors": [
+        {
+          "word": "lay",
+          "why_wrong": "lie 是平躺"
+        },
+        {
+          "word": "sat",
+          "why_wrong": "sit 是坐"
+        },
+        {
+          "word": "stayed",
+          "why_wrong": "stay 是停留，不含姿势"
+        }
+      ],
+      "grading": [
+        "是否答出 stood",
+        "stand by the window",
+        "站立义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ by the window for a long time.",
+      "answer": "stood",
+      "distractors": [
+        {
+          "word": "lay",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "sat",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "stayed",
+          "why_wrong": "stay 强调停留，不指姿势"
+        }
+      ],
+      "grading": [
+        "stood",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说我们排了一小时队。用 stand 写一句英文。",
+      "answer": "We had to stand in line for an hour.",
+      "distractors": [],
+      "grading": [
+        "stand in line",
+        "had to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我受不了楼上的噪音。」口语抱怨、忍受不了，用哪个动词？",
+      "answer": "stand",
+      "distractors": [
+        {
+          "word": "afford",
+          "why_wrong": "afford 说的是钱够不够"
+        },
+        {
+          "word": "bear",
+          "why_wrong": "bear 更正式，此处口语抱怨"
+        },
+        {
+          "word": "hold",
+          "why_wrong": "hold 是拿着、容纳"
+        }
+      ],
+      "grading": [
+        "是否答出 stand",
+        "cannot stand",
+        "忍受义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I cannot ____ the noise from upstairs.",
+      "answer": "stand",
+      "distractors": [
+        {
+          "word": "afford",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "hold",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "sit",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "stand",
+        "cannot stand",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她受不了让人干等。用 stand 写一句英文。",
+      "answer": "She cannot stand being kept waiting.",
+      "distractors": [],
+      "grading": [
+        "cannot stand being",
+        "动名词被动式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「那座老教堂坐落在山顶。」建筑物在某处矗立，用哪个动词？",
+      "answer": "stands",
+      "distractors": [
+        {
+          "word": "sits",
+          "why_wrong": "sit 多用于人的姿势，此处偏书面用 stand"
+        },
+        {
+          "word": "lies",
+          "why_wrong": "lie 要配 in / on，语域不同"
+        },
+        {
+          "word": "stays",
+          "why_wrong": "stay 是停留"
+        }
+      ],
+      "grading": [
+        "是否答出 stands",
+        "stands at the top",
+        "坐落义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The old church ____ at the top of the hill.",
+      "answer": "stands",
+      "distractors": [
+        {
+          "word": "sits",
+          "why_wrong": "此处用书面语 stand 更自然"
+        },
+        {
+          "word": "stays",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "holds",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "stands",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说这栋楼空了好几年了。用 stand 写一句英文。",
+      "answer": "The building has stood empty for years.",
+      "distractors": [],
+      "grading": [
+        "has stood empty",
+        "现在完成时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
