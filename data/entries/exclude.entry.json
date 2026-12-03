@@ -1,0 +1,173 @@
+{
+  "headword": "exclude",
+  "pos_forms": [
+    {
+      "form": "excludes",
+      "tag": "3sg"
+    },
+    {
+      "form": "excluded",
+      "tag": "past"
+    },
+    {
+      "form": "excluded",
+      "tag": "pp"
+    },
+    {
+      "form": "excluding",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ɪkˈskluːd/",
+    "amE": "/ɪkˈskluːd/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "composition and parts",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to deliberately not include someone or something",
+      "definition_zh": "排除在外、不让进入或参加（有意为之）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "exclude sb from",
+          "be excluded from school",
+          "exclude the possibility"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Children under five are excluded from the competition.",
+          "zh": "五岁以下儿童不能参加这项比赛。",
+          "context": "规则"
+        },
+        {
+          "en": "He was excluded from the meeting.",
+          "zh": "他被排除在会议之外。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "exclude sb from",
+        "be excluded from school",
+        "exclude the possibility"
+      ],
+      "translation_type": "近义词",
+      "note": "exclude sb from sth 是「把某人排除在外」，介词用 from，且强调有意为之；「不小心漏掉」是 leave out，不带故意。",
+      "memory": {
+        "core_image": "门在眼前合上，来晚的人被挡在外面。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to decide that something is not possible or not worth considering",
+      "definition_zh": "排除（某种可能）、不予考虑",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "exclude the possibility",
+          "we cannot exclude",
+          "exclude sb from the list"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We cannot exclude the possibility of a delay.",
+          "zh": "我们不能排除延期的可能。",
+          "context": "工作"
+        },
+        {
+          "en": "The police have excluded foul play.",
+          "zh": "警方已排除他杀的可能。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "exclude the possibility",
+        "we cannot exclude",
+        "exclude sb from the list"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项常用于否定：cannot exclude the possibility（不能排除这种可能）。中文「排除」两义都有，英文要看宾语是「人」还是「可能性」。",
+      "memory": {
+        "core_image": "一张可能性清单，其中一项被划掉。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一扇门被关上，把外面的人挡在门外。",
+    "mnemonic": {
+      "text": "ex-（出）+ claudere（关闭，同 close、include）→ 关在门外。include 是关进来，exclude 是关出去，同一个词根，只差前缀方向。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "omit",
+        "bar"
+      ],
+      "antonyms": [
+        "include",
+        "contain"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "exclusion",
+        "exclusive",
+        "excluding"
+      ],
+      "root_affix": "拉丁 excludere（关在外面）"
+    },
+    "contrast": [
+      {
+        "with": "include",
+        "sense_id": "s1",
+        "distinction": "include 是「把……算进来」，exclude 是「挡在外面」，两个方向相反。名单里多一个人用 include，少一个人用 exclude。",
+        "l1_interference": "*They included him from the team after the argument.*（想说排除）-> They excluded him from the team after the argument."
+      },
+      {
+        "with": "include",
+        "sense_id": "s2",
+        "distinction": "include 是「把某种情况考虑进来」，exclude 是「不予考虑、排除」。谈可能性时，include the possibility 和 exclude the possibility 正好对调。",
+        "l1_interference": "*The report included the possibility of a delay, so we ignored it.*（想说排除）-> The report excluded the possibility of a delay, so we ignored it."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 1,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+4+1+4+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/exclude"
+    ],
+    "uncertain_fields": []
+  }
+}

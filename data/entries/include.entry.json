@@ -1,16 +1,31 @@
 {
   "headword": "include",
   "pos_forms": [
-    { "form": "included", "tag": "past" },
-    { "form": "included", "tag": "pp" },
-    { "form": "including", "tag": "ing" },
-    { "form": "includes", "tag": "3sg" }
+    {
+      "form": "included",
+      "tag": "past"
+    },
+    {
+      "form": "included",
+      "tag": "pp"
+    },
+    {
+      "form": "including",
+      "tag": "ing"
+    },
+    {
+      "form": "includes",
+      "tag": "3sg"
+    }
   ],
   "phonetics": {
     "brE": "/ɪnˈkluːd/",
     "amE": "/ɪnˈkluːd/"
   },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "composition and parts",
   "senses": [
     {
@@ -19,10 +34,17 @@
       "is_prototype": true,
       "definition_en": "to have someone or something as one part of a larger group or whole, without mentioning all of the others",
       "definition_zh": "包括、包含（只举其中几项，不穷尽）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["include + 名词", "include sb/sth in sth", "the price includes...", "including + 名词"]
+        "colligation": [
+          "include + 名词",
+          "include sb/sth in sth",
+          "the price includes...",
+          "including + 名词"
+        ]
       },
       "examples": [
         {
@@ -36,7 +58,12 @@
           "context": "球队介绍"
         }
       ],
-      "chunks": ["include sb in sth", "the price includes", "including", "included"],
+      "chunks": [
+        "include sb in sth",
+        "the price includes",
+        "including",
+        "included"
+      ],
       "translation_type": "近义词",
       "note": "include 只列出一部分，言外之意是「还有别的」；这一点与 consist of / comprise 的穷尽列举正相反。所以 *The team includes five players* 句法没错，但读者会期待后面还有「其他人」。中文「包括」可以穷尽也可以不穷尽，这一层英文用词区分，翻译时最容易丢。另一个高频错是 including 的位置：including me（介词，放名词前）与 me included（放名词后）。"
     },
@@ -46,10 +73,16 @@
       "is_prototype": false,
       "definition_en": "to make someone or something part of a group, activity or set",
       "definition_zh": "把……算进去、纳入（include sb in sth）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["include sb in sth", "include sth on a list", "be included in"]
+        "colligation": [
+          "include sb in sth",
+          "include sth on a list",
+          "be included in"
+        ]
       },
       "examples": [
         {
@@ -63,7 +96,11 @@
           "context": "公司通知"
         }
       ],
-      "chunks": ["include sb in sth", "be included in", "include sth on the list"],
+      "chunks": [
+        "include sb in sth",
+        "be included in",
+        "include sth on the list"
+      ],
       "translation_type": "近义词",
       "note": "这一义项的关键是那个 in：把某人「放进」某个范围。中文「把我算上」不带介词，所以 *include me the list* 这种漏 in 的写法很常见。注意与 contain 的分工：contain 是容器里装着（The box contains books），include 是把人放进一项安排里。"
     }
@@ -76,10 +113,24 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["contain", "cover", "take in", "incorporate"],
-      "antonyms": ["exclude", "leave out", "omit"],
+      "synonyms": [
+        "contain",
+        "cover",
+        "take in",
+        "incorporate"
+      ],
+      "antonyms": [
+        "exclude",
+        "leave out",
+        "omit"
+      ],
       "hyponyms": [],
-      "derivatives": ["inclusion", "inclusive", "including", "included"],
+      "derivatives": [
+        "inclusion",
+        "inclusive",
+        "including",
+        "included"
+      ],
       "root_affix": "拉丁 includere「关进去」，in- + claudere「关闭」"
     },
     "contrast": [
@@ -106,6 +157,24 @@
         "sense_id": "s2",
         "distinction": "include sb in sth 是「把某人纳入」，必须有 in 引出范围；consist of 没有「纳入」的意思，只描述已有的构成。你要把人加进来，只能用 include，不能说 *consist him of the group*。",
         "l1_interference": "*Please consist me in tomorrow's meeting.* → Please include me in tomorrow's meeting."
+      },
+      {
+        "with": "cover",
+        "sense_id": "s1",
+        "distinction": "include 是「把其中几项算进来」，只举一部分；cover 是「内容覆盖到某个范围」，强调范围有多大。",
+        "l1_interference": "*The course includes a wide range of topics, from grammar to writing.*（强调覆盖范围）-> The course covers a wide range of topics, from grammar to writing."
+      },
+      {
+        "with": "exclude",
+        "sense_id": "s1",
+        "distinction": "include 是「把……算进来」，exclude 是「挡在外面」，两个方向相反。",
+        "l1_interference": "*They included him from the team after the argument.*（想说排除）-> They excluded him from the team after the argument."
+      },
+      {
+        "with": "exclude",
+        "sense_id": "s2",
+        "distinction": "include 是「把某种情况考虑进来」，exclude 是「不予考虑、排除」。",
+        "l1_interference": "*The report included the possibility of a delay, so we ignored it.*（想说排除）-> The report excluded the possibility of a delay, so we ignored it."
       }
     ],
     "difficulty": {
@@ -118,7 +187,7 @@
     },
     "srs_seed": {
       "initial_stability": 1.98,
-      "initial_difficulty": 3.40,
+      "initial_difficulty": 3.4,
       "derivation": "mean=(1+3+2+3+4+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
     }
   },

@@ -1,0 +1,201 @@
+{
+  "headword": "decrease",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这一年销量稳步下降。」数量自己变小，用哪个动词？",
+      "answer": "decreased",
+      "distractors": [
+        {
+          "word": "increased",
+          "why_wrong": "意思相反"
+        },
+        {
+          "word": "grew",
+          "why_wrong": "grow 是变大"
+        },
+        {
+          "word": "reduced",
+          "why_wrong": "reduce 需要宾语，是「使下降」"
+        }
+      ],
+      "grading": [
+        "是否答出 decreased",
+        "sales decreased",
+        "下降义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Sales ____ steadily over the year.",
+      "answer": "decreased",
+      "distractors": [
+        {
+          "word": "increased",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "grew",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "raised",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "decreased",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说游客数量减少了一半。用 decrease 写一句英文。",
+      "answer": "The number of visitors decreased by half.",
+      "distractors": [],
+      "grading": [
+        "decreased by half",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「经常锻炼能降低患心脏病的风险。」把风险往下调，用哪个动词？",
+      "answer": "decreases",
+      "distractors": [
+        {
+          "word": "declines",
+          "why_wrong": "decline 多指自己下降"
+        },
+        {
+          "word": "shrinks",
+          "why_wrong": "shrink 是缩水"
+        },
+        {
+          "word": "grows",
+          "why_wrong": "意思相反"
+        }
+      ],
+      "grading": [
+        "是否答出 decreases",
+        "decrease the risk",
+        "降低义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Regular exercise ____ the risk of heart disease.",
+      "answer": "decreases",
+      "distractors": [
+        {
+          "word": "declines",
+          "why_wrong": "decline 不带宾语这样用"
+        },
+        {
+          "word": "shrinks",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "grows",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "decreases",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说公司削减了差旅开支。用 decrease 写一句英文。",
+      "answer": "The company decreased spending on travel.",
+      "distractors": [],
+      "grading": [
+        "decreased spending",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「车流量大幅下降。」指下降幅度的名词，用哪个词？",
+      "answer": "decrease",
+      "distractors": [
+        {
+          "word": "increase",
+          "why_wrong": "意思相反"
+        },
+        {
+          "word": "decline",
+          "why_wrong": "decline 作名词多指衰退"
+        },
+        {
+          "word": "reduction",
+          "why_wrong": "reduction 侧重「被削减」"
+        }
+      ],
+      "grading": [
+        "是否答出 decrease",
+        "a sharp decrease",
+        "下降量义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "There has been a sharp ____ in traffic.",
+      "answer": "decrease",
+      "distractors": [
+        {
+          "word": "increase",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "growth",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "rise",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "decrease",
+        "a sharp decrease in",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说报告显示下降了百分之十。用 decrease 写一句英文。",
+      "answer": "The report shows a ten percent decrease.",
+      "distractors": [],
+      "grading": [
+        "a ten percent decrease",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

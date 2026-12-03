@@ -1,0 +1,136 @@
+{
+  "headword": "cover",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她给孩子盖上一条毯子。」把东西盖在上面，用哪个动词？",
+      "answer": "covered",
+      "distractors": [
+        {
+          "word": "concealed",
+          "why_wrong": "conceal 是故意藏起来"
+        },
+        {
+          "word": "hid",
+          "why_wrong": "hide 是藏到看不见的地方"
+        },
+        {
+          "word": "included",
+          "why_wrong": "include 是包括"
+        }
+      ],
+      "grading": [
+        "是否答出 covered",
+        "cover sth with",
+        "覆盖义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ the child with a blanket.",
+      "answer": "covered",
+      "distractors": [
+        {
+          "word": "concealed",
+          "why_wrong": "语义偏移"
+        },
+        {
+          "word": "hid",
+          "why_wrong": "语义偏移"
+        },
+        {
+          "word": "included",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "covered",
+        "cover sth with",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说路面被雪覆盖。用 be covered in 写一句英文。",
+      "answer": "The road was covered in snow.",
+      "distractors": [],
+      "grading": [
+        "was covered in snow",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这门课既讲语法也讲写作。」内容涵盖某个范围，用哪个动词？",
+      "answer": "covers",
+      "distractors": [
+        {
+          "word": "includes",
+          "why_wrong": "include 只举其中几项"
+        },
+        {
+          "word": "conceals",
+          "why_wrong": "conceal 是藏起来"
+        },
+        {
+          "word": "hides",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 covers",
+        "cover the topic",
+        "涵盖义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The course ____ both grammar and writing.",
+      "answer": "covers",
+      "distractors": [
+        {
+          "word": "includes",
+          "why_wrong": "此处强调覆盖范围"
+        },
+        {
+          "word": "conceals",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "hides",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "covers",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这份报告涉及广泛的问题。用 cover 写一句英文。",
+      "answer": "The report covers a wide range of issues.",
+      "distractors": [],
+      "grading": [
+        "covers a wide range",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

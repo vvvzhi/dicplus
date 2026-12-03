@@ -1,0 +1,136 @@
+{
+  "headword": "disregard",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「他没理会警告，照做不误。」明知却不理，用哪个动词？",
+      "answer": "disregarded",
+      "distractors": [
+        {
+          "word": "overlooked",
+          "why_wrong": "overlook 是不小心漏看"
+        },
+        {
+          "word": "respected",
+          "why_wrong": "respect 是尊重，意思相反"
+        },
+        {
+          "word": "noticed",
+          "why_wrong": "notice 是注意到"
+        }
+      ],
+      "grading": [
+        "是否答出 disregarded",
+        "disregard the warning",
+        "无视义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ the warning and went ahead.",
+      "answer": "disregarded",
+      "distractors": [
+        {
+          "word": "overlooked",
+          "why_wrong": "此处是故意不理"
+        },
+        {
+          "word": "respected",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "noticed",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "disregarded",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说公司因无视安全规定被罚款。用 disregard 写一句英文。",
+      "answer": "The company was fined for disregarding safety rules.",
+      "distractors": [],
+      "grading": [
+        "for disregarding",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他无视规则，丢了工作。」指漠视态度的不可数名词，用哪个词？",
+      "answer": "disregard",
+      "distractors": [
+        {
+          "word": "respect",
+          "why_wrong": "respect 是尊重，意思相反"
+        },
+        {
+          "word": "notice",
+          "why_wrong": "notice 是注意"
+        },
+        {
+          "word": "regard",
+          "why_wrong": "regard 是看重"
+        }
+      ],
+      "grading": [
+        "是否答出 disregard",
+        "disregard for",
+        "漠视义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "His ____ for the rules cost him his job.",
+      "answer": "disregard",
+      "distractors": [
+        {
+          "word": "respect",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "notice",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "regard",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "disregard",
+        "disregard for",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说报告显示对安全完全漠视。用 disregard 写一句英文。",
+      "answer": "The report shows a complete disregard for safety.",
+      "distractors": [],
+      "grading": [
+        "a complete disregard for",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

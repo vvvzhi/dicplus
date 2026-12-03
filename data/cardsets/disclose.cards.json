@@ -1,0 +1,136 @@
+{
+  "headword": "disclose",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「公司拒绝透露交易的细节。」正式公开保密信息，用哪个动词？",
+      "answer": "disclose",
+      "distractors": [
+        {
+          "word": "conceal",
+          "why_wrong": "conceal 是隐瞒，意思相反"
+        },
+        {
+          "word": "cover",
+          "why_wrong": "cover 是盖住"
+        },
+        {
+          "word": "give away",
+          "why_wrong": "give away 是无意说漏嘴"
+        }
+      ],
+      "grading": [
+        "是否答出 disclose",
+        "disclose the details",
+        "透露义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company refused to ____ the details of the deal.",
+      "answer": "disclose",
+      "distractors": [
+        {
+          "word": "conceal",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "cover",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "hide",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "disclose",
+        "refuse to do",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他透露自己收过这笔钱。用 disclose that 写一句英文。",
+      "answer": "He disclosed that he had received the money.",
+      "distractors": [],
+      "grading": [
+        "disclosed that",
+        "过去完成时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「幕布升起，露出昏暗的舞台。」掀开遮挡让东西露出来，用哪个动词？",
+      "answer": "disclosed",
+      "distractors": [
+        {
+          "word": "covered",
+          "why_wrong": "cover 是盖住，意思相反"
+        },
+        {
+          "word": "concealed",
+          "why_wrong": "conceal 是藏起来"
+        },
+        {
+          "word": "included",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 disclosed",
+        "disclose a view",
+        "显露义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The curtain rose and ____ a dark stage.",
+      "answer": "disclosed",
+      "distractors": [
+        {
+          "word": "covered",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "concealed",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "included",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "disclosed",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说敞开的门露出一个小房间。用 disclose 写一句英文。",
+      "answer": "The open door disclosed a small room.",
+      "distractors": [],
+      "grading": [
+        "disclosed a small room",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

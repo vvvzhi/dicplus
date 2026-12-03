@@ -1,0 +1,219 @@
+{
+  "headword": "fail",
+  "pos_forms": [
+    {
+      "form": "fails",
+      "tag": "3sg"
+    },
+    {
+      "form": "failed",
+      "tag": "past"
+    },
+    {
+      "form": "failed",
+      "tag": "pp"
+    },
+    {
+      "form": "failing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/feɪl/",
+    "amE": "/feɪl/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "change and result",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to not succeed in doing something",
+      "definition_zh": "失败、没能做成（试了但没成功）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "fail to do",
+          "fail miserably",
+          "the plan failed"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He failed to finish the report on time.",
+          "zh": "他没能按时完成报告。",
+          "context": "工作"
+        },
+        {
+          "en": "The plan failed after only two months.",
+          "zh": "这个计划只撑了两个月就失败了。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "fail to do",
+        "fail miserably",
+        "the plan failed"
+      ],
+      "translation_type": "近义词",
+      "note": "fail to do sth 是「没能做到」，比 don’t 更正式。名词「失败」是 failure，不要说 *I failure*；动词才是 I failed。",
+      "memory": {
+        "core_image": "终点线就在前面，人却停了下来。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to stop working properly, used of machines or body parts",
+      "definition_zh": "出故障、失灵（机器或身体部位不工作了）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "the brakes failed",
+          "his eyesight is failing",
+          "the engine failed"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The brakes failed on the steep hill.",
+          "zh": "在陡坡上刹车失灵了。",
+          "context": "驾驶"
+        },
+        {
+          "en": "Her eyesight is failing with age.",
+          "zh": "她的视力随着年龄增长在衰退。",
+          "context": "健康"
+        }
+      ],
+      "chunks": [
+        "the brakes failed",
+        "his eyesight is failing",
+        "the engine failed"
+      ],
+      "translation_type": "近义词",
+      "note": "机器、器官「不工作了」用 fail，比 break down 更书面；break down 多指车辆半路抛锚、谈判破裂。",
+      "memory": {
+        "core_image": "仪表盘上一个红灯突然亮起。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to disappoint someone by not doing what they expected",
+      "definition_zh": "使失望、辜负（没做到别人指望的事）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "fail sb",
+          "words fail me",
+          "fail to keep a promise"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He promised to help and then failed us.",
+          "zh": "他答应帮忙，后来却让我们失望了。",
+          "context": "人际"
+        },
+        {
+          "en": "Words fail me.",
+          "zh": "我不知说什么好。",
+          "context": "口语"
+        }
+      ],
+      "chunks": [
+        "fail sb",
+        "words fail me",
+        "fail to keep a promise"
+      ],
+      "translation_type": "近义词",
+      "note": "fail sb 是「辜负某人、让某人失望」，不是「使某人失败」。words fail me 是固定说法，意思是「我不知说什么好」。",
+      "memory": {
+        "core_image": "一个人站在原地，等的人没有来。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一根绳子拉到一半，断了。",
+    "mnemonic": {
+      "text": "拉丁 fallere 是「欺骗、让人落空」。答应的事没做到，就是让人落空（s1）；机器本该运转却没做到（s2）；指望你的人落了空（s3）。",
+      "strategy": "词源理据",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "break down",
+        "lose"
+      ],
+      "antonyms": [
+        "work",
+        "manage"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "failure",
+        "failing",
+        "failed"
+      ],
+      "root_affix": "拉丁 fallere（欺骗、使落空）"
+    },
+    "contrast": [
+      {
+        "with": "work",
+        "sense_id": "s1",
+        "distinction": "work 作动词是「奏效、行得通」（the plan worked），fail 是「没成」，一对口语反义。中文「没用」和「失败了」都能说，英文一个说 it doesn’t work，一个说 it failed。",
+        "l1_interference": "*The plan failed, so we tried it again.*（想说奏效）-> The plan worked, so we kept it."
+      },
+      {
+        "with": "break down",
+        "sense_id": "s2",
+        "distinction": "break down 多指车辆半路抛锚、机器停转，口语化；fail 更书面，也可用于视力、听力、心脏等身体功能。车坏在路上说 break down，刹车失灵说 the brakes failed。",
+        "l1_interference": "*The brakes broke down on the steep hill.*（说刹车失灵）-> The brakes failed on the steep hill."
+      },
+      {
+        "with": "rely on",
+        "sense_id": "s3",
+        "distinction": "rely on 是「指望、信赖」，fail sb 是「辜负这份信赖」，一件事的两面。你可以 rely on him to keep the secret，也可以说他 failed you。",
+        "l1_interference": "*You can fail him to keep the secret.*（想说可以指望）-> You can rely on him to keep the secret."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+1+2+2+4+4)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/fail"
+    ],
+    "uncertain_fields": []
+  }
+}

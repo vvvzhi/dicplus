@@ -1,0 +1,201 @@
+{
+  "headword": "remain",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「起火原因仍是个谜。」状态一直没变，用哪个动词？",
+      "answer": "remains",
+      "distractors": [
+        {
+          "word": "becomes",
+          "why_wrong": "become 是变成，状态改变了"
+        },
+        {
+          "word": "leaves",
+          "why_wrong": "leave 是离开"
+        },
+        {
+          "word": "keeps",
+          "why_wrong": "keep 需要宾语"
+        }
+      ],
+      "grading": [
+        "是否答出 remains",
+        "remain a mystery",
+        "保持义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The cause of the fire ____ a mystery.",
+      "answer": "remains",
+      "distractors": [
+        {
+          "word": "becomes",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "leaves",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "stays",
+          "why_wrong": "此处是正式报道"
+        }
+      ],
+      "grading": [
+        "remains",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说关门时请保持冷静。用 remain 写一句英文。",
+      "answer": "Please remain calm while the doors close.",
+      "distractors": [],
+      "grading": [
+        "remain calm",
+        "while 从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「村里只剩下几座老房子。」别人走了还在，用哪个动词？",
+      "answer": "remain",
+      "distractors": [
+        {
+          "word": "keep",
+          "why_wrong": "keep 是主动保留"
+        },
+        {
+          "word": "become",
+          "why_wrong": "become 是变成"
+        },
+        {
+          "word": "leave",
+          "why_wrong": "leave 是离开"
+        }
+      ],
+      "grading": [
+        "是否答出 remain",
+        "the few that remain",
+        "剩余义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Only a few old houses ____ in the village.",
+      "answer": "remain",
+      "distractors": [
+        {
+          "word": "keep",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "become",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "leave",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "remain",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说还有很多事要做。用 remain to be done 写一句英文。",
+      "answer": "Much remains to be done.",
+      "distractors": [],
+      "grading": [
+        "remains to be done",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「飞机停稳前乘客请勿离座。」正式规定里「留在座位」，用哪个动词？",
+      "answer": "remain",
+      "distractors": [
+        {
+          "word": "leave",
+          "why_wrong": "leave 是离开"
+        },
+        {
+          "word": "stay",
+          "why_wrong": "stay 偏口语，公告里用 remain"
+        },
+        {
+          "word": "become",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 remain",
+        "remain seated",
+        "留在义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Passengers should ____ seated until the plane stops.",
+      "answer": "remain",
+      "distractors": [
+        {
+          "word": "leave",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "become",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "keep",
+          "why_wrong": "keep 不接 seated 这样用"
+        }
+      ],
+      "grading": [
+        "remain",
+        "remain seated",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说她留任到年底。用 remain in office 写一句英文。",
+      "answer": "She remained in office until the end of the year.",
+      "distractors": [],
+      "grading": [
+        "remained in office",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "headword": "grow",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「孩子们今年长高了不少。」人和植物自己变大，用哪个动词？",
+      "answer": "grown",
+      "distractors": [
+        {
+          "word": "increased",
+          "why_wrong": "increase 用于数量，不长个"
+        },
+        {
+          "word": "become",
+          "why_wrong": "become 不表示长高"
+        },
+        {
+          "word": "raised",
+          "why_wrong": "raise 是人为抚养、举起"
+        }
+      ],
+      "grading": [
+        "是否答出 grown",
+        "grow taller",
+        "生长义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The children have ____ a lot this year.",
+      "answer": "grown",
+      "distractors": [
+        {
+          "word": "increased",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "become",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "raised",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "grown",
+        "现在完成时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他们在这片田里种水稻。用 grow 写一句英文。",
+      "answer": "They grow rice in these fields.",
+      "distractors": [],
+      "grading": [
+        "grow rice",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「上季度销售额增长了百分之十。」数量变大，用哪个动词？",
+      "answer": "grew",
+      "distractors": [
+        {
+          "word": "shrank",
+          "why_wrong": "shrink 是缩小，意思相反"
+        },
+        {
+          "word": "contracted",
+          "why_wrong": "contract 是收缩"
+        },
+        {
+          "word": "decreased",
+          "why_wrong": "decrease 是下降"
+        }
+      ],
+      "grading": [
+        "是否答出 grew",
+        "grow by 10%",
+        "增长义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Sales ____ by ten percent last quarter.",
+      "answer": "grew",
+      "distractors": [
+        {
+          "word": "shrank",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "contracted",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "decreased",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "grew",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这座城市在过去十年里迅速扩张。用 grow 写一句英文。",
+      "answer": "The city has grown rapidly in the past decade.",
+      "distractors": [],
+      "grading": [
+        "grown rapidly",
+        "现在完成时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「等答复等得她不耐烦起来。」渐渐变得（后接形容词），用哪个动词？",
+      "answer": "grew",
+      "distractors": [
+        {
+          "word": "became",
+          "why_wrong": "become 可用，但此处是书面叙述"
+        },
+        {
+          "word": "increased",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "raised",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 grew",
+        "grow impatient",
+        "渐变义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "She ____ impatient waiting for an answer.",
+      "answer": "grew",
+      "distractors": [
+        {
+          "word": "increased",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "raised",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "kept",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "grew",
+        "grow + 形容词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说他已经习惯这噪音了。用 grow used to 写一句英文。",
+      "answer": "He has grown used to the noise.",
+      "distractors": [],
+      "grading": [
+        "grown used to",
+        "现在完成时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

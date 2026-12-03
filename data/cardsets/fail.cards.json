@@ -1,0 +1,201 @@
+{
+  "headword": "fail",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「他没能按时完成报告。」试了但没做到，用哪个动词？",
+      "answer": "failed",
+      "distractors": [
+        {
+          "word": "worked",
+          "why_wrong": "work 是奏效"
+        },
+        {
+          "word": "managed",
+          "why_wrong": "manage 是设法做到，意思相反"
+        },
+        {
+          "word": "broke",
+          "why_wrong": "break 是打破"
+        }
+      ],
+      "grading": [
+        "是否答出 failed",
+        "fail to do",
+        "失败义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ to finish the report on time.",
+      "answer": "failed",
+      "distractors": [
+        {
+          "word": "worked",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "managed",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "broke",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "failed",
+        "fail to do",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这个计划只撑了两个月就失败了。用 fail 写一句英文。",
+      "answer": "The plan failed after only two months.",
+      "distractors": [],
+      "grading": [
+        "The plan failed",
+        "after only two months",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「在陡坡上刹车失灵了。」机器部件不工作了，用哪个动词？",
+      "answer": "failed",
+      "distractors": [
+        {
+          "word": "broke down",
+          "why_wrong": "break down 多指车辆抛锚"
+        },
+        {
+          "word": "worked",
+          "why_wrong": "意思相反"
+        },
+        {
+          "word": "managed",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 failed",
+        "the brakes failed",
+        "失灵义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The brakes ____ on the steep hill.",
+      "answer": "failed",
+      "distractors": [
+        {
+          "word": "worked",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "managed",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "grew",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "failed",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她的视力随着年龄增长在衰退。用 fail 写一句英文。",
+      "answer": "Her eyesight is failing with age.",
+      "distractors": [],
+      "grading": [
+        "is failing",
+        "with age",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「他答应帮忙，后来却让我们失望了。」辜负别人，用哪个动词？",
+      "answer": "failed",
+      "distractors": [
+        {
+          "word": "relied",
+          "why_wrong": "rely 是依赖、指望"
+        },
+        {
+          "word": "worked",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "broke",
+          "why_wrong": "break 是打破"
+        }
+      ],
+      "grading": [
+        "是否答出 failed",
+        "fail sb",
+        "辜负义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He promised to help and then ____ us.",
+      "answer": "failed",
+      "distractors": [
+        {
+          "word": "relied",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "worked",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "managed",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "failed",
+        "fail sb",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说「我不知说什么好」。用 words fail me 写一句英文。",
+      "answer": "Words fail me.",
+      "distractors": [],
+      "grading": [
+        "Words fail me",
+        "固定说法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

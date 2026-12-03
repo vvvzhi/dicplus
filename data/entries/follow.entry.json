@@ -1,0 +1,224 @@
+{
+  "headword": "follow",
+  "pos_forms": [
+    {
+      "form": "follows",
+      "tag": "3sg"
+    },
+    {
+      "form": "followed",
+      "tag": "past"
+    },
+    {
+      "form": "followed",
+      "tag": "pp"
+    },
+    {
+      "form": "following",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈfɒləʊ/",
+    "amE": "/ˈfɑːloʊ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "movement and action",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to go or come after someone or something",
+      "definition_zh": "跟随、跟着（走在后面）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "follow sb",
+          "follow the signs",
+          "follow me"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The dog followed me all the way home.",
+          "zh": "那条狗一路跟着我回家。",
+          "context": "日常"
+        },
+        {
+          "en": "Follow the signs to the car park.",
+          "zh": "沿着指示牌去停车场。",
+          "context": "出行"
+        }
+      ],
+      "chunks": [
+        "follow sb",
+        "follow the signs",
+        "follow me"
+      ],
+      "translation_type": "近义词",
+      "note": "follow 是「跟在后面」，不一定追得上；chase 是「追着要抓住」。跟着导游用 follow，追小偷用 chase。",
+      "memory": {
+        "core_image": "一只狗不紧不慢地跟在人后面。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to do what a rule, instruction or person tells you to do",
+      "definition_zh": "遵循、听从（照规则、说明、建议去做）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "follow the rules",
+          "follow instructions",
+          "follow advice"
+        ]
+      },
+      "examples": [
+        {
+          "en": "All staff must follow the safety rules.",
+          "zh": "全体员工必须遵守安全规定。",
+          "context": "职场"
+        },
+        {
+          "en": "She followed the recipe exactly.",
+          "zh": "她完全照着食谱做。",
+          "context": "烹饪"
+        }
+      ],
+      "chunks": [
+        "follow the rules",
+        "follow instructions",
+        "follow advice"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「照做」，宾语多是规则、说明、建议。follow the rules 是遵守规则，break the rules 是违反规则，正好一对。",
+      "memory": {
+        "core_image": "一张说明书摊在手边，每一步都照做。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to understand what someone is saying or what is happening",
+      "definition_zh": "听懂、跟上（讲话、情节、思路）",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "follow the argument",
+          "I don’t follow",
+          "follow the plot"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Sorry, I don’t follow.",
+          "zh": "抱歉，我没听懂。",
+          "context": "对话"
+        },
+        {
+          "en": "It was hard to follow the plot.",
+          "zh": "情节很难跟上。",
+          "context": "影视"
+        }
+      ],
+      "chunks": [
+        "follow the argument",
+        "I don’t follow",
+        "follow the plot"
+      ],
+      "translation_type": "近义词",
+      "note": "口语 I don’t follow 是「我没听懂」，比 I don’t understand 更随意。这一义项和 understand 接近，但强调「跟得上、不掉队」。",
+      "memory": {
+        "core_image": "一个人讲话越来越快，听的人皱起眉。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个影子贴着前面的人，一直没落后。",
+    "mnemonic": {
+      "text": "follow 是「跟在后面」这一个动作，向外延伸出三种「跟」：脚跟着走（s1）、照着规则做（s2）、脑子跟着思路走（s3）。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "understand",
+        "obey"
+      ],
+      "antonyms": [
+        "lead",
+        "guide"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "follower",
+        "following"
+      ],
+      "root_affix": "古英语 folgian（跟随）"
+    },
+    "contrast": [
+      {
+        "with": "lead",
+        "sense_id": "s1",
+        "distinction": "lead 是「走在最前面带路」，follow 是「跟在后面」，方向相反。导游 lead，游客 follow。",
+        "l1_interference": "*The guide followed us through the old town and told us nothing.*（想说带路）-> The guide led us through the old town and told us about it."
+      },
+      {
+        "with": "chase",
+        "sense_id": "s1",
+        "distinction": "chase 是「追着要抓住」，带速度和目的；follow 只是「跟在后面」，不一定要追上。追公交车用 chase，跟着队伍走用 follow。",
+        "l1_interference": "*He followed the thief down the street and caught him.*（想说追赶）-> He chased the thief down the street and caught him."
+      },
+      {
+        "with": "break",
+        "sense_id": "s2",
+        "distinction": "break 是「违反规则、承诺」，follow 是「遵守」，一对反义。follow the rules 对 break the rules，最常一起出现在规章说明里。",
+        "l1_interference": "*Anyone who follows the rules will be asked to leave.*（想说违反）-> Anyone who breaks the rules will be asked to leave."
+      },
+      {
+        "with": "understand",
+        "sense_id": "s3",
+        "distinction": "understand 是「理解内容」，follow 更强调「跟得上、不掉队」，常用于听讲、看情节。可以说 I understand the words but I can’t follow the argument。",
+        "l1_interference": "*I understand the lecture so far, but the last part lost me.*（想说跟不上）-> I was following the lecture until the last part, which lost me."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+2+3+2+4+4)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/follow"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "headword": "decrease",
+  "pos_forms": [
+    {
+      "form": "decreases",
+      "tag": "3sg"
+    },
+    {
+      "form": "decreased",
+      "tag": "past"
+    },
+    {
+      "form": "decreased",
+      "tag": "pp"
+    },
+    {
+      "form": "decreasing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dɪˈkriːs/",
+    "amE": "/dɪˈkriːs/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "change and process",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to become less in number, size or amount",
+      "definition_zh": "减少、下降（数量自己变小，不及物）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "decrease steadily",
+          "decrease by 20%",
+          "sales decreased"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Sales decreased steadily over the year.",
+          "zh": "这一年销量稳步下降。",
+          "context": "商业"
+        },
+        {
+          "en": "The number of visitors decreased by half.",
+          "zh": "游客数量减少了一半。",
+          "context": "旅游"
+        }
+      ],
+      "chunks": [
+        "decrease steadily",
+        "decrease by 20%",
+        "sales decreased"
+      ],
+      "translation_type": "近义词",
+      "note": "不及物用法：sales decreased（销量下降了）。要表达「使……下降」得用及物义（s2）或更常用的 reduce。",
+      "memory": {
+        "core_image": "水位线一天天往下退。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to make something less in number, size or amount",
+      "definition_zh": "使减少、降低（把数量往下调，及物）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "decrease the risk",
+          "decrease spending",
+          "decrease the dose"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Regular exercise decreases the risk of heart disease.",
+          "zh": "经常锻炼能降低患心脏病的风险。",
+          "context": "健康"
+        },
+        {
+          "en": "The company decreased spending on travel.",
+          "zh": "公司削减了差旅开支。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "decrease the risk",
+        "decrease spending",
+        "decrease the dose"
+      ],
+      "translation_type": "近义词",
+      "note": "及物用法带宾语：decrease the risk（降低风险）。日常口语更常说 reduce；decrease 多见于数据、医学和报告。",
+      "memory": {
+        "core_image": "一只手把旋钮往小的一边拧。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a fall in the number, size or amount of something",
+      "definition_zh": "减少、下降（减少的量，可数）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a decrease in",
+          "a sharp decrease",
+          "a 10% decrease"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There has been a sharp decrease in traffic.",
+          "zh": "车流量大幅下降。",
+          "context": "城市"
+        },
+        {
+          "en": "The report shows a ten percent decrease.",
+          "zh": "报告显示下降了百分之十。",
+          "context": "统计"
+        }
+      ],
+      "chunks": [
+        "a decrease in",
+        "a sharp decrease",
+        "a 10% decrease"
+      ],
+      "translation_type": "近义词",
+      "note": "名词常搭 a decrease in（在……方面的下降），可数。中文「下降」既可以是动词也可以是名词，英文词性要分开。",
+      "memory": {
+        "core_image": "报表上一条向下的小箭头，旁边标着数字。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一根温度计的红色液柱往下缩。",
+    "mnemonic": {
+      "text": "de-（向下）+ crescere（生长，同 increase、crescent 新月）→ 往下长，就是变少。反义前缀 in- 换成 de-，增就变成减。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "decline",
+        "drop"
+      ],
+      "antonyms": [
+        "increase",
+        "rise"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "decreasing",
+        "decreased"
+      ],
+      "root_affix": "拉丁 decrescere（向下生长）"
+    },
+    "contrast": [
+      {
+        "with": "decline",
+        "sense_id": "s1",
+        "distinction": "decline 是「下降、衰退」，常带「不如从前」的意味，多用于质量、健康、销量；decrease 只是数量变小，中性。谈经济衰退用 decline，报数据用 decrease。",
+        "l1_interference": "*His health decreased after the operation.*（说健康变差）-> His health declined after the operation."
+      },
+      {
+        "with": "increase",
+        "sense_id": "s1",
+        "distinction": "increase 是「上升」，decrease 是「下降」，同一根轴的两端。中文「涨」和「跌」不会混，英文里这一对也只差前缀。",
+        "l1_interference": "*Prices increased by ten percent, so everyone spent less.*（想说下降）-> Prices decreased by ten percent, so everyone spent less."
+      },
+      {
+        "with": "reduce",
+        "sense_id": "s2",
+        "distinction": "reduce 是「把数量、尺寸、价格往下调」，口语和商业场合最常用；decrease 作及物动词偏正式，多见于书面报告。日常说 reduce costs，报告里写 decrease spending。",
+        "l1_interference": "*We need to decrease our carbon footprint at home.*（日常表达）-> We need to reduce our carbon footprint at home."
+      },
+      {
+        "with": "increase",
+        "sense_id": "s3",
+        "distinction": "名词 increase 是「增长」，decrease 是「减少」，都可搭 a ... in。报表里 a sharp increase / a sharp decrease 成对出现。",
+        "l1_interference": "*The report shows a ten percent increase, which is why profits fell.*（想说下降）-> The report shows a ten percent decrease, which is why profits fell."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+2+4+2+4+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/decrease"
+    ],
+    "uncertain_fields": []
+  }
+}

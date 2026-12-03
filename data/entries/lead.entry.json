@@ -1,16 +1,31 @@
 {
   "headword": "lead",
   "pos_forms": [
-    { "form": "led", "tag": "past" },
-    { "form": "led", "tag": "pp" },
-    { "form": "leading", "tag": "ing" },
-    { "form": "leads", "tag": "3sg" }
+    {
+      "form": "led",
+      "tag": "past"
+    },
+    {
+      "form": "led",
+      "tag": "pp"
+    },
+    {
+      "form": "leading",
+      "tag": "ing"
+    },
+    {
+      "form": "leads",
+      "tag": "3sg"
+    }
   ],
   "phonetics": {
     "brE": "/liːd/",
     "amE": "/liːd/"
   },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "cause and effect",
   "senses": [
     {
@@ -19,10 +34,16 @@
       "is_prototype": true,
       "definition_en": "to cause something to happen, or to make someone reach a particular state or decision",
       "definition_zh": "导致、使得（lead to + 结果）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "不及物",
-        "colligation": ["lead to + 名词", "lead sb to do sth", "lead to the conclusion that..."]
+        "colligation": [
+          "lead to + 名词",
+          "lead sb to do sth",
+          "lead to the conclusion that..."
+        ]
       },
       "examples": [
         {
@@ -36,7 +57,12 @@
           "context": "庭审"
         }
       ],
-      "chunks": ["lead to", "lead to a decline", "lead sb to do sth", "lead to the conclusion"],
+      "chunks": [
+        "lead to",
+        "lead to a decline",
+        "lead sb to do sth",
+        "lead to the conclusion"
+      ],
       "translation_type": "近义词",
       "note": "lead to 的 to 是介词，后面接名词或动名词：lead to *increasing* costs，不能写 *lead to increase costs*。另一层是 lead sb to do sth（使某人做某事），这里的 to 是不定式——同一个动词后面两种 to，一个接 doing、一个接 do，中文「导致/让」都不提示这个区别。"
     },
@@ -46,10 +72,17 @@
       "is_prototype": false,
       "definition_en": "to go in front of a group in order to show them the way, or to be ahead in a competition",
       "definition_zh": "带领、领先（走在最前，或在比赛中占先）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物/不及物",
-        "colligation": ["lead sb somewhere", "lead the way", "lead by two goals", "lead the race"]
+        "colligation": [
+          "lead sb somewhere",
+          "lead the way",
+          "lead by two goals",
+          "lead the race"
+        ]
       },
       "examples": [
         {
@@ -63,7 +96,12 @@
           "context": "足球解说"
         }
       ],
-      "chunks": ["lead the way", "lead by two goals", "lead the race", "take the lead"],
+      "chunks": [
+        "lead the way",
+        "lead by two goals",
+        "lead the race",
+        "take the lead"
+      ],
       "translation_type": "近义词",
       "note": "这一义项不带介词：lead sb somewhere 直接接宾语。领先多少分用 lead by（by 表差距）。中文「带队」「领先」是两个不同的词，英文一个 lead 全包，所以学生容易在「领先两球」上写成 *lead two goals* ——差距必须由 by 引出，正如 win by two goals。"
     },
@@ -73,10 +111,17 @@
       "is_prototype": false,
       "definition_en": "the first position in a race or competition, or the amount by which someone is ahead",
       "definition_zh": "领先地位、领先的差距（名词）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "countability": "可数",
-        "colligation": ["take the lead", "have a lead of + 数量", "lose the lead", "in the lead"]
+        "colligation": [
+          "take the lead",
+          "have a lead of + 数量",
+          "lose the lead",
+          "in the lead"
+        ]
       },
       "examples": [
         {
@@ -90,7 +135,12 @@
           "context": "行业分析"
         }
       ],
-      "chunks": ["take the lead", "lose the lead", "in the lead", "a lead of two points"],
+      "chunks": [
+        "take the lead",
+        "lose the lead",
+        "in the lead",
+        "a lead of two points"
+      ],
       "translation_type": "近义词",
       "note": "in the lead 是「处于领先」，take the lead 是「取得领先」，两者都不带 by；带差距时才用 a lead of + 数量。注意 lead 作名词时读 /liːd/，但与「铅」同形的 lead 读 /led/——同形异音，是本词最容易在朗读上出错的地方。"
     }
@@ -103,10 +153,24 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["cause", "bring about", "guide", "be ahead"],
-      "antonyms": ["follow", "trail", "lag behind"],
+      "synonyms": [
+        "cause",
+        "bring about",
+        "guide",
+        "be ahead"
+      ],
+      "antonyms": [
+        "follow",
+        "trail",
+        "lag behind"
+      ],
       "hyponyms": [],
-      "derivatives": ["leader", "leadership", "leading", "mislead"],
+      "derivatives": [
+        "leader",
+        "leadership",
+        "leading",
+        "mislead"
+      ],
       "root_affix": "古英语 lǣdan「使行走」，与 load（路程）同源"
     },
     "contrast": [
@@ -133,6 +197,12 @@
         "sense_id": "s2",
         "distinction": "guide 强调沿途讲解、照看（guide tourists around the museum），lead 只强调走在前头、带路。带路不必介绍，领队才要。",
         "l1_interference": "*He guided us to our seats and left.*（可以，但偏「引座」）→ He led us to our seats and left."
+      },
+      {
+        "with": "follow",
+        "sense_id": "s2",
+        "distinction": "lead 是「走在最前面带路」，follow 是「跟在后面」，方向相反。",
+        "l1_interference": "*The guide followed us through the old town and told us nothing.*（想说带路）-> The guide led us through the old town and told us about it."
       }
     ],
     "difficulty": {

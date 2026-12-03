@@ -1,16 +1,31 @@
 {
   "headword": "give away",
   "pos_forms": [
-    { "form": "gave away", "tag": "past" },
-    { "form": "given away", "tag": "pp" },
-    { "form": "gives away", "tag": "3sg" },
-    { "form": "giving away", "tag": "ing" }
+    {
+      "form": "gave away",
+      "tag": "past"
+    },
+    {
+      "form": "given away",
+      "tag": "pp"
+    },
+    {
+      "form": "gives away",
+      "tag": "3sg"
+    },
+    {
+      "form": "giving away",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/ˌɡɪv əˈweɪ/",
     "amE": "/ˌɡɪv əˈweɪ/"
   },
-  "frequency": { "band": "top3000", "cefr": "B1" },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
   "semantic_field": "transfer and giving",
   "senses": [
     {
@@ -19,10 +34,15 @@
       "is_prototype": true,
       "definition_en": "to give something to someone for free",
       "definition_zh": "赠送、免费送出",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["give sth away", "give away free samples"]
+        "colligation": [
+          "give sth away",
+          "give away free samples"
+        ]
       },
       "examples": [
         {
@@ -36,7 +56,11 @@
           "context": "捐赠"
         }
       ],
-      "chunks": ["give sth away", "give away free samples", "give away to charity"],
+      "chunks": [
+        "give sth away",
+        "give away free samples",
+        "give away to charity"
+      ],
       "translation_type": "近义词",
       "note": "give away 强调白送、不收钱。和 give 不同，give away 常有“送掉、不再要了”或“免费发放”的感觉。",
       "memory": {
@@ -49,10 +73,15 @@
       "is_prototype": false,
       "definition_en": "to reveal a secret or show something that was hidden",
       "definition_zh": "泄露、暴露（秘密、情绪等）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["give away a secret", "give yourself away"]
+        "colligation": [
+          "give away a secret",
+          "give yourself away"
+        ]
       },
       "examples": [
         {
@@ -66,7 +95,11 @@
           "context": "观察"
         }
       ],
-      "chunks": ["give away a secret", "give yourself away", "give the game away"],
+      "chunks": [
+        "give away a secret",
+        "give yourself away",
+        "give the game away"
+      ],
       "translation_type": "近义词",
       "note": "give away 也可表示“不小心泄露/暴露”。give yourself away 是暴露自己，give away a secret 是泄露秘密。",
       "memory": {
@@ -82,10 +115,22 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["donate", "reveal", "disclose"],
-      "antonyms": ["keep", "hide"],
-      "hyponyms": ["donate", "leak"],
-      "derivatives": ["giveaway"],
+      "synonyms": [
+        "donate",
+        "reveal",
+        "disclose"
+      ],
+      "antonyms": [
+        "keep",
+        "hide"
+      ],
+      "hyponyms": [
+        "donate",
+        "leak"
+      ],
+      "derivatives": [
+        "giveaway"
+      ],
       "root_affix": "give + away"
     },
     "contrast": [
@@ -106,6 +151,12 @@
         "sense_id": "s2",
         "distinction": "reveal 可以是有意揭示；give away 常带“不小心暴露”的意味。give yourself away 强调自己露了马脚。",
         "l1_interference": "*He revealed himself away by smiling.* → He gave himself away by smiling."
+      },
+      {
+        "with": "disclose",
+        "sense_id": "s2",
+        "distinction": "give away 是口语「不小心说漏嘴、露馅」，带无意；disclose 是正式地「公开」，通常有意。",
+        "l1_interference": "*He gave away the details in the official report.*（正式公开）-> He disclosed the details in the official report."
       }
     ],
     "difficulty": {

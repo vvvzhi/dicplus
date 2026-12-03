@@ -1,0 +1,178 @@
+{
+  "headword": "disregard",
+  "pos_forms": [
+    {
+      "form": "disregards",
+      "tag": "3sg"
+    },
+    {
+      "form": "disregarded",
+      "tag": "past"
+    },
+    {
+      "form": "disregarded",
+      "tag": "pp"
+    },
+    {
+      "form": "disregarding",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌdɪsrɪˈɡɑːd/",
+    "amE": "/ˌdɪsrɪˈɡɑːrd/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "attention and neglect",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to pay no attention to something, especially because you think it is not important",
+      "definition_zh": "不理会、无视（明知却不当回事）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "disregard the rules",
+          "disregard advice",
+          "safety was disregarded"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He disregarded the warning and went ahead.",
+          "zh": "他没理会警告，照做不误。",
+          "context": "新闻"
+        },
+        {
+          "en": "The company was fined for disregarding safety rules.",
+          "zh": "公司因无视安全规定被罚款。",
+          "context": "商业"
+        }
+      ],
+      "chunks": [
+        "disregard the rules",
+        "disregard advice",
+        "safety was disregarded"
+      ],
+      "translation_type": "近义词",
+      "note": "disregard 是「明知却不理」，比 ignore 更书面，还带一点「不当回事」的评判。规则、建议、警告常作宾语。",
+      "memory": {
+        "core_image": "一张警告牌立在路边，路过的人看都不看。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the act of paying no attention to something",
+      "definition_zh": "漠视、忽视（不把某事当回事，不可数）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "disregard for",
+          "complete disregard",
+          "show disregard for"
+        ]
+      },
+      "examples": [
+        {
+          "en": "His disregard for the rules cost him his job.",
+          "zh": "他无视规则，丢了工作。",
+          "context": "职场"
+        },
+        {
+          "en": "The report shows a complete disregard for safety.",
+          "zh": "报告显示对安全完全漠视。",
+          "context": "调查"
+        }
+      ],
+      "chunks": [
+        "disregard for",
+        "complete disregard",
+        "show disregard for"
+      ],
+      "translation_type": "近义词",
+      "note": "名词不可数，常搭 disregard for（对……的漠视）。动词和名词同形，靠位置区分：句首作主语的是名词。",
+      "memory": {
+        "core_image": "一份安全报告被丢在桌上，没人翻看。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "有人把一份通知揉成一团，扔进纸篓。",
+    "mnemonic": {
+      "text": "dis-（否定）+ regard（看重）→ 不看重，也就无视。regard 是「把……当回事」，disregard 正好把它推翻。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "ignore",
+        "neglect"
+      ],
+      "antonyms": [
+        "respect",
+        "regard"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "disregarded",
+        "disregarding"
+      ],
+      "root_affix": "dis-（否定）+ regard（看重）"
+    },
+    "contrast": [
+      {
+        "with": "ignore",
+        "sense_id": "s1",
+        "distinction": "ignore 是「看见当没看见」，可以是没空理；disregard 是「知道它重要却不理」，带明确的轻视。路边发传单的可以 ignore，安全规定不能 disregard。",
+        "l1_interference": "*Drivers who ignore the speed limit are a danger to everyone.*（想说不把限速当回事）-> Drivers who disregard the speed limit are a danger to everyone."
+      },
+      {
+        "with": "overlook",
+        "sense_id": "s1",
+        "distinction": "overlook 是「不小心漏看」，不是故意的；disregard 是「明知道却不理」，是故意的。中文「忽略」两种意思都有，英文靠有没有「故意」来分。",
+        "l1_interference": "*The report disregarded one important figure by mistake.*（想说不小心漏掉）-> The report overlooked one important figure by mistake."
+      },
+      {
+        "with": "respect",
+        "sense_id": "s2",
+        "distinction": "respect 是「尊重、看重」，disregard 是「漠视」，同一根轴的两端。对规则有 respect 就会遵守，有 disregard 就会违反。",
+        "l1_interference": "*His total respect for the rules led to the accident.*（想说漠视）-> His total disregard for the rules led to the accident."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(4+1+4+2+4+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/disregard"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "exclude",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「五岁以下儿童不能参加这项比赛。」有意挡在外面，用哪个动词？",
+      "answer": "excluded",
+      "distractors": [
+        {
+          "word": "included",
+          "why_wrong": "include 是算进来，意思相反"
+        },
+        {
+          "word": "contained",
+          "why_wrong": "contain 是内部装有"
+        },
+        {
+          "word": "covered",
+          "why_wrong": "cover 是覆盖、涵盖"
+        }
+      ],
+      "grading": [
+        "是否答出 excluded",
+        "be excluded from",
+        "排除义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Children under five are ____ from the competition.",
+      "answer": "excluded",
+      "distractors": [
+        {
+          "word": "included",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "contained",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "covered",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "excluded",
+        "be excluded from",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他被排除在会议之外。用 exclude 写一句英文。",
+      "answer": "He was excluded from the meeting.",
+      "distractors": [],
+      "grading": [
+        "was excluded from",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我们不能排除延期的可能。」把某种可能划掉，用哪个动词？",
+      "answer": "exclude",
+      "distractors": [
+        {
+          "word": "include",
+          "why_wrong": "include 是考虑进来"
+        },
+        {
+          "word": "contain",
+          "why_wrong": "contain 是内部装有"
+        },
+        {
+          "word": "cover",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 exclude",
+        "exclude the possibility",
+        "排疑义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We cannot ____ the possibility of a delay.",
+      "answer": "exclude",
+      "distractors": [
+        {
+          "word": "include",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "contain",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "cover",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "exclude",
+        "exclude the possibility",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说警方已排除他杀的可能。用 exclude 写一句英文。",
+      "answer": "The police have excluded foul play.",
+      "distractors": [],
+      "grading": [
+        "excluded foul play",
+        "现在完成时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

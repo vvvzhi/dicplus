@@ -1,0 +1,201 @@
+{
+  "headword": "follow",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「那条狗一路跟着我回家。」跟在后面走，用哪个动词？",
+      "answer": "followed",
+      "distractors": [
+        {
+          "word": "led",
+          "why_wrong": "lead 是带路，方向相反"
+        },
+        {
+          "word": "chased",
+          "why_wrong": "chase 是追着要抓住"
+        },
+        {
+          "word": "guided",
+          "why_wrong": "guide 是带路"
+        }
+      ],
+      "grading": [
+        "是否答出 followed",
+        "follow sb",
+        "跟随义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The dog ____ me all the way home.",
+      "answer": "followed",
+      "distractors": [
+        {
+          "word": "led",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "chased",
+          "why_wrong": "语义偏移"
+        },
+        {
+          "word": "guided",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "followed",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说沿着指示牌去停车场。用 follow 写一句英文。",
+      "answer": "Follow the signs to the car park.",
+      "distractors": [],
+      "grading": [
+        "Follow the signs",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「全体员工必须遵守安全规定。」照规则去做，用哪个动词？",
+      "answer": "follow",
+      "distractors": [
+        {
+          "word": "break",
+          "why_wrong": "break 是违反，意思相反"
+        },
+        {
+          "word": "lead",
+          "why_wrong": "lead 是带路"
+        },
+        {
+          "word": "chase",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 follow",
+        "follow the rules",
+        "遵循义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "All staff must ____ the safety rules.",
+      "answer": "follow",
+      "distractors": [
+        {
+          "word": "break",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "lead",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "chase",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "follow",
+        "follow the rules",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她完全照着食谱做。用 follow 写一句英文。",
+      "answer": "She followed the recipe exactly.",
+      "distractors": [],
+      "grading": [
+        "followed the recipe",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「抱歉，我没听懂。」口语里说跟不上对方的话，用哪个动词？",
+      "answer": "follow",
+      "distractors": [
+        {
+          "word": "lead",
+          "why_wrong": "lead 是带路"
+        },
+        {
+          "word": "chase",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "guide",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 follow",
+        "I don’t follow",
+        "听懂义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Sorry, I don’t ____.",
+      "answer": "follow",
+      "distractors": [
+        {
+          "word": "lead",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "chase",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "guide",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "follow",
+        "口语否定句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说情节很难跟上。用 follow 写一句英文。",
+      "answer": "It was hard to follow the plot.",
+      "distractors": [],
+      "grading": [
+        "to follow the plot",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
