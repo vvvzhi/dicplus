@@ -1,0 +1,136 @@
+{
+  "headword": "endure",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她疼了好几年，一声没抱怨。」长期扛住痛苦，书面用哪个动词？",
+      "answer": "endured",
+      "distractors": [
+        {
+          "word": "stood",
+          "why_wrong": "stand 多用于否定句"
+        },
+        {
+          "word": "lasted",
+          "why_wrong": "last 指持续时间"
+        },
+        {
+          "word": "bore",
+          "why_wrong": "bear 可用，但时间感不如 endure 强"
+        }
+      ],
+      "grading": [
+        "是否答出 endured",
+        "endure pain",
+        "忍受义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ years of pain without complaining.",
+      "answer": "endured",
+      "distractors": [
+        {
+          "word": "lasted",
+          "why_wrong": "last 不带宾语"
+        },
+        {
+          "word": "arrived",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "released",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "endured",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说村民们又熬过一个没电的冬天。用 endure 写一句英文。",
+      "answer": "The villagers endured a second winter without power.",
+      "distractors": [],
+      "grading": [
+        "endured a second winter",
+        "without power",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「那一天的记忆延续了几十年。」抽象事物长久存在，用哪个动词？",
+      "answer": "endured",
+      "distractors": [
+        {
+          "word": "lasted",
+          "why_wrong": "last 偏口语，且多跟时长"
+        },
+        {
+          "word": "stayed",
+          "why_wrong": "stay 指人停留"
+        },
+        {
+          "word": "kept",
+          "why_wrong": "keep 需要宾语"
+        }
+      ],
+      "grading": [
+        "是否答出 endured",
+        "the memory endures",
+        "长存义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The memory of that day has ____ for decades.",
+      "answer": "endured",
+      "distractors": [
+        {
+          "word": "stayed",
+          "why_wrong": "stay 不用于记忆长存"
+        },
+        {
+          "word": "kept",
+          "why_wrong": "keep 需要宾语"
+        },
+        {
+          "word": "remained",
+          "why_wrong": "remain 需要补语"
+        }
+      ],
+      "grading": [
+        "endured",
+        "现在完成时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这个习俗在偏远村庄里一直保留着。用 endure 写一句英文。",
+      "answer": "The custom endures in remote villages.",
+      "distractors": [],
+      "grading": [
+        "The custom endures",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

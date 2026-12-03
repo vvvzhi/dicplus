@@ -1,16 +1,31 @@
 {
   "headword": "look up",
   "pos_forms": [
-    { "form": "looked up", "tag": "past" },
-    { "form": "looked up", "tag": "pp" },
-    { "form": "looking up", "tag": "ing" },
-    { "form": "looks up", "tag": "3sg" }
+    {
+      "form": "looked up",
+      "tag": "past"
+    },
+    {
+      "form": "looked up",
+      "tag": "pp"
+    },
+    {
+      "form": "looking up",
+      "tag": "ing"
+    },
+    {
+      "form": "looks up",
+      "tag": "3sg"
+    }
   ],
   "phonetics": {
     "brE": "/ˌlʊk ˈʌp/",
     "amE": "/ˌlʊk ˈʌp/"
   },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "growth and familiarity",
   "senses": [
     {
@@ -19,10 +34,17 @@
       "is_prototype": true,
       "definition_en": "to find information in a book, on the internet, or in a list",
       "definition_zh": "查、查阅（在已有的记录里找答案）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["look up a word", "look up a number", "look sth up", "look it up"]
+        "colligation": [
+          "look up a word",
+          "look up a number",
+          "look sth up",
+          "look it up"
+        ]
       },
       "examples": [
         {
@@ -36,7 +58,12 @@
           "context": "出行"
         }
       ],
-      "chunks": ["look up a word", "look up a number", "look sth up", "look it up"],
+      "chunks": [
+        "look up a word",
+        "look up a number",
+        "look sth up",
+        "look it up"
+      ],
       "translation_type": "近义词",
       "note": "look up 查的是**已有答案的记录**：查单词、查电话、查时刻表。代词要放中间：look it up，不是 *look up it*。与 look into 的分工看对象：已知答案的记录用 look up，还没答案的疑点用 look into。中文「查」一个字管两种，英文靠介词分。"
     },
@@ -46,10 +73,16 @@
       "is_prototype": false,
       "definition_en": "to improve in a situation, especially after a difficult period",
       "definition_zh": "好转、改善（情况从低谷往上升）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "不及物",
-        "colligation": ["things are looking up", "business is looking up", "look up again"]
+        "colligation": [
+          "things are looking up",
+          "business is looking up",
+          "look up again"
+        ]
       },
       "examples": [
         {
@@ -63,7 +96,11 @@
           "context": "汇报"
         }
       ],
-      "chunks": ["things are looking up", "business is looking up", "look up again"],
+      "chunks": [
+        "things are looking up",
+        "business is looking up",
+        "look up again"
+      ],
       "translation_type": "无对应词",
       "note": "look up 单独作不及物短语还能表示「好转」，主语常是 things / sales / business 这类抽象名词，且常用进行时（Things are looking up）。中文「有起色」「回升」都不带「看」的动作，所以这一条很难靠直译想到，属于整块记忆的表达。"
     }
@@ -76,8 +113,14 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["consult", "check", "improve"],
-      "antonyms": ["get worse"],
+      "synonyms": [
+        "consult",
+        "check",
+        "improve"
+      ],
+      "antonyms": [
+        "get worse"
+      ],
       "hyponyms": [],
       "derivatives": [],
       "root_affix": "look（看）+ up（向上）：往上看那一行、往上走"
@@ -106,6 +149,12 @@
         "sense_id": "s2",
         "distinction": "look up 的 up 是「往上、好转」，grow up 的 up 是「长成」。Things are looking up（情况好转）与 The kids are growing up（孩子在长大）是两个完全不同的「往上」。",
         "l1_interference": "*Things are growing up this year.* → Things are looking up this year."
+      },
+      {
+        "with": "check",
+        "sense_id": "s1",
+        "distinction": "look up 是「去资料里查一个你不知道的信息」（look up a word）；check 是「核对一个你已经有的信息对不对」（check the spelling）。",
+        "l1_interference": "*Check the word in the dictionary if you do not know it.*（想说查生词）-> Look the word up in the dictionary if you do not know it."
       }
     ],
     "difficulty": {

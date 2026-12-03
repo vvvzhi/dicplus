@@ -1,0 +1,201 @@
+{
+  "headword": "leave",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她十七岁离开家。」从某地走掉，用哪个动词？",
+      "answer": "left",
+      "distractors": [
+        {
+          "word": "arrived",
+          "why_wrong": "arrive 是到达"
+        },
+        {
+          "word": "entered",
+          "why_wrong": "enter 是进入"
+        },
+        {
+          "word": "stayed",
+          "why_wrong": "stay 是留下"
+        }
+      ],
+      "grading": [
+        "是否答出 left",
+        "leave home",
+        "离开义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She ____ home at seventeen.",
+      "answer": "left",
+      "distractors": [
+        {
+          "word": "arrived",
+          "why_wrong": "方向相反"
+        },
+        {
+          "word": "entered",
+          "why_wrong": "方向相反"
+        },
+        {
+          "word": "reached",
+          "why_wrong": "reach 是到达"
+        }
+      ],
+      "grading": [
+        "left",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这趟车六点开往伦敦。用 leave for 写一句英文。",
+      "answer": "The train leaves for London at six.",
+      "distractors": [],
+      "grading": [
+        "leaves for",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我又把钥匙落在家里了。」东西留在某处忘带走，用哪个动词？",
+      "answer": "left",
+      "distractors": [
+        {
+          "word": "forgot",
+          "why_wrong": "forget 是脑子忘了，不指东西在哪"
+        },
+        {
+          "word": "lost",
+          "why_wrong": "lose 是丢了找不回来"
+        },
+        {
+          "word": "put",
+          "why_wrong": "put 是放，不含忘带"
+        }
+      ],
+      "grading": [
+        "是否答出 left",
+        "leave sth at home",
+        "落下义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I ____ my keys at home again.",
+      "answer": "left",
+      "distractors": [
+        {
+          "word": "forgot",
+          "why_wrong": "此处要说明钥匙还在家"
+        },
+        {
+          "word": "lost",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "kept",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "left",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你请对方把门开着。用 leave 写一句英文。",
+      "answer": "Please leave the door open.",
+      "distractors": [],
+      "grading": [
+        "leave the door open",
+        "形容词作宾补",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「她休产假到三月。」获准不上班的这段时间，用哪个名词？",
+      "answer": "leave",
+      "distractors": [
+        {
+          "word": "rest",
+          "why_wrong": "rest 是歇一会儿，不是准假"
+        },
+        {
+          "word": "holiday",
+          "why_wrong": "holiday 是公众假期"
+        },
+        {
+          "word": "break",
+          "why_wrong": "break 是短暂休息"
+        }
+      ],
+      "grading": [
+        "是否答出 leave",
+        "maternity leave",
+        "休假义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "She is on maternity ____ until March.",
+      "answer": "leave",
+      "distractors": [
+        {
+          "word": "rest",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "holiday",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "break",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "leave",
+        "on maternity leave",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说他请了两天假搬家。用 leave 写一句英文。",
+      "answer": "He took two days of leave to move house.",
+      "distractors": [],
+      "grading": [
+        "two days of leave",
+        "不定式表目的",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

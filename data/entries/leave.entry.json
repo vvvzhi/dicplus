@@ -1,0 +1,232 @@
+{
+  "headword": "leave",
+  "pos_forms": [
+    {
+      "form": "leaves",
+      "tag": "3sg"
+    },
+    {
+      "form": "left",
+      "tag": "past"
+    },
+    {
+      "form": "left",
+      "tag": "pp"
+    },
+    {
+      "form": "leaving",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/liːv/",
+    "amE": "/liːv/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "movement and departure",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to go away from a place or a person",
+      "definition_zh": "离开（某地或某人，走开）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "leave home",
+          "leave for London",
+          "leave the room"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She left home at seventeen.",
+          "zh": "她十七岁离开家。",
+          "context": "叙事"
+        },
+        {
+          "en": "The train leaves for London at six.",
+          "zh": "这趟车六点开往伦敦。",
+          "context": "出行"
+        }
+      ],
+      "chunks": [
+        "leave home",
+        "leave for London",
+        "leave the room"
+      ],
+      "translation_type": "等义词",
+      "note": "leave 后面直接跟地点（leave the room），说「动身去某地」用 leave for。中文「离开」和「出发去」都能用一个「走」，英文要靠 for 区分方向。",
+      "memory": {
+        "core_image": "一个人提着箱子，走出门口回头看了一下。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to let something stay where it is, especially by accident",
+      "definition_zh": "留下、落在（把东西放在某处，常指忘带）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "leave sth at home",
+          "leave the door open",
+          "leave a message"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I left my keys at home again.",
+          "zh": "我又把钥匙落在家里了。",
+          "context": "日常"
+        },
+        {
+          "en": "Please leave the door open.",
+          "zh": "请把门开着。",
+          "context": "请求"
+        }
+      ],
+      "chunks": [
+        "leave sth at home",
+        "leave the door open",
+        "leave a message"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「让某物保持原样、留在那儿」，宾语后面常接地点或形容词（leave the door open）。中文「落（là）」这个音只有这个义项有。",
+      "memory": {
+        "core_image": "玄关柜上一串钥匙，主人已经走远了。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "time away from work that you are allowed to take for rest or family reasons",
+      "definition_zh": "休假、准假（获准不上班的这段时间）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "on leave",
+          "maternity leave",
+          "take leave"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She is on maternity leave until March.",
+          "zh": "她休产假到三月。",
+          "context": "职场"
+        },
+        {
+          "en": "He took two days of leave to move house.",
+          "zh": "他请了两天假搬家。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "on leave",
+        "maternity leave",
+        "take leave"
+      ],
+      "translation_type": "近义词",
+      "note": "作名词时 leave 是不可数的「准假」，最常出现在 on leave（在休假）和 maternity leave（产假）里。中文「请假」是动作，英文请假要说 ask for leave 或 take leave。",
+      "memory": {
+        "core_image": "办公桌上贴着一张「休假中」的纸条。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个人走出门，把某样东西留在了屋里。",
+    "mnemonic": {
+      "text": "leave 的古英语原形 læfan 就是「使留下」。所以它同时管两件事：人走开（离开），东西留着（落下）——一个动作，两个方向，取决于走的是人还是物。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "depart",
+        "go away",
+        "quit"
+      ],
+      "antonyms": [
+        "arrive",
+        "enter",
+        "stay"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "leaving",
+        "leftovers"
+      ],
+      "root_affix": "古英语 læfan（使留下）"
+    },
+    "contrast": [
+      {
+        "with": "arrive",
+        "sense_id": "s1",
+        "distinction": "leave 是「从某地走掉」，arrive 是「到达某地」，两者是同一段行程的两头。中文「到了」和「走了」不会混，但英文的介词会：leave for London 是「动身去伦敦」，arrive in London 才是「到了伦敦」。",
+        "l1_interference": "*I left to London at six.*（动身去）-> I left for London at six."
+      },
+      {
+        "with": "enter",
+        "sense_id": "s1",
+        "distinction": "leave 是往外走，enter 是往里走，方向相反。enter 后面直接跟地点，不加 into（enter the room）；leave 也一样（leave the room）。两个词都不需要介词，这一点学生反而常加错。",
+        "l1_interference": "*He left from the room without a word.*（离开房间）-> He left the room without a word."
+      },
+      {
+        "with": "forget",
+        "sense_id": "s2",
+        "distinction": "把东西落在某处用 leave（I left my keys at home），脑子里忘了这件事用 forget（I forgot my keys）。中文「我忘带钥匙了」两种意思都有，英文必须分开：东西在哪儿用 leave，脑子空白用 forget。",
+        "l1_interference": "*I forgot my keys at home.*（钥匙还在家里）-> I left my keys at home."
+      },
+      {
+        "with": "rest",
+        "sense_id": "s3",
+        "distinction": "leave 是制度上的「准假」，要有单位批准、有天数（two days of leave）；rest 是身体上的「歇一会儿」（take a rest）。中文都说「休息」，英文一个走人事流程，一个走生理需求。",
+        "l1_interference": "*He is on rest for two weeks after the operation.*（病假）-> He is on leave for two weeks after the operation."
+      },
+      {
+        "with": "abandon",
+        "sense_id": "s1",
+        "distinction": "leave 只是「离开」，人还会回来（leave the room and come back）；abandon 是「弃之不管」，走了就不打算回来，还暗示本该负责。",
+        "l1_interference": "*He left his family and never came back.*（想说抛弃）-> He abandoned his family and never came back."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(1+2+3+2+5+4)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/leave"
+    ],
+    "uncertain_fields": []
+  }
+}

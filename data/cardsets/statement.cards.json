@@ -1,0 +1,136 @@
+{
+  "headword": "statement",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「公司发表声明否认这则报道。」正式对外说的一段话，用哪个名词？",
+      "answer": "statement",
+      "distractors": [
+        {
+          "word": "claim",
+          "why_wrong": "claim 暗示别人可能不信"
+        },
+        {
+          "word": "hint",
+          "why_wrong": "hint 是暗示，不挑明"
+        },
+        {
+          "word": "testimony",
+          "why_wrong": "testimony 专指法庭证词"
+        }
+      ],
+      "grading": [
+        "是否答出 statement",
+        "issue a statement",
+        "声明义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company issued a ____ denying the report.",
+      "answer": "statement",
+      "distractors": [
+        {
+          "word": "claim",
+          "why_wrong": "此处是官方发布"
+        },
+        {
+          "word": "hint",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "invoice",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "statement",
+        "issue a statement",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说部长在声明中表示将辞职。用 statement 写一句英文。",
+      "answer": "In a statement, the minister said she would resign.",
+      "distractors": [],
+      "grading": [
+        "In a statement",
+        "间接引语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「查一下对账单，看那笔钱少在哪。」银行给你的进出账记录，用哪个名词？",
+      "answer": "statement",
+      "distractors": [
+        {
+          "word": "bill",
+          "why_wrong": "bill 是这次该付多少"
+        },
+        {
+          "word": "invoice",
+          "why_wrong": "invoice 是商家索款单"
+        },
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是付款收据"
+        }
+      ],
+      "grading": [
+        "是否答出 statement",
+        "bank statement",
+        "对账单义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Check your ____ for the missing payment.",
+      "answer": "statement",
+      "distractors": [
+        {
+          "word": "bill",
+          "why_wrong": "此处是流水记录"
+        },
+        {
+          "word": "invoice",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "receipt",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "statement",
+        "物主代词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说银行每月寄一次对账单。用 statement 写一句英文。",
+      "answer": "The bank sends a monthly statement.",
+      "distractors": [],
+      "grading": [
+        "a monthly statement",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

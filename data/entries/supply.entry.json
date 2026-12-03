@@ -1,0 +1,186 @@
+{
+  "headword": "supply",
+  "pos_forms": [
+    {
+      "form": "supplies",
+      "tag": "3sg"
+    },
+    {
+      "form": "supplied",
+      "tag": "past"
+    },
+    {
+      "form": "supplied",
+      "tag": "pp"
+    },
+    {
+      "form": "supplying",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/səˈplaɪ/",
+    "amE": "/səˈplaɪ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "supply and support",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to provide someone or something with goods or materials they need",
+      "definition_zh": "供应、供给（成批提供货物或材料）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "supply sb with sth",
+          "supply sth to sb",
+          "supply the market"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company supplies schools with computers.",
+          "zh": "这家公司给学校供应电脑。",
+          "context": "商业"
+        },
+        {
+          "en": "Local farms supply vegetables to the city.",
+          "zh": "本地农场向这座城市供应蔬菜。",
+          "context": "农业"
+        }
+      ],
+      "chunks": [
+        "supply sb with sth",
+        "supply sth to sb",
+        "supply the market"
+      ],
+      "translation_type": "近义词",
+      "note": "supply 强调「持续、成批地供货」，两种句型：supply sb with sth 或 supply sth to sb，不能写 *supply sb sth*。单件随手给用 give，成批供货才用 supply。",
+      "memory": {
+        "core_image": "一辆货车停在仓库门口，一箱箱往下卸。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "an amount of something that is available to be used",
+      "definition_zh": "供应量、储备（可动用的数量）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a supply of",
+          "supplies of food",
+          "in short supply"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The world’s supply of clean water is falling.",
+          "zh": "全球清洁水的供应量在下降。",
+          "context": "环境"
+        },
+        {
+          "en": "Fresh supplies arrived on Friday.",
+          "zh": "新一批补给周五到了。",
+          "context": "救援"
+        }
+      ],
+      "chunks": [
+        "a supply of",
+        "supplies of food",
+        "in short supply"
+      ],
+      "translation_type": "近义词",
+      "note": "名词 supply 指「可供使用的量」，常用复数 supplies 表示「补给品」。in short supply 是固定说法，意思是「供应不足」，不能说 *in short supply of*。",
+      "memory": {
+        "core_image": "仓库货架上的箱子只剩最后两排。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一条从仓库通向货架的输送线，货不断往上补。",
+    "mnemonic": {
+      "text": "sup-（从下往上，同 sub- 的变体）+ plere（填满，同 complete、plenty）→ 从下面把空处填满。补货是填满货架，储备是被填满的那一堆，两个义项共用「填补空缺」这一个画面。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "provide",
+        "furnish",
+        "deliver"
+      ],
+      "antonyms": [
+        "demand",
+        "shortage"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "supplier",
+        "supplies",
+        "supply chain"
+      ],
+      "root_affix": "拉丁 supplere（填满）"
+    },
+    "contrast": [
+      {
+        "with": "provide",
+        "sense_id": "s1",
+        "distinction": "provide 范围最广，给信息、机会、帮助都行（provide support）；supply 专指货物、材料的成批供应，商业味更重。提供帮助用 provide，供应零件用 supply。",
+        "l1_interference": "*The school supplied us with a lot of help.*（提供帮助）-> The school provided us with a lot of help."
+      },
+      {
+        "with": "shortage",
+        "sense_id": "s2",
+        "distinction": "supply 是「有多少可用」，shortage 是「不够用」，一个说存量、一个说缺口。in short supply 是「供应不足」，a shortage of 是「缺多少」，两者意思相近但句型不同。",
+        "l1_interference": "*There is a supply of nurses in the region.*（想说缺护士）-> There is a shortage of nurses in the region."
+      },
+      {
+        "with": "source",
+        "sense_id": "s2",
+        "distinction": "source 是「从哪里来」，回答来源；supply 是「有多少可用」，回答存量。a source of water 是水源，a supply of water 是储水量。",
+        "l1_interference": "*The village has a good supply of this information.*（说信息来源）-> The village is a good source of this information."
+      },
+      {
+        "with": "resource",
+        "sense_id": "s2",
+        "distinction": "resource 指可被利用的财力、物力、人力，偏宏观（natural resources）；supply 指具体的供货量或补给品（supplies of food）。国家资源用 resource，灾区补给用 supply。",
+        "l1_interference": "*Rescue teams brought resources of food and water.*（说补给品）-> Rescue teams brought supplies of food and water."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+3+2+4+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/supply"
+    ],
+    "uncertain_fields": []
+  }
+}

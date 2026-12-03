@@ -1,0 +1,201 @@
+{
+  "headword": "check",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「发报告之前先核对一下数字。」看数字对不对，用哪个动词？",
+      "answer": "Check",
+      "distractors": [
+        {
+          "word": "Look",
+          "why_wrong": "look 要配 up 或 into"
+        },
+        {
+          "word": "Test",
+          "why_wrong": "test 是测试，不是核对"
+        },
+        {
+          "word": "Count",
+          "why_wrong": "count 是数个数"
+        }
+      ],
+      "grading": [
+        "是否答出 Check",
+        "check the figures",
+        "核对义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ the figures before you send the report.",
+      "answer": "Check",
+      "distractors": [
+        {
+          "word": "Test",
+          "why_wrong": "test 要设题或实验"
+        },
+        {
+          "word": "Count",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "Watch",
+          "why_wrong": "watch 是观看"
+        }
+      ],
+      "grading": [
+        "Check",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你请对方看看门锁了没有。用 check 写一句英文。",
+      "answer": "Could you check whether the door is locked?",
+      "distractors": [],
+      "grading": [
+        "check whether",
+        "被动从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「医生很快检查了一下我的膝盖。」指查看一次的名词，用哪个词？",
+      "answer": "check",
+      "distractors": [
+        {
+          "word": "test",
+          "why_wrong": "test 指测验或化验"
+        },
+        {
+          "word": "look",
+          "why_wrong": "look 是看，不是核查"
+        },
+        {
+          "word": "watch",
+          "why_wrong": "watch 是持续观看"
+        }
+      ],
+      "grading": [
+        "是否答出 check",
+        "a quick check",
+        "检查义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The doctor did a quick ____ on my knee.",
+      "answer": "check",
+      "distractors": [
+        {
+          "word": "test",
+          "why_wrong": "此处是一次查看"
+        },
+        {
+          "word": "look",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "watch",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "check",
+        "a quick check",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说安检对每个包做例行检查。用 check 写一句英文。",
+      "answer": "Security runs a routine check on every bag.",
+      "distractors": [],
+      "grading": [
+        "a routine check on",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「可以结账吗？」美式餐厅里要那张结账单，用哪个名词？",
+      "answer": "check",
+      "distractors": [
+        {
+          "word": "invoice",
+          "why_wrong": "invoice 是公司间的索款单"
+        },
+        {
+          "word": "bill",
+          "why_wrong": "bill 是英式说法"
+        },
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是付款后的收据"
+        }
+      ],
+      "grading": [
+        "是否答出 check",
+        "the check, please",
+        "账单义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Could we have the ____, please?",
+      "answer": "check",
+      "distractors": [
+        {
+          "word": "invoice",
+          "why_wrong": "餐馆不用 invoice"
+        },
+        {
+          "word": "receipt",
+          "why_wrong": "receipt 是付款后才有"
+        },
+        {
+          "word": "record",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "check",
+        "固定说法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说他结了账，还留了小费。用 check 写一句英文。",
+      "answer": "He paid the check and left a tip.",
+      "distractors": [],
+      "grading": [
+        "paid the check",
+        "left a tip",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

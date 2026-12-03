@@ -1,0 +1,233 @@
+{
+  "headword": "release",
+  "pos_forms": [
+    {
+      "form": "releases",
+      "tag": "3sg"
+    },
+    {
+      "form": "released",
+      "tag": "past"
+    },
+    {
+      "form": "released",
+      "tag": "pp"
+    },
+    {
+      "form": "releasing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈliːs/",
+    "amE": "/rɪˈliːs/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "freedom and control",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to let a person or animal go free after being held",
+      "definition_zh": "释放、放走（把被关着的人或动物放出来）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "release a prisoner",
+          "release sb from prison",
+          "be released on bail"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The two men were released without charge.",
+          "zh": "那两个人没被起诉就放了。",
+          "context": "新闻"
+        },
+        {
+          "en": "They released the birds back into the wild.",
+          "zh": "他们把鸟放回了野外。",
+          "context": "自然"
+        }
+      ],
+      "chunks": [
+        "release a prisoner",
+        "release sb from prison",
+        "be released on bail"
+      ],
+      "translation_type": "近义词",
+      "note": "release 是「放开、允许离开」，主语多是官方或抓住它的人（police released him）。中文「放」既可以是松开手，也可以是放人走，英文里对应 let go 和 release 两种说法。",
+      "memory": {
+        "core_image": "铁门打开，一个人走出去，回头看了一眼。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to make a film, record, book or piece of news available to the public",
+      "definition_zh": "发行、发布（电影、唱片、书籍、消息公之于众）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "release a film",
+          "release a statement",
+          "be released next month"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The album will be released next month.",
+          "zh": "这张专辑下个月发行。",
+          "context": "娱乐"
+        },
+        {
+          "en": "Police released a statement on Tuesday.",
+          "zh": "警方周二发布了一份声明。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "release a film",
+        "release a statement",
+        "be released next month"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「让作品或消息面世」，宾语是电影、专辑、声明。它偏官方或商业口吻；写书出版更常说 publish，两者在书籍上都能用，但 release 更强调「投放市场」。",
+      "memory": {
+        "core_image": "影院门口的排片表换上了新片名。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to stop holding something and let it move freely",
+      "definition_zh": "松开、放开（不再握住，让东西自由）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "release your grip",
+          "release the brake",
+          "release the tension"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Release the brake slowly as you pull away.",
+          "zh": "起步时慢慢松开刹车。",
+          "context": "驾驶"
+        },
+        {
+          "en": "He released his grip on the rope.",
+          "zh": "他松开了抓着绳子的手。",
+          "context": "户外"
+        }
+      ],
+      "chunks": [
+        "release your grip",
+        "release the brake",
+        "release the tension"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「松开原本握紧或压住的东西」，宾语常是 grip、brake、tension 这类抽象或机械对象。日常说「松手」的口语是 let go，操作说明书里才用 release。",
+      "memory": {
+        "core_image": "握紧的拳头慢慢摊开，掌心的印子还在。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一道锁被打开，里面的东西重获自由。",
+    "mnemonic": {
+      "text": "re-（回）+ laxare（放松，同 relax、relaxation）→ 松回去。抓住的手松开（s3）、关着的人放开（s1）、压着的作品放出去（s2），三个义项都是「解除束缚」。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "free",
+        "let go",
+        "publish"
+      ],
+      "antonyms": [
+        "hold",
+        "catch",
+        "detain"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "release",
+        "released",
+        "relax"
+      ],
+      "root_affix": "拉丁 relaxare（放松）"
+    },
+    "contrast": [
+      {
+        "with": "hold",
+        "sense_id": "s1",
+        "distinction": "hold 是「抓着不放、关着不放」，release 是它的反面：解除控制。警察 hold a suspect 是拘留，release a suspect 是放人。",
+        "l1_interference": "*The police held the two men without charge and let them go home.*（想说放人）-> The police released the two men without charge."
+      },
+      {
+        "with": "publish",
+        "sense_id": "s2",
+        "distinction": "publish 专指「出版、刊登」，对象是书、文章、研究；release 的对象更广，电影、专辑、声明、数据都能 release，还强调「投放给公众」这个动作。",
+        "l1_interference": "*The band will publish its new album in May.*（发专辑）-> The band will release its new album in May."
+      },
+      {
+        "with": "unfasten",
+        "sense_id": "s3",
+        "distinction": "unfasten 是「解开扣子、拉链、绳结」这类固定连接；release 是「松开握着的力」，宾语是 grip、brake、tension。解扣子用 unfasten，松手用 release。",
+        "l1_interference": "*He released his seat belt and got out.*（解开安全带）-> He unfastened his seat belt and got out."
+      },
+      {
+        "with": "catch",
+        "sense_id": "s1",
+        "distinction": "catch 是「抓住正在动的东西」，release 是「放掉」，动作方向相反。catch a bird 是捉住，release a bird 是放飞，这一对在自然类文章里几乎成对出现。",
+        "l1_interference": "*They caught the birds and set them free in the wild.*（一捉一放，用词重复）-> They caught the birds and released them into the wild."
+      },
+      {
+        "with": "grab",
+        "sense_id": "s3",
+        "distinction": "grab 是「突然用力抓住」，动作快而猛；release 是「把手松开」。write 报告时这一对常用来描述过程：grab the handle, then release it slowly。",
+        "l1_interference": "*Grab the rope and do not release it until I say so.*（此处 release 太书面，口语用 let go）-> Grab the rope and do not let go until I say so."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 4
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+2+3+2+4+4)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/release"
+    ],
+    "uncertain_fields": []
+  }
+}

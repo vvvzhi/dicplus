@@ -1,0 +1,186 @@
+{
+  "headword": "statement",
+  "pos_forms": [
+    {
+      "form": "statements",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈsteɪtmənt/",
+    "amE": "/ˈsteɪtmənt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "advocacy and statement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "something that someone says or writes publicly and officially",
+      "definition_zh": "声明、陈述（公开或正式说出的一段话）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "issue a statement",
+          "a statement from",
+          "in a statement"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company issued a statement denying the report.",
+          "zh": "公司发表声明否认这则报道。",
+          "context": "新闻"
+        },
+        {
+          "en": "In a statement, the minister said she would resign.",
+          "zh": "部长在声明中表示将辞职。",
+          "context": "政治"
+        }
+      ],
+      "chunks": [
+        "issue a statement",
+        "a statement from",
+        "in a statement"
+      ],
+      "translation_type": "近义词",
+      "note": "statement 是「正式对外说的话」，最常出现在 issue a statement（发表声明）里。它比 remark 正式，也比 claim 中性——claim 暗示别人可能不信，statement 不预设真假。",
+      "memory": {
+        "core_image": "一张印着抬头的纸，被推到记者面前。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a list sent by a bank showing money paid in and out of your account",
+      "definition_zh": "（银行）对账单、结算单（记录一段时间的进出账）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a bank statement",
+          "a monthly statement",
+          "check your statement"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Check your statement for the missing payment.",
+          "zh": "查一下对账单，看那笔钱少在哪。",
+          "context": "银行"
+        },
+        {
+          "en": "The bank sends a monthly statement.",
+          "zh": "银行每月寄一次对账单。",
+          "context": "金融"
+        }
+      ],
+      "chunks": [
+        "a bank statement",
+        "a monthly statement",
+        "check your statement"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是银行定期寄来的「进出账记录」，中文叫对账单。它和 bill 不同：bill 是「你要付多少」，statement 是「你这段时间进出了多少」。",
+      "memory": {
+        "core_image": "一张密密麻麻的流水单，日期一栏一栏往下排。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一句话被正式说出口，落在纸面上。",
+    "mnemonic": {
+      "text": "state（陈述）+ -ment（名词后缀）→ 陈述出来的东西。state 是动词「正式说出」，加 -ment 就成了一份可以引用的文字，于是又引申出银行那份逐条列出的对账单。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "declaration",
+        "announcement",
+        "account"
+      ],
+      "antonyms": [
+        "question",
+        "silence"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "state",
+        "stated",
+        "statesman"
+      ],
+      "root_affix": "拉丁 status（状态、立场）"
+    },
+    "contrast": [
+      {
+        "with": "state",
+        "sense_id": "s1",
+        "distinction": "state 是动词「正式陈述」，statement 是它的名词形式：state the facts 是陈述事实，a statement of the facts 是那份陈述。中文「声明」只能作名词，英文这两个词性要分开。",
+        "l1_interference": "*The minister stated a statement about the delay.*（动词与名词重复）-> The minister issued a statement about the delay."
+      },
+      {
+        "with": "claim",
+        "sense_id": "s1",
+        "distinction": "claim 是「声称」，暗含「别人可能不信、还没证实」；statement 是「正式说明」，不预设真假。报道争议用 claim，公司发官方口径用 statement。",
+        "l1_interference": "*The company claimed in an official statement that it had done nothing wrong.*（想说正式声明）-> The company said in a statement that it had done nothing wrong."
+      },
+      {
+        "with": "hint",
+        "sense_id": "s1",
+        "distinction": "hint 是「暗示」，说了但不挑明；statement 是「明说」，还往往是对外公开的。想让人自己猜用 hint，想留下白纸黑字用 statement。",
+        "l1_interference": "*He gave no statement about his plans, only a smile.*（想说暗示）-> He gave no hint about his plans, only a smile."
+      },
+      {
+        "with": "testimony",
+        "sense_id": "s1",
+        "distinction": "testimony 专指「法庭上证人说的话」，有法律效力；statement 是任何正式公开发言，包括警方笔录、公司公告。法庭作证用 testimony，对外发公告用 statement。",
+        "l1_interference": "*Her statement in court helped convict him.*（法庭证词）-> Her testimony in court helped convict him."
+      },
+      {
+        "with": "invoice",
+        "sense_id": "s2",
+        "distinction": "invoice 是商家开给客户、等着收钱的索款单；bank statement 是银行给你的进出账记录，不涉及谁付谁。要钱用 invoice，核账用 statement。",
+        "l1_interference": "*The bank sent me an invoice listing last month’s payments.*（银行流水）-> The bank sent me a statement listing last month’s payments."
+      },
+      {
+        "with": "bill",
+        "sense_id": "s2",
+        "distinction": "bill 是「这次该付多少」，一次一张；statement 是「这段时间收了多少、付了多少」，按期汇总。付电费用 bill，核对自己的账用 statement。",
+        "l1_interference": "*I checked the bill to see where the money had gone.*（想核对流水）-> I checked the statement to see where the money had gone."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 1,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+4+1+4+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/statement"
+    ],
+    "uncertain_fields": []
+  }
+}

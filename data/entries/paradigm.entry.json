@@ -5,7 +5,10 @@
     "brE": "/ˈpær.ə.daɪm/",
     "amE": "/ˈper.ə.daɪm/"
   },
-  "frequency": { "band": "top6000", "cefr": "C1" },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
   "semantic_field": "research and evidence",
   "senses": [
     {
@@ -14,10 +17,17 @@
       "is_prototype": true,
       "definition_en": "a set of basic assumptions and methods that defines how a subject is studied at a given time",
       "definition_zh": "范式（一个时期里被共同接受的基本假设与方法框架）",
-      "register": ["术语"],
+      "register": [
+        "术语"
+      ],
       "grammar": {
         "countability": "可数",
-        "colligation": ["a paradigm shift", "the dominant paradigm", "within the existing paradigm", "a new paradigm for sth"]
+        "colligation": [
+          "a paradigm shift",
+          "the dominant paradigm",
+          "within the existing paradigm",
+          "a new paradigm for sth"
+        ]
       },
       "examples": [
         {
@@ -31,7 +41,12 @@
           "context": "文献评论"
         }
       ],
-      "chunks": ["a paradigm shift", "the dominant paradigm", "within the existing paradigm", "a new paradigm for"],
+      "chunks": [
+        "a paradigm shift",
+        "the dominant paradigm",
+        "within the existing paradigm",
+        "a new paradigm for"
+      ],
       "translation_type": "近义词",
       "note": "术语，来自库恩《科学革命的结构》：范式是一整套「什么问题值得问、什么算答案」的共识，不是单个理论。因此 paradigm shift 的分量很重，指整个提问方式换了，不是「思路调整」。中文常把它泛化成「模式」，说「换个范式」；英文 paradigm 仍偏学术，日常说「换个做法」用 approach。"
     },
@@ -40,10 +55,16 @@
       "pos": "n.",
       "definition_en": "a typical example or model of something",
       "definition_zh": "典范、典型模式（某一类事物的样板）",
-      "register": ["正式"],
+      "register": [
+        "正式"
+      ],
       "grammar": {
         "countability": "可数",
-        "colligation": ["a paradigm of sth", "the paradigm case", "a paradigm example"]
+        "colligation": [
+          "a paradigm of sth",
+          "the paradigm case",
+          "a paradigm example"
+        ]
       },
       "examples": [
         {
@@ -57,7 +78,11 @@
           "context": "商业案例"
         }
       ],
-      "chunks": ["a paradigm of sth", "the paradigm case", "a paradigm example"],
+      "chunks": [
+        "a paradigm of sth",
+        "the paradigm case",
+        "a paradigm example"
+      ],
       "translation_type": "近义词",
       "note": "这一义项是「样板、典型」，来自希腊语 paradeigma 的本义，与 s1 同源但不同层级：paradigm of X 是「X 的样板」，不是「研究 X 的框架」。写作里 paradigm case 与 typical case 近似，但前者更正式、暗示「可作标准」。"
     }
@@ -70,10 +95,21 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["framework", "model", "worldview（s1）", "exemplar（s2）"],
+      "synonyms": [
+        "framework",
+        "model",
+        "worldview（s1）",
+        "exemplar（s2）"
+      ],
       "antonyms": [],
-      "hyponyms": ["paradigm shift", "research paradigm"],
-      "derivatives": ["paradigmatic", "paradigmatically"],
+      "hyponyms": [
+        "paradigm shift",
+        "research paradigm"
+      ],
+      "derivatives": [
+        "paradigmatic",
+        "paradigmatically"
+      ],
       "root_affix": "para-（旁）+ deigma（展示，希腊 deiknynai「指示」）"
     },
     "contrast": [
@@ -112,6 +148,12 @@
         "sense_id": "s1",
         "distinction": "中文「范式」近年被泛用成「套路、模板」（写作范式、答题范式），语气比英文轻得多；英文 paradigm 用于学术时分量很重。中文说「这是一种新的商业模式范式」，英文更自然的是 a new business model。",
         "l1_interference": "*This is a new paradigm of online shopping.* （只是新玩法）→ This is a new model of online shopping."
+      },
+      {
+        "with": "framework",
+        "sense_id": "s1",
+        "distinction": "paradigm 是「一整个时期被共同接受的基本假设」，范围大、换一次就是科学革命；framework 可大可小，一篇文章也能有自己的分析框架。",
+        "l1_interference": "*The study uses a simple paradigm of three questions.*（想说分析框架）-> The study uses a simple framework of three questions."
       }
     ],
     "difficulty": {
@@ -132,7 +174,9 @@
     "version": "0.1.0",
     "language_pair": "en-zh",
     "generated_by": "prompt:entry-generator@1",
-    "sources": ["https://www.etymonline.com/word/paradigm"],
+    "sources": [
+      "https://www.etymonline.com/word/paradigm"
+    ],
     "uncertain_fields": []
   }
 }

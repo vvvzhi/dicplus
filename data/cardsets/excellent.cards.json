@@ -1,0 +1,136 @@
+{
+  "headword": "excellent",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「菜非常好，服务人员也很热情。」质量非常高，用哪个形容词？",
+      "answer": "excellent",
+      "distractors": [
+        {
+          "word": "good",
+          "why_wrong": "good 只是达标，程度低一档"
+        },
+        {
+          "word": "fine",
+          "why_wrong": "fine 是还行、可以"
+        },
+        {
+          "word": "poor",
+          "why_wrong": "意思相反"
+        }
+      ],
+      "grading": [
+        "是否答出 excellent",
+        "excellent quality",
+        "极好义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The food was ____ and the staff were kind.",
+      "answer": "excellent",
+      "distractors": [
+        {
+          "word": "fine",
+          "why_wrong": "fine 语气平淡"
+        },
+        {
+          "word": "poor",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "free",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "excellent",
+        "形容词作表语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她很擅长在压力下解决问题。用 excellent 写一句英文。",
+      "answer": "She is excellent at solving problems under pressure.",
+      "distractors": [],
+      "grading": [
+        "excellent at",
+        "动名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我们八点出发。」「太好了！」口语里单独叫好，用哪个形容词？",
+      "answer": "Excellent",
+      "distractors": [
+        {
+          "word": "Fine",
+          "why_wrong": "fine 是「行吧」，语气平淡"
+        },
+        {
+          "word": "Poor",
+          "why_wrong": "意思相反"
+        },
+        {
+          "word": "Free",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 Excellent",
+        "独立感叹用法",
+        "赞同义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "“We leave at eight.” “____!”",
+      "answer": "Excellent",
+      "distractors": [
+        {
+          "word": "Fine",
+          "why_wrong": "此处要真心叫好"
+        },
+        {
+          "word": "Poor",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "Slow",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "Excellent",
+        "独立成句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你听到一个好消息，说这消息太好了。用 excellent 写一句英文。",
+      "answer": "That is excellent news.",
+      "distractors": [],
+      "grading": [
+        "excellent news",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

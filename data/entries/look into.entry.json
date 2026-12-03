@@ -1,15 +1,27 @@
 {
   "headword": "look into",
   "pos_forms": [
-    { "form": "looked into", "tag": "past" },
-    { "form": "looking into", "tag": "ing" },
-    { "form": "looks into", "tag": "3sg" }
+    {
+      "form": "looked into",
+      "tag": "past"
+    },
+    {
+      "form": "looking into",
+      "tag": "ing"
+    },
+    {
+      "form": "looks into",
+      "tag": "3sg"
+    }
   ],
   "phonetics": {
     "brE": "/ˌlʊk ˈɪntuː/",
     "amE": "/ˌlʊk ˈɪntuː/"
   },
-  "frequency": { "band": "top3000", "cefr": "B1" },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
   "semantic_field": "inquiry and investigation",
   "senses": [
     {
@@ -18,10 +30,17 @@
       "is_prototype": true,
       "definition_en": "to try to find out the truth about a problem or a complaint by asking questions",
       "definition_zh": "调查、查清（问题或投诉的真相）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["look into a complaint", "look into the matter", "look into why ...", "have sth looked into"]
+        "colligation": [
+          "look into a complaint",
+          "look into the matter",
+          "look into why ...",
+          "have sth looked into"
+        ]
       },
       "examples": [
         {
@@ -35,7 +54,12 @@
           "context": "新闻"
         }
       ],
-      "chunks": ["look into the matter", "look into a complaint", "look into why", "promise to look into it"],
+      "chunks": [
+        "look into the matter",
+        "look into a complaint",
+        "look into why",
+        "promise to look into it"
+      ],
       "translation_type": "近义词",
       "note": "非字面义：不是「往里看」，而是「查清楚」。宾语多是问题、投诉、事件（matter、complaint、allegation），也可以是 why 从句。正式程度上比 investigate 轻，日常与商务场合都用；investigate 更正式、更像执法或学术。代词宾语夹中间：look into it，不说 *look it into*。"
     },
@@ -44,10 +68,16 @@
       "pos": "phrase",
       "definition_en": "to direct your eyes towards the inside of something",
       "definition_zh": "往里看（字面义，眼睛看向某物的内部）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "不及物",
-        "colligation": ["look into the box", "look into the room", "look into the mirror"]
+        "colligation": [
+          "look into the box",
+          "look into the room",
+          "look into the mirror"
+        ]
       },
       "examples": [
         {
@@ -61,7 +91,12 @@
           "context": "找人"
         }
       ],
-      "chunks": ["look into the box", "look into the room", "look into the mirror", "look into the distance"],
+      "chunks": [
+        "look into the box",
+        "look into the room",
+        "look into the mirror",
+        "look into the distance"
+      ],
       "translation_type": "近义词",
       "note": "字面义，重音在 into 上。与「调查」义靠宾语区分：看的是具体的箱、房、镜子，就是字面义；接 the matter、a complaint、why 从句，就是调查。"
     }
@@ -74,8 +109,16 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["investigate", "examine", "check", "probe"],
-      "antonyms": ["ignore", "overlook"],
+      "synonyms": [
+        "investigate",
+        "examine",
+        "check",
+        "probe"
+      ],
+      "antonyms": [
+        "ignore",
+        "overlook"
+      ],
       "hyponyms": [],
       "derivatives": [],
       "root_affix": "look（看）+ into（进入内部）"
@@ -122,14 +165,20 @@
         "sense_id": "s1",
         "distinction": "come across 是碰巧发现线索，look into 是开始正式调查。翻旧箱子翻到合同是 come across，收到投诉后开始查是 look into。",
         "l1_interference": "*We came across the complaint last week and will come across it further.* → We came across the complaint last week and will look into it further."
-      }
-,
+      },
       {
         "with": "overlook",
         "sense_id": "s1",
         "distinction": "look into 是主动调查未知疑点，overlook 是目光滑过没看到，方向相反。中文「查」与「漏看」要在英文里分开。",
         "l1_interference": "They overlooked the complaint carefully. → They looked into the complaint carefully."
-      }],
+      },
+      {
+        "with": "check",
+        "sense_id": "s1",
+        "distinction": "look into 是「调查」，要追查真相、可能花几天（look into a complaint）；check 是「核对」，看一眼确认对不对（check the figures）。",
+        "l1_interference": "*The police are checking the complaint.*（想说调查）-> The police are looking into the complaint."
+      }
+    ],
     "difficulty": {
       "frequency": 2,
       "concreteness": 2,

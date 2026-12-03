@@ -1,0 +1,136 @@
+{
+  "headword": "framework",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这项研究需要一个清晰的理论框架。」作研究依据的一套概念，用哪个名词？",
+      "answer": "framework",
+      "distractors": [
+        {
+          "word": "theory",
+          "why_wrong": "theory 是对现象的解释"
+        },
+        {
+          "word": "model",
+          "why_wrong": "model 是可计算的简化表示"
+        },
+        {
+          "word": "methodology",
+          "why_wrong": "methodology 管研究步骤"
+        }
+      ],
+      "grading": [
+        "是否答出 framework",
+        "theoretical framework",
+        "框架义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The study needs a clear theoretical ____.",
+      "answer": "framework",
+      "distractors": [
+        {
+          "word": "theory",
+          "why_wrong": "此处指概念架子"
+        },
+        {
+          "word": "model",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "structure",
+          "why_wrong": "不用于此搭配"
+        }
+      ],
+      "grading": [
+        "framework",
+        "theoretical framework",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说新规是在现有法律框架内引入的。用 framework 写一句英文。",
+      "answer": "New rules were introduced within the existing legal framework.",
+      "distractors": [],
+      "grading": [
+        "within the framework of",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「那栋楼只剩下钢骨架。」支撑整体的主体结构，用哪个名词？",
+      "answer": "framework",
+      "distractors": [
+        {
+          "word": "structure",
+          "why_wrong": "structure 指整体构造"
+        },
+        {
+          "word": "theory",
+          "why_wrong": "语义完全不符"
+        },
+        {
+          "word": "model",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 framework",
+        "a steel framework",
+        "骨架义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Only the steel ____ of the building was left.",
+      "answer": "framework",
+      "distractors": [
+        {
+          "word": "model",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "theory",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "paradigm",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "framework",
+        "the framework of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说工人先搭骨架，再砌墙。用 framework 写一句英文。",
+      "answer": "Workers put up the framework before the walls.",
+      "distractors": [],
+      "grading": [
+        "put up the framework",
+        "before 从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,13 +1,19 @@
 {
   "headword": "methodology",
   "pos_forms": [
-    { "form": "methodologies", "tag": "pl" }
+    {
+      "form": "methodologies",
+      "tag": "pl"
+    }
   ],
   "phonetics": {
     "brE": "/ˌmeθ.əˈdɒl.ə.dʒi/",
     "amE": "/ˌmeθ.əˈdɑː.lə.dʒi/"
   },
-  "frequency": { "band": "top6000", "cefr": "C1" },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
   "semantic_field": "research and evidence",
   "senses": [
     {
@@ -16,10 +22,17 @@
       "is_prototype": true,
       "definition_en": "the set of methods and principles used to carry out research in a field",
       "definition_zh": "方法论（研究某一领域时采用的方法体系与原则）",
-      "register": ["术语"],
+      "register": [
+        "术语"
+      ],
       "grammar": {
         "countability": "可数/不可数",
-        "colligation": ["research methodology", "the methodology of the study", "a mixed-methods methodology", "methodological choices"]
+        "colligation": [
+          "research methodology",
+          "the methodology of the study",
+          "a mixed-methods methodology",
+          "methodological choices"
+        ]
       },
       "examples": [
         {
@@ -33,7 +46,12 @@
           "context": "学术争论"
         }
       ],
-      "chunks": ["research methodology", "the methodology of the study", "methodology section", "methodological choices"],
+      "chunks": [
+        "research methodology",
+        "the methodology of the study",
+        "methodology section",
+        "methodological choices"
+      ],
       "translation_type": "近义词",
       "note": "层级高于 method：method 是具体的做法（发问卷、做访谈），methodology 是「为什么这样选、整套怎么搭」的体系与原则。论文里的 Methodology 章节不是「用了什么方法」的清单，而是论证方法选择合理的地方。把 methodology 当 method 的同义替换会用错层级——说 the methodology is a questionnaire 是把体系说成了一个工具。"
     },
@@ -42,10 +60,16 @@
       "pos": "n.",
       "definition_en": "the study of how research should be done, as a subject in itself",
       "definition_zh": "方法论学科（研究「研究该怎么做」这门学问）",
-      "register": ["术语"],
+      "register": [
+        "术语"
+      ],
       "grammar": {
         "countability": "不可数",
-        "colligation": ["a course in methodology", "debates in methodology", "methodology as a field"]
+        "colligation": [
+          "a course in methodology",
+          "debates in methodology",
+          "methodology as a field"
+        ]
       },
       "examples": [
         {
@@ -59,7 +83,11 @@
           "context": "学科史"
         }
       ],
-      "chunks": ["a course in methodology", "debates in methodology", "methodology as a field"],
+      "chunks": [
+        "a course in methodology",
+        "debates in methodology",
+        "methodology as a field"
+      ],
       "translation_type": "近义词",
       "note": "这一义项指学科本身，不加冠词、不说 a methodology。与 s1 的区别：s1 是「某一项研究的方法体系」，可以说 the methodology of this study；s2 是「方法论这门学问」，只能说 studies in methodology。"
     }
@@ -72,10 +100,22 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["approach", "framework", "procedure（更窄）"],
+      "synonyms": [
+        "approach",
+        "framework",
+        "procedure（更窄）"
+      ],
       "antonyms": [],
-      "hyponyms": ["mixed-methods methodology", "qualitative methodology"],
-      "derivatives": ["method", "methodological", "methodologically", "methodologist"],
+      "hyponyms": [
+        "mixed-methods methodology",
+        "qualitative methodology"
+      ],
+      "derivatives": [
+        "method",
+        "methodological",
+        "methodologically",
+        "methodologist"
+      ],
       "root_affix": "meta-（沿着）+ hodos（路，希腊语）→ method「路径」；+ -logia（学问）"
     },
     "contrast": [
@@ -120,6 +160,12 @@
         "sense_id": "s1",
         "distinction": "research 是「用方法做的事」，methodology 是「这套方法的原则」。论文的 Methods 一节交代 methodology，整篇论文报告的是 research。中文里两者都能叫「研究」，英文不能互换。",
         "l1_interference": "*The research of this paper is not clearly explained.*（想说方法部分）→ The methodology of this paper is not clearly explained."
+      },
+      {
+        "with": "framework",
+        "sense_id": "s1",
+        "distinction": "methodology 是「怎么研究」的方法体系，管的是研究步骤；framework 是「怎么理解问题」的概念架子，管的是看问题的角度。",
+        "l1_interference": "*The framework section explains how the interviews were carried out.*（说的是研究步骤）-> The methodology section explains how the interviews were carried out."
       }
     ],
     "difficulty": {

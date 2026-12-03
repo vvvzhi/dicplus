@@ -1,0 +1,136 @@
+{
+  "headword": "supply",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这家公司给学校供应电脑。」成批提供货物，用哪个动词？",
+      "answer": "supplies",
+      "distractors": [
+        {
+          "word": "provides",
+          "why_wrong": "provide 范围更广，不强调供货"
+        },
+        {
+          "word": "offers",
+          "why_wrong": "offer 是主动提出给予"
+        },
+        {
+          "word": "lends",
+          "why_wrong": "lend 是借出"
+        }
+      ],
+      "grading": [
+        "是否答出 supplies",
+        "supply sb with sth",
+        "供应义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company ____ schools with computers.",
+      "answer": "supplies",
+      "distractors": [
+        {
+          "word": "offers",
+          "why_wrong": "offer 不接 with"
+        },
+        {
+          "word": "lends",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "sells",
+          "why_wrong": "sell 不接 with"
+        }
+      ],
+      "grading": [
+        "supplies",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说本地农场向这座城市供应蔬菜。用 supply 写一句英文。",
+      "answer": "Local farms supply vegetables to the city.",
+      "distractors": [],
+      "grading": [
+        "supply sth to sb",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「全球清洁水的供应量在下降。」可供使用的数量，用哪个名词？",
+      "answer": "supply",
+      "distractors": [
+        {
+          "word": "source",
+          "why_wrong": "source 是来源"
+        },
+        {
+          "word": "shortage",
+          "why_wrong": "shortage 是短缺"
+        },
+        {
+          "word": "resource",
+          "why_wrong": "resource 偏资源整体"
+        }
+      ],
+      "grading": [
+        "是否答出 supply",
+        "the supply of",
+        "供应量义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The world’s ____ of clean water is falling.",
+      "answer": "supply",
+      "distractors": [
+        {
+          "word": "source",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "shortage",
+          "why_wrong": "shortage 不与 falling 这样搭配"
+        },
+        {
+          "word": "resource",
+          "why_wrong": "此处指存量"
+        }
+      ],
+      "grading": [
+        "supply",
+        "the supply of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说新一批补给周五到了。用 supply 的复数写一句英文。",
+      "answer": "Fresh supplies arrived on Friday.",
+      "distractors": [],
+      "grading": [
+        "Fresh supplies",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

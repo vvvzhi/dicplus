@@ -1,0 +1,136 @@
+{
+  "headword": "abandon",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「第二次失败之后，他们放弃了这个计划。」彻底丢开、不再推进，用哪个动词？",
+      "answer": "abandoned",
+      "distractors": [
+        {
+          "word": "dropped",
+          "why_wrong": "drop 是中途放下，语气轻"
+        },
+        {
+          "word": "left",
+          "why_wrong": "leave 只是离开，不含放弃"
+        },
+        {
+          "word": "kept",
+          "why_wrong": "意思相反"
+        }
+      ],
+      "grading": [
+        "是否答出 abandoned",
+        "abandon a plan",
+        "放弃义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "They ____ the plan after the second failure.",
+      "answer": "abandoned",
+      "distractors": [
+        {
+          "word": "left",
+          "why_wrong": "leave 不能这样接计划"
+        },
+        {
+          "word": "kept",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "arrived",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "abandoned",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说救援人员拒绝放弃搜寻。用 abandon 写一句英文。",
+      "answer": "Rescuers refused to abandon the search.",
+      "distractors": [],
+      "grading": [
+        "abandon the search",
+        "refuse to do",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「司机丢下车就跑了。」把车弃在原地不管，用哪个动词？",
+      "answer": "abandoned",
+      "distractors": [
+        {
+          "word": "left",
+          "why_wrong": "leave the car 只是留在那儿"
+        },
+        {
+          "word": "parked",
+          "why_wrong": "park 是正常停车"
+        },
+        {
+          "word": "drove",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "是否答出 abandoned",
+        "abandon the car",
+        "遗弃义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The driver ____ the car and ran off.",
+      "answer": "abandoned",
+      "distractors": [
+        {
+          "word": "parked",
+          "why_wrong": "park 不含弃之不管"
+        },
+        {
+          "word": "washed",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "sold",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "abandoned",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说船员接到弃船命令。用 abandon 写一句英文。",
+      "answer": "The crew were ordered to abandon ship.",
+      "distractors": [],
+      "grading": [
+        "abandon ship",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

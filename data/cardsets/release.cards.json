@@ -1,0 +1,201 @@
+{
+  "headword": "release",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「那两个人没被起诉就放了。」把被关的人放走，用哪个动词？",
+      "answer": "released",
+      "distractors": [
+        {
+          "word": "held",
+          "why_wrong": "hold 是拘留，方向相反"
+        },
+        {
+          "word": "caught",
+          "why_wrong": "catch 是抓住"
+        },
+        {
+          "word": "arrested",
+          "why_wrong": "arrest 是逮捕"
+        }
+      ],
+      "grading": [
+        "是否答出 released",
+        "be released without charge",
+        "释放义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The two men were ____ without charge.",
+      "answer": "released",
+      "distractors": [
+        {
+          "word": "held",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "caught",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "kept",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "released",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他们把鸟放回了野外。用 release 写一句英文。",
+      "answer": "They released the birds back into the wild.",
+      "distractors": [],
+      "grading": [
+        "released the birds",
+        "back into the wild",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这张专辑下个月发行。」作品投放市场，用哪个动词？",
+      "answer": "released",
+      "distractors": [
+        {
+          "word": "published",
+          "why_wrong": "publish 多用于书刊文章"
+        },
+        {
+          "word": "held",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "caught",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 released",
+        "be released next month",
+        "发行义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The album will be ____ next month.",
+      "answer": "released",
+      "distractors": [
+        {
+          "word": "published",
+          "why_wrong": "专辑习惯说 release"
+        },
+        {
+          "word": "fastened",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "grabbed",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "released",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说警方周二发布了一份声明。用 release 写一句英文。",
+      "answer": "Police released a statement on Tuesday.",
+      "distractors": [],
+      "grading": [
+        "released a statement",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「起步时慢慢松开刹车。」不再踩住、让它自由，用哪个动词？",
+      "answer": "Release",
+      "distractors": [
+        {
+          "word": "Unfasten",
+          "why_wrong": "unfasten 是解扣子、绳结"
+        },
+        {
+          "word": "Hold",
+          "why_wrong": "意思相反"
+        },
+        {
+          "word": "Grab",
+          "why_wrong": "grab 是抓住"
+        }
+      ],
+      "grading": [
+        "是否答出 Release",
+        "release the brake",
+        "松开义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "____ the brake slowly as you pull away.",
+      "answer": "Release",
+      "distractors": [
+        {
+          "word": "Hold",
+          "why_wrong": "意思相反"
+        },
+        {
+          "word": "Grab",
+          "why_wrong": "意思相反"
+        },
+        {
+          "word": "Catch",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "Release",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说他松开了抓着绳子的手。用 release 写一句英文。",
+      "answer": "He released his grip on the rope.",
+      "distractors": [],
+      "grading": [
+        "released his grip",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,13 +1,31 @@
 {
   "headword": "provide",
   "pos_forms": [
-    { "form": "provided", "tag": "past" },
-    { "form": "provided", "tag": "pp" },
-    { "form": "provides", "tag": "3sg" },
-    { "form": "providing", "tag": "ing" }
+    {
+      "form": "provided",
+      "tag": "past"
+    },
+    {
+      "form": "provided",
+      "tag": "pp"
+    },
+    {
+      "form": "provides",
+      "tag": "3sg"
+    },
+    {
+      "form": "providing",
+      "tag": "ing"
+    }
   ],
-  "phonetics": { "brE": "/prəˈvaɪd/", "amE": "/prəˈvaɪd/" },
-  "frequency": { "band": "top1000", "cefr": "B1" },
+  "phonetics": {
+    "brE": "/prəˈvaɪd/",
+    "amE": "/prəˈvaɪd/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
   "semantic_field": "supply and support",
   "senses": [
     {
@@ -16,16 +34,36 @@
       "is_prototype": true,
       "definition_en": "to make something available to someone; to supply what is needed",
       "definition_zh": "提供、供给（把需要的东西给出去）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["provide sb with sth", "provide sth for sb", "provide for sb", "provided that ..."]
+        "colligation": [
+          "provide sb with sth",
+          "provide sth for sb",
+          "provide for sb",
+          "provided that ..."
+        ]
       },
       "examples": [
-        { "en": "The hotel provides guests with free Wi-Fi.", "zh": "酒店为客人提供免费无线网络。", "context": "住宿服务" },
-        { "en": "The charity provides food for families in need.", "zh": "这家慈善机构为困难家庭提供食物。", "context": "公益" }
+        {
+          "en": "The hotel provides guests with free Wi-Fi.",
+          "zh": "酒店为客人提供免费无线网络。",
+          "context": "住宿服务"
+        },
+        {
+          "en": "The charity provides food for families in need.",
+          "zh": "这家慈善机构为困难家庭提供食物。",
+          "context": "公益"
+        }
       ],
-      "chunks": ["provide sb with sth", "provide sth for sb", "provide for sb", "provided that ..."],
+      "chunks": [
+        "provide sb with sth",
+        "provide sth for sb",
+        "provide for sb",
+        "provided that ..."
+      ],
       "translation_type": "近义词",
       "note": "两个常用句型：provide sb with sth 和 provide sth for sb，不能说 *provide sb sth*（与 give 不同）。provide for sb 是「供养某人」，缺少被提供的具体东西。provided that 是连词「只要」，与动词义分开。"
     }
@@ -38,10 +76,21 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["supply", "furnish", "offer"],
-      "antonyms": ["withhold"],
-      "hyponyms": ["supply"],
-      "derivatives": ["provider", "provision"],
+      "synonyms": [
+        "supply",
+        "furnish",
+        "offer"
+      ],
+      "antonyms": [
+        "withhold"
+      ],
+      "hyponyms": [
+        "supply"
+      ],
+      "derivatives": [
+        "provider",
+        "provision"
+      ],
       "root_affix": "拉丁语 providere：pro-（提前）＋videre（看）"
     },
     "contrast": [
@@ -56,14 +105,33 @@
         "sense_id": "s1",
         "distinction": "offer 是「主动提出给」，对方可以谢绝；provide 是「实际提供、供给」，东西通常已经到位。提供工作机会是 offer a job（可选择接受），提供住宿是 provide accommodation（已经安排好）。",
         "l1_interference": "*The company provided him a job, but he said no.* → The company offered him a job, but he said no."
+      },
+      {
+        "with": "supply",
+        "sense_id": "s1",
+        "distinction": "provide 范围最广，给信息、机会、帮助都行（provide support）；supply 专指货物、材料的成批供应，商业味更重。",
+        "l1_interference": "*The school supplied us with a lot of help.*（提供帮助）-> The school provided us with a lot of help."
       }
     ],
-    "difficulty": { "frequency": 1, "concreteness": 2, "spelling": 2, "semantic_transparency": 3, "interference": 4, "polysemy": 2 },
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
     "srs_seed": {
       "initial_stability": 2.22,
       "initial_difficulty": 3.1,
       "derivation": "mean=(1+2+2+3+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
     }
   },
-  "meta": { "version": "0.1.0", "language_pair": "en-zh", "generated_by": "prompt:entry-generator@1", "sources": [], "uncertain_fields": [] }
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
 }
