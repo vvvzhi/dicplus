@@ -1,0 +1,201 @@
+{
+  "headword": "block",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「一棵倒下的树堵住了道路。」堵住通道，用哪个动词？",
+      "answer": "block",
+      "distractors": [
+        {
+          "word": "stop",
+          "why_wrong": "stop 是让动作停下"
+        },
+        {
+          "word": "prevent",
+          "why_wrong": "prevent 是事先预防"
+        },
+        {
+          "word": "hinder",
+          "why_wrong": "hinder 是拖慢"
+        }
+      ],
+      "grading": [
+        "是否答出 block",
+        "block the road",
+        "堵塞义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "A fallen tree ____ the road.",
+      "answer": "blocked",
+      "distractors": [
+        {
+          "word": "stopped",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "prevented",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "hindered",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "blocked",
+        "block the road",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说人群堵住了入口。用 block 写一句英文。",
+      "answer": "The crowd blocked the entrance.",
+      "distractors": [],
+      "grading": [
+        "blocked the entrance",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「委员会阻止了这项新计划。」使计划无法推进，用哪个动词？",
+      "answer": "block",
+      "distractors": [
+        {
+          "word": "prevent",
+          "why_wrong": "prevent 偏事先预防"
+        },
+        {
+          "word": "hinder",
+          "why_wrong": "hinder 只是拖慢"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "是否答出 block",
+        "block a plan",
+        "阻挠义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The committee ____ the new plan.",
+      "answer": "blocked",
+      "distractors": [
+        {
+          "word": "prevented",
+          "why_wrong": "语义接近但搭配稍弱"
+        },
+        {
+          "word": "hindered",
+          "why_wrong": "语义不够强"
+        },
+        {
+          "word": "stopped",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "blocked",
+        "block a plan",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说一个成员就能阻挠整个投票。用 block 写一句英文。",
+      "answer": "One member can block the whole vote.",
+      "distractors": [],
+      "grading": [
+        "block the whole vote",
+        "情态动词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「他们住在公园附近的一栋公寓楼里。」一片建筑，用哪个名词？",
+      "answer": "block",
+      "distractors": [
+        {
+          "word": "building",
+          "why_wrong": "building 指单栋建筑"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "hinder",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "是否答出 block",
+        "a block of flats",
+        "公寓楼义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "They live in a ____ of flats near the park.",
+      "answer": "block",
+      "distractors": [
+        {
+          "word": "building",
+          "why_wrong": "搭配不够自然"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "hinder",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "block",
+        "a block of flats",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说车站离这里三个街区。用 block 写一句英文。",
+      "answer": "The station is three blocks away.",
+      "distractors": [],
+      "grading": [
+        "three blocks away",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

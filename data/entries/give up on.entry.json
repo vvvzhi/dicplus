@@ -1,0 +1,147 @@
+{
+  "headword": "give up on",
+  "pos_forms": [
+    {
+      "form": "gave up on",
+      "tag": "past"
+    },
+    {
+      "form": "given up on",
+      "tag": "pp"
+    },
+    {
+      "form": "gives up on",
+      "tag": "3sg"
+    },
+    {
+      "form": "giving up on",
+      "tag": "ing"
+    },
+    {
+      "form": "gave",
+      "tag": "past"
+    },
+    {
+      "form": "given",
+      "tag": "pp"
+    },
+    {
+      "form": "gives",
+      "tag": "3sg"
+    },
+    {
+      "form": "giving",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌɡɪv ˈʌp ɒn/",
+    "amE": "/ˌɡɪv ˈʌp ɑːn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "keeping and giving up",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to stop hoping that someone or something will improve or succeed",
+      "definition_zh": "对……不再抱希望、放弃（不再指望某人或某事好转）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "give up on sb",
+          "give up on a dream",
+          "never give up on"
+        ]
+      },
+      "examples": [
+        {
+          "en": "His teachers never gave up on him.",
+          "zh": "他的老师们从没对他失去信心。",
+          "context": "教育"
+        },
+        {
+          "en": "She refused to give up on her dream of becoming a doctor.",
+          "zh": "她不肯放弃当医生的梦想。",
+          "context": "励志"
+        }
+      ],
+      "chunks": [
+        "give up on sb",
+        "give up on a dream",
+        "never give up on"
+      ],
+      "translation_type": "近义词",
+      "note": "give up on 强调「对某人或某事不再抱希望」，比 give up 多一层情感。give up smoking 是「戒烟」，不加 on。",
+      "memory": {
+        "core_image": "一个人站在岸边，看着远去的船，慢慢放下举起的手。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一盏灯被人吹灭，房间暗下来。",
+    "mnemonic": {
+      "text": "give up（交出、放弃）+ on（对……）→ 对某人某事交出自己的期待。不再指望，就是 give up on。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "abandon",
+        "drop",
+        "lose hope in"
+      ],
+      "antonyms": [
+        "believe in",
+        "support",
+        "keep trying"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "give（给）+ up（完全）+ on（对……）"
+    },
+    "contrast": [
+      {
+        "with": "abandon",
+        "sense_id": "s1",
+        "distinction": "abandon 强调「彻底放弃、丢下不管」，give up on 强调「不再抱希望」。abandon a plan / give up on a friend。",
+        "l1_interference": "*His teachers abandoned him and stopped believing he could improve.*（想说不抱希望）-> His teachers gave up on him."
+      },
+      {
+        "with": "drop",
+        "sense_id": "s1",
+        "distinction": "drop 可指「中途停下不做」，give up on 强调「对人或事失去期待」。drop a class / give up on a dream。",
+        "l1_interference": "*She dropped her dream of becoming a doctor, though she still hoped it might happen.*（想说不抱希望）-> She gave up on her dream of becoming a doctor."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(3+1+3+2+4+1)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/give"
+    ],
+    "uncertain_fields": []
+  }
+}

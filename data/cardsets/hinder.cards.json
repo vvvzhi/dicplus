@@ -1,0 +1,71 @@
+{
+  "headword": "hinder",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「糟糕的道路阻碍经济增长。」使事情难以发展，用哪个动词？",
+      "answer": "hinder",
+      "distractors": [
+        {
+          "word": "prevent",
+          "why_wrong": "prevent 是彻底阻止"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "stop 是让某事停下"
+        },
+        {
+          "word": "block",
+          "why_wrong": "block 是堵住"
+        }
+      ],
+      "grading": [
+        "是否答出 hinder",
+        "hinder progress",
+        "阻碍义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Poor roads ____ economic growth.",
+      "answer": "hinder",
+      "distractors": [
+        {
+          "word": "prevent",
+          "why_wrong": "语义过重"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "语义过重"
+        },
+        {
+          "word": "block",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "hinder",
+        "hinder growth",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说恶劣天气妨碍了救援队。用 hinder 写一句英文。",
+      "answer": "Bad weather hindered the rescue team.",
+      "distractors": [],
+      "grading": [
+        "hindered the rescue team",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

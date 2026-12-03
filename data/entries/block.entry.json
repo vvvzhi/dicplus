@@ -1,0 +1,232 @@
+{
+  "headword": "block",
+  "pos_forms": [
+    {
+      "form": "blocked",
+      "tag": "past"
+    },
+    {
+      "form": "blocked",
+      "tag": "pp"
+    },
+    {
+      "form": "blocks",
+      "tag": "3sg"
+    },
+    {
+      "form": "blocking",
+      "tag": "ing"
+    },
+    {
+      "form": "blocks",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/blɒk/",
+    "amE": "/blɑːk/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "helping and hindering",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to stop something from moving through a road, pipe, or opening",
+      "definition_zh": "堵塞、挡住（堵住道路、管道或通道）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "block the road",
+          "block the pipe",
+          "block the view"
+        ]
+      },
+      "examples": [
+        {
+          "en": "A fallen tree blocked the road.",
+          "zh": "一棵倒下的树堵住了道路。",
+          "context": "交通"
+        },
+        {
+          "en": "The crowd blocked the entrance.",
+          "zh": "人群堵住了入口。",
+          "context": "公共场合"
+        }
+      ],
+      "chunks": [
+        "block the road",
+        "block the pipe",
+        "block the view"
+      ],
+      "translation_type": "近义词",
+      "note": "block 强调「堵住、挡住」，宾语常是 road、entrance、pipe、view。block the view 是「挡住视线」。",
+      "memory": {
+        "core_image": "一块大石头横在路中间，车过不去。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to prevent something from happening or developing",
+      "definition_zh": "阻止、阻挠（使计划、进展无法推进）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "block a plan",
+          "block progress",
+          "block a vote"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The committee blocked the new plan.",
+          "zh": "委员会阻止了这项新计划。",
+          "context": "政治"
+        },
+        {
+          "en": "One member can block the whole vote.",
+          "zh": "一个成员就能阻挠整个投票。",
+          "context": "会议"
+        }
+      ],
+      "chunks": [
+        "block a plan",
+        "block progress",
+        "block a vote"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「阻挠、使无法推进」，宾语常是 plan、progress、vote、bill。",
+      "memory": {
+        "core_image": "一扇门被门闩牢牢插住，谁也推不开。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a group of buildings or a section of a street",
+      "definition_zh": "街区、大楼（一片建筑或街道的一段）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": [
+          "a block of flats",
+          "three blocks away",
+          "an office block"
+        ]
+      },
+      "examples": [
+        {
+          "en": "They live in a block of flats near the park.",
+          "zh": "他们住在公园附近的一栋公寓楼里。",
+          "context": "居住"
+        },
+        {
+          "en": "The station is three blocks away.",
+          "zh": "车站离这里三个街区。",
+          "context": "问路"
+        }
+      ],
+      "chunks": [
+        "a block of flats",
+        "three blocks away",
+        "an office block"
+      ],
+      "translation_type": "近义词",
+      "note": "英式 a block of flats 是「一栋公寓楼」，美式 three blocks away 是「三个街区之外」。",
+      "memory": {
+        "core_image": "一排方方正正的楼房，把街道分成一格一格。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一块块方砖垒成墙，把路挡得严严实实。",
+    "mnemonic": {
+      "text": "block 的核心是「一块挡住去路的东西」：堵住通道（s1），挡住计划（s2），一格街区（s3）。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "obstruct",
+        "stop",
+        "prevent"
+      ],
+      "antonyms": [
+        "clear",
+        "open",
+        "help"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "blocked",
+        "blockage",
+        "blocking"
+      ],
+      "root_affix": "中古英语 blok（大块木头），可能源自荷兰语 blok"
+    },
+    "contrast": [
+      {
+        "with": "stop",
+        "sense_id": "s1",
+        "distinction": "block 是「堵住通道，让人或物过不去」，stop 是「让动作停下」。block the road / stop the car。",
+        "l1_interference": "*A fallen tree stopped the road, so no car could get through.*（想说堵住道路）-> A fallen tree blocked the road."
+      },
+      {
+        "with": "prevent",
+        "sense_id": "s2",
+        "distinction": "block 强调「阻挠正在进行或即将推进的事」，prevent 强调「事先预防、彻底阻止」。block a plan / prevent an accident。",
+        "l1_interference": "*The committee prevented the new plan from being discussed at all.*（想阻挠计划）-> The committee blocked the new plan."
+      },
+      {
+        "with": "building",
+        "sense_id": "s3",
+        "distinction": "block 指「一片建筑或街区」，building 指「单栋建筑物」。a block of flats / an office building。",
+        "l1_interference": "*They live in a building of flats near the park.*（想指一栋公寓楼）-> They live in a block of flats near the park."
+      },
+      {
+        "with": "hinder",
+        "sense_id": "s2",
+        "distinction": "block 强调「拦住、使无法推进」，hinder 强调「拖慢、增加难度」。block a vote / hinder progress。",
+        "l1_interference": "*Heavy traffic hindered our progress, but we still moved forward slowly.*（想说明显拖慢）-> Heavy traffic hindered our progress."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+2+3+3+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/block"
+    ],
+    "uncertain_fields": []
+  }
+}

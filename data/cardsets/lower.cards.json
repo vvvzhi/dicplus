@@ -1,0 +1,136 @@
+{
+  "headword": "lower",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「商店在节前降低了价格。」把价格往下调，用哪个动词？",
+      "answer": "lower",
+      "distractors": [
+        {
+          "word": "reduce",
+          "why_wrong": "reduce 偏数量减少"
+        },
+        {
+          "word": "raise",
+          "why_wrong": "raise 是提高"
+        },
+        {
+          "word": "fall",
+          "why_wrong": "fall 是不及物"
+        }
+      ],
+      "grading": [
+        "是否答出 lower",
+        "lower the price",
+        "降低义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The shop ____ its prices before the holiday.",
+      "answer": "lowered",
+      "distractors": [
+        {
+          "word": "reduced",
+          "why_wrong": "语义接近但搭配稍弱"
+        },
+        {
+          "word": "raised",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "fell",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "lowered",
+        "lower the price",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说在图书馆请把声音放低。用 lower 写一句英文。",
+      "answer": "Please lower your voice in the library.",
+      "distractors": [],
+      "grading": [
+        "lower your voice",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她低下头，什么也没说。」把头往下移，用哪个动词？",
+      "answer": "lower",
+      "distractors": [
+        {
+          "word": "raise",
+          "why_wrong": "raise 是抬起"
+        },
+        {
+          "word": "drop",
+          "why_wrong": "drop 偏掉落"
+        },
+        {
+          "word": "fall",
+          "why_wrong": "fall 是不及物"
+        }
+      ],
+      "grading": [
+        "是否答出 lower",
+        "lower your head",
+        "垂下义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ her head and said nothing.",
+      "answer": "lowered",
+      "distractors": [
+        {
+          "word": "raised",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "dropped",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "fell",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "lowered",
+        "lower her head",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说老师看他时，他垂下了目光。用 lower 写一句英文。",
+      "answer": "He lowered his eyes when the teacher looked at him.",
+      "distractors": [],
+      "grading": [
+        "lowered his eyes",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

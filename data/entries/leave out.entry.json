@@ -1,0 +1,189 @@
+{
+  "headword": "leave out",
+  "pos_forms": [
+    {
+      "form": "left out",
+      "tag": "past"
+    },
+    {
+      "form": "left out",
+      "tag": "pp"
+    },
+    {
+      "form": "leaves out",
+      "tag": "3sg"
+    },
+    {
+      "form": "leaving out",
+      "tag": "ing"
+    },
+    {
+      "form": "left",
+      "tag": "past"
+    },
+    {
+      "form": "leaves",
+      "tag": "3sg"
+    },
+    {
+      "form": "leaving",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌliːv ˈaʊt/",
+    "amE": "/ˌliːv ˈaʊt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "including and leaving out",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to not include something, either by mistake or on purpose",
+      "definition_zh": "遗漏、省去（有意或无意地没写、没说）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "leave out a word",
+          "leave out the details",
+          "leave sth out"
+        ]
+      },
+      "examples": [
+        {
+          "en": "You left out a word in this sentence.",
+          "zh": "这个句子里你漏掉了一个词。",
+          "context": "写作"
+        },
+        {
+          "en": "He left out the most important detail.",
+          "zh": "他漏掉了最重要的细节。",
+          "context": "叙述"
+        }
+      ],
+      "chunks": [
+        "leave out a word",
+        "leave out the details",
+        "leave sth out"
+      ],
+      "translation_type": "近义词",
+      "note": "leave out 可指无意「漏掉」，也可指有意「省去」。代词放中间：leave it out。",
+      "memory": {
+        "core_image": "一页名单上，有个名字被空了过去。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "phrase",
+      "is_prototype": false,
+      "definition_en": "to not include someone in a group or activity",
+      "definition_zh": "把……排除在外、冷落（不让某人参加）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "leave sb out",
+          "feel left out",
+          "leave sb out of the team"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The other children left him out of the game.",
+          "zh": "其他孩子不让他参加游戏。",
+          "context": "校园"
+        },
+        {
+          "en": "She felt left out at the party.",
+          "zh": "她在聚会上觉得自己被冷落了。",
+          "context": "社交"
+        }
+      ],
+      "chunks": [
+        "leave sb out",
+        "feel left out",
+        "leave sb out of the team"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项用于人：leave sb out 是「把某人排除在外」，feel left out 是「觉得被冷落」。",
+      "memory": {
+        "core_image": "一群人手拉手围成圈，一个人站在圈外。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一排拼图少了中间一块，留下一个空洞。",
+    "mnemonic": {
+      "text": "leave（留下）+ out（在外）→ 把它留在外面。东西没算进去（s1），人没被带进来（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "omit",
+        "exclude",
+        "skip"
+      ],
+      "antonyms": [
+        "include",
+        "add",
+        "mention"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "leave（留下）+ out（在外）"
+    },
+    "contrast": [
+      {
+        "with": "omit",
+        "sense_id": "s1",
+        "distinction": "leave out 更口语，可指有意或无意；omit 更正式，多指有意省略。leave out a word / omit a detail。",
+        "l1_interference": "*You omitted a word in this sentence by accident.*（想口语说漏掉）-> You left out a word in this sentence."
+      },
+      {
+        "with": "include",
+        "sense_id": "s1",
+        "distinction": "leave out 是「没算进去」，include 是「算进去」，正好相反。leave out a name / include a name。",
+        "l1_interference": "*You included a word in this sentence, so it is now incomplete.*（想说漏掉）-> You left out a word in this sentence."
+      },
+      {
+        "with": "exclude",
+        "sense_id": "s2",
+        "distinction": "exclude 更正式，常指「按规定排除」，leave out 可指日常「冷落」。exclude sb from a club / leave sb out of the game。",
+        "l1_interference": "*The other children excluded him from the game by simply not passing the ball.*（想日常说冷落）-> The other children left him out of the game."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+1+3+2+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/leave"
+    ],
+    "uncertain_fields": []
+  }
+}

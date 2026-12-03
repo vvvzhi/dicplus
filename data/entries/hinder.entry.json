@@ -1,0 +1,141 @@
+{
+  "headword": "hinder",
+  "pos_forms": [
+    {
+      "form": "hindered",
+      "tag": "past"
+    },
+    {
+      "form": "hindered",
+      "tag": "pp"
+    },
+    {
+      "form": "hinders",
+      "tag": "3sg"
+    },
+    {
+      "form": "hindering",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈhɪndə/",
+    "amE": "/ˈhɪndər/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "helping and hindering",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to make it difficult for something to happen or develop",
+      "definition_zh": "阻碍、妨碍（使事情难以发生或发展）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "hinder progress",
+          "hinder development",
+          "hinder sb from doing"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Poor roads hinder economic growth.",
+          "zh": "糟糕的道路阻碍经济增长。",
+          "context": "经济"
+        },
+        {
+          "en": "Bad weather hindered the rescue team.",
+          "zh": "恶劣天气妨碍了救援队。",
+          "context": "救援"
+        }
+      ],
+      "chunks": [
+        "hinder progress",
+        "hinder development",
+        "hinder sb from doing"
+      ],
+      "translation_type": "近义词",
+      "note": "hinder 是「拖慢、妨碍」，不是「完全阻止」。hinder sb from doing sth 是「妨碍某人做某事」。",
+      "memory": {
+        "core_image": "一个人背着沉重的包，在泥路上越走越慢。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一块石头卡在车轮前，车走得很吃力。",
+    "mnemonic": {
+      "text": "hinder 的核心是「拖后腿」：让事情变慢、变难，就是 hinder。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "block",
+        "obstruct",
+        "slow down"
+      ],
+      "antonyms": [
+        "help",
+        "assist",
+        "promote"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "hindrance",
+        "hindered",
+        "hindering"
+      ],
+      "root_affix": "古英语 hindrian（使落后），与 behind 同源"
+    },
+    "contrast": [
+      {
+        "with": "prevent",
+        "sense_id": "s1",
+        "distinction": "prevent 是「彻底阻止、事先预防」，hinder 只是「拖慢、增加难度」。prevent an accident / hinder progress。",
+        "l1_interference": "*Poor roads prevented economic growth completely, though the economy still grew slowly.*（想说拖慢）-> Poor roads hindered economic growth."
+      },
+      {
+        "with": "stop",
+        "sense_id": "s1",
+        "distinction": "stop 是「让某事停下」，hinder 是「让它难以推进」，不一定停。stop the match / hinder the team。",
+        "l1_interference": "*Bad weather stopped the rescue team but they kept working slowly.*（想说妨碍）-> Bad weather hindered the rescue team."
+      },
+      {
+        "with": "block",
+        "sense_id": "s1",
+        "distinction": "block 强调「堵住、拦住」，hinder 强调「拖慢、增加困难」。block the road / hinder progress。",
+        "l1_interference": "*Heavy traffic blocked our progress, but we still moved forward slowly.*（想说明显拖慢）-> Heavy traffic hindered our progress."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(4+1+4+2+4+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/hinder"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "give up on",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「他的老师们从没对他失去信心。」对某人不再抱希望，用哪个短语？",
+      "answer": "give up on",
+      "distractors": [
+        {
+          "word": "abandon",
+          "why_wrong": "abandon 是彻底放弃"
+        },
+        {
+          "word": "drop",
+          "why_wrong": "drop 是中途停下"
+        },
+        {
+          "word": "hinder",
+          "why_wrong": "hinder 是阻碍"
+        }
+      ],
+      "grading": [
+        "是否答出 give up on",
+        "give up on sb",
+        "不抱希望义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "His teachers never ____ him.",
+      "answer": "gave up on",
+      "distractors": [
+        {
+          "word": "abandoned",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "dropped",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "hindered",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "gave up on",
+        "give up on sb",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她不肯放弃当医生的梦想。用 give up on 写一句英文。",
+      "answer": "She refused to give up on her dream of becoming a doctor.",
+      "distractors": [],
+      "grading": [
+        "give up on her dream",
+        "不定式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

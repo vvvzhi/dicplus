@@ -1,0 +1,136 @@
+{
+  "headword": "launch",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「公司上周推出了一款新手机。」正式发起或推出，用哪个动词？",
+      "answer": "launch",
+      "distractors": [
+        {
+          "word": "begin",
+          "why_wrong": "begin 最通用"
+        },
+        {
+          "word": "halt",
+          "why_wrong": "halt 是停止"
+        },
+        {
+          "word": "start",
+          "why_wrong": "start 偏启动"
+        }
+      ],
+      "grading": [
+        "是否答出 launch",
+        "launch a product",
+        "推出义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company ____ a new phone last week.",
+      "answer": "launched",
+      "distractors": [
+        {
+          "word": "began",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "halted",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "started",
+          "why_wrong": "搭配不够自然"
+        }
+      ],
+      "grading": [
+        "launched",
+        "launch a product",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他们发起了一场拯救图书馆的运动。用 launch 写一句英文。",
+      "answer": "They launched a campaign to save the library.",
+      "distractors": [],
+      "grading": [
+        "launched a campaign",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「该国发射了一颗气象卫星。」把火箭或卫星送上天空，用哪个动词？",
+      "answer": "launch",
+      "distractors": [
+        {
+          "word": "start",
+          "why_wrong": "start 偏启动机器"
+        },
+        {
+          "word": "begin",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "halt",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "是否答出 launch",
+        "launch a satellite",
+        "发射义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The country ____ a weather satellite.",
+      "answer": "launched",
+      "distractors": [
+        {
+          "word": "started",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "began",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "halted",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "launched",
+        "launch a satellite",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说新船在人群面前下水。用 launch 写一句英文。",
+      "answer": "The new ship was launched in front of a crowd.",
+      "distractors": [],
+      "grading": [
+        "was launched",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

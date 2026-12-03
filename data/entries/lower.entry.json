@@ -1,0 +1,180 @@
+{
+  "headword": "lower",
+  "pos_forms": [
+    {
+      "form": "lowered",
+      "tag": "past"
+    },
+    {
+      "form": "lowered",
+      "tag": "pp"
+    },
+    {
+      "form": "lowers",
+      "tag": "3sg"
+    },
+    {
+      "form": "lowering",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈləʊə/",
+    "amE": "/ˈloʊər/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "increase and decrease",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to make something less in amount, price, or height",
+      "definition_zh": "降低、调低（把数量、价格或高度往下调）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "lower the price",
+          "lower the risk",
+          "lower your voice"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The shop lowered its prices before the holiday.",
+          "zh": "商店在节前降低了价格。",
+          "context": "商业"
+        },
+        {
+          "en": "Please lower your voice in the library.",
+          "zh": "在图书馆请把声音放低。",
+          "context": "公共场合"
+        }
+      ],
+      "chunks": [
+        "lower the price",
+        "lower the risk",
+        "lower your voice"
+      ],
+      "translation_type": "近义词",
+      "note": "lower 可指「降低价格、风险、声音」，也可指「放低高度」。反义 raise。",
+      "memory": {
+        "core_image": "一只手把音量旋钮往左拧，声音变小。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to move your head or eyes downwards",
+      "definition_zh": "垂下、低下（把头或目光往下移）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "lower your head",
+          "lower your eyes",
+          "lower your gaze"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She lowered her head and said nothing.",
+          "zh": "她低下头，什么也没说。",
+          "context": "对话"
+        },
+        {
+          "en": "He lowered his eyes when the teacher looked at him.",
+          "zh": "老师看他时，他垂下了目光。",
+          "context": "课堂"
+        }
+      ],
+      "chunks": [
+        "lower your head",
+        "lower your eyes",
+        "lower your gaze"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「把头或目光放低」，宾语常是 head、eyes、gaze。反义 raise。",
+      "memory": {
+        "core_image": "一个人不好意思地低下头，看着自己的鞋尖。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "电梯里的数字从十慢慢跳到一。",
+    "mnemonic": {
+      "text": "low（低）+ -er（使更……）→ 使更低。价格、声音往下调（s1），头也低下去（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "reduce",
+        "drop",
+        "decrease"
+      ],
+      "antonyms": [
+        "raise",
+        "increase",
+        "lift"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "lowered",
+        "lowering"
+      ],
+      "root_affix": "low（低）的比较级形式 lower（更低的）"
+    },
+    "contrast": [
+      {
+        "with": "reduce",
+        "sense_id": "s1",
+        "distinction": "reduce 强调「数量、尺寸减少」，lower 常指「高度、价格、声音往下调」。reduce costs / lower the price。",
+        "l1_interference": "*The shop reduced its prices before the holiday, but nothing was cheaper.*（想说调低价格）-> The shop lowered its prices before the holiday."
+      },
+      {
+        "with": "raise",
+        "sense_id": "s1",
+        "distinction": "lower 是「降低」，raise 是「提高」，正好相反。lower the price / raise the price。",
+        "l1_interference": "*The shop raised its prices before the holiday, so everything became cheaper.*（想说降低）-> The shop lowered its prices before the holiday."
+      },
+      {
+        "with": "raise",
+        "sense_id": "s2",
+        "distinction": "lower your head 是「低下头」，raise your head 是「抬起头」，正好相反。lower your eyes / raise your eyes。",
+        "l1_interference": "*She raised her head and said nothing, looking at the floor.*（想说低下头）-> She lowered her head and said nothing."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+3+2+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/lower"
+    ],
+    "uncertain_fields": []
+  }
+}

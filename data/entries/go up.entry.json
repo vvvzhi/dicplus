@@ -1,0 +1,147 @@
+{
+  "headword": "go up",
+  "pos_forms": [
+    {
+      "form": "went up",
+      "tag": "past"
+    },
+    {
+      "form": "gone up",
+      "tag": "pp"
+    },
+    {
+      "form": "goes up",
+      "tag": "3sg"
+    },
+    {
+      "form": "going up",
+      "tag": "ing"
+    },
+    {
+      "form": "went",
+      "tag": "past"
+    },
+    {
+      "form": "gone",
+      "tag": "pp"
+    },
+    {
+      "form": "goes",
+      "tag": "3sg"
+    },
+    {
+      "form": "going",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˌɡəʊ ˈʌp/",
+    "amE": "/ˌɡoʊ ˈʌp/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "A2"
+  },
+  "semantic_field": "increase and decrease",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "to become higher in price, level, or amount",
+      "definition_zh": "上升、上涨（价格、水平或数量变高）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "prices go up",
+          "go up by ten percent",
+          "go up in price"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The price of bread has gone up again.",
+          "zh": "面包价格又涨了。",
+          "context": "生活"
+        },
+        {
+          "en": "Temperatures will go up to thirty degrees.",
+          "zh": "气温将升到三十度。",
+          "context": "天气"
+        }
+      ],
+      "chunks": [
+        "prices go up",
+        "go up by ten percent",
+        "go up in price"
+      ],
+      "translation_type": "近义词",
+      "note": "go up 是口语说法，和 rise 同义但更日常。go up by 10% 是「上涨百分之十」，by 不能省。",
+      "memory": {
+        "core_image": "电梯里的楼层数字一个接一个往上跳。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一支温度计的红线一路往上爬。",
+    "mnemonic": {
+      "text": "go（走）+ up（向上）→ 往上走。价格、温度、数量走高，就是 go up。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "rise",
+        "increase",
+        "climb"
+      ],
+      "antonyms": [
+        "fall",
+        "drop",
+        "go down"
+      ],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "go（走）+ up（向上）"
+    },
+    "contrast": [
+      {
+        "with": "rise",
+        "sense_id": "s1",
+        "distinction": "rise 更正式，常用于书面和新闻；go up 更口语。Prices rose sharply / Prices went up a lot。",
+        "l1_interference": "*The price of bread has risen up again.*（想口语说涨价）-> The price of bread has gone up again."
+      },
+      {
+        "with": "fall",
+        "sense_id": "s1",
+        "distinction": "go up 是「上升、上涨」，fall 是「下降、减少」，正好相反。prices go up / prices fall。",
+        "l1_interference": "*Temperatures will fall up to thirty degrees, so it will get warmer.*（想上升）-> Temperatures will go up to thirty degrees, so it will get warmer."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(2+1+2+3+3+1)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/go"
+    ],
+    "uncertain_fields": []
+  }
+}

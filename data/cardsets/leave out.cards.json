@@ -1,0 +1,136 @@
+{
+  "headword": "leave out",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这个句子里你漏掉了一个词。」有意或无意没写进去，用哪个短语？",
+      "answer": "leave out",
+      "distractors": [
+        {
+          "word": "omit",
+          "why_wrong": "omit 更正式"
+        },
+        {
+          "word": "include",
+          "why_wrong": "include 是包括"
+        },
+        {
+          "word": "exclude",
+          "why_wrong": "exclude 偏正式排除"
+        }
+      ],
+      "grading": [
+        "是否答出 leave out",
+        "leave out a word",
+        "遗漏义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "You ____ a word in this sentence.",
+      "answer": "left out",
+      "distractors": [
+        {
+          "word": "omitted",
+          "why_wrong": "语义接近但不够口语"
+        },
+        {
+          "word": "included",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "excluded",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "left out",
+        "leave out a word",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他漏掉了最重要的细节。用 leave out 写一句英文。",
+      "answer": "He left out the most important detail.",
+      "distractors": [],
+      "grading": [
+        "left out the detail",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「其他孩子不让他参加游戏。」把某人排除在外，用哪个短语？",
+      "answer": "leave out",
+      "distractors": [
+        {
+          "word": "exclude",
+          "why_wrong": "exclude 偏正式排除"
+        },
+        {
+          "word": "omit",
+          "why_wrong": "omit 用于事物"
+        },
+        {
+          "word": "include",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "是否答出 leave out",
+        "leave sb out",
+        "排除义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The other children ____ him out of the game.",
+      "answer": "left",
+      "distractors": [
+        {
+          "word": "excluded",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "omitted",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "included",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "left",
+        "leave sb out",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她在聚会上觉得自己被冷落了。用 leave out 写一句英文。",
+      "answer": "She felt left out at the party.",
+      "distractors": [],
+      "grading": [
+        "felt left out",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

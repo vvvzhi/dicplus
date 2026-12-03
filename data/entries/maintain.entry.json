@@ -1,0 +1,227 @@
+{
+  "headword": "maintain",
+  "pos_forms": [
+    {
+      "form": "maintained",
+      "tag": "past"
+    },
+    {
+      "form": "maintained",
+      "tag": "pp"
+    },
+    {
+      "form": "maintains",
+      "tag": "3sg"
+    },
+    {
+      "form": "maintaining",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/meɪnˈteɪn/",
+    "amE": "/meɪnˈteɪn/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "keeping and giving up",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to keep something at the same level or in the same condition",
+      "definition_zh": "维持、保持（让水平或状况不变）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "maintain a balance",
+          "maintain speed",
+          "maintain contact"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The pilot maintained a steady speed.",
+          "zh": "飞行员保持了稳定的速度。",
+          "context": "航空"
+        },
+        {
+          "en": "It is hard to maintain a balance between work and life.",
+          "zh": "在工作和生活之间保持平衡很难。",
+          "context": "生活"
+        }
+      ],
+      "chunks": [
+        "maintain a balance",
+        "maintain speed",
+        "maintain contact"
+      ],
+      "translation_type": "近义词",
+      "note": "maintain 比 keep 正式，强调「持续维持某个水平或状态」。maintain contact 是「保持联系」。",
+      "memory": {
+        "core_image": "一个人稳稳扶着天平，两端始终一样高。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to keep something in good condition by checking and repairing it",
+      "definition_zh": "保养、维护（定期检查修理，让东西保持良好）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "maintain a car",
+          "maintain the roads",
+          "well-maintained"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The family maintains the old house carefully.",
+          "zh": "这家人精心维护着老房子。",
+          "context": "家庭"
+        },
+        {
+          "en": "Roads must be maintained all year round.",
+          "zh": "道路必须全年养护。",
+          "context": "公共管理"
+        }
+      ],
+      "chunks": [
+        "maintain a car",
+        "maintain the roads",
+        "well-maintained"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「保养、养护」，强调定期检查，不是坏了才修。repair 是「修理坏掉的东西」。",
+      "memory": {
+        "core_image": "一辆老车被擦得发亮，零件定期上油。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to say firmly that something is true",
+      "definition_zh": "坚称、坚持认为（有把握地主张某事为真）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "maintain that",
+          "maintain your innocence",
+          "maintain a position"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He maintained that he had never seen the letter.",
+          "zh": "他坚称自己从没见过那封信。",
+          "context": "法律"
+        },
+        {
+          "en": "She maintained her innocence throughout the trial.",
+          "zh": "整个审判过程中她都坚称自己无罪。",
+          "context": "法庭"
+        }
+      ],
+      "chunks": [
+        "maintain that",
+        "maintain your innocence",
+        "maintain a position"
+      ],
+      "translation_type": "近义词",
+      "note": "maintain that 是「坚称」，语气比 say 强，常用于正式场合或为自己辩护。",
+      "memory": {
+        "core_image": "一个人站在法庭上，一字一句重复自己的说法。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一座桥的钢索被定期检查、上油，一直稳稳撑着。",
+    "mnemonic": {
+      "text": "main（手，同 manual）+ tain（握，同 hold）→ 用手一直握住。保持水平（s1），保养东西（s2），咬住说法（s3）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "keep",
+        "preserve",
+        "insist"
+      ],
+      "antonyms": [
+        "abandon",
+        "neglect",
+        "drop"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "maintenance",
+        "maintained",
+        "maintainable"
+      ],
+      "root_affix": "拉丁 manu tenere（用手握住），manus（手）+ tenere（握）"
+    },
+    "contrast": [
+      {
+        "with": "keep",
+        "sense_id": "s1",
+        "distinction": "maintain 更正式，强调「持续维持某个水平」；keep 最通用。maintain a balance / keep quiet。",
+        "l1_interference": "*The pilot kept a steady speed throughout the flight in the official report.*（想正式说保持速度）-> The pilot maintained a steady speed throughout the flight."
+      },
+      {
+        "with": "repair",
+        "sense_id": "s2",
+        "distinction": "maintain 是「定期保养，让它不出问题」，repair 是「坏了再修」。maintain a car / repair a car。",
+        "l1_interference": "*The family repaired the old house carefully every year, even though nothing was broken.*（想说保养）-> The family maintained the old house carefully every year."
+      },
+      {
+        "with": "insist",
+        "sense_id": "s3",
+        "distinction": "maintain 是「有把握地主张某事为真」，insist 常指「坚持要求」或「别人不信仍一口咬定」。maintain your innocence / insist on leaving。",
+        "l1_interference": "*He insisted that he had never seen the letter, and the court accepted his statement.*（想正式说坚称）-> He maintained that he had never seen the letter."
+      },
+      {
+        "with": "claim",
+        "sense_id": "s3",
+        "distinction": "maintain 强调「持续、坚定地主张」，claim 强调「声称」，不一定有证据。maintain your innocence / claim a prize。",
+        "l1_interference": "*She claimed her innocence throughout the trial, repeating it firmly.*（想说坚称）-> She maintained her innocence throughout the trial."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+1+4+2+4+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/maintain"
+    ],
+    "uncertain_fields": []
+  }
+}

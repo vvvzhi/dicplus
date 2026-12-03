@@ -1,0 +1,71 @@
+{
+  "headword": "go up",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「面包价格又涨了。」价格、水平变高，用哪个短语？",
+      "answer": "go up",
+      "distractors": [
+        {
+          "word": "rise",
+          "why_wrong": "rise 更正式"
+        },
+        {
+          "word": "fall",
+          "why_wrong": "fall 是下降"
+        },
+        {
+          "word": "lower",
+          "why_wrong": "lower 是降低"
+        }
+      ],
+      "grading": [
+        "是否答出 go up",
+        "prices go up",
+        "上涨义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The price of bread has ____ again.",
+      "answer": "gone up",
+      "distractors": [
+        {
+          "word": "risen",
+          "why_wrong": "语义接近但不够口语"
+        },
+        {
+          "word": "fallen",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "lowered",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "gone up",
+        "go up",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说气温将升到三十度。用 go up 写一句英文。",
+      "answer": "Temperatures will go up to thirty degrees.",
+      "distractors": [],
+      "grading": [
+        "go up to",
+        "将来时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

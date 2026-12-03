@@ -1,0 +1,136 @@
+{
+  "headword": "halt",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「罢工期间公司停止了生产。」正式下令停止，用哪个动词？",
+      "answer": "halt",
+      "distractors": [
+        {
+          "word": "stop",
+          "why_wrong": "stop 最通用"
+        },
+        {
+          "word": "launch",
+          "why_wrong": "launch 是发起"
+        },
+        {
+          "word": "end",
+          "why_wrong": "end 是彻底结束"
+        }
+      ],
+      "grading": [
+        "是否答出 halt",
+        "halt production",
+        "停止义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The company ____ production during the strike.",
+      "answer": "halted",
+      "distractors": [
+        {
+          "word": "stopped",
+          "why_wrong": "语义接近但不够正式"
+        },
+        {
+          "word": "launched",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "ended",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "halted",
+        "halt production",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说火车在站外停了下来。用 halt 写一句英文。",
+      "answer": "The train halted just outside the station.",
+      "distractors": [],
+      "grading": [
+        "halted",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「双方叫停了战斗。」活动中途暂停，用哪个名词？",
+      "answer": "halt",
+      "distractors": [
+        {
+          "word": "end",
+          "why_wrong": "end 是彻底结束"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "stop 更口语"
+        },
+        {
+          "word": "launch",
+          "why_wrong": "launch 是发起"
+        }
+      ],
+      "grading": [
+        "是否答出 halt",
+        "a halt to",
+        "暂停义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The two sides called a ____ to the fighting.",
+      "answer": "halt",
+      "distractors": [
+        {
+          "word": "end",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "stop",
+          "why_wrong": "搭配不够自然"
+        },
+        {
+          "word": "launch",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "halt",
+        "call a halt to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说大雪使交通陷入停顿。用 halt 写一句英文。",
+      "answer": "Heavy snow brought traffic to a halt.",
+      "distractors": [],
+      "grading": [
+        "brought traffic to a halt",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
