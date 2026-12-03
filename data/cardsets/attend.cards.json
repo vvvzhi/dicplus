@@ -1,0 +1,136 @@
+{
+  "headword": "attend",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「两百多人参加了会议。」到场参加活动，用哪个动词？",
+      "answer": "attend",
+      "distractors": [
+        {
+          "word": "miss",
+          "why_wrong": "miss 是错过"
+        },
+        {
+          "word": "skip",
+          "why_wrong": "skip 是跳过"
+        },
+        {
+          "word": "neglect",
+          "why_wrong": "neglect 是忽视"
+        }
+      ],
+      "grading": [
+        "是否答出 attend",
+        "attend the meeting",
+        "出席义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Over 200 people ____ the meeting.",
+      "answer": "attended",
+      "distractors": [
+        {
+          "word": "missed",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "skipped",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "neglected",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "attended",
+        "attend a meeting",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说所有学生都必须上安全课。用 attend 写一句英文。",
+      "answer": "All students must attend the safety class.",
+      "distractors": [],
+      "grading": [
+        "attend the class",
+        "情态动词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「一名护士处理了他的伤口。」照看、处理事务，用哪个动词？",
+      "answer": "attend",
+      "distractors": [
+        {
+          "word": "neglect",
+          "why_wrong": "neglect 是忽视"
+        },
+        {
+          "word": "miss",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "skip",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 attend",
+        "attend to",
+        "照料义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "A nurse ____ to his wounds.",
+      "answer": "attended",
+      "distractors": [
+        {
+          "word": "neglected",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "missed",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "skipped",
+          "why_wrong": "搭配不符"
+        }
+      ],
+      "grading": [
+        "attended",
+        "attend to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说你有些急事要处理。用 attend 写一句英文。",
+      "answer": "I have some urgent business to attend to.",
+      "distractors": [],
+      "grading": [
+        "to attend to",
+        "不定式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

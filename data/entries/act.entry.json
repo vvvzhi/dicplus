@@ -1,0 +1,222 @@
+{
+  "headword": "act",
+  "pos_forms": [
+    {
+      "form": "acted",
+      "tag": "past"
+    },
+    {
+      "form": "acted",
+      "tag": "pp"
+    },
+    {
+      "form": "acts",
+      "tag": "3sg"
+    },
+    {
+      "form": "acting",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ækt/",
+    "amE": "/ækt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "action and performance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to do something in order to deal with a situation",
+      "definition_zh": "行动、采取行动（为应对情况而做某事）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "act quickly",
+          "act on advice",
+          "act as"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We must act now to save the forest.",
+          "zh": "我们必须现在行动来拯救森林。",
+          "context": "环保"
+        },
+        {
+          "en": "The police acted on a tip from the public.",
+          "zh": "警方根据公众提供的线索采取行动。",
+          "context": "执法"
+        }
+      ],
+      "chunks": [
+        "act quickly",
+        "act on advice",
+        "act as"
+      ],
+      "translation_type": "近义词",
+      "note": "act 作「行动」不及物，常与 quickly、now、on advice 搭配。act as 是「充当、担任」。",
+      "memory": {
+        "core_image": "一个人听到警报，立刻站起来往外跑。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to perform in a play or film",
+      "definition_zh": "表演、扮演（在戏剧或电影中出演角色）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "act in a play",
+          "act as Hamlet",
+          "act well"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She acted in three films last year.",
+          "zh": "她去年出演了三部电影。",
+          "context": "影视"
+        },
+        {
+          "en": "He acted as Hamlet in the school play.",
+          "zh": "他在学校话剧里扮演哈姆雷特。",
+          "context": "戏剧"
+        }
+      ],
+      "chunks": [
+        "act in a play",
+        "act as Hamlet",
+        "act well"
+      ],
+      "translation_type": "近义词",
+      "note": "act 作「表演」可及物可不及物：act in a play 是参演，act as Hamlet 是扮演。act 也可指「装出」，如 act surprised。",
+      "memory": {
+        "core_image": "舞台上一个人穿着戏服，向观众鞠躬。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a single thing that someone does",
+      "definition_zh": "行为、举动（做出的一件事）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": [
+          "a kind act",
+          "an act of kindness",
+          "a criminal act"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Giving up his seat was a kind act.",
+          "zh": "让座是一个善举。",
+          "context": "日常"
+        },
+        {
+          "en": "The attack was a criminal act.",
+          "zh": "这次袭击是犯罪行为。",
+          "context": "法律"
+        }
+      ],
+      "chunks": [
+        "a kind act",
+        "an act of kindness",
+        "a criminal act"
+      ],
+      "translation_type": "近义词",
+      "note": "名词 act 是可数的「一个行为」。an act of kindness 是「一次善举」。act 也可指「法案」，如 an act of Parliament。",
+      "memory": {
+        "core_image": "一只手把座位让给站着的老人。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个人先冲出去行动，再站上舞台表演。",
+    "mnemonic": {
+      "text": "act 的核心是「做」：应对情况去做（s1），在舞台上做给别人看（s2），做出来的一件事（s3）。",
+      "strategy": "词源理据",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "do",
+        "behave",
+        "perform"
+      ],
+      "antonyms": [
+        "wait",
+        "hesitate",
+        "react"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "action",
+        "actor",
+        "active"
+      ],
+      "root_affix": "拉丁 agere（做、驱动），同 agent、agenda"
+    },
+    "contrast": [
+      {
+        "with": "action",
+        "sense_id": "s1",
+        "distinction": "action 是名词「行动」，act 作动词是「采取行动」。take action = act。We must act now / We must take action now。",
+        "l1_interference": "*We must action now to save the forest.*（想说采取行动）-> We must act now to save the forest."
+      },
+      {
+        "with": "pretend",
+        "sense_id": "s2",
+        "distinction": "pretend 是「假装某种状态」，act 是「表演、扮演」。act as Hamlet 是演哈姆雷特，pretend to be Hamlet 是假装自己是哈姆雷特。",
+        "l1_interference": "*He pretended as Hamlet in the school play.*（想说扮演）-> He acted as Hamlet in the school play."
+      },
+      {
+        "with": "law",
+        "sense_id": "s3",
+        "distinction": "act 作名词可指具体的「法案」，law 是「法律」总称。an act of Parliament 是议会法案，the law 是法律。",
+        "l1_interference": "*Parliament passed a new law called the Data Protection Act.*（想说具体法案）-> Parliament passed a new act called the Data Protection Act."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+2+3+4+3)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/act"
+    ],
+    "uncertain_fields": []
+  }
+}

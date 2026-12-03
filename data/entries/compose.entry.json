@@ -1,0 +1,181 @@
+{
+  "headword": "compose",
+  "pos_forms": [
+    {
+      "form": "composed",
+      "tag": "past"
+    },
+    {
+      "form": "composed",
+      "tag": "pp"
+    },
+    {
+      "form": "composes",
+      "tag": "3sg"
+    },
+    {
+      "form": "composing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kəmˈpəʊz/",
+    "amE": "/kəmˈpoʊz/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "parts and wholes",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to combine together to form something",
+      "definition_zh": "组成、构成（各部分合起来形成整体）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "be composed of",
+          "compose a team",
+          "compose the whole"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The committee is composed of ten members.",
+          "zh": "委员会由十名成员组成。",
+          "context": "组织"
+        },
+        {
+          "en": "Water is composed of hydrogen and oxygen.",
+          "zh": "水由氢和氧组成。",
+          "context": "科学"
+        }
+      ],
+      "chunks": [
+        "be composed of",
+        "compose a team",
+        "compose the whole"
+      ],
+      "translation_type": "近义词",
+      "note": "表示「由……组成」最常用 be composed of，主语是整体。主动语态 compose 多用于「各部分构成整体」，如 Ten members compose the committee。",
+      "memory": {
+        "core_image": "十块积木拼成一个完整的圆。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to write music, poetry, or a formal letter",
+      "definition_zh": "创作（乐曲、诗歌或正式书信）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "compose music",
+          "compose a poem",
+          "compose a letter"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Mozart composed his first piece at the age of five.",
+          "zh": "莫扎特五岁就创作了第一首曲子。",
+          "context": "音乐"
+        },
+        {
+          "en": "She composed a formal letter of complaint.",
+          "zh": "她写了一封正式的投诉信。",
+          "context": "商务"
+        }
+      ],
+      "chunks": [
+        "compose music",
+        "compose a poem",
+        "compose a letter"
+      ],
+      "translation_type": "近义词",
+      "note": "compose 用于音乐、诗歌时是「创作」，比 write 正式。compose a letter 是「郑重写一封信」，日常写信仍用 write。",
+      "memory": {
+        "core_image": "一个人坐在钢琴前，笔尖在乐谱上落下音符。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "散落的音符被排成一行完整的旋律。",
+    "mnemonic": {
+      "text": "com-（一起）+ pose（放）→ 放到一起。把部分放到一起成整体（s1），把音符放到一起成曲子（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "consist of",
+        "comprise",
+        "write"
+      ],
+      "antonyms": [
+        "separate",
+        "divide",
+        "break up"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "composition",
+        "composer",
+        "composed"
+      ],
+      "root_affix": "拉丁 componere（放到一起），com- + ponere（放）"
+    },
+    "contrast": [
+      {
+        "with": "consist of",
+        "sense_id": "s1",
+        "distinction": "consist of 的主语是整体，且只用主动；compose 常用被动 be composed of。The team consists of five people / The team is composed of five people。",
+        "l1_interference": "*The team is consisted of five people.*（想说由……组成）-> The team consists of five people."
+      },
+      {
+        "with": "comprise",
+        "sense_id": "s1",
+        "distinction": "comprise 是及物动词，直接接成分，不接 of；be composed of 更口语、更常见。The team comprises five people。",
+        "l1_interference": "*The team is comprised of five people.*（规范说法）-> The team is composed of five people."
+      },
+      {
+        "with": "write",
+        "sense_id": "s2",
+        "distinction": "write 泛指「写」，compose 特指「创作乐曲、诗歌」，更正式。write a song 可以指填词，compose a song 指谱曲。",
+        "l1_interference": "*He wrote a symphony for the orchestra last year.*（想说谱曲）-> He composed a symphony for the orchestra last year."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+1+4+2+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/compose"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "care",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「孩子们由祖母照看。」照看某人，用哪个名词？",
+      "answer": "care",
+      "distractors": [
+        {
+          "word": "neglect",
+          "why_wrong": "neglect 是忽视"
+        },
+        {
+          "word": "ignore",
+          "why_wrong": "ignore 是不理"
+        },
+        {
+          "word": "attention",
+          "why_wrong": "attention 是注意力"
+        }
+      ],
+      "grading": [
+        "是否答出 care",
+        "in the care of",
+        "照顾义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The children are in the ____ of their grandmother.",
+      "answer": "care",
+      "distractors": [
+        {
+          "word": "neglect",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "ignore",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "attention",
+          "why_wrong": "搭配不符"
+        }
+      ],
+      "grading": [
+        "care",
+        "in the care of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说良好的护理能预防许多疾病。用 care 写一句英文。",
+      "answer": "Good care can prevent many illnesses.",
+      "distractors": [],
+      "grading": [
+        "Good care",
+        "情态动词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她非常关心动物。」认为某事重要、在乎，用哪个动词？",
+      "answer": "care",
+      "distractors": [
+        {
+          "word": "ignore",
+          "why_wrong": "ignore 是故意不理"
+        },
+        {
+          "word": "neglect",
+          "why_wrong": "neglect 是疏于照顾"
+        },
+        {
+          "word": "attend",
+          "why_wrong": "attend 是出席"
+        }
+      ],
+      "grading": [
+        "是否答出 care",
+        "care about",
+        "关心义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ deeply about animals.",
+      "answer": "cares",
+      "distractors": [
+        {
+          "word": "ignores",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "neglects",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "attends",
+          "why_wrong": "搭配不符"
+        }
+      ],
+      "grading": [
+        "cares",
+        "care about",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说你不在乎他们怎么说。用 care 写一句英文。",
+      "answer": "I do not care what they say.",
+      "distractors": [],
+      "grading": [
+        "do not care",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "headword": "add",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「往汤里加一点盐。」把某物加到已有事物上，用哪个动词？",
+      "answer": "add",
+      "distractors": [
+        {
+          "word": "remove",
+          "why_wrong": "remove 是去掉"
+        },
+        {
+          "word": "omit",
+          "why_wrong": "omit 是省略"
+        },
+        {
+          "word": "mention",
+          "why_wrong": "mention 是提到"
+        }
+      ],
+      "grading": [
+        "是否答出 add",
+        "add sth to sth",
+        "添加义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ a little salt to the soup.",
+      "answer": "Add",
+      "distractors": [
+        {
+          "word": "Remove",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "Omit",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "Mention",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "Add",
+        "add sth to sth",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说公司计划增加两百个岗位。用 add 写一句英文。",
+      "answer": "The company plans to add 200 jobs.",
+      "distractors": [],
+      "grading": [
+        "add 200 jobs",
+        "不定式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他补充说这个方案花费会更高。」话说完再补一句，用哪个动词？",
+      "answer": "add",
+      "distractors": [
+        {
+          "word": "mention",
+          "why_wrong": "mention 是顺口提到"
+        },
+        {
+          "word": "remove",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "omit",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 add",
+        "add that",
+        "补充说义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ that the plan would cost more.",
+      "answer": "added",
+      "distractors": [
+        {
+          "word": "mentioned",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "removed",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "omitted",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "added",
+        "add that",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她笑了笑，又说了几句感谢的话。用 add 写一句英文。",
+      "answer": "She smiled and added a few words of thanks.",
+      "distractors": [],
+      "grading": [
+        "added a few words",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「把这些数加起来，写出总数。」做加法运算，用哪个动词？",
+      "answer": "add",
+      "distractors": [
+        {
+          "word": "remove",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "omit",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "mention",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 add",
+        "add the numbers",
+        "相加义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "____ these numbers and write the total.",
+      "answer": "Add",
+      "distractors": [
+        {
+          "word": "Remove",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "Omit",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "Mention",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "Add",
+        "add the numbers",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说二加三等于五。用 add 写一句英文。",
+      "answer": "If you add two and three, you get five.",
+      "distractors": [],
+      "grading": [
+        "add two and three",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

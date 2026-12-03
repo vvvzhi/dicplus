@@ -1,0 +1,163 @@
+{
+  "headword": "piece",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/piːs/",
+    "amE": "/piːs/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "parts and wholes",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a part that has been separated from a whole",
+      "definition_zh": "一块、一片、一件（从整体中分出的部分）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": [
+          "a piece of",
+          "break into pieces",
+          "a piece of paper"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She cut the cake into eight pieces.",
+          "zh": "她把蛋糕切成八块。",
+          "context": "厨房"
+        },
+        {
+          "en": "He wrote the number on a piece of paper.",
+          "zh": "他把号码写在一张纸上。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "a piece of",
+        "break into pieces",
+        "a piece of paper"
+      ],
+      "translation_type": "近义词",
+      "note": "piece 是「从整体分出来的一块」，a piece of paper 是「一张纸」。不可数名词前用 piece 计量：a piece of advice 是「一条建议」。",
+      "memory": {
+        "core_image": "一整块巧克力被掰下一小块。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a work of art, music, or writing",
+      "definition_zh": "作品（音乐、艺术或文字的一件）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": [
+          "a piece of music",
+          "a piano piece",
+          "an art piece"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She played a piece by Chopin.",
+          "zh": "她弹了一首肖邦的曲子。",
+          "context": "音乐"
+        },
+        {
+          "en": "This piece is the best in the exhibition.",
+          "zh": "这件作品是展览中最好的。",
+          "context": "艺术"
+        }
+      ],
+      "chunks": [
+        "a piece of music",
+        "a piano piece",
+        "an art piece"
+      ],
+      "translation_type": "近义词",
+      "note": "音乐作品常说 a piece of music，比 a music 自然。art piece 是「一件艺术品」，正式场合也可说 work。",
+      "memory": {
+        "core_image": "一幅画挂在白墙上，下方标着作品名。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一块拼图从整幅图上被拿起来。",
+    "mnemonic": {
+      "text": "piece 的核心是「分出来的一份」：从整体分出一块（s1），从创作中拿出独立的一件（s2）。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "part",
+        "bit",
+        "fragment"
+      ],
+      "antonyms": [
+        "whole",
+        "entirety"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "pieces"
+      ],
+      "root_affix": "古法语 piece（一块），源自中世纪拉丁 petia"
+    },
+    "contrast": [
+      {
+        "with": "part",
+        "sense_id": "s1",
+        "distinction": "part 是「整体中的一部分」，piece 是「分出来的一块、一片」，更具体可数。a part of the plan 是计划的一部分，a piece of cake 是一块蛋糕。",
+        "l1_interference": "*She gave each child a part of cake.*（想说一块蛋糕）-> She gave each child a piece of cake."
+      },
+      {
+        "with": "article",
+        "sense_id": "s1",
+        "distinction": "article 作「物品」是正式用语，多指同类中的一件；piece 更通用，口语里几乎什么都能用。an article of clothing / a piece of clothing。",
+        "l1_interference": "*He took out a small article of paper and wrote a note.*（想说一张纸）-> He took out a small piece of paper and wrote a note."
+      },
+      {
+        "with": "composition",
+        "sense_id": "s2",
+        "distinction": "composition 是「作文、乐曲作品」，偏正式、有结构；piece 是「一件作品」，a piece of music 最常用。",
+        "l1_interference": "*She played a beautiful composition of music at the concert.*（想说我弹了一首曲子）-> She played a beautiful piece of music at the concert."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+2+3+3+3+3)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/piece"
+    ],
+    "uncertain_fields": []
+  }
+}

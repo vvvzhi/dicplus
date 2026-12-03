@@ -1,0 +1,136 @@
+{
+  "headword": "compose",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「委员会由十名成员组成。」各部分合起来形成整体，用哪个动词？",
+      "answer": "compose",
+      "distractors": [
+        {
+          "word": "consist of",
+          "why_wrong": "consist of 主语是整体"
+        },
+        {
+          "word": "comprise",
+          "why_wrong": "comprise 直接接成分"
+        },
+        {
+          "word": "write",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 compose",
+        "be composed of",
+        "组成义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The committee is ____ of ten members.",
+      "answer": "composed",
+      "distractors": [
+        {
+          "word": "consisted",
+          "why_wrong": "consist 不用被动"
+        },
+        {
+          "word": "comprised",
+          "why_wrong": "comprise 不接 of"
+        },
+        {
+          "word": "written",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "composed",
+        "be composed of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说水由氢和氧组成。用 compose 写一句英文。",
+      "answer": "Water is composed of hydrogen and oxygen.",
+      "distractors": [],
+      "grading": [
+        "is composed of",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「莫扎特五岁就创作了第一首曲子。」创作乐曲，用哪个动词？",
+      "answer": "compose",
+      "distractors": [
+        {
+          "word": "write",
+          "why_wrong": "write 泛指写"
+        },
+        {
+          "word": "consist of",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "comprise",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 compose",
+        "compose music",
+        "创作义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Mozart ____ his first piece at the age of five.",
+      "answer": "composed",
+      "distractors": [
+        {
+          "word": "wrote",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "consisted",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "comprised",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "composed",
+        "compose a piece",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她写了一封正式的投诉信。用 compose 写一句英文。",
+      "answer": "She composed a formal letter of complaint.",
+      "distractors": [],
+      "grading": [
+        "composed a letter",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

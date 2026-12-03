@@ -1,0 +1,181 @@
+{
+  "headword": "attend",
+  "pos_forms": [
+    {
+      "form": "attended",
+      "tag": "past"
+    },
+    {
+      "form": "attended",
+      "tag": "pp"
+    },
+    {
+      "form": "attends",
+      "tag": "3sg"
+    },
+    {
+      "form": "attending",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əˈtend/",
+    "amE": "/əˈtend/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "presence and care",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to go to an event, class, or meeting",
+      "definition_zh": "出席、参加（到场参加活动、课程或会议）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "attend a meeting",
+          "attend school",
+          "attend a wedding"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Over 200 people attended the meeting.",
+          "zh": "两百多人参加了会议。",
+          "context": "会议"
+        },
+        {
+          "en": "All students must attend the safety class.",
+          "zh": "所有学生都必须上安全课。",
+          "context": "学校"
+        }
+      ],
+      "chunks": [
+        "attend a meeting",
+        "attend school",
+        "attend a wedding"
+      ],
+      "translation_type": "近义词",
+      "note": "attend 直接接活动：attend a meeting。中文「参加会议」不要加 in。attend to 是「处理、照料」，见 s2。",
+      "memory": {
+        "core_image": "一个人推门走进会议室，在签到表上打勾。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to deal with or take care of something",
+      "definition_zh": "照料、处理（照看病人或处理事务）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "attend to sth",
+          "attend to a patient",
+          "attend to details"
+        ]
+      },
+      "examples": [
+        {
+          "en": "A nurse attended to his wounds.",
+          "zh": "一名护士处理了他的伤口。",
+          "context": "医疗"
+        },
+        {
+          "en": "I have some urgent business to attend to.",
+          "zh": "我有些急事要处理。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "attend to sth",
+        "attend to a patient",
+        "attend to details"
+      ],
+      "translation_type": "近义词",
+      "note": "attend to 是「处理、照料」，to 不能省。attend a patient 是「照看病人」，attend to a patient 更强调「处理病人的需要」。",
+      "memory": {
+        "core_image": "护士俯身给病人换药，动作很轻。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个人先签到进场，再俯身照看伤员。",
+    "mnemonic": {
+      "text": "at-（向）+ tend（伸展，同 extend）→ 把注意力伸过去。人到场是出席（s1），注意力落到事情上是照料（s2）。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "go to",
+        "be present at",
+        "care for"
+      ],
+      "antonyms": [
+        "miss",
+        "skip",
+        "neglect"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "attendance",
+        "attendant",
+        "attention"
+      ],
+      "root_affix": "拉丁 attendere（把注意力伸向），ad- + tendere（伸）"
+    },
+    "contrast": [
+      {
+        "with": "miss",
+        "sense_id": "s1",
+        "distinction": "attend 是「到场参加」，miss 是「错过、没赶上」，正好相反。attend a meeting / miss a meeting。",
+        "l1_interference": "*I attended the train and had to wait for the next one.*（想说错过）-> I missed the train and had to wait for the next one."
+      },
+      {
+        "with": "skip",
+        "sense_id": "s1",
+        "distinction": "attend 是「去上、出席」，skip 是「故意跳过、不去」。skip class 是翘课，attend class 是上课。",
+        "l1_interference": "*He skipped class every week, so he was always present.*（想说出勤）-> He attended class every week, so he was always present."
+      },
+      {
+        "with": "neglect",
+        "sense_id": "s2",
+        "distinction": "attend to 是「认真处理、照料」，neglect 是「该做却没做」，正好相反。attend to duties / neglect duties。",
+        "l1_interference": "*He neglected to his duties and the office fell into disorder.*（想说认真处理）-> He attended to his duties and the office stayed in order."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+1+3+2+4+3)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/attend"
+    ],
+    "uncertain_fields": []
+  }
+}

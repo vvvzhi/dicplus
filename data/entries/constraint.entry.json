@@ -134,6 +134,12 @@
         "sense_id": "s3",
         "distinction": "requirement 是「必须做到的功能或指标」（需求文档里那些条目），constraint 是「解必须落在其中的边界」（时间上限、内存上限、x > 0）。同一个限时指标，写进需求文档叫 requirement，写进模型当边界叫 constraint。",
         "l1_interference": "*The scheduler cannot meet the requirement that no two jobs run at the same time.* → The scheduler cannot meet the constraint that no two jobs run at the same time."
+      },
+      {
+        "with": "freedom",
+        "sense_id": "s1",
+        "distinction": "freedom 是「不受控制」，constraint 是「限制条件」，正好相反。financial constraints 是资金限制。",
+        "l1_interference": "*The budget constraints gave the team complete freedom to spend.*（想说限制）-> The budget constraints gave the team no freedom to spend."
       }
     ],
     "difficulty": {

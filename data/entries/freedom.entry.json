@@ -1,0 +1,172 @@
+{
+  "headword": "freedom",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈfriːdəm/",
+    "amE": "/ˈfriːdəm/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "freedom and control",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the right to do or say what you want without being controlled",
+      "definition_zh": "自由、自主（按自己的意愿行事，不受控制）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "不可数",
+        "colligation": [
+          "freedom of speech",
+          "freedom of choice",
+          "personal freedom"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Freedom of speech is protected by law.",
+          "zh": "言论自由受法律保护。",
+          "context": "法律"
+        },
+        {
+          "en": "The children enjoy more freedom at secondary school.",
+          "zh": "孩子们在中学享有更多自由。",
+          "context": "教育"
+        }
+      ],
+      "chunks": [
+        "freedom of speech",
+        "freedom of choice",
+        "personal freedom"
+      ],
+      "translation_type": "近义词",
+      "note": "freedom 作「自由」多不可数，但 a freedom 可指一项具体自由。freedom of speech 是言论自由。",
+      "memory": {
+        "core_image": "一只鸟从打开的笼门飞向天空。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the state of not being affected by something unpleasant",
+      "definition_zh": "免除、摆脱（不再受某种痛苦或负担影响）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "不可数",
+        "colligation": [
+          "freedom from pain",
+          "freedom from fear",
+          "freedom from want"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The medicine gave him freedom from pain.",
+          "zh": "这种药让他摆脱了疼痛。",
+          "context": "医疗"
+        },
+        {
+          "en": "She valued her freedom from routine.",
+          "zh": "她珍惜不受常规束缚的生活。",
+          "context": "生活"
+        }
+      ],
+      "chunks": [
+        "freedom from pain",
+        "freedom from fear",
+        "freedom from want"
+      ],
+      "translation_type": "近义词",
+      "note": "freedom from 是「免于……」，freedom of 是「……的自由」：freedom from fear 是免于恐惧，freedom of speech 是言论自由。",
+      "memory": {
+        "core_image": "一个人放下沉重的背包，长舒一口气。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "笼门打开，鸟振翅飞走。",
+    "mnemonic": {
+      "text": "free（自由的）+ -dom（状态、领域）→ 自由的状态。不受控制是自由（s1），不受痛苦是免除（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "liberty",
+        "independence",
+        "release"
+      ],
+      "antonyms": [
+        "constraint",
+        "restriction",
+        "slavery"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "free",
+        "freely",
+        "freed"
+      ],
+      "root_affix": "古英语 freodom，free + -dom（状态）"
+    },
+    "contrast": [
+      {
+        "with": "constraint",
+        "sense_id": "s1",
+        "distinction": "freedom 是「不受控制」，constraint 是「限制条件」，正好相反。financial constraints 是资金限制。",
+        "l1_interference": "*The budget constraints gave the team complete freedom to spend.*（想说限制）-> The budget constraints gave the team no freedom to spend."
+      },
+      {
+        "with": "restriction",
+        "sense_id": "s1",
+        "distinction": "restriction 是「人为规定不许做」，freedom 是「可以按意愿做」。travel restrictions 是出行限制。",
+        "l1_interference": "*The new restrictions increased freedom of movement for citizens.*（想说限制）-> The new restrictions reduced freedom of movement for citizens."
+      },
+      {
+        "with": "independence",
+        "sense_id": "s1",
+        "distinction": "freedom 是「不受外力控制」，independence 是「不依赖别人、能自立」。freedom of choice 是选择自由，financial independence 是经济独立。",
+        "l1_interference": "*After university, she gained freedom from her parents and paid her own rent.*（想说经济独立）-> After university, she gained independence from her parents and paid her own rent."
+      },
+      {
+        "with": "duty",
+        "sense_id": "s2",
+        "distinction": "freedom from duty 是「免于义务」，duty 是「应尽的责任」，正好相反。",
+        "l1_interference": "*He retired and finally had duty from work.*（想说不再有义务）-> He retired and finally had freedom from duty."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+1+3+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/freedom"
+    ],
+    "uncertain_fields": []
+  }
+}

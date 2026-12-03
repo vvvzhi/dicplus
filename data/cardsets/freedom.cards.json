@@ -1,0 +1,136 @@
+{
+  "headword": "freedom",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「言论自由受法律保护。」按意愿行事、不受控制，用哪个名词？",
+      "answer": "freedom",
+      "distractors": [
+        {
+          "word": "constraint",
+          "why_wrong": "constraint 是限制"
+        },
+        {
+          "word": "restriction",
+          "why_wrong": "restriction 是限制"
+        },
+        {
+          "word": "duty",
+          "why_wrong": "duty 是义务"
+        }
+      ],
+      "grading": [
+        "是否答出 freedom",
+        "freedom of speech",
+        "自由义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ of speech is protected by law.",
+      "answer": "Freedom",
+      "distractors": [
+        {
+          "word": "Constraint",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "Restriction",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "Duty",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "Freedom",
+        "freedom of speech",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说孩子们在中学享有更多自由。用 freedom 写一句英文。",
+      "answer": "The children enjoy more freedom at secondary school.",
+      "distractors": [],
+      "grading": [
+        "more freedom",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这种药让他摆脱了疼痛。」不再受某种痛苦影响，用哪个名词？",
+      "answer": "freedom",
+      "distractors": [
+        {
+          "word": "duty",
+          "why_wrong": "duty 是义务"
+        },
+        {
+          "word": "constraint",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "restriction",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 freedom",
+        "freedom from pain",
+        "免于义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The medicine gave him ____ from pain.",
+      "answer": "freedom",
+      "distractors": [
+        {
+          "word": "duty",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "constraint",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "restriction",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "freedom",
+        "freedom from",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她珍惜不受常规束缚的生活。用 freedom 写一句英文。",
+      "answer": "She valued her freedom from routine.",
+      "distractors": [],
+      "grading": [
+        "freedom from routine",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

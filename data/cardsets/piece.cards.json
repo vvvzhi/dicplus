@@ -1,0 +1,136 @@
+{
+  "headword": "piece",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她把蛋糕切成八块。」从整体中分出的一块，用哪个名词？",
+      "answer": "piece",
+      "distractors": [
+        {
+          "word": "part",
+          "why_wrong": "part 是整体中的一部分"
+        },
+        {
+          "word": "article",
+          "why_wrong": "article 偏正式物品"
+        },
+        {
+          "word": "composition",
+          "why_wrong": "composition 是作品"
+        }
+      ],
+      "grading": [
+        "是否答出 piece",
+        "pieces",
+        "块义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She cut the cake into eight ____.",
+      "answer": "pieces",
+      "distractors": [
+        {
+          "word": "parts",
+          "why_wrong": "语义不够具体"
+        },
+        {
+          "word": "articles",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "compositions",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "pieces",
+        "into pieces",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他把号码写在一张纸上。用 piece 写一句英文。",
+      "answer": "He wrote the number on a piece of paper.",
+      "distractors": [],
+      "grading": [
+        "a piece of paper",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她弹了一首肖邦的曲子。」音乐或艺术的一件作品，用哪个名词？",
+      "answer": "piece",
+      "distractors": [
+        {
+          "word": "part",
+          "why_wrong": "part 是部分"
+        },
+        {
+          "word": "composition",
+          "why_wrong": "composition 偏正式"
+        },
+        {
+          "word": "article",
+          "why_wrong": "article 是文章或物品"
+        }
+      ],
+      "grading": [
+        "是否答出 piece",
+        "a piece of music",
+        "作品义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She played a ____ by Chopin.",
+      "answer": "piece",
+      "distractors": [
+        {
+          "word": "part",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "composition",
+          "why_wrong": "语义接近但不自然"
+        },
+        {
+          "word": "article",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "piece",
+        "a piece by",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这件作品是展览中最好的。用 piece 写一句英文。",
+      "answer": "This piece is the best in the exhibition.",
+      "distractors": [],
+      "grading": [
+        "This piece",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

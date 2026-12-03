@@ -1,0 +1,71 @@
+{
+  "headword": "durable",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这双靴子很耐穿，适合登山。」经得起长期使用，用哪个形容词？",
+      "answer": "durable",
+      "distractors": [
+        {
+          "word": "lasting",
+          "why_wrong": "lasting 多形容影响持久"
+        },
+        {
+          "word": "permanent",
+          "why_wrong": "permanent 是永久不变"
+        },
+        {
+          "word": "temporary",
+          "why_wrong": "temporary 是临时的"
+        }
+      ],
+      "grading": [
+        "是否答出 durable",
+        "durable boots",
+        "耐用义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "These boots are ____ enough for mountain walks.",
+      "answer": "durable",
+      "distractors": [
+        {
+          "word": "lasting",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "permanent",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "temporary",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "durable",
+        "durable enough",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这家公司生产耐用的厨房工具。用 durable 写一句英文。",
+      "answer": "The company makes durable kitchen tools.",
+      "distractors": [],
+      "grading": [
+        "durable kitchen tools",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

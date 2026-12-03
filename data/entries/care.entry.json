@@ -1,0 +1,159 @@
+{
+  "headword": "care",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/keə/",
+    "amE": "/ker/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "presence and care",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "the act of looking after someone or something",
+      "definition_zh": "照顾、照料（照看某人或某物）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "不可数",
+        "colligation": [
+          "take care of",
+          "in the care of",
+          "medical care"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The children are in the care of their grandmother.",
+          "zh": "孩子们由祖母照看。",
+          "context": "家庭"
+        },
+        {
+          "en": "Good care can prevent many illnesses.",
+          "zh": "良好的护理能预防许多疾病。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "take care of",
+        "in the care of",
+        "medical care"
+      ],
+      "translation_type": "近义词",
+      "note": "take care of 是「照顾」，care 本身作名词常不可数。in the care of 是「由……照看」。",
+      "memory": {
+        "core_image": "一双手轻轻托住一只小鸟。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to feel that something is important",
+      "definition_zh": "在乎、关心（认为某事重要）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "care about",
+          "care for",
+          "not care"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She cares deeply about animals.",
+          "zh": "她非常关心动物。",
+          "context": "兴趣"
+        },
+        {
+          "en": "I do not care what they say.",
+          "zh": "我不在乎他们怎么说。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "care about",
+        "care for",
+        "not care"
+      ],
+      "translation_type": "近义词",
+      "note": "care about 是「关心、在乎」，care for 可指「喜欢」或「照顾」。I do not care 是「我不在乎」，语气可冷淡。",
+      "memory": {
+        "core_image": "一个人蹲下来，认真查看受伤的小猫。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一只手稳稳托住一只发抖的小动物。",
+    "mnemonic": {
+      "text": "care 的核心是「把心放上去」：放在人身上是照顾（s1），放在事上是关心（s2）。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "concern",
+        "attention",
+        "look after"
+      ],
+      "antonyms": [
+        "neglect",
+        "ignore",
+        "indifference"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "careful",
+        "careless",
+        "caring"
+      ],
+      "root_affix": "古英语 cearu（忧虑、关心）"
+    },
+    "contrast": [
+      {
+        "with": "neglect",
+        "sense_id": "s1",
+        "distinction": "care 是「用心照顾」，neglect 是「该照顾却没照顾」，正好相反。take care of a child / neglect a child。",
+        "l1_interference": "*The parents neglected the child, so he was always clean and well fed.*（想说照顾）-> The parents cared for the child, so he was always clean and well fed."
+      },
+      {
+        "with": "ignore",
+        "sense_id": "s2",
+        "distinction": "care about 是「在乎、关心」，ignore 是「故意不理」。care about the result / ignore the result。",
+        "l1_interference": "*She ignores deeply about animal welfare and volunteers every week.*（想在乎）-> She cares deeply about animal welfare and volunteers every week."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(1+1+3+3+4+3)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/care"
+    ],
+    "uncertain_fields": []
+  }
+}
