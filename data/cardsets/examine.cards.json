@@ -1,0 +1,201 @@
+{
+  "headword": "examine",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「技师仔细检查发动机有没有损坏。」凑近看细节找问题，用哪个动词？",
+      "answer": "examined",
+      "distractors": [
+        {
+          "word": "checked",
+          "why_wrong": "check 只是快速核对"
+        },
+        {
+          "word": "looked",
+          "why_wrong": "look 要配 at，且不含细查"
+        },
+        {
+          "word": "watched",
+          "why_wrong": "watch 是持续观看"
+        }
+      ],
+      "grading": [
+        "是否答出 examined",
+        "examine sth for damage",
+        "细查义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The mechanic ____ the engine for damage.",
+      "answer": "examined",
+      "distractors": [
+        {
+          "word": "looked",
+          "why_wrong": "look 需要 at"
+        },
+        {
+          "word": "watched",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "saw",
+          "why_wrong": "see 是看见"
+        }
+      ],
+      "grading": [
+        "examined",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她在强光下细看那幅画。用 examine 写一句英文。",
+      "answer": "She examined the painting under a strong light.",
+      "distractors": [],
+      "grading": [
+        "examined the painting",
+        "under a strong light",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「医生检查了我的膝盖，让我去拍片。」医生动手查病人，用哪个动词？",
+      "answer": "examined",
+      "distractors": [
+        {
+          "word": "tested",
+          "why_wrong": "test 是让它运转看结果"
+        },
+        {
+          "word": "checked",
+          "why_wrong": "check 语域偏日常"
+        },
+        {
+          "word": "looked",
+          "why_wrong": "look 需要 at"
+        }
+      ],
+      "grading": [
+        "是否答出 examined",
+        "examine a patient",
+        "诊查义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The doctor ____ my knee and sent me for an X-ray.",
+      "answer": "examined",
+      "distractors": [
+        {
+          "word": "tested",
+          "why_wrong": "语义偏移"
+        },
+        {
+          "word": "watched",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "noticed",
+          "why_wrong": "notice 是注意到"
+        }
+      ],
+      "grading": [
+        "examined",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说每名新兵在训练前都要体检。用 examine 的被动式写一句英文。",
+      "answer": "Every recruit is examined before training.",
+      "distractors": [],
+      "grading": [
+        "is examined",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「这份报告深入分析了青年失业的成因。」文章里系统地探讨，用哪个动词？",
+      "answer": "examines",
+      "distractors": [
+        {
+          "word": "checks",
+          "why_wrong": "check 是核对"
+        },
+        {
+          "word": "looks",
+          "why_wrong": "look 需要 at"
+        },
+        {
+          "word": "watches",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 examines",
+        "examine the causes of",
+        "探讨义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The report ____ the causes of youth unemployment.",
+      "answer": "examines",
+      "distractors": [
+        {
+          "word": "checks",
+          "why_wrong": "语域不符"
+        },
+        {
+          "word": "notices",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "sees",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "examines",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说本章探讨这两个体系有何不同。用 examine 写一句英文。",
+      "answer": "This chapter examines how the two systems differ.",
+      "distractors": [],
+      "grading": [
+        "examines how",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

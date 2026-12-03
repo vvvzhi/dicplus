@@ -1,0 +1,136 @@
+{
+  "headword": "distrust",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「很多选民不信任选举前做出的承诺。」觉得对方靠不住，用哪个动词？",
+      "answer": "distrust",
+      "distractors": [
+        {
+          "word": "suspect",
+          "why_wrong": "suspect 指怀疑某件具体的事"
+        },
+        {
+          "word": "doubt",
+          "why_wrong": "doubt 多接从句，指怀疑真假"
+        },
+        {
+          "word": "ignore",
+          "why_wrong": "ignore 是不理会"
+        }
+      ],
+      "grading": [
+        "是否答出 distrust",
+        "distrust sb",
+        "不信任义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Many voters ____ the promises made before elections.",
+      "answer": "distrust",
+      "distractors": [
+        {
+          "word": "suspect",
+          "why_wrong": "此处是整体态度"
+        },
+        {
+          "word": "ignore",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "refuse",
+          "why_wrong": "refuse 是拒绝"
+        }
+      ],
+      "grading": [
+        "distrust",
+        "及物动词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说谁笑得太热情，她反倒不信。用 distrust 写一句英文。",
+      "answer": "She distrusted anyone who smiled too much.",
+      "distractors": [],
+      "grading": [
+        "distrusted anyone",
+        "定语从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「双方之间深深互不信任。」指这种态度本身的名词，用哪个词？",
+      "answer": "distrust",
+      "distractors": [
+        {
+          "word": "suspicion",
+          "why_wrong": "suspicion 是一次具体的怀疑"
+        },
+        {
+          "word": "doubt",
+          "why_wrong": "doubt 指对真假存疑"
+        },
+        {
+          "word": "trust",
+          "why_wrong": "意思相反"
+        }
+      ],
+      "grading": [
+        "是否答出 distrust",
+        "deep distrust",
+        "疑虑义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "There is deep ____ between the two sides.",
+      "answer": "distrust",
+      "distractors": [
+        {
+          "word": "suspicion",
+          "why_wrong": "此处指长期态度"
+        },
+        {
+          "word": "trust",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "belief",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "distrust",
+        "不可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她不相信医生，一直没去就医。用 distrust of 写一句英文。",
+      "answer": "Her distrust of doctors kept her from getting help.",
+      "distractors": [],
+      "grading": [
+        "distrust of",
+        "keep sb from",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

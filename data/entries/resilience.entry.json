@@ -5,7 +5,10 @@
     "brE": "/rɪˈzɪl.i.əns/",
     "amE": "/rɪˈzɪl.jəns/"
   },
-  "frequency": { "band": "top6000", "cefr": "C1" },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
   "semantic_field": "character and attitude",
   "senses": [
     {
@@ -14,10 +17,17 @@
       "is_prototype": true,
       "definition_en": "the ability to recover quickly after something bad happens, such as an illness, a loss, or a shock",
       "definition_zh": "（人）复原力——遭受打击后能较快恢复过来的能力",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "countability": "不可数",
-        "colligation": ["build resilience", "show resilience", "resilience in the face of sth", "emotional resilience"]
+        "colligation": [
+          "build resilience",
+          "show resilience",
+          "resilience in the face of sth",
+          "emotional resilience"
+        ]
       },
       "examples": [
         {
@@ -31,7 +41,12 @@
           "context": "儿童心理"
         }
       ],
-      "chunks": ["show resilience", "build resilience", "resilience in the face of sth", "emotional resilience"],
+      "chunks": [
+        "show resilience",
+        "build resilience",
+        "resilience in the face of sth",
+        "emotional resilience"
+      ],
       "translation_type": "近义词",
       "note": "核心是「恢复」，不是「承受」。中文「韧性」既指扛得住（toughness）也指缓得过来（resilience），英文只指后者：一个人可以很能忍（tough）却恢复不了。所以 *He has strong resilience, he never breaks down* 里若强调「从不倒下」，那是 toughness；resilience 是「倒下之后弹回来」。"
     },
@@ -40,10 +55,16 @@
       "pos": "n.",
       "definition_en": "the ability of a material or structure to spring back into shape after being bent or pressed",
       "definition_zh": "（材料、结构上的）回弹性——受压变形后能弹回原状",
-      "register": ["术语"],
+      "register": [
+        "术语"
+      ],
       "grammar": {
         "countability": "不可数",
-        "colligation": ["the resilience of the material", "high resilience", "lose resilience"]
+        "colligation": [
+          "the resilience of the material",
+          "high resilience",
+          "lose resilience"
+        ]
       },
       "examples": [
         {
@@ -52,7 +73,11 @@
           "context": "材料测试"
         }
       ],
-      "chunks": ["high resilience", "the resilience of the material", "lose resilience"],
+      "chunks": [
+        "high resilience",
+        "the resilience of the material",
+        "lose resilience"
+      ],
       "translation_type": "近义词",
       "note": "物理义与 s1 共用同一意象（压下去再弹回来），但只用于材料。中文「弹性」在物理上更常说 elasticity；resilience 强调「恢复原状」，elasticity 强调「能被拉伸」。"
     },
@@ -61,10 +86,17 @@
       "pos": "n.",
       "definition_en": "the ability of a system, company, or city to keep working or recover quickly when it is hit by a shock",
       "definition_zh": "（系统、企业、城市的）抗冲击能力——受冲击后仍能运转或快速恢复",
-      "register": ["术语"],
+      "register": [
+        "术语"
+      ],
       "grammar": {
         "countability": "不可数",
-        "colligation": ["supply chain resilience", "build resilience into sth", "the resilience of the system", "climate resilience"]
+        "colligation": [
+          "supply chain resilience",
+          "build resilience into sth",
+          "the resilience of the system",
+          "climate resilience"
+        ]
       },
       "examples": [
         {
@@ -78,7 +110,12 @@
           "context": "城市规划"
         }
       ],
-      "chunks": ["supply chain resilience", "build resilience into sth", "climate resilience", "the resilience of the system"],
+      "chunks": [
+        "supply chain resilience",
+        "build resilience into sth",
+        "climate resilience",
+        "the resilience of the system"
+      ],
       "translation_type": "无对应词",
       "note": "中文没有稳定的单字对译，政务文本常译作「韧性」或「抗风险能力」，但「韧性」在中文里更偏「能扛」而非「能恢复」。用于系统时重点是「受冲击后还能运转」，不是「不会受冲击」（那是 robustness）。"
     }
@@ -91,10 +128,24 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["toughness", "adaptability", "grit"],
-      "antonyms": ["fragility", "vulnerability"],
-      "hyponyms": ["emotional resilience", "supply chain resilience", "climate resilience"],
-      "derivatives": ["resilient", "resiliently"],
+      "synonyms": [
+        "toughness",
+        "adaptability",
+        "grit"
+      ],
+      "antonyms": [
+        "fragility",
+        "vulnerability"
+      ],
+      "hyponyms": [
+        "emotional resilience",
+        "supply chain resilience",
+        "climate resilience"
+      ],
+      "derivatives": [
+        "resilient",
+        "resiliently"
+      ],
       "root_affix": "re-（回）+ salire（跳，拉丁语）+ -ence（名词后缀）"
     },
     "contrast": [
@@ -126,6 +177,12 @@
         "sense_id": "s2",
         "distinction": "strength 是「强度」——扛得住多大的力而不断；resilience 是「受压变形之后能不能弹回原状」。测试方法也不同：压到裂是测 strength，压完看回弹是测 resilience。中文「结实」「有弹性」常混成一句。",
         "l1_interference": "*The bridge's resilience was tested by loading it until it cracked.* → The bridge's strength was tested by loading it until it cracked."
+      },
+      {
+        "with": "fragility",
+        "sense_id": "s1",
+        "distinction": "resilience 是「受压之后能恢复」，fragility 是「受压之后直接碎掉」，一个是弹簧、一个是薄冰。谈灾后重建用 resilience，谈体系隐患用 fragility。",
+        "l1_interference": "*The fragility of the community helped it recover quickly after the flood.*（想说复原力）-> The resilience of the community helped it recover quickly after the flood."
       }
     ],
     "difficulty": {

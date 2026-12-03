@@ -1,0 +1,136 @@
+{
+  "headword": "stay",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我们整个周末都待在家里。」留在某地不离开，用哪个动词？",
+      "answer": "stayed",
+      "distractors": [
+        {
+          "word": "left",
+          "why_wrong": "leave 是走开，方向相反"
+        },
+        {
+          "word": "moved",
+          "why_wrong": "move 是挪动、搬家"
+        },
+        {
+          "word": "arrived",
+          "why_wrong": "arrive 是到达"
+        }
+      ],
+      "grading": [
+        "是否答出 stayed",
+        "stay at home",
+        "停留义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We ____ at home all weekend.",
+      "answer": "stayed",
+      "distractors": [
+        {
+          "word": "left",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "moved",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "arrived",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "stayed",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她感冒了，一直躺在床上。用 stay 写一句英文。",
+      "answer": "She stayed in bed with a cold.",
+      "distractors": [],
+      "grading": [
+        "stayed in bed",
+        "with a cold",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「面试时尽量保持冷静。」状态保持不变，用哪个动词？",
+      "answer": "stay",
+      "distractors": [
+        {
+          "word": "become",
+          "why_wrong": "become 是变成，状态改变了"
+        },
+        {
+          "word": "leave",
+          "why_wrong": "leave 是离开"
+        },
+        {
+          "word": "move",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 stay",
+        "stay calm",
+        "保持义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Try to ____ calm during the interview.",
+      "answer": "stay",
+      "distractors": [
+        {
+          "word": "become",
+          "why_wrong": "become calm 是变冷静"
+        },
+        {
+          "word": "leave",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "move",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "stay",
+        "stay + 形容词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这家店一直开到九点。用 stay 写一句英文。",
+      "answer": "The shop stays open until nine.",
+      "distractors": [],
+      "grading": [
+        "stays open",
+        "until nine",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "fragility",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这种旧纸太脆，很难翻动。」东西一碰就坏的性质，用哪个名词？",
+      "answer": "fragility",
+      "distractors": [
+        {
+          "word": "durability",
+          "why_wrong": "durability 是耐用，意思相反"
+        },
+        {
+          "word": "robustness",
+          "why_wrong": "robustness 是坚固"
+        },
+        {
+          "word": "resilience",
+          "why_wrong": "resilience 是能恢复"
+        }
+      ],
+      "grading": [
+        "是否答出 fragility",
+        "the fragility of",
+        "易碎义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ of the old paper makes it hard to handle.",
+      "answer": "fragility",
+      "distractors": [
+        {
+          "word": "durability",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "robustness",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "fragility",
+        "不可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说它容易碎，所以才用这么厚的包装。用 fragility 写一句英文。",
+      "answer": "Its fragility is the reason for the thick packaging.",
+      "distractors": [],
+      "grading": [
+        "Its fragility",
+        "is the reason for",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「疫情暴露了全球供应链的脆弱。」抽象体系容易崩掉，用哪个名词？",
+      "answer": "fragility",
+      "distractors": [
+        {
+          "word": "resilience",
+          "why_wrong": "resilience 是抗冲击后恢复"
+        },
+        {
+          "word": "durability",
+          "why_wrong": "durability 指物品耐用"
+        },
+        {
+          "word": "robustness",
+          "why_wrong": "robustness 是稳健，意思相反"
+        }
+      ],
+      "grading": [
+        "是否答出 fragility",
+        "the fragility of supply chains",
+        "脆弱性义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The pandemic exposed the ____ of global supply chains.",
+      "answer": "fragility",
+      "distractors": [
+        {
+          "word": "resilience",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "durability",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "fragility",
+        "the fragility of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说人人都感到那份和平协议不堪一击。用 fragility 写一句英文。",
+      "answer": "Everyone felt the fragility of the peace agreement.",
+      "distractors": [],
+      "grading": [
+        "the fragility of",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "confident",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她对考试挺有把握。」对自己的能力有信心，用哪个形容词？",
+      "answer": "confident",
+      "distractors": [
+        {
+          "word": "sure",
+          "why_wrong": "sure 偏对具体事实有把握"
+        },
+        {
+          "word": "assertive",
+          "why_wrong": "assertive 是敢表达立场"
+        },
+        {
+          "word": "optimistic",
+          "why_wrong": "optimistic 是看好结果"
+        }
+      ],
+      "grading": [
+        "是否答出 confident",
+        "confident about",
+        "自信义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She felt ____ about the exam.",
+      "answer": "confident",
+      "distractors": [
+        {
+          "word": "assertive",
+          "why_wrong": "语义偏移"
+        },
+        {
+          "word": "optimistic",
+          "why_wrong": "此处指把握，不是乐观"
+        },
+        {
+          "word": "certain",
+          "why_wrong": "certain 语气过硬"
+        }
+      ],
+      "grading": [
+        "confident",
+        "confident about",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他讲话很有自信。用 confident 写一句英文。",
+      "answer": "He is a confident speaker.",
+      "distractors": [],
+      "grading": [
+        "a confident speaker",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我们确信这个计划会奏效。」对某个判断有把握，用哪个形容词？",
+      "answer": "confident",
+      "distractors": [
+        {
+          "word": "certain",
+          "why_wrong": "certain 语气最硬，不留余地"
+        },
+        {
+          "word": "optimistic",
+          "why_wrong": "optimistic 偏情绪上的乐观"
+        },
+        {
+          "word": "assertive",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 confident",
+        "confident that",
+        "确信义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We are ____ that the plan will work.",
+      "answer": "confident",
+      "distractors": [
+        {
+          "word": "assertive",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "doubt",
+          "why_wrong": "词性与语义都不符"
+        },
+        {
+          "word": "optimistic",
+          "why_wrong": "此处强调把握"
+        }
+      ],
+      "grading": [
+        "confident",
+        "confident that",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他们相信会赢。用 confident of 写一句英文。",
+      "answer": "They were confident of victory.",
+      "distractors": [],
+      "grading": [
+        "confident of victory",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

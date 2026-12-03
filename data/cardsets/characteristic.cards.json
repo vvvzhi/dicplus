@@ -1,0 +1,136 @@
+{
+  "headword": "characteristic",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这种耐心是好老师身上典型的特点。」说明某人身上一贯的标记，用哪个形容词？",
+      "answer": "characteristic",
+      "distractors": [
+        {
+          "word": "typical",
+          "why_wrong": "typical 只说符合常态，不指独有标记"
+        },
+        {
+          "word": "common",
+          "why_wrong": "common 是常见、普遍"
+        },
+        {
+          "word": "normal",
+          "why_wrong": "normal 是正常、无异常"
+        }
+      ],
+      "grading": [
+        "是否答出 characteristic",
+        "be characteristic of",
+        "典型义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Such patience is ____ of good teachers.",
+      "answer": "characteristic",
+      "distractors": [
+        {
+          "word": "typical",
+          "why_wrong": "此处搭配是 characteristic of"
+        },
+        {
+          "word": "common",
+          "why_wrong": "common 不接 of"
+        },
+        {
+          "word": "normal",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "characteristic",
+        "be characteristic of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他照例谦虚地回答。用 characteristic 写一句英文。",
+      "answer": "He answered with characteristic modesty.",
+      "distractors": [],
+      "grading": [
+        "with characteristic modesty",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这两个物种有好几项相同的身体特征。」可数的、能据以辨认的特征，用哪个名词？",
+      "answer": "characteristics",
+      "distractors": [
+        {
+          "word": "features",
+          "why_wrong": "feature 更偏显眼的部分"
+        },
+        {
+          "word": "qualities",
+          "why_wrong": "quality 多指品德、素质"
+        },
+        {
+          "word": "properties",
+          "why_wrong": "property 多指物质性质"
+        }
+      ],
+      "grading": [
+        "是否答出 characteristics",
+        "physical characteristics",
+        "特征义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The two species share several physical ____.",
+      "answer": "characteristics",
+      "distractors": [
+        {
+          "word": "features",
+          "why_wrong": "此处强调物种共性"
+        },
+        {
+          "word": "qualities",
+          "why_wrong": "语义偏移"
+        },
+        {
+          "word": "properties",
+          "why_wrong": "不用于物种描述"
+        }
+      ],
+      "grading": [
+        "characteristics",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说耐心是她最好的品质之一。用 characteristic 写一句英文。",
+      "answer": "Patience is one of her best characteristics.",
+      "distractors": [],
+      "grading": [
+        "one of her best characteristics",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

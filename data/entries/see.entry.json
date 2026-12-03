@@ -1,16 +1,31 @@
 {
   "headword": "see",
   "pos_forms": [
-    { "form": "saw", "tag": "past" },
-    { "form": "seen", "tag": "pp" },
-    { "form": "sees", "tag": "3sg" },
-    { "form": "seeing", "tag": "ing" }
+    {
+      "form": "saw",
+      "tag": "past"
+    },
+    {
+      "form": "seen",
+      "tag": "pp"
+    },
+    {
+      "form": "sees",
+      "tag": "3sg"
+    },
+    {
+      "form": "seeing",
+      "tag": "ing"
+    }
   ],
   "phonetics": {
     "brE": "/siː/",
     "amE": "/siː/"
   },
-  "frequency": { "band": "top1000", "cefr": "A1" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
   "semantic_field": "sight and attention",
   "senses": [
     {
@@ -19,10 +34,17 @@
       "is_prototype": true,
       "definition_en": "to notice something with your eyes, without trying to",
       "definition_zh": "看见（无意中用眼睛捕捉到）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["see sth", "see sb do sth", "see sb doing sth", "can see"]
+        "colligation": [
+          "see sth",
+          "see sb do sth",
+          "see sb doing sth",
+          "can see"
+        ]
       },
       "examples": [
         {
@@ -36,7 +58,12 @@
           "context": "办公室"
         }
       ],
-      "chunks": ["see sth", "see sb doing sth", "can see", "see for yourself"],
+      "chunks": [
+        "see sth",
+        "see sb doing sth",
+        "can see",
+        "see for yourself"
+      ],
       "translation_type": "近义词",
       "note": "see 是「眼睛自动收到了画面」，不是主动去看。中文「看」既管无意也管有意，所以「我在看电视」不能说 *I'm seeing TV*——那会变成「我正在跟电视约会」。强调持续注视要用 watch。"
     },
@@ -46,10 +73,16 @@
       "is_prototype": false,
       "definition_en": "to understand or realize something",
       "definition_zh": "明白、理解（听懂了对方的意思）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["I see.", "see what you mean", "see why"]
+        "colligation": [
+          "I see.",
+          "see what you mean",
+          "see why"
+        ]
       },
       "examples": [
         {
@@ -63,7 +96,12 @@
           "context": "口头通知"
         }
       ],
-      "chunks": ["I see", "see what you mean", "see why", "I see your point"],
+      "chunks": [
+        "I see",
+        "see what you mean",
+        "see why",
+        "I see your point"
+      ],
       "translation_type": "近义词",
       "note": "I see 是口语里最常用的「我知道了」，回答别人的解释时用；它不表示「我看见」。中文「我懂了」与「我看见了」是两个意思，英文全靠语境区分，但 see 在这两个义项上的句法不同：理解义常跟从句。"
     },
@@ -73,10 +111,15 @@
       "is_prototype": false,
       "definition_en": "to meet and spend time with someone, especially as a romantic partner",
       "definition_zh": "（与某人）交往、谈恋爱",
-      "register": ["口语"],
+      "register": [
+        "口语"
+      ],
       "grammar": {
         "transitivity": "及物",
-        "colligation": ["be seeing sb", "see each other"]
+        "colligation": [
+          "be seeing sb",
+          "see each other"
+        ]
       },
       "examples": [
         {
@@ -85,7 +128,11 @@
           "context": "朋友闲聊"
         }
       ],
-      "chunks": ["be seeing sb", "see each other", "see someone new"],
+      "chunks": [
+        "be seeing sb",
+        "see each other",
+        "see someone new"
+      ],
       "translation_type": "无对应词",
       "note": "中文「交往」没有单词形态对应，且英文必须用进行时 be seeing sb 才成立，一般现在时 *I see her* 只表示「我看见她」。这是这个词最容易让人误会的地方，口语语境要特别留意。"
     }
@@ -98,10 +145,25 @@
       "reliability": "中"
     },
     "network": {
-      "synonyms": ["notice", "spot", "understand", "date"],
-      "antonyms": ["miss", "overlook"],
-      "hyponyms": ["see off", "see through", "see to"],
-      "derivatives": ["seeing", "seer"],
+      "synonyms": [
+        "notice",
+        "spot",
+        "understand",
+        "date"
+      ],
+      "antonyms": [
+        "miss",
+        "overlook"
+      ],
+      "hyponyms": [
+        "see off",
+        "see through",
+        "see to"
+      ],
+      "derivatives": [
+        "seeing",
+        "seer"
+      ],
       "root_affix": "古英语 sēon「看」"
     },
     "contrast": [
@@ -128,14 +190,20 @@
         "sense_id": "s3",
         "distinction": "see sb 可以只是「见一面、碰头」（业务上的），也可以是「交往」；后者必须用进行时。meet 是第一次见面或约好碰头，不含恋爱的意思。",
         "l1_interference": "*I meet her for three years.* → I've been seeing her for three years."
-      }
-,
+      },
       {
         "with": "overlook",
         "sense_id": "s1",
         "distinction": "see 是看见结果，overlook 是没注意到、漏看。中文「看到」的反面不是「看不起」，而是 overlook 的无意漏看义。",
         "l1_interference": "He saw the mistake but did not fix it. → He overlooked the mistake."
-      }],
+      },
+      {
+        "with": "notice",
+        "sense_id": "s1",
+        "distinction": "see 是「眼睛接收到画面」，不需要用心；notice 是「画面进入意识」，一定伴随注意。",
+        "l1_interference": "*I saw that the door was open, so I walked in without thinking.*（想说注意到）-> I noticed that the door was open, so I walked in without thinking."
+      }
+    ],
     "difficulty": {
       "frequency": 1,
       "concreteness": 2,

@@ -1,0 +1,201 @@
+{
+  "headword": "notice",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我注意到墙上有一道裂缝。」无意中察觉到，用哪个动词？",
+      "answer": "noticed",
+      "distractors": [
+        {
+          "word": "ignored",
+          "why_wrong": "ignore 是故意不理"
+        },
+        {
+          "word": "overlooked",
+          "why_wrong": "overlook 是漏看"
+        },
+        {
+          "word": "watched",
+          "why_wrong": "watch 是持续盯着看"
+        }
+      ],
+      "grading": [
+        "是否答出 noticed",
+        "notice sth",
+        "察觉义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ a crack in the wall.",
+      "answer": "noticed",
+      "distractors": [
+        {
+          "word": "ignored",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "overlooked",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "watched",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "noticed",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她发现门开着。用 notice that 写一句英文。",
+      "answer": "She noticed that the door was open.",
+      "distractors": [],
+      "grading": [
+        "noticed that",
+        "宾语从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「门上贴着一张告示，说办公室关门了。」贴在公共场所的告示，用哪个名词？",
+      "answer": "notice",
+      "distractors": [
+        {
+          "word": "note",
+          "why_wrong": "note 是写给某人的便条"
+        },
+        {
+          "word": "sign",
+          "why_wrong": "sign 多指标识、指示牌"
+        },
+        {
+          "word": "warning",
+          "why_wrong": "warning 是警告，范围更窄"
+        }
+      ],
+      "grading": [
+        "是否答出 notice",
+        "a notice on the door",
+        "告示义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "There was a ____ on the door saying the office was closed.",
+      "answer": "notice",
+      "distractors": [
+        {
+          "word": "note",
+          "why_wrong": "此处是给所有人看的告示"
+        },
+        {
+          "word": "sign",
+          "why_wrong": "语义偏移"
+        },
+        {
+          "word": "watch",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "notice",
+        "a notice on",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说员工接到通知，什么时候复工等另行通知。用 until further notice 写一句英文。",
+      "answer": "The staff were told to leave until further notice.",
+      "distractors": [],
+      "grading": [
+        "until further notice",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「他没理会那个警告。」对某事给予（或不给）关注，用哪个名词？",
+      "answer": "notice",
+      "distractors": [
+        {
+          "word": "note",
+          "why_wrong": "note 是便条或笔记"
+        },
+        {
+          "word": "watch",
+          "why_wrong": "watch 是持续观看"
+        },
+        {
+          "word": "sign",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 notice",
+        "take notice of",
+        "注意义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He took no ____ of the warning.",
+      "answer": "notice",
+      "distractors": [
+        {
+          "word": "note",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "watch",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "sign",
+          "why_wrong": "搭配不成立"
+        }
+      ],
+      "grading": [
+        "notice",
+        "take notice of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说那个错误好几个月都没人注意到。用 escape notice 写一句英文。",
+      "answer": "The mistake escaped notice for months.",
+      "distractors": [],
+      "grading": [
+        "escaped notice",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

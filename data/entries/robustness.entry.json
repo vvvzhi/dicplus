@@ -80,6 +80,12 @@
         "sense_id": "s1",
         "distinction": "robustness 是「不容易被击坏」，冲的是防住冲击、让故障根本不发生；resilience 是「被击坏之后能恢复」，管的是故障发生之后还能撑住。要防住攻击用 robustness，要出事还能跑用 resilience。",
         "l1_interference": "*We need more resilience so that the attack never succeeds.*（想防住攻击）-> We need more robustness so that the attack never succeeds."
+      },
+      {
+        "with": "fragility",
+        "sense_id": "s1",
+        "distinction": "robustness 是「经得住冲击、不出故障」，偏工程与统计；fragility 是「经不起冲击」。说系统抗压用 robustness，说系统一压就垮用 fragility。",
+        "l1_interference": "*The fragility of the model was praised by the reviewers.*（想说稳健）-> The robustness of the model was praised by the reviewers."
       }
     ],
     "difficulty": {

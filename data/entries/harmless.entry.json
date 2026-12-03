@@ -1,0 +1,164 @@
+{
+  "headword": "harmless",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈhɑːmləs/",
+    "amE": "/ˈhɑːrmləs/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "risk and safety",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "not able or likely to cause injury or damage",
+      "definition_zh": "无害的、不会造成伤害的（伤不到人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "harmless to humans",
+          "completely harmless",
+          "a harmless substance"
+        ]
+      },
+      "examples": [
+        {
+          "en": "These snakes are harmless to humans.",
+          "zh": "这些蛇对人无害。",
+          "context": "自然"
+        },
+        {
+          "en": "The chemical is harmless in small amounts.",
+          "zh": "这种化学物质少量摄入没有危害。",
+          "context": "科普"
+        }
+      ],
+      "chunks": [
+        "harmless to humans",
+        "completely harmless",
+        "a harmless substance"
+      ],
+      "translation_type": "近义词",
+      "note": "形容词常与 to 搭配：harmless to humans。中文「没害处」有时只是「问题不大」，英文 harmless 说的是确实不会造成伤害，两类「无害」不能混。",
+      "memory": {
+        "core_image": "一只小虫落在手背上，没有咬人。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not intended to upset or offend anyone",
+      "definition_zh": "无恶意的、不冒犯人的（不会让人不快）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a harmless joke",
+          "harmless fun",
+          "a harmless remark"
+        ]
+      },
+      "examples": [
+        {
+          "en": "It was just a harmless joke.",
+          "zh": "那只是个没有恶意的玩笑。",
+          "context": "日常"
+        },
+        {
+          "en": "The children were having harmless fun in the garden.",
+          "zh": "孩子们在花园里玩得开心，不会伤到谁。",
+          "context": "家庭"
+        }
+      ],
+      "chunks": [
+        "a harmless joke",
+        "harmless fun",
+        "a harmless remark"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项评价的是意图：a harmless joke 是没有恶意、不会得罪人的玩笑。它不等于「不重要」，也不是「无聊」，别按中文「无伤大雅」硬对。",
+      "memory": {
+        "core_image": "一句玩笑说完，大家都笑了，没有人变脸。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一层薄薄的软垫，包住了所有尖角。",
+    "mnemonic": {
+      "text": "harm（伤害）+ -less（没有）→ 不会带来伤害的。同 -less 还有 hopeless、careless，都是「缺少前面那个东西」：少了伤害，就叫无害。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "benign",
+        "innocuous"
+      ],
+      "antonyms": [
+        "dangerous",
+        "deadly",
+        "fatal",
+        "harm"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "harm",
+        "harmlessly",
+        "harmlessness"
+      ],
+      "root_affix": "harm（伤害）+ -less（没有）"
+    },
+    "contrast": [
+      {
+        "with": "dangerous",
+        "sense_id": "s1",
+        "distinction": "dangerous 是「有可能伤到人」，harmless 是「确定伤不到人」，两者是同一根轴的两端。描述动物时这一对最常见：a dangerous snake / a harmless snake。",
+        "l1_interference": "*This snake is dangerous, so you can pick it up.*（想说无害）-> This snake is harmless, so you can pick it up."
+      },
+      {
+        "with": "fatal",
+        "sense_id": "s1",
+        "distinction": "fatal 是「会致死」，程度最重；harmless 连「会受伤」都否定了。剂量或毒性说明里，fatal 与 harmless 常被放在同一段对比。",
+        "l1_interference": "*The dose was fatal to humans, so nobody worried.*（想说无害）-> The dose was harmless to humans, so nobody worried."
+      },
+      {
+        "with": "hostile",
+        "sense_id": "s2",
+        "distinction": "hostile 是「带敌意、要对抗」，harmless 是「没有恶意」。评价一句话、一个玩笑时，hostile 说的是态度伤人，harmless 说的是根本不会伤人。",
+        "l1_interference": "*His hostile joke made everyone laugh and nobody minded.*（想说无恶意）-> His harmless joke made everyone laugh and nobody minded."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 1,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+2+4+1+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/harmless"
+    ],
+    "uncertain_fields": []
+  }
+}

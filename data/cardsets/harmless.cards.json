@@ -1,0 +1,136 @@
+{
+  "headword": "harmless",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这些蛇对人无害。」不会造成伤害的性质，用哪个形容词？",
+      "answer": "harmless",
+      "distractors": [
+        {
+          "word": "dangerous",
+          "why_wrong": "意思相反，会伤到人"
+        },
+        {
+          "word": "deadly",
+          "why_wrong": "deadly 是会致死"
+        },
+        {
+          "word": "fatal",
+          "why_wrong": "fatal 是会致死"
+        }
+      ],
+      "grading": [
+        "是否答出 harmless",
+        "harmless to humans",
+        "无害义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "These snakes are ____ to humans.",
+      "answer": "harmless",
+      "distractors": [
+        {
+          "word": "dangerous",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "deadly",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "fatal",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "harmless",
+        "harmless to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这种化学物质少量摄入没有危害。用 harmless 写一句英文。",
+      "answer": "The chemical is harmless in small amounts.",
+      "distractors": [],
+      "grading": [
+        "is harmless",
+        "in small amounts",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「那只是个没有恶意的玩笑。」不会冒犯人的，用哪个形容词？",
+      "answer": "harmless",
+      "distractors": [
+        {
+          "word": "hostile",
+          "why_wrong": "hostile 是带敌意的"
+        },
+        {
+          "word": "rude",
+          "why_wrong": "rude 是没礼貌、会冒犯人"
+        },
+        {
+          "word": "dangerous",
+          "why_wrong": "此处说的是意图，不是危险"
+        }
+      ],
+      "grading": [
+        "是否答出 harmless",
+        "a harmless joke",
+        "无恶意义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "It was just a ____ joke.",
+      "answer": "harmless",
+      "distractors": [
+        {
+          "word": "hostile",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "rude",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "fatal",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "harmless",
+        "a harmless joke",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说孩子们在花园里玩得开心，不会伤到谁。用 harmless 写一句英文。",
+      "answer": "The children were having harmless fun in the garden.",
+      "distractors": [],
+      "grading": [
+        "harmless fun",
+        "过去进行时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
