@@ -1,0 +1,161 @@
+{
+  "headword": "inflexible",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪnˈfleksəbl/",
+    "amE": "/ɪnˈfleksəbl/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "flexibility and rigidity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "not willing to change or consider new ideas",
+      "definition_zh": "不灵活的、死板的（不肯改变、不听新意见）",
+      "register": [
+        "贬"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "an inflexible attitude",
+          "inflexible rules",
+          "inflexible about"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He is inflexible about working hours.",
+          "zh": "他在工作时间上毫不通融。",
+          "context": "职场"
+        },
+        {
+          "en": "The rules are too inflexible for small teams.",
+          "zh": "这些规则对小团队来说太死板了。",
+          "context": "管理"
+        }
+      ],
+      "chunks": [
+        "an inflexible attitude",
+        "inflexible rules",
+        "inflexible about"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项形容人或规则「不肯变通」，带贬义。反义 flexible。inflexible about sth 是「在……上不让步」。",
+      "memory": {
+        "core_image": "一个人抱臂站着，面对新方案摇头。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not able to bend or be shaped",
+      "definition_zh": "坚硬的、不可弯曲的（材料无法弯折变形）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "an inflexible material",
+          "inflexible plastic"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The material is strong but inflexible.",
+          "zh": "这种材料结实但不可弯曲。",
+          "context": "工程"
+        },
+        {
+          "en": "Inflexible plastic cracks easily when bent.",
+          "zh": "不可弯曲的塑料一弯就裂。",
+          "context": "材料"
+        }
+      ],
+      "chunks": [
+        "an inflexible material",
+        "inflexible plastic"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是物理上的「弯不了」，反义 flexible（柔韧的）。日常说材料硬更常用 hard 或 stiff，inflexible 偏技术。",
+      "memory": {
+        "core_image": "一根铁条被两只手用力掰，纹丝不动。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一根笔直的金属杆，怎么也弯不动。",
+    "mnemonic": {
+      "text": "in-（不）+ flex（弯）+ -ible（能）→ 弯不了的。材料弯不了（s2），人也不肯「转弯」（s1）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "rigid",
+        "stiff",
+        "stubborn"
+      ],
+      "antonyms": [
+        "flexible",
+        "adaptable",
+        "elastic"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "inflexibility",
+        "inflexibly"
+      ],
+      "root_affix": "拉丁 in-（不）+ flectere（弯）"
+    },
+    "contrast": [
+      {
+        "with": "flexible",
+        "sense_id": "s1",
+        "distinction": "flexible 是「灵活、可变通」，inflexible 是「死板、不肯变」，正好相反。flexible working hours / inflexible rules。",
+        "l1_interference": "*Our manager is very inflexible and always finds a way to help.*（想说灵活）-> Our manager is very flexible and always finds a way to help."
+      },
+      {
+        "with": "rigid",
+        "sense_id": "s1",
+        "distinction": "rigid 形容人时是「死板、严格」，inflexible 是「不肯变通」，几乎同义；rigid 还可以指物理坚硬。",
+        "l1_interference": "*He is so rigid about the schedule that he refuses to change it.*（想说死板）-> He is so inflexible about the schedule that he refuses to change it."
+      },
+      {
+        "with": "rigid",
+        "sense_id": "s2",
+        "distinction": "rigid 在物理义上就是「坚硬、不易弯曲」，与 inflexible 的 s2 相近；inflexible 更强调「弯不了」这一属性。",
+        "l1_interference": "*The tent poles are inflexible, so we can bend them into shape.*（想说可弯曲）-> The tent poles are flexible, so we can bend them into shape."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(4+2+4+2+3+2)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/inflexible"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "approve",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她父母不赞成这桩婚事。」认为某事不对/不好，用哪个动词？",
+      "answer": "approve",
+      "distractors": [
+        {
+          "word": "oppose",
+          "why_wrong": "oppose 是反对"
+        },
+        {
+          "word": "agree",
+          "why_wrong": "agree 是与某人看法一致"
+        },
+        {
+          "word": "consent",
+          "why_wrong": "consent 是准许"
+        }
+      ],
+      "grading": [
+        "是否答出 approve",
+        "approve of",
+        "赞成义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Her parents do not ____ of the marriage.",
+      "answer": "approve",
+      "distractors": [
+        {
+          "word": "oppose",
+          "why_wrong": "搭配和语义都不符"
+        },
+        {
+          "word": "agree",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "consent",
+          "why_wrong": "搭配不符"
+        }
+      ],
+      "grading": [
+        "approve",
+        "approve of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说大多数读者认可这一改动。用 approve 写一句英文。",
+      "answer": "Most readers approve of the change.",
+      "distractors": [],
+      "grading": [
+        "approve of",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「委员会批准了预算。」官方正式接受方案，用哪个动词？",
+      "answer": "approve",
+      "distractors": [
+        {
+          "word": "consent",
+          "why_wrong": "consent 偏同意、准许"
+        },
+        {
+          "word": "agree",
+          "why_wrong": "agree 是看法一致"
+        },
+        {
+          "word": "oppose",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "是否答出 approve",
+        "approve the budget",
+        "批准义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The committee ____ the budget.",
+      "answer": "approved",
+      "distractors": [
+        {
+          "word": "consented",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "agreed",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "opposed",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "approved",
+        "approve sth",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这种药于 2020 年获准使用。用 approve 写一句英文。",
+      "answer": "The drug was approved for use in 2020.",
+      "distractors": [],
+      "grading": [
+        "was approved",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "headword": "connect",
+  "pos_forms": [
+    {
+      "form": "connected",
+      "tag": "past"
+    },
+    {
+      "form": "connected",
+      "tag": "pp"
+    },
+    {
+      "form": "connects",
+      "tag": "3sg"
+    },
+    {
+      "form": "connecting",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kəˈnekt/",
+    "amE": "/kəˈnekt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "connection and separation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to join two things together",
+      "definition_zh": "连接、接通（把两个东西接到一起）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "connect A to B",
+          "connect with",
+          "be connected to"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Connect the printer to the computer.",
+          "zh": "把打印机连接到电脑上。",
+          "context": "设备"
+        },
+        {
+          "en": "This bridge connects the two islands.",
+          "zh": "这座桥连接两座岛。",
+          "context": "地理"
+        }
+      ],
+      "chunks": [
+        "connect A to B",
+        "connect with",
+        "be connected to"
+      ],
+      "translation_type": "近义词",
+      "note": "物理连接用 connect A to B；网络、电话「接通」也用 connect。be connected to 是「与……相连」。",
+      "memory": {
+        "core_image": "一根线插进接口，指示灯亮起。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to find or show a relationship between things",
+      "definition_zh": "联系、把……关联起来（找出或说明两者关系）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "connect A with B",
+          "be connected with",
+          "connect the dots"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Doctors connect stress with heart disease.",
+          "zh": "医生把压力和心脏病联系起来。",
+          "context": "医学"
+        },
+        {
+          "en": "I did not connect the two events at first.",
+          "zh": "一开始我没把这两件事联系起来。",
+          "context": "推理"
+        }
+      ],
+      "chunks": [
+        "connect A with B",
+        "be connected with",
+        "connect the dots"
+      ],
+      "translation_type": "近义词",
+      "note": "抽象联系用 connect A with B 或 be connected with。connect the dots 是「把线索串起来」。",
+      "memory": {
+        "core_image": "几个点被一条线依次连起来，显出图形。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "两截断开的电线被拧在一起，电流通过。",
+    "mnemonic": {
+      "text": "con-（一起）+ nect（绑，同 nexus）→ 绑在一起。实物接上（s1），关系也想通（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "link",
+        "join",
+        "relate"
+      ],
+      "antonyms": [
+        "separate",
+        "disconnect",
+        "divide"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "connection",
+        "connected",
+        "connective"
+      ],
+      "root_affix": "拉丁 connectere（绑在一起），con- + nectere（绑）"
+    },
+    "contrast": [
+      {
+        "with": "separate",
+        "sense_id": "s1",
+        "distinction": "connect 是「连起来」，separate 是「分开」，正好相反。connect A to B / separate A from B。",
+        "l1_interference": "*The bridge separates the two islands, so people can drive across.*（想说不相连）-> The bridge connects the two islands, so people can drive across."
+      },
+      {
+        "with": "link",
+        "sense_id": "s1",
+        "distinction": "link 语气更强，常暗示因果或机制；connect 更中性，可指物理接通。link the two systems / connect the printer。",
+        "l1_interference": "*Please link the printer to the computer.*（想说物理接上）-> Please connect the printer to the computer."
+      },
+      {
+        "with": "relate",
+        "sense_id": "s2",
+        "distinction": "relate 表示宽泛的「有关、涉及」，connect 强调主动「找出联系」。connect stress with illness 是建立联系，relate to the topic 是涉及主题。",
+        "l1_interference": "*The study connects to the topic of sleep and memory.*（想说涉及）-> The study relates to the topic of sleep and memory."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+2+4+2+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/connect"
+    ],
+    "uncertain_fields": []
+  }
+}

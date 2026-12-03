@@ -1,0 +1,181 @@
+{
+  "headword": "approve",
+  "pos_forms": [
+    {
+      "form": "approved",
+      "tag": "past"
+    },
+    {
+      "form": "approved",
+      "tag": "pp"
+    },
+    {
+      "form": "approves",
+      "tag": "3sg"
+    },
+    {
+      "form": "approving",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əˈpruːv/",
+    "amE": "/əˈpruːv/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "agreement and disagreement",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to think that something is good or right",
+      "definition_zh": "赞成、认可（认为某事是对的、好的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "approve of sth",
+          "strongly approve",
+          "approve of sb doing"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Her parents do not approve of the marriage.",
+          "zh": "她父母不赞成这桩婚事。",
+          "context": "家庭"
+        },
+        {
+          "en": "Most readers approve of the change.",
+          "zh": "大多数读者认可这一改动。",
+          "context": "媒体"
+        }
+      ],
+      "chunks": [
+        "approve of sth",
+        "strongly approve",
+        "approve of sb doing"
+      ],
+      "translation_type": "近义词",
+      "note": "表示「赞成」时 approve 是不及物动词，必须加 of：approve of the plan。直接 approve the plan 是「批准」，见 s2。",
+      "memory": {
+        "core_image": "一个人看完方案，点头并在角落画了个勾。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to officially accept a plan or request",
+      "definition_zh": "批准、正式通过（官方接受某个方案或申请）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "approve a plan",
+          "approve a request",
+          "be approved by"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The committee approved the budget.",
+          "zh": "委员会批准了预算。",
+          "context": "会议"
+        },
+        {
+          "en": "The drug was approved for use in 2020.",
+          "zh": "这种药于 2020 年获准使用。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "approve a plan",
+        "approve a request",
+        "be approved by"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「官方批准」，及物，直接接宾语，不加 of。the committee approved the budget 是委员会批准预算。",
+      "memory": {
+        "core_image": "一份文件上盖着红色的「批准」公章。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一份申请书上被重重盖了一个「准」字。",
+    "mnemonic": {
+      "text": "ap-（向）+ prove（证明）→ 证明它好，于是赞成（s1）；有权的人证明它可以，于是批准（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "agree",
+        "accept",
+        "authorize"
+      ],
+      "antonyms": [
+        "oppose",
+        "reject",
+        "refuse"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "approval",
+        "approved",
+        "approving"
+      ],
+      "root_affix": "拉丁 approbare（证明为好），ad- + probare（证明）"
+    },
+    "contrast": [
+      {
+        "with": "oppose",
+        "sense_id": "s1",
+        "distinction": "approve 是「赞成、认为好」，oppose 是「反对、认为不好」，态度相反。",
+        "l1_interference": "*Most parents oppose of the plan and are happy with it.*（想说赞成）-> Most parents approve of the plan and are happy with it."
+      },
+      {
+        "with": "agree",
+        "sense_id": "s1",
+        "distinction": "agree 是「与某人看法一致」，approve 是「自己认为某事好」。I agree with you 是同意你的看法，I approve of the plan 是认可这个方案。",
+        "l1_interference": "*I approve with you on this point.*（想说同意某人）-> I agree with you on this point."
+      },
+      {
+        "with": "consent",
+        "sense_id": "s2",
+        "distinction": "approve 是「上级或机构正式批准」，consent 是「有权者同意、准许」。The committee approved the plan 是委员会批准，consent to the plan 是同意该方案。",
+        "l1_interference": "*The committee consented the budget and work began.*（想说批准预算）-> The committee approved the budget and work began."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(3+2+3+2+4+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/approve"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "connect",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「把打印机连接到电脑上。」把两个设备接到一起，用哪个动词？",
+      "answer": "connect",
+      "distractors": [
+        {
+          "word": "separate",
+          "why_wrong": "separate 是分开"
+        },
+        {
+          "word": "link",
+          "why_wrong": "link 偏抽象关联"
+        },
+        {
+          "word": "relate",
+          "why_wrong": "relate 是涉及"
+        }
+      ],
+      "grading": [
+        "是否答出 connect",
+        "connect A to B",
+        "连接义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ the printer to the computer.",
+      "answer": "Connect",
+      "distractors": [
+        {
+          "word": "Separate",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "Link",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "Relate",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "Connect",
+        "connect A to B",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这座桥连接两座岛。用 connect 写一句英文。",
+      "answer": "This bridge connects the two islands.",
+      "distractors": [],
+      "grading": [
+        "connects",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「医生把压力和心脏病联系起来。」找出两者关系，用哪个动词？",
+      "answer": "connect",
+      "distractors": [
+        {
+          "word": "relate",
+          "why_wrong": "relate 是涉及"
+        },
+        {
+          "word": "separate",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "link",
+          "why_wrong": "link 偏机制关联"
+        }
+      ],
+      "grading": [
+        "是否答出 connect",
+        "connect A with B",
+        "联系义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Doctors ____ stress with heart disease.",
+      "answer": "connect",
+      "distractors": [
+        {
+          "word": "relate",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "separate",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "link",
+          "why_wrong": "语义接近但搭配稍弱"
+        }
+      ],
+      "grading": [
+        "connect",
+        "connect A with B",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说一开始没把这两件事联系起来。用 connect 写一句英文。",
+      "answer": "I did not connect the two events at first.",
+      "distractors": [],
+      "grading": [
+        "did not connect",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

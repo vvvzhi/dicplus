@@ -1,0 +1,163 @@
+{
+  "headword": "informal",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪnˈfɔːml/",
+    "amE": "/ɪnˈfɔːrml/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "social style",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "relaxed and friendly, not following official rules",
+      "definition_zh": "非正式的、随意的（不讲究规矩、气氛放松）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "an informal meeting",
+          "informal language",
+          "an informal chat"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We had an informal meeting over coffee.",
+          "zh": "我们边喝咖啡边开了个非正式会议。",
+          "context": "职场"
+        },
+        {
+          "en": "The atmosphere was friendly and informal.",
+          "zh": "气氛友好而随意。",
+          "context": "聚会"
+        }
+      ],
+      "chunks": [
+        "an informal meeting",
+        "informal language",
+        "an informal chat"
+      ],
+      "translation_type": "近义词",
+      "note": "informal 是「不讲究正式礼节」，反义 formal。informal language 是口语化表达，不是「不礼貌」。",
+      "memory": {
+        "core_image": "几个人穿着便装围坐在沙发上聊天。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not official or recognized",
+      "definition_zh": "非官方的、非正规的（未经正式认可）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "the informal economy",
+          "an informal agreement",
+          "informal talks"
+        ]
+      },
+      "examples": [
+        {
+          "en": "They reached an informal agreement.",
+          "zh": "他们达成了一个非正式协议。",
+          "context": "商务"
+        },
+        {
+          "en": "Many workers are in the informal economy.",
+          "zh": "许多工人处于非正规经济中。",
+          "context": "社会"
+        }
+      ],
+      "chunks": [
+        "the informal economy",
+        "an informal agreement",
+        "informal talks"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「没有官方效力」，反义 official。an informal agreement 没有法律约束力。",
+      "memory": {
+        "core_image": "一张纸上写着「口头约定」，没有盖章。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一间没有讲台、没有名牌的会议室。",
+    "mnemonic": {
+      "text": "in-（不）+ formal（正式的）→ 不正式。场合放松（s1），没有官方效力（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "casual",
+        "relaxed",
+        "unofficial"
+      ],
+      "antonyms": [
+        "formal",
+        "official",
+        "stiff"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "informally",
+        "informality"
+      ],
+      "root_affix": "in-（不）+ 拉丁 formalis（按形式的）"
+    },
+    "contrast": [
+      {
+        "with": "formal",
+        "sense_id": "s1",
+        "distinction": "formal 是「正式、讲礼节」，informal 是「随意、放松」。formal dress 是正装，informal dress 是便装。",
+        "l1_interference": "*You should wear informal clothes to the interview, such as a suit and tie.*（想说正式）-> You should wear formal clothes to the interview, such as a suit and tie."
+      },
+      {
+        "with": "casual",
+        "sense_id": "s1",
+        "distinction": "casual 更强调「随便、不在意」，informal 只强调「不正式」。casual clothes 是休闲装，informal language 是口语体。",
+        "l1_interference": "*His informal attitude made him look careless at work.*（想说不认真）-> His casual attitude made him look careless at work."
+      },
+      {
+        "with": "official",
+        "sense_id": "s2",
+        "distinction": "official 是「官方认可、有正式效力」，informal 是「非官方、没有正式效力」。an official statement / an informal agreement。",
+        "l1_interference": "*They signed an informal agreement, so the court accepted it as binding.*（想说官方正式）-> They signed an official agreement, so the court accepted it as binding."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+3+2+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/informal"
+    ],
+    "uncertain_fields": []
+  }
+}

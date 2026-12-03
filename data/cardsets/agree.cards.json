@@ -1,0 +1,136 @@
+{
+  "headword": "agree",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「在这一点上我同意你。」与某人的观点相同，用哪个动词？",
+      "answer": "agree",
+      "distractors": [
+        {
+          "word": "approve",
+          "why_wrong": "approve 是认为某事好"
+        },
+        {
+          "word": "oppose",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "consent",
+          "why_wrong": "consent 是准许"
+        }
+      ],
+      "grading": [
+        "是否答出 agree",
+        "agree with you",
+        "同意义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I ____ with you on this point.",
+      "answer": "agree",
+      "distractors": [
+        {
+          "word": "approve",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "oppose",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "consent",
+          "why_wrong": "搭配不符"
+        }
+      ],
+      "grading": [
+        "agree",
+        "agree with sb",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你们一致认为这个方案还需要完善。用 agree 写一句英文。",
+      "answer": "We agree that the plan needs more work.",
+      "distractors": [],
+      "grading": [
+        "agree that",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他们就房子的价格达成了一致。」讨论后共同决定，用哪个动词？",
+      "answer": "agree",
+      "distractors": [
+        {
+          "word": "consent",
+          "why_wrong": "consent 是单方面准许"
+        },
+        {
+          "word": "approve",
+          "why_wrong": "approve 是批准"
+        },
+        {
+          "word": "oppose",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "是否答出 agree",
+        "agree a price",
+        "商定义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "They ____ a price for the house.",
+      "answer": "agreed",
+      "distractors": [
+        {
+          "word": "consented",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "approved",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "opposed",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "agreed",
+        "agree a price",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你们商定了会议日期。用 agree 写一句英文。",
+      "answer": "We agreed on a date for the meeting.",
+      "distractors": [],
+      "grading": [
+        "agreed on a date",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

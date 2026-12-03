@@ -1,0 +1,123 @@
+{
+  "headword": "insignificant",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌɪnsɪɡˈnɪfɪkənt/",
+    "amE": "/ˌɪnsɪɡˈnɪfɪkənt/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "importance and value",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "too small or unimportant to matter",
+      "definition_zh": "微不足道的、不重要的（小到可以忽略）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "an insignificant amount",
+          "statistically insignificant",
+          "feel insignificant"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The difference between the two results was insignificant.",
+          "zh": "两个结果之间的差异微不足道。",
+          "context": "科研"
+        },
+        {
+          "en": "He felt insignificant among so many experts.",
+          "zh": "在那么多专家中间，他觉得自己无足轻重。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "an insignificant amount",
+        "statistically insignificant",
+        "feel insignificant"
+      ],
+      "translation_type": "近义词",
+      "note": "insignificant 可指「数量小到可忽略」或「地位低、不重要」，反义 significant。统计里 insignificant 是「不显著」。",
+      "memory": {
+        "core_image": "一张大表格里，只有一个小格填着几乎看不见的数字。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一粒沙落在天平上，指针几乎没有动。",
+    "mnemonic": {
+      "text": "in-（不）+ significant（重要的）→ 不重要的。数量小到测不出，地位低到没人注意，都是 insignificant。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "trivial",
+        "unimportant",
+        "minor"
+      ],
+      "antonyms": [
+        "significant",
+        "important",
+        "major"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "insignificance",
+        "insignificantly"
+      ],
+      "root_affix": "in-（不）+ 拉丁 significare（表示意义）"
+    },
+    "contrast": [
+      {
+        "with": "significant",
+        "sense_id": "s1",
+        "distinction": "significant 是「大到有影响、值得注意」，insignificant 是「小到可忽略」，正好相反。",
+        "l1_interference": "*The effect was significant, so the researchers ignored it.*（想说微不足道）-> The effect was insignificant, so the researchers ignored it."
+      },
+      {
+        "with": "trivial",
+        "sense_id": "s1",
+        "distinction": "trivial 是「琐碎、不值得花心思」，带主观评价；insignificant 更中性，可指数量或地位小到没有分量。",
+        "l1_interference": "*The amount was trivial, only a few cents, so it did not affect the total.*（想说数量小）-> The amount was insignificant, only a few cents, so it did not affect the total."
+      },
+      {
+        "with": "unimportant",
+        "sense_id": "s1",
+        "distinction": "unimportant 泛指「不重要」，insignificant 更强调「小到没有分量」。a detail may be unimportant；an amount is insignificant。",
+        "l1_interference": "*The difference was unimportant, far below the level of measurement error.*（想说小到可忽略）-> The difference was insignificant, far below the level of measurement error."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 5,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(4+1+5+2+3+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/insignificant"
+    ],
+    "uncertain_fields": []
+  }
+}

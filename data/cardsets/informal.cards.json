@@ -1,0 +1,136 @@
+{
+  "headword": "informal",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我们边喝咖啡边开了个非正式会议。」不讲究正式礼节，用哪个形容词？",
+      "answer": "informal",
+      "distractors": [
+        {
+          "word": "formal",
+          "why_wrong": "formal 是正式的"
+        },
+        {
+          "word": "casual",
+          "why_wrong": "casual 更强调随便"
+        },
+        {
+          "word": "official",
+          "why_wrong": "official 是官方的"
+        }
+      ],
+      "grading": [
+        "是否答出 informal",
+        "an informal meeting",
+        "非正式义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We had an ____ meeting over coffee.",
+      "answer": "informal",
+      "distractors": [
+        {
+          "word": "formal",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "casual",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "official",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "informal",
+        "an informal meeting",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说气氛友好而随意。用 informal 写一句英文。",
+      "answer": "The atmosphere was friendly and informal.",
+      "distractors": [],
+      "grading": [
+        "friendly and informal",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他们达成了一个非正式协议。」没有官方效力，用哪个形容词？",
+      "answer": "informal",
+      "distractors": [
+        {
+          "word": "official",
+          "why_wrong": "official 是官方的"
+        },
+        {
+          "word": "formal",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "casual",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "是否答出 informal",
+        "an informal agreement",
+        "非官方义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "They reached an ____ agreement.",
+      "answer": "informal",
+      "distractors": [
+        {
+          "word": "official",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "formal",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "casual",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "informal",
+        "an informal agreement",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说许多工人处于非正规经济中。用 informal 写一句英文。",
+      "answer": "Many workers are in the informal economy.",
+      "distractors": [],
+      "grading": [
+        "the informal economy",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

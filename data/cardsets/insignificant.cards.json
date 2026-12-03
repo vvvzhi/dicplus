@@ -1,0 +1,71 @@
+{
+  "headword": "insignificant",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「两个结果之间的差异微不足道。」小到可以忽略，用哪个形容词？",
+      "answer": "insignificant",
+      "distractors": [
+        {
+          "word": "significant",
+          "why_wrong": "significant 是重要的"
+        },
+        {
+          "word": "trivial",
+          "why_wrong": "trivial 偏主观琐碎"
+        },
+        {
+          "word": "unimportant",
+          "why_wrong": "unimportant 泛指不重要"
+        }
+      ],
+      "grading": [
+        "是否答出 insignificant",
+        "an insignificant difference",
+        "微小义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The difference between the two results was ____.",
+      "answer": "insignificant",
+      "distractors": [
+        {
+          "word": "significant",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "trivial",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "unimportant",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "insignificant",
+        "形容词作表语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说在那么多专家中间，他觉得自己无足轻重。用 insignificant 写一句英文。",
+      "answer": "He felt insignificant among so many experts.",
+      "distractors": [],
+      "grading": [
+        "felt insignificant",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

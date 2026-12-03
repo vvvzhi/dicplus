@@ -1,0 +1,136 @@
+{
+  "headword": "oppose",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「许多居民反对新建机场。」不同意并设法阻止，用哪个动词？",
+      "answer": "oppose",
+      "distractors": [
+        {
+          "word": "approve",
+          "why_wrong": "approve 是赞成"
+        },
+        {
+          "word": "support",
+          "why_wrong": "support 是支持"
+        },
+        {
+          "word": "advocate",
+          "why_wrong": "advocate 是提倡"
+        }
+      ],
+      "grading": [
+        "是否答出 oppose",
+        "oppose the airport",
+        "反对义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Many residents ____ the new airport.",
+      "answer": "oppose",
+      "distractors": [
+        {
+          "word": "approve",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "support",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "advocate",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "oppose",
+        "oppose sth",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她强烈反对政策变更。用 oppose 写一句英文。",
+      "answer": "She strongly opposed the change in policy.",
+      "distractors": [],
+      "grading": [
+        "opposed",
+        "strongly oppose",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「上次选举中她与市长对决。」在选举中作为对手，用哪个动词？",
+      "answer": "oppose",
+      "distractors": [
+        {
+          "word": "resist",
+          "why_wrong": "resist 是顶住攻击"
+        },
+        {
+          "word": "support",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "approve",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 oppose",
+        "oppose the mayor",
+        "对决义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ the mayor in the last election.",
+      "answer": "opposed",
+      "distractors": [
+        {
+          "word": "resisted",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "supported",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "approved",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "opposed",
+        "oppose sb in an election",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说对手球队踢得好得多。用 oppose 的形容词形式写一句英文。",
+      "answer": "The opposing team played much better.",
+      "distractors": [],
+      "grading": [
+        "The opposing team",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

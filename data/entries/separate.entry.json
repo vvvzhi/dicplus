@@ -1,0 +1,181 @@
+{
+  "headword": "separate",
+  "pos_forms": [
+    {
+      "form": "separated",
+      "tag": "past"
+    },
+    {
+      "form": "separated",
+      "tag": "pp"
+    },
+    {
+      "form": "separates",
+      "tag": "3sg"
+    },
+    {
+      "form": "separating",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈsepəreɪt/",
+    "amE": "/ˈsepəreɪt/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "connection and separation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to divide things so they are no longer together",
+      "definition_zh": "分开、隔开（把本来在一起的东西分开）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "separate A from B",
+          "separate into",
+          "separate the two"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Separate the egg whites from the yolks.",
+          "zh": "把蛋清和蛋黄分开。",
+          "context": "烹饪"
+        },
+        {
+          "en": "The teacher separated the two noisy boys.",
+          "zh": "老师把两个吵闹的男孩分开了。",
+          "context": "学校"
+        }
+      ],
+      "chunks": [
+        "separate A from B",
+        "separate into",
+        "separate the two"
+      ],
+      "translation_type": "近义词",
+      "note": "separate A from B 是「把 A 和 B 分开」，separate into 是「分成」。动词读 /ˈsepəreɪt/，形容词读 /ˈseprət/。",
+      "memory": {
+        "core_image": "两只粘在一起的手被轻轻掰开。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not joined or together",
+      "definition_zh": "分开的、单独的（不连在一起，各自独立）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "separate rooms",
+          "keep sth separate",
+          "go their separate ways"
+        ]
+      },
+      "examples": [
+        {
+          "en": "They sleep in separate rooms.",
+          "zh": "他们分房睡。",
+          "context": "家庭"
+        },
+        {
+          "en": "Keep your receipts separate from the report.",
+          "zh": "把收据和报告分开放。",
+          "context": "办公"
+        }
+      ],
+      "chunks": [
+        "separate rooms",
+        "keep sth separate",
+        "go their separate ways"
+      ],
+      "translation_type": "近义词",
+      "note": "形容词 separate 读 /ˈseprət/，重音在前，尾音轻。keep sth separate from sth 是「把……和……分开放」。",
+      "memory": {
+        "core_image": "两张床并排，中间隔着一道帘子。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一条绳子被剪刀从中间剪断。",
+    "mnemonic": {
+      "text": "se-（分开）+ parare（准备）→ 各自准备、各归各。动作是分开（s1），状态是分开的（s2）。",
+      "strategy": "构词分析",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "divide",
+        "split",
+        "individual"
+      ],
+      "antonyms": [
+        "connect",
+        "join",
+        "link"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "separation",
+        "separately",
+        "separated"
+      ],
+      "root_affix": "拉丁 separare（分开），se- + parare（准备）"
+    },
+    "contrast": [
+      {
+        "with": "connect",
+        "sense_id": "s1",
+        "distinction": "connect 是「连接起来」，separate 是「分开」，正好相反。connect A to B / separate A from B。",
+        "l1_interference": "*The bridge connects the two islands, so you must take a boat between them.*（想说不相连）-> The bridge separates the two islands, so you must take a boat between them."
+      },
+      {
+        "with": "link",
+        "sense_id": "s1",
+        "distinction": "link 是「连接、关联」，separate 是「分开」。link the two systems / separate the two systems。",
+        "l1_interference": "*The new road links the village from the main road.*（想说连接）-> The new road connects the village to the main road."
+      },
+      {
+        "with": "individual",
+        "sense_id": "s2",
+        "distinction": "individual 是「个别的、单独的个体」，separate 是「分开的」。individual rooms 强调各自独立，separate rooms 强调不在一起。",
+        "l1_interference": "*Each student has a individual desk in the classroom.*（想说单独）-> Each student has a separate desk in the classroom."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.87,
+      "initial_difficulty": 3.55,
+      "derivation": "mean=(2+2+4+2+4+3)/6=2.83 → D0=1+0.9×2.83=3.55；S0=2.5×e^(-0.35×0.83)=1.87d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/separate"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "separate",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「把蛋清和蛋黄分开。」把本来在一起的东西分开，用哪个动词？",
+      "answer": "separate",
+      "distractors": [
+        {
+          "word": "connect",
+          "why_wrong": "connect 是连接"
+        },
+        {
+          "word": "link",
+          "why_wrong": "link 是连接"
+        },
+        {
+          "word": "individual",
+          "why_wrong": "individual 是个别的"
+        }
+      ],
+      "grading": [
+        "是否答出 separate",
+        "separate A from B",
+        "分开义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ the egg whites from the yolks.",
+      "answer": "Separate",
+      "distractors": [
+        {
+          "word": "Connect",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "Link",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "Individual",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "Separate",
+        "separate A from B",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说老师把两个吵闹的男孩分开了。用 separate 写一句英文。",
+      "answer": "The teacher separated the two noisy boys.",
+      "distractors": [],
+      "grading": [
+        "separated",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他们分房睡。」不在一起、各自独立，用哪个形容词？",
+      "answer": "separate",
+      "distractors": [
+        {
+          "word": "individual",
+          "why_wrong": "individual 强调个别"
+        },
+        {
+          "word": "connect",
+          "why_wrong": "connect 是动词"
+        },
+        {
+          "word": "link",
+          "why_wrong": "link 是动词"
+        }
+      ],
+      "grading": [
+        "是否答出 separate",
+        "separate rooms",
+        "分开的义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "They sleep in ____ rooms.",
+      "answer": "separate",
+      "distractors": [
+        {
+          "word": "individual",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "connect",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "link",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "separate",
+        "separate rooms",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说把收据和报告分开放。用 separate 写一句英文。",
+      "answer": "Keep your receipts separate from the report.",
+      "distractors": [],
+      "grading": [
+        "keep sth separate from",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
