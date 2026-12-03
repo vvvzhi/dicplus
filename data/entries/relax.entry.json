@@ -1,0 +1,187 @@
+{
+  "headword": "relax",
+  "pos_forms": [
+    {
+      "form": "relaxed",
+      "tag": "past"
+    },
+    {
+      "form": "relaxed",
+      "tag": "pp"
+    },
+    {
+      "form": "relaxes",
+      "tag": "3sg"
+    },
+    {
+      "form": "relaxing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/rɪˈlæks/",
+    "amE": "/rɪˈlæks/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "calm and relaxation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to rest and become less tense",
+      "definition_zh": "放松、休息（身体或精神不再紧绷）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "relax at home",
+          "relax and enjoy",
+          "help sb relax"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I like to relax with a book after work.",
+          "zh": "下班后我喜欢看书放松。",
+          "context": "生活"
+        },
+        {
+          "en": "The music helped her relax.",
+          "zh": "音乐让她放松下来。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "relax at home",
+        "relax and enjoy",
+        "help sb relax"
+      ],
+      "translation_type": "近义词",
+      "note": "relax 是不及物动词，不能接宾语说 relax sb，要说 help sb relax 或 make sb relaxed。",
+      "memory": {
+        "core_image": "一个人陷进沙发里，肩膀慢慢垮下来。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to make a rule or control less strict",
+      "definition_zh": "放宽（使规定或管制不那么严格）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "relax the rules",
+          "relax controls",
+          "relax restrictions"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The government relaxed the travel rules.",
+          "zh": "政府放宽了出行规定。",
+          "context": "政策"
+        },
+        {
+          "en": "The school relaxed its dress code.",
+          "zh": "学校放宽了着装要求。",
+          "context": "学校"
+        }
+      ],
+      "chunks": [
+        "relax the rules",
+        "relax controls",
+        "relax restrictions"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「把规定放松」，反义 tighten。relax restrictions 是「放宽限制」。",
+      "memory": {
+        "core_image": "一条拉紧的绳子被慢慢松开。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "紧绷的琴弦被调松，声音变得柔和。",
+    "mnemonic": {
+      "text": "re-（回）+ lax（松）→ 松回去。身体松下来（s1），规定也松下来（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "rest",
+        "loosen",
+        "calm down"
+      ],
+      "antonyms": [
+        "tighten",
+        "tense",
+        "stress"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "relaxation",
+        "relaxed",
+        "relaxing"
+      ],
+      "root_affix": "拉丁 relaxare（放松），re- + laxare（松开）"
+    },
+    "contrast": [
+      {
+        "with": "rest",
+        "sense_id": "s1",
+        "distinction": "relax 强调「不再紧绷、精神放松」，rest 强调「停止活动、休息恢复体力」。relax with music / rest after a long walk。",
+        "l1_interference": "*I like to rest with a book after work and forget about deadlines.*（想说放松）-> I like to relax with a book after work and forget about deadlines."
+      },
+      {
+        "with": "calm",
+        "sense_id": "s1",
+        "distinction": "relax 是「放松身体、让自己舒服」，calm 是「情绪稳定、不慌」。relax at the weekend / stay calm in a crisis。",
+        "l1_interference": "*She relaxed during the emergency and gave clear instructions.*（想说保持冷静）-> She stayed calm during the emergency and gave clear instructions."
+      },
+      {
+        "with": "loosen",
+        "sense_id": "s2",
+        "distinction": "relax 用于规定、管制「放宽」，loosen 用于具体东西「松开」，也可用于规定。relax the rules / loosen the belt。",
+        "l1_interference": "*He relaxed his belt after the big meal.*（想松开腰带）-> He loosened his belt after the big meal."
+      },
+      {
+        "with": "tighten",
+        "sense_id": "s2",
+        "distinction": "relax 是「放宽规定」，tighten 是「收紧规定」，正好相反。relax restrictions / tighten restrictions。",
+        "l1_interference": "*The government tightened the travel rules, so more people could go abroad.*（想放宽）-> The government relaxed the travel rules, so more people could go abroad."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+1+4+2+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/relax"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "aid",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「该国向洪灾灾民提供了援助。」给需要者的钱物帮助，用哪个名词？",
+      "answer": "aid",
+      "distractors": [
+        {
+          "word": "help",
+          "why_wrong": "help 更日常"
+        },
+        {
+          "word": "assist",
+          "why_wrong": "assist 是动词"
+        },
+        {
+          "word": "support",
+          "why_wrong": "support 偏支持"
+        }
+      ],
+      "grading": [
+        "是否答出 aid",
+        "send aid to",
+        "援助义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The country sent ____ to the flood victims.",
+      "answer": "aid",
+      "distractors": [
+        {
+          "word": "help",
+          "why_wrong": "语义不够正式"
+        },
+        {
+          "word": "assist",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "support",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "aid",
+        "send aid to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说车里备着一个急救箱。用 aid 写一句英文。",
+      "answer": "A first aid kit is kept in the car.",
+      "distractors": [],
+      "grading": [
+        "first aid kit",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「适度运动有助于术后恢复。」促进某事发生或改善，用哪个动词？",
+      "answer": "aid",
+      "distractors": [
+        {
+          "word": "help",
+          "why_wrong": "help 更口语"
+        },
+        {
+          "word": "assist",
+          "why_wrong": "assist 是协助人"
+        },
+        {
+          "word": "support",
+          "why_wrong": "support 是支持"
+        }
+      ],
+      "grading": [
+        "是否答出 aid",
+        "aid recovery",
+        "有助于义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Gentle exercise ____ recovery after surgery.",
+      "answer": "aids",
+      "distractors": [
+        {
+          "word": "helps",
+          "why_wrong": "语义接近但不够正式"
+        },
+        {
+          "word": "assists",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "supports",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "aids",
+        "aid recovery",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这些图片有助于理解课文。用 aid 写一句英文。",
+      "answer": "The pictures aid understanding of the text.",
+      "distractors": [],
+      "grading": [
+        "aid understanding",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

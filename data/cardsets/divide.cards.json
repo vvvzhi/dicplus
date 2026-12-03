@@ -1,0 +1,136 @@
+{
+  "headword": "divide",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「把班级分成四组。」把整体分成几部分，用哪个动词？",
+      "answer": "divide",
+      "distractors": [
+        {
+          "word": "separate",
+          "why_wrong": "separate 是把在一起的分开"
+        },
+        {
+          "word": "join",
+          "why_wrong": "join 是连接"
+        },
+        {
+          "word": "distribute",
+          "why_wrong": "distribute 是分发"
+        }
+      ],
+      "grading": [
+        "是否答出 divide",
+        "divide into",
+        "分开义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ the class into four groups.",
+      "answer": "Divide",
+      "distractors": [
+        {
+          "word": "Separate",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "Join",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "Distribute",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "Divide",
+        "divide into",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这条河把城市分成两半。用 divide 写一句英文。",
+      "answer": "The river divides the city into two halves.",
+      "distractors": [],
+      "grading": [
+        "divides the city",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他们把工钱平均分给了工人。」把东西分给几个人，用哪个动词？",
+      "answer": "divide",
+      "distractors": [
+        {
+          "word": "distribute",
+          "why_wrong": "distribute 是分发到各处"
+        },
+        {
+          "word": "separate",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "join",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "是否答出 divide",
+        "divide among",
+        "分配义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "They ____ the money equally among the workers.",
+      "answer": "divided",
+      "distractors": [
+        {
+          "word": "distributed",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "separated",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "joined",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "divided",
+        "divide among",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说我们把工作分摊了。用 divide 写一句英文。",
+      "answer": "We divided the work between us.",
+      "distractors": [],
+      "grading": [
+        "divided the work",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "help",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「你能帮我搬这些箱子吗？」使某人做事更容易，用哪个动词？",
+      "answer": "help",
+      "distractors": [
+        {
+          "word": "assist",
+          "why_wrong": "assist 更正式"
+        },
+        {
+          "word": "support",
+          "why_wrong": "support 是支持"
+        },
+        {
+          "word": "aid",
+          "why_wrong": "aid 偏正式援助"
+        }
+      ],
+      "grading": [
+        "是否答出 help",
+        "help sb do sth",
+        "帮助义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Can you ____ me carry these boxes?",
+      "answer": "help",
+      "distractors": [
+        {
+          "word": "assist",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "support",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "aid",
+          "why_wrong": "搭配不符"
+        }
+      ],
+      "grading": [
+        "help",
+        "help sb do",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她帮忙做了饭。用 help 写一句英文。",
+      "answer": "She helped with the cooking.",
+      "distractors": [],
+      "grading": [
+        "helped with",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「谢谢你的帮助。」给予的帮忙，用哪个名词？",
+      "answer": "help",
+      "distractors": [
+        {
+          "word": "assist",
+          "why_wrong": "assist 是动词"
+        },
+        {
+          "word": "support",
+          "why_wrong": "support 偏支持"
+        },
+        {
+          "word": "aid",
+          "why_wrong": "aid 偏援助物资"
+        }
+      ],
+      "grading": [
+        "是否答出 help",
+        "your help",
+        "名词帮助义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Thank you for your ____.",
+      "answer": "help",
+      "distractors": [
+        {
+          "word": "assist",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "support",
+          "why_wrong": "语义不够贴切"
+        },
+        {
+          "word": "aid",
+          "why_wrong": "语义偏正式"
+        }
+      ],
+      "grading": [
+        "help",
+        "your help",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她请人帮忙填表。用 help 写一句英文。",
+      "answer": "She asked for help with the form.",
+      "distractors": [],
+      "grading": [
+        "asked for help",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

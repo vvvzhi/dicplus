@@ -1,0 +1,189 @@
+{
+  "headword": "calm",
+  "pos_forms": [
+    {
+      "form": "calmer",
+      "tag": "comp"
+    },
+    {
+      "form": "calmest",
+      "tag": "sup"
+    },
+    {
+      "form": "calmed",
+      "tag": "past"
+    },
+    {
+      "form": "calmed",
+      "tag": "pp"
+    },
+    {
+      "form": "calms",
+      "tag": "3sg"
+    },
+    {
+      "form": "calming",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/kɑːm/",
+    "amE": "/kɑːm/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "calm and relaxation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "not excited, worried, or angry",
+      "definition_zh": "平静的、冷静的（不激动、不焦虑）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "stay calm",
+          "a calm voice",
+          "keep calm"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She stayed calm during the emergency.",
+          "zh": "紧急情况下她保持冷静。",
+          "context": "急救"
+        },
+        {
+          "en": "He answered in a calm voice.",
+          "zh": "他用平静的声音回答。",
+          "context": "对话"
+        }
+      ],
+      "chunks": [
+        "stay calm",
+        "a calm voice",
+        "keep calm"
+      ],
+      "translation_type": "近义词",
+      "note": "calm 形容人「不慌不躁」，也形容海面、天气「平静」。stay calm 是「保持冷静」，比 be calm 更强调持续。",
+      "memory": {
+        "core_image": "风暴中的船长握着舵，表情没有变化。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to make someone feel less worried or excited",
+      "definition_zh": "使平静、安抚（让某人不再焦虑或激动）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "calm sb down",
+          "calm the baby",
+          "calm your nerves"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She calmed the frightened child down.",
+          "zh": "她安抚了受惊的孩子。",
+          "context": "家庭"
+        },
+        {
+          "en": "Take a deep breath to calm your nerves.",
+          "zh": "深呼吸让自己镇定下来。",
+          "context": "演讲"
+        }
+      ],
+      "chunks": [
+        "calm sb down",
+        "calm the baby",
+        "calm your nerves"
+      ],
+      "translation_type": "近义词",
+      "note": "calm 作动词常与 down 搭配：calm sb down 是「把某人安抚下来」。calm your nerves 是「镇定神经」。",
+      "memory": {
+        "core_image": "一只手轻轻拍着婴儿的背，哭声慢慢停下来。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一片没有风的海面，连波纹都很少。",
+    "mnemonic": {
+      "text": "calm 的核心是「没有波动」：人的情绪平稳（s1），把别人的情绪按下去（s2）。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "still",
+        "peaceful",
+        "relaxed"
+      ],
+      "antonyms": [
+        "nervous",
+        "excited",
+        "anxious"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "calmly",
+        "calmness",
+        "calmed"
+      ],
+      "root_affix": "古法语 calme，源自希腊 kauma（正午的酷热，万物静止）"
+    },
+    "contrast": [
+      {
+        "with": "still",
+        "sense_id": "s1",
+        "distinction": "calm 形容情绪「不激动」，still 形容「静止不动」。a calm voice / a still lake。",
+        "l1_interference": "*The lake was calm and not moving at all.*（想说静止）-> The lake was still and not moving at all."
+      },
+      {
+        "with": "relax",
+        "sense_id": "s1",
+        "distinction": "calm 强调「不慌、情绪稳」，relax 强调「放松身体、不再紧绷」。stay calm in a crisis / relax at the weekend。",
+        "l1_interference": "*She relaxed during the emergency and gave clear instructions.*（想说保持冷静）-> She stayed calm during the emergency and gave clear instructions."
+      },
+      {
+        "with": "relax",
+        "sense_id": "s2",
+        "distinction": "calm sb down 是「把激动的人安抚下来」，relax 是「让自己或别人放松」。calm the baby / relax your shoulders。",
+        "l1_interference": "*She relaxed the frightened child down.*（想安抚孩子）-> She calmed the frightened child down."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+1+3+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/calm"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "headword": "help",
+  "pos_forms": [
+    {
+      "form": "helped",
+      "tag": "past"
+    },
+    {
+      "form": "helped",
+      "tag": "pp"
+    },
+    {
+      "form": "helps",
+      "tag": "3sg"
+    },
+    {
+      "form": "helping",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/help/",
+    "amE": "/help/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "help and support",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to make it easier for someone to do something",
+      "definition_zh": "帮助、帮忙（使某人做事更容易）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物/不及物",
+        "colligation": [
+          "help sb do sth",
+          "help with sth",
+          "help each other"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Can you help me carry these boxes?",
+          "zh": "你能帮我搬这些箱子吗？",
+          "context": "日常"
+        },
+        {
+          "en": "She helped with the cooking.",
+          "zh": "她帮忙做了饭。",
+          "context": "家庭"
+        }
+      ],
+      "chunks": [
+        "help sb do sth",
+        "help with sth",
+        "help each other"
+      ],
+      "translation_type": "近义词",
+      "note": "help sb do sth 里 do 前不加 to，也可说 help sb to do。help with sth 是「帮忙做某事」。",
+      "memory": {
+        "core_image": "两个人一起抬一个沉重的箱子。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the act of doing something useful for someone",
+      "definition_zh": "帮助、援助（给予的帮忙）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "不可数",
+        "colligation": [
+          "thank you for your help",
+          "need help",
+          "ask for help"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Thank you for your help.",
+          "zh": "谢谢你的帮助。",
+          "context": "致谢"
+        },
+        {
+          "en": "She asked for help with the form.",
+          "zh": "她请人帮忙填表。",
+          "context": "办事"
+        }
+      ],
+      "chunks": [
+        "thank you for your help",
+        "need help",
+        "ask for help"
+      ],
+      "translation_type": "近义词",
+      "note": "名词 help 不可数，不说 a help。ask for help 是「求助」，with your help 是「在你的帮助下」。",
+      "memory": {
+        "core_image": "一只伸过来的手，把跌倒的人拉起来。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一只手从旁边伸过来，接住快要掉下的杯子。",
+    "mnemonic": {
+      "text": "help 的核心是「搭把手」：动作上是帮忙（s1），给出去的力就是帮助（s2）。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "assist",
+        "aid",
+        "support"
+      ],
+      "antonyms": [
+        "hinder",
+        "prevent",
+        "block"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "helpful",
+        "helpless",
+        "helper"
+      ],
+      "root_affix": "古英语 helpan（帮助、救助）"
+    },
+    "contrast": [
+      {
+        "with": "assist",
+        "sense_id": "s1",
+        "distinction": "help 最日常、最通用；assist 更正式，常指「协助、打下手」。help a friend / assist the manager。",
+        "l1_interference": "*The nurse helped the surgeon with the operation.*（想正式说协助）-> The nurse assisted the surgeon with the operation."
+      },
+      {
+        "with": "support",
+        "sense_id": "s1",
+        "distinction": "help 是「具体帮忙做事」，support 是「支持、支援」，可以是钱、人力或立场。help with the boxes / support the project。",
+        "l1_interference": "*He helped the project with a large donation.*（想说资助）-> He supported the project with a large donation."
+      },
+      {
+        "with": "aid",
+        "sense_id": "s2",
+        "distinction": "help 最通用，aid 偏正式，常指「援助、救援物资」。thank you for your help / foreign aid。",
+        "l1_interference": "*The country sent help to the flood victims.*（想说救援物资）-> The country sent aid to the flood victims."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 3,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+3+3+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/help"
+    ],
+    "uncertain_fields": []
+  }
+}

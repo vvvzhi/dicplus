@@ -1,0 +1,171 @@
+{
+  "headword": "aid",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/eɪd/",
+    "amE": "/eɪd/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "help and support",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "money, food, or other help given to people in need",
+      "definition_zh": "援助、救援物资（给需要者的钱、物或帮助）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "不可数",
+        "colligation": [
+          "foreign aid",
+          "first aid",
+          "send aid to"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The country sent aid to the flood victims.",
+          "zh": "该国向洪灾灾民提供了援助。",
+          "context": "国际"
+        },
+        {
+          "en": "A first aid kit is kept in the car.",
+          "zh": "车里备着一个急救箱。",
+          "context": "医疗"
+        }
+      ],
+      "chunks": [
+        "foreign aid",
+        "first aid",
+        "send aid to"
+      ],
+      "translation_type": "近义词",
+      "note": "aid 作名词多不可数：foreign aid 是「对外援助」，first aid 是「急救」。send aid to 是「向……提供援助」。",
+      "memory": {
+        "core_image": "一箱贴着红十字的物资被搬下卡车。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to help something happen or improve",
+      "definition_zh": "帮助、有助于（促进某事发生或改善）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "aid recovery",
+          "aid understanding",
+          "aid the process"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Gentle exercise aids recovery after surgery.",
+          "zh": "适度运动有助于术后恢复。",
+          "context": "医疗"
+        },
+        {
+          "en": "The pictures aid understanding of the text.",
+          "zh": "这些图片有助于理解课文。",
+          "context": "教育"
+        }
+      ],
+      "chunks": [
+        "aid recovery",
+        "aid understanding",
+        "aid the process"
+      ],
+      "translation_type": "近义词",
+      "note": "aid 作动词偏正式，常与 recovery、understanding、development 搭配，表示「有助于」。",
+      "memory": {
+        "core_image": "一根拐杖撑着伤腿，让人重新走起来。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一只手把一箱物资递给另一双伸出的手。",
+    "mnemonic": {
+      "text": "aid 来自拉丁 adiutare（帮助）→ 伸出的援手。名词是援助（s1），动词是有助于（s2）。",
+      "strategy": "词源理据",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "help",
+        "assist",
+        "support"
+      ],
+      "antonyms": [
+        "hinder",
+        "block",
+        "harm"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "aided",
+        "aiding",
+        "aids"
+      ],
+      "root_affix": "古法语 aide，源自拉丁 adiutare（帮助）"
+    },
+    "contrast": [
+      {
+        "with": "help",
+        "sense_id": "s1",
+        "distinction": "aid 偏正式，常指「援助、救援物资」；help 最通用。foreign aid / thank you for your help。",
+        "l1_interference": "*The country sent help to the flood victims.*（想说救援物资）-> The country sent aid to the flood victims."
+      },
+      {
+        "with": "assist",
+        "sense_id": "s1",
+        "distinction": "aid 是「援助、救援」，assist 是「人协助人做事」。aid the victims / assist the police。",
+        "l1_interference": "*Volunteers assisted the flood victims with food and clothes.*（想说援助灾民）-> Volunteers aided the flood victims with food and clothes."
+      },
+      {
+        "with": "help",
+        "sense_id": "s2",
+        "distinction": "aid 作动词偏正式，常接 recovery、understanding；help 更口语，可接 sb do sth。aid recovery / help you recover。",
+        "l1_interference": "*Gentle exercise helps recovery after surgery in a formal medical report.*（想正式说有助于恢复）-> Gentle exercise aids recovery after surgery."
+      },
+      {
+        "with": "support",
+        "sense_id": "s2",
+        "distinction": "aid 强调「促进、有助于某事发生」，support 强调「支持、支撑」。aid recovery / support the family。",
+        "l1_interference": "*The pictures support understanding of the text.*（想说有助于理解）-> The pictures aid understanding of the text."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(3+1+2+2+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/aid"
+    ],
+    "uncertain_fields": []
+  }
+}

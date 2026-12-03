@@ -1,0 +1,181 @@
+{
+  "headword": "destroy",
+  "pos_forms": [
+    {
+      "form": "destroyed",
+      "tag": "past"
+    },
+    {
+      "form": "destroyed",
+      "tag": "pp"
+    },
+    {
+      "form": "destroys",
+      "tag": "3sg"
+    },
+    {
+      "form": "destroying",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dɪˈstrɔɪ/",
+    "amE": "/dɪˈstrɔɪ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "creation and destruction",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to damage something so badly that it no longer exists",
+      "definition_zh": "摧毁、毁掉（破坏到不复存在）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "destroy a building",
+          "destroy the evidence",
+          "be destroyed by fire"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The fire destroyed the whole building.",
+          "zh": "大火烧毁了整栋楼。",
+          "context": "新闻"
+        },
+        {
+          "en": "The storm destroyed several homes.",
+          "zh": "风暴摧毁了好几户人家。",
+          "context": "灾害"
+        }
+      ],
+      "chunks": [
+        "destroy a building",
+        "destroy the evidence",
+        "be destroyed by fire"
+      ],
+      "translation_type": "近义词",
+      "note": "destroy 是「彻底毁掉」；damage 是「损坏但还能修」。The fire damaged the roof / The fire destroyed the house。",
+      "memory": {
+        "core_image": "一栋楼在火光中塌成一堆瓦砾。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to ruin something such as confidence or a relationship",
+      "definition_zh": "毁掉、摧垮（信心、关系等抽象事物）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "destroy confidence",
+          "destroy a relationship",
+          "destroy sb's reputation"
+        ]
+      },
+      "examples": [
+        {
+          "en": "One cruel comment destroyed her confidence.",
+          "zh": "一句刻薄的话摧毁了她的自信。",
+          "context": "心理"
+        },
+        {
+          "en": "The scandal destroyed his reputation.",
+          "zh": "丑闻毁掉了他的名声。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "destroy confidence",
+        "destroy a relationship",
+        "destroy sb's reputation"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项用于抽象事物：destroy confidence 是「摧毁自信」，destroy a reputation 是「毁掉名声」。",
+      "memory": {
+        "core_image": "一面镜子被砸碎，映出的脸也裂成几块。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一座石像被锤子从底座上砸倒。",
+    "mnemonic": {
+      "text": "de-（向下、彻底）+ stru（建造，同 structure）→ 把建起来的彻底弄倒。实物毁掉（s1），抽象也毁掉（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "ruin",
+        "wreck",
+        "break"
+      ],
+      "antonyms": [
+        "create",
+        "build",
+        "repair"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "destruction",
+        "destructive",
+        "destroyer"
+      ],
+      "root_affix": "拉丁 destruere（拆毁），de- + struere（建造）"
+    },
+    "contrast": [
+      {
+        "with": "create",
+        "sense_id": "s1",
+        "distinction": "destroy 是「彻底毁掉」，create 是「创造出来」，正好相反。destroy a building / create a building。",
+        "l1_interference": "*The new factory will destroy 500 jobs.*（想创造岗位）-> The new factory will create 500 jobs."
+      },
+      {
+        "with": "damage",
+        "sense_id": "s1",
+        "distinction": "destroy 是「毁到不存在」，damage 是「损坏但还能修」。The fire destroyed the house / The fire damaged the roof。",
+        "l1_interference": "*The fire damaged the whole building, so nothing was left.*（想说完全烧毁）-> The fire destroyed the whole building, so nothing was left."
+      },
+      {
+        "with": "ruin",
+        "sense_id": "s2",
+        "distinction": "destroy 语气最重，强调「彻底毁掉」；ruin 常指「弄糟、破坏」，可指名声、计划、心情。destroy confidence / ruin the evening。",
+        "l1_interference": "*One cruel comment ruined her confidence completely.*（想说彻底摧毁自信）-> One cruel comment destroyed her confidence completely."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+4+2+3+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/destroy"
+    ],
+    "uncertain_fields": []
+  }
+}

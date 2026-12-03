@@ -1,0 +1,136 @@
+{
+  "headword": "create",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这位艺术家在墙上创作了一幅巨大的壁画。」做出原来没有的东西，用哪个动词？",
+      "answer": "create",
+      "distractors": [
+        {
+          "word": "invent",
+          "why_wrong": "invent 偏发明"
+        },
+        {
+          "word": "destroy",
+          "why_wrong": "destroy 是毁掉"
+        },
+        {
+          "word": "cause",
+          "why_wrong": "cause 是引起"
+        }
+      ],
+      "grading": [
+        "是否答出 create",
+        "create a painting",
+        "创作义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The artist ____ a huge mural on the wall.",
+      "answer": "created",
+      "distractors": [
+        {
+          "word": "invented",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "destroyed",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "caused",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "created",
+        "create a mural",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说新工厂将创造五百个岗位。用 create 写一句英文。",
+      "answer": "The new factory will create 500 jobs.",
+      "distractors": [],
+      "grading": [
+        "create 500 jobs",
+        "将来时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「新规定在员工中造成了混乱。」使问题出现，用哪个动词？",
+      "answer": "create",
+      "distractors": [
+        {
+          "word": "cause",
+          "why_wrong": "cause 语义接近但本题强调造成新情况"
+        },
+        {
+          "word": "invent",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "destroy",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "是否答出 create",
+        "create confusion",
+        "造成义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The new rules ____ confusion among staff.",
+      "answer": "created",
+      "distractors": [
+        {
+          "word": "caused",
+          "why_wrong": "语义接近但搭配稍弱"
+        },
+        {
+          "word": "invented",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "destroyed",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "created",
+        "create confusion",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说繁忙的交通造成大量污染。用 create 写一句英文。",
+      "answer": "Heavy traffic creates a lot of pollution.",
+      "distractors": [],
+      "grading": [
+        "creates pollution",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "destroy",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「大火烧毁了整栋楼。」破坏到不复存在，用哪个动词？",
+      "answer": "destroy",
+      "distractors": [
+        {
+          "word": "create",
+          "why_wrong": "create 是创造"
+        },
+        {
+          "word": "damage",
+          "why_wrong": "damage 是损坏但还能修"
+        },
+        {
+          "word": "ruin",
+          "why_wrong": "ruin 偏弄糟"
+        }
+      ],
+      "grading": [
+        "是否答出 destroy",
+        "destroy a building",
+        "摧毁义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The fire ____ the whole building.",
+      "answer": "destroyed",
+      "distractors": [
+        {
+          "word": "created",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "damaged",
+          "why_wrong": "语义不够彻底"
+        },
+        {
+          "word": "ruined",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "destroyed",
+        "destroy a building",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说风暴摧毁了好几户人家。用 destroy 写一句英文。",
+      "answer": "The storm destroyed several homes.",
+      "distractors": [],
+      "grading": [
+        "destroyed several homes",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「一句刻薄的话摧毁了她的自信。」毁掉抽象事物，用哪个动词？",
+      "answer": "destroy",
+      "distractors": [
+        {
+          "word": "ruin",
+          "why_wrong": "ruin 偏弄糟"
+        },
+        {
+          "word": "damage",
+          "why_wrong": "damage 偏物理损坏"
+        },
+        {
+          "word": "create",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "是否答出 destroy",
+        "destroy confidence",
+        "摧垮义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "One cruel comment ____ her confidence.",
+      "answer": "destroyed",
+      "distractors": [
+        {
+          "word": "ruined",
+          "why_wrong": "语义不够重"
+        },
+        {
+          "word": "damaged",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "created",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "destroyed",
+        "destroy confidence",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说丑闻毁掉了他的名声。用 destroy 写一句英文。",
+      "answer": "The scandal destroyed his reputation.",
+      "distractors": [],
+      "grading": [
+        "destroyed his reputation",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

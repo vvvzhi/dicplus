@@ -1,0 +1,181 @@
+{
+  "headword": "divide",
+  "pos_forms": [
+    {
+      "form": "divided",
+      "tag": "past"
+    },
+    {
+      "form": "divided",
+      "tag": "pp"
+    },
+    {
+      "form": "divides",
+      "tag": "3sg"
+    },
+    {
+      "form": "dividing",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/dɪˈvaɪd/",
+    "amE": "/dɪˈvaɪd/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "joining and dividing",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to separate something into parts",
+      "definition_zh": "分开、划分（把整体分成几部分）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "divide into",
+          "divide the class",
+          "divide A from B"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Divide the class into four groups.",
+          "zh": "把班级分成四组。",
+          "context": "课堂"
+        },
+        {
+          "en": "The river divides the city into two halves.",
+          "zh": "这条河把城市分成两半。",
+          "context": "地理"
+        }
+      ],
+      "chunks": [
+        "divide into",
+        "divide the class",
+        "divide A from B"
+      ],
+      "translation_type": "近义词",
+      "note": "divide into 是「分成若干份」，divide A from B 是「把 A 和 B 隔开」。数学里的「除以」也用 divide。",
+      "memory": {
+        "core_image": "一块蛋糕被刀切成均等的几份。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to share something among people",
+      "definition_zh": "分配、分摊（把东西分给几个人）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "divide the money among",
+          "divide the work",
+          "divide sth equally"
+        ]
+      },
+      "examples": [
+        {
+          "en": "They divided the money equally among the workers.",
+          "zh": "他们把工钱平均分给了工人。",
+          "context": "职场"
+        },
+        {
+          "en": "We divided the work between us.",
+          "zh": "我们把工作分摊了。",
+          "context": "合作"
+        }
+      ],
+      "chunks": [
+        "divide the money among",
+        "divide the work",
+        "divide sth equally"
+      ],
+      "translation_type": "近义词",
+      "note": "divide sth among/between 是「把某物分给几个人」。among 多用于三者以上，between 多用于两者。",
+      "memory": {
+        "core_image": "一叠钞票被分成几份，放到不同的信封里。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一条线把一张纸分成左右两半。",
+    "mnemonic": {
+      "text": "di-（分开）+ vide（切，同 video 的 vid）→ 切开。切成份（s1），分给人（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "separate",
+        "split",
+        "distribute"
+      ],
+      "antonyms": [
+        "join",
+        "unite",
+        "combine"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "division",
+        "divided",
+        "divider"
+      ],
+      "root_affix": "拉丁 dividere（分开），dis- + videre（分）"
+    },
+    "contrast": [
+      {
+        "with": "separate",
+        "sense_id": "s1",
+        "distinction": "divide 强调「切成几份」，separate 强调「把本来在一起的分开」。divide into groups / separate the two boys。",
+        "l1_interference": "*The teacher separated the class into four groups.*（想说分成四组）-> The teacher divided the class into four groups."
+      },
+      {
+        "with": "join",
+        "sense_id": "s1",
+        "distinction": "divide 是「分开」，join 是「连接」，正好相反。divide the class / join the two classes。",
+        "l1_interference": "*The river joins the city into two halves.*（想说说分成两半）-> The river divides the city into two halves."
+      },
+      {
+        "with": "distribute",
+        "sense_id": "s2",
+        "distinction": "divide 强调「分成份」，distribute 强调「分发到各处、分给各人」。divide the money / distribute the leaflets。",
+        "l1_interference": "*They distributed the money equally among the workers.*（想说平分）-> They divided the money equally among the workers."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+2+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/divide"
+    ],
+    "uncertain_fields": []
+  }
+}

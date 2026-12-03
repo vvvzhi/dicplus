@@ -1,0 +1,136 @@
+{
+  "headword": "calm",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「紧急情况下她保持冷静。」不激动、不焦虑，用哪个形容词？",
+      "answer": "calm",
+      "distractors": [
+        {
+          "word": "still",
+          "why_wrong": "still 是静止不动"
+        },
+        {
+          "word": "relaxed",
+          "why_wrong": "relaxed 是身体放松"
+        },
+        {
+          "word": "tight",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 calm",
+        "stay calm",
+        "冷静义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She stayed ____ during the emergency.",
+      "answer": "calm",
+      "distractors": [
+        {
+          "word": "still",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "relaxed",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "tight",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "calm",
+        "stayed calm",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他用平静的声音回答。用 calm 写一句英文。",
+      "answer": "He answered in a calm voice.",
+      "distractors": [],
+      "grading": [
+        "a calm voice",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她安抚了受惊的孩子。」让某人不再焦虑，用哪个动词？",
+      "answer": "calm",
+      "distractors": [
+        {
+          "word": "relax",
+          "why_wrong": "relax 是放松"
+        },
+        {
+          "word": "still",
+          "why_wrong": "still 是形容词"
+        },
+        {
+          "word": "tighten",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "是否答出 calm",
+        "calm sb down",
+        "安抚义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She ____ the frightened child down.",
+      "answer": "calmed",
+      "distractors": [
+        {
+          "word": "relaxed",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "stilled",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "tightened",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "calmed",
+        "calm sb down",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说深呼吸让自己镇定下来。用 calm 写一句英文。",
+      "answer": "Take a deep breath to calm your nerves.",
+      "distractors": [],
+      "grading": [
+        "calm your nerves",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

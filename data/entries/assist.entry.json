@@ -1,0 +1,141 @@
+{
+  "headword": "assist",
+  "pos_forms": [
+    {
+      "form": "assisted",
+      "tag": "past"
+    },
+    {
+      "form": "assisted",
+      "tag": "pp"
+    },
+    {
+      "form": "assists",
+      "tag": "3sg"
+    },
+    {
+      "form": "assisting",
+      "tag": "ing"
+    }
+  ],
+  "phonetics": {
+    "brE": "/əˈsɪst/",
+    "amE": "/əˈsɪst/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "help and support",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to help someone, especially in a formal or official way",
+      "definition_zh": "协助、帮助（正式场合，多指打下手）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "assist sb with sth",
+          "assist in doing",
+          "assist the police"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The nurse assisted the surgeon during the operation.",
+          "zh": "手术期间护士协助外科医生。",
+          "context": "医疗"
+        },
+        {
+          "en": "Two officers assisted the investigation.",
+          "zh": "两名警官协助了调查。",
+          "context": "执法"
+        }
+      ],
+      "chunks": [
+        "assist sb with sth",
+        "assist in doing",
+        "assist the police"
+      ],
+      "translation_type": "近义词",
+      "note": "assist 比 help 正式，常指「在旁边协助、打下手」。assist sb with sth 是「协助某人做某事」。",
+      "memory": {
+        "core_image": "护士站在主刀医生旁边，递上手术器械。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个人在主操作者旁边递工具、扶稳材料。",
+    "mnemonic": {
+      "text": "as-（向）+ sist（站）→ 站在旁边。站在旁边搭把手，就是 assist。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "help",
+        "aid",
+        "support"
+      ],
+      "antonyms": [
+        "hinder",
+        "block",
+        "obstruct"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "assistance",
+        "assistant",
+        "assisted"
+      ],
+      "root_affix": "拉丁 assistere（站在旁边），ad- + sistere（站）"
+    },
+    "contrast": [
+      {
+        "with": "help",
+        "sense_id": "s1",
+        "distinction": "assist 更正式，常指「协助、打下手」；help 最日常、最通用。assist the surgeon / help a friend。",
+        "l1_interference": "*The nurse helped the surgeon with the operation.*（想正式说协助）-> The nurse assisted the surgeon with the operation."
+      },
+      {
+        "with": "aid",
+        "sense_id": "s1",
+        "distinction": "assist 是「人协助人做事」，aid 常指「援助、救援」或「有助于」。assist the police / aid the victims。",
+        "l1_interference": "*Volunteers assisted the flood victims with food and clothes.*（想说援助灾民）-> Volunteers aided the flood victims with food and clothes."
+      },
+      {
+        "with": "support",
+        "sense_id": "s1",
+        "distinction": "assist 是「动手帮忙」，support 是「支持、支援」，可以是钱、人力或立场。assist the manager / support the plan。",
+        "l1_interference": "*The staff assisted the new policy at the meeting.*（想说支持政策）-> The staff supported the new policy at the meeting."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+1+4+2+4+1)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/assist"
+    ],
+    "uncertain_fields": []
+  }
+}

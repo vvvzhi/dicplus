@@ -1,0 +1,71 @@
+{
+  "headword": "assist",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「手术期间护士协助外科医生。」正式场合打下手，用哪个动词？",
+      "answer": "assist",
+      "distractors": [
+        {
+          "word": "help",
+          "why_wrong": "help 更日常"
+        },
+        {
+          "word": "aid",
+          "why_wrong": "aid 偏援助"
+        },
+        {
+          "word": "support",
+          "why_wrong": "support 是支持"
+        }
+      ],
+      "grading": [
+        "是否答出 assist",
+        "assist the surgeon",
+        "协助义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The nurse ____ the surgeon during the operation.",
+      "answer": "assisted",
+      "distractors": [
+        {
+          "word": "helped",
+          "why_wrong": "语义接近但不够正式"
+        },
+        {
+          "word": "aided",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "supported",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "assisted",
+        "assist sb",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说两名警官协助了调查。用 assist 写一句英文。",
+      "answer": "Two officers assisted the investigation.",
+      "distractors": [],
+      "grading": [
+        "assisted the investigation",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

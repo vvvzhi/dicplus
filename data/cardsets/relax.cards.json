@@ -1,0 +1,136 @@
+{
+  "headword": "relax",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「下班后我喜欢看书放松。」身体或精神不再紧绷，用哪个动词？",
+      "answer": "relax",
+      "distractors": [
+        {
+          "word": "rest",
+          "why_wrong": "rest 是停止活动休息"
+        },
+        {
+          "word": "calm",
+          "why_wrong": "calm 是情绪冷静"
+        },
+        {
+          "word": "loosen",
+          "why_wrong": "loosen 是松开具体东西"
+        }
+      ],
+      "grading": [
+        "是否答出 relax",
+        "relax with a book",
+        "放松义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I like to ____ with a book after work.",
+      "answer": "relax",
+      "distractors": [
+        {
+          "word": "rest",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "calm",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "loosen",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "relax",
+        "relax with",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说音乐让她放松下来。用 relax 写一句英文。",
+      "answer": "The music helped her relax.",
+      "distractors": [],
+      "grading": [
+        "helped her relax",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「政府放宽了出行规定。」使规定不那么严格，用哪个动词？",
+      "answer": "relax",
+      "distractors": [
+        {
+          "word": "tighten",
+          "why_wrong": "tighten 是收紧"
+        },
+        {
+          "word": "loosen",
+          "why_wrong": "loosen 偏松开具体东西"
+        },
+        {
+          "word": "rest",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 relax",
+        "relax the rules",
+        "放宽义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The government ____ the travel rules.",
+      "answer": "relaxed",
+      "distractors": [
+        {
+          "word": "tightened",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "loosened",
+          "why_wrong": "语义接近但搭配稍弱"
+        },
+        {
+          "word": "rested",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "relaxed",
+        "relax the rules",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说学校放宽了着装要求。用 relax 写一句英文。",
+      "answer": "The school relaxed its dress code.",
+      "distractors": [],
+      "grading": [
+        "relaxed its dress code",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
