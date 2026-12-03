@@ -1,0 +1,201 @@
+{
+  "headword": "move",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「帮我把这张桌子挪到窗边。」改变位置、不必抬起来用哪个动词？",
+      "answer": "move",
+      "distractors": [
+        {
+          "word": "carry",
+          "why_wrong": "carry 是抱起来、扛着走"
+        },
+        {
+          "word": "turn",
+          "why_wrong": "turn 是转动方向"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place 是放好，不含移动过程"
+        }
+      ],
+      "grading": [
+        "是否答出 move",
+        "move sth to",
+        "移动义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Help me ____ this table to the window.",
+      "answer": "move",
+      "distractors": [
+        {
+          "word": "carry",
+          "why_wrong": "此处指贴地挪动，不用抬"
+        },
+        {
+          "word": "turn",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "place",
+          "why_wrong": "place 不含移动过程"
+        }
+      ],
+      "grading": [
+        "move to",
+        "祈使句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说火车缓缓驶出车站。用 move 写一句英文。",
+      "answer": "The train moved slowly out of the station.",
+      "distractors": [],
+      "grading": [
+        "moved slowly out of",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他们明年要搬到另一个城市。」迁居用哪个动词？",
+      "answer": "move",
+      "distractors": [
+        {
+          "word": "arrive",
+          "why_wrong": "arrive 是抵达那一刻"
+        },
+        {
+          "word": "enter",
+          "why_wrong": "enter 是进入某个空间"
+        },
+        {
+          "word": "visit",
+          "why_wrong": "visit 是探访，不久住"
+        }
+      ],
+      "grading": [
+        "是否答出 move",
+        "move to",
+        "迁居义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "They are going to ____ to another city next year.",
+      "answer": "move",
+      "distractors": [
+        {
+          "word": "arrive",
+          "why_wrong": "arrive to 不成立，且语义是抵达"
+        },
+        {
+          "word": "enter",
+          "why_wrong": "enter 不接 to"
+        },
+        {
+          "word": "visit",
+          "why_wrong": "探访不是迁居"
+        }
+      ],
+      "grading": [
+        "move to",
+        "be going to 后原形",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说我们两年里搬了三次家。用 move 写一句英文。",
+      "answer": "We moved house three times in two years.",
+      "distractors": [],
+      "grading": [
+        "moved house",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「这步棋走得很聪明。」指一步棋或一个举措用哪个名词？",
+      "answer": "move",
+      "distractors": [
+        {
+          "word": "step",
+          "why_wrong": "step 指脚步或步骤，棋局不用"
+        },
+        {
+          "word": "action",
+          "why_wrong": "action 泛指行动，不含「一步」"
+        },
+        {
+          "word": "turn",
+          "why_wrong": "turn 指轮到谁，不是走法"
+        }
+      ],
+      "grading": [
+        "是否答出 move",
+        "a smart move",
+        "举措义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "That was a smart ____.",
+      "answer": "move",
+      "distractors": [
+        {
+          "word": "step",
+          "why_wrong": "棋局里不说 a smart step"
+        },
+        {
+          "word": "action",
+          "why_wrong": "action 不表示一步棋"
+        },
+        {
+          "word": "turn",
+          "why_wrong": "turn 指轮次"
+        }
+      ],
+      "grading": [
+        "a smart move",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说等一等是正确的一步。用 move 写一句英文。",
+      "answer": "Waiting was the right move.",
+      "distractors": [],
+      "grading": [
+        "the right move",
+        "动名词作主语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

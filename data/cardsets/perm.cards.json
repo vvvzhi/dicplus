@@ -1,0 +1,71 @@
+{
+  "headword": "perm",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「婚礼前她去烫了头发。」日常口语里烫发用哪个名词？",
+      "answer": "perm",
+      "distractors": [
+        {
+          "word": "permanent",
+          "why_wrong": "permanent 作名词是书面说法，口语不用"
+        },
+        {
+          "word": "curl",
+          "why_wrong": "curl 是一缕卷发，不指烫发处理"
+        },
+        {
+          "word": "wave",
+          "why_wrong": "wave 单独用指波浪或挥手"
+        }
+      ],
+      "grading": [
+        "是否答出 perm",
+        "get a perm",
+        "烫发义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She got a ____ before the wedding.",
+      "answer": "perm",
+      "distractors": [
+        {
+          "word": "permanent",
+          "why_wrong": "口语里不用 permanent 指烫发"
+        },
+        {
+          "word": "curl",
+          "why_wrong": "curl 不指烫发这个处理"
+        },
+        {
+          "word": "wave",
+          "why_wrong": "搭配不成立"
+        }
+      ],
+      "grading": [
+        "a perm",
+        "可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说你的烫发很好看。用 perm 写一句英文。",
+      "answer": "Your perm looks lovely.",
+      "distractors": [],
+      "grading": [
+        "Your perm looks",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

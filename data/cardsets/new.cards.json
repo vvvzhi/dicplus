@@ -1,0 +1,136 @@
+{
+  "headword": "new",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我上周买了个新手机。」表示刚买来、没用过用哪个形容词？",
+      "answer": "new",
+      "distractors": [
+        {
+          "word": "news",
+          "why_wrong": "news 是名词「新闻」，不可数"
+        },
+        {
+          "word": "modern",
+          "why_wrong": "modern 指现代的、时新的风格"
+        },
+        {
+          "word": "fresh",
+          "why_wrong": "fresh 多用于食物、空气、精力"
+        }
+      ],
+      "grading": [
+        "是否答出 new",
+        "a new phone",
+        "新旧义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I bought a ____ phone last week.",
+      "answer": "new",
+      "distractors": [
+        {
+          "word": "news",
+          "why_wrong": "news 不能作定语修饰 phone"
+        },
+        {
+          "word": "modern",
+          "why_wrong": "此处指刚买的，不是风格现代"
+        },
+        {
+          "word": "fresh",
+          "why_wrong": "搭配不成立"
+        }
+      ],
+      "grading": [
+        "a new phone",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这所学校有一座全新的图书馆。用 new 写一句英文。",
+      "answer": "The school has a brand new library.",
+      "distractors": [],
+      "grading": [
+        "brand new library",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这套系统对多数员工来说还很陌生。」表示对某人是陌生的用哪个形容词？",
+      "answer": "new",
+      "distractors": [
+        {
+          "word": "familiar",
+          "why_wrong": "familiar 是熟悉，方向相反"
+        },
+        {
+          "word": "strange",
+          "why_wrong": "strange 偏「奇怪、反常」"
+        },
+        {
+          "word": "common",
+          "why_wrong": "common 是常见，语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 new",
+        "be new to sb",
+        "陌生义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The system is still ____ to most of the staff.",
+      "answer": "new",
+      "distractors": [
+        {
+          "word": "familiar",
+          "why_wrong": "此处要说陌生，不是熟悉"
+        },
+        {
+          "word": "strange",
+          "why_wrong": "strange 指奇怪，不指没接触过"
+        },
+        {
+          "word": "common",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "new to",
+        "介词 to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她刚接手这份工作，给她点时间。用 new 写一句英文。",
+      "answer": "She is new to the job, so give her time.",
+      "distractors": [],
+      "grading": [
+        "is new to the job",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

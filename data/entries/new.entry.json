@@ -1,0 +1,164 @@
+{
+  "headword": "new",
+  "pos_forms": [
+    {
+      "form": "newer",
+      "tag": "comp"
+    },
+    {
+      "form": "newest",
+      "tag": "sup"
+    }
+  ],
+  "phonetics": {
+    "brE": "/njuː/",
+    "amE": "/nuː/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "time and novelty",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "recently made, bought or created, and not used before",
+      "definition_zh": "新的（刚做好、刚买来、还没用过的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a new phone",
+          "brand new",
+          "new to sb"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I bought a new phone last week.",
+          "zh": "我上周买了个新手机。",
+          "context": "购物"
+        },
+        {
+          "en": "The school has a brand new library.",
+          "zh": "这所学校有一座全新的图书馆。",
+          "context": "校园"
+        }
+      ],
+      "chunks": [
+        "a new phone",
+        "brand new",
+        "the new one"
+      ],
+      "translation_type": "近义词",
+      "note": "new 是形容词，只能放在名词前或系动词后；news 是名词「新闻」，不可数。中文「新」和「新闻」字形相近，最容易写出 *a news phone*。",
+      "memory": {
+        "core_image": "刚拆封的手机，屏幕还贴着膜。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not known or not experienced before by a particular person",
+      "definition_zh": "陌生的、不熟悉的（对某人来说是头一次接触）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "be new to sb",
+          "new to the job",
+          "a new experience"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The system is still new to most of the staff.",
+          "zh": "这套系统对多数员工来说还很陌生。",
+          "context": "职场"
+        },
+        {
+          "en": "She is new to the job, so give her time.",
+          "zh": "她刚接手这份工作，给她点时间。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "be new to sb",
+        "new to the job",
+        "a new experience"
+      ],
+      "translation_type": "近义词",
+      "note": "「对某人是陌生的」用 be new to sb，介词是 to，不是 for——*new for me* 是典型错法。反过来「熟悉」是 be familiar to sb，方向正好倒过来。",
+      "memory": {
+        "core_image": "新同事站在门口，还不知道茶水间在哪。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "还没拆封的包装盒放在桌上。",
+    "mnemonic": {
+      "text": "new 与 news 同源：news 原义就是「新的事情」，后来固定成「新闻」。所以 new 只管「新」这个性质，名词那一边早已被 news 占走——两个词分工明确，不能互换。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "fresh",
+        "modern"
+      ],
+      "antonyms": [
+        "old",
+        "used"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "newly",
+        "newness"
+      ],
+      "root_affix": "古英语 nīwe（新的）"
+    },
+    "contrast": [
+      {
+        "with": "news",
+        "sense_id": "s1",
+        "distinction": "new 是形容词（a new phone, the new one），news 是名词「新闻」，不可数（a piece of news）。中文「新」与「新闻」只差一个字，学习者会把 news 当形容词用，写出 *a news phone*。",
+        "l1_interference": "*I bought a news phone last week.*（说买了个新手机）-> I bought a new phone last week."
+      },
+      {
+        "with": "familiar",
+        "sense_id": "s2",
+        "distinction": "new 是「对某人是陌生的」（The system is new to me）；familiar 是「对某人是熟悉的」（The system is familiar to me）。两者介词都用 to，方向正好相反，说反了意思就翻个个儿。",
+        "l1_interference": "*The system is new for me.*（说对我来说陌生）-> The system is new to me."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 1,
+      "semantic_transparency": 1,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.65,
+      "initial_difficulty": 2.65,
+      "derivation": "mean=(1+2+1+1+4+2)/6=1.83 → D0=1+0.9×1.83=2.65；S0=2.5×e^(-0.35×-0.17)=2.65d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/new"
+    ],
+    "uncertain_fields": []
+  }
+}

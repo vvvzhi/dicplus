@@ -1,0 +1,111 @@
+{
+  "headword": "screw-up",
+  "pos_forms": [
+    {
+      "form": "screw-ups",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈskruː ʌp/",
+    "amE": "/ˈskruː ʌp/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "mistakes and failure",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a mistake or a mess caused by careless handling of something",
+      "definition_zh": "（口语）差错、纰漏（因疏忽搞出来的乱子）",
+      "register": [
+        "口语",
+        "贬"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a major screw-up",
+          "a screw-up in the launch",
+          "another screw-up"
+        ]
+      },
+      "examples": [
+        {
+          "en": "That was a big screw-up in the launch.",
+          "zh": "发布时出了个大纰漏。",
+          "context": "职场"
+        },
+        {
+          "en": "The report lists three screw-ups in the process.",
+          "zh": "报告列出了流程里的三处差错。",
+          "context": "商务"
+        }
+      ],
+      "chunks": [
+        "a major screw-up",
+        "a screw-up in the launch",
+        "another screw-up"
+      ],
+      "translation_type": "近义词",
+      "note": "screw-up 带连字符是名词，作主语宾语（a big screw-up）；动词短语分开写、不带连字符（He screwed up the launch）。写成 *a big screw up* 是语法错误，因为那三个词会被读成动词短语。",
+      "memory": {
+        "core_image": "发布现场大屏幕上跳出一行报错。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "螺丝被拧花了，零件散了一桌。",
+    "mnemonic": {
+      "text": "screw（螺丝）+ up（到头）→ 螺丝拧过头、拧花了，东西就装不回去。动词短语 screw up 是「搞砸」，把它整个名词化、加连字符，就成了一次具体的纰漏：a screw-up。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "mistake",
+        "blunder"
+      ],
+      "antonyms": [
+        "success"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "screw up"
+      ],
+      "root_affix": "screw（螺丝）+ up"
+    },
+    "contrast": [
+      {
+        "with": "screw up",
+        "sense_id": "s1",
+        "distinction": "screw-up 带连字符是名词，作主语或宾语（a major screw-up）；screw up 分开写是动词短语（He screwed up the launch）。中文「搞砸了」两种词性用一个说法，写成 *a big screw up* 会被读成动词短语，句子就散了。",
+        "l1_interference": "*That was a big screw up in the launch.*（这里需要一个名词）-> That was a big screw-up in the launch."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(5+2+4+2+4+1)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

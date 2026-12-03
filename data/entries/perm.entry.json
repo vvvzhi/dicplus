@@ -1,0 +1,107 @@
+{
+  "headword": "perm",
+  "pos_forms": [
+    {
+      "form": "perms",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/pɜːm/",
+    "amE": "/pɜːrm/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "hair and appearance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a treatment that makes hair curly and keeps it that way for several months",
+      "definition_zh": "（口语）烫发（卷度能维持几个月的处理）",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "get a perm",
+          "have a perm",
+          "a new perm"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She got a perm before the wedding.",
+          "zh": "婚礼前她去烫了头发。",
+          "context": "美容"
+        },
+        {
+          "en": "Your perm looks lovely.",
+          "zh": "你的烫发很好看。",
+          "context": "闲聊"
+        }
+      ],
+      "chunks": [
+        "get a perm",
+        "have a perm",
+        "a new perm"
+      ],
+      "translation_type": "近义词",
+      "note": "perm 是 permanent wave 的缩短形式，日常口语一律说 perm，说完整的 permanent wave 反而像在念说明书。动词也用 get a perm，不用 *do a perm*。",
+      "memory": {
+        "core_image": "一头发卷从理发椅上转过来。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "镜子里刚盘好的卷发还带着水汽。",
+    "mnemonic": {
+      "text": "perm 就是 permanent（永久的）被剪短了——烫出来的卷能留好几个月，所以当年叫 permanent wave，「永久波浪」。口语嫌长，只留下头四个字母，动词名词都用它。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "permanent wave"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "permed"
+      ],
+      "root_affix": "permanent 的缩略"
+    },
+    "contrast": [
+      {
+        "with": "permanent",
+        "sense_id": "s1",
+        "distinction": "perm 是日常口语说法（get a perm），说出来最自然；permanent 作名词指同一件事时是完整的书面说法（a permanent wave），在聊天里说会显得刻意。形容词义上两者完全不通：permanent 表「永久的」，perm 只指烫发。",
+        "l1_interference": "*She got a permanent wave done at the salon, and everyone calls it a permanent wave.*（口语更自然）-> She got a perm at the salon, and everyone calls it a perm."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 3,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(5+3+2+2+3+1)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "headword": "same",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/seɪm/",
+    "amE": "/seɪm/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "comparison and similarity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "exactly the one that has already been mentioned, and not a different one",
+      "definition_zh": "同一个的、就是那个（不是另一个）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "the same school",
+          "the very same",
+          "the same one"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We go to the same school.",
+          "zh": "我们上的是同一所学校。",
+          "context": "校园"
+        },
+        {
+          "en": "That is the very same book I lost last year.",
+          "zh": "那正是我去年丢的那本书。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "the same school",
+        "the very same",
+        "the same one"
+      ],
+      "translation_type": "近义词",
+      "note": "same 前面几乎总带 the（the same school），不能说 *a same school*；再加 very 就是「正是那一个、没换过」。",
+      "memory": {
+        "core_image": "两个学生指着同一块校牌。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not different from each other in size, age or amount",
+      "definition_zh": "相同的、一样的（尺寸、年龄、数量等一致）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "the same age",
+          "the same size",
+          "the same as"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We are the same age.",
+          "zh": "我们同岁。",
+          "context": "日常"
+        },
+        {
+          "en": "Her bag is the same colour as mine.",
+          "zh": "她的包和我的颜色一样。",
+          "context": "购物"
+        }
+      ],
+      "chunks": [
+        "the same age",
+        "the same size",
+        "the same as"
+      ],
+      "translation_type": "近义词",
+      "note": "「和……一样」是 the same as，不是 *the same with*；只表示相似、不表示完全一致时用 like，不用 same。",
+      "memory": {
+        "core_image": "两件衬衫并排挂着，标签上的尺码一样。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "同一把钥匙，插进两把看起来一样的锁。",
+    "mnemonic": {
+      "text": "same 来自古诺斯语 samr，与拉丁 similis（相似）、英语 similar 同一条根。它的意思始终是「不分出一个」：同一个东西，或分不出差别的两样。所以它前面总有 the——指的就是那个确定的。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "identical",
+        "equal"
+      ],
+      "antonyms": [
+        "different",
+        "other"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "sameness"
+      ],
+      "root_affix": "古诺斯语 samr（相同的）"
+    },
+    "contrast": [
+      {
+        "with": "very",
+        "sense_id": "s1",
+        "distinction": "the same 只表示「同一个」，the very same 再加一层强调「正是那一个、没换过、就是它」。限定词 the 两边都不能省：*this is very same book* 是错句，*this is same book* 也错。",
+        "l1_interference": "*This is very same book.*（想强调正是那一本）-> This is the very same book."
+      },
+      {
+        "with": "like",
+        "sense_id": "s2",
+        "distinction": "the same 要求完全一致（the same age, the same size），like 只表示相似（He is like his father）。同岁是 the same age，长得像才是 like。中文「一样」两个意思都能顶，所以常说成 *He is like age with me*。",
+        "l1_interference": "*He is like age with me.*（说我们同岁）-> He is the same age as me."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+1+2+2+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/same"
+    ],
+    "uncertain_fields": []
+  }
+}

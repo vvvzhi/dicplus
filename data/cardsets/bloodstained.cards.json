@@ -1,0 +1,71 @@
+{
+  "headword": "bloodstained",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「警察在垃圾桶里找到一件沾血的衬衫。」指留下血渍用哪个形容词？",
+      "answer": "bloodstained",
+      "distractors": [
+        {
+          "word": "bloody",
+          "why_wrong": "bloody 范围宽，且是英式粗口加强词"
+        },
+        {
+          "word": "wounded",
+          "why_wrong": "wounded 指人受伤"
+        },
+        {
+          "word": "dirty",
+          "why_wrong": "dirty 只说脏，不含血"
+        }
+      ],
+      "grading": [
+        "是否答出 bloodstained",
+        "a bloodstained shirt",
+        "血渍义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The police found a ____ shirt in the bin.",
+      "answer": "bloodstained",
+      "distractors": [
+        {
+          "word": "bloody",
+          "why_wrong": "此处是需要物证描述的书面语"
+        },
+        {
+          "word": "wounded",
+          "why_wrong": "wounded 修饰人"
+        },
+        {
+          "word": "dirty",
+          "why_wrong": "语义过宽"
+        }
+      ],
+      "grading": [
+        "bloodstained",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说事故后地板上留下了血渍。用 bloodstained 写一句英文。",
+      "answer": "The floor was bloodstained after the accident.",
+      "distractors": [],
+      "grading": [
+        "was bloodstained",
+        "被动结构",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

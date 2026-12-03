@@ -1,0 +1,148 @@
+{
+  "headword": "of",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/əv/",
+    "amE": "/əv/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "grammar words",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "prep.",
+      "is_prototype": true,
+      "definition_en": "belonging to or connected with someone or something",
+      "definition_zh": "……的（表示所属或关联）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "the roof of the house",
+          "a friend of mine",
+          "the name of the street"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The roof of the house was damaged in the storm.",
+          "zh": "房顶在暴风雨里被刮坏了。",
+          "context": "天气"
+        },
+        {
+          "en": "She is a friend of mine.",
+          "zh": "她是我的一个朋友。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "the roof of the house",
+        "a friend of mine",
+        "the name of the street"
+      ],
+      "translation_type": "等义词",
+      "note": "中文「的」几乎所有关系都用一个字，英文要分：所属用 of 或 ’s，材料用 of（看得见原料）或 from（看不出），原因用 from 或 of。分不清就会出现 *made from wood* 这类错。",
+      "memory": {
+        "core_image": "一串钥匙挂在门牌下面。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "prep.",
+      "is_prototype": false,
+      "definition_en": "used after certain verbs and adjectives to introduce the cause or the source",
+      "definition_zh": "（用于 die / be made 等之后）因……、由……做成",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "die of cancer",
+          "made of wood",
+          "be afraid of"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The table is made of wood.",
+          "zh": "这张桌子是木头做的。",
+          "context": "家居"
+        },
+        {
+          "en": "His grandfather died of cancer.",
+          "zh": "他祖父死于癌症。",
+          "context": "家庭"
+        }
+      ],
+      "chunks": [
+        "die of cancer",
+        "made of wood",
+        "be afraid of"
+      ],
+      "translation_type": "近义词",
+      "note": "made of 后面是还能看出原料的东西（桌子→木头）；made from 是原料已看不出来（纸→木浆）。die of 多接疾病，die from 多接外部原因（事故、伤）。",
+      "memory": {
+        "core_image": "木板还保留着树的纹理。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "两条线从同一个点拉出来，扭成一股。",
+    "mnemonic": {
+      "text": "of 与 off 同源，原义都是「从……离开」。所以它天然带「来自、出自」的意思：属于谁是从谁那儿来，由什么做成是从什么材料来，死于什么病是从什么病来。一个「从」字撑起全部用法。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "from"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "古英语 of（从、离开）"
+    },
+    "contrast": [
+      {
+        "with": "from",
+        "sense_id": "s2",
+        "distinction": "made of 后面是还能看出原料的东西（the table is made of wood）；made from 是原料已经看不出（paper is made from wood）。die of 多接疾病（cancer），die from 多接外部原因（an accident）。中文「由……做成」「死于」都不分，英文靠 of / from 分。",
+        "l1_interference": "*The table is made from wood.*（看得出是木头）-> The table is made of wood."
+      },
+      {
+        "with": "from",
+        "sense_id": "s1",
+        "distinction": "表示所属、关联时用 of（the roof of the house, a friend of mine）；from 表示起点、来源（a letter from my sister, from nine to five）。中文「的」和「从」偶尔都能译成同一个句子成分，但英文里一个说归属，一个说起点。",
+        "l1_interference": "*The roof from the house was damaged.*（说房顶属于这栋房子）-> The roof of the house was damaged."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 0,
+      "spelling": 1,
+      "semantic_transparency": 3,
+      "interference": 5,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+0+1+3+5+3)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/of"
+    ],
+    "uncertain_fields": []
+  }
+}

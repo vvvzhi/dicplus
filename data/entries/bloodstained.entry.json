@@ -1,0 +1,104 @@
+{
+  "headword": "bloodstained",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈblʌdsteɪnd/",
+    "amE": "/ˈblʌdsteɪnd/"
+  },
+  "frequency": {
+    "band": "top10000",
+    "cefr": "C1"
+  },
+  "semantic_field": "damage and violence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "marked with patches of blood that have dried into the surface",
+      "definition_zh": "沾有血渍的（衣物、地板、布上留下的一摊摊血迹）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a bloodstained shirt",
+          "bloodstained sheets",
+          "a bloodstained floor"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The police found a bloodstained shirt in the bin.",
+          "zh": "警察在垃圾桶里找到一件沾血的衬衫。",
+          "context": "刑侦"
+        },
+        {
+          "en": "The floor was bloodstained after the accident.",
+          "zh": "事故后地板上留下了血渍。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "a bloodstained shirt",
+        "bloodstained sheets",
+        "a bloodstained floor"
+      ],
+      "translation_type": "近义词",
+      "note": "bloodstained 专指「留下了血渍」，是具体的、书面的物证用词；bloody 范围宽，还能修饰 battle、nose、film 这类整体，日常说 a bloody nose 而不用 bloodstained。",
+      "memory": {
+        "core_image": "证物袋里那件衬衫，袖口一片暗红。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "地板上那摊干掉的血，边缘发黑。",
+    "mnemonic": {
+      "text": "blood（血）+ stained（染上污渍的）→ 被血染上污渍。stain 本义是「染色、留下印子」，所以 bloodstained 一定是「留下了看得见的血渍」，而不是「流了血」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "bloody"
+      ],
+      "antonyms": [
+        "clean"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "bloodstain"
+      ],
+      "root_affix": "blood（血）+ stained（染污的）"
+    },
+    "contrast": [
+      {
+        "with": "bloody",
+        "sense_id": "s1",
+        "distinction": "bloodstained 特指「留有血渍的」，是可拍照的物证细节，更书面、更具体；bloody 范围宽，可修饰 battle、nose、film 这类整体，也是英式粗口加强词。日常说 a bloody nose，不说 a bloodstained nose。",
+        "l1_interference": "*He had a bloodstained nose after the fight.*（说鼻子流血）-> He had a bloody nose after the fight."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 3,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(5+3+4+2+3+1)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "think of",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我一时想不起他的名字。」脑子里冒出某个名字用哪个短语？",
+      "answer": "think of",
+      "distractors": [
+        {
+          "word": "come up with",
+          "why_wrong": "come up with 是把方案拿出来给人"
+        },
+        {
+          "word": "look for",
+          "why_wrong": "look for 是寻找实物"
+        },
+        {
+          "word": "find out",
+          "why_wrong": "find out 是查明事实"
+        }
+      ],
+      "grading": [
+        "是否答出 think of",
+        "think of a name",
+        "想起义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I cannot ____ his name right now.",
+      "answer": "think of",
+      "distractors": [
+        {
+          "word": "come up with",
+          "why_wrong": "想不起名字不用这个短语"
+        },
+        {
+          "word": "look for",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "find out",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "think of",
+        "情态动词后原形",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她想到了一个修好的办法。用 think of 写一句英文。",
+      "answer": "She thought of a way to fix it.",
+      "distractors": [],
+      "grading": [
+        "thought of a way",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「你从来只想着自己。」做决定时替别人着想让用哪个短语？",
+      "answer": "think of",
+      "distractors": [
+        {
+          "word": "think for",
+          "why_wrong": "think for 是替别人思考、代做决定"
+        },
+        {
+          "word": "look after",
+          "why_wrong": "look after 是照顾"
+        },
+        {
+          "word": "care about",
+          "why_wrong": "care about 是在乎，不含「考虑进去」"
+        }
+      ],
+      "grading": [
+        "是否答出 think of",
+        "think of others",
+        "着想义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "You never ____ anyone but yourself.",
+      "answer": "think of",
+      "distractors": [
+        {
+          "word": "think for",
+          "why_wrong": "think for 是替人做决定"
+        },
+        {
+          "word": "look after",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "care about",
+          "why_wrong": "此处要说「考虑别人」，用 think of"
+        }
+      ],
+      "grading": [
+        "think of",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她把这件事看作一次机会。用 think of 写一句英文。",
+      "answer": "She thinks of it as a chance.",
+      "distractors": [],
+      "grading": [
+        "thinks of it as",
+        "as 不能省",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

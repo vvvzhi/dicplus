@@ -1,0 +1,71 @@
+{
+  "headword": "screw-up",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「发布时出了个大纰漏。」指一次具体的差错，用哪个名词？",
+      "answer": "screw-up",
+      "distractors": [
+        {
+          "word": "screw up",
+          "why_wrong": "分开写是动词短语，不能作名词"
+        },
+        {
+          "word": "screwdriver",
+          "why_wrong": "screwdriver 是螺丝刀"
+        },
+        {
+          "word": "setup",
+          "why_wrong": "setup 是安排、配置"
+        }
+      ],
+      "grading": [
+        "是否答出 screw-up",
+        "a major screw-up",
+        "差错义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "That was a big ____ in the launch.",
+      "answer": "screw-up",
+      "distractors": [
+        {
+          "word": "screw up",
+          "why_wrong": "名词形式必须带连字符"
+        },
+        {
+          "word": "screwdriver",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "setup",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "screw-up",
+        "带连字符",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说报告列出了流程里的三处差错。用 screw-up 写一句英文。",
+      "answer": "The report lists three screw-ups in the process.",
+      "distractors": [],
+      "grading": [
+        "three screw-ups",
+        "复数形式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

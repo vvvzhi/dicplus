@@ -1,0 +1,136 @@
+{
+  "headword": "same",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我们上的是同一所学校。」表示同一个、不是另一个用哪个形容词？",
+      "answer": "same",
+      "distractors": [
+        {
+          "word": "similar",
+          "why_wrong": "similar 只表示相似，不是同一个"
+        },
+        {
+          "word": "equal",
+          "why_wrong": "equal 指数量、地位相等"
+        },
+        {
+          "word": "like",
+          "why_wrong": "like 表示像，不表示同一个"
+        }
+      ],
+      "grading": [
+        "是否答出 same",
+        "the same school",
+        "同一义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We go to the ____ school.",
+      "answer": "same",
+      "distractors": [
+        {
+          "word": "similar",
+          "why_wrong": "此处指同一所，不是相似"
+        },
+        {
+          "word": "equal",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "like",
+          "why_wrong": "like 不能这样作定语"
+        }
+      ],
+      "grading": [
+        "the same school",
+        "前面必须有 the",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说那正是我去年丢的那本书。用 same 写一句英文。",
+      "answer": "That is the very same book I lost last year.",
+      "distractors": [],
+      "grading": [
+        "the very same book",
+        "定语从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我们同岁。」表示年龄完全一致用哪个形容词？",
+      "answer": "same",
+      "distractors": [
+        {
+          "word": "like",
+          "why_wrong": "like 只表示像，不表示一致"
+        },
+        {
+          "word": "similar",
+          "why_wrong": "similar 表示大致相似"
+        },
+        {
+          "word": "near",
+          "why_wrong": "near 指距离近"
+        }
+      ],
+      "grading": [
+        "是否答出 same",
+        "the same age",
+        "一致义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We are the ____ age.",
+      "answer": "same",
+      "distractors": [
+        {
+          "word": "like",
+          "why_wrong": "like 不能作定语修饰 age"
+        },
+        {
+          "word": "similar",
+          "why_wrong": "similar age 只表示年龄相仿"
+        },
+        {
+          "word": "near",
+          "why_wrong": "搭配不成立"
+        }
+      ],
+      "grading": [
+        "the same age",
+        "前面必须有 the",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她的包和我的颜色一样。用 same 写一句英文。",
+      "answer": "Her bag is the same colour as mine.",
+      "distractors": [],
+      "grading": [
+        "the same colour as",
+        "比较结构",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "robustness",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这套设计的坚固性经过两年测试。」不容易被击坏的性质用哪个名词？",
+      "answer": "robustness",
+      "distractors": [
+        {
+          "word": "resilience",
+          "why_wrong": "resilience 是被击坏后能恢复"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "strength 是力量、强度，不含防故障"
+        },
+        {
+          "word": "speed",
+          "why_wrong": "speed 是速度"
+        }
+      ],
+      "grading": [
+        "是否答出 robustness",
+        "the robustness of the design",
+        "坚固义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ of the design was tested for two years.",
+      "answer": "robustness",
+      "distractors": [
+        {
+          "word": "resilience",
+          "why_wrong": "此处指不容易被击坏"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "strength 语义偏「力气、强度」"
+        },
+        {
+          "word": "speed",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "robustness",
+        "不可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说我们需要能防住突发故障的稳健性。用 robustness 写一句英文。",
+      "answer": "We need robustness against sudden failures.",
+      "distractors": [],
+      "grading": [
+        "robustness against",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

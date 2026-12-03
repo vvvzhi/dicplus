@@ -5,7 +5,10 @@
     "brE": "/laɪk/",
     "amE": "/laɪk/"
   },
-  "frequency": { "band": "top1000", "cefr": "A2" },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
   "semantic_field": "similarity and exception",
   "senses": [
     {
@@ -14,9 +17,16 @@
       "is_prototype": true,
       "definition_en": "used to say that two people or things are similar in some way",
       "definition_zh": "像、如同（相似，但不是同一个）",
-      "register": ["中性"],
+      "register": [
+        "中性"
+      ],
       "grammar": {
-        "colligation": ["look like", "like this", "sound like", "just like"]
+        "colligation": [
+          "look like",
+          "like this",
+          "sound like",
+          "just like"
+        ]
       },
       "examples": [
         {
@@ -30,7 +40,13 @@
           "context": "夸人"
         }
       ],
-      "chunks": ["look like", "sound like", "like this", "just like", "feel like"],
+      "chunks": [
+        "look like",
+        "sound like",
+        "like this",
+        "just like",
+        "feel like"
+      ],
       "translation_type": "近义词",
       "note": "like 是**介词**，后面接名词或代词：like a professional（像个专业歌手）。这里的关键区分是它与 as（作为）的对立：She works like a nurse（像护士一样工作，可能不是护士）/ She works as a nurse（她就是护士）。中文「像」与「作为」分得清，但英文这两个词都在 as 与 like 之间摇摆，考试必考。另注意 like 表「喜欢」是动词，与这个介词同形，靠位置区分。"
     },
@@ -40,9 +56,16 @@
       "is_prototype": false,
       "definition_en": "used to introduce an example of what you are talking about",
       "definition_zh": "比如、例如（举例，口语）",
-      "register": ["口语"],
+      "register": [
+        "口语"
+      ],
       "grammar": {
-        "colligation": ["like this", "things like", "someone like you", "like, for example"]
+        "colligation": [
+          "like this",
+          "things like",
+          "someone like you",
+          "like, for example"
+        ]
       },
       "examples": [
         {
@@ -56,7 +79,12 @@
           "context": "聊天气"
         }
       ],
-      "chunks": ["like this", "things like", "someone like you", "cities like"],
+      "chunks": [
+        "like this",
+        "things like",
+        "someone like you",
+        "cities like"
+      ],
       "translation_type": "近义词",
       "note": "举例的 like 等于 such as，但更口语；书面正式文本用 such as，且 such as 后面**不能接完整列举**（*such as mangoes, peaches, and so on* 尚可，*such as: mangoes* 不行）。中文「比如」「例如」都可以，英文这一层按语域选：口语 like，书面 such as。注意 like this 是「像这样」，不是举例。"
     }
@@ -69,10 +97,19 @@
       "reliability": "高"
     },
     "network": {
-      "synonyms": ["similar to", "such as"],
-      "antonyms": ["unlike"],
+      "synonyms": [
+        "similar to",
+        "such as"
+      ],
+      "antonyms": [
+        "unlike"
+      ],
       "hyponyms": [],
-      "derivatives": ["likely", "likeness", "unlike"],
+      "derivatives": [
+        "likely",
+        "likeness",
+        "unlike"
+      ],
       "root_affix": "古英语 gelic（相似的），与 alike 同源"
     },
     "contrast": [
@@ -99,6 +136,12 @@
         "sense_id": "s1",
         "distinction": "like 表相似，unlike 表不同，且 unlike 是介词、常置句首：Unlike his brother, he hates sports。中文「不像」口语里说成「跟他哥不一样」，英文一个词。注意 *unlike* 不能像 *not like* 那样用于句末。",
         "l1_interference": "*Not like his brother, he hates sports.* → Unlike his brother, he hates sports."
+      },
+      {
+        "with": "same",
+        "sense_id": "s1",
+        "distinction": "the same 要求完全一致（the same age, the same size）；like 只表示相似（He is like his father）。同岁是 the same age，长得像才是 like。中文「一样」两个意思都能顶，于是常写出 *He is like age with me*。",
+        "l1_interference": "*He is like age with me.*（说我们同岁）-> He is the same age as me."
       }
     ],
     "difficulty": {

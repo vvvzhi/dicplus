@@ -1,0 +1,136 @@
+{
+  "headword": "of",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「房顶在暴风雨里被刮坏了。」表示所属关系（房子的顶）用哪个介词？",
+      "answer": "of",
+      "distractors": [
+        {
+          "word": "from",
+          "why_wrong": "from 表示起点、来源"
+        },
+        {
+          "word": "for",
+          "why_wrong": "for 表示为某人、目的"
+        },
+        {
+          "word": "with",
+          "why_wrong": "with 表示伴随、工具"
+        }
+      ],
+      "grading": [
+        "是否答出 of",
+        "the roof of the house",
+        "所属义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The roof ____ the house was damaged in the storm.",
+      "answer": "of",
+      "distractors": [
+        {
+          "word": "from",
+          "why_wrong": "此处说归属，不用 from"
+        },
+        {
+          "word": "for",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "with",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "of the house",
+        "介词 of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她是我的一个朋友。用 of 写一句英文。",
+      "answer": "She is a friend of mine.",
+      "distractors": [],
+      "grading": [
+        "a friend of mine",
+        "双重所有格",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这张桌子是木头做的。」原料还看得出来，用哪个介词？",
+      "answer": "of",
+      "distractors": [
+        {
+          "word": "from",
+          "why_wrong": "made from 用于看不出原料的情况"
+        },
+        {
+          "word": "by",
+          "why_wrong": "by 表示施动者"
+        },
+        {
+          "word": "in",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 of",
+        "made of wood",
+        "材料义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The table is made ____ wood.",
+      "answer": "of",
+      "distractors": [
+        {
+          "word": "from",
+          "why_wrong": "看得出是木头，用 of"
+        },
+        {
+          "word": "by",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "in",
+          "why_wrong": "搭配不成立"
+        }
+      ],
+      "grading": [
+        "made of",
+        "介词 of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他祖父死于癌症。用 of 写一句英文。",
+      "answer": "His grandfather died of cancer.",
+      "distractors": [],
+      "grading": [
+        "died of cancer",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
