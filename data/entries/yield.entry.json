@@ -1,0 +1,210 @@
+{
+  "headword": "yield",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/jiːld/",
+    "amE": "/jiːld/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "opposition and results",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to give up and accept what someone else wants",
+      "definition_zh": "屈服、让步（放弃抵抗，接受对方的要求）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "不及物",
+        "colligation": [
+          "yield to pressure",
+          "yield to temptation",
+          "refuse to yield"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The government refused to yield to the protesters.",
+          "zh": "政府拒绝向抗议者让步。",
+          "context": "政治"
+        },
+        {
+          "en": "He finally yielded to pressure and resigned.",
+          "zh": "他最终屈服于压力辞职了。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "yield to pressure",
+        "yield to temptation",
+        "refuse to yield"
+      ],
+      "translation_type": "近义词",
+      "note": "yield to 是「向……屈服/让步」，正式。日常说 give in 更口语；surrender 多指战争投降。",
+      "memory": {
+        "core_image": "一扇门被人推开，里面的人举起双手后退。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to produce crops, results, or money",
+      "definition_zh": "出产、产生（长出作物，或带来结果、收益）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "yield results",
+          "yield crops",
+          "yield a profit"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The field yields enough rice for the village.",
+          "zh": "这块田出产的稻米够全村吃。",
+          "context": "农业"
+        },
+        {
+          "en": "The experiment yielded surprising results.",
+          "zh": "实验产生了出人意料的结果。",
+          "context": "科研"
+        }
+      ],
+      "chunks": [
+        "yield results",
+        "yield crops",
+        "yield a profit"
+      ],
+      "translation_type": "近义词",
+      "note": "yield 作「产生」时偏正式，常与 results、crops、profit 搭配。中文「产量」是名词 yield。",
+      "memory": {
+        "core_image": "一株稻穗压弯了腰，谷粒饱满。"
+      }
+    },
+    {
+      "id": "s3",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "the amount produced or the money earned from an investment",
+      "definition_zh": "产量、收益（农作物产出或投资回报）",
+      "register": [
+        "术语"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "可数",
+        "colligation": [
+          "a high yield",
+          "crop yield",
+          "a steady yield"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The farm has a high yield this year.",
+          "zh": "这个农场今年产量很高。",
+          "context": "农业"
+        },
+        {
+          "en": "Investors expect a steady yield.",
+          "zh": "投资者期待稳定的收益。",
+          "context": "金融"
+        }
+      ],
+      "chunks": [
+        "a high yield",
+        "crop yield",
+        "a steady yield"
+      ],
+      "translation_type": "近义词",
+      "note": "名词 yield 可数，指农作物产量或投资回报。利润是 profit，收入是 income，不要混。",
+      "memory": {
+        "core_image": "仓库里堆满一袋袋粮食，墙上挂着收益表。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一棵果树被果实压弯，果子落进筐里。",
+    "mnemonic": {
+      "text": "yield 的核心画面是「弯下去」：向压力弯腰是屈服（s1），枝条被果实压弯是出产（s2），压出来的量就是产量（s3）。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "surrender",
+        "produce",
+        "output"
+      ],
+      "antonyms": [
+        "resist",
+        "withstand",
+        "fight"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "yielding",
+        "yielded"
+      ],
+      "root_affix": "古英语 gieldan（支付、回报）"
+    },
+    "contrast": [
+      {
+        "with": "resist",
+        "sense_id": "s1",
+        "distinction": "resist 是「顶住、不屈服」，yield 是「让步、屈服」，正好相反。resist pressure 和 yield to pressure 是一对。",
+        "l1_interference": "*The army resisted to the enemy without a fight.*（想说屈服）-> The army yielded to the enemy without a fight."
+      },
+      {
+        "with": "surrender",
+        "sense_id": "s1",
+        "distinction": "surrender 是「正式投降」，语气重，多用于战争；yield 可指一般的让步。yield to pressure 是屈服于压力。",
+        "l1_interference": "*He surrendered to pressure and changed the plan.*（想说一般让步）-> He yielded to pressure and changed the plan."
+      },
+      {
+        "with": "bear",
+        "sense_id": "s2",
+        "distinction": "bear fruit 是「结出果实」，强调结果本身；yield 强调「产出量、带来收益」。the tree bears fruit / the field yields rice。",
+        "l1_interference": "*The old tree bears a large yield of apples every year.*（想说出产）-> The old tree yields a large crop of apples every year."
+      },
+      {
+        "with": "profit",
+        "sense_id": "s3",
+        "distinction": "profit 是「扣除成本后的利润」，yield 是「产出、投资回报」。利润率说 profit margin，收益率说 yield。",
+        "l1_interference": "*The investment produced a steady profit of five percent.*（想说收益率）-> The investment produced a steady yield of five percent."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(3+2+3+3+4+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/yield"
+    ],
+    "uncertain_fields": []
+  }
+}

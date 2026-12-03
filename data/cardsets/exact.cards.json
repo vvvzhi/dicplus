@@ -1,0 +1,136 @@
+{
+  "headword": "exact",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「你能告诉我会议的确切时间吗？」每个细节都不差，用哪个形容词？",
+      "answer": "exact",
+      "distractors": [
+        {
+          "word": "precise",
+          "why_wrong": "precise 更强调精细"
+        },
+        {
+          "word": "accurate",
+          "why_wrong": "accurate 强调与事实吻合"
+        },
+        {
+          "word": "same",
+          "why_wrong": "same 表相同"
+        }
+      ],
+      "grading": [
+        "是否答出 exact",
+        "the exact time",
+        "精确义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Can you give me the ____ time of the meeting?",
+      "answer": "exact",
+      "distractors": [
+        {
+          "word": "precise",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "accurate",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "same",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "exact",
+        "the exact time",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说确切的死亡人数仍不清楚。用 exact 写一句英文。",
+      "answer": "The exact number of deaths is still unknown.",
+      "distractors": [],
+      "grading": [
+        "The exact number",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她们穿着一模一样的裙子。」强调就是同一款、完全一致，用哪个形容词？",
+      "answer": "exact",
+      "distractors": [
+        {
+          "word": "same",
+          "why_wrong": "same 语气不够强"
+        },
+        {
+          "word": "precise",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "accurate",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 exact",
+        "the exact same",
+        "完全一致义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "They were wearing the ____ same dress.",
+      "answer": "exact",
+      "distractors": [
+        {
+          "word": "same",
+          "why_wrong": "语义重复且语气不符"
+        },
+        {
+          "word": "precise",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "accurate",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "exact",
+        "the exact same",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说那正是我们相遇的地方。用 exact 写一句英文。",
+      "answer": "That is the exact spot where we met.",
+      "distractors": [],
+      "grading": [
+        "the exact spot",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "headword": "public",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈpʌblɪk/",
+    "amE": "/ˈpʌblɪk/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "B1"
+  },
+  "semantic_field": "society and community",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "available for everyone to use or see",
+      "definition_zh": "公共的、公开的（所有人都能用或看的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "public transport",
+          "public opinion",
+          "make sth public"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Public transport in this city is cheap and reliable.",
+          "zh": "这座城市的公共交通便宜又可靠。",
+          "context": "城市"
+        },
+        {
+          "en": "The report was made public last week.",
+          "zh": "这份报告上周被公开了。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "public transport",
+        "public opinion",
+        "make sth public"
+      ],
+      "translation_type": "近义词",
+      "note": "public 是「对所有人开放、与公众有关」，反义 private。public transport 是公共交通，不是「公共汽车」这一种。",
+      "memory": {
+        "core_image": "一扇大门敞开着，任何人都能走进去。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "ordinary people in general",
+      "definition_zh": "公众、民众（社会上的普通人整体）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "countability": "不可数",
+        "colligation": [
+          "the general public",
+          "open to the public",
+          "in public"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The museum is open to the public.",
+          "zh": "博物馆向公众开放。",
+          "context": "场所"
+        },
+        {
+          "en": "The public was shocked by the news.",
+          "zh": "公众对这一消息感到震惊。",
+          "context": "新闻"
+        }
+      ],
+      "chunks": [
+        "the general public",
+        "open to the public",
+        "in public"
+      ],
+      "translation_type": "近义词",
+      "note": "the public 作主语时单复数都常见；in public 是「当众」，反义 in private。",
+      "memory": {
+        "core_image": "广场上站满了人，一起抬头看同一块屏幕。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一座广场向四面敞开，谁都能进出。",
+    "mnemonic": {
+      "text": "public 来自拉丁 publicus「属于人民的」，同 people、popular。属于所有人的是公共（s1），所有人合起来就是公众（s2）。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "open",
+        "common",
+        "communal"
+      ],
+      "antonyms": [
+        "private",
+        "personal",
+        "secret"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "publicly",
+        "publicity",
+        "publish"
+      ],
+      "root_affix": "拉丁 publicus（属于人民的），同 people"
+    },
+    "contrast": [
+      {
+        "with": "private",
+        "sense_id": "s1",
+        "distinction": "public 是「对所有人开放」，private 是「只归私人」。public garden 是公园，private garden 是私家花园。",
+        "l1_interference": "*The garden is private, so anyone can walk in.*（想说公共）-> The garden is public, so anyone can walk in."
+      },
+      {
+        "with": "personal",
+        "sense_id": "s1",
+        "distinction": "personal 是「个人的、私人的」，public 是「公开的、与公众有关」。a personal matter 是私事，a public matter 是公共事务。",
+        "l1_interference": "*This is a public matter between you and me.*（想说私事）-> This is a personal matter between you and me."
+      },
+      {
+        "with": "people",
+        "sense_id": "s2",
+        "distinction": "the public 是「公众整体」，作主语常配单数；people 是「人们」，本身是复数。",
+        "l1_interference": "*The people was shocked by the news.*（想说公众整体）-> The public was shocked by the news."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(1+2+3+2+4+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/public"
+    ],
+    "uncertain_fields": []
+  }
+}

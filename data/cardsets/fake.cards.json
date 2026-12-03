@@ -1,0 +1,201 @@
+{
+  "headword": "fake",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「他因使用假护照被捕。」故意做成真的骗人，用哪个形容词？",
+      "answer": "fake",
+      "distractors": [
+        {
+          "word": "true",
+          "why_wrong": "true 是符合事实的"
+        },
+        {
+          "word": "real",
+          "why_wrong": "real 是真的"
+        },
+        {
+          "word": "genuine",
+          "why_wrong": "genuine 是货真价实的"
+        }
+      ],
+      "grading": [
+        "是否答出 fake",
+        "a fake passport",
+        "伪造义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He was arrested for using a ____ passport.",
+      "answer": "fake",
+      "distractors": [
+        {
+          "word": "true",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "real",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "genuine",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "fake",
+        "a fake passport",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说假新闻在网上传播得很快。用 fake 写一句英文。",
+      "answer": "Fake news spreads quickly online.",
+      "distractors": [],
+      "grading": [
+        "Fake news",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「那幅画结果是赝品。」冒充真品的复制品，用哪个名词？",
+      "answer": "fake",
+      "distractors": [
+        {
+          "word": "true",
+          "why_wrong": "true 是形容词"
+        },
+        {
+          "word": "real",
+          "why_wrong": "real 是真的"
+        },
+        {
+          "word": "genuine",
+          "why_wrong": "genuine 是货真价实的"
+        }
+      ],
+      "grading": [
+        "是否答出 fake",
+        "a fake",
+        "赝品义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The painting turned out to be a ____.",
+      "answer": "fake",
+      "distractors": [
+        {
+          "word": "true",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "real",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "genuine",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "fake",
+        "a fake",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说专家能分辨赝品和原作。用 fake 写一句英文。",
+      "answer": "Experts can tell a fake from the original.",
+      "distractors": [],
+      "grading": [
+        "a fake from the original",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「他伪造自己的死亡来逃避警方。」造出假的证据，用哪个动词？",
+      "answer": "fake",
+      "distractors": [
+        {
+          "word": "pretend",
+          "why_wrong": "pretend 多指装作某种状态"
+        },
+        {
+          "word": "true",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "real",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "是否答出 fake",
+        "fake his own death",
+        "伪造义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He ____ his own death to escape the police.",
+      "answer": "faked",
+      "distractors": [
+        {
+          "word": "pretended",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "trued",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "realized",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "faked",
+        "fake sth",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说她假笑了一下，什么也没说。用 fake 写一句英文。",
+      "answer": "She tried to fake a smile and said nothing.",
+      "distractors": [],
+      "grading": [
+        "faked a smile",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

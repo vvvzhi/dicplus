@@ -1,0 +1,164 @@
+{
+  "headword": "resist",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/rɪˈzɪst/",
+    "amE": "/rɪˈzɪst/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "opposition and control",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to fight against someone or something that is attacking you",
+      "definition_zh": "抵抗、反抗（顶住攻击或压力）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "resist an attack",
+          "resist change",
+          "resist the urge"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The villagers resisted the soldiers for weeks.",
+          "zh": "村民们抵抗士兵好几个星期。",
+          "context": "历史"
+        },
+        {
+          "en": "The body resists infection in several ways.",
+          "zh": "身体通过多种方式抵抗感染。",
+          "context": "医学"
+        }
+      ],
+      "chunks": [
+        "resist an attack",
+        "resist change",
+        "resist the urge"
+      ],
+      "translation_type": "近义词",
+      "note": "resist 是「顶住、不让对方得逞」，宾语可以是攻击、变化、诱惑。resist change 是「抗拒改变」，不是「抵抗变化」这种生硬直译。",
+      "memory": {
+        "core_image": "一扇门被人从里面死死顶住。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to stop yourself from doing something you want to do",
+      "definition_zh": "抵制、忍住（克制住想做的冲动）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "resist temptation",
+          "can't resist",
+          "resist the urge"
+        ]
+      },
+      "examples": [
+        {
+          "en": "I could not resist the chocolate cake.",
+          "zh": "我抵挡不住巧克力蛋糕的诱惑。",
+          "context": "饮食"
+        },
+        {
+          "en": "She resisted the urge to laugh.",
+          "zh": "她忍住了笑。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "resist temptation",
+        "can't resist",
+        "resist the urge"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项常与 temptation、urge 搭配。can't resist sth 是「忍不住想要」，口语很常用。",
+      "memory": {
+        "core_image": "一只手伸向蛋糕，又在半空停住。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个人用肩膀顶住不断推过来的墙。",
+    "mnemonic": {
+      "text": "re-（回）+ sist（站）→ 站回去、顶住。顶住攻击（s1），顶住诱惑（s2），都是「不退」。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "oppose",
+        "withstand",
+        "fight"
+      ],
+      "antonyms": [
+        "yield",
+        "surrender",
+        "give in"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "resistance",
+        "resistant",
+        "irresistible"
+      ],
+      "root_affix": "拉丁 resistere（站回去），re- + sistere（站）"
+    },
+    "contrast": [
+      {
+        "with": "yield",
+        "sense_id": "s1",
+        "distinction": "resist 是「顶住、不屈服」，yield 是「让步、屈服」，正好相反。resist pressure 是顶住压力，yield to pressure 是屈服于压力。",
+        "l1_interference": "*The army resisted to the enemy without a fight.*（想说屈服）-> The army yielded to the enemy without a fight."
+      },
+      {
+        "with": "surrender",
+        "sense_id": "s1",
+        "distinction": "surrender 是「正式投降」，语气重，多用于战争；resist 是抵抗。surrender to the enemy 是向敌人投降。",
+        "l1_interference": "*They resisted to the enemy after two weeks of fighting.*（想说投降）-> They surrendered to the enemy after two weeks of fighting."
+      },
+      {
+        "with": "give in",
+        "sense_id": "s2",
+        "distinction": "give in 是「让步、屈服」，偏口语；resist 是「顶住」。resist the cake 是忍住不吃，give in to the cake 是忍不住吃了。",
+        "l1_interference": "*She gave in to the cake and ate the whole thing.*（想说忍住）-> She resisted the cake and ate nothing."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(3+1+3+2+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/resist"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "true",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这部电影讲了一个乡村教师的真实故事。」符合事实、不是编的，用哪个形容词？",
+      "answer": "true",
+      "distractors": [
+        {
+          "word": "fake",
+          "why_wrong": "fake 是假的"
+        },
+        {
+          "word": "real",
+          "why_wrong": "real 强调实际存在"
+        },
+        {
+          "word": "genuine",
+          "why_wrong": "genuine 强调非仿冒"
+        }
+      ],
+      "grading": [
+        "是否答出 true",
+        "a true story",
+        "真实义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The film tells a ____ story about a village teacher.",
+      "answer": "true",
+      "distractors": [
+        {
+          "word": "fake",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "real",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "genuine",
+          "why_wrong": "语义不够准确"
+        }
+      ],
+      "grading": [
+        "true",
+        "a true story",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你问对方要离开公司是不是真的。用 true 写一句英文。",
+      "answer": "Is it true that you are leaving the company?",
+      "distractors": [],
+      "grading": [
+        "Is it true that",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「真正的朋友会对你说实话。」经得起考验、名副其实，用哪个形容词？",
+      "answer": "true",
+      "distractors": [
+        {
+          "word": "real",
+          "why_wrong": "real 强调实际存在"
+        },
+        {
+          "word": "genuine",
+          "why_wrong": "genuine 强调发自内心"
+        },
+        {
+          "word": "fake",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "是否答出 true",
+        "a true friend",
+        "名副其实义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "A ____ friend will tell you the truth.",
+      "answer": "true",
+      "distractors": [
+        {
+          "word": "real",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "genuine",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "fake",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "true",
+        "a true friend",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她在各方面都是真正的专业人士。用 true 写一句英文。",
+      "answer": "She is a true professional in every sense.",
+      "distractors": [],
+      "grading": [
+        "a true professional",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

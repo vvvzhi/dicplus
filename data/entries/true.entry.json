@@ -1,0 +1,164 @@
+{
+  "headword": "true",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/truː/",
+    "amE": "/truː/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "truth and reality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "based on facts and not false",
+      "definition_zh": "真实的、符合事实的（不是编造的）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a true story",
+          "come true",
+          "true or false"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The film tells a true story about a village teacher.",
+          "zh": "这部电影讲了一个乡村教师的真实故事。",
+          "context": "影视"
+        },
+        {
+          "en": "Is it true that you are leaving the company?",
+          "zh": "你要离开公司，是真的吗？",
+          "context": "对话"
+        }
+      ],
+      "chunks": [
+        "a true story",
+        "come true",
+        "true or false"
+      ],
+      "translation_type": "近义词",
+      "note": "true 是「符合事实」，real 是「实际存在」。a true story 是真实故事，a real person 是真人；come true 是「实现」，不说 come real。",
+      "memory": {
+        "core_image": "一张报纸的头版标题旁边盖着「属实」的章。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "real and exactly what it is claimed to be",
+      "definition_zh": "真正的、名副其实的（符合这一称号本来的标准）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a true friend",
+          "a true professional",
+          "the true meaning"
+        ]
+      },
+      "examples": [
+        {
+          "en": "A true friend will tell you the truth.",
+          "zh": "真正的朋友会对你说实话。",
+          "context": "人际"
+        },
+        {
+          "en": "She is a true professional in every sense.",
+          "zh": "她在各方面都是真正的专业人士。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "a true friend",
+        "a true professional",
+        "the true meaning"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「名副其实」，带评价色彩：a true friend 是经得起考验的朋友。genuine 也能说，但 true 更像按标准评判。",
+      "memory": {
+        "core_image": "一块牌子上写着「真朋友」，下面站着替他挡雨的人。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一枚硬币抛起，落地时正面朝上，旁边写着「事实」。",
+    "mnemonic": {
+      "text": "true 与 trust（信任）同源：值得信任的，才是真的。符合事实（s1）、名副其实（s2），共同点是「经得起核对」。",
+      "strategy": "词源理据",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "real",
+        "genuine",
+        "accurate"
+      ],
+      "antonyms": [
+        "false",
+        "fake",
+        "untrue"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "truth",
+        "truly",
+        "truthful"
+      ],
+      "root_affix": "古英语 treowe（忠实、可信），同 trust"
+    },
+    "contrast": [
+      {
+        "with": "fake",
+        "sense_id": "s1",
+        "distinction": "true 是「符合事实」，fake 是「故意造假」。新闻、故事、消息这几个场景里，true 和 fake 直接对立。",
+        "l1_interference": "*The story was true, made up to attract clicks.*（想说假的）-> The story was fake, made up to attract clicks."
+      },
+      {
+        "with": "real",
+        "sense_id": "s1",
+        "distinction": "true 是「内容符合事实」，real 是「实际存在、不是想象」。a true story 讲的事是真的，a real person 是现实中的人。",
+        "l1_interference": "*The film is based on a true person who actually lived.*（想说真人）-> The film is based on a real person who actually lived."
+      },
+      {
+        "with": "genuine",
+        "sense_id": "s2",
+        "distinction": "true 按「名副其实」评价人，genuine 按「发自内心」评价感情。a true friend 是真正的朋友，genuine concern 是真诚的关心。",
+        "l1_interference": "*She showed true concern for her neighbours.*（想说真诚的关心）-> She showed genuine concern for her neighbours."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.65,
+      "initial_difficulty": 2.65,
+      "derivation": "mean=(1+1+2+2+3+2)/6=1.83 → D0=1+0.9×1.83=2.65；S0=2.5×e^(-0.35×-0.17)=2.65d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/true"
+    ],
+    "uncertain_fields": []
+  }
+}

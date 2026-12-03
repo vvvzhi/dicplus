@@ -1,0 +1,201 @@
+{
+  "headword": "yield",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「政府拒绝向抗议者让步。」放弃抵抗、接受对方要求，用哪个动词？",
+      "answer": "yield",
+      "distractors": [
+        {
+          "word": "resist",
+          "why_wrong": "resist 是抵抗，意思相反"
+        },
+        {
+          "word": "surrender",
+          "why_wrong": "surrender 多指战争投降"
+        },
+        {
+          "word": "bear",
+          "why_wrong": "bear 是承受"
+        }
+      ],
+      "grading": [
+        "是否答出 yield",
+        "yield to the protesters",
+        "屈服义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The government refused to ____ to the protesters.",
+      "answer": "yield",
+      "distractors": [
+        {
+          "word": "resist",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "surrender",
+          "why_wrong": "语义过重"
+        },
+        {
+          "word": "bear",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "yield",
+        "yield to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他最终屈服于压力辞职了。用 yield 写一句英文。",
+      "answer": "He finally yielded to pressure and resigned.",
+      "distractors": [],
+      "grading": [
+        "yielded to pressure",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这块田出产的稻米够全村吃。」长出作物、带来产出，用哪个动词？",
+      "answer": "yield",
+      "distractors": [
+        {
+          "word": "bear",
+          "why_wrong": "bear 强调结出果实本身"
+        },
+        {
+          "word": "resist",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "surrender",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 yield",
+        "yield rice",
+        "出产义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The field ____ enough rice for the village.",
+      "answer": "yields",
+      "distractors": [
+        {
+          "word": "bears",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "resists",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "surrenders",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "yields",
+        "yield crops",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说实验产生了出人意料的结果。用 yield 写一句英文。",
+      "answer": "The experiment yielded surprising results.",
+      "distractors": [],
+      "grading": [
+        "yielded results",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「这个农场今年产量很高。」农作物产出或投资回报，用哪个名词？",
+      "answer": "yield",
+      "distractors": [
+        {
+          "word": "profit",
+          "why_wrong": "profit 是扣除成本后的利润"
+        },
+        {
+          "word": "bear",
+          "why_wrong": "bear 是动词"
+        },
+        {
+          "word": "resist",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "是否答出 yield",
+        "a high yield",
+        "产量义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "The farm has a high ____ this year.",
+      "answer": "yield",
+      "distractors": [
+        {
+          "word": "profit",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "bear",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "resist",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "yield",
+        "a high yield",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说投资者期待稳定的收益。用 yield 写一句英文。",
+      "answer": "Investors expect a steady yield.",
+      "distractors": [],
+      "grading": [
+        "a steady yield",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

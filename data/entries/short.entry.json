@@ -1,0 +1,164 @@
+{
+  "headword": "short",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ʃɔːt/",
+    "amE": "/ʃɔːrt/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "size and quantity",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "measuring a small distance or lasting a small amount of time",
+      "definition_zh": "短的（长度或时间短）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "short hair",
+          "a short walk",
+          "a short break"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She has short hair and a bright smile.",
+          "zh": "她留着短发，笑容明亮。",
+          "context": "外貌"
+        },
+        {
+          "en": "We took a short walk after dinner.",
+          "zh": "晚饭后我们散了一小会儿步。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "short hair",
+        "a short walk",
+        "a short break"
+      ],
+      "translation_type": "近义词",
+      "note": "short 指长度或时间短，反义是 long。人矮用 short，不说 low。",
+      "memory": {
+        "core_image": "一把尺子只量到刻度的一半就停住了。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not having enough of something",
+      "definition_zh": "短缺的、不够的（缺少需要的东西）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "be short of",
+          "run short of",
+          "short on"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We are short of chairs for the meeting.",
+          "zh": "我们开会用的椅子不够。",
+          "context": "会务"
+        },
+        {
+          "en": "The team ran short of money halfway through.",
+          "zh": "团队进行到一半时资金就快用完了。",
+          "context": "项目"
+        }
+      ],
+      "chunks": [
+        "be short of",
+        "run short of",
+        "short on"
+      ],
+      "translation_type": "近义词",
+      "note": "be short of 是「缺少」，主语是人或机构；run short of 是「快用完了」。中文「我缺钱」说 I am short of money。",
+      "memory": {
+        "core_image": "一排椅子中间空着一个位置，来人只能站着。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一截粉笔短到快捏不住，黑板上还差一行字。",
+    "mnemonic": {
+      "text": "short 的核心是「不够长 / 不够用」：长度短（s1），东西缺（s2）。中文「短」和「缺」在英文里共用这一个词。",
+      "strategy": "语义联想",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "brief",
+        "small",
+        "scarce"
+      ],
+      "antonyms": [
+        "long",
+        "tall",
+        "enough"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "shortly",
+        "shortage",
+        "shorten"
+      ],
+      "root_affix": "古英语 sceort（短）"
+    },
+    "contrast": [
+      {
+        "with": "little",
+        "sense_id": "s1",
+        "distinction": "little 指数量少（不可数），short 指长度或时长。a little time 是「有一点时间」，a short time 是「时间短」。",
+        "l1_interference": "*We only have a little time, so let us start now.*（想说时间短）-> We only have a short time, so let us start now."
+      },
+      {
+        "with": "enough",
+        "sense_id": "s2",
+        "distinction": "enough 是「足够」，be short of 是「不够」，正好相反。",
+        "l1_interference": "*We are enough of chairs for the meeting.*（想说缺椅子）-> We are short of chairs for the meeting."
+      },
+      {
+        "with": "scarce",
+        "sense_id": "s2",
+        "distinction": "scarce 是「客观上稀缺」，be short of 是「某人或机构缺」。水本身稀缺用 scarce，我们缺水用 short of water。",
+        "l1_interference": "*We are scarce of chairs for the meeting.*（说人缺东西）-> We are short of chairs for the meeting."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(1+2+3+3+4+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/short"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "short",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「晚饭后我们散了一小会儿步。」时间短，用哪个形容词？",
+      "answer": "short",
+      "distractors": [
+        {
+          "word": "little",
+          "why_wrong": "little 指数量少"
+        },
+        {
+          "word": "enough",
+          "why_wrong": "enough 是足够"
+        },
+        {
+          "word": "scarce",
+          "why_wrong": "scarce 是稀缺"
+        }
+      ],
+      "grading": [
+        "是否答出 short",
+        "a short walk",
+        "短义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "We took a ____ walk after dinner.",
+      "answer": "short",
+      "distractors": [
+        {
+          "word": "little",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "enough",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "scarce",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "short",
+        "a short walk",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她留着短发，笑容明亮。用 short 写一句英文。",
+      "answer": "She has short hair and a bright smile.",
+      "distractors": [],
+      "grading": [
+        "short hair",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我们开会用的椅子不够。」缺少需要的东西，用哪个形容词？",
+      "answer": "short",
+      "distractors": [
+        {
+          "word": "enough",
+          "why_wrong": "enough 是足够"
+        },
+        {
+          "word": "scarce",
+          "why_wrong": "scarce 是客观上稀缺"
+        },
+        {
+          "word": "little",
+          "why_wrong": "little 指数量少"
+        }
+      ],
+      "grading": [
+        "是否答出 short",
+        "short of chairs",
+        "短缺义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We are ____ of chairs for the meeting.",
+      "answer": "short",
+      "distractors": [
+        {
+          "word": "enough",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "scarce",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "little",
+          "why_wrong": "搭配不符"
+        }
+      ],
+      "grading": [
+        "short",
+        "be short of",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说团队进行到一半时资金就快用完了。用 short 写一句英文。",
+      "answer": "The team ran short of money halfway through.",
+      "distractors": [],
+      "grading": [
+        "ran short of",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

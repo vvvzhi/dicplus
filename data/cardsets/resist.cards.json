@@ -1,0 +1,136 @@
+{
+  "headword": "resist",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「村民们抵抗士兵好几个星期。」顶住攻击，用哪个动词？",
+      "answer": "resist",
+      "distractors": [
+        {
+          "word": "yield",
+          "why_wrong": "yield 是屈服"
+        },
+        {
+          "word": "surrender",
+          "why_wrong": "surrender 是投降"
+        },
+        {
+          "word": "give in",
+          "why_wrong": "give in 是让步"
+        }
+      ],
+      "grading": [
+        "是否答出 resist",
+        "resist the soldiers",
+        "抵抗义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The villagers ____ the soldiers for weeks.",
+      "answer": "resisted",
+      "distractors": [
+        {
+          "word": "yielded",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "surrendered",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "gave in",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "resisted",
+        "resist sb",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说身体通过多种方式抵抗感染。用 resist 写一句英文。",
+      "answer": "The body resists infection in several ways.",
+      "distractors": [],
+      "grading": [
+        "resists infection",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我抵挡不住巧克力蛋糕的诱惑。」克制不住想做的冲动，用哪个动词？",
+      "answer": "resist",
+      "distractors": [
+        {
+          "word": "yield",
+          "why_wrong": "yield 是屈服"
+        },
+        {
+          "word": "surrender",
+          "why_wrong": "surrender 是投降"
+        },
+        {
+          "word": "give in",
+          "why_wrong": "give in 是让步"
+        }
+      ],
+      "grading": [
+        "是否答出 resist",
+        "resist the cake",
+        "忍住义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I could not ____ the chocolate cake.",
+      "answer": "resist",
+      "distractors": [
+        {
+          "word": "yield",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "surrender",
+          "why_wrong": "搭配不符"
+        },
+        {
+          "word": "give in",
+          "why_wrong": "搭配不符"
+        }
+      ],
+      "grading": [
+        "resist",
+        "could not resist",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她忍住了笑。用 resist 写一句英文。",
+      "answer": "She resisted the urge to laugh.",
+      "distractors": [],
+      "grading": [
+        "resisted the urge",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
