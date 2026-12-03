@@ -1,0 +1,136 @@
+{
+  "headword": "actual",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「实际费用比估算的高得多。」区别于预计数字，用哪个形容词？",
+      "answer": "actual",
+      "distractors": [
+        {
+          "word": "genuine",
+          "why_wrong": "genuine 强调非仿冒"
+        },
+        {
+          "word": "apparent",
+          "why_wrong": "apparent 是表面上的"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "imaginary 是想象出来的"
+        }
+      ],
+      "grading": [
+        "是否答出 actual",
+        "the actual cost",
+        "实际义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ cost was much higher than the estimate.",
+      "answer": "actual",
+      "distractors": [
+        {
+          "word": "genuine",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "apparent",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "actual",
+        "the actual cost",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说事实上没几个人参加会议。用 actual 写一句英文。",
+      "answer": "In actual fact, few people attended the meeting.",
+      "distractors": [],
+      "grading": [
+        "In actual fact",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「延误的真正原因是一台发动机坏了。」强调真实情况，用哪个形容词？",
+      "answer": "actual",
+      "distractors": [
+        {
+          "word": "apparent",
+          "why_wrong": "apparent 是表面上的"
+        },
+        {
+          "word": "genuine",
+          "why_wrong": "genuine 强调非仿冒"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "是否答出 actual",
+        "the actual reason",
+        "真正义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The ____ reason for the delay was a broken engine.",
+      "answer": "actual",
+      "distractors": [
+        {
+          "word": "apparent",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "genuine",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "actual",
+        "the actual reason",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她才是真正负责的人，不只是发言人。用 actual 写一句英文。",
+      "answer": "She is the actual person in charge, not just a spokesperson.",
+      "distractors": [],
+      "grading": [
+        "the actual person",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

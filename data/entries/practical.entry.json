@@ -1,0 +1,164 @@
+{
+  "headword": "practical",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈpræktɪkl/",
+    "amE": "/ˈpræktɪkl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "use and action",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "useful and suitable for real situations",
+      "definition_zh": "实用的、有用的（能解决现实问题）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "practical advice",
+          "practical use",
+          "practical skills"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She gave me some practical advice about saving money.",
+          "zh": "她给了我一些省钱的实用建议。",
+          "context": "生活"
+        },
+        {
+          "en": "This tool has no practical use in the kitchen.",
+          "zh": "这个工具在厨房里没有实际用处。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "practical advice",
+        "practical use",
+        "practical skills"
+      ],
+      "translation_type": "近义词",
+      "note": "practical 修饰 advice、skills、use 时是「能上手用、能解决问题」。夸人 practical 是「务实、动手能力强」，不是「有实践」这种名词直译。",
+      "memory": {
+        "core_image": "工具箱里每样东西都被用得磨出了手印。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "likely to work in real life, sensible rather than perfect in theory",
+      "definition_zh": "实际的、切实可行的（不空想，能落地）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a practical solution",
+          "practical experience",
+          "a practical approach"
+        ]
+      },
+      "examples": [
+        {
+          "en": "We need a practical solution, not a perfect one.",
+          "zh": "我们需要一个可行的方案，而不是完美的方案。",
+          "context": "会议"
+        },
+        {
+          "en": "The job gave her practical experience in teaching.",
+          "zh": "这份工作让她积累了教学的实际经验。",
+          "context": "求职"
+        }
+      ],
+      "chunks": [
+        "a practical solution",
+        "practical experience",
+        "a practical approach"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项与 theoretical（理论的）相对，强调「能落地」。practical experience 是「实际经验」，不是「实践经验」这种生硬直译。",
+      "memory": {
+        "core_image": "一张图纸被折起来，塞进工装口袋。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一双沾着木屑的手正在把图纸变成椅子。",
+    "mnemonic": {
+      "text": "practice（实践、练习）+ -al → 与实践有关的。停留在纸上是 theoretical，拿去做、去用才是 practical。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "useful",
+        "functional",
+        "sensible"
+      ],
+      "antonyms": [
+        "theoretical",
+        "impractical",
+        "useless"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "practically",
+        "practicality",
+        "practice"
+      ],
+      "root_affix": "希腊 praktikos（行动的），同 practice"
+    },
+    "contrast": [
+      {
+        "with": "theoretical",
+        "sense_id": "s2",
+        "distinction": "theoretical 是「理论上的、从原理推出来的」，practical 是「实际能用的」。theoretical knowledge 和 practical skills 是教育讨论里的固定对举。",
+        "l1_interference": "*The course gives students theoretical experience by letting them work in a real shop.*（想说实际经验）-> The course gives students practical experience by letting them work in a real shop."
+      },
+      {
+        "with": "literal",
+        "sense_id": "s2",
+        "distinction": "literal 是「照字面、逐字」，practical 是「从实际出发、行得通」。a literal translation 照搬原文，a practical solution 只管能不能解决问题。",
+        "l1_interference": "*He ignored the literal difficulties and only looked at the theory.*（想说实际困难）-> He ignored the practical difficulties and only looked at the theory."
+      },
+      {
+        "with": "effective",
+        "sense_id": "s1",
+        "distinction": "effective 强调「产生了预期效果」，practical 强调「实用、能上手」。a practical tool 未必立刻见效，an effective tool 一定管用。",
+        "l1_interference": "*This simple tool is very practical at removing stains; it always works.*（强调效果）-> This simple tool is very effective at removing stains; it always works."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+1+4+2+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/practical"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "plentiful",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「那年河里鱼很多。」供应充足有余，用哪个形容词？",
+      "answer": "plentiful",
+      "distractors": [
+        {
+          "word": "scarce",
+          "why_wrong": "意思相反，是稀缺"
+        },
+        {
+          "word": "short",
+          "why_wrong": "short 是短缺"
+        },
+        {
+          "word": "tiny",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 plentiful",
+        "a plentiful supply",
+        "充足义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Fish were ____ in the river that year.",
+      "answer": "plentiful",
+      "distractors": [
+        {
+          "word": "scarce",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "short",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "tiny",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "plentiful",
+        "形容词作表语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这个地区水源充足。用 plentiful 写一句英文。",
+      "answer": "The region has a plentiful supply of water.",
+      "distractors": [],
+      "grading": [
+        "a plentiful supply",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

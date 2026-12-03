@@ -1,0 +1,136 @@
+{
+  "headword": "omit",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「如果时间不够，你可以省掉最后一段。」有意删去文字，用哪个动词？",
+      "answer": "omit",
+      "distractors": [
+        {
+          "word": "exclude",
+          "why_wrong": "exclude 是排除在外"
+        },
+        {
+          "word": "include",
+          "why_wrong": "include 是包括，意思相反"
+        },
+        {
+          "word": "skip",
+          "why_wrong": "skip 偏口语，多指跳过活动"
+        }
+      ],
+      "grading": [
+        "是否答出 omit",
+        "omit the paragraph",
+        "省略义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "You can ____ the last paragraph if you are short of time.",
+      "answer": "omit",
+      "distractors": [
+        {
+          "word": "exclude",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "include",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "skip",
+          "why_wrong": "口语且搭配不符"
+        }
+      ],
+      "grading": [
+        "omit",
+        "omit the paragraph",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说请把他的名字从名单上略去。用 omit 写一句英文。",
+      "answer": "Please omit his name from the list.",
+      "distractors": [],
+      "grading": [
+        "was omitted from",
+        "被动语态",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他忘了提办公室会关门。」无意中没做，用哪个动词？",
+      "answer": "omit",
+      "distractors": [
+        {
+          "word": "exclude",
+          "why_wrong": "exclude 是排除在外"
+        },
+        {
+          "word": "include",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "skip",
+          "why_wrong": "skip 多指跳过活动"
+        }
+      ],
+      "grading": [
+        "是否答出 omit",
+        "omit to mention",
+        "遗漏义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He ____ to mention that the office would be closed.",
+      "answer": "omitted",
+      "distractors": [
+        {
+          "word": "excluded",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "included",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "skipped",
+          "why_wrong": "搭配不符"
+        }
+      ],
+      "grading": [
+        "omitted",
+        "omit to do",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她只好漏查了最后一个数字。用 omit 写一句英文。",
+      "answer": "She had to omit checking the final figure.",
+      "distractors": [],
+      "grading": [
+        "omitted checking",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "genuine",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这是一件真正的古董，不是现代仿品。」货真、非仿冒，用哪个形容词？",
+      "answer": "genuine",
+      "distractors": [
+        {
+          "word": "fictitious",
+          "why_wrong": "fictitious 是编造的"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "imaginary 是想象出来的"
+        },
+        {
+          "word": "actual",
+          "why_wrong": "actual 强调事实上的"
+        }
+      ],
+      "grading": [
+        "是否答出 genuine",
+        "a genuine antique",
+        "非仿冒义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "This is a ____ antique, not a modern copy.",
+      "answer": "genuine",
+      "distractors": [
+        {
+          "word": "fictitious",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "actual",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "genuine",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她在市场上买了一个真皮包。用 genuine 写一句英文。",
+      "answer": "She bought a genuine leather bag at the market.",
+      "distractors": [],
+      "grading": [
+        "genuine leather",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他对邻居表现出真诚的关心。」感情发自内心，用哪个形容词？",
+      "answer": "genuine",
+      "distractors": [
+        {
+          "word": "actual",
+          "why_wrong": "actual 强调事实上的"
+        },
+        {
+          "word": "fictitious",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 genuine",
+        "genuine concern",
+        "真诚义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He showed ____ concern for his neighbours.",
+      "answer": "genuine",
+      "distractors": [
+        {
+          "word": "actual",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "fictitious",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "genuine",
+        "genuine concern",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说她的笑是发自内心的，不是客套。用 genuine 写一句英文。",
+      "answer": "Her smile was genuine, not polite.",
+      "distractors": [],
+      "grading": [
+        "genuine",
+        "形容词作表语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

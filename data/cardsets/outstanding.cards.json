@@ -1,0 +1,136 @@
+{
+  "headword": "outstanding",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她因出色的工作获了奖。」远高于一般水平，用哪个形容词？",
+      "answer": "outstanding",
+      "distractors": [
+        {
+          "word": "average",
+          "why_wrong": "average 是中等水平"
+        },
+        {
+          "word": "remaining",
+          "why_wrong": "remaining 是剩下的"
+        },
+        {
+          "word": "literal",
+          "why_wrong": "literal 是字面的"
+        }
+      ],
+      "grading": [
+        "是否答出 outstanding",
+        "outstanding work",
+        "杰出义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She received an award for her ____ work.",
+      "answer": "outstanding",
+      "distractors": [
+        {
+          "word": "average",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "remaining",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "literal",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "outstanding",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他每门功课都是出类拔萃的学生。用 outstanding 写一句英文。",
+      "answer": "He was an outstanding student in every subject.",
+      "distractors": [],
+      "grading": [
+        "an outstanding student",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这家公司还有几笔未付的债务。」账目还没结清，用哪个形容词？",
+      "answer": "outstanding",
+      "distractors": [
+        {
+          "word": "average",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "remaining",
+          "why_wrong": "remaining 只强调剩下"
+        },
+        {
+          "word": "excellent",
+          "why_wrong": "excellent 是优秀的"
+        }
+      ],
+      "grading": [
+        "是否答出 outstanding",
+        "outstanding debts",
+        "未付义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The company still has several ____ debts.",
+      "answer": "outstanding",
+      "distractors": [
+        {
+          "word": "average",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "remaining",
+          "why_wrong": "语义不够准确"
+        },
+        {
+          "word": "excellent",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "outstanding",
+        "outstanding debts",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说我们需要先处理还没解决的问题。用 outstanding 写一句英文。",
+      "answer": "We need to deal with the outstanding issues first.",
+      "distractors": [],
+      "grading": [
+        "outstanding issues",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

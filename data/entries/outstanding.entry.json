@@ -1,0 +1,162 @@
+{
+  "headword": "outstanding",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/aʊtˈstændɪŋ/",
+    "amE": "/aʊtˈstændɪŋ/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B2"
+  },
+  "semantic_field": "quality and evaluation",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "extremely good, much better than others",
+      "definition_zh": "杰出的、出色的（远高于一般水平）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "outstanding performance",
+          "outstanding achievement",
+          "an outstanding student"
+        ]
+      },
+      "examples": [
+        {
+          "en": "She received an award for her outstanding work.",
+          "zh": "她因出色的工作获了奖。",
+          "context": "职场"
+        },
+        {
+          "en": "He was an outstanding student in every subject.",
+          "zh": "他每门功课都是出类拔萃的学生。",
+          "context": "学校"
+        }
+      ],
+      "chunks": [
+        "outstanding performance",
+        "outstanding achievement",
+        "an outstanding student"
+      ],
+      "translation_type": "近义词",
+      "note": "outstanding 是「拔尖、突出」，比 excellent 更强，多用于成绩、表现、贡献。夸一顿饭好吃用 excellent，不用 outstanding。",
+      "memory": {
+        "core_image": "一群人站成一排，有一个人明显高出一头。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "not yet paid or solved",
+      "definition_zh": "未解决的、未支付的（账目或问题仍挂着）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "outstanding debts",
+          "an outstanding issue",
+          "outstanding payment"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The company still has several outstanding debts.",
+          "zh": "这家公司还有几笔未付的债务。",
+          "context": "财务"
+        },
+        {
+          "en": "We need to deal with the outstanding issues first.",
+          "zh": "我们需要先处理还没解决的问题。",
+          "context": "会议"
+        }
+      ],
+      "chunks": [
+        "outstanding debts",
+        "an outstanding issue",
+        "outstanding payment"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项不是「杰出」，而是「还欠着、还没了结」，常用于债务、款项、问题。outstanding debts 是「未结清的债」，不是「巨额债务」。",
+      "memory": {
+        "core_image": "一张账单上用红笔圈着「未付」两个字。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一块牌子立在人群上方，写着「突出」。",
+    "mnemonic": {
+      "text": "out（出）+ stand（站）→ 站出来、高出别人，就是杰出。钱和问题「还没付、还没结」也叫 outstanding，像账单还站在那儿没倒下。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "excellent",
+        "exceptional",
+        "remarkable"
+      ],
+      "antonyms": [
+        "average",
+        "ordinary",
+        "mediocre"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "outstandingly"
+      ],
+      "root_affix": "out + stand（站出来→突出）"
+    },
+    "contrast": [
+      {
+        "with": "excellent",
+        "sense_id": "s1",
+        "distinction": "excellent 是「很好、优秀」，outstanding 是「拔尖、远超一般」。excellent 可以夸饭菜、服务，outstanding 多用于成绩、表现、贡献这类需要比较的场合。",
+        "l1_interference": "*The soup was outstanding, one of the best I have had.*（只是夸好吃）-> The soup was excellent, one of the best I have had."
+      },
+      {
+        "with": "average",
+        "sense_id": "s1",
+        "distinction": "average 是「中等、一般」，outstanding 是「出类拔萃」，评价轴上两端。a student of average ability 和 an outstanding student 正好相对。",
+        "l1_interference": "*He is an outstanding student, so his grades are just around the class average.*（想说中等）-> He is an average student, so his grades are just around the class average."
+      },
+      {
+        "with": "remaining",
+        "sense_id": "s2",
+        "distinction": "remaining 是「剩下的」，只说不剩多少；outstanding 在账目义上强调「尚未结清」。outstanding debts 是欠着没付，remaining debts 只是还剩几笔要还。",
+        "l1_interference": "*The remaining payment must be settled before Friday.*（想说未付款）-> The outstanding payment must be settled before Friday."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(3+2+3+2+3+3)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/outstanding"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "practical",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她给了我一些省钱的实用建议。」能上手解决问题，用哪个形容词？",
+      "answer": "practical",
+      "distractors": [
+        {
+          "word": "theoretical",
+          "why_wrong": "theoretical 是理论上的"
+        },
+        {
+          "word": "literal",
+          "why_wrong": "literal 是字面的"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "imaginary 是想象出来的"
+        }
+      ],
+      "grading": [
+        "是否答出 practical",
+        "practical advice",
+        "实用义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She gave me some ____ advice about saving money.",
+      "answer": "practical",
+      "distractors": [
+        {
+          "word": "theoretical",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "literal",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "practical",
+        "practical advice",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说这个工具在厨房里没有实际用处。用 practical 写一句英文。",
+      "answer": "This tool has no practical use in the kitchen.",
+      "distractors": [],
+      "grading": [
+        "practical use",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「我们需要一个可行的方案，而不是完美的方案。」能落地、不空想，用哪个形容词？",
+      "answer": "practical",
+      "distractors": [
+        {
+          "word": "theoretical",
+          "why_wrong": "theoretical 是理论上的"
+        },
+        {
+          "word": "literal",
+          "why_wrong": "literal 是字面的"
+        },
+        {
+          "word": "genuine",
+          "why_wrong": "genuine 强调非仿冒"
+        }
+      ],
+      "grading": [
+        "是否答出 practical",
+        "a practical solution",
+        "可行义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "We need a ____ solution, not a perfect one.",
+      "answer": "practical",
+      "distractors": [
+        {
+          "word": "theoretical",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "literal",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "genuine",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "practical",
+        "a practical solution",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这份工作让她积累了教学的实际经验。用 practical 写一句英文。",
+      "answer": "The job gave her practical experience in teaching.",
+      "distractors": [],
+      "grading": [
+        "practical experience",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

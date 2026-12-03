@@ -1,0 +1,163 @@
+{
+  "headword": "actual",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈæktʃuəl/",
+    "amE": "/ˈæktʃuəl/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "truth and reality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "real and true, especially as opposed to what is expected or believed",
+      "definition_zh": "实际的、真实的（区别于预计、传闻或表面现象）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "the actual cost",
+          "the actual number",
+          "in actual fact"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The actual cost was much higher than the estimate.",
+          "zh": "实际费用比估算的高得多。",
+          "context": "商务"
+        },
+        {
+          "en": "In actual fact, few people attended the meeting.",
+          "zh": "事实上，没几个人参加会议。",
+          "context": "陈述"
+        }
+      ],
+      "chunks": [
+        "the actual cost",
+        "the actual number",
+        "in actual fact"
+      ],
+      "translation_type": "近义词",
+      "note": "actual 不是「现在的」（那是 current），而是「实际发生的」。说「实际费用」「实际人数」都用 actual，常与 expected、estimated 对举。",
+      "memory": {
+        "core_image": "预算单旁边摆着一沓真实账单。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "used to emphasize what is truly the case, rather than what seems so",
+      "definition_zh": "真正的、本质上的（用于强调真实情况）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "the actual reason",
+          "the actual purpose",
+          "the actual person"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The actual reason for the delay was a broken engine.",
+          "zh": "延误的真正原因是一台发动机坏了。",
+          "context": "解释"
+        },
+        {
+          "en": "She is the actual person in charge, not just a spokesperson.",
+          "zh": "她是真正负责的人，不只是发言人。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "the actual reason",
+        "the actual purpose",
+        "the actual person"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项是「剥开表面看本质」，the actual reason 是「真正的原因」。中文「实际」和「真正」在这里都能翻，但英文不能用 true reason 代替 actual reason 的强调味。",
+      "memory": {
+        "core_image": "一层幕布拉开，露出后面真正在操作的人。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一张写着「预计」的纸被翻过来，背面是真实数字。",
+    "mnemonic": {
+      "text": "act（行动）+ -ual → 关于行动的、已经做出来的。已经发生的事才是 actual（实际的），还没发生的只是 expected（预计的）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "real",
+        "true",
+        "factual"
+      ],
+      "antonyms": [
+        "apparent",
+        "supposed",
+        "imaginary"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "actually",
+        "actuality"
+      ],
+      "root_affix": "拉丁 actualis（行动的），源自 agere（做）"
+    },
+    "contrast": [
+      {
+        "with": "real",
+        "sense_id": "s1",
+        "distinction": "real 是「真实存在、不是想象」，actual 是「实际发生、不是预计」。in real life 是现实生活，in actual fact 是事实上；两者不能随意互换。",
+        "l1_interference": "*In real fact, the plan failed.*（固定搭配）-> In actual fact, the plan failed."
+      },
+      {
+        "with": "genuine",
+        "sense_id": "s1",
+        "distinction": "genuine 强调「非仿冒、真诚」，actual 强调「事实上的」。actual cost 是实际费用，genuine leather 是真皮，词义分工不同。",
+        "l1_interference": "*The genuine cost was higher than the estimate.*（想说实际费用）-> The actual cost was higher than the estimate."
+      },
+      {
+        "with": "apparent",
+        "sense_id": "s2",
+        "distinction": "apparent 是「表面上看起来的原因」，actual 是「真正的原因」。the apparent reason 和 the actual reason 一个表象一个真相。",
+        "l1_interference": "*The apparent reason, hidden from everyone, was a broken engine.*（想说真正原因）-> The actual reason, hidden from everyone, was a broken engine."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.22,
+      "initial_difficulty": 3.1,
+      "derivation": "mean=(2+1+4+2+3+2)/6=2.33 → D0=1+0.9×2.33=3.10；S0=2.5×e^(-0.35×0.33)=2.22d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/actual"
+    ],
+    "uncertain_fields": []
+  }
+}

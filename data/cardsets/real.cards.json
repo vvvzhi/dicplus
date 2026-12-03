@@ -1,0 +1,201 @@
+{
+  "headword": "real",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这个故事根据真实事件写成。」实际存在、不是编的，用哪个形容词？",
+      "answer": "real",
+      "distractors": [
+        {
+          "word": "fictional",
+          "why_wrong": "fictional 是虚构的，意思相反"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "imaginary 是想象出来的"
+        },
+        {
+          "word": "fictitious",
+          "why_wrong": "fictitious 是编造的"
+        }
+      ],
+      "grading": [
+        "是否答出 real",
+        "a real event",
+        "真实义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The story is based on a ____ event.",
+      "answer": "real",
+      "distractors": [
+        {
+          "word": "fictional",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "fictitious",
+          "why_wrong": "语义相反"
+        }
+      ],
+      "grading": [
+        "real",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说现实生活中，事情从没那么简单。用 real 写一句英文。",
+      "answer": "In real life, things are never that simple.",
+      "distractors": [],
+      "grading": [
+        "In real life",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「那是真皮还是塑料？」不是仿制的，用哪个形容词？",
+      "answer": "real",
+      "distractors": [
+        {
+          "word": "fictitious",
+          "why_wrong": "fictitious 是编造的"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "fictional",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 real",
+        "real leather",
+        "真货义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "Is that ____ leather or plastic?",
+      "answer": "real",
+      "distractors": [
+        {
+          "word": "fictitious",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "fictional",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "real",
+        "real leather",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这是真货，不是仿的。用 real 写一句英文。",
+      "answer": "This is the real thing, not a copy.",
+      "distractors": [],
+      "grading": [
+        "the real thing",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「他真心实意地帮忙。」感情真实、不敷衍，用哪个形容词？",
+      "answer": "real",
+      "distractors": [
+        {
+          "word": "really",
+          "why_wrong": "really 是副词，不能修饰 effort"
+        },
+        {
+          "word": "fictitious",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 real",
+        "a real effort",
+        "真诚义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "He made a ____ effort to help.",
+      "answer": "real",
+      "distractors": [
+        {
+          "word": "really",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "fictitious",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "imaginary",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "real",
+        "a real effort",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说她对我们的工作表现出真正的兴趣。用 real 写一句英文。",
+      "answer": "She showed real interest in our work.",
+      "distractors": [],
+      "grading": [
+        "real interest",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

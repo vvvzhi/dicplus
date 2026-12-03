@@ -1,0 +1,136 @@
+{
+  "headword": "tiny",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「他们住在车站附近一间很小的公寓里。」强调小得厉害，用哪个形容词？",
+      "answer": "tiny",
+      "distractors": [
+        {
+          "word": "small",
+          "why_wrong": "small 只是普通的小"
+        },
+        {
+          "word": "huge",
+          "why_wrong": "意思相反"
+        },
+        {
+          "word": "large",
+          "why_wrong": "意思相反"
+        }
+      ],
+      "grading": [
+        "是否答出 tiny",
+        "a tiny flat",
+        "极小义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "They live in a ____ flat near the station.",
+      "answer": "tiny",
+      "distractors": [
+        {
+          "word": "huge",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "large",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "wide",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "tiny",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说一只极小的虫子落在书页上。用 tiny 写一句英文。",
+      "answer": "A tiny insect landed on the page.",
+      "distractors": [],
+      "grading": [
+        "A tiny insect",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这两种颜色只有极细微的差别。」差别极小，用哪个形容词？",
+      "answer": "tiny",
+      "distractors": [
+        {
+          "word": "huge",
+          "why_wrong": "意思相反"
+        },
+        {
+          "word": "small",
+          "why_wrong": "small 语气不够强"
+        },
+        {
+          "word": "large",
+          "why_wrong": "意思相反"
+        }
+      ],
+      "grading": [
+        "是否答出 tiny",
+        "a tiny difference",
+        "细微义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "There is a ____ difference between the two colours.",
+      "answer": "tiny",
+      "distractors": [
+        {
+          "word": "huge",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "large",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "wide",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "tiny",
+        "a tiny difference",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说今晚下雨的可能性很小。用 tiny 写一句英文。",
+      "answer": "There is a tiny chance of rain tonight.",
+      "distractors": [],
+      "grading": [
+        "a tiny chance",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "headword": "literal",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈlɪtərəl/",
+    "amE": "/ˈlɪtərəl/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "language and meaning",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "following the exact words and not a symbolic or figurative meaning",
+      "definition_zh": "字面的、字面意义的（不引申、不比喻）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "the literal meaning",
+          "a literal translation",
+          "in the literal sense"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The literal meaning of the phrase is quite different.",
+          "zh": "这个短语的字面意思很不一样。",
+          "context": "语言"
+        },
+        {
+          "en": "He took my words in their literal sense.",
+          "zh": "他按字面意思理解了我的话。",
+          "context": "对话"
+        }
+      ],
+      "chunks": [
+        "the literal meaning",
+        "a literal translation",
+        "in the literal sense"
+      ],
+      "translation_type": "近义词",
+      "note": "literal 是「按字面」，与 figurative、metaphorical（比喻的）相对。中文「字面」两个字正好对应；说「他就是字面意思」用 literal。",
+      "memory": {
+        "core_image": "一句话下面画了一条直线，旁边写着「照字面读」。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "word for word, keeping the original wording in a translation",
+      "definition_zh": "逐字的、原样的（翻译保留原文用词）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "a literal translation",
+          "too literal",
+          "literally translated"
+        ]
+      },
+      "examples": [
+        {
+          "en": "A literal translation often sounds unnatural.",
+          "zh": "逐字翻译常常读起来不自然。",
+          "context": "翻译"
+        },
+        {
+          "en": "The subtitle is too literal to be funny.",
+          "zh": "这字幕翻得太死，笑话都没了。",
+          "context": "影视"
+        }
+      ],
+      "chunks": [
+        "a literal translation",
+        "too literal",
+        "literally translated"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项评价翻译：「逐字照搬」往往带批评。褒义的说法是 faithful（忠实），不是 literal；too literal 是说「太死板」。",
+      "memory": {
+        "core_image": "两种语言的词一个对一个排成两列。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个词被拆到最小的字母，意思只剩表面那层。",
+    "mnemonic": {
+      "text": "liter（字母，同 letter、literacy）+ -al → 按字母来的。按字母读就是字面义（s1）；一个词对一个词地搬，就是逐字翻译（s2）。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "word-for-word",
+        "exact"
+      ],
+      "antonyms": [
+        "figurative",
+        "metaphorical"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "literally",
+        "literacy",
+        "letter"
+      ],
+      "root_affix": "拉丁 littera（字母）"
+    },
+    "contrast": [
+      {
+        "with": "literally",
+        "sense_id": "s1",
+        "distinction": "literal 是形容词（the literal meaning），literally 是副词（literally translated）。中文「字面地」和「字面的」都叫字面，英文词性必须分开。",
+        "l1_interference": "*The phrase has a literally meaning that is different.*（形容词位置）-> The phrase has a literal meaning that is different."
+      },
+      {
+        "with": "letter",
+        "sense_id": "s1",
+        "distinction": "letter 是名词「字母、信件」，the letter of the law 是「法律的字面条文」；literal 是形容词「字面的」。按字面理解用 literal，按条文抠字眼说 the letter of the law。",
+        "l1_interference": "*He followed the literal of the law and ignored its purpose.*（名词位置）-> He followed the letter of the law and ignored its purpose."
+      },
+      {
+        "with": "imaginative",
+        "sense_id": "s2",
+        "distinction": "imaginative 是「有创意的」，literal 翻译是「逐字照搬、不动脑」。评价译文时这两个词几乎是对立面。",
+        "l1_interference": "*The translation is too imaginative and follows the original word by word.*（想说太死板）-> The translation is too literal and follows the original word by word."
+      },
+      {
+        "with": "practical",
+        "sense_id": "s2",
+        "distinction": "practical 是「从实际出发、行得通」，literal 是「照字面、逐字」。a practical solution 跟 a literal translation 是两种取向。",
+        "l1_interference": "*He ignored the literal difficulties and only looked at the theory.*（想说实际困难）-> He ignored the practical difficulties and only looked at the theory."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(4+1+4+2+4+3)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/literal"
+    ],
+    "uncertain_fields": []
+  }
+}

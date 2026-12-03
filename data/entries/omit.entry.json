@@ -1,0 +1,161 @@
+{
+  "headword": "omit",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/əˈmɪt/",
+    "amE": "/oʊˈmɪt/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "C1"
+  },
+  "semantic_field": "inclusion and exclusion",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "v.",
+      "is_prototype": true,
+      "definition_en": "to leave someone or something out on purpose",
+      "definition_zh": "省略、删去（有意不写、不说或不做）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "omit sth from sth",
+          "omit a detail",
+          "omit a name"
+        ]
+      },
+      "examples": [
+        {
+          "en": "You can omit the last paragraph if you are short of time.",
+          "zh": "如果时间不够，你可以省掉最后一段。",
+          "context": "写作"
+        },
+        {
+          "en": "His name was omitted from the list by mistake.",
+          "zh": "他的名字被误从名单上漏掉了。",
+          "context": "名单"
+        }
+      ],
+      "chunks": [
+        "omit sth from sth",
+        "omit a detail",
+        "omit a name"
+      ],
+      "translation_type": "近义词",
+      "note": "omit 偏正式，多用于文字、名单、细节，强调「从整体里拿掉」。口语说 leave out 或 skip；omit 后面常接 from，omit a name from the list。",
+      "memory": {
+        "core_image": "一段文字被划掉，旁边写着「省略」。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "v.",
+      "is_prototype": false,
+      "definition_en": "to fail to do something, usually by mistake",
+      "definition_zh": "遗漏、忘记做（无意中没做）",
+      "register": [
+        "正式"
+      ],
+      "grammar": {
+        "transitivity": "及物",
+        "colligation": [
+          "omit to do sth",
+          "omit doing sth"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He omitted to mention that the office would be closed.",
+          "zh": "他忘了提办公室会关门。",
+          "context": "通知"
+        },
+        {
+          "en": "She omitted checking the final figure.",
+          "zh": "她漏查了最后一个数字。",
+          "context": "工作"
+        }
+      ],
+      "chunks": [
+        "omit to do sth",
+        "omit doing sth"
+      ],
+      "translation_type": "近义词",
+      "note": "omit to do 是「忘了做」，omit doing 是「漏做了」，两种结构都可，但口语更常说 forget to do。这一义项往往含无意，s1 则多是有意。",
+      "memory": {
+        "core_image": "待办清单最后一行空着，笔还停在半空。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一张名单被剪掉了一个名字。",
+    "mnemonic": {
+      "text": "ob-（离开）+ mit（送）→ 把某样东西送走、拿开，就是省略。mit 同 submit、permit，核心都是「送、放」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "leave out",
+        "exclude",
+        "drop"
+      ],
+      "antonyms": [
+        "include",
+        "add",
+        "mention"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "omission",
+        "omitted"
+      ],
+      "root_affix": "拉丁 omittere（放开、省去），ob- + mittere（送）"
+    },
+    "contrast": [
+      {
+        "with": "exclude",
+        "sense_id": "s1",
+        "distinction": "exclude 是「排除在外、不让进入」，omit 是「从内容里省掉」。exclude sb from a team 是不让人加入，omit a name from a list 是名单上不写。",
+        "l1_interference": "*The club omitted him from the team because he was too young.*（想说拒绝加入）-> The club excluded him from the team because he was too young."
+      },
+      {
+        "with": "include",
+        "sense_id": "s1",
+        "distinction": "include 是「包括进去」，omit 是「省掉、不包括」，同一动作的两端。include the price 是含价格，omit the price 是不标价格。",
+        "l1_interference": "*The report omitted the main figures, so the reader saw them all.*（想说包括）-> The report included the main figures, so the reader saw them all."
+      },
+      {
+        "with": "skip",
+        "sense_id": "s2",
+        "distinction": "skip 是口语「跳过、略过」，可指吃饭、上课；omit 更正式，多指文字、细节。skip breakfast 是没吃早饭；omit breakfast 不地道。",
+        "l1_interference": "*He omitted breakfast and went straight to work.*（想说没吃早饭）-> He skipped breakfast and went straight to work."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 3,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(4+1+3+2+3+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/omit"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "literal",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这个短语的字面意思很不一样。」不引申、不比喻，用哪个形容词？",
+      "answer": "literal",
+      "distractors": [
+        {
+          "word": "literally",
+          "why_wrong": "literally 是副词"
+        },
+        {
+          "word": "imaginative",
+          "why_wrong": "imaginative 是有创意的"
+        },
+        {
+          "word": "letter",
+          "why_wrong": "letter 是名词"
+        }
+      ],
+      "grading": [
+        "是否答出 literal",
+        "the literal meaning",
+        "字面义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The ____ meaning of the phrase is quite different.",
+      "answer": "literal",
+      "distractors": [
+        {
+          "word": "literally",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "imaginative",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "letter",
+          "why_wrong": "词性不符"
+        }
+      ],
+      "grading": [
+        "literal",
+        "the literal meaning",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说他按字面意思理解了我的话。用 literal 写一句英文。",
+      "answer": "He took my words in their literal sense.",
+      "distractors": [],
+      "grading": [
+        "in their literal sense",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「逐字翻译常常读起来不自然。」翻译保留原文用词，用哪个形容词？",
+      "answer": "literal",
+      "distractors": [
+        {
+          "word": "imaginative",
+          "why_wrong": "imaginative 是有创意的"
+        },
+        {
+          "word": "literally",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "letter",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 literal",
+        "a literal translation",
+        "逐字义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "A ____ translation often sounds unnatural.",
+      "answer": "literal",
+      "distractors": [
+        {
+          "word": "imaginative",
+          "why_wrong": "语义相反"
+        },
+        {
+          "word": "literally",
+          "why_wrong": "词性不符"
+        },
+        {
+          "word": "letter",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "literal",
+        "a literal translation",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这字幕翻得太死，笑话都没了。用 literal 写一句英文。",
+      "answer": "The subtitle is too literal to be funny.",
+      "distractors": [],
+      "grading": [
+        "too literal",
+        "too ... to",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
