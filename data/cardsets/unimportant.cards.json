@@ -1,0 +1,71 @@
+{
+  "headword": "unimportant",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「表格什么颜色不重要，填了就行。」影响小、不必在意的用哪个形容词？",
+      "answer": "unimportant",
+      "distractors": [
+        {
+          "word": "minor",
+          "why_wrong": "minor 多指伤、病、改动不严重"
+        },
+        {
+          "word": "trivial",
+          "why_wrong": "trivial 带「琐碎到不值一提」的贬义"
+        },
+        {
+          "word": "useless",
+          "why_wrong": "useless 是没用，不是不重要"
+        }
+      ],
+      "grading": [
+        "是否答出 unimportant",
+        "an unimportant detail",
+        "不重要义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The colour of the form is ____; just fill it in.",
+      "answer": "unimportant",
+      "distractors": [
+        {
+          "word": "minor",
+          "why_wrong": "此处说的是重要性，不是严重程度"
+        },
+        {
+          "word": "trivial",
+          "why_wrong": "语气过重，带贬义"
+        },
+        {
+          "word": "useless",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "unimportant",
+        "形容词作表语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说今天看来无关紧要的事，以后可能很要紧。用 unimportant 写一句英文。",
+      "answer": "What looks unimportant today can matter later.",
+      "distractors": [],
+      "grading": [
+        "looks unimportant",
+        "what 从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

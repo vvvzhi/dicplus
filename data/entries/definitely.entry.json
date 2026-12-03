@@ -1,0 +1,163 @@
+{
+  "headword": "definitely",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈdefɪnətli/",
+    "amE": "/ˈdefɪnətli/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "epistemic certainty",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adv.",
+      "is_prototype": true,
+      "definition_en": "without any doubt; used to say that something is certainly true",
+      "definition_zh": "肯定、确定（对命题有十足把握，不留余地）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "definitely true",
+          "definitely not",
+          "will definitely"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The flight will definitely be delayed by the storm.",
+          "zh": "航班肯定会因为这场暴风雨延误。",
+          "context": "出行"
+        },
+        {
+          "en": "That is definitely not what I ordered.",
+          "zh": "那绝对不是我点的。",
+          "context": "餐厅"
+        }
+      ],
+      "chunks": [
+        "definitely true",
+        "definitely not",
+        "will definitely"
+      ],
+      "translation_type": "近义词",
+      "note": "definitely 说话人自己拿得准，把握接近满格；probably 还留着「也可能不是」的余地。位置在实义动词前、be 动词后：will definitely come / is definitely right。",
+      "memory": {
+        "core_image": "一句话说完，在句尾重重地点了下头。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adv.",
+      "is_prototype": false,
+      "definition_en": "used alone as a strong yes when agreeing to a suggestion",
+      "definition_zh": "（口语，单独作答）当然、绝对（强烈同意）",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "Definitely!",
+          "definitely yes",
+          "most definitely"
+        ]
+      },
+      "examples": [
+        {
+          "en": "\"Coming to the party?\" \"Definitely!\"",
+          "zh": "「来参加派对吗？」「当然！」",
+          "context": "口语"
+        },
+        {
+          "en": "That was most definitely the best meal of the trip.",
+          "zh": "那绝对是这趟旅行里最好的一顿。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "Definitely!",
+        "definitely yes",
+        "most definitely"
+      ],
+      "translation_type": "近义词",
+      "note": "单独一个 Definitely! 是朋友间的痛快答应，比 Certainly 随意得多。对客户、上级点头答应，用 Certainly 或 Of course 更得体。",
+      "memory": {
+        "core_image": "朋友一问，立刻举手说「算我一个」。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一枚钉子被锤子一下砸到底，再没退路。",
+    "mnemonic": {
+      "text": "define（划定界限）+ -ite + -ly → 界限已经划死，没有模糊地带。所以 definitely 表示说话人把话钉死了；一旦只是想「大概」，就得换成 probably 或 possibly。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "certainly",
+        "surely",
+        "undoubtedly"
+      ],
+      "antonyms": [
+        "probably",
+        "possibly"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "definite",
+        "define",
+        "definition"
+      ],
+      "root_affix": "拉丁 definire（划定界限）"
+    },
+    "contrast": [
+      {
+        "with": "certainly",
+        "sense_id": "s1",
+        "distinction": "两者把握都接近满格，但 certainly 更书面、更客气，常用于正式确认；definitely 更口语、更带个人语气（That is definitely not what I ordered）。写报告用 certainly，聊天用 definitely。",
+        "l1_interference": "*The data definitely supports the conclusion.*（学术写作）-> The data certainly supports the conclusion."
+      },
+      {
+        "with": "probably",
+        "sense_id": "s1",
+        "distinction": "definitely 是「确定如此」，把别的可能都排除了；probably 是「很可能」，仍留下「也可能不是」。把 probably 说成 definitely，等于替对方做了保证。",
+        "l1_interference": "*It will definitely rain tomorrow, but I am not sure.*（自己都没把握）-> It will probably rain tomorrow."
+      },
+      {
+        "with": "certainly",
+        "sense_id": "s2",
+        "distinction": "单独作答时，Definitely! 是朋友间的痛快答应；Certainly. 偏正式、偏客气，多用于服务场合或对上级。对客户点头，用 Certainly 不会显得轻慢。",
+        "l1_interference": "*\"Could you send me the file?\" \"Definitely!\"*（对客户）-> \"Could you send me the file?\" \"Certainly.\""
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.98,
+      "initial_difficulty": 3.4,
+      "derivation": "mean=(2+1+4+3+4+2)/6=2.67 → D0=1+0.9×2.67=3.40；S0=2.5×e^(-0.35×0.67)=1.98d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/definitely"
+    ],
+    "uncertain_fields": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "headword": "weakness",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「报告列出了这个方案的优点和短板。」能被指出来的缺口、短板用哪个名词？",
+      "answer": "weaknesses",
+      "distractors": [
+        {
+          "word": "limitations",
+          "why_wrong": "limitation 指范围的边界"
+        },
+        {
+          "word": "faults",
+          "why_wrong": "fault 多指过错、责任"
+        },
+        {
+          "word": "mistakes",
+          "why_wrong": "mistake 是具体做错的事"
+        }
+      ],
+      "grading": [
+        "是否答出 weaknesses",
+        "strengths and weaknesses",
+        "短板义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The report lists the strengths and ____ of the plan.",
+      "answer": "weaknesses",
+      "distractors": [
+        {
+          "word": "limitations",
+          "why_wrong": "此处与 strengths 成对，用 weaknesses"
+        },
+        {
+          "word": "faults",
+          "why_wrong": "fault 指责任、过错"
+        },
+        {
+          "word": "mistakes",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "weaknesses",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说攻击者会去找系统的薄弱环节。用 weakness 写一句英文。",
+      "answer": "Attackers look for a weakness in the system.",
+      "distractors": [],
+      "grading": [
+        "a weakness in the system",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他承认自己扛不住甜食的诱惑。」性格上顶不住诱惑，用哪个名词？",
+      "answer": "weakness",
+      "distractors": [
+        {
+          "word": "strength",
+          "why_wrong": "意思相反"
+        },
+        {
+          "word": "toughness",
+          "why_wrong": "toughness 是扛得住"
+        },
+        {
+          "word": "habit",
+          "why_wrong": "habit 是习惯，不含顶不住"
+        }
+      ],
+      "grading": [
+        "是否答出 weakness",
+        "a weakness for",
+        "意志软弱义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "In a moment of ____ she agreed to help him.",
+      "answer": "weakness",
+      "distractors": [
+        {
+          "word": "weak",
+          "why_wrong": "weak 是形容词，不能作介词宾语"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "意思相反"
+        },
+        {
+          "word": "kindness",
+          "why_wrong": "kindness 是善良，语义偏移"
+        }
+      ],
+      "grading": [
+        "weakness",
+        "a moment of weakness",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他承认自己扛不住甜食。用 weakness 写一句英文。",
+      "answer": "He admitted his weakness for sweet things.",
+      "distractors": [],
+      "grading": [
+        "weakness for",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

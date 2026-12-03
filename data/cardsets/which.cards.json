@@ -1,0 +1,136 @@
+{
+  "headword": "which",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「这两件衬衫你更喜欢哪一件？」在已知的两件里挑，用哪个疑问词？",
+      "answer": "Which",
+      "distractors": [
+        {
+          "word": "What",
+          "why_wrong": "what 问开放范围，不含已知选项"
+        },
+        {
+          "word": "Who",
+          "why_wrong": "who 只问人"
+        },
+        {
+          "word": "Whose",
+          "why_wrong": "whose 问所属"
+        }
+      ],
+      "grading": [
+        "是否答出 Which",
+        "which of the two",
+        "选择义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ of these two shirts do you prefer?",
+      "answer": "Which",
+      "distractors": [
+        {
+          "word": "What",
+          "why_wrong": "范围已给出，用 which"
+        },
+        {
+          "word": "Who",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "Whose",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "Which of",
+        "句首大写",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你问对方两套方案里选哪一套。用 which 写一句英文。",
+      "answer": "Which of the two plans do you prefer?",
+      "distractors": [],
+      "grading": [
+        "Which of the two",
+        "疑问句语序",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「上周发表的那份报告引起了轰动。」逗号后补充说明、指物的关系词用哪个？",
+      "answer": "which",
+      "distractors": [
+        {
+          "word": "that",
+          "why_wrong": "非限定性从句不能用 that"
+        },
+        {
+          "word": "what",
+          "why_wrong": "what 不能引导定语从句"
+        },
+        {
+          "word": "who",
+          "why_wrong": "who 只指人"
+        }
+      ],
+      "grading": [
+        "是否答出 which",
+        "非限定性从句",
+        "关系代词"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The report, ____ was published last week, caused a stir.",
+      "answer": "which",
+      "distractors": [
+        {
+          "word": "that",
+          "why_wrong": "逗号后只能用 which"
+        },
+        {
+          "word": "what",
+          "why_wrong": "不能引导定语从句"
+        },
+        {
+          "word": "who",
+          "why_wrong": "先行词是物"
+        }
+      ],
+      "grading": [
+        "which",
+        "非限定性从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说他迟到了，这让大家都很恼火。用 which 指代整句写一句英文。",
+      "answer": "He arrived late, which annoyed everyone.",
+      "distractors": [],
+      "grading": [
+        "which annoyed",
+        "指代整句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

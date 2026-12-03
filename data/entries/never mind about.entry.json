@@ -1,0 +1,103 @@
+{
+  "headword": "never mind about",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌnevə ˈmaɪnd əbaʊt/",
+    "amE": "/ˌnevər ˈmaɪnd əbaʊt/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B1"
+  },
+  "semantic_field": "speech and communication",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to tell someone not to worry about one particular thing",
+      "definition_zh": "别在意（某件具体的事）、那件事不用放在心上",
+      "register": [
+        "口语"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "never mind about the report",
+          "never mind about it",
+          "never mind about that"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Never mind about the broken glass; I will clean it up.",
+          "zh": "碎玻璃的事别管了，我来收拾。",
+          "context": "家务"
+        },
+        {
+          "en": "Never mind about the cost — just get it fixed.",
+          "zh": "钱的事别在意，先把它修好。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "never mind about the report",
+        "never mind about it",
+        "never mind about that"
+      ],
+      "translation_type": "无对应词",
+      "note": "光说 Never mind 是安抚对方（接受道歉）；要指明「别在意哪件事」，就加 about 再接那件事。直接接名词（never mind the report）语法上也通，但语气变成「那事不重要、别提了」，不是在安慰人。",
+      "memory": {
+        "core_image": "对方连连道歉，你摆摆手，指了指那堆碎玻璃。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一地碎玻璃，主人摆摆手说不用管。",
+    "mnemonic": {
+      "text": "never（从不）+ mind（放在心上）→ 从不把它放在心上。后面接 about 是为了点明「哪件事」：不安慰整个人，只针对那一件事。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "never mind",
+        "forget it"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "never mind"
+      ],
+      "root_affix": "never（从不）+ mind（在意）+ about（关于）"
+    },
+    "contrast": [
+      {
+        "with": "never mind",
+        "sense_id": "s1",
+        "distinction": "单独一句 Never mind 是安抚，用于接受道歉、让对方别放在心上；never mind about + 名词 才是「那件具体的事别管了」。少了 about，句子就落不到具体的事上。",
+        "l1_interference": "*Sorry about the report.* — *Never mind the report.*（像在岔开话题）-> Never mind about the report; it is already sent."
+      }
+    ],
+    "difficulty": {
+      "frequency": 4,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 3,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 1.76,
+      "initial_difficulty": 3.7,
+      "derivation": "mean=(4+1+4+3+4+2)/6=3.00 → D0=1+0.9×3.00=3.70；S0=2.5×e^(-0.35×1.00)=1.76d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

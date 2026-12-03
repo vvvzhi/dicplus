@@ -1,0 +1,201 @@
+{
+  "headword": "account",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我在拐角那家银行开了个储蓄账户。」银行户头用哪个名词？",
+      "answer": "account",
+      "distractors": [
+        {
+          "word": "bill",
+          "why_wrong": "bill 是账单，付款前给你"
+        },
+        {
+          "word": "record",
+          "why_wrong": "record 是记录，不是户头"
+        },
+        {
+          "word": "card",
+          "why_wrong": "card 是卡，不是账户"
+        }
+      ],
+      "grading": [
+        "是否答出 account",
+        "open an account",
+        "账户义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "I opened a savings ____ at the bank on the corner.",
+      "answer": "account",
+      "distractors": [
+        {
+          "word": "bill",
+          "why_wrong": "储蓄账单不成立"
+        },
+        {
+          "word": "record",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "card",
+          "why_wrong": "savings card 不是账户"
+        }
+      ],
+      "grading": [
+        "account",
+        "open an account",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说下载这个软件得先注册账号。用 account 写一句英文。",
+      "answer": "You need an account to download the software.",
+      "distractors": [],
+      "grading": [
+        "an account",
+        "不定式表目的",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她每周五给店里记账。」进出钱的流水记录（常用复数）用哪个词？",
+      "answer": "accounts",
+      "distractors": [
+        {
+          "word": "records",
+          "why_wrong": "record 泛指记录，不专指账"
+        },
+        {
+          "word": "bills",
+          "why_wrong": "bill 是账单，不是账目"
+        },
+        {
+          "word": "reasons",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "是否答出 accounts",
+        "do the accounts",
+        "账目义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She does the ____ for the shop every Friday.",
+      "answer": "accounts",
+      "distractors": [
+        {
+          "word": "bills",
+          "why_wrong": "bill 是付款单"
+        },
+        {
+          "word": "records",
+          "why_wrong": "此处固定说 do the accounts"
+        },
+        {
+          "word": "reasons",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "the accounts",
+        "复数",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说账目显示今年略有亏损。用 accounts 写一句英文。",
+      "answer": "The accounts show a small loss this year.",
+      "distractors": [],
+      "grading": [
+        "The accounts show",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「她详细叙述了那天晚上发生的事。」正式交代事实的叙述用哪个名词？",
+      "answer": "account",
+      "distractors": [
+        {
+          "word": "story",
+          "why_wrong": "story 可以是编的，不够正式"
+        },
+        {
+          "word": "version",
+          "why_wrong": "version 暗示可能与他人说法不同"
+        },
+        {
+          "word": "record",
+          "why_wrong": "record 是记录下来的材料"
+        }
+      ],
+      "grading": [
+        "是否答出 account",
+        "an account of",
+        "叙述义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "She gave a detailed ____ of what happened that night.",
+      "answer": "account",
+      "distractors": [
+        {
+          "word": "story",
+          "why_wrong": "证词场合用 account 更准"
+        },
+        {
+          "word": "version",
+          "why_wrong": "此处强调如实说明"
+        },
+        {
+          "word": "record",
+          "why_wrong": "搭配不成立"
+        }
+      ],
+      "grading": [
+        "an account of",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说据大家说那场音乐会非常精彩。用 by all accounts 写一句英文。",
+      "answer": "By all accounts, the concert was excellent.",
+      "distractors": [],
+      "grading": [
+        "By all accounts",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

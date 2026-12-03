@@ -1,0 +1,136 @@
+{
+  "headword": "old",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我爷爷现在年纪大了，很少出门。」说人上了岁数用哪个形容词？",
+      "answer": "old",
+      "distractors": [
+        {
+          "word": "older",
+          "why_wrong": "older 是比较级，得有比较对象"
+        },
+        {
+          "word": "elder",
+          "why_wrong": "elder 只用于家人，且不作表语"
+        },
+        {
+          "word": "ancient",
+          "why_wrong": "ancient 指远古的，程度过重"
+        }
+      ],
+      "grading": [
+        "是否答出 old",
+        "an old man",
+        "年长义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "My grandfather is very ____ now and rarely leaves the house.",
+      "answer": "old",
+      "distractors": [
+        {
+          "word": "older",
+          "why_wrong": "此处没有比较对象"
+        },
+        {
+          "word": "elder",
+          "why_wrong": "elder 不作表语"
+        },
+        {
+          "word": "ancient",
+          "why_wrong": "程度过重，像在说古人"
+        }
+      ],
+      "grading": [
+        "old",
+        "形容词作表语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你问对方女儿现在多大了。用 old 写一句英文。",
+      "answer": "How old is your daughter now?",
+      "distractors": [],
+      "grading": [
+        "How old",
+        "疑问句语序",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他还在开一辆 1998 年买的旧车。」说东西用久了、不新了用哪个形容词？",
+      "answer": "old",
+      "distractors": [
+        {
+          "word": "used",
+          "why_wrong": "used 指二手的，别人用过的"
+        },
+        {
+          "word": "second-hand",
+          "why_wrong": "second-hand 强调转手买来"
+        },
+        {
+          "word": "worn",
+          "why_wrong": "worn 指磨损坏了，程度更重"
+        }
+      ],
+      "grading": [
+        "是否答出 old",
+        "an old car",
+        "陈旧义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "He still drives an ____ car that he bought in 1998.",
+      "answer": "old",
+      "distractors": [
+        {
+          "word": "used",
+          "why_wrong": "此处只说年头久，不是二手"
+        },
+        {
+          "word": "second-hand",
+          "why_wrong": "语义偏移"
+        },
+        {
+          "word": "worn",
+          "why_wrong": "worn 指磨损"
+        }
+      ],
+      "grading": [
+        "old",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说这台旧电脑还能用，别扔。用 old 写一句英文。",
+      "answer": "This old computer still works, so do not throw it away.",
+      "distractors": [],
+      "grading": [
+        "old computer",
+        "still works",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

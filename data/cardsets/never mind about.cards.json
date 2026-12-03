@@ -1,0 +1,71 @@
+{
+  "headword": "never mind about",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「碎玻璃的事别管了，我来收拾。」指明别在意某件具体的事，用哪个短语？",
+      "answer": "never mind about",
+      "distractors": [
+        {
+          "word": "never mind",
+          "why_wrong": "单独用是安抚，不点明哪件事"
+        },
+        {
+          "word": "forget it",
+          "why_wrong": "forget it 是算了，语气更随意"
+        },
+        {
+          "word": "care about",
+          "why_wrong": "care about 是关心，意思相反"
+        }
+      ],
+      "grading": [
+        "是否答出 never mind about",
+        "接名词",
+        "宽慰义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ the broken glass; I will clean it up.",
+      "answer": "Never mind about",
+      "distractors": [
+        {
+          "word": "Never mind",
+          "why_wrong": "此处要点明碎玻璃这件事"
+        },
+        {
+          "word": "Forget it",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "Care about",
+          "why_wrong": "意思相反"
+        }
+      ],
+      "grading": [
+        "Never mind about",
+        "句首大写",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：同事为弄错日期道歉，你说那件事别放在心上。用 never mind about 写一句英文。",
+      "answer": "Never mind about the date; we can fix it.",
+      "distractors": [],
+      "grading": [
+        "Never mind about the date",
+        "分号连接",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

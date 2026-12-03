@@ -1,0 +1,136 @@
+{
+  "headword": "fuck",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「操，我把护照落火车上了。」英语里最重的脏话感叹词是哪个？",
+      "answer": "Fuck",
+      "distractors": [
+        {
+          "word": "Damn",
+          "why_wrong": "damn 只是轻度脏话"
+        },
+        {
+          "word": "Shoot",
+          "why_wrong": "shoot 是委婉替代，不算冒犯"
+        },
+        {
+          "word": "Darn",
+          "why_wrong": "darn 是刻意软化的说法"
+        }
+      ],
+      "grading": [
+        "是否答出 Fuck",
+        "感叹词用法",
+        "重度脏话"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____, I left my phone on the train.",
+      "answer": "Fuck",
+      "distractors": [
+        {
+          "word": "Darn",
+          "why_wrong": "程度过轻，与语境不符"
+        },
+        {
+          "word": "Shoot",
+          "why_wrong": "这是委婉说法"
+        },
+        {
+          "word": "Oops",
+          "why_wrong": "oops 只是轻描淡写的失误"
+        }
+      ],
+      "grading": [
+        "Fuck",
+        "句首大写",
+        "感叹用法"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你极度恼火地发现护照忘在家里了。用 fuck 写一句感叹。",
+      "answer": "Fuck, I left my passport at home.",
+      "distractors": [],
+      "grading": [
+        "Fuck",
+        "感叹句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「他们怎么说我，我一点也不在乎。」（粗）否定结构 not give a ___ 里填哪个词？",
+      "answer": "fuck",
+      "distractors": [
+        {
+          "word": "damn",
+          "why_wrong": "not give a damn 语气轻得多"
+        },
+        {
+          "word": "care",
+          "why_wrong": "not give a care 不成立"
+        },
+        {
+          "word": "thought",
+          "why_wrong": "not give a thought 是想都不想"
+        }
+      ],
+      "grading": [
+        "是否答出 fuck",
+        "not give a",
+        "不在乎义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "I do not give a ____ what they say about me.",
+      "answer": "fuck",
+      "distractors": [
+        {
+          "word": "care",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "thought",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "mind",
+          "why_wrong": "搭配不成立"
+        }
+      ],
+      "grading": [
+        "fuck",
+        "否定结构",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说你完全不在乎别人怎么议论。用 not give a fuck 写一句英文。",
+      "answer": "I do not give a fuck what people say.",
+      "distractors": [],
+      "grading": [
+        "not give a fuck",
+        "宾语从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

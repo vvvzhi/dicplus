@@ -1,0 +1,150 @@
+{
+  "headword": "which",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/wɪtʃ/",
+    "amE": "/wɪtʃ/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "grammar words",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "det.",
+      "is_prototype": true,
+      "definition_en": "used in questions to ask about one or more things or people from a set already known",
+      "definition_zh": "哪一个、哪些（在已知的一组里问是哪个）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "which one",
+          "which of these",
+          "which colour"
+        ]
+      },
+      "examples": [
+        {
+          "en": "Which of these two shirts do you prefer?",
+          "zh": "这两件衬衫你更喜欢哪一件？",
+          "context": "购物"
+        },
+        {
+          "en": "Which train goes to the airport?",
+          "zh": "哪趟车去机场？",
+          "context": "出行"
+        }
+      ],
+      "chunks": [
+        "which one",
+        "which of these",
+        "which colour"
+      ],
+      "translation_type": "近义词",
+      "note": "which 要求在已知的有限范围里挑（which of the two）；what 问的是开放范围（what colour）。范围已经给出来还用 what，会让对方觉得你没听清。",
+      "memory": {
+        "core_image": "两件衬衫并排挂着，手指在中间来回点。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "pron.",
+      "is_prototype": false,
+      "definition_en": "used to add information about a thing already mentioned, after a comma",
+      "definition_zh": "（关系代词）引导非限定性定语从句，补充说明前面的事物",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "the report, which was published last week",
+          "all of which",
+          "in which case"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The report, which was published last week, caused a stir.",
+          "zh": "上周发表的那份报告引起了轰动。",
+          "context": "新闻"
+        },
+        {
+          "en": "He arrived late, which annoyed everyone.",
+          "zh": "他迟到了，这让大家都很恼火。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "the report, which was published last week",
+        "all of which",
+        "in which case"
+      ],
+      "translation_type": "无对应词",
+      "note": "逗号后面的非限定性从句只能用 which，不能用 that；which 还能指代前面一整句（He arrived late, which annoyed everyone），that 不能这样用。",
+      "memory": {
+        "core_image": "一句话说完，逗号后面又补了一句注释。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一排选项摆在桌上，手指停在其中一个上。",
+    "mnemonic": {
+      "text": "which 与 what 同出古英语 hwæt 这一族疑问词，本来都问「什么」。后来 which 专门接管「有范围的选择」——凡是能数出几个候选的，就问 which。记住「有范围用 which，没范围用 what」。",
+      "strategy": "词源理据",
+      "reliability": "中"
+    },
+    "network": {
+      "synonyms": [
+        "what"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "whichever"
+      ],
+      "root_affix": "古英语 hwylc（哪一个）"
+    },
+    "contrast": [
+      {
+        "with": "that",
+        "sense_id": "s2",
+        "distinction": "限定性定语从句（没有逗号）里 which 和 that 都能指物；非限定性从句（逗号后面）只能用 which。另外 which 能指代整个主句，that 不能。",
+        "l1_interference": "*He arrived late, that annoyed everyone.*（指代整句）-> He arrived late, which annoyed everyone."
+      },
+      {
+        "with": "什么",
+        "sense_id": "s1",
+        "distinction": "中文「哪个」和「什么」都能说成「什么」——「你要哪个」和「要什么颜色」在中文里界线模糊。英文里只要候选范围已经给出（这两件、这几种），就必须用 which；用 what 等于当没听见对方给的选项。",
+        "l1_interference": "*What of these two shirts do you prefer?*（对方已给两件）-> Which of these two shirts do you prefer?"
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 2,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 3
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+2+2+4+3)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/which"
+    ],
+    "uncertain_fields": []
+  }
+}

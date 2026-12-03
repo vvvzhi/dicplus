@@ -1,0 +1,136 @@
+{
+  "headword": "definitely",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「航班肯定会因为这场暴风雨延误。」把握十足、不留余地说「肯定」用哪个副词？",
+      "answer": "definitely",
+      "distractors": [
+        {
+          "word": "probably",
+          "why_wrong": "probably 还留着余地"
+        },
+        {
+          "word": "possibly",
+          "why_wrong": "possibly 只是有可能"
+        },
+        {
+          "word": "maybe",
+          "why_wrong": "maybe 把握最小"
+        }
+      ],
+      "grading": [
+        "是否答出 definitely",
+        "will definitely",
+        "确定义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The flight will ____ be delayed by the storm.",
+      "answer": "definitely",
+      "distractors": [
+        {
+          "word": "probably",
+          "why_wrong": "此处强调确定性"
+        },
+        {
+          "word": "possibly",
+          "why_wrong": "程度过弱"
+        },
+        {
+          "word": "maybe",
+          "why_wrong": "不能放在 will 和 be 之间"
+        }
+      ],
+      "grading": [
+        "definitely",
+        "位置在 will 后",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说那绝对不是你点的菜。用 definitely 写一句英文。",
+      "answer": "That is definitely not what I ordered.",
+      "distractors": [],
+      "grading": [
+        "definitely not",
+        "be 动词后",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「来参加派对吗？」「当然！」朋友间痛快答应，单独作答用哪个词？",
+      "answer": "Definitely",
+      "distractors": [
+        {
+          "word": "Certainly",
+          "why_wrong": "certainly 偏正式，不够随意"
+        },
+        {
+          "word": "Probably",
+          "why_wrong": "probably 不是痛快答应"
+        },
+        {
+          "word": "Possibly",
+          "why_wrong": "possibly 更含糊"
+        }
+      ],
+      "grading": [
+        "是否答出 Definitely",
+        "单独作答",
+        "同意义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "\"Coming to the party?\" \"____!\"",
+      "answer": "Definitely",
+      "distractors": [
+        {
+          "word": "Probably",
+          "why_wrong": "不够干脆"
+        },
+        {
+          "word": "Possibly",
+          "why_wrong": "语气含糊"
+        },
+        {
+          "word": "Maybe",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "Definitely",
+        "句首大写",
+        "口语作答"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说那绝对是这趟旅行最好的一顿。用 definitely 写一句英文。",
+      "answer": "That was definitely the best meal of the trip.",
+      "distractors": [],
+      "grading": [
+        "definitely the best",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

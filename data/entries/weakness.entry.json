@@ -1,0 +1,166 @@
+{
+  "headword": "weakness",
+  "pos_forms": [
+    {
+      "form": "weaknesses",
+      "tag": "pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ˈwiːknəs/",
+    "amE": "/ˈwiːknəs/"
+  },
+  "frequency": {
+    "band": "top3000",
+    "cefr": "B1"
+  },
+  "semantic_field": "strength and endurance",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a fault or a part that is not strong enough and can be attacked or improved",
+      "definition_zh": "弱点、短板（能力、结构上容易被攻破或需要补的地方）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a weakness in the design",
+          "strengths and weaknesses",
+          "exploit a weakness"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The report lists the strengths and weaknesses of the plan.",
+          "zh": "报告列出了这个方案的优点和短板。",
+          "context": "工作"
+        },
+        {
+          "en": "Attackers look for a weakness in the system.",
+          "zh": "攻击者会去找系统的薄弱环节。",
+          "context": "技术"
+        }
+      ],
+      "chunks": [
+        "a weakness in the design",
+        "strengths and weaknesses",
+        "exploit a weakness"
+      ],
+      "translation_type": "近义词",
+      "note": "weakness 是「有具体位置、能被指出来的短板」（a weakness in the design），常与 strength 成对出现。说「局限」用 limitation，那是指范围的边界，不是能不能被攻破。",
+      "memory": {
+        "core_image": "城墙上一块松动的砖，被手指一推就晃。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "n.",
+      "is_prototype": false,
+      "definition_en": "a lack of firmness in character, so that someone gives in easily",
+      "definition_zh": "软弱、意志不坚（性格上顶不住压力或诱惑）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "countability": "不可数",
+        "colligation": [
+          "human weakness",
+          "a moment of weakness",
+          "weakness of character"
+        ]
+      },
+      "examples": [
+        {
+          "en": "He admitted his weakness for sweet things.",
+          "zh": "他承认自己扛不住甜食的诱惑。",
+          "context": "日常"
+        },
+        {
+          "en": "In a moment of weakness she agreed to help.",
+          "zh": "一时软弱，她答应帮忙了。",
+          "context": "叙事"
+        }
+      ],
+      "chunks": [
+        "human weakness",
+        "a moment of weakness",
+        "weakness of character"
+      ],
+      "translation_type": "近义词",
+      "note": "这一义项说的是性格（不可数），常出现在 a moment of weakness 里。指身体没力气不是 weakness，那是 a lack of strength。区分方法：能不能用 a moment of 修饰——能，就是性格上的软。",
+      "memory": {
+        "core_image": "深夜站在冰箱前，手已经拉开了门。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一面墙，最底下那块砖是空的。",
+    "mnemonic": {
+      "text": "weak（弱的）+ -ness（名词后缀）→ 弱的地方。英语里这个词专指「可以被利用的缺口」：修墙先找它，打战先找它，写自评也先找它，所以它总是和 strength 成对出现。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "fault",
+        "shortcoming",
+        "limitation"
+      ],
+      "antonyms": [
+        "strength",
+        "power"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "weak",
+        "weaken",
+        "weakly"
+      ],
+      "root_affix": "weak（弱的）+ -ness（名词后缀）"
+    },
+    "contrast": [
+      {
+        "with": "strength",
+        "sense_id": "s1",
+        "distinction": "strength 是「扛得住多大力」这个正面指标，weakness 是同一个指标上的缺口。两者成对用于自评、评估（strengths and weaknesses）。说一个人力气小用 not strong，不用 weakness。",
+        "l1_interference": "*He does not have enough weakness to lift the box.*（想说力气不够）-> He is not strong enough to lift the box."
+      },
+      {
+        "with": "limitation",
+        "sense_id": "s1",
+        "distinction": "weakness 是可以被利用、被攻破的缺口（a weakness in the system）；limitation 是能力或范围的边界，本身不褒不贬，论文里写 limitations of the study 是例行交代。说自己做不到某事，用 limitation 更中性。",
+        "l1_interference": "*Every system has its limitations that hackers can exploit.*（想说被攻破的缺口）-> Every system has its weaknesses that hackers can exploit."
+      },
+      {
+        "with": "toughness",
+        "sense_id": "s2",
+        "distinction": "toughness 指面对困难不垮的韧劲（性格上扛得住）；weakness 是它的反面，指顶不住压力或诱惑。中文「意志薄弱」对应 weakness，「意志坚强」对应 toughness，两个词不能互换方向。",
+        "l1_interference": "*He showed great weakness under pressure.*（想说很坚强）-> He showed great toughness under pressure."
+      }
+    ],
+    "difficulty": {
+      "frequency": 2,
+      "concreteness": 2,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.1,
+      "initial_difficulty": 3.25,
+      "derivation": "mean=(2+2+3+2+4+2)/6=2.50 → D0=1+0.9×2.50=3.25；S0=2.5×e^(-0.35×0.50)=2.10d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

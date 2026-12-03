@@ -1,0 +1,115 @@
+{
+  "headword": "unimportant",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˌʌnɪmˈpɔːtnt/",
+    "amE": "/ˌʌnɪmˈpɔːrtnt/"
+  },
+  "frequency": {
+    "band": "top6000",
+    "cefr": "B2"
+  },
+  "semantic_field": "evaluation and quality",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "having little or no effect or value, so it does not need much attention",
+      "definition_zh": "不重要的、无关紧要的（影响小，不必多花心思）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "an unimportant detail",
+          "seem unimportant",
+          "relatively unimportant"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The colour of the form is unimportant; just fill it in.",
+          "zh": "表格什么颜色不重要，填了就行。",
+          "context": "办事"
+        },
+        {
+          "en": "What looks unimportant today can matter later.",
+          "zh": "今天看来无关紧要的事，以后可能很要紧。",
+          "context": "议论"
+        }
+      ],
+      "chunks": [
+        "an unimportant detail",
+        "seem unimportant",
+        "relatively unimportant"
+      ],
+      "translation_type": "近义词",
+      "note": "unimportant 只是「分量轻」，不带贬义，可以直接说 a relatively unimportant detail。说人「无足轻重」更常用 not important，直接说 unimportant person 显得刻薄。",
+      "memory": {
+        "core_image": "一叠文件里最上面那张便签，随手就翻过去了。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "桌角一张小便签，被杯子压住了半边。",
+    "mnemonic": {
+      "text": "un-（不）+ important（重要的）→ 不重要的。前缀 un- 只是把程度清零，没有额外贬义；所以它常和 relatively、seem 这类软化词一起用，避免把话说得太绝。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "minor",
+        "trivial",
+        "insignificant"
+      ],
+      "antonyms": [
+        "important",
+        "crucial",
+        "vital"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "important",
+        "importance"
+      ],
+      "root_affix": "un-（不）+ important（重要的）"
+    },
+    "contrast": [
+      {
+        "with": "important",
+        "sense_id": "s1",
+        "distinction": "两者是同一根尺子的两端：important 是影响大、值得重视，unimportant 是影响小、不必多花心思。注意 important 还有「人物有地位」的义项，那层意思不能用 unimportant 简单否定，得说 not a powerful figure。",
+        "l1_interference": "*He is an unimportant person in the company.*（想说「没什么地位」，语气过重）-> He is not a senior figure in the company."
+      },
+      {
+        "with": "minor",
+        "sense_id": "s1",
+        "distinction": "minor 是同类里「分量轻、不严重」，常用于伤、病、改动（a minor injury）；unimportant 直接判「不值得管」。说伤势用 minor，说细节无关紧要才用 unimportant。",
+        "l1_interference": "*He suffered unimportant injuries in the crash.*（说轻伤）-> He suffered minor injuries in the crash."
+      }
+    ],
+    "difficulty": {
+      "frequency": 3,
+      "concreteness": 1,
+      "spelling": 4,
+      "semantic_transparency": 1,
+      "interference": 3,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(3+1+4+1+3+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

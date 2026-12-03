@@ -1,0 +1,71 @@
+{
+  "headword": "what time",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「会议几点开始？」问具体的钟点用哪个短语？",
+      "answer": "What time",
+      "distractors": [
+        {
+          "word": "When",
+          "why_wrong": "when 太宽泛，可指哪天"
+        },
+        {
+          "word": "How long",
+          "why_wrong": "how long 问持续多久"
+        },
+        {
+          "word": "How often",
+          "why_wrong": "how often 问频率"
+        }
+      ],
+      "grading": [
+        "是否答出 What time",
+        "what time does it start",
+        "钟点义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ does the meeting start?",
+      "answer": "What time",
+      "distractors": [
+        {
+          "word": "How long",
+          "why_wrong": "问时长，不是起点"
+        },
+        {
+          "word": "How often",
+          "why_wrong": "问的是频率"
+        },
+        {
+          "word": "How soon",
+          "why_wrong": "问多久之后"
+        }
+      ],
+      "grading": [
+        "What time",
+        "疑问句语序",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你问对方明天几点出发。用 what time 写一句英文。",
+      "answer": "What time are we leaving tomorrow?",
+      "distractors": [],
+      "grading": [
+        "What time",
+        "现在进行时表将来",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
