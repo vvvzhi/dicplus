@@ -1,0 +1,201 @@
+{
+  "headword": "carry",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「他一个人把箱子搬上了楼。」拿在手里带着走用哪个动词？",
+      "answer": "carried",
+      "distractors": [
+        {
+          "word": "moved",
+          "why_wrong": "move 是改变位置，可贴地推"
+        },
+        {
+          "word": "delivered",
+          "why_wrong": "deliver 是送到别人手上"
+        },
+        {
+          "word": "held",
+          "why_wrong": "hold 是托着不动，不含移动"
+        }
+      ],
+      "grading": [
+        "是否答出 carried",
+        "carry a box",
+        "搬运义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "He ____ the box upstairs on his own.",
+      "answer": "carried",
+      "distractors": [
+        {
+          "word": "moved",
+          "why_wrong": "此处强调承重搬上去"
+        },
+        {
+          "word": "delivered",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "held",
+          "why_wrong": "hold 不含移动"
+        }
+      ],
+      "grading": [
+        "carried",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说我帮你拎包吧。用 carry 写一句英文。",
+      "answer": "Let me carry your bag for you.",
+      "distractors": [],
+      "grading": [
+        "carry your bag",
+        "Let me",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这家店不再卖那个牌子了。」商店备货出售用哪个动词？",
+      "answer": "carry",
+      "distractors": [
+        {
+          "word": "sell",
+          "why_wrong": "sell 只说不卖这个动作，不含备货"
+        },
+        {
+          "word": "keep",
+          "why_wrong": "keep 是保留，不指零售"
+        },
+        {
+          "word": "hold",
+          "why_wrong": "hold 是托着、容纳"
+        }
+      ],
+      "grading": [
+        "是否答出 carry",
+        "carry a brand",
+        "备货义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The shop does not ____ that brand any more.",
+      "answer": "carry",
+      "distractors": [
+        {
+          "word": "keep",
+          "why_wrong": "keep 不表示零售备货"
+        },
+        {
+          "word": "hold",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "stand",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "carry",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说我们备有全套工具。用 carry 写一句英文。",
+      "answer": "We carry a full range of tools.",
+      "distractors": [],
+      "grading": [
+        "carry a full range",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「她的声音传遍了整个大厅。」声音传得远用哪个动词？",
+      "answer": "carried",
+      "distractors": [
+        {
+          "word": "spread",
+          "why_wrong": "spread 多用于疾病、消息扩散"
+        },
+        {
+          "word": "reached",
+          "why_wrong": "reach 强调到达某点，需带宾语"
+        },
+        {
+          "word": "passed",
+          "why_wrong": "pass 是经过、传递"
+        }
+      ],
+      "grading": [
+        "是否答出 carried",
+        "carry across",
+        "传播义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "Her voice ____ across the whole hall.",
+      "answer": "carried",
+      "distractors": [
+        {
+          "word": "spread",
+          "why_wrong": "声音不用 spread across"
+        },
+        {
+          "word": "reached",
+          "why_wrong": "reach 必须带宾语"
+        },
+        {
+          "word": "passed",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "carried",
+        "不及物用法",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说有些昆虫传播疾病。用 carry 写一句英文。",
+      "answer": "Some insects carry disease.",
+      "distractors": [],
+      "grading": [
+        "carry disease",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

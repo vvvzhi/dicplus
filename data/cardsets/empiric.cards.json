@@ -1,0 +1,71 @@
+{
+  "headword": "empiric",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「十八世纪，走江湖的庸医在集市上卖药。」指没有正规训练的旧时行医者用哪个名词？",
+      "answer": "empirics",
+      "distractors": [
+        {
+          "word": "empirical",
+          "why_wrong": "empirical 是形容词「实证的」"
+        },
+        {
+          "word": "doctors",
+          "why_wrong": "doctors 是正规医生，不含贬义"
+        },
+        {
+          "word": "patients",
+          "why_wrong": "patients 是病人"
+        }
+      ],
+      "grading": [
+        "是否答出 empirics",
+        "a travelling empiric",
+        "庸医义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "In the eighteenth century, travelling ____ sold cures at fairs.",
+      "answer": "empirics",
+      "distractors": [
+        {
+          "word": "empirical",
+          "why_wrong": "这是形容词，不能作主语"
+        },
+        {
+          "word": "doctors",
+          "why_wrong": "不含「无照行医」的贬义"
+        },
+        {
+          "word": "patients",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "empirics",
+        "复数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说 empiric 这个词过去指没有正规训练的医生。",
+      "answer": "The word empiric once meant a doctor without proper training.",
+      "distractors": [],
+      "grading": [
+        "The word empiric",
+        "once meant",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

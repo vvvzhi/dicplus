@@ -1,0 +1,71 @@
+{
+  "headword": "resiliency",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「研究者考察了洪灾之后这个社区的复原力。」用 resilience 的美式变体怎么写？",
+      "answer": "resiliency",
+      "distractors": [
+        {
+          "word": "resilience",
+          "why_wrong": "这是通行的标准拼法，不是变体"
+        },
+        {
+          "word": "resistance",
+          "why_wrong": "resistance 是抵抗，不是恢复"
+        },
+        {
+          "word": "endurance",
+          "why_wrong": "endurance 是耐力，撑住不垮"
+        }
+      ],
+      "grading": [
+        "是否答出 resiliency",
+        "resiliency 变体",
+        "复原力义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "Researchers studied the ____ of the community after the flood.",
+      "answer": "resiliency",
+      "distractors": [
+        {
+          "word": "resistance",
+          "why_wrong": "resistance 是抵抗"
+        },
+        {
+          "word": "endurance",
+          "why_wrong": "endurance 是耐受"
+        },
+        {
+          "word": "strength",
+          "why_wrong": "strength 是力量"
+        }
+      ],
+      "grading": [
+        "resiliency",
+        "不可数名词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说学校在努力培养孩子的抗挫力（用 resiliency）。",
+      "answer": "Schools are trying to build resiliency in children.",
+      "distractors": [],
+      "grading": [
+        "build resiliency",
+        "现在进行时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

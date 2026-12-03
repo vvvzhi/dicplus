@@ -1,0 +1,119 @@
+{
+  "headword": "there is",
+  "pos_forms": [
+    {
+      "form": "there are",
+      "tag": "pl"
+    },
+    {
+      "form": "there was",
+      "tag": "past"
+    },
+    {
+      "form": "there were",
+      "tag": "past-pl"
+    }
+  ],
+  "phonetics": {
+    "brE": "/ðeər ɪz/",
+    "amE": "/ðer ɪz/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A1"
+  },
+  "semantic_field": "grammar words",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "phrase",
+      "is_prototype": true,
+      "definition_en": "used to say something exists or is present in a place",
+      "definition_zh": "有、存在（某处存在着某物）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "there is a book on the desk",
+          "there are many people",
+          "there is no time"
+        ]
+      },
+      "examples": [
+        {
+          "en": "There are many people in the room.",
+          "zh": "房间里有很多人。",
+          "context": "日常"
+        },
+        {
+          "en": "There is a bank on the corner.",
+          "zh": "拐角处有一家银行。",
+          "context": "问路"
+        }
+      ],
+      "chunks": [
+        "there is a book on the desk",
+        "there are many people",
+        "there is no time"
+      ],
+      "translation_type": "无对应词",
+      "note": "there is/are 说的是「某处存在着什么」，主语在 be 后面，单复数跟着后面的名词走；have 说的是「某人拥有」。中文「有」一个字管两头，所以最容易写出 *There have many people*。",
+      "memory": {
+        "core_image": "推开门，屋里摆着一张桌子和两把椅子。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "空房间里，先看到东西，再想到「有」。",
+    "mnemonic": {
+      "text": "there（那里）+ is（存在）→ 那里有。英语用「那里 + 是」来说「存在」，把存在的东西放在后面当主语；中文用「有」，语序正好相反。这一处语序差，是中国学生最常见的错源之一。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "exist"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [],
+      "root_affix": "there（那里）+ is（是）"
+    },
+    "contrast": [
+      {
+        "with": "have",
+        "sense_id": "s1",
+        "distinction": "have 表示某人、某物「拥有」（I have a book）；there is/are 表示某处「存在」（There is a book on the table）。中文「有」两件事用一个字，于是常写出 *There have many people in the room*，而正确形式是 There are many people。",
+        "l1_interference": "*There have many people in the room.*（说房间里有不少人）-> There are many people in the room."
+      },
+      {
+        "with": "own",
+        "sense_id": "s1",
+        "distinction": "own 强调所有权，主语必须是人或机构（She owns two flats）；there is 只陈述存在，谁拥有完全不提（There are two flats on this floor）。说「这套房是她的」用 own，说「这层有两套房」用 there are。",
+        "l1_interference": "*There owns two flats on this floor.*（说这层有两套房）-> There are two flats on this floor."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 1,
+      "spelling": 3,
+      "semantic_transparency": 2,
+      "interference": 5,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 2.36,
+      "initial_difficulty": 2.95,
+      "derivation": "mean=(1+1+3+2+5+1)/6=2.17 → D0=1+0.9×2.17=2.95；S0=2.5×e^(-0.35×0.17)=2.36d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

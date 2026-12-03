@@ -1,0 +1,71 @@
+{
+  "headword": "there is",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「房间里有很多人。」表示某处存在某物用哪个结构？",
+      "answer": "There are",
+      "distractors": [
+        {
+          "word": "There have",
+          "why_wrong": "there 后面不能接 have"
+        },
+        {
+          "word": "It has",
+          "why_wrong": "it has 说的是它拥有"
+        },
+        {
+          "word": "They have",
+          "why_wrong": "语义不符，此处说存在"
+        }
+      ],
+      "grading": [
+        "是否答出 There are",
+        "there are many people",
+        "存在义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ many people in the room.",
+      "answer": "There are",
+      "distractors": [
+        {
+          "word": "There have",
+          "why_wrong": "there be 结构不能用 have"
+        },
+        {
+          "word": "It has",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "They have",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "There are",
+        "复数一致",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说拐角处有一家银行。用 there is 写一句英文。",
+      "answer": "There is a bank on the corner.",
+      "distractors": [],
+      "grading": [
+        "There is a bank",
+        "介词 on",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "headword": "empiric",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ɪmˈpɪrɪk/",
+    "amE": "/ɪmˈpɪrɪk/"
+  },
+  "frequency": {
+    "band": "beyond",
+    "cefr": "C2"
+  },
+  "semantic_field": "research and evidence",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "n.",
+      "is_prototype": true,
+      "definition_en": "a person who claims to cure illness without proper medical training",
+      "definition_zh": "（古）江湖医生、庸医（没有正规医学训练就行医的人）",
+      "register": [
+        "古",
+        "贬"
+      ],
+      "grammar": {
+        "countability": "可数",
+        "colligation": [
+          "a travelling empiric",
+          "an empiric and a quack"
+        ]
+      },
+      "examples": [
+        {
+          "en": "In the eighteenth century, travelling empirics sold cures at fairs.",
+          "zh": "十八世纪，走江湖的庸医在集市上卖药。",
+          "context": "历史"
+        },
+        {
+          "en": "The word empiric once meant a doctor without proper training.",
+          "zh": "empiric 这个词过去指没有正规训练的医生。",
+          "context": "词源"
+        }
+      ],
+      "chunks": [
+        "a travelling empiric",
+        "an empiric and a quack"
+      ],
+      "translation_type": "近义词",
+      "note": "empiric 现在几乎只作名词、指旧时的江湖医生，带贬义，只在写历史、讲词源的书面场合出现。形容词义「实证的」标准形式是 empirical，正式写作、学术论文里一律用 empirical。",
+      "memory": {
+        "core_image": "集市上摆着几瓶颜色可疑的药水。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "一个人站在集市摊子后，吆喝能治百病。",
+    "mnemonic": {
+      "text": "empiric 与 empirical 同出希腊 empeiria（经验）。古人把「只凭经验、不学理论」行医的人叫 empiric——听着像「经验派」，实际成了「庸医」。形容词那一路则发展成中性的「实证的」empirical。同源两词，一个贬、一个中性。",
+      "strategy": "词源理据",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "quack"
+      ],
+      "antonyms": [],
+      "hyponyms": [],
+      "derivatives": [
+        "empirical",
+        "empiricism"
+      ],
+      "root_affix": "希腊 empeiria（经验）"
+    },
+    "contrast": [
+      {
+        "with": "empirical",
+        "sense_id": "s1",
+        "distinction": "empirical 是形容词「实证的、凭观察实验的」（an empirical study），中性、学术常用；empiric 现在几乎只作名词、指旧时的江湖医生，带贬义。写论文时把 empiric 当形容词用是明确错误。",
+        "l1_interference": "*The empiric study shows a clear link.*（想说实证研究）-> The empirical study shows a clear link."
+      }
+    ],
+    "difficulty": {
+      "frequency": 5,
+      "concreteness": 2,
+      "spelling": 4,
+      "semantic_transparency": 4,
+      "interference": 4,
+      "polysemy": 1
+    },
+    "srs_seed": {
+      "initial_stability": 1.57,
+      "initial_difficulty": 4,
+      "derivation": "mean=(5+2+4+4+4+1)/6=3.33 → D0=1+0.9×3.33=4.00；S0=2.5×e^(-0.35×1.33)=1.57d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [
+      "https://www.etymonline.com/word/empiric"
+    ],
+    "uncertain_fields": []
+  }
+}

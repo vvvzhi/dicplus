@@ -1,0 +1,71 @@
+{
+  "headword": "bloody murder",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「护士一走近，孩子就拼命大哭大叫。」这个固定说法（scream ___）用哪个短语？",
+      "answer": "bloody murder",
+      "distractors": [
+        {
+          "word": "bloody battle",
+          "why_wrong": "bloody battle 指血腥战役，不是固定搭配"
+        },
+        {
+          "word": "loud noise",
+          "why_wrong": "不是固定说法"
+        },
+        {
+          "word": "blue murder",
+          "why_wrong": "blue murder 是另一个说法，scream blue murder 才成立"
+        }
+      ],
+      "grading": [
+        "是否答出 bloody murder",
+        "scream bloody murder",
+        "抗议义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "The child screamed ____ when the nurse came near.",
+      "answer": "bloody murder",
+      "distractors": [
+        {
+          "word": "bloody battle",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "loud noise",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "a murder",
+          "why_wrong": "固定说法里不带冠词"
+        }
+      ],
+      "grading": [
+        "bloody murder",
+        "固定搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说我们在那儿修围栏，邻居准会闹翻天。用 bloody murder 写一句英文。",
+      "answer": "The neighbours will scream bloody murder if we build a fence there.",
+      "distractors": [],
+      "grading": [
+        "scream bloody murder",
+        "条件从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

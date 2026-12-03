@@ -1,0 +1,152 @@
+{
+  "headword": "older",
+  "pos_forms": [],
+  "phonetics": {
+    "brE": "/ˈəʊldə(r)/",
+    "amE": "/ˈoʊldər/"
+  },
+  "frequency": {
+    "band": "top1000",
+    "cefr": "A2"
+  },
+  "semantic_field": "age and comparison",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adj.",
+      "is_prototype": true,
+      "definition_en": "having lived for more years than someone else or than before",
+      "definition_zh": "年纪更大的（比另一个人或比从前大）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "older than",
+          "older brother",
+          "two years older"
+        ]
+      },
+      "examples": [
+        {
+          "en": "My older brother took me to a football match last week.",
+          "zh": "我哥哥上周带我去看了场足球赛。",
+          "context": "家庭"
+        },
+        {
+          "en": "She is two years older than me.",
+          "zh": "她比我大两岁。",
+          "context": "日常"
+        }
+      ],
+      "chunks": [
+        "older than",
+        "older brother",
+        "two years older"
+      ],
+      "translation_type": "近义词",
+      "note": "older 是最通用的比较级，任何比较都能用（older than me）；elder 只用于家人、且不作后置比较（*elder than me* 错），美式里更常说 older 或 big。",
+      "memory": {
+        "core_image": "兄弟俩并排站着，肩膀一高一低。"
+      }
+    },
+    {
+      "id": "s2",
+      "pos": "adj.",
+      "is_prototype": false,
+      "definition_en": "used to talk about people of a greater age in a polite way",
+      "definition_zh": "（委婉）上了年纪的、年长者（礼貌说法）",
+      "register": [
+        "中性"
+      ],
+      "grammar": {
+        "transitivity": "n/a",
+        "colligation": [
+          "older people",
+          "older workers",
+          "older adults"
+        ]
+      },
+      "examples": [
+        {
+          "en": "The centre runs classes for older people.",
+          "zh": "这个中心为老年人开设课程。",
+          "context": "社区"
+        },
+        {
+          "en": "Older workers often need extra training.",
+          "zh": "年长员工常常需要额外培训。",
+          "context": "职场"
+        }
+      ],
+      "chunks": [
+        "older people",
+        "older workers",
+        "older adults"
+      ],
+      "translation_type": "近义词",
+      "note": "指群体时 older people 比 old people 客气得多，不带「老了没用了」的暗示；正式报告里也用 older adults。当面称人 old 很容易冒犯。",
+      "memory": {
+        "core_image": "社区活动室里，几位老人围着桌子下棋。"
+      }
+    }
+  ],
+  "memory": {
+    "core_image": "两双鞋并排放在门口，一双明显大一号。",
+    "mnemonic": {
+      "text": "old（老）+ -er（比较级）→ 更老。它和 big、tall 一样是普通比较级，能接 than；elder 则是只用于家人的特殊形式，不能接 than。记住「能接 than 的就是 older」。",
+      "strategy": "构词分析",
+      "reliability": "高"
+    },
+    "network": {
+      "synonyms": [
+        "elder",
+        "senior"
+      ],
+      "antonyms": [
+        "younger"
+      ],
+      "hyponyms": [],
+      "derivatives": [
+        "old",
+        "oldest"
+      ],
+      "root_affix": "old + -er（比较级）"
+    },
+    "contrast": [
+      {
+        "with": "big",
+        "sense_id": "s1",
+        "distinction": "说家里的哥哥姐姐，口语里 big brother / big sister 和 older brother / older sister 都能用；big 更口语、更亲昵，older 更中性、任何场合都行。正式写作里用 older，别用 elder（美式里偏旧）。",
+        "l1_interference": "*My elder brother took me to a football match last week.*（口语场合）-> My older brother took me to a football match last week."
+      },
+      {
+        "with": "old",
+        "sense_id": "s2",
+        "distinction": "指群体时 older people 客气、中性（为老年人开的课程）；old people 直白，容易带「不中用了」的暗示。写报道、做方案用 older，当面更不能用 old 称呼对方。",
+        "l1_interference": "*The centre runs classes for old people.*（写社区方案）-> The centre runs classes for older people."
+      }
+    ],
+    "difficulty": {
+      "frequency": 1,
+      "concreteness": 2,
+      "spelling": 2,
+      "semantic_transparency": 1,
+      "interference": 4,
+      "polysemy": 2
+    },
+    "srs_seed": {
+      "initial_stability": 2.5,
+      "initial_difficulty": 2.8,
+      "derivation": "mean=(1+2+2+1+4+2)/6=2.00 → D0=1+0.9×2.00=2.80；S0=2.5×e^(-0.35×0.00)=2.50d"
+    }
+  },
+  "meta": {
+    "version": "0.1.0",
+    "language_pair": "en-zh",
+    "generated_by": "prompt:entry-generator@1",
+    "sources": [],
+    "uncertain_fields": []
+  }
+}

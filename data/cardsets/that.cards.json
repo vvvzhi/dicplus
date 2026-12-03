@@ -1,0 +1,201 @@
+{
+  "headword": "that",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「最上层那本书是我的。」指远处或已提过的那一本用哪个词？",
+      "answer": "That",
+      "distractors": [
+        {
+          "word": "This",
+          "why_wrong": "this 指近处或正要说的"
+        },
+        {
+          "word": "It",
+          "why_wrong": "it 不能作定语修饰 book"
+        },
+        {
+          "word": "The",
+          "why_wrong": "the 只表示特指，不含远近"
+        }
+      ],
+      "grading": [
+        "是否答出 That",
+        "that book",
+        "远指义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "____ book on the top shelf is mine.",
+      "answer": "That",
+      "distractors": [
+        {
+          "word": "This",
+          "why_wrong": "最上层不在近处，用 that 更自然"
+        },
+        {
+          "word": "It",
+          "why_wrong": "it 不能作定语"
+        },
+        {
+          "word": "They",
+          "why_wrong": "单数名词不能用 they"
+        }
+      ],
+      "grading": [
+        "That book",
+        "句首大写",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说你更喜欢那一个。用 that 写一句英文。",
+      "answer": "I like that one better.",
+      "distractors": [],
+      "grading": [
+        "that one",
+        "比较级",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「她说她会来。」引导宾语从句、带出说的内容用哪个词？",
+      "answer": "that",
+      "distractors": [
+        {
+          "word": "which",
+          "why_wrong": "which 不能引导宾语从句"
+        },
+        {
+          "word": "what",
+          "why_wrong": "what 本身作成分，此处从句完整"
+        },
+        {
+          "word": "if",
+          "why_wrong": "if 表示「是否」，意思不同"
+        }
+      ],
+      "grading": [
+        "是否答出 that",
+        "say that",
+        "从句引导"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "She said ____ she would come.",
+      "answer": "that",
+      "distractors": [
+        {
+          "word": "which",
+          "why_wrong": "搭配不成立"
+        },
+        {
+          "word": "what",
+          "why_wrong": "从句成分完整，不用 what"
+        },
+        {
+          "word": "if",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "said that",
+        "宾语从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说你知道他是对的。用 that 写一句完整英文。",
+      "answer": "I know that he is right.",
+      "distractors": [],
+      "grading": [
+        "know that he is right",
+        "宾语从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s3",
+      "prompt": "「这一天我永远不会忘。」定语从句缺宾语时用哪个词引导？",
+      "answer": "that",
+      "distractors": [
+        {
+          "word": "when",
+          "why_wrong": "when 引导状语从句，此处缺宾语"
+        },
+        {
+          "word": "what",
+          "why_wrong": "what 不能指代前面的名词"
+        },
+        {
+          "word": "where",
+          "why_wrong": "where 指地点"
+        }
+      ],
+      "grading": [
+        "是否答出 that",
+        "the day that",
+        "关系代词"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s3",
+      "prompt": "This is the day ____ I will never forget.",
+      "answer": "that",
+      "distractors": [
+        {
+          "word": "when",
+          "why_wrong": "forget 后面缺宾语，用 that"
+        },
+        {
+          "word": "what",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "where",
+          "why_wrong": "语义不符"
+        }
+      ],
+      "grading": [
+        "the day that",
+        "关系代词",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s3",
+      "prompt": "场景：你说他借我的那本书非常好。用 that 写一句英文。",
+      "answer": "The book that he lent me was excellent.",
+      "distractors": [],
+      "grading": [
+        "The book that he lent me",
+        "定语从句",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "headword": "corridors of power",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「她整个职业生涯都在权力圈里打转。」这个固定说法怎么说？",
+      "answer": "corridors of power",
+      "distractors": [
+        {
+          "word": "corridor of power",
+          "why_wrong": "固定说法必须用复数"
+        },
+        {
+          "word": "power corridor",
+          "why_wrong": "语序不成立"
+        },
+        {
+          "word": "halls of power",
+          "why_wrong": "不是这个固定说法"
+        }
+      ],
+      "grading": [
+        "是否答出 corridors of power",
+        "复数带 the",
+        "权力圈义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "She spent her whole career in the ____.",
+      "answer": "corridors of power",
+      "distractors": [
+        {
+          "word": "corridor of power",
+          "why_wrong": "必须用复数"
+        },
+        {
+          "word": "power corridor",
+          "why_wrong": "不是固定说法"
+        },
+        {
+          "word": "halls of power",
+          "why_wrong": "不是固定说法"
+        }
+      ],
+      "grading": [
+        "the corridors of power",
+        "固定搭配",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说几小时内传言就传遍了权力中心。用 corridors of power 写一句英文。",
+      "answer": "The rumour spread through the corridors of power within hours.",
+      "distractors": [],
+      "grading": [
+        "the corridors of power",
+        "过去式",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}

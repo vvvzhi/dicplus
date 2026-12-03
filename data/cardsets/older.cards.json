@@ -1,0 +1,136 @@
+{
+  "headword": "older",
+  "sense_id": "s1",
+  "cards": [
+    {
+      "type": "recall",
+      "sense_id": "s1",
+      "prompt": "「我哥哥上周带我去看了场足球赛。」说家里的哥哥，最中性的说法用哪个词？",
+      "answer": "older",
+      "distractors": [
+        {
+          "word": "elder",
+          "why_wrong": "elder 在美式里偏旧，且不能接 than"
+        },
+        {
+          "word": "bigger",
+          "why_wrong": "bigger 指体积更大"
+        },
+        {
+          "word": "senior",
+          "why_wrong": "senior 多指职位或资历更高"
+        }
+      ],
+      "grading": [
+        "是否答出 older",
+        "older brother",
+        "年长义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s1",
+      "prompt": "My ____ brother took me to a football match last week.",
+      "answer": "older",
+      "distractors": [
+        {
+          "word": "elder",
+          "why_wrong": "此处用更通用的 older 更自然"
+        },
+        {
+          "word": "bigger",
+          "why_wrong": "语义不符"
+        },
+        {
+          "word": "senior",
+          "why_wrong": "不用于家人"
+        }
+      ],
+      "grading": [
+        "older brother",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s1",
+      "prompt": "场景：你说她比我大两岁。用 older 写一句英文。",
+      "answer": "She is two years older than me.",
+      "distractors": [],
+      "grading": [
+        "older than me",
+        "比较级",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "recall",
+      "sense_id": "s2",
+      "prompt": "「这个中心为老年人开设课程。」指群体、语气客气用哪个词？",
+      "answer": "older",
+      "distractors": [
+        {
+          "word": "old",
+          "why_wrong": "old people 直白，容易有贬义暗示"
+        },
+        {
+          "word": "elder",
+          "why_wrong": "elder 不作这种定语修饰群体"
+        },
+        {
+          "word": "ancient",
+          "why_wrong": "ancient 指古老的、远古的"
+        }
+      ],
+      "grading": [
+        "是否答出 older",
+        "older people",
+        "委婉义"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "collocation",
+      "sense_id": "s2",
+      "prompt": "The centre runs classes for ____ people.",
+      "answer": "older",
+      "distractors": [
+        {
+          "word": "old",
+          "why_wrong": "此处需要客气的说法"
+        },
+        {
+          "word": "ancient",
+          "why_wrong": "语义过重"
+        },
+        {
+          "word": "senior",
+          "why_wrong": "senior people 不成立"
+        }
+      ],
+      "grading": [
+        "older people",
+        "形容词作定语",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    },
+    {
+      "type": "production",
+      "sense_id": "s2",
+      "prompt": "场景：你说年长员工常常需要额外培训。用 older 写一句英文。",
+      "answer": "Older workers often need extra training.",
+      "distractors": [],
+      "grading": [
+        "Older workers",
+        "一般现在时",
+        "句子自然"
+      ],
+      "conceal_until_answer": true
+    }
+  ]
+}
